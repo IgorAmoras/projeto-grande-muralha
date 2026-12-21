@@ -385,10 +385,20 @@
     "theme": "Chá, ferrovias, terraços e geologia",
     "research_type": "regional",
     "priority": 9,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C017. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "YN-001",
+      "YN-002",
+      "YN-003",
+      "YN-004",
+      "YN-005",
+      "YN-006",
+      "YN-007",
+      "YN-008",
+      "YN-009"
+    ]
   },
   {
     "id": "G10-GZ",
@@ -1227,6 +1237,28 @@
       "ZJ-006",
       "ZJ-007",
       "ZJ-008"
+    ]
+  },
+  {
+    "id": "C017-YN",
+    "region": "YN",
+    "city": null,
+    "theme": "Chá, ferrovias, terraços e geologia",
+    "research_type": "batch",
+    "priority": 9,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C017.json",
+    "evidence": [
+      "YN-001",
+      "YN-002",
+      "YN-003",
+      "YN-004",
+      "YN-005",
+      "YN-006",
+      "YN-007",
+      "YN-008",
+      "YN-009"
     ]
   }
 ]

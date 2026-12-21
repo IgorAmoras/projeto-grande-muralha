@@ -69,3 +69,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C016 · 21/12/2026 · Zhejiang
 
 [8 fichas](batches/C016.json), 37 URLs distintas neste lote, 7 relações, 2 conjuntos e 7 pistas. [Leitura aprofundada](sources/zj.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C017 · 21/12/2026 · Yunnan
+
+[9 fichas](batches/C017.json), 40 URLs distintas neste lote, 6 relações, 4 conjuntos e 6 pistas. [Leitura aprofundada](sources/yn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

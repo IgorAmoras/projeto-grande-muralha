@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C016 integrado (Zhejiang). Consultar o manifesto em batches/C016.json. Continuar com G09-YN · Chá, ferrovias, terraços e geologia. Conferir também DISCOVERIES por região.
+C017 integrado (Yunnan). Consultar o manifesto em batches/C017.json. Continuar com G10-GZ · FAST, pontes, carste e ilhas. Conferir também DISCOVERIES por região.

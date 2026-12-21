@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "id": "YN-001",
+  "name": {
+    "pt": "Museu Ferroviário de Yunnan",
+    "en": "Yunnan Railway Museum",
+    "zh": "云南铁路博物馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "YN",
+  "city_id": "kunming",
+  "base_city_id": "kunming",
+  "parent_id": null,
+  "summary": "Por que uma automotriz francesa sobre trilhos recebeu pneus de borracha? Compare a solução Michelin com os outros veículos expostos em Kunming.",
+  "description": "Procure a automotriz Michelin e tente separar o que suporta a carga do que mantém a roda guiada. Observe as proporções da locomotiva a vapor SN 29 em relação aos veículos de bitola padrão. A maquete da ponte Renzi e a réplica em tamanho natural da estação de Bisezhai completam a comparação entre material rodante e obras civis.",
+  "historical_context": "O museu apresenta a história das ferrovias de Yunnan por meio de veículos, ferramentas e documentos de três bitolas. Entre os projetos representados está a ferrovia que ligava Kunming ao porto vietnamita de Haiphong.",
+  "why_visit": "As vantagens acústicas atribuídas à borracha abrem uma pergunta sobre o custo mecânico de trocar a interface roda e trilho.",
+  "personal_relevance": null,
+  "highlights": [
+    "Automotriz Michelin 米其林",
+    "Ponte Renzi 人字桥 em maquete",
+    "Réplica de Bisezhai",
+    "Locomotiva SN 29"
+  ],
+  "categories": [
+    "transport",
+    "engineering",
+    "industry",
+    "technology"
+  ],
+  "tags": [
+    "museum",
+    "云南铁路博物馆"
+  ],
+  "coordinates": {
+    "latitude": 25.06,
+    "longitude": 102.71944,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 3,
+    "deep_dive": 5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 sem confirmação de funcionamento específico."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "YN-001-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Michelin_Railcar_Type_52_No._ZZ-E1_CE.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMichelin_Railcar_Type_52_No._ZZ-E1_CE.jpg",
+      "author": "Fugastra",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Automotriz Michelin no Museu Ferroviário de Yunnan",
+      "caption_pt": "Automotriz Michelin no Museu Ferroviário de Yunnan · 12/03/2026",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "云南铁路博物馆恢复开放",
+      "url": "https://www.ynxc.gov.cn/html/2025/whxdfocus_1128/3030862.html",
+      "publisher": "Yunnan Daily",
+      "supports": [
+        "description",
+        "historical_context",
+        "notes"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "云南铁路博物馆恢复开馆_澎湃号·政务_澎湃新闻-The Paper",
+      "url": "https://m.thepaper.cn/newsDetail_forward_32009732",
+      "publisher": "The Paper · comunicado institucional",
+      "supports": [
+        "description",
+        "highlights",
+        "notes"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "米其林内燃动车组 · especial sobre o acervo ferroviário de Yunnan",
+      "url": "https://www.ccwb.cn/content/202205/17/c582825.html",
+      "publisher": "Kaiping News",
+      "supports": [
+        "summary",
+        "why_visit"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Yunnan Railway Museum ｜Kurogane no Michi",
+      "url": "https://www.kurogane-rail.jp/kurogane-doc/ynrm/eynrm.html",
+      "publisher": "Kurogane no Michi",
+      "supports": [
+        "summary",
+        "description"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "百年滇越铁路之碧色寨车站-蒙自市人民政府",
+      "url": "https://www.hhmz.gov.cn/info/1071/268071.htm",
+      "publisher": "Município de Mengzi",
+      "supports": [
+        "historical_context"
+      ],
+      "source_type": "official",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Kunming North railway station",
+      "url": "https://en.wikipedia.org/wiki/Kunming_North_railway_station",
+      "publisher": "Wikipedia",
+      "supports": [
+        "coordinates"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Beijing Lu, 913. Houve reabertura após obras em novembro de 2025. Confirmar horários, acesso às plataformas e possibilidade de observar os rodados sem ultrapassar barreiras.",
+    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+    "Referência da estação ferroviária Kunming Norte. Confirmar a entrada separadamente."
+  ],
+  "active": true
+}

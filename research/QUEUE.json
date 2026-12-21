@@ -324,10 +324,20 @@
     "theme": "Madeira, finanças, Confúcio e história naval",
     "research_type": "regional",
     "priority": 8,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Primeiro lote C012. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "SX-001",
+      "SX-002",
+      "SX-003",
+      "SX-004",
+      "SX-005",
+      "SX-006",
+      "SX-007",
+      "SX-008",
+      "SX-009"
+    ]
   },
   {
     "id": "G08-SD",
@@ -1069,6 +1079,28 @@
       "JS-007",
       "JS-008",
       "JS-009"
+    ]
+  },
+  {
+    "id": "C012-SX",
+    "region": "SX",
+    "city": null,
+    "theme": "Madeira, finanças, Confúcio e história naval",
+    "research_type": "batch",
+    "priority": 8,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C012.json",
+    "evidence": [
+      "SX-001",
+      "SX-002",
+      "SX-003",
+      "SX-004",
+      "SX-005",
+      "SX-006",
+      "SX-007",
+      "SX-008",
+      "SX-009"
     ]
   }
 ]

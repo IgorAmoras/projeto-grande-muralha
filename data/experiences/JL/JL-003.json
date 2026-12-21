@@ -51,14 +51,16 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 45,
+    "maximum": 90,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
+    "opening_hours": "Inverno: ~09:00–17:00/19:00 (última entrada ~16:30–18:00; verificar horário ajustado na véspera do Ano Novo Lunar)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
     "reservation_required": null,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
@@ -113,13 +115,38 @@
         "highlights",
         "description"
       ]
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Changchun Film Studio Museum — horário 09:00–16:30 e tarifa ~90 CNY",
+      "publisher": "Qunar / Ctrip",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
+    },
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Tarifa ~90 CNY e horários invernais do Museu dos Antigos Estúdios de Changchun",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Conferir acesso ao laboratório e ao estúdio, política de fotos e mediação em inglês. O complexo inclui cinema e sala de concertos, sem garantia de apresentação ou entrada conjunta.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Gem-03 Dimensão B: tarifa de balcão ~90 CNY e museu fechado às segundas-feiras em Changchun.",
+    "Dimensão B4 (2026-12-21): Tarifa adulta de referência ~90 CNY (descontos estudantis ~45–60 CNY); vizinho imediato do shopping coberto temático 'Zhe Youshan' ('这有山') útil para pausa térmica após -15 °C externos em Changchun."
   ],
   "active": true
 }

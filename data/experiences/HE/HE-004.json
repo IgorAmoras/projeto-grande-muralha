@@ -51,14 +51,16 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 30,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
+    "opening_hours": "Ter–Dom 08:00–17:30 (última venda/entrada 17:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
     "reservation_required": null,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
@@ -103,13 +105,26 @@
         "historical_context",
         "notes"
       ]
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Kailuan National Mine Park — horários Ter–Dom 08:00–17:30 e combinação de descida à mina a -60 m",
+      "publisher": "Ctrip / WingOnTravel",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Xinhua Dongdao, 54, distrito de Lunan. Verificar ingresso separado, condições de acesso ao percurso subterrâneo oficial, idiomas e mobilidade. A reportagem de 2026 não confirma guias em fevereiro de 2027.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Gem-03 Dimensão B: museu de superfície ~30 CNY; descida pela gaiola de mina a 60 m de profundidade + trem subterrâneo exige bilhete combinado ~70–100 CNY."
   ],
   "active": true
 }

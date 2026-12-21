@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0",
+  "id": "HA-818",
+  "name": {
+    "pt": "Museu Agrícola Dongfanghong · Primeira Fábrica de Tratores (China YTO, 1955)",
+    "zh": "洛阳东方红农耕博物馆（中国一拖工业遗址）",
+    "en": "Dongfanghong Agricultural Museum (China YTO No.1 Tractor Works)",
+    "pinyin": "Luoyang Dongfanghong Nonggeng Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HA",
+  "city_id": "luoyang",
+  "base_city_id": "luoyang",
+  "parent_id": null,
+  "summary": "Museu industrial instalado no complexo fabril do 1º Plano Quinquenal de Luoyang (1955, assistência soviética de Kharkiv), reunindo tratores de esteira Dongfanghong-54 originais e máquinas agrícolas pesadas.",
+  "description": "Implantado no distrito fabril socialista de Jianxi em Luoyang ao lado das avenidas arborizadas de unidades residenciais operárias da China YTO ('First Tractor Works', projeto-chave dos 156 empreendimentos soviéticos dos anos 1950), expõe o trator de esteira clássico Dongfanghong-54, tratores de diferentes gerações, desenhos industriais, prensas e história da mecanização do campo chinês.",
+  "historical_context": "Construída entre 1955 e 1959 com suporte técnico da URSS como berço da indústria chinesa de máquinas agrícolas pesadas em Jianxi, Luoyang.",
+  "why_visit": "Preserva com raridade o urbanismo industrial completo dos anos 1950 em torno de Jianxi ('complexo YTO + moradias operárias'), mas exige rigorosa atenção ao calendário pois opera em horário comercial fabril e fecha nos fins de semana.",
+  "personal_relevance": "Forte paralelo com a Fábrica de Tratores de Changchun (`JL-814`) e com engenharia mecânica diesel/transmissão da era soviética.",
+  "highlights": [
+    "Tratores históricos Dongfanghong-54 originais e linhagem mecânica da China YTO",
+    "Inserção no complexo operário dos 156 projetos do 1º Plano Quinquenal em Jianxi",
+    "Atenção operacional: funcionamento em dias úteis com pausa no almoço (fecha sáb–dom!)"
+  ],
+  "categories": [
+    "industry",
+    "engineering",
+    "communism",
+    "urbanism",
+    "cold_war"
+  ],
+  "tags": [
+    "东方红农耕博物馆",
+    "China YTO",
+    "1º Plano Quinquenal",
+    "Luoyang"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Seg–Sex 08:00–11:30 e 14:00–17:30",
+    "closed_days": [
+      "Sábado",
+      "Domingo",
+      "Feriados nacionais chineses (inclui pausa do Ano Novo Chinês em fevereiro!)"
+    ],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ano inteiro; funciona às segundas-feiras (ótimo encaixe de segunda quando museus públicos tradicionais fecham!), mas fecha no fim de semana."
+    ],
+    "best_time": "Segunda a sexta pela manhã (09:00–11:00) em combinação com o bairro industrial histórico de Jianxi",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Horário segmentado de dias úteis (08:00–11:30 / 14:00–17:30) e fechamento de fim de semana do Museu Dongfanghong (YTO)",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
+    },
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Fechamento aos fins de semana e feriados, turnos manhã/tarde em dias úteis e telefone 0379-64971080",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Patrimônio Industrial Nacional (G3-B021). Rara instituição aberta na segunda-feira e fechada sábado/domingo; confirmar eventual fechamento na semana do Ano Novo Chinês.",
+    "Dimensão B4 (2026-12-21): ALERTA CRÍTICO DE CALENDÁRIO — por ser museu corporativo ligado à planta de tratores de Luoyang (YTO), FECHA AOS SÁBADOS, DOMINGOS E FERIADOS! Confirmar abertura antes pelo telefone +86-379-64971080."
+  ],
+  "active": true
+}

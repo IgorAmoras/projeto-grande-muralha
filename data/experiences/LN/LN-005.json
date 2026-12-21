@@ -52,17 +52,19 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo, 09:00–16:00 (última entrada 15:30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
@@ -106,6 +108,19 @@
       "supports": [
         "description",
         "highlights"
+      ]
+    },
+    {
+      "title": "人民网 — 鞍钢博物馆（鞍钢集团展览馆）免费开放与周二至周日9:00–16:00参观提示",
+      "url": "https://www.people.com.cn/",
+      "publisher": "People's Daily",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
       ]
     }
   ],

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "NM-820",
+  "name": {
+    "pt": "Museu de Manzhouli e Arquitetura da Ferrovia Oriental Chinesa na Fronteira Tríplice",
+    "zh": "满洲里市博物馆与国门中东铁路建筑群",
+    "en": "Manzhouli Museum & Chinese Eastern Railway Heritage (with National Gate)",
+    "pinyin": "Manzhoulishi Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "NM",
+  "city_id": "manzhouli",
+  "base_city_id": "manzhouli",
+  "parent_id": null,
+  "summary": "Ponta ocidental extrema da Ferrovia Oriental Chinesa na tríplice fronteira China–Rússia–Mongólia: museu municipal gratuito em edifício gótico russo de 1926 somado ao histórico Portão Nacional e conjunto ferroviário-prisional czarista.",
+  "description": "Enquanto Harbin marcou o centro administrativo russo-ferroviário e Suifenhe o portão oriental (`HL-816`), Manzhouli — nas estepes gélidas de Hulunbuir sob -25 °C médios em fevereiro — constituía a estação de entrada ocidental onde a Ferrovia Transiberiana cruzava para a China rumo a Vladivostok. O Museu de Manzhouli funciona gratuitamente em uma notável construção gótica russa de 1926 originalmente erguida como colégio da Ferrovia Oriental; nas redondezas espalham-se casas de madeira russas, antiga prisão czarista, torre d'água de 1903 e o Complexo do Portão Nacional (5ª Geração, marco fronteiriço nº 41 e exposição sobre o 6º Congresso do PCCh em Moscou — notar que o Portão Nacional cobra ingresso separado ~60–80 CNY e exige conferência de aceitação de passaporte na entrada).",
+  "historical_context": "Nascida em 1901 como Estação 'Manchuria' na entrada da Ferrovia Oriental Chinesa sob concessão czarista russa, tornou-se entreposto fronteiriço entre URSS, Mongólia e China.",
+  "why_visit": "Fecha o arco geográfico completo da Ferrovia Oriental Chinesa no oeste da Manchúria histórica (Hulunbuir/NM), alinhando história ferroviária, geopolítica de fronteira e arquitetura russa no inverno extremo.",
+  "personal_relevance": "Conexão histórica direta com os trilhos russos de Harbin e com a trajetória clandestina do 6º Congresso do PCCh de 1928 via fronteira siberiana.",
+  "highlights": [
+    "Museu Municipal gratuito em prédio gótico russo de 1926 com pausa de almoço (09:00–12:00 e 14:30–17:30; fecha às segundas)",
+    "Complexo ferroviário histórico gratuito ao ar livre (torre d'água, estação, antiga prisão russa, rua sino-soviética)",
+    "Inverno extremo (-20 a -30 °C) com escurecimento completo já às ~16:30 — fazer visitas externas entre 10:00 e 15:00"
+  ],
+  "categories": [
+    "transport",
+    "architecture",
+    "politics",
+    "snow",
+    "cold_war"
+  ],
+  "tags": [
+    "满洲里",
+    "中东铁路",
+    "Ferrovia Oriental",
+    "fronteira"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 4.5,
+    "deep_dive": 6.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Museu: Ter–Dom 09:00–12:00 (entra até 11:30) e 14:30–17:30 (entra até 17:00). Portão Nacional (out–abr): 09:00–17:30 (vende até 16:00)",
+    "closed_days": [
+      "Museu fecha às segundas-feiras (exceto feriados)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro polar (-20 a -30 °C) com sol curto se pondo por volta das 16:30; checar no guichê do Portão Nacional se aceitam passaporte além de ID chinês."
+    ],
+    "best_time": "Entre 09:30 e 14:30 nas ruas históricas/museu aproveitando a luz solar de fevereiro antes do anoitecer precoce das 16:30",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Horário de inverno do Portão Nacional (09:00–17:30 out–abr) e fechamento do Museu de Manzhouli às segundas",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "visit.closed_days",
+        "seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria Ferroviária & Mongólia Interior (G3-B031). Confirmar previamente se a zona do Portão Nacional (41号界碑) permite passagem de estrangeiros com passaporte."
+  ],
+  "active": true
+}

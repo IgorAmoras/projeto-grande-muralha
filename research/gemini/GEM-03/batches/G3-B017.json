@@ -1,0 +1,824 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "xinglong",
+      "name": "Xinglong (Chengde)",
+      "zh": "兴隆（承德）",
+      "region_id": "HE"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-872",
+      "name": {
+        "pt": "Museu dos Cientistas da China (Centro Nacional de Difusão Científica · Pequim)",
+        "zh": "中国科学家博物馆",
+        "en": "China Scientists Museum",
+        "pinyin": "Zhongguo Kexuejia Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu nacional inaugurado recentemente dentro do Centro Nacional de Comunicação Científica e Tecnológica (Parque Olímpico) dedicado a manuscritos, cadernos de laboratório e trajetória institucional de cientistas, físicos e engenheiros chineses modernos.",
+      "description": "Situado na Rua Beichen East nº 3 (entrada pelo Portão Leste no complexo do Parque Olímpico de Pequim, próximo ao Museu de Ciência e Tecnologia), exibe cadernos originais de pesquisa, cartas científicas, instrumentos experimentais e relatos da construção das grandes infraestruturas de física, matemática, aeroespacial e engenharia da República Popular da China — focando no pensamento metodológico dos cientistas mais do que em maquetes infantis.",
+      "historical_context": "Aberto recentemente ao público no interior do National Communication Center for Science and Technology sob administração da CAST.",
+      "why_visit": "Complemento adulto e documental perfeito ao Museu de Ciência e Tecnologia vizinho (BJ-820), focado em pessoas, ideias e instrumentação primária.",
+      "personal_relevance": "Diretamente alinhado com história das ideias científicas e engenharia chinesa do século XX.",
+      "highlights": [
+        "Cadernos manuscritos originais e arquivos documentais de cientistas chineses modernos",
+        "Entrada gratuita no eixo do Parque Olímpico de Pequim",
+        "Arquitetura contemporânea monumental do Centro Nacional de Difusão Científica"
+      ],
+      "categories": [
+        "science",
+        "technology",
+        "engineering",
+        "politics",
+        "architecture"
+      ],
+      "tags": [
+        "中国科学家博物馆",
+        "história da ciência",
+        "Parque Olímpico",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:30–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.mmcs.org.cn/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; visita aquecida combinável no mesmo dia com BJ-820."
+        ],
+        "best_time": "Manhã em dia útil mediante reserva nominal prévia",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.mmcs.org.cn/",
+          "title": "Portal oficial do Museu dos Cientistas da China — endereço, gratuidade, horários e agendamento",
+          "publisher": "China Scientists Museum / CCCST",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência (G3-B017). Verificar aceitação de passaporte estrangeiro no mini-programa '国家科技传播中心'."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HE-815",
+      "name": {
+        "pt": "Observatório Astronômico Nacional de Xinglong (CAS · Serra de Yanshan)",
+        "zh": "中国科学院国家天文台兴隆观测基地",
+        "en": "Xinglong Station · National Astronomical Observatories (NAOC)",
+        "pinyin": "Xinglong Guance Jidi"
+      },
+      "entity_type": "site",
+      "region_id": "HE",
+      "city_id": "xinglong",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Principal base de astronomia óptica da China continental nas montanhas Yanshan (telescópio refletor de 2,16 m e o gigantesco espectrógrafo multifibras LAMOST); visitação restrita que exige declaração prévia explícita para cidadãos não chineses.",
+      "description": "Implantada a ~960 m de altitude ao sul do pico principal das Montanhas Yanshan em Hebei (distrito de Chengde, ~2h a nordeste de Pequim), abriga nove grandes cúpulas ópticas operantes incluindo o telescópio de 2,16 metros e o espectrógrafo de campo amplo Guo Shoujing (LAMOST, capaz de obter milhares de espectros simultâneos). Por ser base científica ativa de ponta, não opera como ponto turístico livre.",
+      "historical_context": "Fundada a partir de 1968 nos contrafortes de Yanshan como principal estação óptica dos Observatórios Astronômicos Nacionais da Academia Chinesa de Ciências.",
+      "why_visit": "Ícone vivo da instrumentação astrofísica e óptica chinesa contemporânea — documentado aqui sobretudo por sua política estrita de acesso científico e segurança para estrangeiros.",
+      "personal_relevance": "Forte interesse técnico em óptica, telescópios robóticos de fibras e astronomia observacional.",
+      "highlights": [
+        "Complexo óptico do telescópio LAMOST (Guo Shoujing) e refletor de 2,16 m",
+        "Localização em céu escuro nas montanhas de Yanshan (Hebei)",
+        "Política explícita de notificação prévia obrigatória para visitantes estrangeiros"
+      ],
+      "categories": [
+        "astronomy",
+        "science",
+        "technology",
+        "engineering",
+        "mountains"
+      ],
+      "tags": [
+        "兴隆观测基地",
+        "LAMOST",
+        "astronomia ativa",
+        "acesso restrito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Apenas em programas autorizados / grupos de divulgação científica pré-aprovados",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "http://www.xinglong-naoc.cn/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Inverno (fev): madrugadas geladas e nevascas ocasionais em Yanshan; sem aprovação formal prévia não há acesso na portaria."
+        ],
+        "best_time": "Apenas se integrar grupo científico/acadêmico com autorização antecipada declarando nacionalidade",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.xinglong-naoc.cn/",
+          "title": "Regulamento oficial de visitação da Estação de Xinglong (exigência de declaração prévia especial para estrangeiros)",
+          "publisher": "NAOC Xinglong Station",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência (G3-B017). REGRA OFICIAL EXATA: grupos com qualquer visitante não-chinês precisam notificar e obter autorização expressa antecipada — visita espontânea na porta é recusada."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-848",
+      "name": {
+        "pt": "Síncrotron Shanghai Light Source · 'Nautilus' de Zhangjiang (SSRF)",
+        "zh": "上海光源（上海同步辐射光源）",
+        "en": "Shanghai Synchrotron Radiation Facility (SSRF)",
+        "pinyin": "Shanghai Guangyuan"
+      },
+      "entity_type": "site",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Acelerador síncrotron de terceira geração em formato arquitetônico de concha Nautilus no corredor de Zhangjiang (Pudong); centro científico ativo fechado ao público comum fora dos dias anuais de ciência de maio.",
+      "description": "Localizado na Rua Zhangheng nº 239 em Pudong, o edifício circular em espiral de aço e vidro inspirado na concha do náutilo abriga o anel de armazenamento de elétrons de 3,5 GeV e dezenas de linhas de feixe de raios X para pesquisa em materiais, biologia estrutural e microeletrônica. Na rotina operacional normal de inverno não aceita visitas avulsas; apenas a silhueta arquitetônica externa e o corredor tecnológico de Zhangjiang ao redor são observáveis.",
+      "historical_context": "Primeiro grande síncrotron de energia média de terceira geração da China continental, operando continuamente desde 2009.",
+      "why_visit": "Contraponto arquitetônico e científico de fronteira na mesma zona de Zhangjiang onde fica o Museu de Semicondutores (`SH-843`), registrando claramente a diferença entre espaço museológico aberto e instalação física ativa restrita.",
+      "personal_relevance": "Forte interesse físico-instrumental em aceleradores de partículas e arquitetura tecnológica contemporânea.",
+      "highlights": [
+        "Arquitetura espiralada emblemática em formato de Náutilo em Zhangjiang",
+        "Acelerador síncrotron de terceira geração (3,5 GeV)",
+        "Registro preciso de restrição: interior abre apenas em janelas anuais de maio ou visitas técnicas oficiais"
+      ],
+      "categories": [
+        "science",
+        "technology",
+        "architecture",
+        "engineering"
+      ],
+      "tags": [
+        "上海光源",
+        "síncrotron",
+        "Zhangjiang",
+        "acesso restrito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Operação científica contínua fechada a turistas individuais no dia a dia; eventos públicos pontuais ocorrem tipicamente na Semana da Ciência em maio",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "FEVEREIRO: fechado a visitação pública comum; apenas apreciação externa da arquitetura Náutilo durante ida ao Museu de Semicondutores (SH-843)."
+        ],
+        "best_time": "Passagem externa combinada com SH-843 em Zhangjiang (ou se houver convite oficial)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sari.ac.cn/",
+          "title": "Comunicações SARI / CAS sobre restrição rotineira a turistas e abertura restrita à Semana da Ciência de maio",
+          "publisher": "SARI CAS / The Paper",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência (G3-B017). Não contar com visita interna no inverno de fev/mar de 2027."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-825",
+      "name": {
+        "pt": "Museu de Paleontologia de Nanquim (Academia Chinesa de Ciências)",
+        "zh": "南京古生物博物馆",
+        "en": "Nanjing Museum of Palaeontology (CAS)",
+        "pinyin": "Nanjing Gushengwu Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Um dos maiores museus especializados em paleontologia de invertebrados e evolução profunda do planeta (ligado ao Instituto NIGPAS da CAS), exibindo a fauna de Chengjiang da Explosão Cambriana (518 Ma) e fósseis do Jehol.",
+      "description": "Situado na Rua Beijing East nº 39 ao lado do Templo Jiming em Nanquim (e operado pelo Instituto de Geologia e Paleontologia da Academia Chinesa de Ciências — NIGPAS), percorre 3,8 bilhões de anos de história biológica com rigor científico de laboratório de pesquisa: fósseis originais extraordinários da Biota de Chengjiang (explosão cambriana), fauna Ediacarana, amonites, plantas fósseis e transição de dinossauros emplumados de Liaoning.",
+      "historical_context": "Vinculado ao prestigiado Nanjing Institute of Geology and Palaeontology (CAS), detentor de vários estratótipos globais (GSSP / 'pregos dourados') identificados na China.",
+      "why_visit": "Raro museu que não reduz paleontologia apenas a esqueletos de dinossauros para crianças, focando evolução profunda e geobiologia cambriana em localização central gratuita.",
+      "personal_relevance": "Forte densidade científica e conexão evolutiva com sítios geológicos como Chengjiang e Jehol; gratuito e silencioso em dias úteis.",
+      "highlights": [
+        "Exemplares originais da Explosão Cambriana de Chengjiang (518 milhões de anos)",
+        "Curadoria científica direta de pesquisadores do Instituto NIGPAS da CAS",
+        "Atenção ao calendário: fechado às segundas E terças (abre Qua–Dom)"
+      ],
+      "categories": [
+        "paleontology",
+        "science",
+        "geology",
+        "nature"
+      ],
+      "tags": [
+        "南京古生物博物馆",
+        "Explosão Cambriana",
+        "NIGPAS",
+        "Nanquim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.25,
+        "recommended": 2,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Qua–Dom 09:00–17:00 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira",
+          "Terça-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.nmp.ac.cn/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; combinável perfeitamente a pé com o Templo Jiming e a Muralha Ming de Nanquim ao lado."
+        ],
+        "best_time": "Quarta ou quinta pela manhã mediante reserva prévia no WeChat oficial",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.nmp.ac.cn/",
+          "title": "Portal oficial do Museu de Paleontologia de Nanquim (horário Qua–Dom, gratuidade e reservas)",
+          "publisher": "Nanjing Museum of Palaeontology CAS",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência & Paleontologia (G3-B017). FECHA SEGUNDA E TERÇA — conferir aceitação de passaporte na reserva por WeChat."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-873",
+      "name": {
+        "pt": "Museu Aeroespacial da Universidade Beihang (Campus Xueyuan Rd · Pequim)",
+        "zh": "北京航空航天博物馆",
+        "en": "Beijing Air and Space Museum (Beihang University)",
+        "pinyin": "Beijing Hangkong Hangtian Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Acervo histórico de engenharia aeronáutica e propulsão de Beihang (1985) com mais de 300 modelos, aeronaves reais da Guerra Fria (como o interceptor Chengdu J-7 / caças soviéticos e Northrop Black Widow P-61!) e motores a jato seccionados.",
+      "description": "Dentro do campus principal da Universidade de Aeronáutica e Astronáutica de Pequim (Beihang, Xueyuan Rd 37 em Haidian), reúne aeronaves originais raras de guerra e Guerra Fria (incluindo um Northrop P-61 Black Widow da Segunda Guerra, protótipos de caças chineses 'Beijing No.1' de 1958, interceptadores e treinadores a reação) ao lado de uma coleção didática espetacular de turbinas, câmaras de combustão seccionadas, foguetes e rotores.",
+      "historical_context": "Derivado do antigo gabinete didático aeronáutico criado desde a fundação do Instituto Aeronáutico de Pequim (1952) e aberto como museu em 1985.",
+      "why_visit": "Diferente de parques temáticos, é uma coleção universitária densa de motores seccionados, fuselagens reais e protótipos raros — e ao contrário da vizinha Tsinghua, aceita entrada individual gratuita de segunda a sábado sem disputa de reserva online.",
+      "personal_relevance": "Altíssima sintonia com engenharia aeronáutica, termodinâmica de propulsão, Guerra Fria e tecnologia mecânica.",
+      "highlights": [
+        "Turbinas a jato seccionadas, foguetes e protótipos aeroespaciais reais chineses desde 1958",
+        "Raríssimo Northrop P-61 Black Widow e aeronaves soviéticas/chinesas da Guerra Fria",
+        "Entrada gratuita e dispensa de reserva online prévia (aberto de segunda a sábado!)"
+      ],
+      "categories": [
+        "engineering",
+        "technology",
+        "military",
+        "cold_war",
+        "science"
+      ],
+      "tags": [
+        "北京航空航天博物馆",
+        "propulsão",
+        "Guerra Fria",
+        "Beihang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Seg–Sáb 09:00–16:30 (fecha AOS DOMINGOS, diferente dos demais museus!)",
+        "closed_days": [
+          "Domingo",
+          "Verificar férias escolares universitárias em fev"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "ATENÇÃO: funciona às SEGUNDAS-FEIRAS (ótimo para segunda quando quase tudo fecha!) e fecha aos DOMINGOS; checar regras de portaria universitária durante férias de fevereiro."
+        ],
+        "best_time": "Segunda-feira pela manhã quando quase todos os museus públicos de Pequim estão fechados",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bjhd.gov.cn/",
+          "title": "Distrito de Haidian — horários (Seg–Sáb 09:00–16:30) e dispensa de agendamento prévio no Museu de Beihang",
+          "publisher": "Beijing Haidian District Gov / Visit Beijing",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China das Máquinas & História da Ciência (G3-B017). Excelente trunfo de programação para SEGUNDA-FEIRA, mas confirmar na guarita do Portão Xindong aceitação de passaporte fora de período letivo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-826",
+      "name": {
+        "pt": "Museu Mineralógico e Paleontológico Yifu da Universidade de Geociências (Wuhan)",
+        "zh": "中国地质大学逸夫博物馆（武汉）",
+        "en": "Yifu Museum of China University of Geosciences (Wuhan)",
+        "pinyin": "Zhongguo Dizhi Daxue Yifu Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "wuhan",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Um dos melhores acervos universitários de geociências da China (Wuhan · CUG), exibindo cristais gigantes, meteoritos, tectônica de placas e fósseis da biota de Chengjiang e Guanling.",
+      "description": "Junto ao portão sul da China University of Geosciences (Lumo Rd 388, Hongshan, Wuhan), exibe milhares de amostras minerais cristalizadas, drusas raras, minerais estratégicos chineses, esqueletos completos de dinossauros e crinóides gigantes de Guizhou além de seções didáticas sobre geologia estrutural e prospecção mineira.",
+      "historical_context": "Construído a partir do acervo acadêmico formado desde 1952 (Instituto de Geologia de Pequim, posteriormente transferido para Wuhan).",
+      "why_visit": "Visita muito técnica e tranquila para quem aprecia geologia, mineralogia e história da evolução longe de parques turísticos.",
+      "personal_relevance": "Forte elo científico com as paisagens geológicas de Qinghai, Xinjiang e Guizhou vistas em outras regiões.",
+      "highlights": [
+        "Vasta coleção acadêmica de minerais raros, meteoritos e gemologia",
+        "Fósseis marinhos de crinóides (Guanling) e dinossauros jurássicos",
+        "Atenção ao horário escolar de inverno e fechamentos de férias acadêmicas"
+      ],
+      "categories": [
+        "geology",
+        "paleontology",
+        "science",
+        "nature"
+      ],
+      "tags": [
+        "中国地质大学",
+        "mineralogia",
+        "Wuhan",
+        "fósseis"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.25,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Seg–Sex 08:15–12:00 e ~14:00–17:00 (inverno); Sáb–Dom 09:00–17:00 (fecha em férias de inverno universitárias!)",
+        "closed_days": [
+          "Férias escolares de inverno ('Hanjia') — confirmar calendário acadêmico antes de ir em fevereiro!"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "CRÍTICO EM FEVEREIRO: regulamento oficial registra fechamento durante as férias de inverno universitárias ('寒假闭馆') — checar datas exatas da reabertura de março/fim de fev!"
+        ],
+        "best_time": "Fim de fevereiro / início de março após retomada do semestre letivo",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cug.edu.cn/",
+          "title": "Regulamento oficial do Museu Yifu (CUG Wuhan): tarifa 40 CNY, horários sazonais e fechamento em férias de inverno",
+          "publisher": "China University of Geosciences (Wuhan)",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência & Geologia (G3-B017). ATENÇÃO FEV/2027: política padrão inclui fechamento no recesso universitário de inverno ('寒假闭馆')."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-874",
+      "name": {
+        "pt": "Museu Nacional de História Natural da China (Tianqiao · Pequim)",
+        "zh": "国家自然博物馆（北京自然博物馆）",
+        "en": "National Natural History Museum of China",
+        "pinyin": "Guojia Ziran Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Único museu nacional abrangente de história natural biológica na China, ao lado do Parque do Templo do Céu — paleontologia de vertebrados, evolução botânica e coleção anatômica preservada gratuitamente mediante disputa de reserva.",
+      "description": "Localizado na Rua Tianqiao Sul nº 126 (eixo histórico próximo à ala oeste do Templo do Céu), o edifício construído nos anos 1950 e ampliado ao longo de décadas abriga acervos monumentais do Triássico ao Pleistoceno chinês, esqueletos de dinossauros de Sichuan e Shandong, fósseis de mamíferos antigos da bacia do Loess, biologia comparada e salas históricas de anatomia.",
+      "historical_context": "Fundado na década de 1950 e elevado formalmente a Museu Nacional de História Natural da China em 2023 enquanto se prepara nova sede futura em Nanyuan.",
+      "why_visit": "Junta com o Museu Geológico (BJ-849) e o de Paleontologia de Nanquim (JS-825) a visão científica nacional sobre evolução e ciências naturais fora de centros interativos infantis modernos.",
+      "personal_relevance": "Forte densidade científica em evolução e paleontologia chinesa bem ao sul do eixo central de Pequim.",
+      "highlights": [
+        "Sede histórica de história natural junto ao Templo do Céu",
+        "Coleção paleontológica de vertebrados e mamíferos cenozoicos da China",
+        "Entrada gratuita mediante reserva em 3 janelas horárias diárias (liberação às 11:00)"
+      ],
+      "categories": [
+        "paleontology",
+        "science",
+        "wildlife",
+        "nature"
+      ],
+      "tags": [
+        "国家自然博物馆",
+        "história natural",
+        "Tianqiao",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.nnhm.org.cn/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; ingressos liberados de 1 a 3 dias antes às 11:00 e bastante disputados em férias escolares de fevereiro."
+        ],
+        "best_time": "Reservar exatamente às 11:00 para janela de dia útil pela manhã",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.nnhm.org.cn/",
+          "title": "Regras oficiais do Museu Nacional de História Natural — reserva 1–3 dias antes às 11:00 e 3 turnos horários",
+          "publisher": "National Natural History Museum of China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História da Ciência & Paleontologia (G3-B017). Chegada restrita à janela horária reservada (9–11, 11–14 ou 14–16); conferir suporte a passaporte no portal oficial."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-116",
+      "origin": "BJ-872",
+      "target": "BJ-820",
+      "kind": "nearby",
+      "note": "Ambos situam-se lado a lado no eixo científico do Parque Olímpico de Pequim: história documental/notebooks dos cientistas (BJ-872) e experimentos físicos interativos (BJ-820)."
+    },
+    {
+      "id": "rel-gem03-117",
+      "origin": "HE-815",
+      "target": "BJ-003",
+      "kind": "same_theme",
+      "note": "O arco completo da instrumentação astronômica estatal em torno de Pequim: da astronomia de bronze imperial do Observatório Antigo (BJ-003) ao espectroscópio LAMOST em Xinglong."
+    },
+    {
+      "id": "rel-gem03-118",
+      "origin": "SH-848",
+      "target": "SH-843",
+      "kind": "nearby",
+      "note": "Mesma área de alta tecnologia em Zhangjiang (Pudong): o Museu aberto de Circuitos Integrados contrasta operacionalmente com o Síncrotron ativo de acesso fechado."
+    },
+    {
+      "id": "rel-gem03-119",
+      "origin": "JS-825",
+      "target": "BJ-874",
+      "kind": "same_theme",
+      "note": "As duas instituições centrais de paleontologia científica pública fora dos sítios de dinossauros de Sichuan/Yunnan: evolução profunda em Nanquim e história natural nacional em Pequim."
+    },
+    {
+      "id": "rel-gem03-120",
+      "origin": "BJ-873",
+      "target": "BJ-866",
+      "kind": "nearby",
+      "note": "Dois acervos de engenharia universitária em Haidian com regimes opostos de acesso: Beihang Aeroespacial (aberto Seg–Sáb sem reserva online) versus Tsinghua Ciência (barreira rígida de campus)."
+    },
+    {
+      "id": "rel-gem03-121",
+      "origin": "HB-826",
+      "target": "BJ-849",
+      "kind": "same_theme",
+      "note": "Acervos referenciais de mineralogia e geociências na China (Wuhan CUG e Museu Geológico da China em Pequim)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-history-of-science-and-big-facilities",
+      "name": "A China da Ciência: Cientistas, Telescópios, Síncrotrons, Propulsão e Fósseis",
+      "kind": "thematic",
+      "members": [
+        "BJ-872",
+        "HE-815",
+        "SH-848",
+        "JS-825",
+        "BJ-873",
+        "HB-826",
+        "BJ-874",
+        "BJ-820",
+        "SH-812",
+        "AH-811",
+        "GZ-001"
+      ]
+    }
+  ]
+}

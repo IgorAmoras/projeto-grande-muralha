@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-826",
+  "name": {
+    "pt": "Cidade das Duas Bombas em Zitong (Antiga Sede da Academia Chinesa de Física Aplicada)",
+    "zh": "绵阳梓潼两弹城",
+    "en": "Two-Bomb City (Former CAEP Headquarters, Zitong)",
+    "pinyin": "Mianyang Zitong Liangdancheng"
+  },
+  "entity_type": "history",
+  "region_id": "SC",
+  "city_id": "zitong",
+  "base_city_id": "zitong",
+  "parent_id": null,
+  "summary": "Antigo quartel-general secreto da Terceira Frente (1969–1992) em bosques de Sichuan onde Deng Jiaxian e equipes da CAEP projetaram sistemas nucleares em prédios camuflados de tijolo vermelho — com forte restrição/exigência de aprovação prévia para estrangeiros.",
+  "description": "Transferida do Planalto do Qinghai para os vales densamente arborizados de Zitong em 1969 no auge da tensão sino-soviética, a antiga sede da Nona Academia (China Academy of Engineering Physics) conserva blocos administrativos de tijolo vermelho, residências de cientistas como Deng Jiaxian, auditórios de madeira e abrigos antiaéreos integrados à encosta. Embora hoje integre roteiros patrióticos domésticos, trata-se de sítio histórico sensível de defesa nacional: turistas estrangeiros historicamente enfrentam restrições severas ou proibição de entrada sem autorização oficial prévia de órgãos competentes.",
+  "historical_context": "Operou como centro de projeto teórico da CAEP entre 1969 e a mudança para Mianyang nos anos 1990.",
+  "why_visit": "Marco supremo da Terceira Frente científica em Sichuan, documentado com aviso explícito sobre barreira real para viajante com passaporte estrangeiro.",
+  "personal_relevance": "Crucial para não planejar viagem em vão a Zitong sem antes validar autorização escrita.",
+  "highlights": [
+    "Complexo preservado de prédios de tijolo vermelho da CAEP (1969–1992) escondido em mata serrana de Sichuan",
+    "Horário geral: 09:00–17:00 (última entrada 16:00)",
+    "ALERTA CRÍTICO PARA ESTRANGEIROS: Acesso restrito / tradicionalmente vedado a passaportes estrangeiros sem aprovação prévia formal (tel. oficial 0816-5380866)"
+  ],
+  "categories": [
+    "cold_war",
+    "science",
+    "politics",
+    "communism",
+    "architecture"
+  ],
+  "tags": [
+    "两弹城",
+    "三线建设",
+    "Guerra Fria",
+    "restrição estrangeiros"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.zgldc.net/",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Clima úmido e frio de fevereiro nas colinas de Mianyang."
+    ],
+    "best_time": "Não viajar ao local sem confirmação telefônica prévia explícita para portadores de passaporte estrangeiro",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.zgldc.net/",
+      "title": "Natureza institucional da antiga sede CAEP e horários oficiais",
+      "publisher": "Portal Oficial Liangdancheng / Qunar / Trip.com",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "visit.opening_hours"
+      ]
+    },
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Telefones oficiais de consulta (0816-5380866 / 8321178) e advertência sobre restrições a visitantes estrangeiros em sítios de indústria de defesa",
+      "publisher": "Qunar / Ifeng",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Registrada com foreign_visitor_access='restricted' exatamente para evitar armadilhas operacionais no planejamento."
+  ],
+  "active": true
+}

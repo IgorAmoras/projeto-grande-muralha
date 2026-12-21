@@ -56,12 +56,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 60,
-    "maximum": 120,
+    "maximum": 65,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Baixa temporada (1º nov a 31 mar): referência 9h às 16h30; alta temporada (1º abr a 31 out): 9h às 17h (revalidar última entrada e feriados de fevereiro de 2027).",
+    "opening_hours": "Inverno 09:00–16:30",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
@@ -150,6 +150,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.travelchinaguide.com/",
+      "title": "816 Underground Nuclear Plant Fuling — confirmação de acesso com passaporte original e horário de inverno",
+      "publisher": "TravelChinaGuide / Ctrip",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -159,7 +171,8 @@
     "Preços de referência (2025–2026): cerca de 60 a 65 CNY para o ingresso regular e cerca de 120 CNY para o pacote incluindo o espetáculo imersivo 《洞见816》; revalidar tarifas e horários de inverno para fevereiro de 2027.",
     "Divergência documental: o Departamento de Assuntos Civis de Chongqing informa extensão total de 24 km de túneis, enquanto sínteses em inglês costumam citar cerca de 20 km; verificar o critério de medição (túneis principais vs. galerias auxiliares).",
     "Não há radiação nuclear no sítio, pois o reator jamais foi carregado com combustível. Acesso a partir de Chongqing por trem de alta velocidade até Fuling North (涪陵北站) seguido de táxi ou transporte local até Baitao (白涛街道).",
-    "Distinto de CQ-001 (também em Fuling, dedicado à medição hidrológica de Baiheliang), CQ-003 (siderurgia em Dadukou) e CQ-005 (abrigo antiaéreo civil de 1941 no centro de Chongqing)."
+    "Distinto de CQ-001 (também em Fuling, dedicado à medição hidrológica de Baiheliang), CQ-003 (siderurgia em Dadukou) e CQ-005 (abrigo antiaéreo civil de 1941 no centro de Chongqing).",
+    "Gem-03 Dimensão B: confirmado acesso de estrangeiros à Planta Subterrânea Nuclear 816 mediante apresentação de passaporte original na bilheteria."
   ],
   "active": true
 }

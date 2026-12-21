@@ -52,13 +52,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 38,
+    "minimum": 25,
     "maximum": 50,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno (1 nov – 30 abr): 8h30 às 17h00 (última entrada ~16h30); Verão (1 mai – 31 out): 8h00 às 17h30.",
+    "opening_hours": "Inverno: 08:30–17:00 (última entrada 17:00)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -94,13 +94,25 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "url": "https://www.trip.com/",
+      "title": "Tarifa 50 CNY e horário de inverno 08:30–17:00 do Templo Longxing de Zhengding",
+      "publisher": "Trip.com / Qunar",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso presencial 50 CNY (descontos online a partir de ~38 CNY; combo dos 4 templos de Zhengding ~80 CNY).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Dimensão B5 (2026-12-21): Tarifa adulta padrão 50 CNY (meia estudante 25 CNY); inverno 08:30–17:00."
   ],
   "active": true
 }

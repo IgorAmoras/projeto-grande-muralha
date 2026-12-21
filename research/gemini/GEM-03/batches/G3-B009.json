@@ -1,0 +1,1066 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "shenmu",
+      "name": "Shenmu",
+      "zh": "神木",
+      "region_id": "SN"
+    },
+    {
+      "id": "daye",
+      "name": "Daye",
+      "zh": "大冶",
+      "region_id": "HB"
+    },
+    {
+      "id": "longshan",
+      "name": "Longshan (Xiangxi)",
+      "zh": "龙山（湘西）",
+      "region_id": "HN"
+    },
+    {
+      "id": "hanshan",
+      "name": "Hanshan",
+      "zh": "含山",
+      "region_id": "AH"
+    },
+    {
+      "id": "qishan",
+      "name": "Qishan",
+      "zh": "岐山",
+      "region_id": "SN"
+    },
+    {
+      "id": "lingwu",
+      "name": "Lingwu",
+      "zh": "灵武",
+      "region_id": "NX"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SX-814",
+      "name": {
+        "pt": "Museu do Sítio de Taosi (Linfen)",
+        "zh": "陶寺遗址博物馆",
+        "en": "Taosi Site Museum",
+        "pinyin": "Taosi Yizhi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SX",
+      "city_id": "linfen",
+      "base_city_id": "linfen",
+      "parent_id": null,
+      "summary": "Novo museu inaugurado em novembro de 2024 junto à capital proto-urbana de 4.300 anos em Shanxi, reunindo o observatório solar de pilares de terra e instrumentos musicais ritualísticos.",
+      "description": "Inaugurado em 12 de novembro de 2024 em Xiangfen (Linfen), apresenta o sítio de Taosi (c. 2300–1900 a.C.): a célebre plataforma semicircular de observação astronômica usada para determinar solstícios e calendário agrícola, tambores de madeira cobertos por pele de jacaré, sinos de bronze primitivos, jade rituais e pratos pintados com dragão.",
+      "historical_context": "Principal centro urbano do final da cultura Longshan no médio Rio Amarelo, frequentemente discutido na arqueologia chinesa como ligado às tradições lendárias pré-dinásticas ou proto-estatais de Yao.",
+      "why_visit": "Combina arqueologia de formação do Estado, metrologia calendárica arcaica (régua gnômon e pilares de azimute solar) e museografia contemporânea recém-aberta.",
+      "personal_relevance": "Um dos raros sítios onde astronomia observacional, instrumentação calendárica de solo compactado e organização política urbana convergem há quatro milênios.",
+      "highlights": [
+        "Observatório astronômico de Taosi para leitura solar sazonal",
+        "Sinos de bronze arcaicos e tambores rituais do Neolítico tardio",
+        "Instalações inauguradas em novembro de 2024"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "astronomy",
+        "science",
+        "architecture"
+      ],
+      "tags": [
+        "陶寺遗址博物馆",
+        "arqueoastronomia",
+        "Linfen",
+        "Shanxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–18:00",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): museu climatizado no vale do rio Fen; sítio externo frio e ventoso."
+        ],
+        "best_time": "Meio período a partir de Linfen (trem de alta velocidade desde Taiyuan ou Xi'an)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.news.cn/",
+          "title": "Inauguração oficial do Museu do Sítio de Taosi em novembro de 2024 e visitação",
+          "publisher": "Xinhua News Agency",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Museu aberto em novembro de 2024; ingresso ~50 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-820",
+      "name": {
+        "pt": "Museu e Cidadela Megalítica de Shimao (Shenmu)",
+        "zh": "石峁遗址博物馆与石峁遗址",
+        "en": "Shimao Archaeological Site & Museum",
+        "pinyin": "Shimao Yizhi Bowuguan"
+      },
+      "entity_type": "site",
+      "region_id": "SN",
+      "city_id": "shenmu",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Cidadela de pedra monumental de 4.000 anos no platô de loess de Shaanxi (~4 milhões de m²), com muralhas escalonadas em terraços, relevos líticos e museu com 688 peças.",
+      "description": "Em Gaojiabao (Shenmu, norte de Shaanxi), o parque preserva a pirâmide-terraço de Huangchengtai e o monumental Portão Leste da Cidade Externa, construídos em pedra seca cerca de 2000 a.C. com prática ritual de incrustação de jades nas muralhas. O Museu de Shimao (gratuito, 4 blocos) reúne 688 conjuntos entre esculturas em pedra de faces humanas, ossos entalhados, harpas bucais primitivas (kouhuang), jades e afrescos geométricos.",
+      "historical_context": "Descoberta arqueológica decisiva do século XXI que deslocou a compreensão das civilizações pré-Shang no norte da China, revelando uma metrópole lítica na zona de transição entre agricultura do loess e estepe.",
+      "why_visit": "Atmosfera monumental, árida e quase extraterrestre em fevereiro — muralhas pré-históricas de pedra recortadas contra o desfiladeiro do rio Tuwei.",
+      "personal_relevance": "Paisagem arcaica silenciosa com forte ressonância visual contemplativa e profunda complexidade defensiva/arquitetônica.",
+      "highlights": [
+        "Pirâmide escalonada de pedra de Huangchengtai (4.000 anos)",
+        "688 conjuntos no museu gratuito, incluindo relevos antropomórficos e jades incrustados",
+        "Combinação fácil com a fortaleza Ming de Gaojiabao vizinha"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "architecture",
+        "contemplation",
+        "nature"
+      ],
+      "tags": [
+        "石峁遗址",
+        "Huangchengtai",
+        "cidadela neolítica",
+        "Shenmu"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno (fev): vento cortante e vegetação seca expõem melhor as linhas da arquitetura de pedra."
+        ],
+        "best_time": "Chegar de carro fretado a partir de Yulin ou Shenmu (~1h30)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sxggwhy.com/",
+          "title": "Portal Shaanxi Public Culture Cloud — horários, gratuidade do Museu de Shimao e taxa do sítio",
+          "publisher": "Shaanxi Public Culture Cloud / Ctrip",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Museu gratuito; setor arqueológico externo ~48–60 CNY. Transporte público precário."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-823",
+      "name": {
+        "pt": "Museu e Parque Arqueológico de Panlongcheng (Wuhan)",
+        "zh": "盘龙城遗址博物院",
+        "en": "Panlongcheng Site Museum",
+        "pinyin": "Panlongcheng Yizhi Bowuyuan"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "wuhan",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Sítio urbano fortificado mais meridional da cultura Shang inicial (c. 1500 a.C.) às margens do lago Panlong em Wuhan, chave para entender a metalurgia do bronze no Yangtzé.",
+      "description": "Localizado na Avenida Panlong nº 1 (distrito de Huangpi, norte de Wuhan), integra o parque arqueológico com fundações palacianas de taipa de 3.500 anos e um museu contemporâneo semi-enterrado. Expõe os maiores vasos de bronze yue-machado e ding da era Erligang fora da planície central, demonstrando como Panlongcheng operava como posto avançado para controle de rotas de cobre e estanho do Yangtzé médio.",
+      "historical_context": "Escavado sistematicamente desde a década de 1950; constitui o maior assentamento murado da Dinastia Shang inicial descoberto ao sul do Rio Huai.",
+      "why_visit": "Conecta o poder político de Zhengzhou/Anyang diretamente às minas de cobre do médio Yangtzé como Tonglushan — cadeia logística do bronze em 1500 a.C.",
+      "personal_relevance": "Leitura territorial de cadeias de suprimento minerais na Idade do Bronze chinesa.",
+      "highlights": [
+        "Bronzes monumentais da fase Shang Erligang com detalhes de fundição em moldes múltiplos",
+        "Fundações palacianas de terra batida e fosso defensivo junto ao lago",
+        "Entrada gratuita e museu tranquilo fora do circuito lotado do centro de Wuhan"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "architecture",
+        "politics"
+      ],
+      "tags": [
+        "盘龙城",
+        "Dinastia Shang",
+        "Wuhan",
+        "metalurgia antiga"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; inverno ameno no entorno do lago Panlong."
+        ],
+        "best_time": "Manhã combinada com deslocamento pela Linha 2 do metrô de Wuhan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.plcsmuseum.com.cn/",
+          "title": "Portal oficial do Museu do Sítio de Panlongcheng (horários, gratuidade e reservas)",
+          "publisher": "Panlongcheng Site Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Requer reserva nominal gratuita com 24h de antecedência; verificar no posto de serviço aceitação de passaporte sem cartão ID."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-824",
+      "name": {
+        "pt": "Museu da Antiga Mina de Cobre de Tonglushan (Novo Pavilhão · Daye)",
+        "zh": "铜绿山古铜矿遗址博物馆（新馆）",
+        "en": "Tonglushan Ancient Copper Mine Museum (New Hall)",
+        "pinyin": "Tonglushan Gu Tongkuang Yizhi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "daye",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Sítio de mineração subterrânea e metalurgia contínua desde a Dinastia Shang até Song (~1.000+ anos de operação), preservando poços escorados por madeira e fornos de fundição in situ.",
+      "description": "Em Daye (Huangshi, Hubei), o novo pavilhão com cobertura inclinada de cobre vermelho integra diretamente a mina antiga às galerias expositivas: o visitante observa poços verticais e horizontais com escoramento em encaixe macho-fêmea ('duosunkou' e madeira sem pregos) da época Primavera e Outono e Reinos Combatentes, guindastes manuais, drenagem subterrânea e baterias de fornos de fundição em escória.",
+      "historical_context": "Escavado a partir de 1973 durante mineração moderna a céu aberto; fornece a prova material direta da engenharia de mineração profunda que abasteceu a Idade do Bronze chinesa.",
+      "why_visit": "Ponto raro onde mineração antiga, engenharia estrutural em madeira sob terra úmida e metalurgia extrativa de cobre aparecem preservadas in situ sob um grande telhado de cobre.",
+      "personal_relevance": "Une engenharia de minas, mecânica de escoramentos de túneis antigos e origem material do bronze chinês.",
+      "highlights": [
+        "Escavação in situ de galerias subterrâneas dos séculos VIII–III a.C. com escoramento em madeira",
+        "Fornos de fundição de cobre Primavera e Outono e fornos de ustulação Song",
+        "Novo edifício museográfico integrado à encosta da jazida VII"
+      ],
+      "categories": [
+        "archaeology",
+        "engineering",
+        "industry",
+        "ancient_history",
+        "science"
+      ],
+      "tags": [
+        "铜绿山古铜矿",
+        "mineração antiga",
+        "metalurgia",
+        "Daye"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 69,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00; confirmar eventuais folgas às segundas)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; museu protegido das chuvas de inverno."
+        ],
+        "best_time": "Bate-volta ferroviário a partir de Wuhan (~45 min até Huangshi/Daye Norte + táxi)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hbdaye.gov.cn/",
+          "title": "Portal do Governo de Daye — inauguração e arquitetura do Novo Museu de Tonglushan",
+          "publisher": "Governo Municipal de Daye / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Conecta diretamente o acervo de bronzes de Panlongcheng (HB-823) e Suizhou (HB-821) à extração primária do minério."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-816",
+      "name": {
+        "pt": "Museu das Lâminas Qin de Liye (Xiangxi · Longshan)",
+        "zh": "里耶秦简博物馆",
+        "en": "Liye Qin Bamboo Slips Museum",
+        "pinyin": "Liye Qinjian Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HN",
+      "city_id": "longshan",
+      "base_city_id": "zhangjiajie",
+      "parent_id": null,
+      "summary": "Museu dedicado ao arquivo burocrático de 37 mil lâminas de madeira e bambu da Dinastia Qin resgatadas de um poço em Qianling, contendo censo, correios e a mais antiga tabuada decimal.",
+      "description": "Na vila histórica de Liye (Xiangxi), um único poço quadrado de 14 m preservou em lama anaeróbica mais de 37 mil documentos administrativos cotidianos do condado de Qianling (222–208 a.C.) durante o reinado de Qin Shi Huang e Qin Er Shi. Além de registros fiscais, escalas de trabalho penal, correio oficial e decretos de unificação terminológica, abriga a famosa tábua da tabela de multiplicação 'jiujiu chengfa koujue' completa.",
+      "historical_context": "Descoberta fortuita em 2002 durante obras hidrelétricas; transformou o conhecimento sobre o funcionamento cotidiano do Estado burocrático Qin na fronteira sudoeste.",
+      "why_visit": "Arqueologia documental pura da máquina estatal legalista Qin: não os túmulos imperiais, mas as planilhas físicas de um cartório de fronteira em 215 a.C.",
+      "personal_relevance": "Leitura imperdível para a frente 'Arqueologia do Poder': burocracia escrita, padronização lexical, tabuada e logística estatal na Antiguidade.",
+      "highlights": [
+        "Arquivo administrativo de Qianling com >37.000 lâminas de madeira da Dinastia Qin",
+        "Mais antiga tabuada decimal de multiplicação conhecida na China ('9x9')",
+        "Sítio da cidade antiga murada e do Poço Nº 1 ao lado do rio Youshui"
+      ],
+      "categories": [
+        "archaeology",
+        "imperial",
+        "politics",
+        "ancient_history",
+        "science"
+      ],
+      "tags": [
+        "里耶秦简",
+        "burocracia Qin",
+        "Xiangxi",
+        "lâminas de bambu"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; combinável em roteiro ferroviário no oeste de Hunan (Longshan Norte HSR)."
+        ],
+        "best_time": "Combinação com deslocamento desde Zhangjiajie / Fenghuang via trem regional",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.lfwljt.com/",
+          "title": "Horários oficiais e entrada gratuita do Museu das Lâminas Qin de Liye",
+          "publisher": "Xiangxi Cultural Tourism / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Troca de ingresso gratuita na bilheteria com documento ou agendamento prévio."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "AH-816",
+      "name": {
+        "pt": "Museu e Parque Arqueológico de Lingjiatan (Hanshan · Anhui)",
+        "zh": "凌家滩遗址博物馆与考古遗址公园",
+        "en": "Lingjiatan Archaeological Site & Museum",
+        "pinyin": "Lingjiatan Yizhi Bowuguan"
+      },
+      "entity_type": "site",
+      "region_id": "AH",
+      "city_id": "hanshan",
+      "base_city_id": "hefei",
+      "parent_id": null,
+      "summary": "Um dos três grandes centros de jade pré-históricos da China (5.800–5.200 anos atrás), com águias solares, placas cosmográficas perfuradas e microperfuração neolítica de precisão.",
+      "description": "Em Tongzha (condado de Hanshan, Ma'anshan), preserva um assentamento neolítico do curso inferior do Yangtzé contemporâneo ao apogeu de Hongshan. O museu (cerca de 11.000 m²) apresenta réplicas e exemplares escavados de figuras antropomórficas de jade, tartaruga e placa octogonal estelar ('yugui / yuban'), dragões de jade e orifícios de microperfuração submilimétrica feitos sem metal.",
+      "historical_context": "Junto a Hongshan (Niuheliang) e Liangzhu, forma a tríade dos centros ritualísticos de jade que antecedem as dinastias históricas na arqueologia chinesa.",
+      "why_visit": "Impressiona pela precisão geométrica e cosmográfica de artefatos líticos produzidos há mais de cinco milênios.",
+      "personal_relevance": "Leitura fascinante de geometria sagrada pré-escrita, manufatura de pedra dura e engenharia de perfuração sem ferro.",
+      "highlights": [
+        "Complexo de altares sacrificiais e necrópole de elite de 5.500 anos",
+        "Placa cosmográfica de jade com estrela solar de oito pontas",
+        "Microperfurações de 0,15 mm de precisão em peças neolíticas"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "astronomy",
+        "art"
+      ],
+      "tags": [
+        "凌家滩",
+        "cultura do jade",
+        "Neolítico",
+        "Anhui"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "09:00–17:00 (última entrada 16:00)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; acesso fácil entre Hefei e Nanquim."
+        ],
+        "best_time": "Manhã no corredor entre Hefei e Ma'anshan / Nanquim",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.news.cn/",
+          "title": "Xinhua / guias de abertura do Museu do Sítio de Lingjiatan em Hanshan",
+          "publisher": "Xinhua / Qunar",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Confirmar possível folga às segundas-feiras e regra de portaria para estrangeiros antes do deslocamento."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HA-815",
+      "name": {
+        "pt": "Museu da Cidade Antiga de Luoyang Han–Wei",
+        "zh": "汉魏洛阳故城遗址博物馆",
+        "en": "Han-Wei Luoyang Ancient City Site Museum",
+        "pinyin": "Han-Wei Luoyang Gucheng Yizhi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HA",
+      "city_id": "luoyang",
+      "base_city_id": "luoyang",
+      "parent_id": null,
+      "summary": "Museu recém-inaugurado em meados de 2025 junto ao Templo do Cavalo Branco, exibindo mais de 1.300 peças da capital sucessiva de Zhou Oriental, Han Oriental, Wei, Jin e Wei do Norte.",
+      "description": "Implantado em plataforma elevada de tradição arquitetônica Han-Wei na zona leste de Luoyang (próximo ao Templo do Cavalo Branco), divide-se nas três grandes galerias temáticas 'Centro', 'Harmonia' e 'Convergência', reunindo mais de 1.300 artefatos: esculturas em argila da Pagode Yongning de madeira de nove andares (Wei do Norte), esteios de tratados clássicos gravados em pedra (Xiping Shijing) e urbanismo axial ortogonal.",
+      "historical_context": "Inaugurado em meados de 2025 como novo polo arqueológico nacional ao lado das muralhas milenares da Luoyang pré-Tang.",
+      "why_visit": "Mostra a evolução exata da planta urbana axial chinesa (eixo central, palácio norte e mercado) séculos antes de Chang'an Tang.",
+      "personal_relevance": "Essencial para 'Arqueologia do Poder': continuidade urbana e monumentalidade da Pagode Yongning em um museu novíssimo de 2025.",
+      "highlights": [
+        "1.300+ conjuntos da sucessão dinástica Han Oriental–Wei do Norte",
+        "Terracotas policromadas da grande Pagode Yongning do século VI",
+        "Vizinhança direta ao Templo do Cavalo Branco e ruínas da muralha antiga"
+      ],
+      "categories": [
+        "archaeology",
+        "imperial",
+        "architecture",
+        "urbanism",
+        "buddhism"
+      ],
+      "tags": [
+        "汉魏洛阳故城",
+        "museu 2025",
+        "Luoyang",
+        "urbanismo imperial"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:30; checar possível fechamento às segundas)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.hanweimuseum.cn/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; ótimo abrigo climatizado no inverno de Henan."
+        ],
+        "best_time": "Combinar com o Templo do Cavalo Branco e Museu de Erlitou (HA-004) no mesmo corredor leste",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hanweimuseum.cn/",
+          "title": "Portal oficial do Museu da Cidade Antiga de Luoyang Han–Wei e comunicados de abertura de 2025",
+          "publisher": "Han-Wei Luoyang Site Museum / MCT / Xinhua",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Inaugurado em 2025; entrada gratuita mediante agendamento prévio nominal."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-821",
+      "name": {
+        "pt": "Museu da Planície de Zhouyuan (Qishan · Baoji)",
+        "zh": "宝鸡周原博物院",
+        "en": "Baoji Zhouyuan Museum",
+        "pinyin": "Baoji Zhouyuan Bowuyuan"
+      },
+      "entity_type": "museum",
+      "region_id": "SN",
+      "city_id": "qishan",
+      "base_city_id": "baoji",
+      "parent_id": null,
+      "summary": "Museu no próprio coração territorial do clã Zhou pré-dinástico e da Dinastia Zhou Ocidental (c. 1100–771 a.C.), com oráculos em carapaça, bronzes inscritos e telhas arcaicas.",
+      "description": "Implantado no sítio central de Zhouyuan entre os condados de Qishan e Fufeng (Shaanxi), guarda uma das maiores concentrações de inscrições longas em vasos rituais de bronze de Zhou Ocidental (documentos jurídicos, investiduras territoriais e contratos fundiários fundidos no metal), ossos oraculares micrográficos de Fengchu e vestígios de oficinas aristocráticas de metal e osso.",
+      "historical_context": "Zhouyuan foi a base originária da Dinastia Zhou antes e durante a conquista de Shang; ali o conceito político de Mandato do Céu e o ritualismo letrado ganharam forma material.",
+      "why_visit": "Lê os vasos de bronze não como 'arte decorativa', mas como livros constitucionais fundidos em cobre e estanho.",
+      "personal_relevance": "Fundamental para o viajante interessado na história das ideias e nas raízes institucionais do confucionismo em Baoji.",
+      "highlights": [
+        "Inscrições jurídicas e políticas de Zhou Ocidental fundidas em bronzes rituais",
+        "Ossos oraculares e fundações palacianas pré-imperiais de Fengchu",
+        "Atmosfera silenciosa rural no inverno de Guanzhong"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "philosophy",
+        "politics"
+      ],
+      "tags": [
+        "周原博物院",
+        "Zhou Ocidental",
+        "Qishan",
+        "epigrafia em bronze"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; inverno com baixíssimo fluxo de visitantes."
+        ],
+        "best_time": "Combinar em Baoji com o Museu do Bronze (SN-817) ou trem lento V7001/V7002",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários, gratuidade e perfil arqueológico do Museu Zhouyuan em Qishan",
+          "publisher": "Ctrip / Baoji Zhouyuan Museum",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Entrada gratuita."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-812",
+      "name": {
+        "pt": "Sítio Paleolítico de Shuidonggou e Labirinto Subterrâneo Ming (Lingwu)",
+        "zh": "水洞沟遗址与藏兵洞",
+        "en": "Shuidonggou Paleolithic Site & Underground Military Tunnels",
+        "pinyin": "Shuidonggou Yizhi yu Cangbingdong"
+      },
+      "entity_type": "site",
+      "region_id": "NX",
+      "city_id": "lingwu",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Sítio raríssimo que superpõe o mais antigo complexo paleolítico escavado cientificamente na China (1923, 40 mil anos) à Grande Muralha Ming de loess e trincheiras subterrâneas.",
+      "description": "Nos barrancos áridos a leste de Yinchuan (Lingwu, Ningxia), combina duas camadas extraordinárias num único cânion: o sítio de ocupação do Paleolítico Superior (40.000–30.000 anos, escavado por Teilhard de Chardin e Émile Licent em 1923) e a fronteira militar Ming do século XVI, cuja guarnição escavou túneis ocultos em múltiplos níveis ('Cangbingdong') sob o desfiladeiro com armadilhas, paióis e passagens de emboscada.",
+      "historical_context": "Primeira escavação paleolítica sistemática da China em 1923 pelos paleontólogos franceses Teilhard de Chardin e Émile Licent; reutilizada séculos depois como fortaleza de barro Ming.",
+      "why_visit": "Encontro incomum entre pré-história profunda, paisagem erodida árida e arquitetura militar subterrânea de argila.",
+      "personal_relevance": "Forte atmosfera existencial e geológica no inverno semidesértico, somada à engenharia defensiva subterrânea.",
+      "highlights": [
+        "Estratos paleolíticos de 40.000 anos escavados em 1923 por Teilhard de Chardin",
+        "Labirinto subterrâneo Ming de Cangbingdong em múltiplos níveis sob o cânion",
+        "Muralhas de terra batida da Grande Muralha e relevo árido de badlands"
+      ],
+      "categories": [
+        "archaeology",
+        "military",
+        "geology",
+        "ancient_history",
+        "contemplation"
+      ],
+      "tags": [
+        "水洞沟",
+        "Paleolítico",
+        "Grande Muralha Ming",
+        "Ningxia"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno 09:00–17:30",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): baixíssima temporada, frequentemente com isenção sazonal do ingresso básico (transporte interno e túneis podem cobrar à parte; passeios de barco pausados no frio)."
+        ],
+        "best_time": "Manhã ensolarada de inverno a partir de Yinchuan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Operação de inverno e estrutura arqueológica do sítio de Shuidonggou",
+          "publisher": "Trip.com / Shuidonggou Scenic Area",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia (G3-B009). Em temporadas recentes de inverno, Ningxia adota isenção no ingresso principal mantendo tarifas para transporte interno e Cangbingdong."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-053",
+      "origin": "HB-824",
+      "target": "HB-823",
+      "kind": "same_historical_period",
+      "note": "Cadeia material da Idade do Bronze no Yangtzé médio: cobre extraído em Tonglushan fundido e escoado pelo entreposto fortificado Shang de Panlongcheng."
+    },
+    {
+      "id": "rel-gem03-054",
+      "origin": "SX-814",
+      "target": "SN-820",
+      "kind": "same_historical_period",
+      "note": "As duas grandes metrópoles muradas do Neolítico tardio (~2300–1900 a.C.) no platô de loess e vale do Rio Amarelo (Taosi em Shanxi e Shimao em Shaanxi)."
+    },
+    {
+      "id": "rel-gem03-055",
+      "origin": "SX-814",
+      "target": "HA-004",
+      "kind": "same_theme",
+      "note": "Sequência cronológica direta da formação urbana proto-estatal do Rio Amarelo: Taosi (Longshan tardio) até Erlitou (Bronze inicial)."
+    },
+    {
+      "id": "rel-gem03-056",
+      "origin": "AH-816",
+      "target": "ZJ-001",
+      "kind": "same_theme",
+      "note": "Lingjiatan (Anhui) e Liangzhu (Zhejiang) formam a evolução contínua das culturas neolíticas de jade ritualístico no baixo Yangtzé."
+    },
+    {
+      "id": "rel-gem03-057",
+      "origin": "SN-821",
+      "target": "SN-817",
+      "kind": "nearby",
+      "note": "Visitáveis em sequência no polo de Baoji: o sítio de Zhouyuan em Qishan e o grande acervo epigráfico no Museu do Bronze de Baoji."
+    },
+    {
+      "id": "rel-gem03-058",
+      "origin": "HA-815",
+      "target": "HA-004",
+      "kind": "nearby",
+      "note": "Corredor arqueológico contínuo em Luoyang leste conectando a capital Bronze de Erlitou à capital Han–Wei e ao Templo do Cavalo Branco."
+    },
+    {
+      "id": "rel-gem03-059",
+      "origin": "HN-816",
+      "target": "SD-004",
+      "kind": "same_theme",
+      "note": "Dois acervos decisivos da arqueologia documental chinesa em lâminas: arquivos administrativos Qin de Liye e tratados militares Han de Yinqueshan."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-archaeology-origins",
+      "name": "Civilizações Antigas: Cidadelas Líticas, Minas de Bronze e Arquivos em Lâminas",
+      "kind": "historical",
+      "members": [
+        "SX-814",
+        "SN-820",
+        "HB-823",
+        "HB-824",
+        "HN-816",
+        "AH-816",
+        "HA-815",
+        "SN-821",
+        "NX-812"
+      ]
+    }
+  ]
+}

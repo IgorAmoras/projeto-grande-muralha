@@ -60,7 +60,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Áreas abertas do parque acessíveis diariamente (iluminação noturna de referência entre o entardecer e 20h); plataforma de 40 m do Alto-Forno nº 3 com referência das 10h às 17h (reconfirmar dias fechados e horários de inverno).",
+    "opening_hours": "Parque industrial aberto gratuitamente; iluminação noturna ativa 18:00–22:00 (ápice total 19:00–21:00)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -134,6 +134,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.bjdj.gov.cn/",
+      "title": "Shougang Park — cronograma noturno de iluminação (18:00–22:00, pico 19:00–21:00)",
+      "publisher": "Beijing Shougang / BNF",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -142,7 +154,8 @@
     "Acesso por metrô: Linhas 6, 11 ou S1 até Jin'anqiao (金安桥站, saída K) ou Linha 11 até Xinshougang (新首钢站), no distrito de Shijingshan.",
     "Custos: entrada no parque aberto gratuita (0 CNY); subida à plataforma panorâmica de 40 m do Alto-Forno nº 3 tem referência de 58 CNY (reserva/compra via miniprograma WeChat AI尚首钢园; verificar compra presencial com passaporte). Atrações comerciais internas como SoReal Sci-Fi Park (no Alto-Forno nº 1) cobram ingresso separado.",
     "Coordenadas WGS84 correspondem ao ponto do Alto-Forno nº 3 no Commons (39.918050, 116.149108); o centroide geral do parque no Wikidata (Q132103533) é 39.912753, 116.153586.",
-    "Contraste crítico: distinguir a preservação estrutural das instalações pesadas (1919–2010) dos usos comerciais e de entretenimento inseridos após 2022."
+    "Contraste crítico: distinguir a preservação estrutural das instalações pesadas (1919–2010) dos usos comerciais e de entretenimento inseridos após 2022.",
+    "Gem-03 Dimensão B: melhor janela noturna ciber-industrial nos altos-fornos e SoReal Blast Furnace No.1 entre 19:00 e 21:00 antes da redução gradual das luzes às 21:30–22:00."
   ],
   "active": true
 }

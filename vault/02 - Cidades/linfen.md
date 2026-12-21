@@ -9,5 +9,6 @@ generated: true
 [[SX|Shanxi]]
 
 - [[SX-811|Cachoeira de Hukou no Rio Amarelo · Formações de Gelo de Inverno]]
+- [[SX-814|Museu do Sítio de Taosi (Linfen)]]
 
 [[Portal|Voltar ao início]]

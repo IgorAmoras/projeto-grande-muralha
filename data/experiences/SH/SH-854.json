@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-854",
+  "name": {
+    "pt": "Museu de Imprensa e Publicação Moderna da China em Xangai (Yangpu — Linotipia, Pedras Litográficas e Censura)",
+    "zh": "中国近现代新闻出版博物馆",
+    "en": "China Modern Journalism and Publishing Museum (Shanghai)",
+    "pinyin": "Zhongguo Jinxiandai Xinwen Chuban Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Primeiro museu nacional dedicado inteiramente à imprensa, tipografia moderna, litografia de Xangai, jornais clássicos e história editorial chinesa desde fins da dinastia Qing — com grande prensa mecânica real e salas de história cultural.",
+  "description": "Inaugurado em Yangpu (Rua Zhoujiazui nº 3678) aproveitando a herança editorial que fez de Xangai a capital da imprensa chinesa moderna ('Shenbao', Commercial Press, Movimento Quatro de Maio), o museu vai muito além da xilografia antiga: mostra máquinas impressoras mecânicas de ferro fundido importadas e nacionais, tipos móveis de chumbo para milhares de caracteres chineses, matrizes litográficas da coleção 'Dianshizhai', evolução da fotografia jornalística, livros infantis e literatura de quiosque. Atenção ao calendário de fevereiro: enquanto dias úteis fora de temporada dispensam agendamento, férias de inverno escolares (jan–fev) exigem reserva prévia no mini-programa.",
+  "historical_context": "Inaugurado em 2023 em Yangpu após décadas de reunião de acervo editorial xangaiense dos séculos XIX e XX.",
+  "why_visit": "Chave fundamental para entender a circulação de ideias modernas na China (filosofia, panfletos políticos, ciência traduzida e cinema impresso).",
+  "personal_relevance": "Liga tipografia mecânica industrial à história intelectual e política chinesa.",
+  "highlights": [
+    "Prensas rotativas e tipográficas históricas, pedras litográficas Qing/Republicanas e arquivos de grandes editoras de Xangai",
+    "Entrada gratuita; Ter–Dom 09:00–17:00 (última entrada 16:00); fecha às segundas",
+    "Regra de reserva em fevereiro: em férias escolares de inverno (jan–fev) e fins de semana exige reserva pelo mini-programa oficial"
+  ],
+  "categories": [
+    "literature",
+    "technology",
+    "politics",
+    "industry",
+    "art"
+  ],
+  "tags": [
+    "新闻出版博物馆",
+    "tipografia",
+    "Xangai",
+    "imprensa"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Janeiro–fevereiro (férias de inverno escolares) aciona obrigatoriedade de reserva online mesmo em dias úteis."
+    ],
+    "best_time": "Manhã em dia útil verificando vaga prévia na semana (e suporte de passaporte na portaria caso o mini-programa limite campos)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.people.com.cn/",
+      "title": "Regras diferenciadas de reserva para férias de inverno jan–fev e fins de semana vs. dias úteis comuns, mais horário 09:00–17:00",
+      "publisher": "People's Daily / Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.opening_hours",
+        "cost",
+        "seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Ideias & Museus Especializados (G3-B029)."
+  ],
+  "active": true
+}

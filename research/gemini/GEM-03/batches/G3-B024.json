@@ -1,0 +1,971 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "ruicheng",
+      "name": "Ruicheng",
+      "zh": "芮城",
+      "region_id": "SX"
+    },
+    {
+      "id": "zhouzhi",
+      "name": "Zhouzhi",
+      "zh": "周至",
+      "region_id": "SN"
+    },
+    {
+      "id": "yingtan",
+      "name": "Yingtan (Longhushan)",
+      "zh": "鹰潭",
+      "region_id": "JX"
+    },
+    {
+      "id": "shiyan",
+      "name": "Shiyan",
+      "zh": "十堰",
+      "region_id": "HB"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-875",
+      "name": {
+        "pt": "Templo Nuvem Branca de Pequim (Sede Histórica da Escola Quanzhen)",
+        "zh": "北京白云观",
+        "en": "White Cloud Temple (Baiyunguan)",
+        "pinyin": "Beijing Baiyunguan"
+      },
+      "entity_type": "religion",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Templo-matriz vivo da ordem taoísta Quanzhen em Xicheng, ligado à linhagem de Qiu Chuji e ao funcionamento cotidiano do taoísmo monástico urbano — com bilheteria acessível mediante passaporte.",
+      "description": "Situado no bairro de Xicheng (nº 9 da Rua Baiyunguan), o Templo Nuvem Branca remonta à dinastia Tang (Templo Tianchang) e consolidou-se sob os Jin e Yuan como o centro institucional da escola Quanzhen ('Realização Completa'), abrigando atualmente a Associação Taoísta da China. Ao atravessar sucessivos pátios axiais de madeira e incenso — do Salão dos Oficiais Espirituais ao Pavilhão dos Quatro Imperadores — observa-se uma comunidade religiosa em atividade contínua, estelas funerárias Yuan-Ming e rituais sazonais muito distintos do turismo estritamente cenográfico.",
+      "historical_context": "Reconstruído repetidamente após incêndios Jin e Yuan, tornou-se a sede de Qiu Chuji no século XIII após sua missão diplomática junto a Gêngis Cã e hoje sedia a ordenação nacional do clero Quanzhen.",
+      "why_visit": "Contraste silencioso ou festivo (dependendo da coincidencia com feiras de Ano Novo Chinês no início de fevereiro) com a burocracia imperial da Cidade Proibida, revelando o taoísmo institucional vivo em plena capital.",
+      "personal_relevance": "Permite compreender a filosofia Quanzhen — síntese de cultivo interior taoísta, ética confucionista e disciplina monástica — e observar como o Estado chinês enquadra religiões tradicionais.",
+      "highlights": [
+        "Principal templo-matriz da tradição Quanzhen e sede histórica da Associação Taoísta da China",
+        "Sequência arquitetônica de pátios religiosos vivos com estelas, relevos e culto contínuo",
+        "Aberto com ingresso de 10 CNY na bilheteria mediante passaporte original"
+      ],
+      "categories": [
+        "taoism",
+        "philosophy",
+        "architecture",
+        "imperial",
+        "contemplation"
+      ],
+      "tags": [
+        "白云观",
+        "Quanzhen",
+        "taoísmo",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 10,
+        "maximum": 10,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 08:30–16:30 (última entrada 16:00; horários especiais no Festival da Primavera)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro pode coincidir com o Festival do Templo da Primavera (dias 1–19 do 1º mês lunar), transformando o pátio austero em fluxo ritual intenso."
+        ],
+        "best_time": "Manhã em dia útil após o pico festivo lunar ou durante a feira matinal se buscar etnografia religiosa viva",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://english.visitbeijing.com.cn/",
+          "title": "Horário regular, endereço e função histórica de Baiyunguan como templo-matriz Quanzhen",
+          "publisher": "Visit Beijing",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "description",
+            "historical_context"
+          ]
+        },
+        {
+          "url": "https://you.ctrip.com/",
+          "title": "Tarifa padrão de 10 CNY e orientação de compra presencial com passaporte para estrangeiros",
+          "publisher": "Ctrip / Baidu",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar regras de fotografia interna em cada salão."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SX-817",
+      "name": {
+        "pt": "Palácio Yongle (Murais Taoístas Yuan e Realocação Monumental de 1959–1965)",
+        "zh": "永乐宫",
+        "en": "Yongle Palace (Chunyang Wanshou Gong)",
+        "pinyin": "Ruicheng Yonglegong"
+      },
+      "entity_type": "religion",
+      "region_id": "SX",
+      "city_id": "ruicheng",
+      "base_city_id": "ruicheng",
+      "parent_id": null,
+      "summary": "Conjunto arquitetônico taoísta integral da dinastia Yuan com os monumentais murais 'Chaoyuan Tu' (290 deidades em cerca de 1.000 m²), desmontado e reconstruído 20 km além para escapar da inundação da represa de Sanmenxia.",
+      "description": "Originalmente erguido em comemoração a Lü Dongbin na margem norte do Rio Amarelo, o Palácio Yongle abriga quatro grandes salões axiais em madeira da dinastia Yuan preservados sem enxertos Ming posteriores. No interior do Salão dos Três Puros (Sanqing Dian), o mural contínuo 'Procissão Celestial' ('Chaoyuan Tu') desenrola-se por quase 100 metros lineares e 4,26 metros de altura. Mais impressionante ainda para um engenheiro é o pequeno pavilhão-memorial da realocação: entre 1959 e 1965, conservadores chineses serraram as paredes de barro cru em blocos numerados e remontaram madeira, vigas e reboco pintado a mais de 20 km de distância.",
+      "historical_context": "Construído entre 1247 e 1358 como santuário ancestral Quanzhen. Ameaçado pelo reservatório de Sanmenxia no fim dos anos 1950, protagonizou uma das maiores operações de engenharia patrimonial da Ásia antes de Abu Simbel.",
+      "why_visit": "Une o auge absoluto da pintura mural taoísta medieval à engenharia de salvamento hidráulico-patrimonial do século XX em Shanxi.",
+      "personal_relevance": "A combinação entre arte monumental taoísta e um estudo de caso real de logística estrutural para salvar mil metros quadrados de argamassa pintada torna Yonglegong fascinante para engenheiros.",
+      "highlights": [
+        "Mural Yuan 'Chaoyuan Tu' no Salão Sanqing: 290 figuras pintadas ao longo de quase 100 metros (fotografia proibida)",
+        "Memorial técnico da realocação integral (1959–1965) diante da barragem de Sanmenxia",
+        "Baixa temporada (nov–mar): Ter–Dom 09:00–17:00, ingresso ~50 CNY"
+      ],
+      "categories": [
+        "taoism",
+        "architecture",
+        "art",
+        "engineering",
+        "imperial"
+      ],
+      "tags": [
+        "永乐宫",
+        "朝元图",
+        "Shanxi",
+        "realocação patrimonial"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (1/nov–31/mar): Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno seco e frio em Ruicheng; pouquíssimos turistas estrangeiros garantem silêncio no Salão Sanqing."
+        ],
+        "best_time": "Manhã entre terça e sexta-feira, combinando audioguia ou guia local para leitura iconográfica do mural",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.yuncheng.gov.cn/",
+          "title": "História da construção Yuan e documentação da operação de realocação de 1959–1965 diante de Sanmenxia",
+          "publisher": "Governo Municipal de Yuncheng / The Paper",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context",
+            "description"
+          ]
+        },
+        {
+          "url": "https://you.ctrip.com/",
+          "title": "Horário de baixa temporada (09:00–17:00, fechado às segundas) e tarifa sazonal",
+          "publisher": "Ctrip / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024). Fotografia estritamente proibida no interior dos salões de murais para proteção de pigmentos."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-828",
+      "name": {
+        "pt": "Louguantai e Plataforma Shuojingtai nas Montanhas Zhongnan",
+        "zh": "周至楼观台（说经台）",
+        "en": "Louguantai Taoist Temple & Shuojingtai",
+        "pinyin": "Zhouzhi Louguantai"
+      },
+      "entity_type": "religion",
+      "region_id": "SN",
+      "city_id": "zhouzhi",
+      "base_city_id": "zhouzhi",
+      "parent_id": null,
+      "summary": "Santuário ao sopé norte das Montanhas Zhongnan onde a tradição situa Laozi transmitindo o Daodejing a Yin Xi — hoje parque florestal e complexo histórico gratuito de estelas e gingkos seculares.",
+      "description": "A cerca de 70 km a oeste de Xi'an, na transição abrupta entre a planície agrícola de Guanzhong e a escarpa granítica das Montanhas Zhongnan, Louguantai combina ruínas do antigo Palácio Zongsheng (com gingko milenar associado à lenda de Laozi) e a escadaria até a Plataforma de Exposição do Sutra (Shuojingtai). Mais do que monumentalidade restaurada, o local respira o imaginário eremítico de Zhongnan, repleto de bosques de bambu transplantados para o norte e dezenas de inscrições caligráficas que registram o Daodejing em pedra.",
+      "historical_context": "Cultuado desde o período Qin–Han e ampliado na dinastia Tang como lugar sagrado imperial devido ao sobrenome Li compartilhado pela casa reinante e por Laozi.",
+      "why_visit": "Referência fundacional do taoísmo filosófico e da paisagem eremítica de Zhongnan, atualmente acessível sem ingresso principal na área de Shuojingtai.",
+      "personal_relevance": "Permite confrontar fisicamente a geografia da fronteira filosófica onde se conta que Laozi abandonou o mundo burocrático.",
+      "highlights": [
+        "Local tradicional associado à transmissão oral e escrita dos cinco mil caracteres do Daodejing",
+        "Vestígios do Palácio Zongsheng e corredor de estelas clássicas ao pé das Montanhas Zhongnan",
+        "Entrada gratuita na zona principal de Shuojingtai (serviços internos opcionais à parte)"
+      ],
+      "categories": [
+        "taoism",
+        "philosophy",
+        "mountains",
+        "imperial",
+        "contemplation"
+      ],
+      "tags": [
+        "楼观台",
+        "说经台",
+        "Laozi",
+        "Montanhas Zhongnan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~08:00–17:30 (última entrada por volta das 17:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno frio ao pé das Montanhas Zhongnan com baixa visitação; eventual neblina matinal nas encostas."
+        ],
+        "best_time": "Manhã clara de inverno combinada com deslocamento privado/ônibus a partir de Xi'an",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Política recente de isenção do ingresso principal para a área de Shuojingtai e horário 08:00–17:30",
+          "publisher": "Trip.com / Wing On",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar antes da viagem se algum pavilhão anexo específico passou a exigir bilhete separado."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-815",
+      "name": {
+        "pt": "Mansão dos Mestres Celestiais de Longhushan (Sihan Tianshifu)",
+        "zh": "龙虎山嗣汉天师府",
+        "en": "Tianshifu (Celestial Masters' Mansion, Longhushan)",
+        "pinyin": "Longhushan Sihan Tianshifu"
+      },
+      "entity_type": "religion",
+      "region_id": "JX",
+      "city_id": "yingtan",
+      "base_city_id": "yingtan",
+      "parent_id": null,
+      "summary": "Residência hereditária e sede institucional da tradição taoísta Zhengyi ('Unidade Ortodoxa') na cidade fluvial de Shangqing, dentro da paisagem danxia de Longhushan.",
+      "description": "Enquanto o norte da China consolidou o modelo monástico celibatário Quanzhen (Baiyunguan), o sul preservou em Longhushan o modelo litúrgico e familiar Zhengyi, fundado por Zhang Daoling e reconhecido formalmente pelos impérios Song, Yuan, Ming e Qing através da linhagem hereditária dos 'Mestres Celestiais' (Tianshi). Situado no povoado de Shangqing, o complexo reúne portões oficiais de estilo yamên administrativo, jardins internos, torres de sinos Yuan/Ming e salões dedicados a talismãs e liturgia ritual.",
+      "historical_context": "Transferida para a atual vila de Shangqing durante as dinastias Song e Yuan, a mansão funcionava simultaneamente como palácio nobiliárquico privado, tribunal religioso e cartório nacional de ordenações Zhengyi.",
+      "why_visit": "Essencial para enxergar a outra metade histórica do taoísmo organizado na China (Zhengyi vs. Quanzhen) em plena bacia vermelha de Jiangxi.",
+      "personal_relevance": "Revela como uma linhagem sacerdotal criou continuidade institucional paralela à burocracia imperial durante mais de mil anos.",
+      "highlights": [
+        "Sede histórica hereditária da escola Zhengyi e arquivo ritual dos Mestres Celestiais Zhang",
+        "Arquitetura mista entre residência aristocrática sulista e palácio administrativo imperial",
+        "Acesso integrado ao ingresso oficial da Área Cênica de Longhushan (validade típica de 2 dias com ônibus)"
+      ],
+      "categories": [
+        "taoism",
+        "architecture",
+        "imperial",
+        "politics",
+        "geology"
+      ],
+      "tags": [
+        "天师府",
+        "龙虎山",
+        "Zhengyi",
+        "Jiangxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 90,
+        "maximum": 180,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 08:00–17:00 (última entrada 17:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno e úmido no vale do Rio Luxi; névoa frequente realçando os penhascos danxia vizinhos."
+        ],
+        "best_time": "Manhã inteira conectando Shangqing e Tianshifu aos mirantes danxia sem pressa de balsa cheia",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ctrip.com/",
+          "title": "Estrutura de bilhete integrado do Parque Nacional de Longhushan e horário de funcionamento 08:00–17:00",
+          "publisher": "Ctrip / Ly.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar no ato da compra se o ingresso contempla apenas área cênica+ônibus ou inclui balsa de bambu no Rio Luxi."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SD-814",
+      "name": {
+        "pt": "Palácio Taiqing no Monte Laoshan (Taoísmo Marítimo em Qingdao)",
+        "zh": "崂山太清宫",
+        "en": "Taiqing Palace, Mount Laoshan",
+        "pinyin": "Laoshan Taiqinggong"
+      },
+      "entity_type": "religion",
+      "region_id": "SD",
+      "city_id": "qingdao",
+      "base_city_id": "qingdao",
+      "parent_id": null,
+      "summary": "Complexo taoísta costeiro ao pé das falésias graníticas de Laoshan diante da Baía Taiqing — célebre na tradição Quanzhen, nas visitas de Qiu Chuji e nas histórias clássicas de Pu Songling.",
+      "description": "Separado da malha urbana germano-portuária de Qingdao por promontórios de granito que mergulham no Mar Amarelo, o Palácio Taiqing abriga três pátios contíguos voltados diretamente para a baía e protegidos por microclima surpreendentemente ameno. Erguido originalmente na tradição dos eremitas costeiros e consolidado sob a ordem Quanzhen, conserva cameleiras centenárias, ciprestes Han e fontes naturais associadas tanto ao cultivo alquímico quanto às narrativas de 'Liaozhai Zhiyi' ('Os Contos Estranhos do Estúdio Liaozhai').",
+      "historical_context": "Associado a raízes Han e reconstruído em vários momentos Song, Yuan e Ming como grande foco Quanzhen no litoral de Shandong.",
+      "why_visit": "Une arquitetura taoísta beira-mar raríssima na China, geologia costeira granítica dramática e memória literária fantástica.",
+      "personal_relevance": "Excelente complemento filosófico e espacial ao acervo naval/colonial urbano de Qingdao.",
+      "highlights": [
+        "Um dos mais antigos e cênicos templos Quanzhen encravados entre montanha granítica e oceano",
+        "Ambiente associado a Pu Songling ('O Monge Taoísta de Laoshan') e à alquimia costeira",
+        "Ingresso composto obrigatório: rota sul de Laoshan (~130 CNY com ônibus) + bilhete separado de Taiqinggong (~27 CNY)"
+      ],
+      "categories": [
+        "taoism",
+        "literature",
+        "mountains",
+        "nature",
+        "architecture"
+      ],
+      "tags": [
+        "太清宫",
+        "崂山",
+        "Qingdao",
+        "Quanzhen"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 120,
+        "maximum": 165,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~08:00–17:00 (última entrada por volta das 16:30)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.qdlaoshan.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno ventoso na costa do Mar Amarelo; visibilidade oceânica límpida quando não há nevoeiro marinho."
+        ],
+        "best_time": "Manhã clara partindo pelo eixo sul (Linha 4 de metrô + centro de visitantes Dahedong)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qdlaoshan.cn/",
+          "title": "Regra de reserva antecipada da Zona Sul de Laoshan e cobrança separada de 27 CNY em Taiqinggong",
+          "publisher": "Administração de Laoshan / Baidu / Qunar",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.reservation_required",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar suporte a passaporte na reserva online do portal oficial ou via bilheteria física local."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-824",
+      "name": {
+        "pt": "Pavilhão Tianyi em Ningbo (A Biblioteca Privada Contínua Mais Antiga da China)",
+        "zh": "宁波天一阁博物院",
+        "en": "Tianyi Pavilion Museum (Tianyige)",
+        "pinyin": "Ningbo Tianyige"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "ningbo",
+      "base_city_id": "ningbo",
+      "parent_id": null,
+      "summary": "Biblioteca familiar Ming construída em 1561 por Fan Qin segundo princípios taoístas do elemento água ('Tian Yi Sheng Shui') para prevenir incêndios — preservando arquitetura de conservação e manuscritos raros.",
+      "description": "Erguido entre 1561 e 1566 pelo ex-vice-ministro da Guerra Fan Qin, o Pavilhão Tianyi foi projetado não apenas como residência erudita, mas como um sistema passivo de preservação bibliográfica: seu próprio nome e o lago artificial adjacente evocam a fórmula do 'Yijing' ('O Céu gera a Água no Primeiro lugar') para conjurar o fogo, complementados por paredes corta-fogo, ventilação cruzada sob o assoalho, caixas de cedro-cânfora repelente de insetos e severas regras linhageiras de acesso às chaves. O complexo atual integra ainda a mansão Qin e um museu tradicional do mahjong em edifícios contíguos.",
+      "historical_context": "Sobreviveu por mais de quatro séculos a guerras e saques parciais como símbolo maior das bibliotecas privadas Jiangnan, inspirando até a arquitetura dos pavilhões da biblioteca imperial Qianlong (Siku Quanshu).",
+      "why_visit": "Parada obrigatória sobre história do livro, engenharia passiva de conservação climática pré-moderna e cultura letrada Jiangnan.",
+      "personal_relevance": "Engenharia biblioteconômica de 1561 somada ao simbolismo numérico/elementar taoísta-cosmológico aplicado à proteção contra incêndios.",
+      "highlights": [
+        "Biblioteca privada preservada de 1561 com sistema passivo de lago anti-incêndio, cânfora e ventilação natural",
+        "Inspiração estrutural direta dos pavilhões imperiais da coleção 'Siku Quanshu'",
+        "Atenção ao horário: fechado às segundas pela manhã (reabre apenas às 13:30); baixa temporada 08:30–17:00, 30 CNY"
+      ],
+      "categories": [
+        "literature",
+        "architecture",
+        "imperial",
+        "taoism",
+        "technology"
+      ],
+      "tags": [
+        "天一阁",
+        "biblioteca",
+        "Ningbo",
+        "Ming"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (nov–abr): 08:30–17:00 (segunda-feira fecha pela manhã, abrindo 13:30)",
+        "closed_days": [
+          "Manhãs de segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno/úmido no litoral de Zhejiang; ideal para explorar tanto as galerias internas quanto os pátios silenciosos."
+        ],
+        "best_time": "Terça a sexta-feira logo às 08:30 para caminhar quase sozinho pelo jardim frontal e pelo lago Tianyi",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.nbtour.com/",
+          "title": "Horário de baixa temporada (08:30–17:00), fechamento matinal de segunda-feira e tarifa de 30 CNY",
+          "publisher": "Ningbo Tourism / Baidu",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-827",
+      "name": {
+        "pt": "Complexo Arquitetônico Taoísta de Wudangshan (Zixiao, Nanyan e Pico Dourado Taihegong)",
+        "zh": "武当山古建筑群（紫霄宫·南岩宫·太和宫金顶）",
+        "en": "Ancient Building Complex in the Wudang Mountains",
+        "pinyin": "Wudangshan Gu Jianzhuqun"
+      },
+      "entity_type": "religion",
+      "region_id": "HB",
+      "city_id": "shiyan",
+      "base_city_id": "shiyan",
+      "parent_id": null,
+      "summary": "Conjunto monumental imperial Ming erguido no início do século XV por ordem de Yongle ao longo de 72 picos de Hubei — fundindo engenharia de encosta vertical, artes marciais Wudang e liturgia taoísta.",
+      "description": "Após usurpar o trono em 1402, o Imperador Yongle mobilizou mais de 300.000 soldados e artesãos durante doze anos para transformar Wudangshan no panteão arquitetônico do divino Zhenwu, protetor da dinastia Ming. Subindo pelas estradas montanhosas até os terraços de pedra vermelha do Palácio Nuvem Púrpura (Zixiaogong), aos santuários incrustados em precipícios de Nanyan e finalmente ao Salão Dourado de bronze fundido (Jinding) no cume Tianzhu a 1.612 m, o visitante atravessa um eixo simbólico completo de ascensão cósmica e engenharia em penhasco.",
+      "historical_context": "Construído entre 1412 e 1424 como o maior projeto arquitetônico taoísta financiado pelo Estado imperial chinês.",
+      "why_visit": "Combina arquitetura dramática em penhascos, origem histórica do imaginário marcial interno Wudang e paisagem nevada dramática em fevereiro.",
+      "personal_relevance": "Raríssimo exemplo de planejamento estatal colossal aplicado a uma montanha sagrada — e ponto de partida para investigar as tradições internas das artes marciais chinesas.",
+      "highlights": [
+        "Palácio Zixiao (melhor conjunto Ming preservado), Nanyan encravado na falésia e Templo Dourado em bronze dourado no pico Tianzhu",
+        "Ingresso integrado (~259–264 CNY por 3 dias incluindo ônibus interno); estrangeiros compram presencialmente no guichê manual com passaporte",
+        "Atenção invernal: teleférico Taihe pode parar por vento/gelo e degraus de pedra exigem crampons antiderrapantes em fevereiro"
+      ],
+      "categories": [
+        "taoism",
+        "martial_arts",
+        "architecture",
+        "mountains",
+        "imperial"
+      ],
+      "tags": [
+        "武当山",
+        "紫霄宫",
+        "太和宫",
+        "Hubei"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 6.0,
+        "recommended": 8.0,
+        "deep_dive": 14.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 250,
+        "maximum": 270,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: ~07:30–17:30 (último ônibus interno ~17:00; teleférico ~08:00–16:30 sujeito a clima)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro apresenta neve e gelo frequentes nas escadarias de Nanyan e Jinding; crampons vendidos na base ajudam na segurança."
+        ],
+        "best_time": "Entrar antes das 08:30 com passaporte no guichê manual do Centro de Visitantes e prever ao menos 1 pernoite na montanha ou base",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hubeidaily.net/",
+          "title": "Regras de guichê manual com passaporte para estrangeiros no Centro de Visitantes de Wudangshan, validade de 3 dias e tarifa (~259–264 CNY)",
+          "publisher": "Hubei Daily / Ctrip / Baidu",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Artes Marciais (G3-B024). Confirmar na estação se o teleférico de Taihe está operando antes de subir."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-825",
+      "name": {
+        "pt": "Montanha Frontal de Qingcheng (Palácios Jianfu, Caverna Tianshi e Shangqing)",
+        "zh": "青城山前山（建福宫·天师洞·上清宫）",
+        "en": "Mount Qingcheng (Front Mountain Taoist Temples)",
+        "pinyin": "Qingchengshan Qianshan"
+      },
+      "entity_type": "religion",
+      "region_id": "SC",
+      "city_id": "dujiangyan",
+      "base_city_id": "dujiangyan",
+      "parent_id": null,
+      "summary": "Berço lendário da igreja taoísta celeste de Zhang Daoling no século II d.C., incrustado sob floresta subtropical sempre-verde úmida e névoa invernal a menos de 1 hora de Chengdu.",
+      "description": "Diferente das escarpas áridas e minerais de Wudang ou Huashan, a Montanha Frontal de Qingcheng encarna o provérbio 'Qingcheng Tianxia You' ('O recanto mais quieto e profundo sob o Céu'). Subindo pelo caminho pavimentado entre cedros antigos e neblina de Sichuan, os santuários em madeira e telha cinzenta — Palácio Jianfu na base, a Caverna do Mestre Celestial (Tianshidong) sob falésia côncava e o Palácio Shangqing próximo ao cume — fundem-se organicamente à umidade da bacia de Chengdu, funcionando junto ao sistema hidráulico vizinho de Dujiangyan como dupla histórica da planície ocidental.",
+      "historical_context": "Associada desde o fim da dinastia Han Oriental (143 d.C.) à fundação da seita Wudoumi Dao ('Caminho das Cinco Medidas de Arroz') por Zhang Ling.",
+      "why_visit": "Experiência sensorial única de silêncio florestal em pleno inverno de Sichuan, ligada ao mesmo dia de trem desde Chengdu para Dujiangyan.",
+      "personal_relevance": "Excelente antídoto contemplativo após grandes metrópoles, mostrando como a topografia úmida de Sichuan moldou o taoísmo nascente.",
+      "highlights": [
+        "Trilha monumental pelas etapas clássicas Jianfugong → Tianshidong → Shangqinggong (80 CNY adulto; templos internos sem taxa extra)",
+        "Horário de inverno (1/nov–31/mar): 08:30–17:00 (bilheteria fecha 16:30)",
+        "Conexão ferroviária suburbana fácil de Chengdu via estação Qingchengshan ou Dujiangyan"
+      ],
+      "categories": [
+        "taoism",
+        "mountains",
+        "nature",
+        "contemplation",
+        "architecture"
+      ],
+      "tags": [
+        "青城山",
+        "天师洞",
+        "Sichuan",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.5,
+        "recommended": 5.0,
+        "deep_dive": 7.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1/nov–31/mar): 08:30–17:00 (venda de bilhetes encerra às 16:30)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro úmido e frio (2–9 °C) com névoa frequente e degraus escorregadios; vegetação perene mantém a paleta verde-escura."
+        ],
+        "best_time": "Manhã inteira após 08:30 combinada ou alternada com o Parque Hidráulico de Dujiangyan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.djy517.com/",
+          "title": "Tarifa de 80 CNY na Montanha Frontal de Qingcheng, inclusão dos templos internos e horário de inverno 08:30–17:00",
+          "publisher": "Portal Oficial Dujiangyan–Qingchengshan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Taoísmo & Bibliotecas (G3-B024)."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-218",
+      "origin": "BJ-875",
+      "target": "BJ-001",
+      "kind": "complements",
+      "note": "Contraponto institucional em Pequim: enquanto a Cidade Proibida materializa o poder político imperial central, o Templo Nuvem Branca preserva o núcleo administrativo e monástico vivo da ordem Quanzhen."
+    },
+    {
+      "id": "rel-gem03-219",
+      "origin": "SX-817",
+      "target": "HA-814",
+      "kind": "same_theme",
+      "note": "Duas faces inversas da engenharia monumental hidráulica do século XX na bacia do Rio Amarelo: em Ruicheng, desmontou-se um palácio Yuan inteiro diante da barragem de Sanmenxia."
+    },
+    {
+      "id": "rel-gem03-220",
+      "origin": "SN-828",
+      "target": "SN-822",
+      "kind": "nearby",
+      "note": "Ambos os santuários ocupam a escarpa norte das Montanhas Zhongnan ao sul de Xi'an, permitindo ler em paralelo o eremitismo taoísta (Louguantai) e o budismo monástico de montanha (Guanyin)."
+    },
+    {
+      "id": "rel-gem03-221",
+      "origin": "JX-815",
+      "target": "BJ-875",
+      "kind": "complements",
+      "note": "Polaridade histórica do taoísmo chinês: Tianshifu representa a tradição hereditária e litúrgica sulista Zhengyi, em contraste direto com o monasticismo Quanzhen de Baiyunguan."
+    },
+    {
+      "id": "rel-gem03-222",
+      "origin": "SD-814",
+      "target": "SD-810",
+      "kind": "nearby",
+      "note": "Contraste extremo dentro de Qingdao entre o patrimônio submarino-militar contemporâneo urbano (Museu da Marinha) e o taoísmo granítico costeiro de Laoshan."
+    },
+    {
+      "id": "rel-gem03-223",
+      "origin": "ZJ-824",
+      "target": "ZJ-001",
+      "kind": "nearby",
+      "note": "Eixo histórico-cultural na planície de Ningbo–Hangzhou: da engenharia de preservação bibliográfica de 1561 no Pavilhão Tianyi às raízes hidráulicas neolíticas de Liangzhu."
+    },
+    {
+      "id": "rel-gem03-224",
+      "origin": "HB-827",
+      "target": "HB-003",
+      "kind": "complements",
+      "note": "Dois pilares culturais distintos de Hubei: a arqueologia ritual de bronze dos Reinos Combatentes em Wuhan e a arquitetura imperial taoísta em precipício erigida por Yongle em Wudang."
+    },
+    {
+      "id": "rel-gem03-225",
+      "origin": "SC-825",
+      "target": "SC-822",
+      "kind": "complements",
+      "note": "Duas expressões históricas da geografia de Sichuan: a paisagem taoísta úmida de Qingcheng na borda da bacia de Chengdu e a engenharia de perfuração funda pré-industrial no sul em Zigong."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-taoism-sanctuaries-and-libraries",
+      "name": "Taoísmo Vivo, Montanhas Sagradas e Engenharia da Memória (Quanzhen, Zhengyi & Tianyige)",
+      "kind": "thematic",
+      "members": [
+        "BJ-875",
+        "SX-817",
+        "SN-828",
+        "JX-815",
+        "SD-814",
+        "ZJ-824",
+        "HB-827",
+        "SC-825"
+      ]
+    }
+  ]
+}

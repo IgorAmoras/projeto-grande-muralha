@@ -60,9 +60,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -98,13 +98,26 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.sjtu.edu.cn/",
+      "title": "SJTU Qian Xuesen Library — gratuidade Ter–Dom 09:00–17:00 e regra de acesso ao campus Xuhui",
+      "publisher": "Shanghai Jiao Tong University",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 1800 Huashan Road, Xuhui, Xangai (徐汇区华山路1800号). Entrada individual gratuita sem reserva; grupos acima de 20 pessoas exigem agendamento prévio.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Gem-03 Dimensão B: entrada do museu em si gratuita e sem reserva online obrigatória para individuais, mas atenção porque a entrada no CAMPUS Xuhui da SJTU exige registro de acesso pelo canal oficial da universidade."
   ],
   "active": true
 }

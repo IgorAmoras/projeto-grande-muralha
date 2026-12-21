@@ -58,13 +58,13 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "09h–17h, última entrada às 16h segundo guia de setembro de 2026.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (corte 16:00; manhã 09:00–12:00 / tarde 12:00–17:00)",
     "closed_days": [
-      "Segunda, salvo feriados. Confirmar regra atual, pois o guia municipal de 2024 citava só a manhã."
+      "Segunda-feira (exceto feriados e véspera/1º dia de Ano Novo Lunar)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "O guia local de 2026 indica fechamento na véspera e no primeiro dia do ano lunar. Reconfirmar exceções para fevereiro de 2027."
     ],
@@ -176,14 +176,27 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.njmuseum.com/",
+      "title": "Nanjing Museum — abertura às 18:00 (7 dias antes), divisões de manhã/tarde e guichê manual do Pavilhão de História para passaportes",
+      "publisher": "Nanjing Museum / Xinhua",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
+  "last_verified": "2026-12-21",
   "notes": [
     "Zhongshan East Road 321. Linha 2, Minggugong, saída 1, cerca de 600 m. Reserva nominal pelo miniprograma oficial WeChat. Guia de 2026 informa liberação às 18h com sete dias de antecedência. Confirmar procedimento de passaporte, peças em sala e exposições pagas.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
-    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): libera ingressos 7 dias antes às 18:00; SEM fila de balcão avulso. Estrangeiros com passaporte reservam e validam no GUICHÊ MANUAL DO PAVILHÃO DE HISTÓRIA ('历史馆人工窗口'). Destaques: Galeria Histórica e Pavilhão Subterrâneo da República da China."
   ],
   "active": true
 }

@@ -1,0 +1,703 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "shunde",
+      "name": "Shunde (Foshan)",
+      "zh": "顺德（佛山）",
+      "region_id": "GD"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-871",
+      "name": {
+        "pt": "Café da Manhã Muçulmano de Niujie e Rotas de Comida de Rua em Menkuang Hutong",
+        "zh": "北京牛街清真早点与门框胡同美食",
+        "en": "Beijing Niujie Hui Breakfast & Menkuang Hutong",
+        "pinyin": "Beijing Niujie Qingzhen Zaodian"
+      },
+      "entity_type": "market",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Enclave islâmico Hui histórico em Xicheng concentrando pães de gergelim recém-assados, doces de arroz glutinoso Baiji, shabu-shabu em panela de cobre no inverno e fermentados extremos da antiga culinária popular de Pequim.",
+      "description": "Ao amanhecer em Xicheng, a rua Niujie e o mercado adjacente (junto a vielas vizinhas como Shuru Hutong) reúnem filas de moradores locais em busca de pão quente shaobing de pasta de gergelim, pães grandes recheados de carne bovina e cebolinha, bolos doces de inhame e arroz Baiji ('Niangao') e a prova radical da bebida fermentada azeda de feijão-mungo 'Douzhi' na Baoji. Ao meio-dia/noite, panelas de cobre a carvão para carneiro fatiado na hora (Jubaoyuan) ou vísceras cozidas em Menkuang Hutong aquecem o rigoroso fevereiro pequinês.",
+      "historical_context": "Niujie abriga a comunidade muçulmana Hui de Pequim desde a era Liao/Song e a Mesquita de Niujie (996 d.C.).",
+      "why_visit": "Contraste radical entre a Pequim monumental da Av. Chang'an e o cotidiano gastronômico popular de um bairro islâmico milenar.",
+      "personal_relevance": "Experiência sensorial invernal intensa (carboidratos quentes, panelas de cobre e fermentação extrema).",
+      "highlights": [
+        "Café da manhã Hui autêntico de rua entre Niujie e Shuru Hutong",
+        "Desafio sensorial de fermentação: 'Douzhi' fermentado de feijão-mungo",
+        "Panela de cobre com carneiro fatiado na hora no inverno (Jubaoyuan) + Luzhu em Menkuang Hutong"
+      ],
+      "categories": [
+        "food",
+        "markets",
+        "daily",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "牛街",
+        "café da manhã pequinês",
+        "Douzhi",
+        "Shabu-shabu de cobre"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 140,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Barracas de café da manhã fortes entre 06:30 e 10:00; restaurantes de panela de cobre até a noite",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): auge cultural do carneiro em panela de cobre (Shuanrou) e doces energéticos de inverno."
+        ],
+        "best_time": "Chegar às 07:30–08:30 para o café da manhã de rua sem enfrentar horas de fila",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.visitbeijing.com.cn/",
+          "title": "Visit Beijing — guia gastronômico matinal de Niujie, Shuru Hutong e Menkuang Hutong",
+          "publisher": "Visit Beijing",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "visit.opening_hours",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial (G3-B016). Lojas históricas como Jubaoyuan têm filas enormes no almoço/jantar — chegar bem antes da abertura do turno ou pegar janela fora de pico."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-824",
+      "name": {
+        "pt": "Mercado Matinal Muçulmano de Sajinqiao (Xi'an · 06:00–09:00)",
+        "zh": "西安洒金桥早市",
+        "en": "Xi'an Sajinqiao Morning Street Food Market",
+        "pinyin": "Xi'an Sajinqiao Zaoshi"
+      },
+      "entity_type": "market",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Desvio cotidiano paralelo à avenida turística de Huiminjie onde Xi'an acorda às 06:00 entre caldeirões de 'Hu'latang' (sopa apimentada de almôndegas bovinas), bolos de arroz glutinoso Zenggao e pães de carne curada.",
+      "description": "Enquanto a vizinha Beiyuanmen ferve com turismo comercial o dia todo, a estreita rua Sajinqiao funciona entre 06:00 e 09:00 da manhã como refeitório popular do bairro muçulmano de Xi'an: moradores sentam-se em banquinhos plásticos na calçada com tigelas de sopa espessa de pimenta e almôndegas ('Rouwan Hulatang') acompanhada de pão esfarelado ('tuotuo mo'), bolos prensados no vapor de tâmaras vermelhas e feijão ('Zenggao'), sanduíches de carne curada ('Larou Jiamo') e pasta quente de farinha e gergelim ('Youcha Mahua').",
+      "historical_context": "Núcleo do antigo bairro muçulmano histórico de Xi'an ('Huifang') que preservou seu ritmo matutino comunitário fora da vitrine comercial principal.",
+      "why_visit": "Permite vivenciar Xi'an de verdade ao amanhecer no frio de fevereiro, quando vapor sai dos tachos enormes na rua sem encenação turística.",
+      "personal_relevance": "Autêntica antropologia alimentar matinal norte-chinesa da Rota da Seda.",
+      "highlights": [
+        "Ritual matinal entre 06:00 e 09:00 distante das armadilhas de turistas do meio-dia",
+        "Combinação invernal de Rouwan Hulatang apimentado + pão Jiamo de carne bovina curada + Zenggao",
+        "Acesso direto a pé a partir da estação Sajinqiao do metrô (Linha 1)"
+      ],
+      "categories": [
+        "food",
+        "markets",
+        "daily",
+        "popular"
+      ],
+      "tags": [
+        "洒金桥",
+        "café da manhã",
+        "Xi'an",
+        "Hulatang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 45,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente; janela crítica do mercado matinal entre 06:00 e 09:30 (tendas encerram ao fim da manhã)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): perfeito com vapor quente saindo das panelas às 07:00 no ar frio de Shaanxi."
+        ],
+        "best_time": "Chegar entre 06:45 e 08:15 antes do esgotamento dos melhores lotes",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Guia matinal 06:00–09:00 e pratos clássicos locais de Sajinqiao em Xi'an",
+          "publisher": "Qunar / Baidu Travel",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial (G3-B016). Chegar cedo é essencial: muitas barracas fecham assim que vendem a fornada matinal."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-818",
+      "name": {
+        "pt": "Mercado Agrícola e Botânico Zhuanxin (Kunming)",
+        "zh": "昆明篆新农贸市场",
+        "en": "Kunming Zhuanxin Farmers' Market",
+        "pinyin": "Kunming Zhuanxin Nongmao Shichang"
+      },
+      "entity_type": "market",
+      "region_id": "YN",
+      "city_id": "kunming",
+      "base_city_id": "kunming",
+      "parent_id": null,
+      "summary": "Enciclopédia sensorial viva de Yunnan em corredores cobertos: raízes medicinais, frutas subtropicais raras, queijos frescos prensados ('Rushan' e 'Rubing'), flores comestíveis e lanches de minorias étnicas.",
+      "description": "Aberto desde as 06:30 até 18:30/19:00 no coração de Kunming (pico vivo das 08:00 às 11:00), o Mercado Zhuanxin supera a ideia ocidental de feira livre: reúnem-se ali dezenas de bancas com botânica selvagem de altitude de Yunnan (samambaias, brotos, flores comestíveis de inverno), arroz doce fermentado 'Tianbaijiu', macarrão de arroz com coalhada de tofu ('Douhua Mixian'), queijo de cabra grelhado em chapa de carvão ('Kaorushan'), salada ácida picante Dai de pés de frango e destilados locais.",
+      "historical_context": "Principal mercado de abastecimento popular e encontro culinário multiétnico do centro de Kunming.",
+      "why_visit": "Mesmo em fevereiro (quando os fungos selvagens frescos de verão não estão na safra), oferece a maior concentração de ingredientes desconhecidos no Brasil em um único passeio matinal.",
+      "personal_relevance": "Forte curiosidade etnobotânica, texturas incomuns (queijo chinês artesanal de Yunnan!) e cotidiano urbano vivo.",
+      "highlights": [
+        "Queijos tradicionais artesanais de Yunnan (Rushan em folha e Rubing grelhado)",
+        "Diversidade botânica de flores comestíveis, brotos e tubérculos de montanha",
+        "Corredores de lanches étnicos Dai, Bai e Yi ativos desde a manhã"
+      ],
+      "categories": [
+        "food",
+        "markets",
+        "daily",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "篆新农贸市场",
+        "Kunming",
+        "Yunnan",
+        "etnobotânica alimentar"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente 06:30/07:00–18:30/19:00 (melhor janela 08:00–11:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): cogumelos selvagens frescos são de verão (jun–set), mas queijos, flores, ervas de inverno e comida pronta funcionam a pleno vapor em clima agradável."
+        ],
+        "best_time": "Manhã entre 08:30 e 11:00",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários (06:30–19:00) e diversidade gastronômica do Mercado Zhuanxin em Kunming",
+          "publisher": "Trip.com / Baidu Travel",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial (G3-B016). Evitar consumir cogumelos desconhecidos crus ou mal cozidos fora de preparo certificado."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GX-812",
+      "name": {
+        "pt": "Mercado Popular Matinal Qingyun (Liuzhou · Cultura do Luosifen e Fermentados de Guangxi)",
+        "zh": "柳州青云菜市（青云民生市场）",
+        "en": "Liuzhou Qingyun Morning Market",
+        "pinyin": "Liuzhou Qingyun Caishi"
+      },
+      "entity_type": "market",
+      "region_id": "GX",
+      "city_id": "liuzhou",
+      "base_city_id": "guilin",
+      "parent_id": null,
+      "summary": "Mercado popular matutino de Liuzhou em pleno vapor entre 06:30 e 10:00: pães de feijão em pó, bolinhos negros de arroz, 'Niangcai' recheados e a origem cotidiana do intenso aroma de broto de bambu fermentado do Luosifen.",
+      "description": "No centro da cidade industrial ferroviária de Liuzhou (Guangxi), o mercado popular de Qingyun reúne uma das mais densas culturas de café da manhã baratas e inventivas do sul da China: suco de milho quente moído na hora, 'Doufenmo' (bolinho macio de arroz coberto com pó de soja torrado), 'Lushui Tangyuan', legumes variados recheados de carne ('Niangcai'), miúdos em ácido agridoce e tigelas de Luosifen preparado com brotos de bambu fermentados frescos locais e caldo apimentado de caramujo de rio.",
+      "historical_context": "Liuzhou, cidade industrial pesada do centro de Guangxi (aço, caminhões e ferrovia), transformou o prato proletário popular de seu mercado num fenômeno culinário nacional.",
+      "why_visit": "Observação perfeita da vida cotidiana operária sul-chinesa fora dos cartões-postais cársticos de Guilin, a menos de 1 hora de trem.",
+      "personal_relevance": "Une atmosfera popular real, sabores fermentados fortes e cidade industrial pouco explorada por estrangeiros.",
+      "highlights": [
+        "Ritual matinal ultra-local das 07:30 às 10:00 com grande variedade a poucos yuans por porção",
+        "Cultura original do broto de bambu fermentado ('suansun') do Luosifen de Liuzhou",
+        "Bolos tradicionais de Guangxi ('doufenmo', bolos em folha de bananeira) e pratos 'niangcai'"
+      ],
+      "categories": [
+        "food",
+        "markets",
+        "daily",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "青云菜市",
+        "Liuzhou",
+        "Luosifen",
+        "fermentação"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 10,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Manhãs diárias a partir das 06:30 (pico intenso entre 08:00 e 10:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; temperaturas suaves de inverno em Guangxi."
+        ],
+        "best_time": "Chegar entre 08:00 e 09:30",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.36kr.com/",
+          "title": "Perfil do Mercado Qingyun de Liuzhou — horários matinais e pratos típicos",
+          "publisher": "36Kr / Douban / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial (G3-B016). Cheiro forte de broto de bambu fermentado ('suansun') faz parte intrínseca da experiência local."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-833",
+      "name": {
+        "pt": "Madrugada de Mingau de Vísceras Frescas 'Zhuzazhou' em Shunde (Foshan)",
+        "zh": "顺德凌晨现切猪杂粥档口",
+        "en": "Shunde Midnight Fresh Offal Congee Ritual (Zhuzazhou)",
+        "pinyin": "Shunde Lingchen Zhuzazhou"
+      },
+      "entity_type": "activity",
+      "region_id": "GD",
+      "city_id": "shunde",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Instituição gastronômica da madrugada em Shunde: casas especializadas abrem perto da meia-noite acompanhando o horário exato de chegada da carne fresca de abate para cozinhar fígado, coração e intestinos direto no mingau de arroz fervente.",
+      "description": "Em Shunde ('Capital Mundial da Gastronomia' pela UNESCO), o tempo e a frescura governam a técnica culinária: casas tradicionais de 'Zhuzazhou' (ex.: distrito de Ronggui / Daliang) servem apenas a partir do fim da noite / início da madrugada porque sincronizam a abertura de suas panelas com o primeiro lote recém-entregue do abatedouro local — quando tecidos como fígado ('zhugan'), intestino ('fentang') e miolo de porco conservam maciez elástica sem refrigeração congelada, sendo fatiados e escaldados em segundos dentro de mingau branco de arroz fino ('congee').",
+      "historical_context": "Tradição operária-culinária cantonesa do Delta do Rio das Pérolas ligando diretamente cadeia logística noturna de abate à técnica de cozimento rápido em congee.",
+      "why_visit": "Raríssimo ritual gastronômico guiado por logística de frescor absoluto na madrugada, impossível de replicar em restaurantes turísticos diurnos ou fora de Cantão.",
+      "personal_relevance": "Une antropologia alimentar, logística de cadeia fresca e exploração noturna pós-meia-noite.",
+      "highlights": [
+        "Ritual sincronizado à entrega fresca de madrugada em casas tradicionais de Shunde",
+        "Técnica cantonesa precisa de controle térmico em congee branco sem tempero pesado",
+        "Fácil combinação com deslocamento de metrô/táxi a partir de Foshan ou Guangzhou Sul"
+      ],
+      "categories": [
+        "food",
+        "night",
+        "daily",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "猪杂粥",
+        "madrugada",
+        "Shunde",
+        "cultura cantonesa"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 35,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Noite tardia / madrugada (turnos principais frequentemente das 22:30/23:30 às 02:30–03:30 segundo a chegada da entrega fresca em cada casa)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; clima ameno de fevereiro torna a madrugada agradável — confirmar abertura nos primeiros 3–4 dias do Ano Novo Chinês."
+        ],
+        "best_time": "Chegar por volta das 23:30–00:30 próximo à janela fresca de entrega",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.baidu.com/",
+          "title": "Documentação gastronômica sobre o ritual de madrugada do Zhuzazhou de abate fresco em Shunde",
+          "publisher": "Shunde Culinary Guides / UNESCO Gastronomy Context",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial (G3-B016). Exige gosto por miúdos suínos e atenção ao cozimento completo antes do consumo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-831",
+      "name": {
+        "pt": "Confeitaria Histórica Laodingfeng e o Ritual de Sorvete Invernal em Daowai (Harbin)",
+        "zh": "哈尔滨老鼎丰冬日冰糕与槽子糕（道外中华巴洛克）",
+        "en": "Laodingfeng Historic Bakery & Harbin Winter Ice Cream Ritual",
+        "pinyin": "Haerbin Laodingfeng Binggao"
+      },
+      "entity_type": "activity",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Confeitaria fundada em 1911 no distrito Chinês-Barroco de Daowai onde o frio de -25 °C funciona como câmara fria natural: moradores compram picolés de rum e bolos de sorvete denso ('binggao') para comer ao ar livre na neve.",
+      "description": "Enquanto o centro turístico de Zhongyang St popularizou os picolés Madieer, o balcão centenário da Laodingfeng no velho núcleo mercantil chinês de Daowai ('Fujiadian') preserva receitas de 1911 influenciadas pela fusão sino-russa da Manchúria: bolos secos de ovos tradicionais ('caozigao'), doces folhados e o famoso bloco congelado artesanal de creme, ovos e essência de rum/leite ('Laodingfeng Binggao'). No inverno severo da Manchúria, doces congelados são empilhados diretamente em caixas na calçada sem energia elétrica.",
+      "historical_context": "Casa tradicional Laodingfeng com origens em 1911 na antiga Fujiadian (Daowai), símbolo da vida comercial chinesa paralela à zona russa da ferrovia CER.",
+      "why_visit": "Ritual climático único da Manchúria: física térmica cotidiana onde -25 °C torna a rua um congelador natural melhor que geladeira doméstica.",
+      "personal_relevance": "Une história gastronômica de Harbin, engenharia térmica do cotidiano sob frio extremo e ambiente arquitetônico de Daowai.",
+      "highlights": [
+        "Balcão tradicional de confeitaria fundado em 1911 na área histórica de Daowai",
+        "Sorvete denso de creme e rum ('Binggao') vendido em pleno ar congelado de -20 °C",
+        "Combinação natural com restaurantes populares de baozi de costela e caldos de Dongbei em Daowai"
+      ],
+      "categories": [
+        "food",
+        "daily",
+        "snow",
+        "popular"
+      ],
+      "tags": [
+        "老鼎丰",
+        "sorvete de inverno",
+        "Harbin",
+        "Daowai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1,
+        "deep_dive": 1.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 5,
+        "maximum": 35,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Horário comercial diurno (~08:30–19:30)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): pleno ápice cultural do consumo de doces congelados ao ar livre na neve de Harbin."
+        ],
+        "best_time": "Meio da tarde durante passeio pelas vielas e pátios de Daowai (HL-006)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Histórico de 1911 da confeitaria Laodingfeng no distrito Chinês-Barroco de Daowai (Harbin)",
+          "publisher": "Trip.com / Baidu Travel",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "description",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial & Manchúria de Inverno (G3-B016). Combina no mesmo quarteirão de Daowai com Zhangbaopu e Hongguang Wonton."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-094",
+      "origin": "GD-833",
+      "target": "GD-813",
+      "kind": "complements",
+      "note": "Enquanto o Museu da Gastronomia de Shunde explica a técnica histórica de dia, as casas de Zhuzazhou mostram sua aplicação logística na madrugada."
+    },
+    {
+      "id": "rel-gem03-095",
+      "origin": "HL-831",
+      "target": "HL-006",
+      "kind": "nearby",
+      "note": "Situada dentro dos quarteirões comerciais chineses históricos de Daowai (Barroco Chinês de Harbin)."
+    },
+    {
+      "id": "rel-gem03-096",
+      "origin": "SN-824",
+      "target": "BJ-871",
+      "kind": "same_theme",
+      "note": "Comparação entre duas grandes tradições de café da manhã da comunidade muçulmana Hui urbana: Sajinqiao em Xi'an (06:00) e Niujie em Pequim."
+    },
+    {
+      "id": "rel-gem03-097",
+      "origin": "YN-818",
+      "target": "GX-812",
+      "kind": "same_theme",
+      "note": "Dois mercados matinais não turísticos do sudoeste/sul chinês com riqueza incomum de ingredientes fermentados, raízes e lanches regionais (Kunming e Liuzhou)."
+    },
+    {
+      "id": "rel-gem03-098",
+      "origin": "HL-831",
+      "target": "HL-828",
+      "kind": "complements",
+      "note": "Dois rituais alimentares termicamente opostos de inverno em Harbin: comer ao ar livre às 05:30 em Hongzhuan e sorvete artesanal de -25 °C em Daowai."
+    },
+    {
+      "id": "rel-gem03-099",
+      "origin": "GD-833",
+      "target": "GZ-813",
+      "kind": "same_theme",
+      "note": "Cultura gastronômica chinesa de madrugada após a meia-noite: congee de abatedouro fresco em Shunde e caldos fermentados até 03:00 em Guiyang."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-sensory-mornings-and-midnight-food",
+      "name": "A China Sensorial: Mercados da Alvorada, Madrugadas e Sabores Fermentados",
+      "kind": "thematic",
+      "members": [
+        "BJ-871",
+        "SN-824",
+        "YN-818",
+        "GX-812",
+        "GD-833",
+        "HL-831",
+        "HB-815",
+        "JS-820",
+        "HL-828"
+      ]
+    }
+  ]
+}

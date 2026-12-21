@@ -9,5 +9,6 @@ generated: true
 [[GS|Gansu]]
 
 - [[GS-003|Colinas multicoloridas de Zhangye]]
+- [[GS-816|Grande Cânion Pingshanhu e Paisagem Invernal de Danxia em Zhangye (Neve sobre Estratos Cretáceos)]]
 
 [[Portal|Voltar ao início]]

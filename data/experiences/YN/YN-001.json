@@ -50,17 +50,20 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Qua–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira (exceto ajustes especiais de feriado)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
@@ -161,6 +164,19 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "url": "https://www.bendibao.com/",
+      "title": "Fechamento duplo semanal (segunda e terça), gratuidade e reserva via mini-programa no Alipay",
+      "publisher": "Bendibao / Icity.ly",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -168,7 +184,8 @@
   "notes": [
     "Beijing Lu, 913. Houve reabertura após obras em novembro de 2025. Confirmar horários, acesso às plataformas e possibilidade de observar os rodados sem ultrapassar barreiras.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência da estação ferroviária Kunming Norte. Confirmar a entrada separadamente."
+    "Referência da estação ferroviária Kunming Norte. Confirmar a entrada separadamente.",
+    "Dimensão B4 (2026-12-21): ATENÇÃO AO CALENDÁRIO — fecha às SEGUNDAS E TERÇAS-FEIRAS! Reserva gratuita pelo mini-programa do ALIPAY ('云南铁路博物馆') até 7 dias antes; aceita passaporte na inspeção."
   ],
   "active": true
 }

@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-820",
+  "name": {
+    "pt": "Trens Lentos Comunitários 5633/5634 da Velha Ferrovia Chengdu–Kunming (Daliangshan · Puxiong ↔ Panzhihua)",
+    "en": "Old Chengdu–Kunming Railway Community Slow Train 5633/5634",
+    "zh": "成昆铁路老线公益慢火车（5633/5634次）",
+    "pinyin": "Chéngkūn Tiělù Mànhuǒchē"
+  },
+  "entity_type": "route",
+  "region_id": "SC",
+  "city_id": "panzhihua",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Serviço ferroviário lento de interesse social ('trem verde' a menos de 40 km/h e tarifa popular congelada há décadas) percorrendo 376 km da histórica ferrovia de montanha Chengdu–Kunming (1970) entre Puxiong e Panzhihua Sul via Xichang e o Passo Shamalada nas Montanhas Daliang.",
+  "description": "Enquanto os trens-bala da nova linha duplicada cruzam túneis profundos em minutos, os trens lentos 5633/5634 (e o par complementar 5619/5620 Emei–Puxiong) seguem parando em dezenas de vilarejos da etnia Yi pelas encostas vertiginosas da Velha Ferrovia Chengdu–Kunming — contando até com vagões adaptados para estudantes ('vagão de estudos') e para pequenos produtores levarem cestos e animais ao mercado. No inverno, o contraste climático vai da neve nos altos de Shamalada ao sol seco de Panzhihua.",
+  "historical_context": "Construída entre 1958 e 1970 no contexto da Terceira Frente através de uma zona sísmica e geológica classificada então como quase intransponível, a Velha Chengdu–Kunming tornou-se símbolo máximo da engenharia ferroviária de montanha chinesa do século XX.",
+  "why_visit": "Une engenharia ferroviária histórica da Terceira Frente, paisagens de cânion em fevereiro e etnografia viva dentro de um trem público real sem cenografia turística.",
+  "personal_relevance": null,
+  "highlights": [
+    "376 km pela clássica ferrovia montanhosa de 1970 (<40 km/h de média, cruzando o Passo Shamalada)",
+    "Antropologia viva em movimento: vagões de estudantes e feira agrícola de moradores Yi",
+    "Operação contínua no inverno com passagens baratas via China Railway 12306"
+  ],
+  "categories": [
+    "transport",
+    "engineering",
+    "society",
+    "daily",
+    "mountains"
+  ],
+  "tags": [
+    "trem-lento",
+    "chengdu-kunming",
+    "terceira-frente",
+    "daliangshan",
+    "etnografia"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 6.0,
+    "deep_dive": 10.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 10,
+    "maximum": 35,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Serviço ferroviário diário regular (verificar horários atualizados dos trens 5633/5634 ou 5619/5620 no 12306).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; em fevereiro, contrastes nítidos entre picos nevados em Daliangshan e vales ensolarados próximos a Panzhihua."
+    ],
+    "best_time": "Embarcar em trecho parcial diurno entre Xichang e Puxiong (ou Emei–Puxiong no 5619) conferindo o 12306 antes.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.chinadaily.com.cn/",
+      "title": "China Daily & Xinhua — Chengdu–Kunming Slow Trains 5633/5634 & 5619/5620",
+      "publisher": "China Daily / Xinhua",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Bilhete comprável com passaporte pelo app/site oficial 12306 ou Trip.com."
+  ],
+  "active": true
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-832",
+  "name": {
+    "pt": "Navegação Noturna pelo Rio das Pérolas (Guangzhou · Shamian ↔ Torre de Cantão)",
+    "zh": "广州珠江夜游",
+    "en": "Pearl River Night Cruise (Guangzhou)",
+    "pinyin": "Guangzhou Zhujiang Yeyou"
+  },
+  "entity_type": "activity",
+  "region_id": "GD",
+  "city_id": "guangzhou",
+  "base_city_id": "guangzhou",
+  "parent_id": null,
+  "summary": "Travessia noturna pelo leito histórico e futurista do Rio das Pérolas em Cantão — passando pelas arcadas coloniais da Ilha Shamian, pontes metálicas treliçadas e o eixo luminoso de Zhujiang New Town.",
+  "description": "Partindo de píeres como Tianzi ou Dashatou, o trajeto noturno percorre a curva do Rio das Pérolas onde se justapõem quatro eras arquitetônicas de Guangzhou: os blocos da Ilha Shamian e o Hotel White Swan (1983), a Ponte Haizhu em treliça de aço de 1933, armazéns portuários e o eixo vertical de luzes de Zhujiang New Town com a Torre de Cantão. Clima temperado em fevereiro permite permanecer no convés superior aberto sem desconforto térmico.",
+  "historical_context": "Principal corredor fluvial comercial do sul da China desde a Era das Treze Feitorias em Cantão.",
+  "why_visit": "Contraste noturno confortável de inverno (~15–20 °C em fevereiro) sintetizando arquitetura portuária de 1933, modernismo de 1983 e skylines contemporâneos.",
+  "personal_relevance": "Leitura urbana noturna ao nível do rio complementando o White Swan (GD-831) e o horizonte cyberpunk sul-chinês.",
+  "highlights": [
+    "Vista integrada da Ilha Shamian, Hotel White Swan, Ponte Haizhu (1933) e Torre de Cantão",
+    "Clima ameno de fevereiro permite permanecer no convés superior aberto à noite",
+    "Tarifas variáveis entre convés simples (~48–100 CNY) e cabines panorâmicas"
+  ],
+  "categories": [
+    "night",
+    "urbanism",
+    "architecture",
+    "transport",
+    "photography"
+  ],
+  "tags": [
+    "珠江夜游",
+    "Rio das Pérolas",
+    "Guangzhou",
+    "arquitetura noturna"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.25,
+    "deep_dive": 2
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 48,
+    "maximum": 228,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Partidas noturnas regulares entre ~18:30 e 22:00 dependendo do píer",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno (fev): período do Ano Novo Chinês gera ALTA DEMANDA no sul — comprar bilhetes com antecedência especialmente em fevereiro de 2027."
+    ],
+    "best_time": "Partida por volta das 19:30–20:00 no Píer Tianzi ou Dashatou para pegar iluminação total e menor vento",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.zjyeyou.com/",
+      "title": "Faixa oficial de tarifas (48–228 CNY), píeres e demanda de fevereiro/Ano Novo Lunar no Pearl River Cruise",
+      "publisher": "Pearl River Night Cruise Official / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.seasonality",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha China Noturna (G3-B014). Reservar assentos em convés aberto previamente sobretudo se coincidir com o período de Ano Novo Chinês em fevereiro de 2027."
+  ],
+  "active": true
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "JX-817",
+  "name": {
+    "pt": "Museu da Cerâmica Chinesa e Área Folclórica dos Fornos Antigos de Jingdezhen",
+    "zh": "景德镇中国陶瓷博物馆与古窑民俗博览区",
+    "en": "Jingdezhen China Ceramics Museum & Ancient Kiln Folk Expo Area",
+    "pinyin": "Jingdezhen Zhongguo Taoci Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JX",
+  "city_id": "jingdezhen",
+  "base_city_id": "jingdezhen",
+  "parent_id": null,
+  "summary": "Dois pilares complementares da 'Capital Mundial da Porcelana' em Jiangxi: o grande museu nacional 1ª classe gratuito sobre química e evolução de esmaltes/fornos + o parque vivo dos fornos tradicionais a lenha em funcionamento.",
+  "description": "Enquanto `JX-001` (Fornos Imperiais de Taoyangli) concentra-se nas ruínas escavadas exclusivas para a corte imperial Ming–Qing, o roteiro completo da engenharia cerâmica em Jingdezhen exige cruzar estes dois polos: no moderno Museu da Cerâmica Chinesa (gratuito mediante reserva rigorosa com 5 dias de antecedência), acompanham-se 10.000 anos de tecnologia de argilas caulínicas, altas temperaturas de vitrificação e os célebres esmaltes monocromáticos ('azul celeste Ru', 'vermelho cobre', 'qingbai') além do popular Arhat contemplativo Ming ('Wuyufo'). Já no Parque dos Fornos Antigos (pago, ~95–100 CNY), artesãos veteranos operam em sequência ao vivo etapas de decantação, torneamento e fornos tipo 'ovo' (Zhengyao) de lenha de pinho.",
+  "historical_context": "A produção cerâmica sistemática em Jingdezhen ultrapassa um milênio, consolidando a maior divisão pré-industrial de trabalho técnico da era Ming–Qing antes da Revolução Industrial europeia.",
+  "why_visit": "Mostra engenharia de materiais cerâmicos de alta temperatura e cadeia de montagem artesanal dividida em dezenas de especialistas.",
+  "personal_relevance": "Leitura de processo produtivo e ciência de materiais vitrificados impossível de captar apenas olhando vasos soltos em museus enciclopédicos.",
+  "highlights": [
+    "Museu da Cerâmica: entrada gratuita, exige disputa pontual de reserva 5 dias antes ('Changyou Jingdezhen'); fecha às segundas",
+    "Fornos Antigos ('Guyao'): demonstração ao vivo de todas as oficinas manuais de porcelana e arquitetura de forno (~95–100 CNY)",
+    "Fator atenção para passaporte estrangeiro: catracas do Museu da Cerâmica usam Shenfenzheng; usar balcão manual com passaporte mediante reserva/consulta prévia"
+  ],
+  "categories": [
+    "industry",
+    "technology",
+    "art",
+    "imperial",
+    "architecture"
+  ],
+  "tags": [
+    "中国陶瓷博物馆",
+    "古窑",
+    "Jingdezhen",
+    "porcelana"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 4.0,
+    "recommended": 6.0,
+    "deep_dive": 8.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Museu Cerâmica: Ter–Dom 09:00–17:00 (entra até 16:30). Fornos Antigos: ~08:00–17:30 (entra até 16:30)",
+    "closed_days": [
+      "Museu da Cerâmica fecha às segundas-feiras (Fornos Antigos abrem diariamente)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.jdz.gov.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro ameno/chuvoso em Jiangxi; Museu pode esgotar cotas rapidamente se coincidir com férias de inverno/Ano Novo Chinês."
+    ],
+    "best_time": "Reservar o Museu da Cerâmica exatamente 5 dias antes (janelas 08:00/12:00/18:00) e combinar no dia seguinte com Fornos Antigos + Taoyangli à noite",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.jdz.gov.cn/",
+      "title": "Regras oficiais de reserva com 5 dias de antecedência ('畅游景德镇'), gratuidade, fechamento de segunda-feira e janela de portaria",
+      "publisher": "Portal Municipal de Jingdezhen / Sohu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
+    },
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Horário e tarifa (~95–100 CNY) da Área dos Fornos Antigos de Jingdezhen",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Ofícios (G3-B028). Estrangeiros devem confirmar previamente pelo telefone/hotel como validar reserva no mini-programa caso o formulário restrinja dígitos ao ID chinês."
+  ],
+  "active": true
+}

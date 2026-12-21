@@ -50,17 +50,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Até 30/04/2027, 9h–16h30. Entrada até 16h.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (corte 16:30)",
     "closed_days": [
-      "Segunda-feira, salvo feriados oficiais."
+      "Segunda-feira (exceto feriados)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
@@ -131,13 +131,26 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Shenyang 9.18 Historical Museum — horário Ter–Dom 09:00–17:00 e reserva gratuita",
+      "publisher": "Qunar / 918 Museum",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Conteúdo potencialmente perturbador. Separar a cronologia da interpretação oficial e confirmar acesso à praça em dias de gelo.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Gem-03 Dimensão B2: gratuito mediante reserva online antecipada em Shenyang."
   ],
   "active": true
 }

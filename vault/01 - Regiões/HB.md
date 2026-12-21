@@ -26,5 +26,11 @@ O Yangtzé oferece dois laboratórios públicos de engenharia, as travessias de 
 - [[HB-820|Museu de Jingzhou e Muralhas Antigas do Reino de Chu]]
 - [[HB-821|Museu de Suizhou e Sítio Arqueológico da Tumba do Marquês Yi de Zeng (433 a.C.)]]
 - [[HB-822|Parque Nacional da Mina de Ferro de Daye (Maior Cratera de Mineração a Céu Aberto da Ásia)]]
+- [[HB-823|Museu e Parque Arqueológico de Panlongcheng (Wuhan)]]
+- [[HB-824|Museu da Antiga Mina de Cobre de Tonglushan (Novo Pavilhão · Daye)]]
+- [[HB-825|Pavilhão Guanyin na Rocha Submersa do Rio Yangtzé (Ezhou)]]
+- [[HB-826|Museu Mineralógico e Paleontológico Yifu da Universidade de Geociências (Wuhan)]]
+- [[HB-827|Complexo Arquitetônico Taoísta de Wudangshan (Zixiao, Nanyan e Pico Dourado Taihegong)]]
+- [[HB-828|Museu do Automóvel Dongfeng em Shiyan (Segunda Fábrica e Terceira Frente)]]
 
 [[Portal|Voltar ao início]]

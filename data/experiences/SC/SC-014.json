@@ -43,15 +43,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 98,
+    "maximum": 168,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Temporada do Festival da Primavera (fev 2027): portões ~16:00–23:30 (acendimento das lanternas ~18:00). ATENÇÃO: tradicionalmente FECHA NA VÉSPERA DO ANO NOVO LUNAR (05/02/2027)!",
+    "closed_days": [
+      "Véspera do Ano Novo Chinês (fechamento recorrente para manutenção antes da abertura no Dia 1 Lunar)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
@@ -120,13 +122,27 @@
       ],
       "source_type": "official",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "url": "https://www.lyriktrip.com/",
+      "title": "Tarifas de pico ~168 CNY vs. ~118 CNY, acendimento às 18:00 e fechamento recorrente na véspera do Ano Novo Chinês",
+      "publisher": "LyrikTrip / QQ / CQNews",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Não presumir calendário.",
-    "Revalidar datas, horários, endereço da edição, ingressos, transporte de retorno e aceitação do passaporte. Foto de edição anterior."
+    "Revalidar datas, horários, endereço da edição, ingressos, transporte de retorno e aceitação do passaporte. Foto de edição anterior.",
+    "Dimensão B4 (2026-12-21): Pico tarifário de Ano Novo Chinês em torno de 168 CNY adulto (fora do pico ~118 CNY); lotes costumam esgotar com antecedência, exigindo compra online prévia."
   ],
   "active": true
 }

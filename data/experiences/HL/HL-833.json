@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "HL-833",
+  "name": {
+    "pt": "Museu Histórico da Universidade Tecnológica de Harbin (Sede Externa — Engenharia Sino-Soviética e Férias de Inverno)",
+    "zh": "哈尔滨工业大学博物馆（校外公司街馆区）",
+    "en": "Harbin Institute of Technology (HIT) Museum",
+    "pinyin": "Haerbin Gongye Daxue Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HL",
+  "city_id": "harbin",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Sede externa histórica da HIT em Nangang (Rua Gongsi nº 59, edifício de 1906 que já foi Consulado Russo) aberta também durante férias de inverno com ingresso gratuito e reserva separada do campus — contando a formação técnica do Nordeste.",
+  "description": "Diferente do Museu Aeroespacial de foguetes localizado dentro do campus principal fechado de engenharia (`HL-004`), o Museu Histórico da Universidade Tecnológica de Harbin ocupa um belo edifício de estilo russo de 1906 na Rua Gongsi nº 59 (antigo Consulado Geral Russo conectado à época da Ferrovia Oriental Chinesa!). Nele se acompanha a história real da transferência pedagógica soviética nos anos 1950 ('o berço de engenheiros' da China Popular), laboratórios antigos de automação e instrumentação, máquinas pioneiras de solda, robótica espacial e formação dos quadros técnicos que construíram as fábricas de Harbin, Changchun e Daqing. Durante as férias de inverno escolares de fevereiro, fecha apenas 3 dias no Ano Novo (véspera, 1º e 2º dias lunares) e abre inclusive às segundas-feiras!",
+  "historical_context": "Edifício de 1906 construído durante a gestão russa de Harbin e integrado à história da HIT (fundada em 1920 como Escola Ferroviária Sino-Russa de Harbin).",
+  "why_visit": "Liga arquitetura russa da Ferrovia Oriental à genealogia exata da engenharia de automação, controle e aeroespacial chinesa no século XX.",
+  "personal_relevance": "Descoberta altamente específica em Harbin que funciona como extensão intelectual de `HL-004` e explica as origens de engenharia da Manchúria.",
+  "highlights": [
+    "Sede na Rua Gongsi nº 59 (antigo edifício russo de 1906) fora dos portões principais da universidade",
+    "Gratuito mediante reserva separada no WeChat oficial da HIT ('校园参观预约') aceitando PASSAPORTE",
+    "Política especial de férias de inverno (fev): NÃO fecha às segundas! Fecha apenas véspera + dias 1 e 2 do Ano Novo Lunar; 08:30–17:00"
+  ],
+  "categories": [
+    "engineering",
+    "science",
+    "architecture",
+    "automation",
+    "communism"
+  ],
+  "tags": [
+    "哈工大博物馆",
+    "Harbin",
+    "engenharia soviética",
+    "Manchúria"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Férias de inverno (fev): 08:30–17:00 diariamente incluindo segundas-feiras (última entrada 16:30)",
+    "closed_days": [
+      "Véspera do Ano Novo Lunar + 1º e 2º dias do Ano Novo Chinês (em 2027: ~05–07 de fevereiro)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.hit.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Excelente opção indoor em Harbin justamente quando outros museus fecham às segundas-feiras durante fevereiro."
+    ],
+    "best_time": "Qualquer dia entre 08:30 e 16:00 a partir do 3º dia do Ano Novo Lunar com reserva via passaporte no sistema HIT",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.hit.edu.cn/",
+      "title": "Gratuidade, cancelamento do fechamento às segundas nas férias de inverno, exceção apenas nos 3 dias do Ano Novo e suporte para passaporte no sistema",
+      "publisher": "Harbin Institute of Technology / GMW / HLJNews",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access",
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria & Engenharia (G3-B030). Lembrar que o Museu Histórico (Rua Gongsi) exige reserva separada da entrada de campus do Museu Aeroespacial (`HL-004`)."
+  ],
+  "active": true
+}

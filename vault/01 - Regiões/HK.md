@@ -44,5 +44,8 @@ Do convés do Star Ferry, procure as passarelas que costuram Central. Em terra, 
 - [[HK-820|Bonde do Pico (Peak Tram — Engenharia Funicular de 1888, 6ª Geração)]]
 - [[HK-821|PMQ · Antigos Alojamentos de Policiais Casados (Modernismo Utilitário de 1951)]]
 - [[HK-822|Museu do Patrimônio de Hong Kong · Mostra 25 Anos do HKFA (até 29/03/2027)]]
+- [[HK-823|Prefeitura de Hong Kong (City Hall · Modernismo de 1962)]]
+- [[HK-824|Edifício Murray (The Murray · Brutalismo Climático de 1969)]]
+- [[HK-825|Museu da Habitação Pública Mei Ho House (Shek Kip Mei · Bloco H de 1954)]]
 
 [[Portal|Voltar ao início]]

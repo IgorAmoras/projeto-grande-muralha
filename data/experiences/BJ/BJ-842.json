@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Sessões diárias tipicamente no fim da tarde e à noite (18h30–21h30) e matinês de fim de semana, conforme calendário mensal.",
+    "opening_hours": "Conforme sessões na grade de Taopiaopiao / app China Film Archive (Xiaoxitian e Baiziwan); retirar bilhete em máquina local 30–40 min antes.",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.cfa.org.cn/",
@@ -94,13 +94,39 @@
         "description",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.cfa.org.cn/",
+      "title": "China Film Archive Xiaoxitian — bilheteria oficial via Taopiaopiao e guia de legendagem",
+      "publisher": "China Film Archive",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
+    },
+    {
+      "url": "https://www.cfa.org.cn/",
+      "title": "Fluxo oficial de compra pelo Taopiaopiao/app CFA, antecedência de 30–40 min na retirada de ingresso e alerta de legendas",
+      "publisher": "China Film Archive / Sohu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_url",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 3 Wenhuiyuan Road, Haidian (海淀区文慧园路3号). Metrô Linha 2 Jishuitan saída A. Ingressos via Taopiaopiao ou app oficial da CFA.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Gem-03 Dimensão B: compra antecipada pela plataforma Taopiaopiao (exibe clássicos internacionais no áudio original com legendas majoritariamente em chinês; conferir idioma antes em sessões disputadas que esgotam rápido).",
+    "Dimensão B3 (2026-12-21): Ingressos saem em lotes semanais pelo Taopiaopiao ou app CFA; estrangeiros podem pagar com cartão internacional em Alipay/WeChat, mas precisam atentar que sessões de arte estrangeiras e restaurações normalmente trazem legenda apenas em chinês."
   ],
   "active": true
 }

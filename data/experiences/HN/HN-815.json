@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "HN-815",
+  "name": {
+    "pt": "Centro Nacional de Supercomputação em Changsha (Sistema Tianhe)",
+    "zh": "国家超级计算长沙中心",
+    "en": "National Supercomputing Center in Changsha",
+    "pinyin": "Guojia Chaoji Jisuan Changsha Zhongxin"
+  },
+  "entity_type": "museum",
+  "region_id": "HN",
+  "city_id": "changsha",
+  "base_city_id": "changsha",
+  "parent_id": null,
+  "summary": "Infraestrutura computacional de alta performance ligada à série Tianhe e ao novo sistema Tianhe de 1000P AI Flops na Universidade de Hunan; visitação presencial restrita a agendamento prévio.",
+  "description": "Localizado no campus da Universidade de Hunan aos pés da Montanha Yuelu, abriga a geração atual do supercomputador Tianhe voltada a cálculo científico, dinâmica de fluidos, clima e processamento de inteligência artificial. Possui corredor expositivo de visitação institucional e gêmeo digital VR.",
+  "historical_context": "Terceiro centro nacional de supercomputação aprovado na China (2010), operado em cooperação com a Universidade de Hunan e a NUDT (berço histórico da arquitetura Tianhe).",
+  "why_visit": "Ponto simbólico da história da supercomputação nacional chinesa, embora sua natureza de data center ativo restrinja visitantes individuais não convidados.",
+  "personal_relevance": "Alto interesse em computação e IA; documentar claramente o bloqueio operacional para entrada avulsa.",
+  "highlights": [
+    "Sistemas Tianhe de computação científica e aceleração para IA",
+    "Integração ao histórico eixo universitário da Montanha Yuelu",
+    "Presença da memória da NUDT e da supercomputação em Hunan"
+  ],
+  "categories": [
+    "ai",
+    "technology",
+    "science",
+    "engineering"
+  ],
+  "tags": [
+    "超级计算",
+    "Tianhe",
+    "Changsha",
+    "acesso restrito"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Mediante agendamento institucional / científico antecipado",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "year_round"
+    ],
+    "best_time": "Apenas via contato acadêmico ou visita técnica oficial",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "ATENÇÃO OPERACIONAL: trata-se de centro ativo de processamento científico e não de museu aberto ao turismo avulso; turistas sem carta-convite ou grupo pré-aprovado não têm acesso à sala de máquinas."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://nscc.hnu.edu.cn/",
+      "title": "Portal oficial do Centro Nacional de Supercomputação de Changsha (HNU)",
+      "publisher": "National Supercomputing Center in Changsha",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "foreign_visitor_access",
+        "reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

@@ -23,5 +23,10 @@ No sul, siga a água entre floresta, aldeia e arrozal. Mais ao norte, observe co
 - [[YN-813|Garganta do Salto do Tigre (Desfiladeiro do Rio Jinsha no Inverno Seco)]]
 - [[YN-814|Três Pagodes do Templo Chongsheng em Dali (Reinos Nanzhao e Dali)]]
 - [[YN-815|Museu Provincial de Yunnan (Civilização do Bronze de Dian e Reinos Nanzhao–Dali)]]
+- [[YN-816|Trem Panorâmico da Montanha Nevada do Dragão de Jade (Inaugurado Fev/2025 · Lijiang)]]
+- [[YN-817|Parque Geológico Vulcânico e Fontes Ferventes Rehai de Tengchong (Yunnan)]]
+- [[YN-818|Mercado Agrícola e Botânico Zhuanxin (Kunming)]]
+- [[YN-819|Reserva Nacional de Gaoligongshan (Setor Baihualing — Observação de Aves e Normativa para Estrangeiros)]]
+- [[YN-820|Sítio Histórico e Museu da Universidade Associada do Sudoeste (Xinan Lianda) em Kunming]]
 
 [[Portal|Voltar ao início]]

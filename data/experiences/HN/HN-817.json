@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "HN-817",
+  "name": {
+    "pt": "Sistema de Trânsito Ferroviário Virtual Autônomo 'ART / Zhigui' em Zhuzhou",
+    "zh": "株洲智能轨道快运系统（智轨）",
+    "en": "Zhuzhou Autonomous Rail Rapid Transit (ART)",
+    "pinyin": "Zhuzhou Zhigui"
+  },
+  "entity_type": "route",
+  "region_id": "HN",
+  "city_id": "zhuzhou",
+  "base_city_id": "changsha",
+  "parent_id": null,
+  "summary": "Primeiro sistema comercial no mundo de 'veículo ferroviário virtual sobre pneus' desenvolvido pela CRRC Zhuzhou: composições biarticuladas de 32 m seguem faixas ópticas pintadas no asfalto por fusão sensorial sem trilhos de aço.",
+  "description": "Em operação comercial pelas grandes avenidas de Zhuzhou (o berço nacional da eletrônica de tração e locomotivas elétricas CRRC), os veículos ART ('Autonomous Rail Rapid Transit', 'Zhigui') combinam três carros articulados bidirecionais de 32 metros com eixos esterçantes em todas as rodas — controlados por visão computacional, sensores inerciais e malha de direcionamento multieixo para manter a trajetória exata sobre uma 'via virtual' pintada no asfalto urbano sem necessidade de assentar trilhos ou catenária.",
+  "historical_context": "Inventado pelo Instituto CRRC Zhuzhou Electric Locomotive Research e lançado comercialmente em linha piloto em Zhuzhou em 2018 antes de ser exportado para várias cidades chinesas e internacionais.",
+  "why_visit": "Um engenheiro de Controle e Automação pode pagar tarifa comum de transporte urbano (poucos yuans) e andar ao lado da cabine observando controle de seguimento de trajetória multieixo em tráfego misto real.",
+  "personal_relevance": "Aderência total a sistemas dinâmicos, controle acoplado multi-articulação ('path-following over virtual rails') e engenharia ferroviária contemporânea em Hunan.",
+  "highlights": [
+    "Primeiro sistema comercial mundial de 'trem sem trilhos' por seguimento óptico de faixa",
+    "Engenharia multieixo esterçante bidirecional desenvolvida pelo polo CRRC Zhuzhou",
+    "Uso diário real em avenida urbana acessível por bilhete comum de trânsito local"
+  ],
+  "categories": [
+    "automation",
+    "transport",
+    "engineering",
+    "technology",
+    "urbanism"
+  ],
+  "tags": [
+    "株洲智轨",
+    "controle autônomo",
+    "CRRC",
+    "transporte urbano"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.75,
+    "recommended": 1.25,
+    "deep_dive": 2
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 2,
+    "maximum": 5,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Operação regular diária de transporte urbano em Zhuzhou (~06:30–21:30)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; bate-volta ferroviário rápido a partir de Changsha pela linha interurbana Changzhutan."
+    ],
+    "best_time": "Combinar em Zhuzhou com visita ao Centro China Power Valley da CRRC (HN-814)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.voc.com.cn/",
+      "title": "Reportagens oficiais sobre tecnologia de trilho virtual e operação comercial do Zhuzhou ART",
+      "publisher": "Hunan Online / Rednet / CRRC",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha A China das Máquinas & Ferroviária (G3-B021). Tarifa de transporte coletivo padrão ~2 CNY por trecho."
+  ],
+  "active": true
+}

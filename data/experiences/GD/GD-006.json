@@ -54,17 +54,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 10,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 08:30–18:00 (última entrada 17:30). Shows de dança do leão e artes marciais no Salão Huang Feihong tipicamente às 10:00, 14:15 e 15:30 (suspensos em caso de chuva).",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
@@ -169,6 +169,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.foshanplus.com/",
+      "title": "Horário 08:30–18:00, tarifa 20 CNY cobrindo Salão Yip Man + Wong Fei-hung e horários das 3 sessões marciais diárias",
+      "publisher": "Foshan Plus / Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -176,7 +188,8 @@
   "notes": [
     "Reportagem do verão de 2026 indicava ingresso comum de 20 CNY e três sessões no pátio do memorial. Conferir o calendário de inverno, condições com chuva e acesso às salas. A visita inclui os dois memoriais na estimativa. Não há aula de luta confirmada.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Dimensão B5 (2026-12-21): Tarifa adulta 20 CNY (inclui Salão Yip Man/Ye Wen e Memorial Wong Fei-hung sem cobrança adicional); metrô Guangfo Linha 'Zumiao' saída D."
   ],
   "active": true
 }

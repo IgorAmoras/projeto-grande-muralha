@@ -1,0 +1,593 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "cangzhou",
+      "name": "Cangzhou",
+      "zh": "沧州",
+      "region_id": "HE"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SH-847",
+      "name": {
+        "pt": "Museu do Esporte de Xangai (Memória Jingwu e Esporte Moderno)",
+        "zh": "上海体育博物馆",
+        "en": "Shanghai Sports Museum",
+        "pinyin": "Shanghai Tiyu Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Museu gratuito sem exigência de reserva instalado no histórico Edifício dos Esportes de 1928 em frente ao Parque do Povo, cobrindo a Associação Atlética Jingwu, artes marciais modernas e esportes olímpicos chineses.",
+      "description": "Nos andares 1 a 3 da Nanjing West Rd nº 150 (o antigo Foreign YMCA / Edifício dos Esportes da era republicana), apresenta quatro salões temáticos dedicados à história da educação física moderna na China, aos arquivos da Associação Jingwu em Xangai, ao desenvolvimento das artes marciais regulamentadas ('Guoshu' / 'Wushu') no século XX e a objetos atléticos de competição.",
+      "historical_context": "Mantido pelo Bureau de Esportes de Xangai num edifício histórico próximo ao antigo Hipódromo (Praça do Povo); funciona como alternativa aberta e estável enquanto a sede histórica privada da Jingwu em Hongkou passa por uso restrito/reformas.",
+      "why_visit": "Substitui o mito cinematográfico da Jingwu pela documentação institucional real da modernização corporal chinesa entre 1910 e o século XXI.",
+      "personal_relevance": "Forte contexto histórico de artes marciais modernas e história social em localização facílima no centro de Xangai.",
+      "highlights": [
+        "Entrada gratuita atualmente sem necessidade de agendamento prévio",
+        "História institucional da Associação Atlética Jingwu (fundada em 1910 em Xangai)",
+        "Edifício histórico de 1928 na Nanjing West Rd nº 150"
+      ],
+      "categories": [
+        "martial_arts",
+        "politics",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "上海体育博物馆",
+        "Jingwu",
+        "artes marciais modernas",
+        "Xangai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.25
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:30–16:30 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; ótimo programa diurno aquecido no centro de Xangai."
+        ],
+        "best_time": "Manhã em dia útil (combinável a pé com o Museu dos Artesãos na Xizang Rd)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://sh.bendibao.com/",
+          "title": "Regras atuais de entrada gratuita sem reserva e horários do Museu do Esporte de Xangai",
+          "publisher": "Shanghai Bendibao / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Marcial (G3-B015). Também documenta que a antiga sede da Jingwu na Sichuan North Rd 1702 em Hongkou atua como centro interno/patrimonial sujeito a manutenção variável."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "TJ-816",
+      "name": {
+        "pt": "Memorial Huo Yuanjia e Vila Jingwu (Tianjin · Xiqing)",
+        "zh": "天津霍元甲纪念馆（精武镇小南河村）",
+        "en": "Huo Yuanjia Memorial Hall & Jingwu Town",
+        "pinyin": "Tianjin Huo Yuanjia Jinianguan"
+      },
+      "entity_type": "museum",
+      "region_id": "TJ",
+      "city_id": "tianjin",
+      "base_city_id": "tianjin",
+      "parent_id": null,
+      "summary": "Aldeia natal de Huo Yuanjia em Xiqing preservando a antiga residência camponesa-marcial da família Huo e o memorial sobre a formação do estilo Mizongquan e do movimento nacional de artes marciais de 1910.",
+      "description": "Em Xiaonanhe (hoje Vila Jingwu, Xiqing, subúrbio oeste de Tianjin), preserva a modesta residência rural original da família Huo ao lado de um parque memorial que diferencia o personagem histórico real (mestre rural de Mizongquan que institucionalizou o ensino marcial aberto rompendo tabus de transmissão exclusivamente familiar) das dezenas de adaptações cinematográficas de Kung Fu produzidas em Hong Kong.",
+      "historical_context": "Huo Yuanjia nasceu em Xiaonanhe (1868) antes de fundar em 1910 a Associação Atlética Jingwu em Xangai pouco antes de sua morte.",
+      "why_visit": "Separa o mito patriótico cinematográfico da base material real de um mestre marcial rural do norte chinês no fim da Dinastia Qing.",
+      "personal_relevance": "Leitura crítica indispensável sobre nacionalismo chinês, linhagem Mizongquan e mitologia marcial moderna.",
+      "highlights": [
+        "Antiga residência rural da família Huo preservada em Xiaonanhe",
+        "Documentação da ruptura histórica do sigilo de clã rumo ao ensino público Jingwu",
+        "Acesso rápido em Xiqing nos arredores de Tianjin"
+      ],
+      "categories": [
+        "martial_arts",
+        "politics",
+        "imperial",
+        "society"
+      ],
+      "tags": [
+        "霍元甲",
+        "Jingwu",
+        "Mizongquan",
+        "Tianjin"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.75,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~08:00–16:30 (confirmar horários específicos de áreas internas no inverno)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): frio rural aberto nos arredores de Tianjin; combinar em bate-volta de manhã."
+        ],
+        "best_time": "Manhã a partir do centro de Tianjin antes de retornar para programação cultural da tarde",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.visitbeijing.com.cn/",
+          "title": "Dados de visitação do Memorial e Antiga Residência Huo Yuanjia em Jingwu Town (Tianjin)",
+          "publisher": "Visit Beijing / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Marcial (G3-B015). A casa histórica costuma ter acesso gratuito; checar taxa eventual em novos pavilhões adjuntos."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HE-814",
+      "name": {
+        "pt": "Cangzhou · Exposição de Artes Marciais e Tradição do Bajiquan em Mengcun",
+        "zh": "沧州博物馆武术文化展与孟村八极拳基地",
+        "en": "Cangzhou Martial Arts Exhibition & Mengcun Bajiquan",
+        "pinyin": "Cangzhou Wushu yu Mengcun Bajiquan"
+      },
+      "entity_type": "museum",
+      "region_id": "HE",
+      "city_id": "cangzhou",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Capital histórica do combate norte-chinês no corredor da Rota de Transporte Imperial (Cangzhou), abrigando galeria permanente gratuita de escolas marciais e o centro autônomo Hui de Mengcun — berço do Bajiquan.",
+      "description": "Situada a menos de 1 hora de trem-bala de Pequim na planície de Hebei, Cangzhou concentra dezenas de estilos tradicionais originados ao longo da antiga rota de comboios ('Biaoju') e escolas da minoria Hui. No Museu Municipal de Cangzhou (gratuito, Ter–Dom 09:00–17:00), a exposição permanente mapeia armas frias, manuais e estilos locais; a sudeste, o condado autônomo Hui de Mengcun abriga o centro internacional de transmissão e demonstração de Bajiquan (famoso por golpes explosivos de curta distância de cotovelo e ombro).",
+      "historical_context": "Mengcun é reconhecida nacionalmente como patrimônio imaterial e berço da linhagem Wu do Bajiquan há mais de três séculos (estilo historicamente associado também a guarda-costas imperiais e republicanos).",
+      "why_visit": "Alternativa fora do circuito turístico comercial de Shaolin para um praticante real de lutas de impacto entender biomecânica de curta distância e escoltas armadas Qing.",
+      "personal_relevance": "Forte paralelo técnico com o clinch, cotoveladas e geração de potência de curta distância estudados no Muay Thai.",
+      "highlights": [
+        "Galeria gratuita de artes marciais no Museu Municipal de Cangzhou",
+        "Tradição viva Hui do Bajiquan de curta distância em Mengcun (Hebei)",
+        "Acesso rápido em 50–60 min por trem-bala desde Pequim Sul"
+      ],
+      "categories": [
+        "martial_arts",
+        "society",
+        "imperial",
+        "daily"
+      ],
+      "tags": [
+        "沧州武术",
+        "八极拳",
+        "Mengcun",
+        "combate"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 4,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu de Cangzhou: Ter–Dom 09:00–17:00 (fechado segunda); centro de Mengcun exige agendamento prévio se visar aula ou observação",
+        "closed_days": [
+          "Segunda-feira (Museu de Cangzhou)"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; treinamentos matinais de rua/parque diminuem com vento intenso de fevereiro, mantendo aulas internas."
+        ],
+        "best_time": "Bate-volta de dia inteiro saindo de Pequim Sul em trem-bala",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.news.cn/",
+          "title": "Xinhua & Museu de Cangzhou — patrimônio marcial de Cangzhou e centro de Bajiquan em Mengcun",
+          "publisher": "Xinhua / Cangzhou Municipal Museum",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Marcial (G3-B015). Para participação em aula ou visita ao centro de treinamento de Mengcun, contatar previamente antes do deslocamento."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "FJ-815",
+      "name": {
+        "pt": "Templo Shaolin do Sul em Quanzhou (Encosta do Monte Qingyuan)",
+        "zh": "泉州南少林寺",
+        "en": "Quanzhou Southern Shaolin Temple",
+        "pinyin": "Quanzhou Nan Shaolinsi"
+      },
+      "entity_type": "monument",
+      "region_id": "FJ",
+      "city_id": "quanzhou",
+      "base_city_id": "quanzhou",
+      "parent_id": null,
+      "summary": "Sede costeira do Budismo e da linhagem marcial sul-chinesa ('Wuzuquan' / Punho dos Cinco Ancestrais) nas colinas de Quanzhou, diferenciando tradição literária-histórica Qing do templo reconstruído.",
+      "description": "Erguido no sopé leste da Montanha Qingyuan em Quanzhou (reconstruído em escala contemporânea a partir da década de 1990 sobre sítios locais tradicionalmente ligados ao lendário 'Shaolin do Sul' dos relatos marciais do sudeste), mantém entrada gratuita no complexo monástico, sala de exibição histórica das artes de Fujian ('Wuzuquan', Garça Branca e conexões com o karatê de Okinawa via porto de Quanzhou) e sessões programadas no pavilhão marcial.",
+      "historical_context": "Historicamente, o 'Shaolin do Sul' aparece em tradições orais e sociedades do sudeste a partir do século XVIII, enquanto Quanzhou documenta uma síntese técnica muito real no estilo Wuzuquan e na difusão marítima de artes de combate de Fujian até Ryukyu/Okinawa.",
+      "why_visit": "Permite ler criticamente a fronteira entre lenda literária ('Nan Shaolin') e linhagens reais documentadas de artes marciais do sul da China (Wuzuquan / Garça Branca) na cidade portuária da Rota da Seda Marítima.",
+      "personal_relevance": "História comparada de combate sul-chinês em clima muito mais ameno em fevereiro (~13–20 °C) do que Henan.",
+      "highlights": [
+        "Entrada gratuita ao complexo monástico na encosta leste do Monte Qingyuan",
+        "Conexão histórica do Wuzuquan de Fujian com linhagens marítimas até Okinawa",
+        "Clima invernal agradável em fevereiro na costa de Fujian"
+      ],
+      "categories": [
+        "martial_arts",
+        "buddhism",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "南少林",
+        "Wuzuquan",
+        "Quanzhou",
+        "linhagens marciais"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.75,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~08:00–18:00 (apresentações na sala marcial em horários específicos pagos à parte)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): clima suave e agradável em Quanzhou."
+        ],
+        "best_time": "Manhã combinada com outros templos multirreligiosos do centro antigo de Quanzhou",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://fz.bendibao.com/",
+          "title": "Gratuidade de acesso ao Templo Shaolin do Sul em Quanzhou e taxa avulsa de espetáculo",
+          "publisher": "Bendibao / Qunar Travel",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Marcial (G3-B015). IMPORTANTE: diferenciar a lenda popular de 'Nan Shaolin' das reconstruções arquitetônicas modernas dos anos 1990 e da história documentada do Wuzuquan de Fujian."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-870",
+      "name": {
+        "pt": "Treino Experimental de Sanda e Combate Moderno Chinês para Estrangeiros (Pequim)",
+        "zh": "北京现代散打与综合搏击馆短期体验",
+        "en": "Beijing Sanda & Modern Combat Gym Drop-in Experience",
+        "pinyin": "Beijing Sanda Boji Tiyan"
+      },
+      "entity_type": "activity",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Experiência participativa voltada a praticante de Muay Thai: academias contemporâneas em Chaoyang (Sanlitun / Guomao / Wangjing) oferecem aulas avulsas ('drop-in') ou particulares de Sanda chinês e sparring técnico com instrutores bilíngues.",
+      "description": "Enquanto escolas tradicionais internas em Dengfeng (como Tagou) atuam em regime fechado de internato esportivo juvenil sem visitação de turista avulso, clubes modernos de combate em Pequim — especialmente no eixo Chaoyang (Sanlitun, Guomao e Wangjing) — operam com aulas avulsas ('drop-in' / trial classes) e treinos particulares acessíveis a estrangeiros. Para um praticante de Muay Thai, treinar Sanda permite experimentar na prática a sintonia peculiar entre chutes baixos/laterais ('cetui'), bloqueio de chute seguido de projeção ('jietui shuifa') e trocas de ritmo sem joelhadas/cotoveladas do Muay Thai.",
+      "historical_context": "O Sanda moderno foi sistematizado a partir de 1979 como modalidade de contato pleno combinando golpes de punho/chute com projeções rápidas do Shuai Jiao chinês.",
+      "why_visit": "Responde diretamente ao perfil do viajante: trocar uma manhã de museu passivo por um treino técnico supervisado real com luta esportiva chinesa moderna em vez de show turístico.",
+      "personal_relevance": "Aderência máxima como praticante de Muay Thai interessado em experimentar Sanda real na China.",
+      "highlights": [
+        "Comparação prática direta em tatame/ringue entre clinches do Muay Thai e quedas/captura de chute do Sanda",
+        "Formato 'drop-in' ou aula particular em academias de Chaoyang com atendimento a estrangeiros",
+        "Ambiente climatizado indoor ideal para manter treino físico durante fevereiro de 2027"
+      ],
+      "categories": [
+        "martial_arts",
+        "daily",
+        "society",
+        "popular"
+      ],
+      "tags": [
+        "散打",
+        "Muay Thai vs Sanda",
+        "drop-in",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 400,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Aulas noturnas em dias úteis e horários diurnos aos fins de semana (agendamento prévio de sessão)",
+        "closed_days": [
+          "Possíveis fechamentos de 3 a 7 dias no feriado do Ano Novo Chinês (fev/2027)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): confirmar previamente por WeChat/Dianping quais academias de Chaoyang ficam abertas durante a semana do Ano Novo Chinês."
+        ],
+        "best_time": "Agendar sessão avulsa 1 semana antes por WeChat ou plataformas locais (Dianping / The Beijinger)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.thebeijinger.com/",
+          "title": "Panorama de clubes de Sanda, MMA e Muay Thai em Pequim (Chaoyang) com aulas experimentais para estrangeiros",
+          "publisher": "The Beijinger / Dianping listings",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Marcial (G3-B015). Faixa estimada entre aula experimental em grupo (~80–150 CNY) e treino particular 1-on-1 (~250–400 CNY); confirmar abertura na semana do Ano Novo Chinês e levar caneleira/bucal se fizer sparring leve."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-089",
+      "origin": "SH-847",
+      "target": "TJ-816",
+      "kind": "same_theme",
+      "note": "Eixo histórico fundador da Associação Jingwu (1910): da vila natal de Huo Yuanjia em Tianjin ao arquivo esportivo moderno de Xangai."
+    },
+    {
+      "id": "rel-gem03-090",
+      "origin": "HE-814",
+      "target": "TJ-816",
+      "kind": "same_historical_period",
+      "note": "Geografia norte-chinesa da planície de Hebei–Tianjin onde nasceram escolas de combate direto (Bajiquan de Mengcun e Mizongquan de Jingwu)."
+    },
+    {
+      "id": "rel-gem03-091",
+      "origin": "FJ-815",
+      "target": "HA-008",
+      "kind": "same_theme",
+      "note": "Comparação histórica entre o complexo norte de Songshan Shaolin em Henan e as tradições marciais costeiras de Fujian em Quanzhou."
+    },
+    {
+      "id": "rel-gem03-092",
+      "origin": "BJ-870",
+      "target": "HA-811",
+      "kind": "alternative_to",
+      "note": "Duas formas autênticas de vivenciar luta além de espetáculos: treino esportivo contemporâneo de contato Sanda em Pequim versus imersão tradicional de Taijiquan em Chenjiagou."
+    },
+    {
+      "id": "rel-gem03-093",
+      "origin": "FJ-815",
+      "target": "GD-006",
+      "kind": "same_theme",
+      "note": "Corredor marcial histórico do sul da China entre estilos de Fujian (Wuzuquan) e estilos cantoneses de Foshan (Wing Chun / Hung Gar)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-martial-arts-lineages",
+      "name": "A China Marcial: Linhagens Regionais, História Jingwu e Prática Real de Sanda",
+      "kind": "thematic",
+      "members": [
+        "SH-847",
+        "TJ-816",
+        "HE-814",
+        "FJ-815",
+        "BJ-870",
+        "HA-008",
+        "GD-006",
+        "HA-811"
+      ]
+    }
+  ]
+}

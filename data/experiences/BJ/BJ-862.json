@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-862",
+  "name": {
+    "pt": "Superfábrica de Veículos Elétricos da Xiaomi (Yizhuang)",
+    "zh": "小米汽车超级工厂",
+    "en": "Xiaomi EV Super Factory",
+    "pinyin": "Xiaomi Qiche Chaoji Gongchang"
+  },
+  "entity_type": "activity",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Planta automatizada em Pequim E-Town com tours públicos gratuitos por oficinas de megafundição (hypercasting), estamparia, soldagem robótica e montagem de baterias.",
+  "description": "Situada em Yizhuang (Huanjing Rd 21), a fábrica abriu visitas públicas regulares por agendamento/sorteio no aplicativo Xiaomi EV. O roteiro inclui o showroom tecnológico e observação guiada das seis oficinas centrais de manufatura automatizada: fundição sob pressão integrada de grande porte, estamparia, carroceria robotizada ('lights-out' / alta automação), pintura, montagem final e linha de pacotes de bateria.",
+  "historical_context": "Inaugurada entre 2023 e 2024 como símbolo da transição chinesa de eletrônicos de consumo para manufatura automotiva elétrica e automação industrial em Pequim.",
+  "why_visit": "Poucas linhas chinesas de manufatura automatizada de última geração aceitam visitantes comuns em escala regular e gratuita.",
+  "personal_relevance": "Alvo direto de engenharia de controle e automação: robótica de soldagem, logística AGV, visão computacional e fundição estrutural.",
+  "highlights": [
+    "Observação das seis oficinas automatizadas (incluindo megafundição e carroceria)",
+    "Showroom técnico de plataformas elétricas, motores e integração térmica",
+    "Experiência de manufatura contemporânea no distrito industrial de Yizhuang"
+  ],
+  "categories": [
+    "automation",
+    "industry",
+    "engineering",
+    "technology"
+  ],
+  "tags": [
+    "小米汽车超级工厂",
+    "Yizhuang",
+    "automação industrial",
+    "EV"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Sessões programadas em dias úteis e fins de semana conforme calendário do App",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.xiaomiev.com/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "year_round",
+      "winter_good"
+    ],
+    "best_time": "Agendar com semanas de antecedência pelo sistema de sorteio do aplicativo",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "Requer inscrição nominal prévia no aplicativo oficial Xiaomi EV (titular maior de 18 anos; idosos acima de 65 e gestantes têm restrição às áreas de oficina). A aceitação de passaporte estrangeiro no formulário do aplicativo precisa ser validada antes da viagem."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.xiaomiev.com/",
+      "title": "Portal oficial da Xiaomi EV e regras públicas de visitação à Superfábrica",
+      "publisher": "Xiaomi EV / Beijing Bendibao",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

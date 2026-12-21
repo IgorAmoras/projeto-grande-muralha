@@ -1,0 +1,775 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "hailar",
+      "name": "Hailar (Hulunbuir)",
+      "zh": "海拉尔（呼伦贝尔）",
+      "region_id": "NM"
+    },
+    {
+      "id": "qianwei",
+      "name": "Qianwei (Leshan)",
+      "zh": "犍为",
+      "region_id": "SC"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SC-820",
+      "name": {
+        "pt": "Trens Lentos Comunitários 5633/5634 da Velha Ferrovia Chengdu–Kunming (Daliangshan · Puxiong ↔ Panzhihua)",
+        "en": "Old Chengdu–Kunming Railway Community Slow Train 5633/5634",
+        "zh": "成昆铁路老线公益慢火车（5633/5634次）",
+        "pinyin": "Chéngkūn Tiělù Mànhuǒchē"
+      },
+      "entity_type": "route",
+      "region_id": "SC",
+      "city_id": "panzhihua",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Serviço ferroviário lento de interesse social ('trem verde' a menos de 40 km/h e tarifa popular congelada há décadas) percorrendo 376 km da histórica ferrovia de montanha Chengdu–Kunming (1970) entre Puxiong e Panzhihua Sul via Xichang e o Passo Shamalada nas Montanhas Daliang.",
+      "description": "Enquanto os trens-bala da nova linha duplicada cruzam túneis profundos em minutos, os trens lentos 5633/5634 (e o par complementar 5619/5620 Emei–Puxiong) seguem parando em dezenas de vilarejos da etnia Yi pelas encostas vertiginosas da Velha Ferrovia Chengdu–Kunming — contando até com vagões adaptados para estudantes ('vagão de estudos') e para pequenos produtores levarem cestos e animais ao mercado. No inverno, o contraste climático vai da neve nos altos de Shamalada ao sol seco de Panzhihua.",
+      "historical_context": "Construída entre 1958 e 1970 no contexto da Terceira Frente através de uma zona sísmica e geológica classificada então como quase intransponível, a Velha Chengdu–Kunming tornou-se símbolo máximo da engenharia ferroviária de montanha chinesa do século XX.",
+      "why_visit": "Une engenharia ferroviária histórica da Terceira Frente, paisagens de cânion em fevereiro e etnografia viva dentro de um trem público real sem cenografia turística.",
+      "personal_relevance": null,
+      "highlights": [
+        "376 km pela clássica ferrovia montanhosa de 1970 (<40 km/h de média, cruzando o Passo Shamalada)",
+        "Antropologia viva em movimento: vagões de estudantes e feira agrícola de moradores Yi",
+        "Operação contínua no inverno com passagens baratas via China Railway 12306"
+      ],
+      "categories": ["transport", "engineering", "society", "daily", "mountains"],
+      "tags": ["trem-lento", "chengdu-kunming", "terceira-frente", "daliangshan", "etnografia"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 6.0,
+        "deep_dive": 10.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 10,
+        "maximum": 35,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Serviço ferroviário diário regular (verificar horários atualizados dos trens 5633/5634 ou 5619/5620 no 12306).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; em fevereiro, contrastes nítidos entre picos nevados em Daliangshan e vales ensolarados próximos a Panzhihua."],
+        "best_time": "Embarcar em trecho parcial diurno entre Xichang e Puxiong (ou Emei–Puxiong no 5619) conferindo o 12306 antes.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/",
+          "title": "China Daily & Xinhua — Chengdu–Kunming Slow Trains 5633/5634 & 5619/5620",
+          "publisher": "China Daily / Xinhua",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Bilhete comprável com passaporte pelo app/site oficial 12306 ou Trip.com."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-813",
+      "name": {
+        "pt": "Ferrovia de Inverno pela Taiga e Estepe de Hulunbuir (Trens 4183/4184 · Hailar ↔ Genhe ↔ Mangui)",
+        "en": "Hulunbuir Taiga & Snow Steppe Train (4183/4184 Hailar–Genhe–Mangui)",
+        "zh": "呼伦贝尔雪原森林列车（4183/4184次海拉尔—根河—满归）",
+        "pinyin": "Hūlúnbèi'ěr Xuěyuán Lièchē"
+      },
+      "entity_type": "route",
+      "region_id": "NM",
+      "city_id": "hailar",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Serviço ferroviário regional lento cruzando a taiga de bétulas congeladas, rios gelados e florestas boreais das Montanhas do Grande Khingan na Mongólia Interior — ligando Hailar a Genhe ('Polo Frio da China') e Mangui em temperaturas externas de -30 °C a -40 °C.",
+      "description": "Em contraste com os corredores de alta velocidade, a composição regional 4183/4184 serpenteia por vilarejos madeireiros isolados de taiga nevada na extremidade norte de Hulunbuir, funcionando como artéria vital cotidiana aquecida no inverno enquanto lá fora estendem-se quilômetros contínuos de neve virgem e pinhais siberianos.",
+      "historical_context": "Ligação ferroviária construída para integrar as bacias florestais e comunidades fronteiriças da Grande Khingan (Inner Mongolia Forestry) à rede troncal de Harbin e Qiqihar.",
+      "why_visit": "Travessia contemplativa e melancólica de inverno no extremo boreal chinês, reforçando significativamente a cobertura da Mongólia Interior (`NM`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Passagem ferroviária pela região de Genhe ('Polo Frio da China') e florestas boreais do Grande Khingan",
+        "Ambiente interno aquecido e popular frente a paisagens externas de taiga e rios congelados a -35 °C",
+        "Acessível com passagem emitida por passaporte (conferir horários de inverno e tempestades no 12306)"
+      ],
+      "categories": ["transport", "snow", "nature", "contemplation", "daily"],
+      "tags": ["hulunbuir", "grande-khingan", "trem-de-inverno", "taiga", "mongolia-interior"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4.0,
+        "recommended": 7.0,
+        "deep_dive": 10.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Serviço ferroviário diário conforme grade da China Railway (conferir 4183/4184 no 12306 em fev/2027).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Fevereiro: paisagem boreal 100% coberta por neve; nevascas pontuais podem gerar ajustes horários."],
+        "best_time": "Trecho diurno Hailar → Genhe em fevereiro, usando trens noturnos Harbin ↔ Hailar como acesso principal.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "China Railway Regional Service 4183/4184 (Hailar–Genhe–Mangui) — Hulunbuir Winter Route",
+          "publisher": "Qunar / CRCC Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-821",
+      "name": {
+        "pt": "Trem a Vapor de Bitola Estreita de Jiayang (Ferrovia Bashi de 762 mm · Qianwei)",
+        "en": "Jiayang Narrow-Gauge Steam Train (Bashi Railway, Sichuan)",
+        "zh": "嘉阳小火车（芭石铁路窄轨蒸汽列车）",
+        "pinyin": "Jiāyáng Xiǎohuǒchē"
+      },
+      "entity_type": "route",
+      "region_id": "SC",
+      "city_id": "qianwei",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Último sistema ferroviário de bitola estreita (762 mm) operado regularmente por locomotivas a vapor C2 a carvão em zona montanhosa da China (Ferrovia Bashi, construída em 1958–1959 para escoar a mina de carvão de Bagou em Sichuan), combinando mecânica a vapor autêntica e descida opcional à mina histórica de Huangcunjing.",
+      "description": "Partindo da Estação Yuejin (condado de Qianwei, a sul de Leshan/Chengdu), o trem turístico a vapor (~2h–2h30 ida e volta, saída matinal típica às 10:30 no inverno e saída vespertina de 14:30 em fins de semana/feriados) percorre curvas apertadas em 'S' de Jiajiwan e o viaduto de Liangshuituo, onde a locomotiva a vapor expele densas plumas brancas visivelmente mais intensas no ar frio de fevereiro.",
+      "historical_context": "Construída em 1958–1959 como linha de bitola industrial estreita para ligar a isolada vila carbonífera de Bagou ao rio; sobreviveu por falta de estradas asfaltadas durante décadas até tornar-se patrimônio ferroviário vivo.",
+      "why_visit": "Fósseis mecânicos vivos da era do vapor (caldeira, cilindro de pistão, biela, bitola 762 mm) operando em fevereiro antes da explosão turística das flores amarelas de março–abril.",
+      "personal_relevance": null,
+      "highlights": [
+        "Locomotivas a vapor C2 autênticas em bitola estreita industrial de 762 mm (1958)",
+        "Em fevereiro (5–12 °C úmidos), o vapor condensado no frio é muito mais denso que na primavera quente",
+        "Combinável com a antiga mina de carvão subterrânea de Huangcunjing no fim da linha (Bagou)"
+      ],
+      "categories": ["transport", "engineering", "industry", "photography"],
+      "tags": ["trem-a-vapor", "bitola-estreita", "762mm", "jiayang", "sichuan"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 160,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: saída turística matinal típica às 10:30 de Yuejin (retorno ~15:30; saída vespertina ~14:30 em fins de semana/feriados).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Fevereiro: baixa temporada relativa antes do pico da floração de colza em março; confirmar horários especiais durante o Ano-Novo Lunar (fev/2027)."],
+        "best_time": "Chegar à Estação Yuejin até 09:45 para a saída de 10:30 e combinar com a mina de Huangcunjing.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Jiayang Steam Train (Bashi Railway) — Winter Schedule 10:30 Departure & Huangcunjing Mine",
+          "publisher": "Trip.com / Leshan Tourism",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Há vagões locais de moradores separados dos trens turísticos panorâmicos a vapor; faixa estimada de 80–160 CNY para o bilhete turístico de ida e volta."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-829",
+      "name": {
+        "pt": "Trem Noturno Polar K7041 (Harbin ↔ Mohe · 15–18 h até o Extremo Norte Nevado)",
+        "en": "Snow Country Overnight Train K7041 (Harbin to Mohe)",
+        "zh": "雪国列车 K7041次（哈尔滨—漠河）",
+        "pinyin": "Xuěguó Lièchē K7041"
+      },
+      "entity_type": "route",
+      "region_id": "HL",
+      "city_id": "mohe",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Clássico trem noturno convencional leito ('Snow Country Train' K7041) ligando Harbin à cidade mais setentrional da China (Mohe) em 15–18 horas através da cordilheira congelada do Grande Khingan, dispensando aviação de inverno e revelando ao amanhecer quilômetros de taiga sob -35 °C.",
+      "description": "Embarcando no fim da tarde em Harbin (~17:18 de referência histórica, conferindo horário oficial 12306 na janela da viagem), os passageiros atravessam a noite em cabines leito aquecidas (Hard Sleeper 6 beliches ~255 CNY ou Soft Sleeper 4 beliches ~399 CNY) até acordarem dentro da floresta boreal nevada rumo a Mohe (~10:30), permitindo sentir fisicamente a transição climática gradual até o extremo norte.",
+      "historical_context": "Principal artéria ferroviária de acesso à bacia do Alto Amur e às florestas do Grande Khingan em Heilongjiang desde a expansão da malha ferroviária boreal do Nordeste.",
+      "why_visit": "Mais do que transporte até Mohe (`HL-826`), a viagem noturna em vagão-leito pela paisagem subártica constitui experiência ferroviária autônoma e atmosférica.",
+      "personal_relevance": null,
+      "highlights": [
+        "15–18 h contínuas da planície de Harbin ao coração nevado do Grande Khingan e Mohe",
+        "Experiência clássica de trem-leito chinês noturno no inverno (Soft Sleeper ~399 CNY / Hard Sleeper ~255 CNY)",
+        "Reserva indispensável com pelo menos 15 dias de antecedência na temporada de inverno (fev)"
+      ],
+      "categories": ["transport", "snow", "contemplation", "daily"],
+      "tags": ["trem-noturno", "cabine-leito", "k7041", "mohe", "grande-khingan"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 15.0,
+        "recommended": 17.0,
+        "deep_dive": 18.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 255,
+        "maximum": 399,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Serviço noturno diário sujeito à malha oficial de inverno do 12306 (abrir vendas ~15 dias antes).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Fevereiro: altíssima demanda de inverno — reservar imediatamente quando abrir a janela de 15 dias no 12306/Trip.com."],
+        "best_time": "Soft Sleeper (4 leitos fechados) na rota Harbin → Mohe, aproveitando o amanhecer sobre a taiga antes de chegar a Mohe.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.klook.com/",
+          "title": "Harbin to Mohe Overnight Train K7041 — Duration, Sleeper Fares (~255/399 CNY) & Booking",
+          "publisher": "Klook / DolphinUnion",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-830",
+      "name": {
+        "pt": "Trem Turístico de Gelo e Neve 'Lindu Hao' (林都号 · Harbin ↔ Yichun pelo Pequeno Khingan)",
+        "en": "Lindu Hao Ice & Snow Sightseeing Train (Harbin–Yichun)",
+        "zh": "“林都号”冰雪旅游专列（哈尔滨—伊春）",
+        "pinyin": "Líndūhào Lǚyóu Zhuānliè"
+      },
+      "entity_type": "route",
+      "region_id": "HL",
+      "city_id": "yichun",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Trem turístico panorâmico especializado operado em parceria entre a China Railway Harbin e o município de Yichun, ligando Harbin às florestas nevadas do Pequeno Khingan (`HL-827`) com vagão observatório, gastronomia de inverno e logística integrada — exemplo contrastante ao serviço público popular dos trens lentos.",
+      "description": "Diferentemente dos trens comunitários lentos de serviço público (`SC-820`, `NM-813`), o 'Lindu Hao' é um serviço ferroviário turístico sazonal voltado para contemplação de inverno no corredor Harbin–Tieli–Yichun, com grandes janelas, salões temáticos de patrimônio imaterial e traslado direto aos parques florestais de Yichun (como Wuying).",
+      "historical_context": "Parte da nova geração de trens turísticos ferroviários temáticos chineses lançados nos anos 2020 pela China Railway Group para dinamizar rotas de inverno do Nordeste.",
+      "why_visit": "Ilustra com nitidez a diferença operacional e socioeconômica na China entre um trem turístico de luxo sazonal (`HL-830`) e os trens verdes comunitários (`SC-820`, `SN-819`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Serviço turístico ferroviário sazonal dedicado ao corredor nevado do Pequeno Khingan",
+        "Contraste operacional direto com trens regulares noturnos (K7041) e trens comunitários lentos",
+        "Integração logística direta para Wuying e parques florestais de Yichun no inverno"
+      ],
+      "categories": ["transport", "snow", "nature", "food"],
+      "tags": ["trem-turistico", "lindu-hao", "yichun", "harbin", "sazonal-inverno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 6.0,
+        "recommended": 12.0,
+        "deep_dive": 24.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Partidas sazonais de inverno conforme calendário turístico da China Railway Harbin / Yichun (não é trem regular diário do 12306).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": ["Operação turística especial na temporada de gelo e neve (dez–fev); há também trens regulares diários Harbin–Yichun como alternativa econômica."],
+        "best_time": "Verificar agenda e tarifas de pacote do inverno 2026/2027 antes de optar entre o pacote Lindu Hao e o trem regular para Yichun.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Lindu Hao Tourist Train (Harbin–Yichun) — Seasonal Winter Route & Park Connections",
+          "publisher": "Trip.com / 163 Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Como envolve venda por pacote turístico sazonal (e não apenas bilhete avulso 12306), manter custo null e acesso a estrangeiros unknown até cotação da temporada 2026/2027."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GS-815",
+      "name": {
+        "pt": "Ferrovia de Alta Velocidade Lanzhou–Urumqi (1.776 km pelo Corredor de Hexi, Montes Qilian e Gobi)",
+        "en": "Lanzhou–Xinjiang High-Speed Railway (Modern Steel Silk Road)",
+        "zh": "兰新高速铁路（兰州—西宁—张掖—嘉峪关—吐鲁番—乌鲁木齐）",
+        "pinyin": "Lánxīn Gāosù Tiělù"
+      },
+      "entity_type": "route",
+      "region_id": "GS",
+      "city_id": "lanzhou",
+      "base_city_id": "lanzhou",
+      "parent_id": null,
+      "summary": "Linha de alta velocidade de 1.776 km conectando Lanzhou, Xining, Zhangye, Jiayuguan, Turpan e Urumqi (~10,5–11,5 h ponta a ponta) ao longo da Rota da Seda: sobe a 3.600 m nos Montes Qilian nevados, corta o Deserto de Gobi com barreiras contra tempestades de areia e passa ao lado de ruínas da Muralha Ming.",
+      "description": "Em operação contínua todo o ano, a Lanxin HSR destaca-se pela engenharia adaptada simultaneamente a gelo-degelo alpino nos Montes Qilian (entre Xining e Zhangye, atingindo 3.600 m de altitude) e ventos extremos com tempestades de areia no Corredor de Gobi/Turpan — protegida por longas galerias corta-vento e balastros especiais. Ideal para viagem em trechos sucessivos conectando diretamente as fichas já cadastradas de Gansu, Qinghai e Xinjiang.",
+      "historical_context": "Inaugurada integralmente em dezembro de 2014 como o maior eixo ferroviário de alta velocidade de longa distância através de desertos e cordilheiras do oeste chinês.",
+      "why_visit": "Transforma o deslocamento entre Gansu, Qinghai e Xinjiang em uma aula contínua de geografia extrema e engenharia ferroviária contra neve e vento desértico.",
+      "personal_relevance": null,
+      "highlights": [
+        "1.776 km conectando Planalto Tibetano (Xining/Qilian 3.600 m), Danxia de Zhangye, Jiayuguan, Turpan e Urumqi",
+        "Engenharia ferroviária de contraste: túneis alpinos anti-congelamento + galerias corta-vento no deserto",
+        "Totalmente operacional no inverno para estrangeiros com passaporte via 12306"
+      ],
+      "categories": ["transport", "engineering", "geology", "mountains", "nature"],
+      "tags": ["alta-velocidade", "rota-da-seda", "montes-qilian", "gobi", "corredor-de-hexi"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 6.0,
+        "deep_dive": 11.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 150,
+        "maximum": 600,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Trens diários de alta velocidade durante todo o dia (conforme grade 12306).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (fev–mar): picos dos Montes Qilian cobertos de neve e visibilidade límpida do deserto de Gobi com baixíssimo fluxo turístico."],
+        "best_time": "Quebrar em trechos diurnos (Xining → Zhangye Oeste → Jiayuguan Sul → Turpan Norte → Urumqi).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.travelchinaguide.com/",
+          "title": "TravelChinaGuide & China.com.cn — Lanzhou–Urumqi HSR Route, 3,600m Qilian Engineering & Stops",
+          "publisher": "TravelChinaGuide / China.com.cn",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Custo varia de ~150 CNY (trecho médio em 2ª classe) a ~550–600 CNY ponta a ponta."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-816",
+      "name": {
+        "pt": "Trem Panorâmico da Montanha Nevada do Dragão de Jade (Inaugurado Fev/2025 · Lijiang)",
+        "en": "Lijiang Snow Mountain Panoramic Sightseeing Train",
+        "zh": "丽江雪山观光火车",
+        "pinyin": "Lìjiāng Xuěshān Guānguāng Huǒchē"
+      },
+      "entity_type": "route",
+      "region_id": "YN",
+      "city_id": "lijiang",
+      "base_city_id": "lijiang",
+      "parent_id": null,
+      "summary": "Primeiro trem turístico panorâmico de montanha do mundo dedicado a paisagens glaciais (inaugurado em 12 de fevereiro de 2025 em Lijiang, Yunnan): percorre 20,7 km (~35 min) até a base da Montanha Nevada do Dragão de Jade com janelas piso-teto eletrocrômicas de 1,9 m anti-UV.",
+      "description": "Conectando o Centro de Visitantes de Lijiang à estação Yulong Snow Mountain (Ganhaizi) passando por Baisha e Vale Dongba, a composição foi projetada especificamente para contemplação alpina: amplas janelas panorâmicas verticais de 1,9 metros dotadas de vidro eletrocrômico ajustável contra a radiação UV de alta altitude e interiores com grafismos Naxi/Dongba.",
+      "historical_context": "Colocado em operação comercial regular em 12/02/2025 como vitrine da indústria ferroviária leve turística chinesa no sopé do Himalaia oriental.",
+      "why_visit": "Novidade tecnológica e paisagística de 2025 perfeitamente operante no inverno seco e ensolarado de fevereiro de 2027 em Yunnan.",
+      "personal_relevance": null,
+      "highlights": [
+        "Janelas panorâmicas piso-teto de 1,9 m com vidro eletrocrômico ajustável anti-UV",
+        "20,7 km (~35 min) diante da face nevada da Montanha do Dragão de Jade",
+        "Inaugurado em 12/02/2025 integrando engenharia ferroviária turística e cultura Naxi"
+      ],
+      "categories": ["transport", "technology", "mountains", "snow", "photography"],
+      "tags": ["trem-panoramico", "lijiang", "inaugurado-2025", "vidro-eletrocromico", "yunnan"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Partidas diárias contínuas ao longo do dia entre o Centro Turístico de Lijiang e Yulong Snow Mountain (~35 min por trecho).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Fevereiro: estação seca em Lijiang com altíssima probabilidade de céu limpo e montanha totalmente nevada."],
+        "best_time": "Manhã clara em fevereiro para ver a luz direta sobre os picos nevados através das janelas panorâmicas.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cnr.cn/",
+          "title": "CNR & China Railway — Lijiang Snow Mountain Sightseeing Train Opens Feb 12, 2025",
+          "publisher": "CNR / China Railway",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Ingresso estimado da linha panorâmica ~50–80 CNY (taxa ambiental da Montanha Yulong cobrada à parte se acessar a reserva)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-819",
+      "name": {
+        "pt": "Trem Lento pelas Montanhas Qinling na Velha Ferrovia Baoji–Chengdu (V7001/V7002 · ex-6063/6064)",
+        "en": "Baoji–Guangyuan Slow Train (V7001/V7002, Old Baocheng Railway)",
+        "zh": "宝成铁路秦岭慢火车（V7001/V7002次，原6063/6064次）",
+        "pinyin": "Bǎochéng Tiělù Qínlǐng Mànhuǒchē"
+      },
+      "entity_type": "route",
+      "region_id": "SN",
+      "city_id": "baoji",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "O lendário 'trem lento de bem público' atravessando as Montanhas Qinling entre Baoji (Shaanxi), Gansu e Guangyuan (Sichuan) — renumerado de 6063/6064 para V7001/V7002 em novembro de 2026 — percorrendo a primeira ferrovia eletrificada da China (1958) e a espetacular espiral em ferradura/oito de Guanyinshan.",
+      "description": "Enquanto o trem-bala Xi'an–Chengdu atravessa os Qinling por baixo em poucos minutos, a composição regional V7001/V7002 (~350 km em velocidade baixa parando em vilarejos de serra) escala o desnível extremo de mais de 800 m pela famosa Espiral de Guanyinshan (rampas de 30‰ que exigiram locomotivas auxiliares de empurre) com vagões adaptados de apoio rural ('惠农') e biblioteca escolar ('通学'). No inverno de fevereiro, os desfiladeiros e pinheiros cobertos de neve consolidaram a rota como 'expresso do país da neve' de Qinling.",
+      "historical_context": "A Ferrovia Baoji–Chengdu (aberta em 1958 e eletrificada nos anos 1958–1975) foi a primeira ferrovia eletrificada da República Popular da China, vencendo a histórica barreira montanhosa da 'Estrada de Shu'. Em fins de novembro de 2026 o número oficial 6063/6064 foi atualizado para V7001/V7002.",
+      "why_visit": "Jóia absoluta da engenharia ferroviária histórica chinesa combinada com serviço público rural em paisagem de neve de montanha, a partir de Baoji (acessível de trem-bala de Xi'an).",
+      "personal_relevance": null,
+      "highlights": [
+        "Primeira ferrovia eletrificada da China (1958) com a famosa espiral em '8' e ferraduras de Guanyinshan (rampa de 30‰)",
+        "Atualização oficial de código em nov/2026: antigo 6063/6064 agora operado como V7001/V7002",
+        "Paisagem nevada de inverno nos desfiladeiros de Qinling com tarifa popular de trem lento"
+      ],
+      "categories": ["transport", "engineering", "mountains", "snow", "daily"],
+      "tags": ["baocheng-railway", "qinling", "espiral-ferroviaria", "trem-lento", "primeira-eletrificada"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 5.0,
+        "deep_dive": 9.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 8,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Serviço ferroviário diário regular (buscar código V7001/V7002 no app 12306 para a saída matinal de Baoji até Estação Qinling e retorno).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (fev): florestas congeladas e desfiladeiros nevados na subida de Baoji ao cume da Estação Qinling."],
+        "best_time": "Bate-volta matinal de inverno Baoji → Estação Qinling (pela espiral de Guanyinshan), retornando à tarde.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.stdaily.com/",
+          "title": "Science and Technology Daily — Train 6063/6064 Renumbered to V7001/V7002 (Nov 2026) on Baocheng Railway",
+          "publisher": "Science and Technology Daily / CNR",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours", "highlights"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha VI Ferrovias Panorâmicas (G3-B005). Combina no polo de Baoji com o Museu do Bronze (SN-817)."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-027",
+      "origin": "SC-820",
+      "target": "SN-819",
+      "kind": "same_theme",
+      "note": "Os dois mais emblemáticos trens lentos comunitários de montanha da China (Velha Chengdu–Kunming em Sichuan e Velha Baoji–Chengdu pelos Qinling)."
+    },
+    {
+      "id": "rel-gem03-028",
+      "origin": "HL-829",
+      "target": "HL-826",
+      "kind": "accessible_from",
+      "note": "O trem noturno K7041 (Harbin–Mohe) é a porta ferroviária clássica para alcançar a Vila Ártica de Beijicun no inverno."
+    },
+    {
+      "id": "rel-gem03-029",
+      "origin": "HL-830",
+      "target": "HL-827",
+      "kind": "accessible_from",
+      "note": "O trem turístico de inverno Lindu Hao conecta Harbin diretamente ao corredor florestal nevado de Yichun e Wuying."
+    },
+    {
+      "id": "rel-gem03-030",
+      "origin": "SN-819",
+      "target": "SN-817",
+      "kind": "nearby",
+      "note": "O trem V7001/V7002 parte diretamente de Baoji (Shaanxi), permitindo combinar ferrovia de montanha com o Museu do Bronze (He Zun)."
+    },
+    {
+      "id": "rel-gem03-031",
+      "origin": "GS-815",
+      "target": "XZ-812",
+      "kind": "same_theme",
+      "note": "As duas grandes travessias ferroviárias de paisagem extrema do oeste chinês: alta velocidade pelo Gobi/Qilian (Lanxin) e ferrovia de permafrost a 5.072 m (Qinghai–Tibete)."
+    },
+    {
+      "id": "rel-gem03-032",
+      "origin": "NM-813",
+      "target": "HL-829",
+      "kind": "same_theme",
+      "note": "Duas linhas ferroviárias boreais de inverno que atravessam a taiga nevada das Montanhas do Grande Khingan (Hulunbuir e Mohe)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-panoramic-and-slow-railways",
+      "name": "A China Ferroviária: Trens Lentos de Montanha, Vapor, Neve e Alta Velocidade Desértica",
+      "kind": "thematic",
+      "members": ["SC-820", "SC-821", "NM-813", "HL-829", "HL-830", "GS-815", "YN-816", "SN-819", "XZ-812"]
+    }
+  ]
+}

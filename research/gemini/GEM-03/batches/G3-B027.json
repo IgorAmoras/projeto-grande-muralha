@@ -1,0 +1,1403 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "sanya",
+      "name": "Sanya (Yazhou)",
+      "zh": "三亚",
+      "region_id": "HI"
+    },
+    {
+      "id": "chongzuo",
+      "name": "Chongzuo (Huashan)",
+      "zh": "崇左",
+      "region_id": "GX"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "XZ-815",
+      "name": {
+        "pt": "Mosteiro Drepung em Lhasa (Cidade Monástica na Encosta de Inverno)",
+        "zh": "哲蚌寺",
+        "en": "Drepung Monastery (Lhasa)",
+        "pinyin": "Zhebangsi"
+      },
+      "entity_type": "religion",
+      "region_id": "XZ",
+      "city_id": "lhasa",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "Maior complexo monástico histórico da escola Gelug do budismo tibetano, fundado em 1416 nas escarpas rochosas a oeste de Lhasa — acessível em excursão autorizada com guia e TTP quando emissões estão abertas.",
+      "description": "Escalonado por becos brancos íngremes contra a face sul da Montanha Gambo Utse a 3.800 m de altitude, o Mosteiro Drepung abrigou no apogeu milhares de monges distribuídos em quatro colégios monásticos ('dratsang'), além de palácio anterior à consolidação do Potala (Ganden Podrang). No inverno seco de fevereiro — fora dos horários em que eventuais fechamentos políticos pré-março ocorrem — os pátios caiados de branco e preto permanecem quase vazios de excursões domésticas de verão, permitindo observar caldeirões de cozinha coletiva, murais da sala de assembleia e o contraste austero de pedra e sol de planalto.",
+      "historical_context": "Fundado em 1416 por Jamyang Choge Tashi Palden, discípulo de Tsongkhapa; centro político de Lhasa antes da construção do Potala pelo Quinto Dalai Lama.",
+      "why_visit": "Experiência urbana-monástica de escala extraordinária que exemplifica uma 'cidade acadêmica medieval budista' nas montanhas.",
+      "personal_relevance": "Atmosfera silenciosa e geométrica muito forte; porém requer planejamento prévio para eventual suspensão anual de Permissões de Viagem ao Tibete (TTP) a partir do fim de fevereiro.",
+      "highlights": [
+        "Aberto normalmente no inverno mediante Permissão de Viagem ao Tibete (TTP) e acompanhamento obrigatório de guia licenciado",
+        "ATENÇÃO CRÍTICA FEVEREIRO/MARÇO: emissões de TTP para estrangeiros costumam fechar entre meados/fim de fevereiro e o fim de março — verificar janela exata meses antes",
+        "Forte arquitetura escalonada branca contra montanha rochosa árida a 3.800 m"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "philosophy",
+        "mountains",
+        "politics"
+      ],
+      "tags": [
+        "哲蚌寺",
+        "Lhasa",
+        "Tibete",
+        "Tibet Travel Permit"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 65,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: geralmente manhã até meio da tarde (~09:00–16:00) via agência credenciada",
+        "closed_days": [
+          "Fechamento anual típico para emissão de vistos/TTP estrangeiros entre fim de fevereiro e março"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Janeiro–meados de fevereiro tem baixa lotação e possível isenção doméstica parcial; final de fevereiro–março sofre fechamento regulatório recorrente a estrangeiros."
+        ],
+        "best_time": "Primeiras semanas de fevereiro caso o Tibet Travel Permit ainda esteja aberto para o calendário anual de Ano Novo Tibetano (Losar)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.tibetway.com/",
+          "title": "Regras de acesso guiado obrigatório com TTP em Lhasa e padrão recorrente de fechamento entre fim de fevereiro e março",
+          "publisher": "Tibetway / QNLY / TibetCN",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "seasonality",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Tibete (G3-B027). Estrangeiros não podem fazer viagem independente no Tibete em nenhuma hipótese."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XZ-816",
+      "name": {
+        "pt": "Mosteiro Sera e Debates Filosóficos Vespertinos em Lhasa",
+        "zh": "色拉寺辩经",
+        "en": "Sera Monastery (Afternoon Monastic Debates)",
+        "pinyin": "Selasi Bianjing"
+      },
+      "entity_type": "religion",
+      "region_id": "XZ",
+      "city_id": "lhasa",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "Um dos três grandes mosteiros Gelug de Lhasa, célebre pelo pátio arborizado onde monges conduzem debates públicos de lógica epistemológica ('pramana') em duplas com gestos percussivos de mãos (geralmente seg–sáb à tarde).",
+      "description": "Construído a partir de 1419 ao pé norte da bacia de Lhasa, o Mosteiro Sera combina templos de madeira escura, colégios tântricos e o famoso Pátio dos Debates. Sob supervisão do guia exigido pelo Tibet Travel Permit, visitantes assistem das bordas do pátio em cascalho aos monges questionando em voz alta definições filosóficas de lógica e vacuidade budista, marcando a aceitação ou refutação da tese com palmas secas e movimentação coreográfica de rosários.",
+      "historical_context": "Fundado por Sakya Yeshe em 1419 como sede universitária Gelug e foco histórico de debates escolásticos tibetanos.",
+      "why_visit": "Transforma filosofia abstrata em performance dialética física audível e visível ao ar livre em plena altitude.",
+      "personal_relevance": "Único lugar da viagem onde lógica formal monástica se torna teatro epistêmico ao vivo sob a luz nítida do planalto (sempre subordinado à janela de emissão do TTP antes da restrição de março).",
+      "highlights": [
+        "Sessões vespertinas de debate filosófico no pátio (tipicamente segunda a sábado, exceto grandes festivais/datas especiais)",
+        "Exige obrigatoriamente Tibet Travel Permit + agência + guia acompanhando o visitante estrangeiro",
+        "Risco elevado de indisponibilidade após meados de fevereiro por suspensão sazonal anual do TTP"
+      ],
+      "categories": [
+        "buddhism",
+        "philosophy",
+        "contemplation",
+        "architecture"
+      ],
+      "tags": [
+        "色拉寺",
+        "辩经",
+        "Lhasa",
+        "Tibete"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Debates vespertinos tipicamente seg–sáb (~15:00–17:00) mediante TTP e guia",
+        "closed_days": [
+          "Domingos (para sessão de debates) e período anual de suspensão do TTP (geralmente fim fev–mar)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Início de fevereiro costuma ser acessível se não coincidir com o início do bloqueio regulatório de primavera."
+        ],
+        "best_time": "À tarde (~15:00) entre segunda e sábado exclusivamente na primeira quinzena de fevereiro caso o TTP esteja liberado",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qnly.com/",
+          "title": "Realização regular dos debates vespertinos de segunda a sábado no inverno mediante guia/TTP e restrição sazonal de fevereiro–março",
+          "publisher": "QNLY / TibetCN",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.foreign_visitor_access",
+            "seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Tibete (G3-B027)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HI-813",
+      "name": {
+        "pt": "Templo dos Cinco Oficiais em Haikou (Exílio Imperial e Estelas em Madeira Tropical)",
+        "zh": "海口五公祠",
+        "en": "Temple of Five Lords (Wugongci, Haikou)",
+        "pinyin": "Haikou Wugongci"
+      },
+      "entity_type": "history",
+      "region_id": "HI",
+      "city_id": "haikou",
+      "base_city_id": "haikou",
+      "parent_id": null,
+      "summary": "Conjunto de pavilhões de madeira do século XIX em Haikou dedicado a cinco grandes ministros e literatos exilados para a ilha tropical de Hainan durante as dinastias Tang e Song, além de memorial a Su Shi.",
+      "description": "Antes do turismo moderno, Hainan funcionava na imaginação burocrática dos impérios Tang e Song como o limite extremo do exílio político meridional — quase equivalente ao degredo ártico na outra ponta do país. O Complexo Wugongci, reestruturado em estilo sulista arejado em torno de fontes e bambuzais em Haikou, reúne memoriais a figuras banidas por disputas faccionais na corte (Li Deyu, Li Gang, Zhao Ding, Li Guang e Hu Quan) ao lado da fonte atribuída a Su Dongpo ('Dongpo Jingshe'). Hoje funciona com turno diurno e extensão noturna ocasional sob temperatura de verão brasileiro em fevereiro.",
+      "historical_context": "O edifício central de dois andares ('Primeiro Pavilhão de Hainan') data de 1889 no reinado Guangxu, ancorado em locais memoriais de Song e Ming.",
+      "why_visit": "Traduz o conceito histórico da 'ilha-prisão de letrados' no extremo sul da China em clima ameno de ~22 °C em fevereiro.",
+      "personal_relevance": "Dialoga fortemente com a Campanha Arqueologia do Poder: enquanto os impérios exilavam dissidentes para a Manchúria gelada ou para Hainan, hoje ambos são polos do atlas.",
+      "highlights": [
+        "História do exílio político Tang–Song e memória direta de Su Shi (Su Dongpo) em Hainan",
+        "Arquitetura de madeira ventilada cercada por vegetação tropical no centro de Haikou",
+        "Ingresso acessível (~17–20 CNY), aberto diariamente 08:00–18:00 com eventual turno noturno"
+      ],
+      "categories": [
+        "imperial",
+        "politics",
+        "literature",
+        "architecture"
+      ],
+      "tags": [
+        "五公祠",
+        "Su Shi",
+        "exílio",
+        "Haikou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 12,
+        "maximum": 25,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diurno: 08:00–18:00 (última entrada 17:30); eventual noturno sazonal ~18:00–22:00",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro em Haikou oferece clima ameno sem chuva pesada de verão; possível movimento extra na semana do Ano Novo Chinês."
+        ],
+        "best_time": "Fim de tarde entre 16:00 e 18:00",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "Horário diurno 08:00–18:00, eventual turno noturno e tarifa reajustada (~17–20 CNY)",
+          "publisher": "Bendibao / Qunar",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Hainan (G3-B027)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HI-814",
+      "name": {
+        "pt": "Cidade Antiga de Yazhou e Academia Confucionista em Sanya (Fronteira Austral)",
+        "zh": "三亚崖州古城与崖城学宫",
+        "en": "Yazhou Ancient City & Yacheng Confucian Temple",
+        "pinyin": "Sanya Yazhou Gucheng"
+      },
+      "entity_type": "history",
+      "region_id": "HI",
+      "city_id": "sanya",
+      "base_city_id": "sanya",
+      "parent_id": null,
+      "summary": "Antiga sede administrativa imperial mais meridional da China continental/insular no oeste de Sanya — preservando a Porta Wenming e a maior academia confucionista tradicional preservada de Hainan, com entrada inteiramente gratuita.",
+      "description": "Muito longe dos resorts costeiros de concreto de Yalong Bay ou Haitang Bay, o distrito histórico de Yazhou materializa quase dois mil anos de administração imperial de fronteira marítima no extremo sul de Hainan. A muralha reconstituída em torno do portão sul Wenmingmen conduz pelas ruas antigas até a Academia Confucionista de Yacheng (Yacheng Xuegong), fundada originalmente na dinastia Song do Norte e reedificada em padrão Qing com pátio de exames e pilares de madeira escura. Também foi ponto de passagem de monges budistas como Jianzhen rumo ao Japão.",
+      "historical_context": "Desde a criação da Prefeitura de Zhuya na dinastia Han e de Yazhou em Sui–Tang, operou como posto fiscal, militar e educacional extremo ao sul do continente.",
+      "why_visit": "Opção inteiramente gratuita e fora da bolha de resorts em Sanya para compreender fronteira imperial e transmissão confucionista no século XIX–XX.",
+      "personal_relevance": "Mostra como o sistema de exames imperiais e academias padronizou território até a latitude 18° N.",
+      "highlights": [
+        "Portão Wenmingmen, traçado histórico urbano e Academia Confucionista de Yacheng com entrada gratuita",
+        "Sítio histórico mais ao sul ligado à rede oficial imperial confucionista chinesa",
+        "Atenção: o núcleo da Academia (Xuegong) pode fechar internamente às segundas-feiras para manutenção"
+      ],
+      "categories": [
+        "confucianism",
+        "imperial",
+        "architecture",
+        "politics"
+      ],
+      "tags": [
+        "崖州古城",
+        "崖城学宫",
+        "Sanya",
+        "confucionismo"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Bairro histórico aberto 24h; pavilhões internos da Academia em horário diurno (atenção para eventual folga de segunda-feira)",
+        "closed_days": [
+          "Pavilhões internos da Academia podem fechar às segundas-feiras"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ensolarado e seco (~24–28 °C); alta estação de escape de inverno em Sanya, mas Yazhou recebe muito menos turismo que as praias."
+        ],
+        "best_time": "Manhã entre terça e domingo",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ctrip.com/",
+          "title": "Acesso inteiramente gratuito ao bairro histórico e Academia de Yacheng, funcionamento diurno e alerta de manutenção às segundas",
+          "publisher": "Ctrip / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Hainan (G3-B027)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-813",
+      "name": {
+        "pt": "Museu de Ningxia em Yinchuan (Túmulos Han, Arte Xia Ocidental e Rota das Estepes)",
+        "zh": "宁夏博物馆",
+        "en": "Ningxia Museum (Yinchuan)",
+        "pinyin": "Ningxia Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "NX",
+      "city_id": "yinchuan",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Principal museu estadual de Ningxia em Yinchuan — síntese arqueológica indispensável das fronteiras Han, das esculturas budistas e estelas bilíngues do Império Tangut (Xia Ocidental) e dos bronzes nômades do norte.",
+      "description": "Situado na Praça do Povo no distrito Jinfeng de Yinchuan, o Museu de Ningxia fornece a chave documental e linguística para decifrar os monumentos externos áridos da região. Suas galerias apresentam a história regional sob múltiplas fronteiras culturais: adereços em ouro e bronze da estepe de Guyuan, o famoso touro em bronze dourado das tumbas imperiais dos Tanguts (Xixia) — império cuja escrita silábica criptografada em mais de 5.000 ideogramas próprios desafia leitores acostumados ao hanzi —, além do portal em pedra esculpida da dança Sogdiana ('Huxuanwu'), testemunha física das rotas iranianas-islâmicas rumo à China.",
+      "historical_context": "Coleção estadual consolidada que reúne achados escavados nos túmulos de Guyuan, Yinchuan e sítios Xixia destruídos em 1227 pelas campanhas mongóis de Gêngis Cã.",
+      "why_visit": "Visita gratuita climatizada essencial antes de enfrentar o frio cortante do vento do Deserto de Tengger ao redor das tumbas Xixia.",
+      "personal_relevance": "Combina império esquecido com escrita própria artificialmente concebida (Xixia) e intercâmbio comercial da Rota da Seda.",
+      "highlights": [
+        "Touro em bronze dourado de Xixia, portal esculpido da dança sogdiana 'Huxuanwu' e bases de coluna inscritas",
+        "Excelente 'introdução decodificadora' da história Tangut antes de visitar o sítio aberto das Tumbas Xixia",
+        "Entrada gratuita; Ter–Dom 09:00–17:00 (fechado segunda); exige reserva prévia"
+      ],
+      "categories": [
+        "archaeology",
+        "imperial",
+        "art",
+        "buddhism",
+        "politics"
+      ],
+      "tags": [
+        "宁夏博物馆",
+        "西夏",
+        "Yinchuan",
+        "Rota da Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima interno climatizado ideal durante o frio seco de fevereiro em Yinchuan."
+        ],
+        "best_time": "Manhã de terça a sexta antes do passeio vespertino aos sítios abertos de Xixia ou Helan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Horário 09:00–17:00, fechamento às segundas, entrada gratuita com reserva e destaques de coleção Xixia",
+          "publisher": "Qunar / Ctrip",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "visit.reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Ningxia (G3-B027). Estrangeiros devem verificar no hotel se a reserva por mini-programa aceita passaporte ou realizar registro na portaria."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-814",
+      "name": {
+        "pt": "Arte Rupestre da Montanha Helan (Cânion Helankou e Escavações Neolíticas-Nômades)",
+        "zh": "贺兰山岩画景区",
+        "en": "Helan Mountain Rock Art Scenic Area",
+        "pinyin": "Helanshan Yanhua"
+      },
+      "entity_type": "archaeology",
+      "region_id": "NX",
+      "city_id": "yinchuan",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Mais de mil petróglifos pré-históricos e nômades gravados nos penhascos de arenito escuro na boca do desfiladeiro de Helankou — coroados pelo icônico relevo antropomórfico do 'Deus Sol'.",
+      "description": "Encostada ao paredão natural da Serra de Helan que protege o oásis irrigado de Yinchuan contra os ventos do Deserto de Alxa/Tengger, a garganta de Helankou concentra milhares de incisões em rocha feitas por povos caçadores-pastoris do norte entre o Neolítico tardio e o período Xixia–Yuan. O percurso acessível no fundo do cânion inclui o Museu Mundial da Arte Rupestre, o pavilhão contemporâneo de Han Meilin (artista que estudou profundamente esses símbolos) e a trilha rochosa até o rosto solar gravado no paredão quase vertical.",
+      "historical_context": "Documentados continuamente do século XX até hoje, revelando iconografia xamânica e pastoril das estepes antes da sinização completa do vale do Rio Amarelo.",
+      "why_visit": "Atmosfera mineral austera e melancólica em fevereiro sem multidões de verão, conectando pré-história nômade e paisagem de escarpa desértica.",
+      "personal_relevance": "A austeridade de cinza, ocre e vento da garganta de Helan em fevereiro ressoa fortemente com uma estética contemplativa mineral.",
+      "highlights": [
+        "Concentração excepcional de petróglifos nômades e o famoso 'Deus Sol' de Helankou em escarpa de cânion",
+        "Inclui o Museu Mundial de Arte Rupestre e pavilhão de arte contemporânea inspirado nas gravuras",
+        "Inverno: ~08:30–18:00; bilhete + ônibus elétrico interno ~65–80 CNY"
+      ],
+      "categories": [
+        "archaeology",
+        "art",
+        "geology",
+        "contemplation"
+      ],
+      "tags": [
+        "贺兰山岩画",
+        "Yinchuan",
+        "petróglifos",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 35,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: ~08:30–18:00 (cerca de 1h mais curto que no verão)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro muito frio e ventoso na boca do desfiladeiro; gelo eventual nas passarelas perto do leito seco pede calçado firme."
+        ],
+        "best_time": "Meio-dia ou início de tarde sob sol baixo oblíquo que realça o relevo das gravuras na pedra",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Horário de inverno (~08:30–18:00), preços com carrinho elétrico (~65–80 CNY) e conjunto expositivo interno",
+          "publisher": "Qunar / Bendibao",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Ningxia (G3-B027)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-815",
+      "name": {
+        "pt": "Túmulos Imperiais de Xia Ocidental e Museu Xixia (Pirâmides de Terra Batida sob o Deserto)",
+        "zh": "西夏陵与西夏博物馆",
+        "en": "Western Xia Imperial Tombs & Xixia Museum",
+        "pinyin": "Xixialing yu Xixia Bowuguan"
+      },
+      "entity_type": "archaeology",
+      "region_id": "NX",
+      "city_id": "yinchuan",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Necrópole monumental do desaparecido Império Tangut (1038–1227) ao pé da Serra de Helan — montes octogonais cônicos de terra batida desgastados pelo vento que se erguem sobre o deserto árido de Yinchuan.",
+      "description": "Destruído quase integralmente pelas campanhas finais de Gêngis Cã em 1227 — que ordenou até a profanação da necrópole e deixou pouquíssimas linhas sobre o Estado Tangut nas histórias oficiais chinesas —, o sítio de Xixia estende nove mausoléus imperiais e mais de 250 tumbas satélites por 50 km² aos pés da montanha árida de Helan. Sem cobertura de telhas nem vegetação luxuriante, o núcleo central de cada túmulo reduz-se a uma torre-estupa escalonada de taipa amarelada ('rammed earth') que lembra pirâmides erodidas em Marte, precedida pelo bem montado Museu de Xixia sobre a escrita e arquitetura Tangut.",
+      "historical_context": "Construídos entre os séculos XI e início do XIII pelos imperadores do Reino Da Xia (Tangut) e saqueados em 1227.",
+      "why_visit": "Uma das paisagens arqueológicas mais impressionantes, áridas e melancólicas de toda a China — especialmente com descontos frequentes de inverno entre novembro e fevereiro.",
+      "personal_relevance": "Pura 'Arqueologia do Poder' e 'China de Outro Planeta': império apagado cuja silhueta em terra batida sobre o cascalho parece saída de uma ficção científica metafísica.",
+      "highlights": [
+        "Mausoléu nº 3 e torres de terra batida em plena estepe pedregosa aos pés nevados/áridos da Serra de Helan",
+        "Inverno (1/nov–31/mar): 08:00–19:00 (bilheteria fecha 17:00); campanhas de inverno frequentemente oferecem gratuidade na entrada base em segundas e quartas",
+        "Inclui o Museu de Xixia explicando a enigmática escrita inventada tangut"
+      ],
+      "categories": [
+        "archaeology",
+        "imperial",
+        "architecture",
+        "contemplation",
+        "photography"
+      ],
+      "tags": [
+        "西夏陵",
+        "Xixia",
+        "terra batida",
+        "Yinchuan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 130,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (1/nov–31/mar): 08:00–19:00 (última entrada e bilhete às 17:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro seco, frio e ensolarado; campanhas regionais recentes isentaram o ingresso base às segundas e quartas (veículos internos à parte)."
+        ],
+        "best_time": "Meio da tarde para ver o sol baixo tingir os montes de taipa contra o paredão de Helan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Política de inverno de Xixia (08:00–19:00, últimos ingressos 17:00) e isenções promocionais de inverno às segundas e quartas",
+          "publisher": "Trip.com / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Ningxia (G3-B027). Transporte privado/aplicativo desde o centro de Yinchuan altamente recomendado no inverno."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-818",
+      "name": {
+        "pt": "Templo Dazhao Wuliang em Hohhot (Budismo Gelug e 'Três Maravilhas' Ming)",
+        "zh": "呼和浩特大召无量寺",
+        "en": "Dazhao Temple (Infinite Temple, Hohhot)",
+        "pinyin": "Hohhot Dazhao Wuliangsi"
+      },
+      "entity_type": "religion",
+      "region_id": "NM",
+      "city_id": "hohhot",
+      "base_city_id": "hohhot",
+      "parent_id": null,
+      "summary": "Mais antigo mosteiro budista tibetano preservado de Hohhot (1579), fundado por Altan Khan — famoso pelo Buda de prata maciça de 2,55 m, colunas esculpidas com dragões e relação direta com a dinastia Qing.",
+      "description": "Erguido em 1579 quando o líder mongol Altan Khan selou a aliança entre as estepes mongóis e a escola Gelug do budismo tibetano, o Templo Dazhao Wuliang tornou-se também santuário imperial protegido pelo Imperador Kangxi (com tabuleta imperial 'Long Live the Emperor' sem prostração monástica frente ao Buda). Sob o sol intenso e gélido do inverno de Hohhot, os muros vermelhos, telhados dourados e pátios cobertos por eventuais camadas finas de neve abrigam o Buda Shakyamuni em prata maciça, colunas de argila-verniz com dragões enrolados e murais religiosos vivos.",
+      "historical_context": "Fundado em 1579 durante a expansão do budismo tibetano Gelug entre os mongóis Tumet; posteriormente rebatizado 'Wuliangsi' pelo Imperador Kangxi.",
+      "why_visit": "Chave geopolítica e religiosa para entender como o Império Qing administrou a Mongólia através da arquitetura monástica tibetana.",
+      "personal_relevance": "Combina geopolítica imperial fronteiriça, arquitetura sino-tibetana e textura invernal austera em Hohhot.",
+      "highlights": [
+        "'Três Maravilhas de Dazhao': estátua de Buda de prata maciça, esculturas de dragão e murais históricos",
+        "Vestígio físico da aliança entre os Khans mongóis, Lhasa e a corte Qing",
+        "Inverno: ~08:30–17:30 (última entrada 17:00), ingresso ~35 CNY"
+      ],
+      "categories": [
+        "buddhism",
+        "imperial",
+        "politics",
+        "architecture"
+      ],
+      "tags": [
+        "大召寺",
+        "Hohhot",
+        "Mongólia Interior",
+        "Gelug"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 35,
+        "maximum": 35,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: ~08:30–17:30 (última venda e entrada às 17:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro muito frio em Hohhot (-12 a -2 °C), porém sem grandes multidões e com contraste fotográfico marcante entre paredes vermelhas e neve."
+        ],
+        "best_time": "Manhã clara (09:00–11:30) combinada a pé com a cidade antiga vizinha e o Templo das Cinco Torres",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ctrip.com/",
+          "title": "Horário de inverno 08:30–17:30 e tarifa ~35 CNY de Dazhao Wuliangsi em Hohhot",
+          "publisher": "Ctrip / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Mongólia Interior (G3-B027)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-819",
+      "name": {
+        "pt": "Museu da Mongólia Interior e Mapa Astronômico Mongol em Pedra do Templo das Cinco Torres",
+        "zh": "内蒙古博物院与五塔寺金刚座舍利宝塔蒙文天文图",
+        "en": "Inner Mongolia Museum & Five Pagoda Temple Mongol Astronomical Stone Map",
+        "pinyin": "Neimenggu Bowuyuan yu Wutasi"
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "hohhot",
+      "base_city_id": "hohhot",
+      "parent_id": null,
+      "summary": "Dupla complementar em Hohhot unindo o museu estadual de paleontologia jurássica (Chaganorosaurus) e arqueologia Xiongnu ao único planisfério astronômico gravado em pedra em língua mongol no Templo das Cinco Torres.",
+      "description": "Enquanto a grande nova sede do Museu da Mongólia Interior reúne em galerias amplas e climatizadas esqueletos monumentais de dinossauros cretáceos da estepe ('Chaganorosaurus'), coroas de ouro Xiongnu e o cotidiano nômade ao lado de história moderna, o antigo sítio vizinho de Wutasi (Templo Cideng) esconde nos fundos de seu pagode vajrasana Qing (1727–1732) uma joia discreta e absolutamente única para o viajante cientista: uma laje circular de pedra gravada com um mapa celeste de cerca de 1.550 estrelas legendado inteiramente em escrita vertical mongol — raríssimo documento de astronomia comparada da Ásia Interior.",
+      "historical_context": "O Pagode do Trono de Diamante de Cideng/Wutasi foi concluído em 1732 sob supervisão do governo Qing integrando tradição budista tibetana, arquitetura indiana vajrasana e ciência astronômica sino-europeia traduzida para o mongol.",
+      "why_visit": "Descobre uma das peças de história da ciência mais originais de todo o norte chinês (o mapa astronômico mongol) em passeio gratuito integrado ao museu provincial.",
+      "personal_relevance": "Astronomia, escrita mongol antiga e paleontologia da estepe em visita 100% viável no frio de fevereiro.",
+      "highlights": [
+        "Laje original em pedra do mapa estelar em escrita mongol clássica na parede traseira do Pagode das Cinco Torres (Wutasi)",
+        "Fósseis completos da bacia cretácea e tesouros Xiongnu no Museu da Mongólia Interior",
+        "Ambos gratuitos! ATENÇÃO aos dias de folga diferentes: Museu fecha às SEGUNDAS; Wutasi fecha às TERÇAS"
+      ],
+      "categories": [
+        "astronomy",
+        "paleontology",
+        "archaeology",
+        "science",
+        "buddhism"
+      ],
+      "tags": [
+        "内蒙古博物院",
+        "五塔寺",
+        "天文图",
+        "Hohhot"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.5,
+        "recommended": 5.0,
+        "deep_dive": 7.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu: Ter–Dom 09:00–17:00 (entra até 16:00). Wutasi: Qua–Seg 09:00–17:00 (entra até 16:30)",
+        "closed_days": [
+          "Museu fecha às segundas-feiras; Wutasi fecha às terças-feiras (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Museu climatizado ideal contra o frio severo de fevereiro em Hohhot; visita combinável de quarta a domingo quando ambos abrem simultaneamente."
+        ],
+        "best_time": "Quarta a sexta-feira (únicos dias úteis em que Museu e Wutasi abrem juntos sem pausa)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Gratuidade de Wutasi e Museu da Mongólia Interior, fechamento do museu às segundas e de Wutasi às terças, destaque ao mapa astronômico mongol",
+          "publisher": "Qunar / Bendibao / Wikipedia",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Mongólia Interior (G3-B027). Observe o calendário desencontrado: nunca marcar segunda nem terça para tentar ambos no mesmo dia."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GX-815",
+      "name": {
+        "pt": "Museu Industrial de Liuzhou (Antiga Fábrica Têxtil N° 1 e Locomotivas de Guangxi)",
+        "zh": "柳州工业博物馆",
+        "en": "Liuzhou Industrial Museum",
+        "pinyin": "Liuzhou Gongye Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "GX",
+      "city_id": "liuzhou",
+      "base_city_id": "liuzhou",
+      "parent_id": null,
+      "summary": "Museu nacional 4A instalado nas antigas naves da Fábrica Têxtil N° 1 de Liuzhou (1936), documentando a industrialização mecânica, automobilística e aeronáutica-civil do sul da China com entrada gratuita.",
+      "description": "Em pleno centro cárstico-industrial de Liuzhou (cidade hoje conhecida tanto pela produção automotiva quanto pelo macarrão 'luosifen'), os galpões restaurados de concreto e aço de uma antiga tecelagem de 1936 preservam a história frequentemente ignorada da industrialização no sul não litorâneo: motores de navios, máquinas-ferramenta, tornos, primeiras viaturas comerciais Wuling e locomotivas históricas estacionadas nos pátios externos. Apresenta como oficinas de guerra contra o Japão nos anos 1940 e projetos de infraestrutura posteriores transformaram o vale do Rio Liu.",
+      "historical_context": "Ocupa os prédios originais da Fábrica Têxtil de Liuzhou fundada nos anos 1930, reconvertidos em museu industrial municipal de grande porte.",
+      "why_visit": "Contrasta o imaginário puramente rural/cárstico de Guilin e Guangxi com uma exposição real de máquinas-ferramenta e engenharia fabril no clima ameno de fevereiro.",
+      "personal_relevance": "Expande 'A China das Máquinas' para além da Manchúria e do Delta do Yangtzé, com visita gratuita em edifício industrial autêntico.",
+      "highlights": [
+        "Instalado em antigas instalações da Fábrica Têxtil N° 1 de 1936 às margens do Rio Liu",
+        "Maquinário industrial histórico de Guangxi, veículos Wuling e locomotivas ao ar livre",
+        "Entrada gratuita; Ter–Dom 09:00–17:00 (última entrada 16:00); requer reserva prévia"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "architecture",
+        "communism"
+      ],
+      "tags": [
+        "柳州工业博物馆",
+        "Liuzhou",
+        "Guangxi",
+        "patrimônio industrial"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno (~12–18 °C) no sul de Guangxi; programação confortável em contraste com o inverno rigoroso do norte."
+        ],
+        "best_time": "Manhã em dia útil entre terça e sexta",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.liuzhou.gov.cn/",
+          "title": "Horário oficial (09:00–17:00, fecha às segundas exceto feriados) e origem fabril do Museu Industrial de Liuzhou",
+          "publisher": "Governo de Liuzhou / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Guangxi (G3-B027). Confirmar no guichê suporte presencial para passaporte caso o mini-programa exija identidade chinesa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GX-816",
+      "name": {
+        "pt": "Arte Rupestre do Rio Zuojiang em Huashan (Chongzuo — Patrimônio Mundial por Barco)",
+        "zh": "崇左左江花山岩画",
+        "en": "Zuojiang Huashan Rock Art Cultural Landscape",
+        "pinyin": "Chongzuo Huashan Yanhua"
+      },
+      "entity_type": "archaeology",
+      "region_id": "GX",
+      "city_id": "chongzuo",
+      "base_city_id": "chongzuo",
+      "parent_id": null,
+      "summary": "Paredão cárstico vertical de calcário às margens de uma curva do Rio Ming/Zuojiang coberto por centenas de figuras ocre-vermelhas rituais pintadas pelos ancestrais Luoyue entre os séculos V a.C. e II d.C.",
+      "description": "Enquanto a maioria da arte rupestre chinesa consiste em incisões secas na rocha árida (Helan, Yinshan), os penhascos calcários quase verticais de Huashan, em Chongzuo (próximos à fronteira com o Vietnã), ostentam mais de 1.900 figuras vermelhas feitas com hematita moída e ligante orgânico — guerreiros com espadas, tambores de bronze em perfil frontal e figuras rituais agachadas pintadas dezenas de metros acima do nível normal das águas. Acessível normalmente por navegação fluvial no barco turístico oficial da reserva, revela a civilização bronze-aquática pré-Han dos povos Luoyue em pleno carste subtropical.",
+      "historical_context": "Criadas pelo povo ancestral Zhuang (Luoyue) dos Reinos Combatentes à Dinastia Han Oriental; inscritas como Patrimônio Mundial da UNESCO em 2016.",
+      "why_visit": "Uma das paisagens arqueológicas visualmente mais singulares do sul da China — acessível em fevereiro fora do calor abafado e das cheias de verão.",
+      "personal_relevance": "Tambores de bronze pintados em penhasco vertical sobre rio lento e névoa de inverno formam uma aula viva sobre culturas não-Han pré-imperiais.",
+      "highlights": [
+        "Paredão calcário monumental com pinturas rituais em hematita vermelha e tambores de bronze da cultura Luoyue",
+        "Observação tradicional feita a partir de barco oficial no Rio Ming (pacote típico entrada + barco ~130 CNY)",
+        "Clima ameno e rio mais calmo em fevereiro (fora da temporada de tufões/chuvas pesadas)"
+      ],
+      "categories": [
+        "archaeology",
+        "art",
+        "geology",
+        "architecture"
+      ],
+      "tags": [
+        "花山岩画",
+        "崇左",
+        "Guangxi",
+        "UNESCO"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 110,
+        "maximum": 150,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente ~08:00–17:30 (feriados de fevereiro podem iniciar ~07:30; saídas de barco sujeitas a nível do rio)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro oferece clima suave (~15–20 °C) sem tempestades de monção; névoas matinais no rio podem afetar visibilidade até 09:30."
+        ],
+        "best_time": "Saída de barco no meio da manhã ou início da tarde quando a luz atinge o paredão sem neblina densa",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.youletour.com/",
+          "title": "Estrutura típica de ingresso conjugado com barco fluvial (~130 CNY) e faixa de funcionamento 08:00–17:30",
+          "publisher": "Youle Tour / Portal Turístico Chongzuo",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Guangxi (G3-B027). Confirmar horário do barco no cais no dia anterior em baixa temporada."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GS-816",
+      "name": {
+        "pt": "Grande Cânion Pingshanhu e Paisagem Invernal de Danxia em Zhangye (Neve sobre Estratos Cretáceos)",
+        "zh": "张掖平山湖大峡谷冬季地貌",
+        "en": "Pingshanhu Grand Canyon in Winter (Zhangye)",
+        "pinyin": "Zhangye Pingshanhu Daxiagu"
+      },
+      "entity_type": "nature",
+      "region_id": "GS",
+      "city_id": "zhangye",
+      "base_city_id": "zhangye",
+      "parent_id": null,
+      "summary": "Desfiladeiro sedimentar vermelho-ferrugem e cânion lateral profundo ao norte de Zhangye — frequentemente polvilhado por neve branca em fevereiro, criando contraste geológico marcante sem as multidões do verão.",
+      "description": "Enquanto a maioria dos visitantes concentra-se exclusivamente nos mirantes coloridos de Qicai Danxia (`GS-003`), a pouco mais de uma hora ao norte de Zhangye abre-se o Grande Cânion Pingshanhu: paredes estratificadas esculpidas por erosão eólica e tectônica do Cretáceo ao Terciário, fendas estreitas por onde desce uma trilha até o leito seco e formações colunares avermelhadas expostas ao vento seco do Corredor de Hexi. Em fevereiro, vestígios de neve alojam-se exatamente nas ranhuras horizontais das camadas rochosas vermelhas, desenhando linhas geológicas brancas de grande impacto visual com descontos e baixa ocupação.",
+      "historical_context": "Esculpido durante milhões de anos pela elevação do Planalto Tibetano–Qilian e pela erosão desértica da margem sul do Planalto da Mongólia Interior.",
+      "why_visit": "Complementa `GS-003` oferecendo caminhada dentro do cânion (e não só observação distante de mirante) no clima invernal cristalino do Corredor de Hexi.",
+      "personal_relevance": "Paisagem 'de outro planeta' acessível no inverno com bilhete de baixa temporada.",
+      "highlights": [
+        "Descida física ao leito e fendas do cânion (atenção: último bilhete para descida ao fundo encerra antes do horário dos mirantes, ~16:30)",
+        "Neve seca nas reentrâncias dos estratos vermelhos em fevereiro sob ar transparente",
+        "Inverno: bilheteria abre ~08:00 (cânion fecha descida ~17:00); pacote base inverno ~80–130 CNY com ônibus interno"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "photography",
+        "snow",
+        "contemplation"
+      ],
+      "tags": [
+        "平山湖大峡谷",
+        "Zhangye",
+        "Danxia",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 130,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno: bilheteria ~08:00; circuito completo até ~16:30 e mirantes/saída até ~17:00–17:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro frio e ventoso no Corredor de Hexi (-10 a +4 °C); calçado com sola aderente é importante nas descidas em sombra onde haja gelo."
+        ],
+        "best_time": "Chegada até 11:00–13:00 para aproveitar sol alto dentro das paredes estreitas do cânion antes do declínio térmico das 16:00",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Horário de inverno, corte de entrada de descida no cânion e faixa de preços com ônibus interno (80–130 CNY)",
+          "publisher": "Qunar / Bendibao / GSCN",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Paisagens Extraterrestres & Gansu (G3-B027)."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-236",
+      "origin": "XZ-815",
+      "target": "XZ-810",
+      "kind": "nearby",
+      "note": "Eixo monástico-político de Lhasa (Palácio Potala ↔ Mosteiro Drepung), ambos sujeitos às mesmas exigências de Tibet Travel Permit e potencial bloqueio entre fim de fevereiro e março."
+    },
+    {
+      "id": "rel-gem03-237",
+      "origin": "XZ-816",
+      "target": "XZ-815",
+      "kind": "same_theme",
+      "note": "Os dois grandes complexos Gelug históricos periféricos de Lhasa que permitem alternar escala arquitetônica (Drepung) e debate filosófico ao vivo (Sera)."
+    },
+    {
+      "id": "rel-gem03-238",
+      "origin": "HI-813",
+      "target": "HI-810",
+      "kind": "nearby",
+      "note": "Memória histórica do exílio letrado Tang–Song em Haikou (Wugongci) ao lado da herança arquitetônica portuária Qilou da mesma cidade."
+    },
+    {
+      "id": "rel-gem03-239",
+      "origin": "HI-814",
+      "target": "HI-812",
+      "kind": "complements",
+      "note": "Completam o arco insular de Hainan: arqueologia submarina e povos Li em Haikou vs. cidade fronteiriça imperial e academia confucionista extrema sul em Sanya."
+    },
+    {
+      "id": "rel-gem03-240",
+      "origin": "NX-813",
+      "target": "NX-815",
+      "kind": "complements",
+      "note": "Visita sequencial indispensável em Yinchuan: decifrar a escrita e a arte funerária no Museu de Ningxia antes de visitar as pirâmides de taipa de Xixia."
+    },
+    {
+      "id": "rel-gem03-241",
+      "origin": "NX-814",
+      "target": "NX-815",
+      "kind": "nearby",
+      "note": "Ambas as paisagens ocupam a face árida da Serra de Helan a oeste de Yinchuan — combináveis no mesmo dia em deslocamento rodoviário."
+    },
+    {
+      "id": "rel-gem03-242",
+      "origin": "NX-815",
+      "target": "NX-812",
+      "kind": "related_to",
+      "note": "Sítios arqueológicos ao redor de Yinchuan revelando tanto defesa subterrânea Ming (Shuidonggou) quanto o desaparecido Império Xixia."
+    },
+    {
+      "id": "rel-gem03-243",
+      "origin": "NM-818",
+      "target": "NM-819",
+      "kind": "nearby",
+      "note": "Circuitos complementares no centro antigo e setor cultural de Hohhot unindo história religiosa Gelug-Qing e o raro planisfério astronômico em língua mongol."
+    },
+    {
+      "id": "rel-gem03-244",
+      "origin": "NM-819",
+      "target": "NM-812",
+      "kind": "related_to",
+      "note": "Contrastam duas escalas do patrimônio na Mongólia Interior: o acervo paleontológico-astronômico histórico de Hohhot e a cidade nova monumental de Kangbashi em Ordos."
+    },
+    {
+      "id": "rel-gem03-245",
+      "origin": "GX-815",
+      "target": "GX-814",
+      "kind": "related_to",
+      "note": "Duas faces complementares de Guangxi no inverno: indústria têxtil-mecânica no vale cárstico de Liuzhou e arquitetura portuária Qilou em Beihai."
+    },
+    {
+      "id": "rel-gem03-246",
+      "origin": "GX-816",
+      "target": "NX-814",
+      "kind": "same_theme",
+      "note": "Diálogo arqueológico extremo norte vs. extremo sul da arte rupestre na China: gravuras nômades em cânion seco de Helan vs. pinturas rituais em hematita acima do rio cárstico em Chongzuo."
+    },
+    {
+      "id": "rel-gem03-247",
+      "origin": "GS-816",
+      "target": "GS-003",
+      "kind": "nearby",
+      "note": "Complemento físico direto ao mirante de Qicai Danxia (`GS-003`), permitindo descer ao interior estratificado do cânion em Zhangye sob neve rala de fevereiro."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-plateau-and-northern-frontiers",
+      "name": "Planalto Tibetano, Império Xixia, Helan e Estepe da Mongólia Interior",
+      "kind": "geographic",
+      "members": [
+        "XZ-815",
+        "XZ-816",
+        "NX-813",
+        "NX-814",
+        "NX-815",
+        "NM-818",
+        "NM-819",
+        "GS-816"
+      ]
+    },
+    {
+      "id": "group-gem03-southern-maritime-and-rock-art",
+      "name": "Extremo Sul: Exílio de Hainan, Indústria de Liuzhou e Arte Rupestre de Guangxi",
+      "kind": "geographic",
+      "members": [
+        "HI-813",
+        "HI-814",
+        "GX-815",
+        "GX-816"
+      ]
+    }
+  ]
+}

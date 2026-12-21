@@ -1,0 +1,611 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "tongren",
+      "name": "Tongren (Wanshan)",
+      "zh": "铜仁万山",
+      "region_id": "GZ"
+    },
+    {
+      "id": "zitong",
+      "name": "Zitong (Mianyang)",
+      "zh": "绵阳梓潼",
+      "region_id": "SC"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HB-828",
+      "name": {
+        "pt": "Museu do Automóvel Dongfeng em Shiyan (Segunda Fábrica e Terceira Frente)",
+        "zh": "十堰东风汽车博物馆",
+        "en": "Dongfeng Automobile Museum (Shiyan)",
+        "pinyin": "Shiyan Dongfeng Qiche Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "shiyan",
+      "base_city_id": "shiyan",
+      "parent_id": null,
+      "summary": "Museu industrial dedicado à criação da Segunda Fábrica de Automóveis da China nas montanhas de Hubei durante a campanha da Terceira Frente — documentando caminhões pesados, linhas descentralizadas e urbanização em vales.",
+      "description": "Fundada em 1969 nas montanhas de Shiyan como projeto-chave da Terceira Frente (estratégia maoísta de dispersão industrial longe do litoral vulnerável), a Segunda Fábrica de Automóveis — atual Dongfeng Motor — construiu literalmente uma cidade inteira espalhando oficinas e bancos de provas por dezenas de vales estreitos para dificultar bombardeios aéreos. O museu em Zhangwan exibe protótipos iniciais de caminhões militares e civis (EQ240, EQ140), peças mecânicas, linhas de montagem em escala e a memória social de dezenas de milhares de engenheiros transferidos de Changchun (FAW) para a selva montanhosa de Hubei.",
+      "historical_context": "Nascida no pico da estratégia da Terceira Frente (1964–1978), transformou Shiyan em enclave industrial autônomo conectado à filosofia de descentralização estratégica da Guerra Fria.",
+      "why_visit": "Ponte direta entre o legado da FAW em Changchun (Manchúria) e o complexo industrial disperso das montanhas do interior — gratuito e combinável com Wudangshan.",
+      "personal_relevance": "Mostra na prática como o urbanismo fabril disperso da Terceira Frente moldou cidades inteiras no interior montanhoso.",
+      "highlights": [
+        "Documentação direta da implantação de fábricas automotivas escondidas por múltiplos vales em 1969",
+        "Transferência humana e tecnológica direta entre Changchun (Nordeste) e Shiyan (Terceira Frente)",
+        "Entrada gratuita; aberto manhã (09:00–12:00) e tarde (14:00–17:00) com registro na portaria"
+      ],
+      "categories": [
+        "industry",
+        "cold_war",
+        "engineering",
+        "communism",
+        "urbanism"
+      ],
+      "tags": [
+        "东风汽车博物馆",
+        "三线建设",
+        "Terceira Frente",
+        "Shiyan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "09:00–12:00 (última entrada 11:00) e 14:00–17:00",
+        "closed_days": [
+          "Verificar localmente eventuais fechamentos de segunda-feira ou feriado"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro interno climatizado; funciona como extensão natural de meio dia após visita a Wudangshan na mesma prefeitura de Shiyan."
+        ],
+        "best_time": "Manhã entre 09:00 e 11:30 ou tarde após as 14:00 com passaporte no acesso local",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Gratuidade, endereço em Zhangwan (Shiyan) e horários divididos de funcionamento (09:00–12:00 / 14:00–17:00)",
+          "publisher": "Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Terceira Frente & Indústria Pesada (G3-B026). Confirmar na véspera eventual ajuste de turno de almoço."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GZ-815",
+      "name": {
+        "pt": "Parque Nacional Mineiro de Wanshan (Antiga Mina de Mercúrio e Cinábrio de Guizhou)",
+        "zh": "贵州万山国家矿山公园（朱砂古镇）",
+        "en": "Wanshan National Mine Park (Mercury Mine Heritage)",
+        "pinyin": "Wanshan Guojia Kuangshan Gongyuan"
+      },
+      "entity_type": "industry",
+      "region_id": "GZ",
+      "city_id": "tongren",
+      "base_city_id": "tongren",
+      "parent_id": null,
+      "summary": "Maior complexo histórico de mineração e refino de cinábrio e mercúrio da China em escarpa montanhosa de Guizhou — incluindo túneis subterrâneos de extração da Guerra Fria, vilarejo operário preservado e geologia cárstica.",
+      "description": "Conhecida na história chinesa desde as dinastias Qin–Han como fonte imperial de cinábrio, Wanshan converteu-se entre as décadas de 1950 e 1990 na 'Capital do Mercúrio da China' e peça estratégica da economia socialista e do pagamento de dívidas soviéticas. Quando o esgotamento da jazida forçou o fechamento do complexo estatal em 2001, as galerias subterrâneas que perfuram o penhasco cárstico, trilhos de vagonetas, oficinas de refino térmico e a vila operária inteira dos anos 1950 ('那个年代' / Cidade Antiga do Cinábrio) foram convertidos em parque mineiro visitável com passadiço de vidro encravado na rocha.",
+      "historical_context": "Mais de 2.000 anos de extração de cinábrio culminando na grande unidade estatal de mineração de mercúrio (1950–2001) e sua posterior reconversão patrimonial pós-industrial.",
+      "why_visit": "Exemplo raro no sudoeste chinês de cidade-empresa mineira que entrou em colapso produtivo e preservou suas galerias de guerra fria dentro de desfiladeiro cárstico.",
+      "personal_relevance": "Diálogo perfeito com as siderúrgicas e minas de carvão em declínio da Manchúria, mostrando o pós-industrialismo mineral na China meridional.",
+      "highlights": [
+        "Acesso a antigas galerias subterrâneas de extração de mercúrio e cinábrio encravadas no cânion",
+        "Preservação cenográfica e arquitetônica do bairro operário estatal dos anos 1950–1980",
+        "Aberto diariamente 08:30–17:00 (última entrada 16:30); bilhete base referência ~90 CNY"
+      ],
+      "categories": [
+        "industry",
+        "cold_war",
+        "geology",
+        "architecture",
+        "communism"
+      ],
+      "tags": [
+        "万山汞矿",
+        "朱砂古镇",
+        "Guizhou",
+        "patrimônio mineiro"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 45,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 08:30–17:00 (última entrada e bilheteria encerram às 16:30)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro frio e enevoado na serra de Tongren; dentro das galerias subterrâneas a temperatura mantém-se constante, porém úmida."
+        ],
+        "best_time": "Chegar pela manhã para percorrer primeiro as galerias da mina e depois a antiga vila operária",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Tarifa base de ~90 CNY, política de descontos e horário de 08:30–17:00 do parque mineiro em Tongren",
+          "publisher": "Qunar / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Terceira Frente & Indústria Pesada (G3-B026). Como em toda atração mineira reconvertida com setor temático ('Zhusha Guzhen'), separar claramente as galerias originais de partes turísticas acrescentadas posteriormente."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-817",
+      "name": {
+        "pt": "Cidade Norte de Armamentos em Baotou (Acervo da Indústria Pesada de Defesa)",
+        "zh": "包头北方兵器城",
+        "en": "North Weapon City (Baotou Ordnance Industrial Park)",
+        "pinyin": "Baotou Beifang Bingqicheng"
+      },
+      "entity_type": "industry",
+      "region_id": "NM",
+      "city_id": "baotou",
+      "base_city_id": "baotou",
+      "parent_id": null,
+      "summary": "Parque industrial-militar da fabricante estatal Norinco/Baotou em pleno corredor siderúrgico da Mongólia Interior exibindo blindados, peças de artilharia e memória das fábricas pesadas do Primeiro Plano Quinquenal.",
+      "description": "Erguida sobre a base da gigantesca fábrica de armamentos nº 617 (Inner Mongolia First Machinery Group) que consolidou Baotou na década de 1950 com cooperação técnica soviética, a Cidade Norte de Armamentos funciona simultaneamente como espaço de turismo industrial ao ar livre e vitrine histórica da metalurgia pesada de defesa da República Popular. O parque exibe exemplares físicos reais de tanques, blindados de transporte, artilharia ferroviária e equipamentos pesados testados na estepe norte, explicando a ligação íntima entre siderurgia local (minério de Bayan Obo) e manufatura mecânica pesada.",
+      "historical_context": "Nascida da implantação das grandes plantas militares-metalúrgicas do Primeiro Plano Quinquenal (1953–1957) na cidade planejada de Baotou.",
+      "why_visit": "Traduz visualmente em pleno território industrial da Mongólia Interior como o eixo aço-maquinário pesado estruturou a cidade inteira.",
+      "personal_relevance": "Interesse técnico e geopolítico direto na economia industrial da Guerra Fria, com acesso aberto ao visitante estrangeiro portando passaporte.",
+      "highlights": [
+        "Parque industrial ao ar livre ligado ao histórico complexo siderúrgico-mecânico de Baotou",
+        "Acervo físico de blindados, peças de artilharia e infraestrutura industrial da era soviética-chinesa",
+        "Acesso aberto a turistas estrangeiros portando passaporte na entrada; baixa temporada (out–abr) 08:00–18:00"
+      ],
+      "categories": [
+        "military",
+        "industry",
+        "cold_war",
+        "engineering",
+        "communism"
+      ],
+      "tags": [
+        "北方兵器城",
+        "包头",
+        "indústria pesada",
+        "Guerra Fria"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Baixa temporada (1/out–30/abr): 08:00–18:00",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro extremamente frio e seco na estepe da Mongólia Interior (-15 a -2 °C); parque em área externa exige roupa térmica."
+        ],
+        "best_time": "Fim de manhã ou início da tarde quando a temperatura atinge o pico diário no inverno",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Horário de baixa temporada (08:00–18:00, out–abr) e caráter aberto de atração industrial-militar",
+          "publisher": "Qunar / Sunday Tour",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.foreign_visitor_access",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Terceira Frente & Indústria Pesada (G3-B026). Caso haja área interna específica momentaneamente restrita por protocolo de fábrica vizinha, seguir instruções locais."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-826",
+      "name": {
+        "pt": "Cidade das Duas Bombas em Zitong (Antiga Sede da Academia Chinesa de Física Aplicada)",
+        "zh": "绵阳梓潼两弹城",
+        "en": "Two-Bomb City (Former CAEP Headquarters, Zitong)",
+        "pinyin": "Mianyang Zitong Liangdancheng"
+      },
+      "entity_type": "history",
+      "region_id": "SC",
+      "city_id": "zitong",
+      "base_city_id": "zitong",
+      "parent_id": null,
+      "summary": "Antigo quartel-general secreto da Terceira Frente (1969–1992) em bosques de Sichuan onde Deng Jiaxian e equipes da CAEP projetaram sistemas nucleares em prédios camuflados de tijolo vermelho — com forte restrição/exigência de aprovação prévia para estrangeiros.",
+      "description": "Transferida do Planalto do Qinghai para os vales densamente arborizados de Zitong em 1969 no auge da tensão sino-soviética, a antiga sede da Nona Academia (China Academy of Engineering Physics) conserva blocos administrativos de tijolo vermelho, residências de cientistas como Deng Jiaxian, auditórios de madeira e abrigos antiaéreos integrados à encosta. Embora hoje integre roteiros patrióticos domésticos, trata-se de sítio histórico sensível de defesa nacional: turistas estrangeiros historicamente enfrentam restrições severas ou proibição de entrada sem autorização oficial prévia de órgãos competentes.",
+      "historical_context": "Operou como centro de projeto teórico da CAEP entre 1969 e a mudança para Mianyang nos anos 1990.",
+      "why_visit": "Marco supremo da Terceira Frente científica em Sichuan, documentado com aviso explícito sobre barreira real para viajante com passaporte estrangeiro.",
+      "personal_relevance": "Crucial para não planejar viagem em vão a Zitong sem antes validar autorização escrita.",
+      "highlights": [
+        "Complexo preservado de prédios de tijolo vermelho da CAEP (1969–1992) escondido em mata serrana de Sichuan",
+        "Horário geral: 09:00–17:00 (última entrada 16:00)",
+        "ALERTA CRÍTICO PARA ESTRANGEIROS: Acesso restrito / tradicionalmente vedado a passaportes estrangeiros sem aprovação prévia formal (tel. oficial 0816-5380866)"
+      ],
+      "categories": [
+        "cold_war",
+        "science",
+        "politics",
+        "communism",
+        "architecture"
+      ],
+      "tags": [
+        "两弹城",
+        "三线建设",
+        "Guerra Fria",
+        "restrição estrangeiros"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.zgldc.net/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Clima úmido e frio de fevereiro nas colinas de Mianyang."
+        ],
+        "best_time": "Não viajar ao local sem confirmação telefônica prévia explícita para portadores de passaporte estrangeiro",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zgldc.net/",
+          "title": "Natureza institucional da antiga sede CAEP e horários oficiais",
+          "publisher": "Portal Oficial Liangdancheng / Qunar / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context",
+            "visit.opening_hours"
+          ]
+        },
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Telefones oficiais de consulta (0816-5380866 / 8321178) e advertência sobre restrições a visitantes estrangeiros em sítios de indústria de defesa",
+          "publisher": "Qunar / Ifeng",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Terceira Frente & Indústria Pesada (G3-B026). Registrada com foreign_visitor_access='restricted' exatamente para evitar armadilhas operacionais no planejamento."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-817",
+      "name": {
+        "pt": "Cidade Atômica de Jinyintan / Antiga Base 221 (Proibida a Estrangeiros)",
+        "zh": "青海海晏金银滩原子城（221基地）",
+        "en": "Atomic City Memorial & Former Base 221 (Closed to Foreigners)",
+        "pinyin": "Jinyintan Yuanzicheng 221 Jidi"
+      },
+      "entity_type": "history",
+      "region_id": "QH",
+      "city_id": "haibei",
+      "base_city_id": "haibei",
+      "parent_id": null,
+      "summary": "Antiga Fábrica/Base 221 no planalto de Haibei (>3.000 m), berço do primeiro artefato nuclear chinês em 1964 — sítio histórico aberto a cidadãos chineses continentais, mas ESTRITAMENTE PROIBIDO a passaportes estrangeiros.",
+      "description": "Espalhada pela estepe fria de Jinyintan a mais de 3.000 metros de altitude, a antiga Base 221 abrigou desde o final da década de 1950 laboratórios subterrâneos, postos de detonação experimental ('Baohong Shiyanchang'), centros de comando soterrados e oficinas que conduziram aos testes de 1964 e 1967. Embora a área possua hoje um memorial público gratuito em Xihai (Haibei) e circuito pago pelas subunidades dispersas na estepe, a política de segurança local exige estritamente bilhete de identidade chinês continental (Shenfenzheng), barrando passaportes estrangeiros e residentes de Hong Kong/Macau/Taiwan sem canal de exceção turística.",
+      "historical_context": "Desativada como instalação militar e entregue ao governo provincial de Qinghai entre fins dos anos 1980 e 1993 após desmonte ambiental.",
+      "why_visit": "Documentação obrigatória de uma das grandes histórias científicas da Guerra Fria na China para manter o atlas factual — inclusive registrando categoricamente sua indisponibilidade para este viajante.",
+      "personal_relevance": "Impede que o viajante confunda literatura geral sobre a Base 221 com possibilidade real de visita presencial.",
+      "highlights": [
+        "PROIBIDO A ESTRANGEIROS: Memorial e sítios da Base 221 aceitam exclusivamente ID continental chinês, sem canal para passaporte estrangeiro",
+        "Sítio histórico fundamental da Guerra Fria chinesa (1958–1987) em altitude acima de 3.000 m",
+        "Horário geral para elegíveis: Ter–Dom 09:00–17:00 (Memorial gratuito; passaporte completo de sítios ~160 CNY)"
+      ],
+      "categories": [
+        "cold_war",
+        "science",
+        "politics",
+        "communism",
+        "military"
+      ],
+      "tags": [
+        "原子城",
+        "221基地",
+        "Qinghai",
+        "proibido a estrangeiros"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 160,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00 (segunda-feira fechado; acesso vetado a portadores de passaporte estrangeiro)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)",
+          "Todos os dias para visitantes estrangeiros sem Shenfenzheng continental"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Planalto acima de 3.000 m com temperaturas abaixo de -15 °C em fevereiro."
+        ],
+        "best_time": "Indisponível para turismo estrangeiro; manter apenas como referência histórica comparativa ao estudar a Terceira Frente",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Confirmação explícita da proibição integral de entrada para estrangeiros, moradores de Hong Kong/Macau/Taiwan e restrição exclusiva à identidade chinesa continental, além de horários e preços",
+          "publisher": "Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.opening_hours",
+            "cost",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Terceira Frente & Indústria Pesada (G3-B026). Política restritiva documentada fielmente conforme contrato."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-231",
+      "origin": "HB-828",
+      "target": "HB-827",
+      "kind": "nearby",
+      "note": "Ambos pertencem à prefeitura de Shiyan, permitindo combinar no mesmo eixo regional a capital montanhosa taoísta Ming (Wudang) e a cidade-fábrica da Terceira Frente (Dongfeng)."
+    },
+    {
+      "id": "rel-gem03-232",
+      "origin": "GZ-815",
+      "target": "SC-822",
+      "kind": "same_theme",
+      "note": "Duas arquiteturas extrativas profundas que geraram comunidades operárias autônomas: o sal/gás natural no poço profundo de Zigong e a extração milenar/socialista de mercúrio em Wanshan."
+    },
+    {
+      "id": "rel-gem03-233",
+      "origin": "NM-817",
+      "target": "NM-812",
+      "kind": "nearby",
+      "note": "Eixo urbano-industrial no oeste da Mongólia Interior ligando a cidade siderúrgica-militar planejada de Baotou ao experimento futurista de Kangbashi em Ordos."
+    },
+    {
+      "id": "rel-gem03-234",
+      "origin": "SC-826",
+      "target": "HB-828",
+      "kind": "same_historical_period",
+      "note": "Ambos nasceram por decisão estratégica de dispersão da Terceira Frente no fim da década de 1960 — com acesso livre ao museu automotivo de Shiyan e severa restrição estrangeira em Zitong."
+    },
+    {
+      "id": "rel-gem03-235",
+      "origin": "QH-817",
+      "target": "SC-826",
+      "kind": "same_historical_period",
+      "note": "Sucessão histórica direta do programa nuclear chinês na Guerra Fria (Base 221 em Qinghai → transferência para Zitong em Sichuan), ambos atualmente bloqueados/restritos ao passaporte estrangeiro."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-third-front-and-atomic-era",
+      "name": "Terceira Frente e Era Atômica: Industrialização Dispersa, Minas de Mercúrio e Zonas Restritas",
+      "kind": "historical",
+      "members": [
+        "HB-828",
+        "GZ-815",
+        "NM-817",
+        "SC-826",
+        "QH-817"
+      ]
+    }
+  ]
+}

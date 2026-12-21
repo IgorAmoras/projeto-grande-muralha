@@ -22,5 +22,10 @@ Do vale do Huan ao antigo canal de Kaifeng, observe como as capitais gravavam de
 - [[HA-811|Chenjiagou · Berço do Taijiquan e Museu do Taijiquan da China]]
 - [[HA-812|Mercado Noturno da Torre do Tambor de Kaifeng]]
 - [[HA-813|Museu das Ruínas da Capital Shang de Zhengzhou (3.600 Anos)]]
+- [[HA-814|Canal Bandeira Vermelha (Hongqi Canal)]]
+- [[HA-815|Museu da Cidade Antiga de Luoyang Han–Wei]]
+- [[HA-816|Torre Memorial da Greve Ferroviária 'Erqi' (Zhengzhou · 1971)]]
+- [[HA-817|Barragem e Projeto Hidráulico Xiaolangdi no Rio Amarelo (Luoyang)]]
+- [[HA-818|Museu Agrícola Dongfanghong · Primeira Fábrica de Tratores (China YTO, 1955)]]
 
 [[Portal|Voltar ao início]]

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-819",
+  "name": {
+    "pt": "Trem Lento pelas Montanhas Qinling na Velha Ferrovia Baoji–Chengdu (V7001/V7002 · ex-6063/6064)",
+    "en": "Baoji–Guangyuan Slow Train (V7001/V7002, Old Baocheng Railway)",
+    "zh": "宝成铁路秦岭慢火车（V7001/V7002次，原6063/6064次）",
+    "pinyin": "Bǎochéng Tiělù Qínlǐng Mànhuǒchē"
+  },
+  "entity_type": "route",
+  "region_id": "SN",
+  "city_id": "baoji",
+  "base_city_id": "xian",
+  "parent_id": null,
+  "summary": "O lendário 'trem lento de bem público' atravessando as Montanhas Qinling entre Baoji (Shaanxi), Gansu e Guangyuan (Sichuan) — renumerado de 6063/6064 para V7001/V7002 em novembro de 2026 — percorrendo a primeira ferrovia eletrificada da China (1958) e a espetacular espiral em ferradura/oito de Guanyinshan.",
+  "description": "Enquanto o trem-bala Xi'an–Chengdu atravessa os Qinling por baixo em poucos minutos, a composição regional V7001/V7002 (~350 km em velocidade baixa parando em vilarejos de serra) escala o desnível extremo de mais de 800 m pela famosa Espiral de Guanyinshan (rampas de 30‰ que exigiram locomotivas auxiliares de empurre) com vagões adaptados de apoio rural ('惠农') e biblioteca escolar ('通学'). No inverno de fevereiro, os desfiladeiros e pinheiros cobertos de neve consolidaram a rota como 'expresso do país da neve' de Qinling.",
+  "historical_context": "A Ferrovia Baoji–Chengdu (aberta em 1958 e eletrificada nos anos 1958–1975) foi a primeira ferrovia eletrificada da República Popular da China, vencendo a histórica barreira montanhosa da 'Estrada de Shu'. Em fins de novembro de 2026 o número oficial 6063/6064 foi atualizado para V7001/V7002.",
+  "why_visit": "Jóia absoluta da engenharia ferroviária histórica chinesa combinada com serviço público rural em paisagem de neve de montanha, a partir de Baoji (acessível de trem-bala de Xi'an).",
+  "personal_relevance": null,
+  "highlights": [
+    "Primeira ferrovia eletrificada da China (1958) com a famosa espiral em '8' e ferraduras de Guanyinshan (rampa de 30‰)",
+    "Atualização oficial de código em nov/2026: antigo 6063/6064 agora operado como V7001/V7002",
+    "Paisagem nevada de inverno nos desfiladeiros de Qinling com tarifa popular de trem lento"
+  ],
+  "categories": [
+    "transport",
+    "engineering",
+    "mountains",
+    "snow",
+    "daily"
+  ],
+  "tags": [
+    "baocheng-railway",
+    "qinling",
+    "espiral-ferroviaria",
+    "trem-lento",
+    "primeira-eletrificada"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.5,
+    "recommended": 5.0,
+    "deep_dive": 9.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 8,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Serviço ferroviário diário regular (buscar código V7001/V7002 no app 12306 para a saída matinal de Baoji até Estação Qinling e retorno).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno (fev): florestas congeladas e desfiladeiros nevados na subida de Baoji ao cume da Estação Qinling."
+    ],
+    "best_time": "Bate-volta matinal de inverno Baoji → Estação Qinling (pela espiral de Guanyinshan), retornando à tarde.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.stdaily.com/",
+      "title": "Science and Technology Daily — Train 6063/6064 Renumbered to V7001/V7002 (Nov 2026) on Baocheng Railway",
+      "publisher": "Science and Technology Daily / CNR",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "visit.opening_hours",
+        "highlights"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Combina no polo de Baoji com o Museu do Bronze (SN-817)."
+  ],
+  "active": true
+}

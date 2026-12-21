@@ -19,5 +19,7 @@ generated: true
 - [[HB-817|Museu da Alfândega de Jianghan (Torre do Relógio de 1924 · Hankou)]]
 - [[HB-818|Torre da Garça Amarela Noturna ('Noite na Torre da Garça Amarela')]]
 - [[HB-819|VLT Suspenso Invertido de Optics Valley (Monotrilho Aéreo 'Guanggu Konggui')]]
+- [[HB-823|Museu e Parque Arqueológico de Panlongcheng (Wuhan)]]
+- [[HB-826|Museu Mineralógico e Paleontológico Yifu da Universidade de Geociências (Wuhan)]]
 
 [[Portal|Voltar ao início]]

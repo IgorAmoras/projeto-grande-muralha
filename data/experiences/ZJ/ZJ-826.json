@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "ZJ-826",
+  "name": {
+    "pt": "Museu dos Portos da China em Ningbo (Beilun — Engenharia Portuária e Rota Marítima)",
+    "zh": "中国港口博物馆",
+    "en": "China Port Museum (Ningbo Beilun)",
+    "pinyin": "Zhongguo Gangkou Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "ZJ",
+  "city_id": "ningbo",
+  "base_city_id": "ningbo",
+  "parent_id": null,
+  "summary": "Museu nacional dedicado exclusivamente à engenharia portuária, logística marítima, dragagem, hidrodinâmica de terminais de contêineres e arqueologia naval — próximo ao megaporto contemporâneo de Ningbo–Zhoushan.",
+  "description": "Localizado na zona portuária costeira de Chunxiao/Beilun, em Ningbo (um dos portos de maior movimentação de carga do planeta e antigo porto-chave de saída Song–Ming), o Museu dos Portos da China conecta a história da navegação oceânica do Oriente Asiático às operações contemporâneas de automação portuária: guindastes STS, infraestrutura quebra-mar, cartografia hidrográfica, salvamento submarino e cadeias globais de contêineres. O edifício escultural em concreto e formas navais foi pensado especificamente para traduzir física portuária e geografia econômica marítima.",
+  "historical_context": "Criado em nível nacional em Ningbo–Beilun, aproveitando o acervo da Rota Marítima da Seda e o polo logístico contemporâneo de Zhejiang.",
+  "why_visit": "Um dos raros museus nacionais chineses focados diretamente em logística pesada, engenharia costeira e infraestruturas de transporte marítimo.",
+  "personal_relevance": "Totalmente alinhado a engenharia de sistemas, controle de terminais e cadeias de suprimento globais.",
+  "highlights": [
+    "Exposição sistemática de engenharia portuária moderna, infraestrutura de terminais e arqueologia marítima chinesa",
+    "Exposição permanente gratuita (algumas alas interativas específicas operam em dias selecionados como qua/sáb/dom)",
+    "Acesso individual para estrangeiros por passaporte (ou Permissão de Residência Permanente nos totens)"
+  ],
+  "categories": [
+    "engineering",
+    "technology",
+    "transport",
+    "architecture"
+  ],
+  "tags": [
+    "中国港口博物馆",
+    "Ningbo",
+    "engenharia portuária",
+    "logística"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno costeiro ventoso; visita inteiramente em ambiente fechado climatizado."
+    ],
+    "best_time": "Quarta-feira ou fim de semana quando alas interativas específicas como o Pavilhão de Exploração Portuária costumam operar",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.portmuseum.cn/",
+      "title": "Horário oficial (Ter–Dom 09:00–17:00), gratuidade permanente, regra de passaporte/永居证 para individuais e dias de alas científicas específicas",
+      "publisher": "Portal Oficial China Port Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "visit.foreign_visitor_access",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Técnicas (G3-B028). Beilun fica afastado do centro antigo de Ningbo — calcular ~45–60 min por transporte/metrô+ônibus."
+  ],
+  "active": true
+}

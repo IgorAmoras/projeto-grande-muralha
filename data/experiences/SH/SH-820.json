@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta, quinta, sábado e domingo: 9h às 17h (última entrada 16h). Qua/qui abre apenas o 2º andar; sáb/dom abre 1º andar (átrio) + 2º andar.",
+    "opening_hours": "Qua, Qui, Sáb e Dom 09:00–17:00 (última entrada 16:00). Qua/Qui abre piso 2; Sáb/Dom abre também átrio térreo.",
     "closed_days": [
-      "segunda-feira",
-      "terça-feira",
-      "sexta-feira (exceto feriados)"
+      "Segunda-feira",
+      "Terça-feira",
+      "Sexta-feira (para público avulso sem agendamento de grupo)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -100,13 +100,27 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.chinapost.com.cn/",
+      "title": "Calendário oficial qua/qui/sáb/dom 09:00–17:00, abertura do átrio apenas nos fins de semana e gratuidade sem reserva individual",
+      "publisher": "China Post",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 395 Tiantong Road / 250 North Suzhou Road, Hongkou (Metrô Linha 10/12 Estação Tiantong Road).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Dimensão B3 (2026-12-21): ATENÇÃO AO CALENDÁRIO RESTRITO — público individual só entra gratuitamente às QUARTAS, QUINTAS, SÁBADOS e DOMINGOS (átrio monumental do térreo abre apenas sábados e domingos!)."
   ],
   "active": true
 }

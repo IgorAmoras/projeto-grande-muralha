@@ -52,15 +52,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Referência de julho de 2026, 9h–17h, última verificação de ingressos às 16h. Confirmar regime de inverno.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom ~09:00–16:00/16:30 (estritamente dependente de aprovação prévia por operar anexo à área industrial da FAW)",
+    "closed_days": [
+      "Segunda-feira"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [],
@@ -126,13 +128,26 @@
         "notes",
         "description"
       ]
+    },
+    {
+      "url": "https://www.daoyouzaixian.com/",
+      "title": "Gratuidade, fechamento às segundas e alerta de aprovação corporativa restrita para acesso em Changchun",
+      "publisher": "Daoyouzaixian / Autohome",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Na inauguração havia bilheteria pelo WeChat. Confirmar preço atual, passaporte, fotografia e idiomas. A rota industrial com robôs e veículos guiados é outra atividade, com condições próprias. A visita ao museu não dá acesso automático à fábrica.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Dimensão B4 (2026-12-21): Gratuito, mas com cota controlada e risco de fechamento temporário por recepções corporativas — obrigatória reserva prévia com dias de antecedência pela conta oficial da FAW ('中国一汽' / '红旗文化展馆')."
   ],
   "active": true
 }

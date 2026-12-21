@@ -16,5 +16,11 @@ generated: true
 - [[ZJ-811|Museu Nacional da Seda da China]]
 - [[ZJ-813|Mosteiro Lingyin e Grutas Rupestres de Feilai Feng (Acesso Gratuito desde Dez/2025)]]
 - [[ZJ-814|Museu Provincial de Zhejiang · Nova Sede Zhijiang]]
+- [[ZJ-816|Museu Nacional da Água da China (Hangzhou)]]
+- [[ZJ-817|Museu de Metrologia da China (Universidade Jiliang)]]
+- [[ZJ-818|Museu Nacional do Guarda-Chuva da China (Hangzhou Qiaoxi)]]
+- [[ZJ-819|Museus das Facas, Tesouras e Espadas e do Leque da China (Qiaoxi)]]
+- [[ZJ-822|Livraria Oneway Space · Celeiro de Grãos de Liangzhu (Hangzhou)]]
+- [[ZJ-825|Museu Nacional da Seda da China em Hangzhou (Teares Han–Tang e Restauração Têxtil)]]
 
 [[Portal|Voltar ao início]]

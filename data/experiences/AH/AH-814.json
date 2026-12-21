@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-814",
+  "name": {
+    "pt": "Museu de Ciência de Anhui · Salão Permanente 'Quantum Micro-Exploration' (Hefei)",
+    "zh": "安徽省科技馆 · 量子探微展厅",
+    "en": "Anhui Science & Technology Museum · Quantum Hall",
+    "pinyin": "Anhuisheng Kejiguan Liangzi Tanwei Zhanting"
+  },
+  "entity_type": "museum",
+  "region_id": "AH",
+  "city_id": "hefei",
+  "base_city_id": "hefei",
+  "parent_id": null,
+  "summary": "Primeiro grande salão museológico permanente da China dedicado à informação quântica, emaranhamento e comunicação por satélite Micius, na nova sede gigante de Hefei.",
+  "description": "Inaugurada no lago Chaohu (Binhu New District), a nova sede do Museu de Ciência de Anhui abriga o salão temático 'Quantum Micro-Exploration' — concebido em parceria com o ecossistema científico da USTC em Hefei. Apresenta demonstrações ópticas de superposição e distribuição quântica de chaves, maquete em escala do computador quântico Jiuzhang/Zuchongzhi e estação terrestre móvel para comunicação quântica com o satélite Mozi (Micius) instalada no teto.",
+  "historical_context": "Hefei tornou-se desde a década de 2000 o principal centro chinês de óptica quântica e computação quântica em torno da Universidade de Ciência e Tecnologia da China (USTC).",
+  "why_visit": "Tradução expositiva rara de física quântica aplicada, fotônica e infraestrutura quântica nacional aberta gratuitamente ao público geral.",
+  "personal_relevance": "Forte interesse em computação avançada, criptografia física e cidades científicas chinesas fora do eixo Pequim–Xangai.",
+  "highlights": [
+    "Salão permanente 'Quantum Micro-Exploration' focado em computação e redes quânticas",
+    "Estação óptica terrestre vinculada ao programa do satélite quântico Micius",
+    "Arquitetura contemporânea de grande porte à beira do lago Chaohu"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "architecture",
+    "ai"
+  ],
+  "tags": [
+    "量子探微",
+    "computação quântica",
+    "Hefei",
+    "USTC"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3.5,
+    "deep_dive": 5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Qua–Dom 09:00–16:30 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira (exceto feriados específicos)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "year_round",
+      "winter_good"
+    ],
+    "best_time": "Quarta a sexta-feira fora de fins de semana lotados por excursões escolares",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "ATENÇÃO AO CALENDÁRIO: fecha às SEGUNDAS e TERÇAS-FEIRAS (não apenas segunda!). Requer reserva gratuita antecipada via WeChat oficial do museu."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.ahstm.org.cn/",
+      "title": "Portal oficial do Museu de Ciência e Tecnologia de Anhui (horários Qua–Dom e salão quântico)",
+      "publisher": "Anhui Science & Technology Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "opening_hours",
+        "closed_days",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

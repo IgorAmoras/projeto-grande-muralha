@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HB-824",
+  "name": {
+    "pt": "Museu da Antiga Mina de Cobre de Tonglushan (Novo Pavilhão · Daye)",
+    "zh": "铜绿山古铜矿遗址博物馆（新馆）",
+    "en": "Tonglushan Ancient Copper Mine Museum (New Hall)",
+    "pinyin": "Tonglushan Gu Tongkuang Yizhi Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HB",
+  "city_id": "daye",
+  "base_city_id": "wuhan",
+  "parent_id": null,
+  "summary": "Sítio de mineração subterrânea e metalurgia contínua desde a Dinastia Shang até Song (~1.000+ anos de operação), preservando poços escorados por madeira e fornos de fundição in situ.",
+  "description": "Em Daye (Huangshi, Hubei), o novo pavilhão com cobertura inclinada de cobre vermelho integra diretamente a mina antiga às galerias expositivas: o visitante observa poços verticais e horizontais com escoramento em encaixe macho-fêmea ('duosunkou' e madeira sem pregos) da época Primavera e Outono e Reinos Combatentes, guindastes manuais, drenagem subterrânea e baterias de fornos de fundição em escória.",
+  "historical_context": "Escavado a partir de 1973 durante mineração moderna a céu aberto; fornece a prova material direta da engenharia de mineração profunda que abasteceu a Idade do Bronze chinesa.",
+  "why_visit": "Ponto raro onde mineração antiga, engenharia estrutural em madeira sob terra úmida e metalurgia extrativa de cobre aparecem preservadas in situ sob um grande telhado de cobre.",
+  "personal_relevance": "Une engenharia de minas, mecânica de escoramentos de túneis antigos e origem material do bronze chinês.",
+  "highlights": [
+    "Escavação in situ de galerias subterrâneas dos séculos VIII–III a.C. com escoramento em madeira",
+    "Fornos de fundição de cobre Primavera e Outono e fornos de ustulação Song",
+    "Novo edifício museográfico integrado à encosta da jazida VII"
+  ],
+  "categories": [
+    "archaeology",
+    "engineering",
+    "industry",
+    "ancient_history",
+    "science"
+  ],
+  "tags": [
+    "铜绿山古铜矿",
+    "mineração antiga",
+    "metalurgia",
+    "Daye"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 69,
+    "maximum": 70,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00; confirmar eventuais folgas às segundas)",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; museu protegido das chuvas de inverno."
+    ],
+    "best_time": "Bate-volta ferroviário a partir de Wuhan (~45 min até Huangshi/Daye Norte + táxi)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.hbdaye.gov.cn/",
+      "title": "Portal do Governo de Daye — inauguração e arquitetura do Novo Museu de Tonglushan",
+      "publisher": "Governo Municipal de Daye / Trip.com",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "description",
+        "historical_context"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Arqueologia (G3-B009). Conecta diretamente o acervo de bronzes de Panlongcheng (HB-823) e Suizhou (HB-821) à extração primária do minério."
+  ],
+  "active": true
+}

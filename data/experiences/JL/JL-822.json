@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "JL-822",
+  "name": {
+    "pt": "Ilha de Rime (Wusongdao) no Rio Songhua em Jilin (Inverno — Janela até Fim de Fevereiro)",
+    "zh": "吉林雾凇岛冬季",
+    "en": "Rime Island (Wusongdao, Jilin City)",
+    "pinyin": "Jilin Wusongdao"
+  },
+  "entity_type": "nature",
+  "region_id": "JL",
+  "city_id": "jilin-city",
+  "base_city_id": "jilin-city",
+  "parent_id": null,
+  "summary": "Ilha fluvial no curso não congelado abaixo da Usina Hidrelétrica de Fengman onde o contraste térmico extremo (-20 °C) cristaliza instantaneamente neblina em gelo arborizado ('wusong') ao amanhecer até o fim de fevereiro.",
+  "description": "Enquanto a maioria dos rios do Nordeste congela solidamente em novembro, as águas liberadas pela Usina Hidrelétrica de Fengman no Rio Songhua permanecem líquidas acima de 0 °C mesmo sob -25 °C atmosféricos. Esse sistema físico específico satura a atmosfera local de vapor super-resfriado que, em noites sem vento, deposita milhões de cristais brancos nas árvores das aldeias de Hantun e Zengtong na Ilha Wusongdao. Exige logística matinal precisa: atravessar de balsa cedo e caminhar entre 06:30 e 10:30, pois após o meio-dia o sol solta todo o gelo dos galhos.",
+  "historical_context": "Fenômeno microclimático potencializado no século XX pela descarga térmica da grande usina hidrelétrica de Fengman construída em Jilin durante o período Manchukuo e expandida na RPC.",
+  "why_visit": "Um dos raros casos em que infraestrutura energética (barragem hidrelétrica) produz um fenômeno meteorológico estético singular perfeitamente alinhado ao mês de fevereiro.",
+  "personal_relevance": "Termodinâmica atmosférica visível em paisagem silenciosa da Manchúria antes do degelo de março.",
+  "highlights": [
+    "Fenômeno termodinâmico ligado ao vapor da barragem de Fengman que mantém o Rio Songhua descongelado sob -20 °C",
+    "Janela diária curta: abertura ~06:00–15:00; o fenômeno visual atinge o auge do nascer do sol até ~10:30 (confira o boletim diário de Wusong na véspera!)",
+    "Ingresso base típico ~30–80 CNY + balsa de travessia (~30 CNY ida e volta em Hantun/Zengtong)"
+  ],
+  "categories": [
+    "snow",
+    "nature",
+    "science",
+    "photography",
+    "contemplation"
+  ],
+  "tags": [
+    "雾凇岛",
+    "Jilin",
+    "wusong",
+    "inverno"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 4.5,
+    "deep_dive": 6.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 60,
+    "maximum": 110,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Inverno (final dez–fim fev): diurno ~06:00–15:00 (melhor até 10:30 antes de o gelo cair ao sol)",
+    "closed_days": [
+      "Fechado fora da temporada invernal de formação de geada/wusong"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro marca o terço final da temporada (termina no fim de fevereiro); formação diária depende de noite calma, sem vento e frio intenso."
+    ],
+    "best_time": "Dormir na vila de Hantun ou sair de Jilin City às 05:30 para atravessar a balsa antes do nascer do sol",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.bendibao.com/",
+      "title": "Temporada até fim de fevereiro, janela horária de observação matinal até 10:30 e estrutura de ingresso + balsa",
+      "publisher": "Bendibao / Qunar / Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "seasonality",
+        "visit.opening_hours",
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria de Inverno (G3-B030). Sempre checar a previsão local de formação de 'wusong' na noite anterior."
+  ],
+  "active": true
+}

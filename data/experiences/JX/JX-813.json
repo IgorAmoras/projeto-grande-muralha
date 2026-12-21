@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "JX-813",
+  "name": {
+    "pt": "Museu da Cerâmica Chinesa de Jingdezhen",
+    "zh": "景德镇中国陶瓷博物馆",
+    "en": "Jingdezhen China Ceramics Museum",
+    "pinyin": "Jingdezhen Zhongguo Taoci Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JX",
+  "city_id": "jingdezhen",
+  "base_city_id": "jingdezhen",
+  "parent_id": null,
+  "summary": "Maior acervo enciclopédico nacional dedicado à química mineral dos esmaltes, engenharia de fornos a lenha/gás e evolução cronológica completa da porcelana chinesa em Jingdezhen.",
+  "description": "Em Changjiang (Jingdezhen, Jiangxi), complementa perfeitamente o Museu dos Fornos Imperiais (`JX-001`, focado nas ruínas e fragmentos reais do forno Ming/Qing) com uma linha contínua de mais de dois milênios de ciência cerâmica: caulim e pedra china ('petuntse'), controle térmico atmosférico (oxidação vs. redução de cobre e ferro para o azul-e-branco e sangue-de-boi), porcelanas Song, Yuan, Ming, Qing e até esculturas de cerâmica da era republicana e socialista (incluindo o célebre 'Wuyu Luohan' / Arhat Pensativo que viralizou).",
+  "historical_context": "Primeiro grande museu especializado de cerâmica da RPC (fundado em 1954 e transferido em 2015 para a grande sede contemporânea atual).",
+  "why_visit": "Indispensável para compreender a ciência de materiais e química de alta temperatura (~1.300 °C) por trás de Jingdezhen antes de caminhar pelos fornos históricos de Taoyangli.",
+  "personal_relevance": "Une ciência dos materiais refratários, química inorgânica de óxidos metálicos e história industrial artesanal em Jiangxi.",
+  "highlights": [
+    "Evolução técnica completa da formulação caulim + petuntse e queima redutora a 1.300 °C",
+    "Acervo enciclopédico de peças intactas complementando os fragmentos arqueológicos do Museu dos Fornos Imperiais (JX-001)",
+    "Entrada gratuita mediante reserva estrita antecipada em 3 janelas diárias"
+  ],
+  "categories": [
+    "science",
+    "engineering",
+    "art",
+    "industry",
+    "imperial"
+  ],
+  "tags": [
+    "景德镇陶瓷博物馆",
+    "ciência dos materiais",
+    "porcelana",
+    "Jiangxi"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ano inteiro; ingressos liberam 5 dias antes em 3 lotes (08:00, 12:00 e 18:00) via mini-programa '畅游景德镇' — sem reserva NÃO entra!"
+    ],
+    "best_time": "Manhã no Museu da Cerâmica seguida de noite no Museu dos Fornos Imperiais (JX-001, aberto até 22:00!)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.jingdezhenzgtcbwg.cn/",
+      "title": "Portal oficial do Museu da Cerâmica de Jingdezhen (horários, gratuidade e regra estrita de reserva)",
+      "publisher": "Jingdezhen China Ceramics Museum / Sohu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Expansão Regional Jiangxi (G3-B022). Reserva pelo canal '畅游景德镇' 5 dias antes é obrigatória; confirmar suporte a passaporte para estrangeiros via assistência turística local."
+  ],
+  "active": true
+}

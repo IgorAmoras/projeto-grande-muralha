@@ -56,11 +56,11 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "09:30–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
     "best_time": null,
     "availability": "unverified",
@@ -146,13 +146,26 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "China FAST Observatory — regras estritas de zona silenciosa sem eletrônicos e translado de ~50 CNY",
+      "publisher": "Qunar / Baidu Travel",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "WGS84 do instrumento, sem uso como entrada. O plano local proíbe eletrônicos no setor protegido, inclusive celular, câmera digital e pulseira inteligente. Guardá-los no centro de visitantes conforme orientação local. Confirmar passaporte, reservas, transporte interno e abertura do mirante. A visita não inclui as instalações de pesquisa.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Gem-03 Dimensão B: mirante do FAST tem entrada isenta mediante reserva + transporte obrigatório (~50 CNY); PROIBIDO portar celular, câmera, smartwatch ou chave de carro na zona eletromagnética silenciosa (guarda gratuita + inspeção tipo aeroporto)."
   ],
   "active": true
 }

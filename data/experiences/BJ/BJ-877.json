@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-877",
+  "name": {
+    "pt": "Museu Nacional dos Correios e Selos da China em Pequim (Redes Postais e Epistolografia)",
+    "zh": "中国邮政邮票博物馆",
+    "en": "China National Postal and Stamp Museum (Beijing)",
+    "pinyin": "Zhongguo Youzheng Youpiao Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu nacional dedicado à história dos sistemas de correio imperial, estações de muda a cavalo ('yizhan'), rotas de telégrafo-correio e coleções completas de selos da China Qing, Republicana, Zonas Liberadas e RPC.",
+  "description": "Situado a poucos metros do Observatório Antigo em Dongcheng (Rua Gongyuan Oeste nº 6, Bloco D), o Museu Nacional dos Correios e Selos oferece leitura raríssima do funcionamento logístico e informacional do Estado chinês através dos séculos: relevos das estações postais de relevo imperial Tang–Ming–Qing, o correio aduaneiro Qing (Dragão Grande de 1878), rotas postais aéreas e fluviais da República, impressões de guerra nas áreas revolucionárias e matrizes gráficas de propaganda da era socialista.",
+  "historical_context": "Inaugurado em sua sede atual de Pequim em 2007 como repositório oficial do sistema postal nacional.",
+  "why_visit": "Visita gratuita central em Dongcheng combinável a pé com o Observatório Antigo (`BJ-003`) ou a Rua dos Museus — atenção à checagem prévia de reaberturas após eventuais reformas temporárias.",
+  "personal_relevance": "Conecta história da logística estatal de comunicações, design gráfico político e infraestrutura territorial.",
+  "highlights": [
+    "História completa da rede de estações postais imperiais, emissões Dragão Grande Qing e selos das Zonas Liberadas",
+    "Entrada gratuita; funcionamento padrão Ter–Dom 09:00–16:00 (entra até ~15:00–15:30); fecha às segundas",
+    "Atenção prática: confirmar pelo telefone 010-65213816 antes de ir pois o museu ocasionalmente fecha alas para remontagem expositiva"
+  ],
+  "categories": [
+    "imperial",
+    "politics",
+    "communism",
+    "transport",
+    "art"
+  ],
+  "tags": [
+    "中国邮政邮票博物馆",
+    "correios",
+    "selos",
+    "Pequim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–16:00 (última entrada entre 15:00 e 15:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados; sujeito a pausas eventuais de montagem de exposição)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ambiente indoor climatizado ideal no frio de fevereiro em Pequim."
+    ],
+    "best_time": "Manhã entre terça e sexta-feira com confirmação telefônica prévia (010-65213816)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.chnppmuseum.com/",
+      "title": "Horário oficial (Ter–Dom 09:00–16:00), entrada gratuita, telefone 010-65213816 e reservas",
+      "publisher": "China Postal & Stamp Museum / Portal Municipal de Pequim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "visit.closed_days",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados (G3-B029). Confirmar se o sistema de reserva na véspera aceita passaporte ou registro presencial no prédio."
+  ],
+  "active": true
+}

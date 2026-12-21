@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-843",
+  "name": {
+    "pt": "Museu de Tecnologia de Circuitos Integrados de Xangai (Zhangjiang)",
+    "zh": "上海集成电路科技馆",
+    "en": "Shanghai Integrated Circuit Science & Technology Museum",
+    "pinyin": "Shanghai Jicheng Dianlu Kejiguan"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Museu técnico em Zhangjiang Science City dedicado à cadeia completa de fabricação de semicondutores — de silício monocristalino e litografia a encapsulamento de wafers — com entrada individual aberta.",
+  "description": "Localizado na Zuchongzhi Rd 2288 (Pudong / Zhangjiang, cerca de 2.200 m²), conduz o visitante passo a passo pelo ciclo industrial de um circuito integrado: purificação de areia até lingotes de silício, corte e polimento de wafers, fotolitografia, deposição química, implantação iônica, teste de sonda e embalagem, além de arquitetura lógica básica.",
+  "historical_context": "Implantado no coração do polo chinês de microeletrônica de Zhangjiang, contrasta com parques vizinhos como o Zhangjiang Robot Valley (orientados a recepção corporativa/B2B) por aceitar visitantes individuais por registro no local.",
+  "why_visit": "Explicação detalhada e rara de engenharia de semicondutores acessível a um visitante individual comum.",
+  "personal_relevance": "Leitura essencial para quem trabalha com IA e computação e quer observar a materialidade física dos chips modernos na China.",
+  "highlights": [
+    "Cadeia completa de manufatura de wafers, fotolitografia e sala limpa",
+    "Entrada gratuita e registro individual por QR no local sem exigir delegação corporativa",
+    "Localização no corredor científico de Zhangjiang (Pudong)"
+  ],
+  "categories": [
+    "technology",
+    "engineering",
+    "science",
+    "industry"
+  ],
+  "tags": [
+    "集成电路科技馆",
+    "semicondutores",
+    "Zhangjiang",
+    "Xangai"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–16:30 (confirmar intervalos no almoço/sábados)",
+    "closed_days": [
+      "Segunda-feira"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "year_round",
+      "winter_good"
+    ],
+    "best_time": "Terça a sexta-feira em Zhangjiang Science City",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "Confirmar na recepção se há exigência temporária de documento passaporte para leitura no QR de visitação individual."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://sh.bendibao.com/",
+      "title": "Guia de visitação pública do Museu de Circuitos Integrados de Xangai (Zuchongzhi Rd 2288)",
+      "publisher": "Shanghai Bendibao / Zhangjiang Science City",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "opening_hours",
+        "description",
+        "foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

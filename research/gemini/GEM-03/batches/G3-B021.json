@@ -1,0 +1,592 @@
+{
+  "regions": [],
+  "cities": [],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HA-818",
+      "name": {
+        "pt": "Museu Agrícola Dongfanghong · Primeira Fábrica de Tratores (China YTO, 1955)",
+        "zh": "洛阳东方红农耕博物馆（中国一拖工业遗址）",
+        "en": "Dongfanghong Agricultural Museum (China YTO No.1 Tractor Works)",
+        "pinyin": "Luoyang Dongfanghong Nonggeng Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HA",
+      "city_id": "luoyang",
+      "base_city_id": "luoyang",
+      "parent_id": null,
+      "summary": "Museu industrial instalado no complexo fabril do 1º Plano Quinquenal de Luoyang (1955, assistência soviética de Kharkiv), reunindo tratores de esteira Dongfanghong-54 originais e máquinas agrícolas pesadas.",
+      "description": "Implantado no distrito fabril socialista de Jianxi em Luoyang ao lado das avenidas arborizadas de unidades residenciais operárias da China YTO ('First Tractor Works', projeto-chave dos 156 empreendimentos soviéticos dos anos 1950), expõe o trator de esteira clássico Dongfanghong-54, tratores de diferentes gerações, desenhos industriais, prensas e história da mecanização do campo chinês.",
+      "historical_context": "Construída entre 1955 e 1959 com suporte técnico da URSS como berço da indústria chinesa de máquinas agrícolas pesadas em Jianxi, Luoyang.",
+      "why_visit": "Preserva com raridade o urbanismo industrial completo dos anos 1950 em torno de Jianxi ('complexo YTO + moradias operárias'), mas exige rigorosa atenção ao calendário pois opera em horário comercial fabril e fecha nos fins de semana.",
+      "personal_relevance": "Forte paralelo com a Fábrica de Tratores de Changchun (`JL-814`) e com engenharia mecânica diesel/transmissão da era soviética.",
+      "highlights": [
+        "Tratores históricos Dongfanghong-54 originais e linhagem mecânica da China YTO",
+        "Inserção no complexo operário dos 156 projetos do 1º Plano Quinquenal em Jianxi",
+        "Atenção operacional: funcionamento em dias úteis com pausa no almoço (fecha sáb–dom!)"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "communism",
+        "urbanism",
+        "cold_war"
+      ],
+      "tags": [
+        "东方红农耕博物馆",
+        "China YTO",
+        "1º Plano Quinquenal",
+        "Luoyang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Seg–Sex 08:00–11:30 e 14:00–17:30 (fecha para almoço e aos SÁBADOS E DOMINGOS fora de feriados específicos)",
+        "closed_days": [
+          "Sábado",
+          "Domingo"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; funciona às segundas-feiras (ótimo encaixe de segunda quando museus públicos tradicionais fecham!), mas fecha no fim de semana."
+        ],
+        "best_time": "Segunda a sexta pela manhã (09:00–11:00) em combinação com o bairro industrial histórico de Jianxi",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horário segmentado de dias úteis (08:00–11:30 / 14:00–17:30) e fechamento de fim de semana do Museu Dongfanghong (YTO)",
+          "publisher": "Qunar / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Patrimônio Industrial Nacional (G3-B021). Rara instituição aberta na segunda-feira e fechada sábado/domingo; confirmar eventual fechamento na semana do Ano Novo Chinês."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-827",
+      "name": {
+        "pt": "Sítio Industrial de Guerra e Oficinas em Caverna de Changle Yuan (Baoji · 1938)",
+        "zh": "宝鸡长乐塬抗战工业遗址",
+        "en": "Changle Yuan Wartime Industrial Heritage Site (Baoji)",
+        "pinyin": "Baoji Changleyuan Kangzhan Gongye Yizhi"
+      },
+      "entity_type": "site",
+      "region_id": "SN",
+      "city_id": "baoji",
+      "base_city_id": "baoji",
+      "parent_id": null,
+      "summary": "Fábrica têxtil Shenxin nº 4 transferida de Wuhan/Xangai durante os bombardeios de 1938–41 para dentro de 24 galerias subterrâneas em cavernas yaodong escavadas no platô de loesse em Baoji.",
+      "description": "Em 1938, diante do avanço japonês, operários e engenheiros liderados por Rong Desheng e Li Guowei transportaram máquinas pesadas pelo rio e montanhas até Baoji, cavando um conjunto espetacular de oficinas de fiação e teares diretamente dentro da encosta amarela de Changle Yuan — com vinte e quatro túneis intercomunicados ('Yaodong Workshops'), chaminés camufladas, vilas operárias e o berço do movimento cooperativo 'Gung Ho' (Indusco) articulado por Rewi Alley.",
+      "historical_context": "Principal complexo industrial subterrâneo preservado da retaguarda da Guerra Sino-Japonesa (1938–1945) e origem física da expressão cooperativa 'Gung Ho' ('工合').",
+      "why_visit": "Surpreendente fusão entre engenharia têxtil pesada de guerra, escavação subterrânea em loesse e memória do movimento cooperativo industrial chinês dos anos 1940.",
+      "personal_relevance": "Une diretamente patrimônio industrial subterrâneo, logística ferroviária da era da guerra em Baoji e história material da indústria leve.",
+      "highlights": [
+        "Oficinas fabris têxteis originais em cavernas yaodong escavadas sob o barranco de loesse",
+        "Sede histórica ligada ao movimento cooperativo industrial Gung Ho (Indusco)",
+        "Fácil combinação em Baoji com o Museu do Bronze (SN-817) e a Ferrovia Baocheng (SN-819)"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "military",
+        "architecture",
+        "politics"
+      ],
+      "tags": [
+        "长乐塬",
+        "Shenxin nº 4",
+        "Gung Ho",
+        "Baoji"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 48,
+        "maximum": 48,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; cavernas subterrâneas preservam temperatura moderada em fevereiro."
+        ],
+        "best_time": "Manhã em Baoji antes ou depois do trem V7001/V7002",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários (Ter–Dom 09:00–17:00) e ingresso (~48 CNY) do Sítio Industrial Changle Yuan em Baoji",
+          "publisher": "Qunar / Baoji Cultural Heritage",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Patrimônio Industrial & Subterrâneo (G3-B021). Completa em Baoji o arco entre a Fiação Shenxin nº 9 (SH-842 em Xangai) e sua migração bélica para oeste."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-826",
+      "name": {
+        "pt": "Museu de Nantong · Primeiro Museu Público Fundado na China (Zhang Jian, 1905)",
+        "zh": "南通博物苑",
+        "en": "Nantong Museum (First Public Museum Founded in China, 1905)",
+        "pinyin": "Nantong Bowuyuan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "nantong",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Fundado em 1905 pelo industrial reformista Zhang Jian às margens do fosso Haohe como primeira instituição museológica pública projetada por chineses — unindo pavilhões de ciências naturais, história e jardim botânico pedagógico.",
+      "description": "Em vez de copiar um edifício europeu isolado, Zhang Jian concebeu em 1905 o complexo 'Museu dentro de Jardim' ('Yuan-Guan HeYi') articulando os pavilhões Norte, Central e Sul (de tijolo ocidental-chinês de dois andares) com jardins botânicos e aviário vivo didático à beira do canal Haohe. O acervo conta a própria origem do colecionismo científico moderno chinês e a utopia urbano-industrial educacional construída por Zhang Jian em Nantong no início do século XX.",
+      "historical_context": "Marco absoluto da museologia chinesa moderna (1905), sete anos anterior à criação do embrião do Museu Nacional em Pequim (1912).",
+      "why_visit": "Permite enxergar a gênese intelectual e cívica dos museus na China ao lado da obra urbanística de um capitão de indústria têxtil que construiu escolas, bibliotecas e usinas no início do século XX.",
+      "personal_relevance": "Leitura institucional essencial sobre modernização pré-1949, ciência e urbanismo educativo em Nantong.",
+      "highlights": [
+        "Primeiro museu público fundado por chineses (1905) às margens do canal Haohe",
+        "Edifícios originais Norte, Central e Sul combinados ao jardim botânico histórico",
+        "Entrada gratuita e combinação imediata com o Museu do Ábaco (JS-819)"
+      ],
+      "categories": [
+        "science",
+        "architecture",
+        "urbanism",
+        "politics",
+        "wildlife"
+      ],
+      "tags": [
+        "南通博物苑",
+        "Zhang Jian",
+        "1905",
+        "museologia"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.25,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Pavilhões: Ter–Dom 09:00–17:00 (última entrada 16:30); área de jardim 06:00–18:00",
+        "closed_days": [
+          "Segunda-feira (pavilhões internos)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; jardim silencioso no inverno ao longo do canal Haohe."
+        ],
+        "best_time": "Manhã combinada a pé com o Museu do Ábaco da China (JS-819)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://nt.bendibao.com/",
+          "title": "Horários diferenciados de jardim/pavilhões e reserva gratuita do Museu de Nantong (1905)",
+          "publisher": "Nantong Bendibao / Wikipedia",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha História das Instituições (G3-B021). Reserva gratuita via WeChat oficial '南通博物苑' (conferir balcão caso passaporte não passe no mini-programa)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-852",
+      "name": {
+        "pt": "Museu de Valores Mobiliários da China (Antigo Astor House / Pujiang Hotel, 1846)",
+        "zh": "中国证券博物馆（原浦江饭店）",
+        "en": "China Securities Museum (Former Astor House Hotel)",
+        "pinyin": "Zhongguo Zhengquan Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Sede neoclássica do século XIX junto à Ponte Waibaidu em Hongkou onde — no antigo salão Peacock Hall — a Bolsa de Valores de Xangai foi reinaugurada em dezembro de 1990; entrada gratuita sem reserva.",
+      "description": "Localizado na Rua Huangpu nº 15 (logo após cruzar a Ponte metálica Waibaidu em direção ao North Bund), ocupa o edifício vitoriano-neoclássico histórico do Astor House / Pujiang Hotel (onde circularam eletricidade, telefone e exibição de cinema pioneiros na Xangai do fim do século XIX — e cujo salão principal Peacock Hall abrigou o pregão fundador da Bolsa de Valores de Xangai em 19 de dezembro de 1990). Exibe títulos antigos do século XIX, ações em papel da Reforma e Abertura e instrumentos originais do pregão de 1990.",
+      "historical_context": "Marco emblemático tanto da história urbana colonial quanto da engenharia institucional da Reforma de 1990 que reintroduziu mercados de capitais dentro do sistema chinês.",
+      "why_visit": "Visitante entra livremente sem reserva online num salão arquitetônico extraordinário do século XIX para ler o momento exato em que o socialismo chinês abriu seu mercado de ações em 1990.",
+      "personal_relevance": "Une história econômica e institucional contemporânea, edifício histórico intacto e vizinhança imediata à Ponte Waibaidu e Livraria Jiantou.",
+      "highlights": [
+        "Salão histórico Peacock Hall preservando a origem de 1990 da Bolsa de Xangai",
+        "Ações físicas pioneiras (como 'Feilo Acoustics') e arquivos financeiros históricos",
+        "Entrada gratuita e dispensa atual de agendamento prévio para individuais na sede Huangpu Rd"
+      ],
+      "categories": [
+        "politics",
+        "architecture",
+        "society",
+        "urbanism"
+      ],
+      "tags": [
+        "中国证券博物馆",
+        "Pujiang Hotel",
+        "1990",
+        "Xangai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Sede Huangpu Rd: Ter–Sex 09:30–16:00; Sáb–Dom e feriados 09:30–16:30",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.sse.com.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; caminhada rápida pela Ponte Waibaidu vindo do Bund ou rumo à Livraria Jiantou."
+        ],
+        "best_time": "Tarde de dia útil ou fim de semana combinada com a Ponte Waibaidu e o Bund Norte",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sse.com.cn/",
+          "title": "SSE / Museu de Valores Mobiliários — dispensa de reserva individual, gratuidade e horários na Rua Huangpu 15",
+          "publisher": "Shanghai Stock Exchange / China Securities Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Museus Especializados & Arqueologia Institucional (G3-B021). O prédio anexo em Pudong recebe apenas grupos; o edifício histórico da Huangpu Rd nº 15 é aberto a individuais."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-817",
+      "name": {
+        "pt": "Sistema de Trânsito Ferroviário Virtual Autônomo 'ART / Zhigui' em Zhuzhou",
+        "zh": "株洲智能轨道快运系统（智轨）",
+        "en": "Zhuzhou Autonomous Rail Rapid Transit (ART)",
+        "pinyin": "Zhuzhou Zhigui"
+      },
+      "entity_type": "route",
+      "region_id": "HN",
+      "city_id": "zhuzhou",
+      "base_city_id": "changsha",
+      "parent_id": null,
+      "summary": "Primeiro sistema comercial no mundo de 'veículo ferroviário virtual sobre pneus' desenvolvido pela CRRC Zhuzhou: composições biarticuladas de 32 m seguem faixas ópticas pintadas no asfalto por fusão sensorial sem trilhos de aço.",
+      "description": "Em operação comercial pelas grandes avenidas de Zhuzhou (o berço nacional da eletrônica de tração e locomotivas elétricas CRRC), os veículos ART ('Autonomous Rail Rapid Transit', 'Zhigui') combinam três carros articulados bidirecionais de 32 metros com eixos esterçantes em todas as rodas — controlados por visão computacional, sensores inerciais e malha de direcionamento multieixo para manter a trajetória exata sobre uma 'via virtual' pintada no asfalto urbano sem necessidade de assentar trilhos ou catenária.",
+      "historical_context": "Inventado pelo Instituto CRRC Zhuzhou Electric Locomotive Research e lançado comercialmente em linha piloto em Zhuzhou em 2018 antes de ser exportado para várias cidades chinesas e internacionais.",
+      "why_visit": "Um engenheiro de Controle e Automação pode pagar tarifa comum de transporte urbano (poucos yuans) e andar ao lado da cabine observando controle de seguimento de trajetória multieixo em tráfego misto real.",
+      "personal_relevance": "Aderência total a sistemas dinâmicos, controle acoplado multi-articulação ('path-following over virtual rails') e engenharia ferroviária contemporânea em Hunan.",
+      "highlights": [
+        "Primeiro sistema comercial mundial de 'trem sem trilhos' por seguimento óptico de faixa",
+        "Engenharia multieixo esterçante bidirecional desenvolvida pelo polo CRRC Zhuzhou",
+        "Uso diário real em avenida urbana acessível por bilhete comum de trânsito local"
+      ],
+      "categories": [
+        "automation",
+        "transport",
+        "engineering",
+        "technology",
+        "urbanism"
+      ],
+      "tags": [
+        "株洲智轨",
+        "controle autônomo",
+        "CRRC",
+        "transporte urbano"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.25,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 2,
+        "maximum": 5,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Operação regular diária de transporte urbano em Zhuzhou (~06:30–21:30)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; bate-volta ferroviário rápido a partir de Changsha pela linha interurbana Changzhutan."
+        ],
+        "best_time": "Combinar em Zhuzhou com visita ao Centro China Power Valley da CRRC (HN-814)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.voc.com.cn/",
+          "title": "Reportagens oficiais sobre tecnologia de trilho virtual e operação comercial do Zhuzhou ART",
+          "publisher": "Hunan Online / Rednet / CRRC",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China das Máquinas & Ferroviária (G3-B021). Tarifa de transporte coletivo padrão ~2 CNY por trecho."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-122",
+      "origin": "HA-818",
+      "target": "JL-814",
+      "kind": "same_historical_period",
+      "note": "As duas maiores unidades históricas de tratores e máquinas pesadas herdadas do modelo soviético nos anos 1950: Luoyang YTO (1º Plano Quinquenal) e Changchun Changtuo."
+    },
+    {
+      "id": "rel-gem03-123",
+      "origin": "SN-827",
+      "target": "SH-842",
+      "kind": "same_theme",
+      "note": "Fio direto histórico da migração fabril bélica: da Fiação Shenxin original de Xangai até as oficinas escavadas em cavernas de loesse da Shenxin nº 4 em Baoji (1938)."
+    },
+    {
+      "id": "rel-gem03-124",
+      "origin": "JS-826",
+      "target": "JS-819",
+      "kind": "nearby",
+      "note": "Dois museus pioneiros às margens do canal Haohe em Nantong visitáveis a pé em sequência (o 1º museu público chinês de 1905 e o Museu do Ábaco)."
+    },
+    {
+      "id": "rel-gem03-125",
+      "origin": "SH-852",
+      "target": "BJ-863",
+      "kind": "same_theme",
+      "note": "Da história do papel-moeda e bancos republicanos em Pequim (Xijiaominxiang) até o salão de reabertura da Bolsa de Xangai em 1990 (Astor House)."
+    },
+    {
+      "id": "rel-gem03-126",
+      "origin": "HN-817",
+      "target": "HN-814",
+      "kind": "complements",
+      "note": "Em Zhuzhou, o polo expositivo da CRRC (HN-814) mostra as tecnologias que ganham as ruas na operação comercial diária do veículo autônomo ART (HN-817)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-institutional-and-industrial-milestones",
+      "name": "Pioneiros Industriais e Institucionais: Do Museu de 1905 ao Trilho Virtual",
+      "kind": "thematic",
+      "members": [
+        "HA-818",
+        "SN-827",
+        "JS-826",
+        "SH-852",
+        "HN-817",
+        "HN-814",
+        "SH-842"
+      ]
+    }
+  ]
+}

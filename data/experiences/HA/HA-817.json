@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "HA-817",
+  "name": {
+    "pt": "Barragem e Projeto Hidráulico Xiaolangdi no Rio Amarelo (Luoyang)",
+    "zh": "洛阳黄河小浪底水利枢纽",
+    "en": "Yellow River Xiaolangdi Dam & Hydraulic Hub",
+    "pinyin": "Huanghe Xiaolangdi Shuili Shuniu"
+  },
+  "entity_type": "monument",
+  "region_id": "HA",
+  "city_id": "luoyang",
+  "base_city_id": "luoyang",
+  "parent_id": null,
+  "summary": "Obra hidromecânica monumental ao norte de Luoyang encarregada de regular o fluxo sedimentar extremo do Rio Amarelo ('Diaoshui Diaosha' — lavagem de assoreamento no verão e reservatório calmo em fevereiro).",
+  "description": "Situada na última garganta antes da Planície do Norte da China (40 km ao norte de Luoyang), essa barragem de enrocamento de 154 m de altura resolve um dos problemas mais extremos da engenharia civil mundial: gerir o rio mais carregado de silte sólido do planeta sem que o reservatório assoreie por completo. O complexo possui galerias subterrâneas de turbinas e túneis de descarga de areia monumental.",
+  "historical_context": "Concluída entre 1994 e 2001 como projeto estratégico nacional no médio-baixo curso do Rio Amarelo.",
+  "why_visit": "Mesmo sem as espetaculares descargas turbilhonadas de areia ('Diaoshui Diaosha', exclusivas de junho–julho), fevereiro oferece tarifa reduzida (40 CNY), escala colossal sobre a garganta e zero multidões junto às estruturas de descarga.",
+  "personal_relevance": "Forte paralelo de engenharia de controle sedimentar com a Bacia das Três Gargantas — aqui o desafio não é só energia, mas transporte bifásico sólido-líquido.",
+  "highlights": [
+    "Escala monumental da barragem na última garganta antes da planície norte-chinesa",
+    "Engenharia específica de descarga de areia e regulação sedimentar do Rio Amarelo",
+    "Tarifa reduzida de baixa temporada em fevereiro (40 CNY vs 60 CNY no pico)"
+  ],
+  "categories": [
+    "engineering",
+    "architecture",
+    "industry",
+    "nature"
+  ],
+  "tags": [
+    "小浪底",
+    "Rio Amarelo",
+    "engenharia sedimentar",
+    "Luoyang"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 40,
+    "maximum": 40,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Diariamente 08:00–17:30",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "CRÍTICO EM FEVEREIRO: estação seca ('kushuiqi') — NÃO ocorrem descargas gigantescas de jatos de lama (só vistas em jun–jul na janela anual de Diaoshui Diaosha); tarifa cai para 40 CNY."
+    ],
+    "best_time": "Manhã clara em dia útil partindo de Luoyang",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Operação de inverno (08:00–17:30, tarifa reduzida 40 CNY nov–fev) e sazonalidade do Diaoshui Diaosha em Xiaolangdi",
+      "publisher": "Baidu Travel / Ctrip",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Infraestrutura Hidráulica (G3-B018). Transparência sazonal essencial: não esperar os famosos jatos amarelos de lavagem de silte em fevereiro."
+  ],
+  "active": true
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "LN-827",
+  "name": {
+    "pt": "Caverna Aquática Subterrânea de Benxi no Inverno (Rio Navegável a 12 °C sob Neve)",
+    "zh": "本溪水洞冬季地下暗河",
+    "en": "Benxi Water Caves in Winter (Subterranean River)",
+    "pinyin": "Benxi Shuidong"
+  },
+  "entity_type": "nature",
+  "region_id": "LN",
+  "city_id": "benxi",
+  "base_city_id": "benxi",
+  "parent_id": null,
+  "summary": "Maior rio subterrâneo cárstico navegável conhecido da Ásia na bacia montanhosa de Benxi — mantendo 12 °C constantes durante todo o mês de fevereiro enquanto a encosta exterior congela entre neve e geada ('wusong').",
+  "description": "No mesmo corredor siderúrgico-montanhoso de Benxi (`LN-821`) que moldou aço e minério de ferro na Manchúria, a geologia calcária desenvolveu um corredor cárstico inundado de quase três quilômetros navegáveis por pequenas embarcações elétricas silenciosas. A experiência sensorial de fevereiro é paradoxal: entra-se na boca da gruta sob -15 °C e vapor congelado nas árvores da encosta para atravessar lentamente câmaras escavadas por dissolução freática em ar morno e úmido (~12 °C), saindo novamente para o inverno rigoroso de Liaoning.",
+  "historical_context": "Formação cárstica paleozóica explorada sistematicamente e aberta ao turismo geológico nacional nos anos 1980 como área 5A.",
+  "why_visit": "Combina geologia cárstica subterrânea incomum para o nordeste gelado com possibilidade prática de escape térmico de inverno.",
+  "personal_relevance": "Forte contraste térmico e luminoso entre o cânion gelado de Benxi e o túnel escuro navegável.",
+  "highlights": [
+    "Rio subterrâneo cárstico navegável com temperatura estável de ~12 °C em pleno fevereiro de Liaoning",
+    "Inverno (nov–abr): 08:30–16:30 (última entrada ~16:00); tarifa baixa temporada entrada+barco ~140–165 CNY",
+    "Sugere vestir em camadas removíveis para não suar na umidade da caverna antes de voltar para -15 °C lá fora"
+  ],
+  "categories": [
+    "geology",
+    "nature",
+    "snow",
+    "contemplation"
+  ],
+  "tags": [
+    "本溪水洞",
+    "Benxi",
+    "carste",
+    "rio subterrâneo"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 80,
+    "maximum": 165,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Inverno (nov–abr): 08:30–16:30 (última entrada 16:00)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno rigoroso externo com névoa congelada ocasional na boca da caverna e temperatura constante de ~12 °C lá dentro."
+    ],
+    "best_time": "Manhã clara de inverno combinada no mesmo trajeto ferroviário/rodoviário de Benxi com visita à paisagem siderúrgica",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.lnbenxishuidong.com/",
+      "title": "Horário de baixa temporada (08:30–16:30), temperatura constante de 12 °C no inverno e estrutura de tarifa conjugada com barco",
+      "publisher": "Portal Oficial Benxi Shuidong / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "seasonality",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria Geológica & Inverno (G3-B030)."
+  ],
+  "active": true
+}

@@ -1,0 +1,94 @@
+{
+  "operation": "GEM-03",
+  "codename": "A CHINA PROFUNDA — 深入中国",
+  "checkpoint": "G3-C032",
+  "updated_at": "2026-12-21T15:02:00-03:00",
+  "branch": "research/censo-china-20261221",
+  "status": "in_progress",
+  "counts": {
+    "experiences_total": 726,
+    "experiences_main": 719,
+    "experiences_sub": 7,
+    "experiences_events": 24,
+    "cities": 212,
+    "regions": 33,
+    "relations": 637,
+    "clusters": 156,
+    "isolated_experiences": 0,
+    "gem03_batches_applied": 32,
+    "gem03_dossiers_written": 33
+  },
+  "long_horizon_targets": {
+    "experiences": {
+      "target": 1200,
+      "current": 726,
+      "remaining": 474
+    },
+    "cities": {
+      "target": 300,
+      "current": 212,
+      "remaining": 88
+    },
+    "relations": {
+      "target": 1500,
+      "current": 637,
+      "remaining": 863
+    },
+    "clusters": {
+      "target": 200,
+      "current": 156,
+      "remaining": 44
+    },
+    "dossiers": {
+      "target": 100,
+      "current": 33,
+      "remaining": 67
+    },
+    "candidates": {
+      "target": 1000,
+      "inherited_gem02_remaining": 298
+    }
+  },
+  "quality_gaps": {
+    "without_image": 532,
+    "without_wgs84_coords": 577,
+    "fewer_than_2_sources": 459,
+    "foreign_visitor_access_unknown": 253
+  },
+  "next_free_800_ids": {
+    "AH": "AH-818",
+    "BJ": "BJ-879",
+    "CQ": "CQ-826",
+    "FJ": "FJ-820",
+    "GD": "GD-838",
+    "GS": "GS-817",
+    "GX": "GX-817",
+    "GZ": "GZ-816",
+    "HA": "HA-819",
+    "HB": "HB-829",
+    "HE": "HE-817",
+    "HI": "HI-815",
+    "HK": "HK-826",
+    "HL": "HL-834",
+    "HN": "HN-818",
+    "JL": "JL-823",
+    "JS": "JS-827",
+    "JX": "JX-818",
+    "LN": "LN-829",
+    "MO": "MO-815",
+    "NM": "NM-821",
+    "NX": "NX-816",
+    "QH": "QH-818",
+    "SC": "SC-828",
+    "SD": "SD-817",
+    "SH": "SH-856",
+    "SN": "SN-829",
+    "SX": "SX-819",
+    "TJ": "TJ-819",
+    "XJ": "XJ-819",
+    "XZ": "XZ-817",
+    "YN": "YN-821",
+    "ZJ": "ZJ-830"
+  },
+  "max_rel_gem03": "rel-gem03-280"
+}

@@ -30,5 +30,7 @@ A confluência dos rios exige soluções para subir, cruzar e habitar. Fuling e 
 - [[CQ-821|Raffles City Chongqing · Passarela Horizontal Crystal a 250 m (Moshe Safdie)]]
 - [[CQ-822|Museu de História Natural de Chongqing (Dinossauros Jurássicos de Sichuan · Beibei)]]
 - [[CQ-823|Mirante Nanshan Yikeshu (Vista Noturna Panorâmica de Yuzhong)]]
+- [[CQ-824|Abrigos Subterrâneos Históricos de Chongqing e Hot Pot de Caverna (Shibati / Túneis de Yuzhong)]]
+- [[CQ-825|Edifício Residencial Vertical Baixiangju (Chongqing · Três Ruas no Mesmo Bloco)]]
 
 [[Portal|Voltar ao início]]

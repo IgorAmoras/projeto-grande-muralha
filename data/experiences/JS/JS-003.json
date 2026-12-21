@@ -49,17 +49,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 8,
+    "maximum": 15,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Novembro a março, 08h30–17h, última entrada às 16h30 segundo o aviso institucional de 2021.",
+    "opening_hours": "Inverno (nov–mar): 08:30–17:00 (última entrada 16:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Nevascas e Festival da Primavera podem alterar a abertura conforme avisos específicos. Consultar fevereiro de 2027 antes da subida."
     ],
@@ -178,15 +178,27 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "url": "https://www.pmo.ac.cn/",
+      "title": "Tarifa ~15 CNY e horário invernal nov–mar (08:30–17:00) do Parque Histórico de Zijinshan",
+      "publisher": "Purple Mountain Observatory / Baidu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
+  "last_verified": "2026-12-21",
   "notes": [
     "Visita ao parque de divulgação científica em Zijinshan. O aviso indica ônibus 20 ou 315 até a estação do teleférico e cerca de 40 min a pé pela via do observatório. Preço adulto no aviso de 2021, 15 CNY. Revalidar acesso aos instrumentos, sem presumir uso de telescópios ou abertura de laboratórios.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
     "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
-    "O telescópio Zeiss instalado em 1934 foi usado na descoberta de um asteroide em 20 de janeiro de 1955, segundo o histórico da instituição."
+    "O telescópio Zeiss instalado em 1934 foi usado na descoberta de um asteroide em 20 de janeiro de 1955, segundo o histórico da instituição.",
+    "Dimensão B3 (2026-12-21): Ingresso parque histórico ~15 CNY adulto (8 CNY meia); instrumentos originais de bronze expostos ao ar livre no parque (esfera armilar Ming, jianyi, gnomon) exigem agasalho contra vento frio em fevereiro."
   ],
   "active": true
 }

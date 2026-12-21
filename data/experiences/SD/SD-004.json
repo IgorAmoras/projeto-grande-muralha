@@ -55,7 +55,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "09:00–17:00 (corte 16:00; checar possível fechamento às segundas)",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
@@ -135,6 +135,18 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Yinqueshan Han Bamboo Slips Museum — horário 09:00–17:00 (corte 16:00)",
+      "publisher": "Trip.com / EzTravel",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -142,7 +154,8 @@
   "notes": [
     "A lista municipal orienta reservar no site ou WeChat 临沂市博物馆. Confirmar a unidade correta e distinguir originais, reproduções e empréstimos. A foto ilustra o texto associado.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+    "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+    "Gem-03 Dimensão B2: sítio arqueológico Han em Linyi com lâminas simultâneas da Arte da Guerra de Sunzi e Sun Bin; corte de entrada às 16:00."
   ],
   "active": true
 }

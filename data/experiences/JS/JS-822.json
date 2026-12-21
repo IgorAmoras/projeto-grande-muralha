@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-822",
+  "name": {
+    "pt": "Museu das Estelas Epigráficas e Templo Confuciano Wenmiao de Suzhou",
+    "zh": "苏州碑刻博物馆（苏州文庙）",
+    "en": "Suzhou Museum of Stone Inscriptions (Confucian Temple)",
+    "pinyin": "Suzhou Beike Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "suzhou",
+  "base_city_id": "suzhou",
+  "parent_id": null,
+  "summary": "Antiga escola confuciana Song fundada em 1035 que guarda o quarteto das maiores estelas científicas e políticas da China medieval — incluindo o mapa estelar de 1247 e a planta urbana ortogonal de Pingjiang (1229).",
+  "description": "Na Rua Renmin nº 613 em Suzhou, dentro do antigo pátio arbóreo da academia fundada pelo estadista-pensador Fan Zhongyan em 1035, o museu preserva centenas de estelas gravadas em calcário: entre elas os quatro monumentos da Dinastia Song do Sul ('Sida Songbei'), destacando o 'Tianwentu' (planisfério celeste circular de 1.434 estrelas gravado em 1247) e o 'Pingjiangtu' (planta cartográfica urbana de precisão de Suzhou em 1229).",
+  "historical_context": "União exemplar entre instituição pedagógica neoconfuciana (Fan Zhongyan, 1035) e preservação material de cartografia astronômica e urbanística medieval.",
+  "why_visit": "Tranquilidade absoluta no inverno comparada aos jardins cheios de Suzhou, unindo história da astronomia, urbanismo cartográfico Song e filosofia política confuciana num só pátio gratuito.",
+  "personal_relevance": "Une história das ideias confucionistas, cartografia técnica e ciência astronômica gravada em pedra sem filas nem reservas.",
+  "highlights": [
+    "Estela astronômica Tianwentu (1247, mais antigo planisfério estelar gravado preservado em escala)",
+    "Estela urbanística Pingjiangtu (1229, mapa completo de canais e muralhas de Suzhou)",
+    "Entrada gratuita e dispensa atual de agendamento prévio"
+  ],
+  "categories": [
+    "confucianism",
+    "astronomy",
+    "science",
+    "philosophy",
+    "architecture"
+  ],
+  "tags": [
+    "苏州碑刻博物馆",
+    "Tianwentu",
+    "Pingjiangtu",
+    "Dinastia Song"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; pátio muito tranquilo e arborizado o ano todo."
+    ],
+    "best_time": "Manhã silenciosa antes de visitar o Jardim do Mestre das Redes ou Canglangting ao lado",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.sz-trip.com/",
+      "title": "Regras atuais de entrada gratuita sem reserva prévia e horários do Museu de Estelas de Suzhou",
+      "publisher": "Suzhou Cultural Tourism / Wikipedia",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.sz-trip.com/",
+      "title": "Cancelamento da exigência de reserva online, gratuidade e horário 09:00–16:30 no Templo Confucionista de Suzhou",
+      "publisher": "Suzhou Tourism Info",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.opening_hours",
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Filosofia & História da Ciência (G3-B012). Museu suspendeu exigência geral de reserva online antecipada para visitas cotidianas.",
+    "Dimensão B3 (2026-12-21): Entrada gratuita e sem exigência atual de reserva online antecipada (controle por inspeção de segurança na entrada)."
+  ],
+  "active": true
+}

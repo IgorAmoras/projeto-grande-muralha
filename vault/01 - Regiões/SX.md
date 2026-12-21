@@ -21,5 +21,10 @@ Em Datong um rio separa uma antiga mina de carvão de um conjunto monumental de 
 - [[SX-811|Cachoeira de Hukou no Rio Amarelo · Formações de Gelo de Inverno]]
 - [[SX-812|Festival 'Ano Chinês de Pingyao' (Celebração de Ano-Novo Lunar 2027)]]
 - [[SX-813|Grutas de Tianlongshan e Museu Digital do Retorno das Esculturas (Taiyuan)]]
+- [[SX-814|Museu do Sítio de Taosi (Linfen)]]
+- [[SX-815|Monte Wutai · Mosteiros de Inverno no Vale de Taihuai (Shanxi)]]
+- [[SX-816|Templos Zhenguo (963 d.C.) e Shuanglin nos Arredores de Pingyao (Shanxi)]]
+- [[SX-817|Palácio Yongle (Murais Taoístas Yuan e Realocação Monumental de 1959–1965)]]
+- [[SX-818|Casa Bancária Rishengchang e Museu dos Primeiros Bancos de Pingyao (Proto-Finanças e Criptografia Qing)]]
 
 [[Portal|Voltar ao início]]

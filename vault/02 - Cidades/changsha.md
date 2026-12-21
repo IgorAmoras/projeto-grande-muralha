@@ -17,5 +17,6 @@ generated: true
 - [[HN-811|Antiga Escola Normal nº 1 de Hunan (Academia Chengnan · Formação de Mao Zedong)]]
 - [[HN-812|Centro Internacional de Cultura e Artes de Meixihu (Zaha Hadid · Changsha)]]
 - [[HN-813|Museu de Arte Fotográfica Xie Zilong (Arquitetura Monolítica em Concreto Branco)]]
+- [[HN-815|Centro Nacional de Supercomputação em Changsha (Sistema Tianhe)]]
 
 [[Portal|Voltar ao início]]

@@ -52,18 +52,18 @@
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": 0,
+    "maximum": 50,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Regra divulgada em setembro de 2026. Terça a sexta das 9h às 17h, entrada até 16h. Fins de semana até 20h30, entrada até 19h30. Conferir feriados.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00; possíveis extensões em fins de semana/feriados)",
     "closed_days": [
-      "segunda-feira"
+      "Segunda-feira (exceto feriados)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
@@ -164,15 +164,28 @@
       "supports": [
         "summary"
       ]
+    },
+    {
+      "url": "https://www.hbww.org/",
+      "title": "Hubei Provincial Museum — horário de liberação 17:18, entrada com passaporte e horários dos concertos dos sinos Zeng Hou Yi (50 CNY no B1)",
+      "publisher": "Hubei Museum / Wuhan Gov",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
+  "last_verified": "2026-12-21",
   "notes": [
     "Entrada geral gratuita por reserva nominal, divulgada com até cinco dias de antecedência via site ou WeChat. Existe canal em inglês. Conferir passaporte, horários de concerto e eventual cobrança separada, além da fila para a espada.",
     "A visita de oito horas pressupõe um dia com extensão de horário.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ingresso gratuito libera 1–5 dias antes às 17:18 aceitando passaporte. CONCERTO DOS SINOS DE ZENG HOU YI (Subsolo B1 Oeste, ~30 min, 50 CNY / 30 meia): Ter–Sex às 10:30, 14:00, 15:00; Sáb–Dom 4–5 sessões; bilhete comprado SÓ lá dentro após entrar no museu!"
   ],
   "active": true
 }

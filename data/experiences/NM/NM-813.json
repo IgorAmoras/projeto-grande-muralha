@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "NM-813",
+  "name": {
+    "pt": "Ferrovia de Inverno pela Taiga e Estepe de Hulunbuir (Trens 4183/4184 · Hailar ↔ Genhe ↔ Mangui)",
+    "en": "Hulunbuir Taiga & Snow Steppe Train (4183/4184 Hailar–Genhe–Mangui)",
+    "zh": "呼伦贝尔雪原森林列车（4183/4184次海拉尔—根河—满归）",
+    "pinyin": "Hūlúnbèi'ěr Xuěyuán Lièchē"
+  },
+  "entity_type": "route",
+  "region_id": "NM",
+  "city_id": "hailar",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Serviço ferroviário regional lento cruzando a taiga de bétulas congeladas, rios gelados e florestas boreais das Montanhas do Grande Khingan na Mongólia Interior — ligando Hailar a Genhe ('Polo Frio da China') e Mangui em temperaturas externas de -30 °C a -40 °C.",
+  "description": "Em contraste com os corredores de alta velocidade, a composição regional 4183/4184 serpenteia por vilarejos madeireiros isolados de taiga nevada na extremidade norte de Hulunbuir, funcionando como artéria vital cotidiana aquecida no inverno enquanto lá fora estendem-se quilômetros contínuos de neve virgem e pinhais siberianos.",
+  "historical_context": "Ligação ferroviária construída para integrar as bacias florestais e comunidades fronteiriças da Grande Khingan (Inner Mongolia Forestry) à rede troncal de Harbin e Qiqihar.",
+  "why_visit": "Travessia contemplativa e melancólica de inverno no extremo boreal chinês, reforçando significativamente a cobertura da Mongólia Interior (`NM`).",
+  "personal_relevance": null,
+  "highlights": [
+    "Passagem ferroviária pela região de Genhe ('Polo Frio da China') e florestas boreais do Grande Khingan",
+    "Ambiente interno aquecido e popular frente a paisagens externas de taiga e rios congelados a -35 °C",
+    "Acessível com passagem emitida por passaporte (conferir horários de inverno e tempestades no 12306)"
+  ],
+  "categories": [
+    "transport",
+    "snow",
+    "nature",
+    "contemplation",
+    "daily"
+  ],
+  "tags": [
+    "hulunbuir",
+    "grande-khingan",
+    "trem-de-inverno",
+    "taiga",
+    "mongolia-interior"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 4.0,
+    "recommended": 7.0,
+    "deep_dive": 10.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 30,
+    "maximum": 120,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Serviço ferroviário diário conforme grade da China Railway (conferir 4183/4184 no 12306 em fev/2027).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro: paisagem boreal 100% coberta por neve; nevascas pontuais podem gerar ajustes horários."
+    ],
+    "best_time": "Trecho diurno Hailar → Genhe em fevereiro, usando trens noturnos Harbin ↔ Hailar como acesso principal.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.qunar.com/",
+      "title": "China Railway Regional Service 4183/4184 (Hailar–Genhe–Mangui) — Hulunbuir Winter Route",
+      "publisher": "Qunar / CRCC Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+  ],
+  "active": true
+}

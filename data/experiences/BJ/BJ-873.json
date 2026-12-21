@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-873",
+  "name": {
+    "pt": "Museu Aeroespacial da Universidade Beihang (Campus Xueyuan Rd · Pequim)",
+    "zh": "北京航空航天博物馆",
+    "en": "Beijing Air and Space Museum (Beihang University)",
+    "pinyin": "Beijing Hangkong Hangtian Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Acervo histórico de engenharia aeronáutica e propulsão de Beihang (1985) com mais de 300 modelos, aeronaves reais da Guerra Fria (como o interceptor Chengdu J-7 / caças soviéticos e Northrop Black Widow P-61!) e motores a jato seccionados.",
+  "description": "Dentro do campus principal da Universidade de Aeronáutica e Astronáutica de Pequim (Beihang, Xueyuan Rd 37 em Haidian), reúne aeronaves originais raras de guerra e Guerra Fria (incluindo um Northrop P-61 Black Widow da Segunda Guerra, protótipos de caças chineses 'Beijing No.1' de 1958, interceptadores e treinadores a reação) ao lado de uma coleção didática espetacular de turbinas, câmaras de combustão seccionadas, foguetes e rotores.",
+  "historical_context": "Derivado do antigo gabinete didático aeronáutico criado desde a fundação do Instituto Aeronáutico de Pequim (1952) e aberto como museu em 1985.",
+  "why_visit": "Diferente de parques temáticos, é uma coleção universitária densa de motores seccionados, fuselagens reais e protótipos raros — e ao contrário da vizinha Tsinghua, aceita entrada individual gratuita de segunda a sábado sem disputa de reserva online.",
+  "personal_relevance": "Altíssima sintonia com engenharia aeronáutica, termodinâmica de propulsão, Guerra Fria e tecnologia mecânica.",
+  "highlights": [
+    "Turbinas a jato seccionadas, foguetes e protótipos aeroespaciais reais chineses desde 1958",
+    "Raríssimo Northrop P-61 Black Widow e aeronaves soviéticas/chinesas da Guerra Fria",
+    "Entrada gratuita e dispensa de reserva online prévia (aberto de segunda a sábado!)"
+  ],
+  "categories": [
+    "engineering",
+    "technology",
+    "military",
+    "cold_war",
+    "science"
+  ],
+  "tags": [
+    "北京航空航天博物馆",
+    "propulsão",
+    "Guerra Fria",
+    "Beihang"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Seg–Sáb 09:00–16:30 (fecha AOS DOMINGOS, diferente dos demais museus!)",
+    "closed_days": [
+      "Domingo",
+      "Verificar férias escolares universitárias em fev"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "ATENÇÃO: funciona às SEGUNDAS-FEIRAS (ótimo para segunda quando quase tudo fecha!) e fecha aos DOMINGOS; checar regras de portaria universitária durante férias de fevereiro."
+    ],
+    "best_time": "Segunda-feira pela manhã quando quase todos os museus públicos de Pequim estão fechados",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.bjhd.gov.cn/",
+      "title": "Distrito de Haidian — horários (Seg–Sáb 09:00–16:30) e dispensa de agendamento prévio no Museu de Beihang",
+      "publisher": "Beijing Haidian District Gov / Visit Beijing",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha A China das Máquinas & História da Ciência (G3-B017). Excelente trunfo de programação para SEGUNDA-FEIRA, mas confirmar na guarita do Portão Xindong aceitação de passaporte fora de período letivo."
+  ],
+  "active": true
+}

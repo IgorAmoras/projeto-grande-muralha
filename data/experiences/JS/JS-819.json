@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-819",
+  "name": {
+    "pt": "Museu do Ábaco da China (Nantong)",
+    "zh": "中国珠算博物馆",
+    "en": "China Abacus Museum",
+    "pinyin": "Zhongguo Zhusuan Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "nantong",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Maior museu do mundo dedicado à história do cálculo mecânico manual, preservando ábacos dinásticos, manuais de aritmética mercantil e variações algorítmicas asiáticas.",
+  "description": "Erguido às margens do fosso histórico Haohe no distrito de Chongchuan, reúne mais de dez mil exemplares de instrumentos de contagem, tabelas matemáticas Ming e Qing, ábacos gigantes de exibição e a genealogia do algoritmo de cálculo por contas — inscrito como patrimônio cultural imaterial da humanidade pela UNESCO.",
+  "historical_context": "Nantong abriga forte tradição de educação moderna e colecionismo cívico desde Zhang Jian no início do século XX; o museu nasceu em 2004 em articulação com a Associação Chinesa de Ábaco.",
+  "why_visit": "Trata o ábaco não como relíquia folclórica, mas como dispositivo computacional tátil com regras de deslocamento, registradores de base mista e eficiência mental.",
+  "personal_relevance": "Conexão direta entre história da computação pré-eletrônica, algoritmos manuais e arquitetura de registradores decimais/quinários.",
+  "highlights": [
+    "Mais de dez mil peças e exemplares raros de ábacos históricos em materiais diversos",
+    "Manuais Ming/Qing de aritmética comercial e divisão rápida",
+    "Enquadramento histórico junto ao anel aquático Haohe de Nantong"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "ancient_history",
+    "society"
+  ],
+  "tags": [
+    "中国珠算博物馆",
+    "ábaco",
+    "história da computação",
+    "Nantong"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "year_round",
+      "winter_good"
+    ],
+    "best_time": "Manhã combinada com passeio ao redor do rio Haohe e Museu de Nantong",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "Entrada gratuita na área histórica de Haohe em Nantong.",
+    "Dimensão B3 (2026-12-21): Gratuito, aberto Ter–Dom 09:00–17:00 (entra até 16:30), fecha às segundas."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://nt.bendibao.com/",
+      "title": "Guia de museus de Nantong — horários e gratuidade do Museu do Ábaco da China",
+      "publisher": "Nantong Bendibao",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "opening_hours",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.trip.com/",
+      "title": "Horário oficial de funcionamento e gratuidade do Museu do Ábaco em Nantong",
+      "publisher": "Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

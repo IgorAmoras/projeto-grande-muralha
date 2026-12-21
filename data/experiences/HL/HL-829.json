@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HL-829",
+  "name": {
+    "pt": "Trem Noturno Polar K7041 (Harbin ↔ Mohe · 15–18 h até o Extremo Norte Nevado)",
+    "en": "Snow Country Overnight Train K7041 (Harbin to Mohe)",
+    "zh": "雪国列车 K7041次（哈尔滨—漠河）",
+    "pinyin": "Xuěguó Lièchē K7041"
+  },
+  "entity_type": "route",
+  "region_id": "HL",
+  "city_id": "mohe",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Clássico trem noturno convencional leito ('Snow Country Train' K7041) ligando Harbin à cidade mais setentrional da China (Mohe) em 15–18 horas através da cordilheira congelada do Grande Khingan, dispensando aviação de inverno e revelando ao amanhecer quilômetros de taiga sob -35 °C.",
+  "description": "Embarcando no fim da tarde em Harbin (~17:18 de referência histórica, conferindo horário oficial 12306 na janela da viagem), os passageiros atravessam a noite em cabines leito aquecidas (Hard Sleeper 6 beliches ~255 CNY ou Soft Sleeper 4 beliches ~399 CNY) até acordarem dentro da floresta boreal nevada rumo a Mohe (~10:30), permitindo sentir fisicamente a transição climática gradual até o extremo norte.",
+  "historical_context": "Principal artéria ferroviária de acesso à bacia do Alto Amur e às florestas do Grande Khingan em Heilongjiang desde a expansão da malha ferroviária boreal do Nordeste.",
+  "why_visit": "Mais do que transporte até Mohe (`HL-826`), a viagem noturna em vagão-leito pela paisagem subártica constitui experiência ferroviária autônoma e atmosférica.",
+  "personal_relevance": null,
+  "highlights": [
+    "15–18 h contínuas da planície de Harbin ao coração nevado do Grande Khingan e Mohe",
+    "Experiência clássica de trem-leito chinês noturno no inverno (Soft Sleeper ~399 CNY / Hard Sleeper ~255 CNY)",
+    "Reserva indispensável com pelo menos 15 dias de antecedência na temporada de inverno (fev)"
+  ],
+  "categories": [
+    "transport",
+    "snow",
+    "contemplation",
+    "daily"
+  ],
+  "tags": [
+    "trem-noturno",
+    "cabine-leito",
+    "k7041",
+    "mohe",
+    "grande-khingan"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 15.0,
+    "recommended": 17.0,
+    "deep_dive": 18.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 255,
+    "maximum": 399,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Serviço noturno diário sujeito à malha oficial de inverno do 12306 (abrir vendas ~15 dias antes).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro: altíssima demanda de inverno — reservar imediatamente quando abrir a janela de 15 dias no 12306/Trip.com."
+    ],
+    "best_time": "Soft Sleeper (4 leitos fechados) na rota Harbin → Mohe, aproveitando o amanhecer sobre a taiga antes de chegar a Mohe.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.klook.com/",
+      "title": "Harbin to Mohe Overnight Train K7041 — Duration, Sleeper Fares (~255/399 CNY) & Booking",
+      "publisher": "Klook / DolphinUnion",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+  ],
+  "active": true
+}

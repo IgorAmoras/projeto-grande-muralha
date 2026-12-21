@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-817",
+  "name": {
+    "pt": "Museu Histórico de Huizhou (Shexian) e Rua Antiga Tunxi em Huangshan",
+    "zh": "徽州历史博物馆与屯溪老街",
+    "en": "Huizhou History Museum & Tunxi Old Street",
+    "pinyin": "Huizhou Lishi Bowuguan yu Tunxi Laojie"
+  },
+  "entity_type": "museum",
+  "region_id": "AH",
+  "city_id": "huangshan",
+  "base_city_id": "huangshan",
+  "parent_id": null,
+  "summary": "Museu histórico gratuito em Shexian dedicado à ascensão dos mercadores de Huizhou ('Huishang'), à arquitetura de pátios claros com muros 'cabeça-de-cavalo' e às oficinas de tinta nanquim/papel Xuan — ligado à rua comercial Song–Qing de Tunxi.",
+  "description": "Para entender as aldeias de Xidi e Hongcun (`AH-002` / `AH-811`) além da beleza fotográfica de fachadas brancas e telhas cinzas, o Museu Histórico de Huizhou dentro da antiga cidade murada de Shexian explica o motor econômico que financiou aquela arquitetura: a rede mercantil de sal, chá e madeira dos mercadores de Huizhou entre os séculos XV e XIX, seus códigos de clã, o sistema de ensino neoconfucionista de Zhu Xi (ancestral local) e a manufatura de tinta de fuligem de pinho ('Huimo') e pedra de tinta ('Sheyan'). À noite ou no fim da tarde, a Rua Antiga Tunxi no centro de Huangshan mantém lojas históricas e oficinas caligráficas abertas gratuitamente.",
+  "historical_context": "Shexian foi a sede administrativa da Prefeitura histórica de Huizhou desde Sui–Tang; o Museu abriu sua sede ampliada na Cidade Antiga de Huizhou.",
+  "why_visit": "Chave econômica e filosófica (Zhu Xi + linhagens mercantis Huishang) para visitar Anhui sul com profundidade em qualquer clima de fevereiro.",
+  "personal_relevance": "Explica como comércio de longa distância, neoconfucionismo e arquitetura vernacular antifogo ('muros cabeça-de-cavalo') formavam um único sistema social.",
+  "highlights": [
+    "Museu Histórico de Huizhou: gratuito, janela de inverno (1/out–30/abr) 09:00–17:00, estendido frequentemente às sextas e sábados",
+    "Rua Antiga Tunxi gratuita e aberta 24h (lojas tradicionais operam ~09:00–21:30)",
+    "Conecta-se facilmente por ônibus ou carro à estação de alta velocidade Huangshanbei"
+  ],
+  "categories": [
+    "imperial",
+    "confucianism",
+    "architecture",
+    "markets",
+    "art"
+  ],
+  "tags": [
+    "徽州历史博物馆",
+    "屯溪老街",
+    "Huizhou",
+    "Anhui"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 4.5,
+    "deep_dive": 6.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Museu (1/out–30/abr): Ter–Dom 09:00–17:00 (entra até 16:30; extensão comum sex–sáb). Tunxi: rua 24h (lojas ~09:00–21:30)",
+    "closed_days": [
+      "Museu fecha às segundas-feiras (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro úmido e frio no sul de Anhui; excelente abrigo cultural em caso de chuva ou neblina na montanha de Huangshan."
+    ],
+    "best_time": "Manhã/tarde no Museu Histórico e Cidade Antiga de Shexian (terça a domingo), encerrando a noite na Rua Antiga Tunxi",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.ahhzlsbwg.com/",
+      "title": "Horário oficial de inverno do Museu Histórico de Huizhou (09:00–17:00, fecha segunda, extensão sex–sáb) e entrada gratuita",
+      "publisher": "Portal Oficial Museu Histórico de Huizhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "cost"
+      ]
+    },
+    {
+      "url": "https://www.huangshan.com.tw/",
+      "title": "Abertura 24h gratuita da Rua Antiga Tunxi e funcionamento comercial até ~21:30",
+      "publisher": "Huangshan Info / 0559hs",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Ofícios (G3-B028)."
+  ],
+  "active": true
+}

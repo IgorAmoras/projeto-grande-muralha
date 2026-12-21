@@ -57,11 +57,13 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Horários ampliados de Qingming de 2026 eram específicos daquele feriado. Verificar agenda de fevereiro de 2027."
     ],
@@ -149,14 +151,27 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.bendibao.com/",
+      "title": "Abertura de reservas 7 dias antes às 19:00, compatibilidade explícita de passaporte estrangeiro nas catracas e horário 09:00–17:00",
+      "publisher": "Bendibao / People's Daily",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
+  "last_verified": "2026-12-21",
   "notes": [
     "Em março de 2026 o museu orientava usar o WeChat oficial até sete dias antes. Reconfirmar regra geral, acesso ao teatro e disponibilidade das instalações interativas.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
-    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
+    "Dimensão B4 (2026-12-21): Reserva gratuita aberta com 7 dias de antecedência às 19:00 pelo WeChat oficial '中国大运河博物馆' (suporta explicitamente passaporte estrangeiro na reserva online e leitor de passaporte físico nos portões; projetos especiais e torre Da Yun Ta pagos à parte)."
   ],
   "active": true
 }

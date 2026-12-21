@@ -59,9 +59,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados)"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.chnmuseum.cn/",
@@ -100,13 +100,26 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.chnmuseum.cn/",
+      "title": "National Museum of China — liberação 17:00 (7 dias antes), uso de passaporte e acesso pelo Portão Norte",
+      "publisher": "National Museum of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Reserva nominal online obrigatória 7 dias antes às 17h00 (sem bilheteria presencial). Aceita passaporte estrangeiro; entrada pelo Portão Norte com passaporte físico original (Metrô Linha 1, Tiananmen East).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva gratuita libera 7 dias antes às 17:00; aceita passaporte estrangeiro com registro exatamente igual ao passaporte e entrada física pelo PORTÃO NORTE. Em frente ao Grande Salão do Povo (1959 'Dez Grandes Edifícios'); fácil 6–8 horas entre 'China Antiga' (B1) e 'Estrada do Rejuvenescimento'."
   ],
   "active": true
 }

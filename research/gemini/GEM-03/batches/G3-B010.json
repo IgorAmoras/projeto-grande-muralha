@@ -1,0 +1,945 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "karamay",
+      "name": "Karamay",
+      "zh": "克拉玛依",
+      "region_id": "XJ"
+    },
+    {
+      "id": "dachaidan",
+      "name": "Dachaidan",
+      "zh": "大柴旦",
+      "region_id": "QH"
+    },
+    {
+      "id": "mangya",
+      "name": "Mangya (Lenghu)",
+      "zh": "茫崖（冷湖）",
+      "region_id": "QH"
+    },
+    {
+      "id": "arxan",
+      "name": "Arxan",
+      "zh": "阿尔山",
+      "region_id": "NM"
+    },
+    {
+      "id": "alxa",
+      "name": "Alxa (Badain Jaran)",
+      "zh": "阿拉善",
+      "region_id": "NM"
+    },
+    {
+      "id": "tengchong",
+      "name": "Tengchong",
+      "zh": "腾冲",
+      "region_id": "YN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "QH-813",
+      "name": {
+        "pt": "Lago Salgado de Qarhan e Ponte de Sal de 32 km (Golmud)",
+        "zh": "察尔汗盐湖",
+        "en": "Qarhan Salt Lake",
+        "pinyin": "Chaerhan Yanhu"
+      },
+      "entity_type": "site",
+      "region_id": "QH",
+      "city_id": "golmud",
+      "base_city_id": "golmud",
+      "parent_id": null,
+      "summary": "Maior planície salina da China (5.856 km²) na Bacia de Qaidam, onde salmouras hipersalinas cristalizam 'flores de sal' sob uma rodovia compactada de halita pura de 32 km.",
+      "description": "Situado ao norte de Golmud no planalto tibetano-qinghai a ~2.670 m de altitude, é o maior depósito mineral solúvel de potássio, magnésio e lítio do país. A célebre Ponte de Sal de Dez Mil Jardas ('Wanzhang Yanqiao') consiste em 32 km de estrada construída diretamente sobre crosta espessa de sal cristalino solidificado — reparada regando-se a pista com salmoura. No inverno de fevereiro, neve fina sobre as crostas contrasta com lagunas hipersalinas azul-esverdeadas e quase zero multidão.",
+      "historical_context": "Bacia evaporítica endorreica do Quaternário explotada industrialmente desde os anos 1950 para produção de potássio e cloreto de magnésio, aberta com passarela e ônibus interno para visitação pública.",
+      "why_visit": "Paisagem mineral pura radicalmente distinta de qualquer ambiente brasileiro, combinando escala geológica evaporítica e infraestrutura rodoviária de halita.",
+      "personal_relevance": "Estética alienígena minimalista e conexão com engenharia de extração química mineral em grande escala.",
+      "highlights": [
+        "Estrada Wanzhang Yanqiao pavimentada sobre crosta espessa de sal puro",
+        "Cristalizações geométricas recentes ('flores de sal') em lagoas hipersalinas turquesa",
+        "Silêncio extremo em fevereiro sob temperaturas abaixo de -10 °C"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "industry",
+        "contemplation",
+        "photography"
+      ],
+      "tags": [
+        "察尔汗盐湖",
+        "halita",
+        "Bacia de Qaidam",
+        "paisagem extraterrestre"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 100,
+        "maximum": 160,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno 08:30–18:00",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): lagoa não congela facilmente por alta salinidade, mas crostas externas podem ter gelo escorregadio e ventos abaixo de -10 °C."
+        ],
+        "best_time": "Meio-dia ou fim da tarde com sol baixo para acentuar o contraste da salmoura",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Operação de inverno em fevereiro, custos de ônibus interno (~60 CNY + ingresso ~100 CNY) e segurança em Qarhan",
+          "publisher": "Qunar / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). Transporte interno obrigatório (~60 CNY somados ao ingresso). Proibido pisar em bordas instáveis de salmoura."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-814",
+      "name": {
+        "pt": "Cidade Fantasma de Wuerhe · Labirinto Yardang (Karamay)",
+        "zh": "乌尔禾世界魔鬼城",
+        "en": "Urho Ghost City (World Devil City)",
+        "pinyin": "Wuerhe Shijie Moguicheng"
+      },
+      "entity_type": "site",
+      "region_id": "XJ",
+      "city_id": "karamay",
+      "base_city_id": "urumqi",
+      "parent_id": null,
+      "summary": "Vasto campo de yardangs cretáceos esculpidos por ventos catabáticos na Bacia de Junggar, com torres sedimentares avermelhadas e cinzentas cobertas de neve no inverno.",
+      "description": "Na margem noroeste da Bacia de Junggar próximo a Karamay, sedimentos lacustres cretáceos soerguidos foram dissecados ao longo de milhões de anos por ventos severos carregados de areia em cidadelas, navios e pináculos estridentes — que produzem uivos acústicos sob ventania (origem do nome 'Cidade do Demônio'). No inverno de fevereiro opera normalmente com tarifas reduzidas e pouquíssimos visitantes.",
+      "historical_context": "Famoso também na história da geologia de petróleo chinesa por situar-se próximo às primeiras descobertas petrolíferas da RPC em Karamay (1955).",
+      "why_visit": "Cenário pós-humano e geológico silencioso que evoca diretamente paisagens de ficção científica quando o vento sopra entre as fendas nevadas.",
+      "personal_relevance": "Estética tarkovskiana / ficção científica espacial em morfologia eólica real.",
+      "highlights": [
+        "Torres e paredões sedimentares cretáceos esculpidos por erosão eólica intensa",
+        "Contraste visual único de neve branca sobre camadas argilosas ocre em fevereiro",
+        "Silêncio e isolamento fora de temporada"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "photography",
+        "contemplation",
+        "paleontology"
+      ],
+      "tags": [
+        "乌尔禾魔鬼城",
+        "yardangs",
+        "Xinjiang",
+        "Bacia de Junggar"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 42,
+        "maximum": 62,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente no inverno ~10:00–18:30 (horário solar de Xinjiang)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): tarifa reduzida de baixa temporada, ventos gélidos frequentes; proteção facial e óculos contra areia/frio recomendados."
+        ],
+        "best_time": "Fim de tarde (horário de Pequim ~17:00–18:30) para luz oblíqua nos estratos",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Operação de inverno e estrutura de baixa temporada da Cidade Fantasma de Wuerhe",
+          "publisher": "Trip.com / Wuerhe Scenic Area",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). Lembre-se de que em Xinjiang a luz solar acompanha ~2 horas de defasagem em relação ao horário oficial de Pequim."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-814",
+      "name": {
+        "pt": "Yardangs Aquáticos de Wusute e Lago Esmeralda de Dachaidan",
+        "zh": "乌素特水上雅丹与大柴旦翡翠湖",
+        "en": "Wusute Water Yardangs & Dachaidan Emerald Lake",
+        "pinyin": "Wusute Shuishang Yadan yu Feicuihu"
+      },
+      "entity_type": "site",
+      "region_id": "QH",
+      "city_id": "dachaidan",
+      "base_city_id": "golmud",
+      "parent_id": null,
+      "summary": "União geológica rara na Bacia de Qaidam: centenas de torres yardang desérticas erguem-se diretamente sobre água salina azul-gelo junto às antigas cavas minerais coloridas de Dachaidan.",
+      "description": "Ao longo da rodovia G315 em Qinghai, o colapso de diques e mudanças hidrográficas inundaram antigas formações yardang criando o único campo de 'yardangs aquáticos' de grande escala do país. Em fevereiro, as superfícies rasas congelam formando placas de 'gelo azul desértico' ao redor dos pináculos argilosos, a cerca de 2 horas das lagoas esmeraldas e cobalto das antigas minas de bórax e lítio de Dachaidan.",
+      "historical_context": "Wusute surgiu por alteração do curso do rio Nalinggele nos anos 2000 sobre dunas fossilizadas; Dachaidan resulta de antigos poços de extração química de sal e boro no Qaidam.",
+      "why_visit": "Contraste surreal entre deserto de argila erodida, salmouras verde-esmeralda e gelo fino de inverno em altitude acima de 3.000 m.",
+      "personal_relevance": "Paisagem literalmente de outro planeta; cenário de extrema força contemplativa e fotográfica.",
+      "highlights": [
+        "Torres yardang erodidas emergindo de salmoura congelada no inverno",
+        "Poços minerais de boro e lítio de Dachaidan com cores variadas de turquesa e âmbar",
+        "Políticas invernais de Qinghai frequentemente reduzem ou isentam a entrada principal"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "snow",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "水上雅丹",
+        "大柴旦翡翠湖",
+        "Qaidam",
+        "gelo desértico"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 6,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Aberto no inverno (diurno; dependente de avisos de nevasca na G315)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): baixíssima temporada com tarifas reduzidas (~30 CNY ou campanhas sazonais de isenção); frio extremo e risco de fechamento súbito da G315 por nevasca."
+        ],
+        "best_time": "Manhã clara em Dachaidan seguida de luz tardia em Wusute (requer carro com motorista experiente em inverno)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.wusuteyadan.com/",
+          "title": "Portal oficial dos Yardangs Aquáticos de Wusute e tarifas de baixa temporada em Qinghai",
+          "publisher": "Wusute Water Yardang Geopark / Qunar",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). AVISO DE SEGURANÇA: a superfície congelada sobre salmoura rasas é enganosa e NÃO suporta peso humano; proibido caminhar sobre o gelo dos lagos."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-815",
+      "name": {
+        "pt": "Labirinto Yardang de Eboliang e Campo de Marte de Lenghu (Mangya)",
+        "zh": "冷湖俄博梁雅丹与火星营地",
+        "en": "Lenghu Eboliang Yardang & Mars Camp",
+        "pinyin": "Lenghu Eboliang Yadan yu Huoxing Yingdi"
+      },
+      "entity_type": "site",
+      "region_id": "QH",
+      "city_id": "mangya",
+      "base_city_id": "dunhuang",
+      "parent_id": null,
+      "summary": "Zona de yardangs ricos em enxofre e rocha negra em Eboliang que abriga uma estação experimental de simulação marciana no deserto de céu escuro sem sinal celular.",
+      "description": "Em Lenghu (antiga cidade petrolífera parcialmente abandonada próxima a Mangya, hoje sede de importantes observatórios astronômicos no monte Saishiteng), a paisagem árida de Eboliang mistura formações sedimentares labirínticas, campos de enxofre e ausência total de vegetação. Ao longo da 'Rodovia Marte nº 1', o Mars Camp oferece módulos de simulação de habitat marciano e observação celeste em céu escuro Bortle classe 1.",
+      "historical_context": "Lenghu abrigou grande exploração petrolífera nos anos 1950–1980 antes de sofrer êxodo econômico e renascer nos anos 2010–2020 como polo aeroespacial de educação e observação astronômica.",
+      "why_visit": "Reúne cidade fantasma petrolífera socialista, morfologia geomorfológica extrema de enxofre e um posto avançado de simulação espacial em pleno deserto.",
+      "personal_relevance": "Aproximação literal da atmosfera de ficção científica (Stalker / Solaris / Marte real) e conexão com astronomia observacional.",
+      "highlights": [
+        "Paisagem sulfurosa sem vegetação e formações yardang de Eboliang",
+        "Cidade petrolífera abandonada de Lenghu nas imediações",
+        "Céu noturno extremamente limpo (próximo ao observatório de Saishiteng)"
+      ],
+      "categories": [
+        "geology",
+        "astronomy",
+        "nature",
+        "contemplation",
+        "photography"
+      ],
+      "tags": [
+        "俄博梁",
+        "冷湖火星营地",
+        "observatório",
+        "deserto"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 7,
+        "deep_dive": 12
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 500,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acesso contínuo à área natural (entrada por guarnição / aluguel de GPS ~500 CNY por veículo 4x4 para acesso independente)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno (fev): TEMPERATURAS EXTREMAS (-20 °C a -30 °C), ventos severos e pouca atividade hoteleira; Mars Camp pode operar só sob reserva prévia confirmada."
+        ],
+        "best_time": "Expedição diurna guiada em comboio/4x4 com confirmação telefônica prévia do Mars Camp e acesso de estrangeiros em Lenghu",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Regras de acesso GPS em Eboliang, condições extremas de fevereiro e operação do Mars Camp de Lenghu",
+          "publisher": "Ctrip / Qunar Travel Guides",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). RISCO ELEVADO EM FEVEREIRO: área sem sinal celular, temperaturas abaixo de -20 °C e exigência estrita de 4x4/GPS oficial (~500 CNY/carro); não tentar solo sem guia."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-816",
+      "name": {
+        "pt": "Montanha Negra de Heidushan (Corredor Lenghu · Dunhuang)",
+        "zh": "黑独山",
+        "en": "Heidushan (Black Mountain)",
+        "pinyin": "Heidushan"
+      },
+      "entity_type": "site",
+      "region_id": "QH",
+      "city_id": "mangya",
+      "base_city_id": "dunhuang",
+      "parent_id": null,
+      "summary": "Cristas áridas cobertas de cascalho negro e pó de ferro oxidado nos arredores de Lenghu que formam dunas e serras monocromáticas semelhantes à superfície lunar.",
+      "description": "Localizada próximo ao distrito mineiro e petrolífero de Lenghu, na fronteira Qinghai–Gansu, consiste em depósitos eólicos e coluviais escuros cobrindo serras erosivas secas sem traço de água ou planta, criando uma paisagem quase bidimensional de tinta nanquim e cinza vulcânica. Para conter danos por trilhas de pneus, veículos particulares são vetados na zona núcleo e substituídos por ônibus ecológico regulado (~60–70 CNY).",
+      "historical_context": "Passagem tradicionalmente selvagem do corredor Lenghu–Altyn, recentemente estruturada com portaria e ônibus de transporte interno para preservar a camada fina de cascalho escuro.",
+      "why_visit": "Talvez a estética monocromática mais parecida com uma pintura de gravura ou superfície lunar em todo o noroeste chinês.",
+      "personal_relevance": "Minimalismo visual extremo; contrasta bem com as cores saturadas de Zhangye e os tijolos petrolíferos antigos de Lenghu.",
+      "highlights": [
+        "Encostas negras monocromáticas com textura visual de pintura em tinta nanquim",
+        "Proibição de carros particulares na zona frágil, com ônibus interno organizado (~60–70 CNY)",
+        "Silêncio radical no inverno fora dos picos de verão"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "黑独山",
+        "paisagem lunar",
+        "Lenghu",
+        "monocromático"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diurno no inverno (sujeito a ventos/nevasca nas estradas de acesso)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): frio intenso (-15 °C a -25 °C) e ventos fortes; neve fina transforma as cristas pretas em estudo contrastante em preto e branco."
+        ],
+        "best_time": "Manhã tardia ou fim de tarde sem neblina de poeira",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.people.com.cn/",
+          "title": "Regulamentação oficial de abertura de Heidushan com entrada gratuita e ônibus interno (~60–70 CNY)",
+          "publisher": "People's Daily / Baidu Travel",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). Entrada principal gratuita; ônibus ecológico obrigatório na portaria (~60–70 CNY)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-814",
+      "name": {
+        "pt": "Parque Geológico Vulcânico de Arxan e Rio Sem Gelo (Mongólia Interior)",
+        "zh": "阿尔山国家森林公园与不冻河",
+        "en": "Arxan Volcanic Geopark & Unfrozen River",
+        "pinyin": "Aershan Huoshan Dizhi Gongyuan yu Budonghe"
+      },
+      "entity_type": "site",
+      "region_id": "NM",
+      "city_id": "arxan",
+      "base_city_id": "hailar",
+      "parent_id": null,
+      "summary": "Campos de lava basáltica do Quaternário e lagoas de cratera sob taiga nevada que cercam o 'Rio Sem Gelo' — trecho alimentado por fontes geotérmicas que permanece líquido e fumegante a -30 °C.",
+      "description": "Nas encostas ocidentais do Grande Khingan, o geoparque preserva cones e campos de escoriação basáltica escura (Shitanglin — 'floresta de lava em blocos'), o lago de cratera Tianchi e as gargantas de Santanxia. Em pleno fevereiro, enquanto a temperatura atmosférica cai abaixo de -25 °C, nascentes geotérmicas mantêm cerca de 20 km do Rio Halaha descongelados, liberando colunas densas de vapor e recobrindo as bétulas e larícios ribeirinhos com sincelo espesso ('wusong').",
+      "historical_context": "Região vulcânica jovem do Cenozoico tardio combinada ao legado ferroviário fronteiriço da antiga Estação de Arxan (anos 1930) e estâncias termais.",
+      "why_visit": "Encontro raríssimo em fevereiro entre geologia vulcânica recente, floresta boreal e termodinâmica natural visível a olho nu.",
+      "personal_relevance": "Forte estética de Tarkovski no inverno ártico, porém com base hoteleira e termal estruturada em Arxan.",
+      "highlights": [
+        "Rio Sem Gelo ('Budonghe') fumegante a -30 °C por calor geotérmico do subsolo vulcânico",
+        "Campo de lava basáltica Shitanglin em contraste branco-e-negro de neve sobre basalto",
+        "Tarifas de baixa temporada de inverno (140 CNY ingresso + 105 CNY transporte)"
+      ],
+      "categories": [
+        "geology",
+        "snow",
+        "nature",
+        "contemplation",
+        "photography"
+      ],
+      "tags": [
+        "阿尔山不冻河",
+        "vulcanismo",
+        "sincelo",
+        "Grande Khingan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 6,
+        "recommended": 10,
+        "deep_dive": 16
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 140,
+        "maximum": 245,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Temporada de inverno aberta diariamente (nov–abr); checar acesso a pontos elevados de neve profunda",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): auge absoluto do contraste nevoeiro-térmico/sincelo e bosques nevados; alguns mirantes altos de cratera podem fechar se houver acúmulo extremo de neve."
+        ],
+        "best_time": "Amanhecer (06:30–08:30) à beira do Rio Sem Gelo durante a evaporação máxima no frio",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.people.com.cn/",
+          "title": "Operação invernal em Arxan, tarifas de baixa temporada e fenômeno geotérmico do Rio Sem Gelo",
+          "publisher": "People's Daily / Ctrip / LY",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010) + extensão Manchúria/Khingan. Tarifa de baixa temporada ~140 CNY (mais ~105 CNY ônibus interno quando aplicável; rio aberto gratuito fora de portaria principal)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-815",
+      "name": {
+        "pt": "Deserto Badain Jaran e Lagos Interdunares de Inverno (Alxa Direita)",
+        "zh": "巴丹吉林沙漠",
+        "en": "Badain Jaran Desert (Dunes & Lakes)",
+        "pinyin": "Badanjilin Shamo"
+      },
+      "entity_type": "site",
+      "region_id": "NM",
+      "city_id": "alxa",
+      "base_city_id": "lanzhou",
+      "parent_id": null,
+      "summary": "Patrimônio Mundial com as dunas estacionárias mais altas do planeta (~450–500 m de desnível relativo no pico Bilutu) cercando mais de cem lagos subterrâneos que congelam parcialmente em fevereiro.",
+      "description": "Em Alxa Right Banner (Mongólia Interior ocidental), megadunas cristalizadas por água subterrânea sobem centenas de metros diretamente acima de lagoas coloridas ('haizi') alimentadas por aquíferos profundos, inclusive com um templo budista isolado (Templo Miaohaizi) construído no século XVIII às margens da água no centro do mar de areia. No inverno de fevereiro os lagos congelam parcialmente e nevascas raras riscam as cristas de areia de branco.",
+      "historical_context": "Inscrito como Patrimônio Natural Mundial da UNESCO em 2024 pelas megadunas estacionárias de areia cantante ('sand-music') e sistema lacustre endorreico.",
+      "why_visit": "Fenômeno geofísico paradoxal (megadunas + lagos permanentes alimentados por falha profunda), silencioso e raramente visitado por estrangeiros em fevereiro.",
+      "personal_relevance": "Paisagem radicalmente inexistente no Brasil; escala geomorfológica imensa.",
+      "highlights": [
+        "Pico Bilutu (~1.611 m de altitude), duna fixa mais alta do mundo",
+        "Templo isolado de Miaohaizi à beira de lago congelado cercado de areia",
+        "Contraste invernal raro de cristais de gelo e nevasca fina sobre dunas"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "contemplation",
+        "buddhism",
+        "photography"
+      ],
+      "tags": [
+        "巴丹吉林沙漠",
+        "UNESCO 2024",
+        "megadunas",
+        "Mongólia Interior"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 6,
+        "recommended": 10,
+        "deep_dive": 24
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 220,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Área natural aberta 24h; travessias internas dependem obrigatoriamente de veículos 4x4 locais credenciados",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno (fev): baixíssima temporada; diversas pousadas de pastores no interior fecham e exige confirmação prévia de motorista 4x4 e frio abaixo de -10 °C."
+        ],
+        "best_time": "Expedição diurna confirmada antecipadamente com motorista de Alxa Youqi (sem depender de pouso improvisado no deserto em fev)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.china-npa.org/",
+          "title": "Regime sazonal de fevereiro, acesso 4x4 obrigatório e preços em Badain Jaran",
+          "publisher": "China NPA / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). Exige veículo 4x4 com condutor experiente em dunas e reserva prévia em fevereiro devido ao fechamento de vários acampamentos internos no inverno."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-817",
+      "name": {
+        "pt": "Parque Geológico Vulcânico e Fontes Ferventes Rehai de Tengchong (Yunnan)",
+        "zh": "腾冲火山地热国家地质公园与热海",
+        "en": "Tengchong Volcano Geopark & Rehai Geothermal Area",
+        "pinyin": "Tengchong Huoshan Gongyuan yu Rehai"
+      },
+      "entity_type": "site",
+      "region_id": "YN",
+      "city_id": "tengchong",
+      "base_city_id": "kunming",
+      "parent_id": null,
+      "summary": "Campo vulcânico quaternário jovem da zona de colisão Índia–Eurásia em Yunnan, combinando crateras perfeitas (Dakongshan) com caldeirões geotérmicos em ebulição a 96,6 °C em fevereiro ameno.",
+      "description": "Na borda ocidental de Yunnan (fronteira com Mianmar), a subducção continental ergueu dezenas de cones vulcânicos e falhas hidrotermais ativas: no Geoparque sobem-se cones recentes como Dakongshan e Xiaokongshan para observar crateras vegetadas e colunatas basálticas hexagonais ('Zhuzhuang Jieli'); a poucos quilômetros, o vale de Rehai expele fumarolas de enxofre e água mineral em ebulição contínua (~96,6 °C na Grande Caldeira). Em fevereiro o clima é seco e ensolarado (10–22 °C).",
+      "historical_context": "Descricão célebre já pelo geógrafo Ming Xu Xiake em 1639 ao documentar as fontes sulfurosas em erupção contínua da fronteira de Tengchong.",
+      "why_visit": "Contraste climático e tectônico perfeito para o inverno: vulcanismo ativo/sub-recente de placa continental em fevereiro ensolarado sem neve nem congelamento.",
+      "personal_relevance": "Forte interesse em geologia estrutural, colunatas de basalto e termodinâmica geotérmica natural.",
+      "highlights": [
+        "Crateras basálticas de Dakongshan/Xiaokongshan e colunas hexagonais vulcânicas",
+        "Grande Caldeira fervente de Rehai a 96,6 °C e fumarolas sulfurosas",
+        "Inverno seco e ameno (10–22 °C) em fevereiro"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "science",
+        "mountains"
+      ],
+      "tags": [
+        "腾冲火山",
+        "腾冲热海",
+        "geotermia",
+        "Yunnan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 35,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Parque Vulcânico 08:00–18:00 (última entrada 17:00); Rehai 08:00–20:00",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): melhor temporada climática de Yunnan oeste (sol, baixa pluviosidade, 10–22 °C); banhos termais em Rehai (150–250 CNY) em plena atividade."
+        ],
+        "best_time": "Manhã nos cones vulcânicos e fim de tarde em Rehai para vapor denso no ar fresco",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários, temperaturas em fevereiro e ingressos (~35–50 CNY cada núcleo) de Tengchong Vulcão e Rehai",
+          "publisher": "Ctrip / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha XI Paisagens Extraterrestres (G3-B010). Cada núcleo (Parque Vulcânico e Rehai) cobra ingresso próprio (~35–50 CNY; banhos termais cobrados à parte)."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-060",
+      "origin": "QH-814",
+      "target": "QH-813",
+      "kind": "nearby",
+      "note": "Circuito geológico evaporítico da Bacia de Qaidam: planície de halita em Qarhan, lagos minerais de Dachaidan e yardangs congelados de Wusute."
+    },
+    {
+      "id": "rel-gem03-061",
+      "origin": "QH-815",
+      "target": "QH-816",
+      "kind": "nearby",
+      "note": "Mesma área árida do corredor Lenghu (Mangya): montanhas negras lunares de Heidushan e yardangs sulfurosos de Eboliang."
+    },
+    {
+      "id": "rel-gem03-062",
+      "origin": "QH-815",
+      "target": "XJ-814",
+      "kind": "same_theme",
+      "note": "Comparação entre dois campos monumentais de erosão eólica yardang no oeste chinês: Eboliang (Qaidam) e Wuerhe (Junggar)."
+    },
+    {
+      "id": "rel-gem03-063",
+      "origin": "NM-814",
+      "target": "YN-817",
+      "kind": "same_theme",
+      "note": "Extremos térmicos opostos da atividade vulcânica quaternária e geotermal na China em fevereiro: Arxan (-30 °C) vs. Tengchong (+18 °C)."
+    },
+    {
+      "id": "rel-gem03-064",
+      "origin": "NM-814",
+      "target": "NM-813",
+      "kind": "nearby",
+      "note": "Corredor ferroviário invernal do nordeste da Mongólia Interior ligando a taiga nevada de Hulunbuir à região vulcânica de Arxan."
+    },
+    {
+      "id": "rel-gem03-065",
+      "origin": "QH-816",
+      "target": "GS-003",
+      "kind": "same_theme",
+      "note": "Contraste cromático extremo no corredor Gansu–Qinghai: relevo sedimentar policromático de Zhangye versus montanhas monocromáticas negras de Heidushan."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-otherworldly-geology-winter",
+      "name": "A China de Outro Planeta (Geologia Extraterrestre no Inverno)",
+      "kind": "thematic",
+      "members": [
+        "QH-813",
+        "XJ-814",
+        "QH-814",
+        "QH-815",
+        "QH-816",
+        "NM-814",
+        "NM-815",
+        "YN-817",
+        "GS-003",
+        "HB-816",
+        "GZ-004"
+      ]
+    }
+  ]
+}

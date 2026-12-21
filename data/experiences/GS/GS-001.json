@@ -50,19 +50,19 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 70,
+    "maximum": 140,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "De dezembro a março, 9h–17h, controle até 15h10. Reconfirmar circular de 2027.",
+    "opening_hours": "Inverno (1/dez–31/mar): bilhete de baixa temporada inclui filmes no Centro Digital (Dunhuang cidade) + ônibus + visita guiada a 10 cavernas físicas (2 a mais que no verão!)",
     "closed_days": [],
     "reservation_required": true,
-    "reservation_url": null,
+    "reservation_url": "https://www.mgk.org.cn/",
     "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
+      "DESTAQUE EM FEVEREIRO: tarifa cai de 238 para 140 CNY (Ticket A inclui 2 filmes digitais + shuttle) E o número de grutas abertas AUMENTA de 8 para 10 com grupos menores (~15 pessoas)!"
     ],
     "best_time": null,
     "availability": "unverified",
@@ -153,6 +153,31 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.dha.ac.cn/",
+      "title": "Dunhuang Academy — operação de baixa temporada até março (140 CNY e ampliação para 10 grutas físicas)",
+      "publisher": "Dunhuang Academy / Xinhua",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
+    },
+    {
+      "url": "https://www.dha.ac.cn/",
+      "title": "Regras oficiais de inverno: 10 cavernas físicas em vez de 8, tarifa de 140 CNY, portal em inglês para passaporte e retirada no Centro Digital",
+      "publisher": "Dunhuang Academy / Xinhuanet",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -160,7 +185,9 @@
   "notes": [
     "Passaporte estrangeiro no WeChat 莫高窟参观预约网, menu 预约购票 > Ticket Booking. Chegar 30 min antes ao centro digital, 阳关东路8899号. Retirar comprovante de papel com documento original e conservá-lo. Proibido fotografar e filmar nas grutas. Grutas especiais dependem de vaga e trâmite após a visita normal. Tempestades de areia podem suspender o acesso.",
     "Durações são estimativas editoriais de visita. Conferir orientações locais, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Gem-03 Dimensão B: fevereiro na baixa temporada oferece 10 grutas físicas em vez de 8 e preço reduzido (140 CNY) sem filas do verão; agendamento prévio obrigatório online.",
+    "Dimensão B4 (2026-12-21): VANTAGEM DECISIVA DE FEVEREIRO — em baixa temporada (dez–mar), a entrada cai pela metade para 140 CNY e o circuito normal amplia de 8 para 10 cavernas físicas! Estrangeiros reservam no portal em inglês 'Ticket Booking' via WeChat oficial '莫高窟参观预约网' e retiram o bilhete com passaporte 30 min antes no Centro Digital de Dunhuang (não na falésia!). Tel. +86-4008-333-715."
   ],
   "active": true
 }

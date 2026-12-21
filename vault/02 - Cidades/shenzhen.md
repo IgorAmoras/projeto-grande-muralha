@@ -21,5 +21,6 @@ generated: true
 - [[GD-825|Sea World Culture and Arts Center & Design Society (Fumihiko Maki · Shekou)]]
 - [[GD-828|Cidade Antiga de Nantou (Aldeia Urbana + Muralha Ming de 1394 em Shenzhen)]]
 - [[GD-829|Estação Ferroviária Subterrânea de Futian (Maior Estação de Trem-Bala Subterrânea da Ásia)]]
+- [[GD-830|Centro de Exposição Industrial de Shenzhen (Civic Center)]]
 
 [[Portal|Voltar ao início]]

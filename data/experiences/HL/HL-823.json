@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "HL-823",
+  "name": {
+    "pt": "Museu Histórico do Instituto de Tecnologia de Harbin (Antigo Consulado Russo de 1906 · Art Nouveau)",
+    "en": "Harbin Institute of Technology Museum (1906 Russian Art Nouveau Building)",
+    "zh": "哈尔滨工业大学博物馆（公司街59号）",
+    "pinyin": "Hā'ěrbīn Gōngyè Dàxué Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "HL",
+  "city_id": "harbin",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Museu histórico fora do campus central, instalado em uma mansão Art Nouveau de 1906 (antigo Consulado Geral da Rússia Imperial em Nangang, nº 59 Gongshi Street), narrando a fundação da escola ferroviária sino-russa em 1920 até a formação da elite de engenharia pesada e controle da China, aberto todos os dias durante as férias de inverno.",
+  "description": "Distinto do Museu Espacial do HIT (`HL-004`, localizado no Science Park em Hexing Road), este prédio histórico de 1906 em Nangang documenta as origens bilíngues russo-chinesas do Instituto Técnico de Harbin (criado em 1920 para formar engenheiros ferroviários e industriais para a Ferrovia Oriental Chinesa), seu papel na transferência técnica soviética dos anos 1950 ('o berço dos engenheiros da Nova China') e documentos científicos raros — com entrada gratuita e funcionamento contínuo de segunda a domingo durante as férias universitárias de jan–fev.",
+  "historical_context": "Construído em 1906 como Consulado Geral Russo em Harbin e tombado como patrimônio histórico; em 1920 fundou-se ali a Escola Politécnica Sino-Russa de Harbin, origem do atual HIT.",
+  "why_visit": "Combina joia arquitetônica Art Nouveau russa de 1906 com a história da engenharia e das universidades técnicas chinesas — e funciona às segundas-feiras em janeiro e fevereiro!",
+  "personal_relevance": null,
+  "highlights": [
+    "Edifício Art Nouveau de 1906 (ex-Consulado Geral da Rússia) no nº 59 da Gongshi Street",
+    "Aberto TODOS OS DIAS (segunda a domingo 08:30–17:00) durante as férias de inverno (jan–fev), exceto véspera e dias 1–2 do Ano-Novo Lunar",
+    "História da transferência técnica russo-soviética para a engenharia chinesa desde 1920"
+  ],
+  "categories": [
+    "science",
+    "engineering",
+    "architecture",
+    "politics",
+    "cold_war"
+  ],
+  "tags": [
+    "art-nouveau-1906",
+    "aberto-segunda-inverno",
+    "hit",
+    "engenharia-chinesa",
+    "gratuito"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Período letivo: ter–dom 08:30–17:00 (última entrada 16:30); Férias de inverno (jan–fev): segunda a domingo 08:30–17:00.",
+    "closed_days": [
+      "feriados nacionais do dia",
+      "véspera e 2 primeiros dias do Ano-Novo Lunar (05–07/02/2027)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://museum.hit.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno (jan–fev): janela rara com abertura inclusive às segundas-feiras (reservar via WeChat 哈尔滨工业大学 com passaporte durante férias/picos)."
+    ],
+    "best_time": "Segunda-feira de inverno em fevereiro de 2027 (exceto 08/02? Conferir calendário após 05–07/02/2027).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://museum.hit.edu.cn/",
+      "title": "HIT Museum Official Site — Opening Hours (Winter Vacation Open Mondays), Free Entry & Reservation",
+      "publisher": "Harbin Institute of Technology",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha I Manchúria Histórica e Política (G3-B003). Complementa HL-004 (Museu Espacial do HIT). Tel. oficial: +86-451-86281516."
+  ],
+  "active": true
+}

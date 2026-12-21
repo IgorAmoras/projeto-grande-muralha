@@ -15,5 +15,9 @@ Do sopé das montanhas Helan ao deserto de Tengger, a arqueologia dos tangutes e
 - [[NX-005|Festival dos Picos de Gelo de Helan]]
 - [[NX-810|Museu de Ningxia (Rota da Seda, Reino Tangute Xia Ocidental e Cultura Hui)]]
 - [[NX-811|Estúdio de Cinema Ocidental de Zhenbeibu (Cenário de 'Sorgo Vermelho' em Fortalezas Ming-Qing)]]
+- [[NX-812|Sítio Paleolítico de Shuidonggou e Labirinto Subterrâneo Ming (Lingwu)]]
+- [[NX-813|Museu de Ningxia em Yinchuan (Túmulos Han, Arte Xia Ocidental e Rota das Estepes)]]
+- [[NX-814|Arte Rupestre da Montanha Helan (Cânion Helankou e Escavações Neolíticas-Nômades)]]
+- [[NX-815|Túmulos Imperiais de Xia Ocidental e Museu Xixia (Pirâmides de Terra Batida sob o Deserto)]]
 
 [[Portal|Voltar ao início]]

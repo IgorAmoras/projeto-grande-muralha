@@ -18,5 +18,7 @@ generated: true
 - [[JS-814|Mausoléu de Sun Yat-sen na Montanha Púrpura (Nanquim)]]
 - [[JS-816|Museu das Seis Dinastias de Nanquim (Pei Partnership · Muralha de Jiankang)]]
 - [[JS-817|Museu da Muralha da Cidade de Nanquim e Porta-Fortaleza Zhonghua (1366)]]
+- [[JS-821|Museu dos Exames Imperiais da China (Nanquim)]]
+- [[JS-825|Museu de Paleontologia de Nanquim (Academia Chinesa de Ciências)]]
 
 [[Portal|Voltar ao início]]

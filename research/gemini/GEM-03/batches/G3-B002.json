@@ -1,0 +1,1155 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "benxi",
+      "name": "Benxi",
+      "zh": "本溪",
+      "region_id": "LN"
+    },
+    {
+      "id": "mudanjiang",
+      "name": "Mudanjiang",
+      "zh": "牡丹江",
+      "region_id": "HL"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "JL-812",
+      "name": {
+        "pt": "Usina Hidrelétrica de Fengman e Museu Hidrelétrico ('Uma Locação, Duas Barragens')",
+        "en": "Fengman Hydroelectric Dam & Hydropower Museum",
+        "zh": "丰满水电站及丰满水电博物馆",
+        "pinyin": "Fēngmǎn Shuǐdiànzhàn"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "JL",
+      "city_id": "jilin-city",
+      "base_city_id": "jilin-city",
+      "parent_id": null,
+      "summary": "Reconhecida como 'Mãe da Hidroeletricidade Chinesa' e inscrita em 2025 no 7º Lote do Patrimônio Industrial Nacional (MIIT), apresenta o arranjo raro de 'uma locação, duas barragens': fragmentos preservados da barragem histórica de 1937/1953 à montante da nova barragem moderna de 2020.",
+      "description": "Localizada no Rio Songhua nos arredores sul de Jilin City (junto ao Lago Songhua e ao Memorial dos Trabalhadores Forçados de Fengman), a usina resolveu o desafio de substituir uma barragem envelhecida de gravidade em concreto com vazamentos estruturais sem apagar sua memória material: em vez de demolir totalmente a estrutura de 1937–1953 após concluir a nova barragem 120 m a jusante (2020), preservou ombreiras nas margens esquerda e direita como monumento hidráulico vivo, complementado pelo Museu Hidrelétrico de Fengman.",
+      "historical_context": "Iniciada em 1937 sob ocupação japonesa com trabalho forçado de dezenas de milhares de chineses e ampliada na reconstrução soviético-chinesa até 1953, tornou-se a maior hidrelétrica da Ásia na época e escola prática de geração para engenheiros hidráulicos da China; em 2025 entrou oficialmente na lista do Patrimônio Industrial Nacional.",
+      "why_visit": "Caso raríssimo na engenharia civil mundial em que se observa lado a lado a barragem histórica do século XX seccionada e a nova estrutura hidráulica em operação, além da memória social do trabalho forçado e da eletrificação do Nordeste.",
+      "personal_relevance": null,
+      "highlights": [
+        "Configuração rara 'Uma Locação, Duas Barragens' (一址双坝): ombreiras de 1937/1953 ao lado da barragem de 2020",
+        "Incluída em 2025 no 7º Lote da Lista Nacional de Patrimônio Industrial da China (MIIT)",
+        "Museu Hidrelétrico de Fengman e proximidade do Memorial dos Trabalhadores Forçados e do Rio Songhua não congelado no inverno"
+      ],
+      "categories": ["engineering", "industry", "architecture", "politics", "cold_war"],
+      "tags": ["hidreletrica", "patrimonio-industrial-nacional", "barragem", "fengman", "jilin"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Área externa da barragem/Lago Songhua diurna; confirmar horário de inverno do Museu Hidrelétrico de Fengman.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": ["Inverno: o vertimento mais quente a jusante da Barragem de Fengman é a causa física da névoa que origina o fenômeno de geada rime/wusong em Jilin (JL-005)."],
+        "best_time": "Manhã de inverno combinando a usina a montante com a formação de geada wusong no Rio Songhua.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xinhuanet.com/",
+          "title": "Xinhuanet — Fengman Hydropower Station Named to 7th National Industrial Heritage List (2025) & 'Two Dams at One Site'",
+          "publisher": "Xinhua / Jilin Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "highlights"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Confirmar regras de acesso a áreas de visitação da usina ativa para portadores de passaporte estrangeiro."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-815",
+      "name": {
+        "pt": "Conjunto do Patrimônio Industrial de Benxihu (Alto-Forno nº 1 de Bengang, 1915)",
+        "en": "Benxihu Industrial Heritage Group (Bengang No. 1 Iron Plant)",
+        "zh": "本溪湖工业遗产群（本钢一铁厂旧址）",
+        "pinyin": "Běnxīhú Gōngyè Yíchǎnqún"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "LN",
+      "city_id": "benxi",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Gigantesco complexo siderúrgico histórico em Benxi (Liaoning) construído em torno do primeiro alto-forno de ferro-gusa e aço especial do complexo Bengang (1915), preservando estruturas industriais brutas de ferro, tijolo e concreto em acesso gratuito.",
+      "description": "Situado na Huqian Street (distrito de Xihu, Benxi), o conjunto conserva a silhueta monumental dos antigos altos-fornos, linhas de sopro quente, pontes de carga, casas de força e estruturas de coqueria da antiga Usina de Ferro nº 1 de Benxihu/Bengang. As áreas externas formam um parque industrial gratuito de forte atmosfera pós-industrial, complementado por pavilhões museológicos sobre a metalurgia do ferro-gusa de baixo teor de fósforo que celebrizou Benxi.",
+      "historical_context": "Fundado no início do século XX (1910–1915) por capital sino-japonês como Companhia de Carvão e Ferro de Benxihu, foi ampliado na época de Manchukuo e posteriormente convertido no Grupo Bengang da RPC, peça-chave na siderurgia do Nordeste.",
+      "why_visit": "Cenário monumental real de alto-forno e ferrugem em atmosfera quase tarkovskiana, a menos de 1h de Shenyang e gratuito.",
+      "personal_relevance": null,
+      "highlights": [
+        "Alto-forno nº 1 histórico e infraestrutura de metalurgia pesada preservados in situ",
+        "Acesso gratuito às ruínas externas o dia todo; salões internos ter–dom 09:00–16:30",
+        "História do ferro-gusa especial e dos acidentes e memória operária de Benxihu"
+      ],
+      "categories": ["industry", "engineering", "architecture", "photography", "politics"],
+      "tags": ["siderurgia", "alto-forno", "benxi", "manchuria-industrial", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Área externa aberta diariamente; pavilhões internos 09:00–16:30 (fecha às segundas).",
+        "closed_days": ["pavilhões internos fechados às segundas-feiras"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: o contraste da neve sobre os altos-fornos e tubulações metálicas acentua o caráter pós-industrial."],
+        "best_time": "Manhã ou fim de tarde de inverno desde Shenyang (trem-bala ~30 min até Benxi).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Benxihu Industrial Heritage Group (Bengang No. 1 Iron Plant) — Hours & Free Admission",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Portar documento de identidade/passaporte na entrada dos galpões."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-813",
+      "name": {
+        "pt": "Parque Ecológico da Cultura da Água de Changchun (Antiga Estação Hidráulica de 1932)",
+        "en": "Changchun Water Culture Ecological Park (1932 Former Waterworks)",
+        "zh": "长春水文化生态园",
+        "pinyin": "Chángchūn Shuǐwénhuà Shēngtàiyuán"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Primeira estação de tratamento de água de Changchun (erguida em 1932 sob o plano urbanístico de 'Xinjing'), reconvertida em parque industrial silencioso preservando tanques de decantação, filtros rápidos, bombas originais e edifícios fabris em tijolo vermelho.",
+      "description": "Localizado próximo ao cruzamento da Yatai Street com a Jingshui Road (Metrô Linha 4 Gongping Road), o complexo mantém tanques de água potável de concreto transformados em passarelas elevadas na mata urbana, casas de máquinas e o Museu da Cultura da Água (09:30–15:30), explicando como o abastecimento hidráulico sustentou o crescimento planejado de Changchun nos anos 1930.",
+      "historical_context": "Construída em 1932 como infraestrutura sanitária básica da capital de Manchukuo, operou por mais de 80 anos até sua desativação e reconversão ecológica e cultural.",
+      "why_visit": "Reconversão industrial hidráulica muito pouco conhecida fora da China, combinando arquitetura industrial de tijolos dos anos 1930, maquinaria preservada e silêncio contemplativo.",
+      "personal_relevance": null,
+      "highlights": [
+        "Estruturas originais de 1932 da primeira estação de tratamento de água de Changchun",
+        "Maquinário de bombeamento e tanques hidráulicos transformados em instalações espaciais",
+        "Entrada 100% gratuita (parque 24h; pavilhões internos 09:30–15:30)"
+      ],
+      "categories": ["engineering", "industry", "architecture", "contemplation", "urbanism"],
+      "tags": ["hidraulica", "estacao-de-agua", "1932", "reconversao-industrial", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Parque aberto 24h; pavilhões expositivos internos ~09:30–15:30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: árvores sem folhas revelam toda a geometria de tijolo vermelho e tubulações."],
+        "best_time": "Manhã ou início da tarde (para alcançar o museu interno antes das 15:30).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Changchun Water Culture Ecological Park — 1932 Waterworks Heritage & Free Hours",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Acesso pelo Metrô Linha 4 Estação Gongping Road."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-814",
+      "name": {
+        "pt": "Parque Cultural Changtuo 1958 (Antiga Fábrica de Tratores de Changchun)",
+        "en": "Changtuo 1958 Cultural Park (Former Changchun Tractor Factory)",
+        "zh": "长拖1958文创园",
+        "pinyin": "Chángtuō Yījiǔwǔbā Wénchuàngyuán"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Naves monumentais da antiga Fábrica de Tratores de Changchun (fundada em 1958 no ciclo da industrialização pesada do Nordeste e da mecanização agrícola chinesa), preservadas com pontes rolantes, tijolo aparente e museu gratuito da fábrica.",
+      "description": "Situado no cruzamento da Rongguang Road com a Dongsheng Street (distrito de Erdao, Changchun), o complexo transforma galpões de usinagem e montagem de tratores da década de 1950 em distrito cultural gratuito com museu industrial dedicado à história da fábrica, livrarias e bares noturnos integrados às treliças metálicas originais.",
+      "historical_context": "Fundada em 1958 como um dos pilares da mecanização agrícola socialista no Nordeste chinês; após o fechamento fabril e décadas de abandono, foi revitalizada preservando os grandes pórticos de produção.",
+      "why_visit": "Complementa o eixo industrial de Changchun (FAW JL-002 + Estação Hidráulica JL-813 + Bonde 54 JL-004), ilustrando a transição da indústria pesada socialista para espaços culturais contemporâneos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Naves industriais de 1958 da mecanização agrícola socialista preservadas em Changchun",
+        "Museu interno gratuito dedicado à memória operária e produtiva da fábrica",
+        "Acesso gratuito ao parque e livrarias até 21:30"
+      ],
+      "categories": ["industry", "architecture", "communism", "urbanism"],
+      "tags": ["1958", "tratores", "reconversao-industrial", "changchun", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Áreas externas abertas diariamente; livrarias e cafés ~10:00–21:30; museu em horário diurno comercial.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde de inverno estendendo até o início da noite para ver os galpões iluminados.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.changchun.gov.cn/",
+          "title": "Changchun Municipal Government — Changtuo 1958 Cultural & Creative Park",
+          "publisher": "Changchun Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-815",
+      "name": {
+        "pt": "Depósito Circular de Locomotivas de Hengdaohezi e Museu da Ferrovia Oriental Chinesa (1903)",
+        "en": "Hengdaohezi Locomotive Depot (Chinese Eastern Railway Museum, 1903)",
+        "zh": "横道河子机车库（中东铁路博物馆）",
+        "pinyin": "Héngdàohézi Jīchēkù (Zhōngdōng Tiělù Bówùguǎn)"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "mudanjiang",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Única rotunda ferroviária em leque de 15 baias em arco de madeira e alvenaria remanescente da Ferrovia Oriental Chinesa (construída pelo Império Russo em 1903), situada na vila nevada de Hengdaohezi (entre Harbin e Mudanjiang) com plataforma giratória original e locomotivas a vapor Qianjin.",
+      "description": "A ~10 min da estação de trem-bala Hengdaohezi Leste (na linha Harbin–Mudanjiang), a rotunda de 1903 funcionou como oficina estratégica de locomotivas auxiliares necessárias para vencer as rampas íngremes dos Montes Zhangguangcai. Cada uma das 15 baias convergentes sobre o girador central preserva arcos de tijolo e madeira, modelos de engenharia da linha russa e locomotivas a vapor históricas ao ar livre cercadas por casas russas de madeira da mesma época.",
+      "historical_context": "Construída em 1903 pela administração czarista da Ferrovia Oriental Chinesa (KVZhD / CER), Hengdaohezi cresceu em torno desta oficina de tração de montanha; após 1990 o depósito foi tombado como patrimônio nacional.",
+      "why_visit": "Uma das imagens mais cinematográficas da Manchúria de inverno — uma rotunda ferroviária russa de 1903 sob a neve profunda — com entrada gratuita e acesso facílimo de trem-bala desde Harbin.",
+      "personal_relevance": null,
+      "highlights": [
+        "Rotunda ferroviária original de 1903 com 15 baias em arco e plataforma giratória central",
+        "Locomotivas a vapor chinesas (Qianjin) e história técnica da tração em rampa na Ferrovia Oriental Chinesa",
+        "Vila russa histórica preservada em Hengdaohezi com entrada gratuita (09:00–16:30) a ~10 min do trem-bala"
+      ],
+      "categories": ["transport", "engineering", "architecture", "snow", "photography", "contemplation"],
+      "tags": ["rotunda-ferroviaria", "1903", "ferrovia-oriental-chinesa", "locomotiva-a-vapor", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~09:00–16:30 (última entrada 16:20; conferir eventual fechamento de salões às segundas).",
+        "closed_days": ["possível fechamento interno às segundas-feiras"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (fev–mar): neve abundante transforma a rotunda russa e a rua histórica de Hengdaohezi em cenário único."],
+        "best_time": "Bate-volta de trem-bala desde Harbin até Hengdaohezi Dong (横道河子东) em dia nevado.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Hengdaohezi Locomotive Depot & Chinese Eastern Railway Museum — 1903 Roundhouse Guide",
+          "publisher": "Trip.com / Lyriktrip",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "historical_context"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Combina facilmente no mesmo dia com a Igreja Ortodoxa e casario russo da vila de Hengdaohezi."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-816",
+      "name": {
+        "pt": "Conjunto Histórico da Ferrovia Oriental Chinesa em Ang'angxi (Rua Rosia, 1903 · Qiqihar)",
+        "en": "Ang'angxi Chinese Eastern Railway Architectural Complex (Rosia Street, Qiqihar)",
+        "zh": "昂昂溪罗西亚大街中东铁路建筑群",
+        "pinyin": "Áng'ángxī Luōxīyà Dàjiē Zhōngdōng Tiělù Jiànzhùqún"
+      },
+      "entity_type": "historic_district",
+      "region_id": "HL",
+      "city_id": "qiqihar",
+      "base_city_id": "qiqihar",
+      "parent_id": null,
+      "summary": "Cidade-estação ferroviária russa de 1903 preservada como Monumento Nacional em Ang'angxi (Qiqihar): antiga estação principal originalmente chamada 'Qiqihar', clubes de trabalhadores, hospital ferroviário, vilas de engenheiros na Rua Rosia e raízes da indústria pesada de material rodante da CRRC Qiqihar.",
+      "description": "Quando a Ferrovia Oriental Chinesa contornou o centro de Qiqihar em 1903, Ang'angxi tornou-se o entroncamento estratégico e assentamento ferroviário planejado ao sul da cidade. Ao longo da Rua Rosia (罗西亚大街), dezenas de edificações czaristas de pedra amarela e alvenaria formam hoje um museu urbano a céu aberto gratuito do urbanismo ferroviário colonial, dialogando historicamente com a tradição ferroviária pesada de Qiqihar (fábrica CRRC Qiqihar de vagões e guindastes ferroviários fundada em 1935).",
+      "historical_context": "Tombada pelo Ministério da Cultura e Turismo como Sítio Histórico Nacional e Bairro Histórico e Cultural Chinês, documenta as sucessivas administrações ferroviárias czarista, soviética, japonesa (Mantetsu) e chinesa.",
+      "why_visit": "Bairro ferroviário russo extremamente pouco conhecido por turistas ocidentais, combinável no mesmo deslocamento por Qiqihar com os grous-da-manchúria na neve em Zhalong (`HL-813`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Rua Rosia: dezenas de casas, clube ferroviário e edifícios czaristas de 1903 preservados",
+        "Entroncamento original da Ferrovia Oriental Chinesa e memória de tração pesada de Qiqihar",
+        "Acesso gratuito a céu aberto e atmosférico silêncio de cidade ferroviária no inverno"
+      ],
+      "categories": ["architecture", "transport", "industry", "politics", "contemplation"],
+      "tags": ["angangxi", "rua-rosia", "ferrovia-oriental-chinesa", "qiqihar", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Bairro e ruas públicas abertos 24h; eventuais pequenos salões internos em horário comercial diurno.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno rigoroso na planície de Songnen — excelente luz baixa e arquitetura sob neve."],
+        "best_time": "Combinar em roteiro de Qiqihar com a Reserva de Zhalong (HL-813).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.mct.gov.cn/",
+          "title": "Ministry of Culture and Tourism — Ang'angxi Chinese Eastern Railway Architectural Complex",
+          "publisher": "MCT China / Tencent Reference",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "highlights"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-817",
+      "name": {
+        "pt": "Fábrica Farmacêutica nº 6 de Harbin · Museu de Gravuras ('Louvre do Nordeste')",
+        "en": "Harbin Pharmaceutical Group No. 6 Printmaking Museum",
+        "zh": "哈药六版画博物馆（原哈药六厂）",
+        "pinyin": "Hāyàoliù Bǎnhuà Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Extravagante edifício industrial-palaciano em Daowai (Harbin) originalmente sede da Fábrica Farmacêutica nº 6, famoso pela estética surreal de Versalhes/Louvre construída por uma estatal farmacêutica e hoje aberto gratuitamente nos andares 1, 4 e 5 como Museu de Gravuras de Beidahuang e memória fabril.",
+      "description": "Localizado no nº 326 da Nanzhi Road (distrito de Daowai — navegar exatamente para '哈药六版画博物馆' para não ir ao parque fabril produtivo), o prédio combina colunas coríntias, escadarias barrocas e lustres monumentais no 1º andar com o Museu da História da Fábrica (4º andar) e uma excelente coleção de xilogravuras operárias e agrárias da escola de Beidahuang (5º andar).",
+      "historical_context": "Exemplo fascinante e bizarro da cultura corporativa estatal do Nordeste pós-anos 1990 que reinterpreta o historicismo europeu em escala fabril monumental; aberto ao público gratuitamente em 2024 como museu artístico e histórico.",
+      "why_visit": "Contraste desconcertante entre palácio neobarroco e história farmacêutica estatal + acervo raramente visto no Ocidente da escola de gravuras socialistas de Beidahuang.",
+      "personal_relevance": null,
+      "highlights": [
+        "5º andar: acervo da escola de xilogravura de Beidahuang (memória dos pioneiros no Grande Deserto do Norte)",
+        "4º andar: museu histórico da antiga Fábrica Farmacêutica nº 6 de Harbin",
+        "Entrada gratuita e SEM reserva antecipada (apresentar documento na entrada; ter–dom 09:00–17:00)"
+      ],
+      "categories": ["art", "industry", "architecture", "society", "photography"],
+      "tags": ["beidahuang", "xilogravura", "harbin", "louvre-do-nordeste", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:00).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Subir primeiro ao 5º andar (gravuras Beidahuang), descer ao 4º (história da fábrica) e encerrar no átrio do 1º andar.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Harbin Pharmaceutical No. 6 Printmaking Museum — Hours, Free Admission & Floor Guide",
+          "publisher": "Trip.com / Jiefang Daily Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Portar passaporte na entrada; confirmar sempre destino '哈药六版画博物馆' (Nanzhi Rd 326)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-818",
+      "name": {
+        "pt": "Museu da Cervejaria Harbin (Berço Cervejeiro da China desde 1900 · Pingfang)",
+        "en": "Harbin Beer Museum (Since 1900)",
+        "zh": "哈尔滨啤酒博物馆",
+        "pinyin": "Hā'ěrbīn Píjiǔ Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Museu industrial em Pingfang (nº 9 Hapi Road, Harbin) dedicado à cervejaria mais antiga da China — fundada em 1900 pelo comerciante russo Ulubulevsky para abastecer os trabalhadores da Ferrovia Oriental Chinesa — combinando caldeiras de cobre centenárias com passarela sobre linhas automatizadas de envase.",
+      "description": "Distribuído em três pavimentos (6.000 m²), o museu reconstrói as origens euro-asiáticas da cerveja no Nordeste chinês ligadas à construção ferroviária czarista, exibe tachos de brassagem em cobre e maquinário de fermentação, e inclui passarela aérea envidraçada diretamente acima da linha industrial contemporânea de envase em alta velocidade antes da sala de degustação.",
+      "historical_context": "A fundação da Cervejaria Harbin em 1900 inaugurou a indústria cervejeira moderna na China, ilustrando a transferência tecnológica direta trazida pelos engenheiros e operários da Ferrovia Oriental Chinesa.",
+      "why_visit": "Une história industrial de 1900, engenharia de processos de fermentação e automação contemporânea de envase — facilmente combinável com deslocamentos ao sul de Harbin (região de Pingfang, onde também fica a Unidade 731 HL-005).",
+      "personal_relevance": null,
+      "highlights": [
+        "História da primeira cervejaria da China (1900), nascida com os operários da Ferrovia Oriental Chinesa",
+        "Passarela de observação acima das linhas automatizadas ativas de envase e fermentação",
+        "Ingresso ~50–68 CNY incluindo degustação de cerveja fresca"
+      ],
+      "categories": ["industry", "food", "automation", "engineering"],
+      "tags": ["cervejaria-1900", "fermentacao", "automacao-industrial", "pingfang", "harbin"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 68,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–16:30/17:00 (última entrada ~16:30).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde após visita matinal em Pingfang.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.icefestivalharbin.com/",
+          "title": "Harbin Beer Museum — 1900 Heritage, Production Walkway & Opening Hours",
+          "publisher": "Harbin Tourism / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Endereço: nº 9 Hapi Road, Pingfang District (não confundir com o espaço turístico Modern Beer na Ilha do Sol)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-816",
+      "name": {
+        "pt": "Parque Cultural Hongmei de Shenyang (Antiga Fábrica de Glutamato de 1939 · Tiexi)",
+        "en": "Shenyang Hongmei Cultural and Creative Park (1939 Former MSG Factory)",
+        "zh": "沈阳红梅文创园",
+        "pinyin": "Shěngyáng Hóngméi Wénchuàngyuán"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "LN",
+      "city_id": "shenyang",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Antiga Fábrica Hongmei de glutamato monossódico e fermentação alimentar (fundada em 1939 no distrito operário de Tiexi, Shenyang), reconvertida em polo pós-industrial gratuito reunindo galpões de tijolo vermelho, vagões ferroviários, o Centro de Arte da Fermentação e o Raw Material Warehouse Livehouse.",
+      "description": "Vizinho ao Museu da Indústria da China (`LN-001`) e ao Parque 1905 (`LN-810`) no coração histórico de Tiexi, o complexo preserva os antigos silos e armazéns de matéria-prima da marca alimentícia mais emblemática de Shenyang. O pátio externo tem entrada gratuita diária, enquanto o Centro de Arte da Fermentação (10:00–18:00, fecha às segundas) e a casa de shows noturna nos antigos depósitos de matéria-prima articulam memória operária e música contemporânea.",
+      "historical_context": "Fundada em 1939 e nacionalizada após 1949 como Fábrica de Glutamato Monossódico de Shenyang (Hongmei), integrou a espinha dorsal da indústria bioquímica e alimentar de Tiexi antes da reestruturação econômica do Nordeste.",
+      "why_visit": "Completa a trilogia de reconversão industrial de Tiexi (`LN-001` + `LN-810` + `LN-816`), unindo arquitetura fabril de fermentação, arte contemporânea e cena musical noturna.",
+      "personal_relevance": null,
+      "highlights": [
+        "Galpões históricos de fermentação de 1939 preservados no cinturão fabril de Tiexi",
+        "Acesso gratuito às áreas externas; Centro de Arte da Fermentação e Museu do Sabor ter–dom 10:00–18:00",
+        "Raw Material Warehouse Livehouse (原料库) para música ao vivo em antigo armazém industrial"
+      ],
+      "categories": ["industry", "architecture", "art", "music", "food"],
+      "tags": ["tiexi", "reconversao-industrial", "fermentacao", "livehouse", "shenyang"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Parque externo aberto diariamente; Centro de Arte e galerias internas: ter–dom 10:00–18:00 (última entrada 17:15/17:30).",
+        "closed_days": ["espaços expositivos internos fechados às segundas-feiras"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde em Tiexi após visita ao Museu da Indústria da China (LN-001), ficando até a noite se houver show no Livehouse.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Shenyang Hongmei Cultural Park — 1939 Former MSG Factory Hours & Venues",
+          "publisher": "Trip.com / Ifeng Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Parque externo gratuito; exposições temporárias e shows têm bilheteria própria."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-817",
+      "name": {
+        "pt": "Armazéns Dongmaoku (Anos 1950) e Biblioteca Times Archives em Shenyang",
+        "en": "Shenyang Dongmaoku 1950s Warehouses & Times Archives City Library",
+        "zh": "东贸库（时代文仓城市书房）",
+        "pinyin": "Dōngmàokù"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "LN",
+      "city_id": "shenyang",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Conjunto de grandes armazéns logísticos ferroviários construídos em 1951 (em plena era da Guerra da Coreia e do Primeiro Plano Quinquenal) em Dadong (Shenyang), cujos galpões nº 2 e nº 4 em treliças monumentais abrigam hoje gratuitamente a premiada Biblioteca Urbana Times Archives.",
+      "description": "Localizado no nº 20 da Dongmao Road (próximo à Estação Shenyang Leste), o Dongmaoku conserva a tipologia severa de grandes galpões de abastecimento estratégico dos anos 1950 com ramais ferroviários originais, estrutura de aço e tijolo aparente. A intervenção arquitetônica premiada inseriu estantes monumentais de leitura gratuita e espaços de arquivo cultural dentro da volumetria bruta sem descaracterizar as tesouras estruturais históricas.",
+      "historical_context": "Construído no início dos anos 1950 como depósito logístico estratégico do Nordeste durante a Guerra da Coreia e o arranque industrial socialista; restaurado nos anos 2020 como ícone de arquitetura adaptativa pública.",
+      "why_visit": "Reconversão arquitetônica de altíssimo nível que une memória logística da Guerra Fria, brutalismo/tijolo dos anos 1950 e biblioteca pública gratuita e silenciosa.",
+      "personal_relevance": null,
+      "highlights": [
+        "Armazéns logísticos estratégicos dos anos 1950 preservados junto à Estação Shenyang Leste",
+        "Biblioteca Times Archives instalada dentro dos Armazéns 2 e 4 com entrada gratuita",
+        "Aberto até 20:00 aos fins de semana (ter–sex 09:00–18:00; fecha às segundas)"
+      ],
+      "categories": ["architecture", "industry", "literature", "cold_war", "contemplation"],
+      "tags": ["armazens-1950", "biblioteca", "reconversao-industrial", "shenyang", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Biblioteca: ter–sex 09:00–18:00; sáb–dom 09:00–20:00.",
+        "closed_days": ["segunda-feira"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde de inverno lendo ou fotografando a arquitetura interna da biblioteca e os antigos ramais ferroviários.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.archdaily.com/",
+          "title": "ArchDaily & Shenyang Library — Dongmaoku 1950s Warehouse Regeneration & Hours",
+          "publisher": "ArchDaily / Shenyang City Library",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Próximo também ao Museu do Campo de Prisioneiros de Mukden em Dadong."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-818",
+      "name": {
+        "pt": "Armazém nº 15 do Porto de Dalian (1929 · Maior Armazém Mecanizado da Ásia Oriental)",
+        "en": "Dalian Port No. 15 Warehouse (1929) & Donggang Industrial Waterfront",
+        "zh": "大连港15库（东港历史港区）",
+        "pinyin": "Dàlián Gǎng Shíwǔkù"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "LN",
+      "city_id": "dalian",
+      "base_city_id": "dalian",
+      "parent_id": null,
+      "summary": "Edifício portuário em aço, tijolo e concreto de 196 metros de comprimento erguido em 1929 no Porto de Dalian — considerado na época o maior e mais mecanizado armazém do Leste Asiático ('Armazém nº 1 da Ásia Oriental') — hoje reconvertido em espaço cultural, livraria (Echo Bookstore) e galerias à beira-mar.",
+      "description": "Localizado no nº 1 da Gangwan Street (distrito de Zhongshan, próximo ao cais de Donggang e à linha do bonde histórico 201), o Armazém nº 15 preserva a fachada portuária de 1929, vigas metálicas rebitadas e estrutura modular ferroviário-marítima de transbordo Mantetsu, abrigando hoje livrarias de arte, galerias e cafés voltados diretamente para os guindastes e estaleiros da baía.",
+      "historical_context": "Construído pela Mantetsu (Companhia Ferroviária do Sul da Manchúria) em 1929 para escoar soja, carvão e minérios do interior da Manchúria diretamente para navios oceânicos.",
+      "why_visit": "Evidência física direta de como a logística porto-ferrovia da Mantetsu estruturava a extração econômica da Manchúria — em passeio gratuito integrado à Linha 201 do bonde histórico (`LN-812`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Estrutura original de 196 m de 1929 projetada para transbordo mecanizado ferrovia-navio da Mantetsu",
+        "Livraria independente Echo Bookstore e galerias contemporâneas dentro do galpão portuário",
+        "Entrada gratuita e proximidade imediata com o cais industrial de Donggang e o Bonde 201"
+      ],
+      "categories": ["industry", "architecture", "transport", "urbanism", "literature"],
+      "tags": ["mantetsu", "porto-dalian", "armazem-1929", "reconversao-industrial", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente ~10:00–22:00/24:00 (conforme lojas e livraria interna); orla externa 24h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; vista aberta para os guindastes e estaleiros do porto de Dalian sob o frio marítimo."],
+        "best_time": "Fim de tarde chegando pelo Bonde Histórico Linha 201.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Dalian Port Warehouse No. 15 — 1929 Mantetsu Heritage & Waterfront Hours",
+          "publisher": "Qunar / Guideme Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "historical_context"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-819",
+      "name": {
+        "pt": "Poço Petrolífero Desbravador Songji nº 3 de Daqing (Descoberta de 1959)",
+        "en": "Songji Well No. 3 Historic Site (Daqing Oilfield Discovery, 1959)",
+        "zh": "大庆松基三井遗址",
+        "pinyin": "Dàqìng Sōngjī Sānjǐng Yízhǐ"
+      },
+      "entity_type": "historic_site",
+      "region_id": "HL",
+      "city_id": "daqing",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Sítio histórico nacional na estepe congelada de Daqing (Heilongjiang) marcando o poço pioneiro Songji nº 3, onde em 26 de setembro de 1959 jorrou petróleo comercial — confirmando a teoria geológica continental chinesa e originando o maior campo petrolífero do país.",
+      "description": "Preservado como Monumento Histórico Nacional protegido pelo Estado e distinto do museu central de Daqing (`HL-811`), o sítio mantém a torre-monumento de perfuração, árvore de Natal original e placas geológicas explicando como a perfuração na Bacia de Songliao derrubou o consenso internacional de que depósitos sedimentares continentais não geravam grandes jazidas petrolíferas.",
+      "historical_context": "Em 26 de setembro de 1959 — às vésperas do 10º aniversário da República Popular da China — o poço Songji nº 3 produziu petróleo comercial, dando origem ao nome 'Daqing' ('Grande Celebração') e à mobilização petrolífera de 1960 liderada por Wang Jinxi.",
+      "why_visit": "Ponto geológico e geopolítico fundamental que alterou a autonomia energética da China na Guerra Fria, integrado em circuito petrolífero com `HL-811`.",
+      "personal_relevance": null,
+      "highlights": [
+        "Local exato da descoberta comercial de petróleo em 26/09/1959 na Bacia de Songliao",
+        "Validação em campo da teoria da geração petrolífera continental (陆相生油论)",
+        "Patrimônio Histórico Nacional protegido pela SASAC / Estado chinês"
+      ],
+      "categories": ["industry", "geology", "science", "cold_war", "politics"],
+      "tags": ["petroleo", "1959", "daqing", "songliao", "geologia"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diurno (sítio histórico em área aberta; confirmar acesso interno ao pavilhão memorial em Daqing).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": ["Inverno: frio extremo na planície de Songnen (muitas vezes abaixo de -20 °C), contexto real em que se iniciou a campanha de Daqing."],
+        "best_time": "Combinar em visita a Daqing com o Museu Histórico do Campo Petrolífero (HL-811).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daqing_Oilfield",
+          "title": "Wikipedia & SASAC China — Songji Well No. 3 (1959) National Heritage Site",
+          "publisher": "Wikipedia / SASAC",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "highlights"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Industrial (G3-B002). Confirmar localmente regras de acesso ao parque memorial de Songji nº 3 para passaportes estrangeiros."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-001",
+      "origin": "JL-812",
+      "target": "JL-005",
+      "kind": "depends_on",
+      "note": "As águas mais quentes liberadas pelas turbinas da Usina Hidrelétrica de Fengman mantêm o Rio Songhua descongelado no inverno, gerando a névoa que produz a geada wusong em Jilin."
+    },
+    {
+      "id": "rel-gem03-002",
+      "origin": "LN-815",
+      "target": "LN-005",
+      "kind": "same_theme",
+      "note": "Os dois polos siderúrgicos históricos do centro de Liaoning: os altos-fornos de Benxihu/Bengang (1915) e o complexo Ansteel em Anshan."
+    },
+    {
+      "id": "rel-gem03-003",
+      "origin": "HL-815",
+      "target": "HL-002",
+      "kind": "same_theme",
+      "note": "Dois marcos complementares da Ferrovia Oriental Chinesa em Heilongjiang: a rotunda de montanha de 1903 em Hengdaohezi e a ponte/museu em Harbin."
+    },
+    {
+      "id": "rel-gem03-004",
+      "origin": "HL-816",
+      "target": "HL-815",
+      "kind": "same_historical_period",
+      "note": "Duas cidades-estação planejadas da Ferrovia Oriental Chinesa de 1903 preservadas na íntegra (Ang'angxi em Qiqihar e Hengdaohezi em Mudanjiang)."
+    },
+    {
+      "id": "rel-gem03-005",
+      "origin": "LN-816",
+      "target": "LN-001",
+      "kind": "nearby",
+      "note": "Eixo industrial de Tiexi em Shenyang ligando o Museu da Indústria da China (antiga fundição) ao Parque Hongmei (antiga fábrica de fermentação de 1939)."
+    },
+    {
+      "id": "rel-gem03-006",
+      "origin": "LN-817",
+      "target": "LN-010",
+      "kind": "same_historical_period",
+      "note": "Os armazéns logísticos estratégicos Dongmaoku (1951, Shenyang) estão historicamente vinculados à logística da Guerra da Coreia documentada em Dandong."
+    },
+    {
+      "id": "rel-gem03-007",
+      "origin": "LN-818",
+      "target": "LN-812",
+      "kind": "nearby",
+      "note": "Integráveis em percurso único no centro/porto de Dalian: Bonde Histórico Linha 201 até o Armazém nº 15 (1929) em Donggang."
+    },
+    {
+      "id": "rel-gem03-008",
+      "origin": "HL-819",
+      "target": "HL-811",
+      "kind": "same_historical_period",
+      "note": "O sítio da perfuração pioneira Songji nº 3 (26/09/1959) origina diretamente a história narrada no Museu do Campo Petrolífero de Daqing."
+    },
+    {
+      "id": "rel-gem03-009",
+      "origin": "JL-814",
+      "target": "JL-002",
+      "kind": "same_historical_period",
+      "note": "Duas fábricas estatais dos anos 1950 em Changchun: a Fábrica de Tratores (Changtuo 1958) e a Primeira Fábrica de Automóveis (FAW 1953)."
+    },
+    {
+      "id": "rel-gem03-010",
+      "origin": "JL-813",
+      "target": "JL-001",
+      "kind": "same_historical_period",
+      "note": "A Estação Hidráulica de 1932 exemplifica a infraestrutura urbana planejada em Xinjing (Changchun) durante o período Manchukuo."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-manchuria-heavy-industry",
+      "name": "Cinturão da Indústria Pesada da Manchúria (Aço, Carvão, Petróleo, Água e Motores)",
+      "kind": "thematic",
+      "members": ["LN-001", "LN-005", "LN-006", "LN-815", "LN-816", "LN-817", "LN-818", "JL-002", "JL-812", "JL-813", "JL-814", "HL-811", "HL-818", "HL-819"]
+    }
+  ]
+}

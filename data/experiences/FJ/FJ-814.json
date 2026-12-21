@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Ruas abertas 24h (casas históricas internas ~8h30–21h); Memorial Lin Zexu: seg 8h30–17h, ter–sex 8h30–18h, sáb–dom 8h30–20h.",
+    "opening_hours": "Bairro 24h; residências internas 08:30–21:00. Memorial Lin Zexu: Seg 08:30–17:00, Ter–Sex 08:30–18:00, Sáb–Dom 08:30–20:00.",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -94,13 +94,25 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "url": "https://www.bendibao.com/",
+      "title": "Horário 24h da via pública vs. casas internas (~10–20 CNY / combo 120 CNY) e horário estendido de fim de semana do Memorial Lin Zexu",
+      "publisher": "Bendibao / Qunar",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ruas, Casa de Lin Juemin/Bing Xin e Memorial Lin Zexu são gratuitos; pequenas mansões específicas cobram 5–20 CNY cada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Dimensão B5 (2026-12-21): Bairro de ruas aberto 24h gratuitamente (casas pagas isoladas ~10–20 CNY ou bilhete integrado ~120 CNY); Memorial Lin Zexu gratuito com reserva prévia, inclusive abrindo à noite Sáb–Dom até 20:00!"
   ],
   "active": true
 }

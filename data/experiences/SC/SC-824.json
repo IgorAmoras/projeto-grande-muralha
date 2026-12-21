@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-824",
+  "name": {
+    "pt": "Casa de Ópera de Sichuan Shufeng Yayun (Pátio Histórico e Camarins em Chengdu)",
+    "zh": "成都蜀风雅韵（琴台路老戏台）",
+    "en": "Shufeng Yayun Sichuan Opera House",
+    "pinyin": "Chengdu Shufeng Yayun"
+  },
+  "entity_type": "activity",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Palco tradicional em casa de chá dentro do Parque Cultural de Chengdu com Ópera de Sichuan (troca instantânea de máscaras, fogo e lâmpada equilibrada na cabeça) e acesso prévio aos bastidores de maquiagem.",
+  "description": "Situada em pátio tradicional de madeira na rua Qintai (próximo ao Palácio Qingyang), mantém o rito de casa de chá popular de Sichuan: ao chegar 30–40 minutos antes da sessão noturna (20:00–21:30), o visitante toma chá em tigela gaiwan e acompanha os atores preparando pintura facial pesada e adereços nos camarins antes das cenas de canto em falsete, marionetes de bastão, 'gundeng' (acrobacia com lamparina acesa) e troca de máscaras bianlian.",
+  "historical_context": "Nascida na cena teatral popular de Chengdu no fim dos anos 1990 em torno do teatro clássico do Parque Cultural.",
+  "why_visit": "Mesmo voltada ao grande público visitante, o acesso livre à preparação pré-espetáculo nos camarins e o ambiente coberto de madeira tornam-na um programa térmico excelente para noites frias de inverno em Chengdu.",
+  "personal_relevance": "Leitura sensorial de arte cênica tradicional somada ao ritual das casas de chá de Sichuan.",
+  "highlights": [
+    "Observação de maquiagem facial tradicional e bastidores 30–40 min antes do show",
+    "Troca de máscaras Bianlian, acrobatismo com lamparina (Gundeng) e canto gaoqiang",
+    "Chá Gaiwan incluso no formato tradicional de platéia em madeira"
+  ],
+  "categories": [
+    "theater",
+    "music",
+    "night",
+    "popular",
+    "daily"
+  ],
+  "tags": [
+    "蜀风雅韵",
+    "Ópera de Sichuan",
+    "casa de chá",
+    "Chengdu"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 99,
+    "maximum": 300,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Casa aberta 14:00–21:30; apresentação principal diária 20:00–21:30",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.shufengyayun.com/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; espaço coberto protegido do frio úmido de fevereiro em Chengdu."
+    ],
+    "best_time": "Chegar por volta das 19:15 para o espetáculo das 20:00",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.shufengyayun.com/",
+      "title": "Portal oficial Shufeng Yayun — horários, duração de 90 min e ritual pré-espetáculo",
+      "publisher": "Shufeng Yayun Chengdu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Teatro & Manifestações Tradicionais (G3-B013). Assentos comuns partem de ~99–148 CNY com chá; bilhetes VIP superiores cobram extras de maquiagem/fantasia."
+  ],
+  "active": true
+}

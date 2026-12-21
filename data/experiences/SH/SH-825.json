@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta a segunda-feira, 10h00 às 18h00 (última entrada 17h00).",
+    "opening_hours": "Qua–Seg 10:00–18:00 (corte 17:00) — FECHA ÀS TERÇAS-FEIRAS!",
     "closed_days": [
-      "terça-feira, exceto feriados nacionais"
+      "Terça-feira (exceto feriados nacionais!)"
     ],
     "reservation_required": false,
     "reservation_url": "https://reservation.shanghaimuseum.net/en/",
@@ -99,13 +99,26 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.shanghaimuseum.net/",
+      "title": "Shanghai Museum East — fechamento às terças e dispensa atual de reserva para individuais com passaporte no B1 Leste",
+      "publisher": "Shanghai Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 1952 Century Avenue, Pudong (entrada pedestre pelo Portão Leste B1 próximo à Dingxiang Road com passaporte físico). Apenas salas interativas/digitais e exposições especiais pagas pedem reserva.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ATENÇÃO — fecha às TERÇAS e abre às segundas! Entrada individual GRATUITA SEM RESERVA PRÉVIA diretamente pela Porta Leste do subsolo B1 com passaporte original (apenas exposições especiais e sala digital/infantil exigem reserva separada)."
   ],
   "active": true
 }

@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-825",
+  "name": {
+    "pt": "Museu da Habitação Pública Mei Ho House (Shek Kip Mei · Bloco H de 1954)",
+    "zh": "美荷樓生活館（石硤尾邨41座）",
+    "en": "Heritage of Mei Ho House",
+    "pinyin": "Meiholou Shenghuoguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Último exemplar preservado de bloco residencial de reassentamento Mark I em forma de 'H' (1954), documentando a origem da habitação pública em Hong Kong após o incêndio de Shek Kip Mei.",
+  "description": "Em dezembro de 1953, um incêndio na favela de Shek Kip Mei deixou mais de 50 mil desabrigados na noite de Natal e levou à construção emergencial dos blocos padronizados Mark I em forma de 'H' de seis andares em concreto (sem elevador, com corredores externos contínuos, latrinas coletivas na barra central e unidades familiares de ~11 m²). O Bloco 41 preservado abriga gratuitamente o museu de história social com unidades reconstituídas dos anos 1950–1970.",
+  "historical_context": "Edifício Grade II construído em 1954 e revitalizado pela Associação de Albergues da Juventude de Hong Kong; marco fundador do sistema público de habitação que hoje abriga quase metade da população da cidade.",
+  "why_visit": "Revela a engenharia social e habitacional que gerou a densidade vertical extrema de Hong Kong — de dentro de cubículos reais de 11 m² preservados.",
+  "personal_relevance": "Contraponto humano e habitacional indispensável ao skyline futurista de Hong Kong e ao PMQ (HK-821).",
+  "highlights": [
+    "Último bloco residencial Mark I em formato 'H' de 1954 sobrevivente em Hong Kong",
+    "Reconstrução em escala real da vida doméstica em 11 m² nos anos 1950 e 1970",
+    "Entrada gratuita e visitas guiadas em inglês/mandarim aos domingos alternados (11:00)"
+  ],
+  "categories": [
+    "architecture",
+    "urbanism",
+    "society",
+    "daily",
+    "brutalism"
+  ],
+  "tags": [
+    "美荷樓",
+    "habitação pública",
+    "Shek Kip Mei",
+    "1954"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom e feriados 10:00–18:00 (Ano Novo Chinês fecha 1º ao 3º dia)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados públicos)",
+      "Primeiros 3 dias do Ano Novo Chinês (fev/2027!)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "ATENÇÃO FEV/2027: fecha do 1º ao 3º dia do Ano Novo Lunar (início de fevereiro de 2027) e fecha às 16:00 na véspera."
+    ],
+    "best_time": "Manhã em dia de semana ou domingo alternado às 11:00 para tour gratuito em inglês/mandarim",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.yha.org.hk/",
+      "title": "Portal oficial Heritage of Mei Ho House — horários, feriados de Ano Novo Lunar e tours gratuitos",
+      "publisher": "YHA Hong Kong / Mei Ho House",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Brutalismo & Modernismo (G3-B011). ATENÇÃO PARA FEVEREIRO DE 2027: observar fechamento nos 3 primeiros dias do Ano Novo Chinês (~6–8/fev/2027)."
+  ],
+  "active": true
+}

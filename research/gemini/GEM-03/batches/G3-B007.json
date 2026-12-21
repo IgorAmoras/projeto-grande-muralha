@@ -1,0 +1,1144 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "nantong",
+      "name": "Nantong",
+      "zh": "南通",
+      "region_id": "JS"
+    },
+    {
+      "id": "yantai",
+      "name": "Yantai",
+      "zh": "烟台",
+      "region_id": "SD"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "JS-819",
+      "name": {
+        "pt": "Museu do Ábaco da China (Nantong)",
+        "zh": "中国珠算博物馆",
+        "en": "China Abacus Museum",
+        "pinyin": "Zhongguo Zhusuan Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "nantong",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Maior museu do mundo dedicado à história do cálculo mecânico manual, preservando ábacos dinásticos, manuais de aritmética mercantil e variações algorítmicas asiáticas.",
+      "description": "Erguido às margens do fosso histórico Haohe no distrito de Chongchuan, reúne mais de dez mil exemplares de instrumentos de contagem, tabelas matemáticas Ming e Qing, ábacos gigantes de exibição e a genealogia do algoritmo de cálculo por contas — inscrito como patrimônio cultural imaterial da humanidade pela UNESCO.",
+      "historical_context": "Nantong abriga forte tradição de educação moderna e colecionismo cívico desde Zhang Jian no início do século XX; o museu nasceu em 2004 em articulação com a Associação Chinesa de Ábaco.",
+      "why_visit": "Trata o ábaco não como relíquia folclórica, mas como dispositivo computacional tátil com regras de deslocamento, registradores de base mista e eficiência mental.",
+      "personal_relevance": "Conexão direta entre história da computação pré-eletrônica, algoritmos manuais e arquitetura de registradores decimais/quinários.",
+      "highlights": [
+        "Mais de dez mil peças e exemplares raros de ábacos históricos em materiais diversos",
+        "Manuais Ming/Qing de aritmética comercial e divisão rápida",
+        "Enquadramento histórico junto ao anel aquático Haohe de Nantong"
+      ],
+      "categories": [
+        "science",
+        "technology",
+        "ancient_history",
+        "society"
+      ],
+      "tags": [
+        "中国珠算博物馆",
+        "ábaco",
+        "história da computação",
+        "Nantong"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã combinada com passeio ao redor do rio Haohe e Museu de Nantong",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Entrada gratuita na área histórica de Haohe em Nantong."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://nt.bendibao.com/",
+          "title": "Guia de museus de Nantong — horários e gratuidade do Museu do Ábaco da China",
+          "publisher": "Nantong Bendibao",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SD-813",
+      "name": {
+        "pt": "Museu da Fechadura da China (Yantai)",
+        "zh": "中国三环锁具博物馆",
+        "en": "China Lock Museum (San Huan)",
+        "pinyin": "Zhongguo Sanhuan Suoju Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SD",
+      "city_id": "yantai",
+      "base_city_id": "qingdao",
+      "parent_id": null,
+      "summary": "Museu altamente especializado em mecanismos de travamento, molas, segredos de bronze dinásticos e fechaduras industriais da marca histórica San Huan.",
+      "description": "Situado no interior do parque histórico de Yantaishan (próximo ao complexo do antigo consulado britânico em Zhifu), percorre quatro milênios de engenhos mecânicos de bloqueio: ferrolhos Han, cadeados de mola folheada de bronze Tang-Song com chaves codificadas, fechaduras combinatórias e a linha industrial de Yantai no século XX.",
+      "historical_context": "Mantido pela fabricante histórica de fechaduras Tri-Circle (San Huan) de Yantai, combinando acervo arqueológico e industrial dentro da península portuária de Yantaishan.",
+      "why_visit": "Trata a fechadura como máquina mecânica discreta de lógica booleana física — pinos, lâminas elásticas e geometrias de chave.",
+      "personal_relevance": "Estudo puro de mecanismos mecânicos miniaturizados e patrimônio industrial leve no nordeste de Shandong.",
+      "highlights": [
+        "Cadeados chineses antigos de mola plana com aberturas em labirinto",
+        "Evolução mecânica de chaves, cilindros e segredos dinásticos",
+        "Localização no promontório de edifícios consulares históricos de Yantaishan"
+      ],
+      "categories": [
+        "engineering",
+        "industry",
+        "imperial",
+        "technology"
+      ],
+      "tags": [
+        "锁具博物馆",
+        "mecanismos",
+        "Yantai",
+        "museus especializados"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.25,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Acompanha o horário de funcionamento do Parque Histórico de Yantaishan",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã no circuito arquitetônico de Yantaishan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "O museu não cobra bilhete independente destacado, mas está inserido na área cênica de Yantaishan (cuja política de acesso gratuito ou pago varia sazonalmente); confirmar no acesso da colina."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Registro do Museu da Fechadura Tri-Circle dentro de Yantaishan",
+          "publisher": "Ctrip Travel Guide",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-820",
+      "name": {
+        "pt": "Museu da Cultura do Vinagre da China (Zhenjiang)",
+        "zh": "中国醋文化博物馆",
+        "en": "China Vinegar Culture Museum",
+        "pinyin": "Zhongguo Cu Wenhua Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "zhenjiang",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Museu de bioengenharia tradicional e história alimentar junto à fábrica Hengshun (1840), detalhando fermentação sólida em camadas de arroz glutinoso e envelhecimento do vinagre negro.",
+      "description": "Construído no parque industrial da centenária fabricante Hengshun em Zhenjiang, explica o processo de fermentação alcoólica e acética sólida em tinas de barro e tanques industriais ao longo de dias e anos, contrastando a microbiologia artesanal com a planta fabril moderna visível no complexo.",
+      "historical_context": "A marca Hengshun remonta a 1840 e representa a capital nacional do vinagre escuro aromático chinês ('Zhenjiang Xiangcu').",
+      "why_visit": "Transforma um condimento cotidiano em história da engenharia bioquímica tradicional e da industrialização alimentar chinesa.",
+      "personal_relevance": "Une tecnologia pré-moderna de fermentação sólida em grande escala com antropologia alimentar regional.",
+      "highlights": [
+        "Oficinas históricas e modernas de fermentação de vinagre negro de Zhenjiang",
+        "Adegas de envelhecimento aromático e degustação de safras envelhecidas",
+        "Documentação técnica da transição artesanal para linhas industriais"
+      ],
+      "categories": [
+        "food",
+        "industry",
+        "science",
+        "daily"
+      ],
+      "tags": [
+        "中国醋文化博物馆",
+        "fermentação",
+        "vinagre negro",
+        "Zhenjiang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.75,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 09:00–17:00",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã durante o funcionamento das linhas da fábrica Hengshun",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Fica em Dantu District (Zhenjiang), fora do centro antigo; fácil combinação de táxi no mesmo dia que o Memorial Mao Yisheng."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hengshun.cn/",
+          "title": "Informações de visitação e ingresso do Museu da Cultura do Vinagre Hengshun",
+          "publisher": "Jiangsu Hengshun Vinegar / guias turísticos",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-840",
+      "name": {
+        "pt": "Museu de Cultura dos Relógios de Xangai",
+        "zh": "上海钟表文化科普馆",
+        "en": "Shanghai Watch & Clock Culture Museum",
+        "pinyin": "Shanghai Zhongbiao Wenhua Kepuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Museu especializado de horologia em Xuhui exibindo escapamentos mecânicos, relógios industriais chineses históricos da era socialista (A581 / 'Shanghai') e peças de precisão.",
+      "description": "Situado na Zhongshan South 2nd Rd 520 em Xuhui, documenta a história da horologia ocidental e chinesa, engrenagens de regulação de tempo, calibres mecânicos fabricados em Xangai a partir da década de 1950 (famosos pelos relógios de pulso A581 e modelos de marinheiro/ferrovia) e oficinas de montagem micromecânica.",
+      "historical_context": "Xangai foi o principal polo da indústria relojoeira chinesa no século XX; este museu de divulgação científica reativa essa memória técnica além dos relógios imperiais da Cidade Proibida.",
+      "why_visit": "Contraste mecânico fascinante com os autômatos imperiais de Pequim (`BJ-002`): aqui o foco é a medição do tempo em massa e a manufatura micromecânica republicana/socialista.",
+      "personal_relevance": "Regulação dinâmica em escala milimétrica: osciladores mecânicos, escapes e engrenagens industriais.",
+      "highlights": [
+        "História dos primeiros relógios mecânicos industriais fabricados na RPC (Xangai A581)",
+        "Exemplos didáticos de escapes, molas principais e trens de engrenagem",
+        "Entrada gratuita em bairro central (Xuhui)"
+      ],
+      "categories": [
+        "engineering",
+        "industry",
+        "science",
+        "technology"
+      ],
+      "tags": [
+        "钟表文化",
+        "horologia",
+        "Xuhui",
+        "Xangai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.25,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 10:00–17:00",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Tarde combinada com outros museus científicos em Xuhui",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Fica relativamente próximo do Museu Entomológico da Academia Chinesa de Ciências (Fenglin Rd) no mesmo distrito de Xuhui."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://sh.bendibao.com/",
+          "title": "Horários e endereço do Museu de Cultura dos Relógios de Xangai (Zhongshan S 2nd Rd 520)",
+          "publisher": "Shanghai Bendibao",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-841",
+      "name": {
+        "pt": "Museu Entomológico da Academia Chinesa de Ciências (Xangai)",
+        "zh": "中国科学院上海昆虫博物馆",
+        "en": "Shanghai Entomological Museum (CAS)",
+        "pinyin": "Zhongguo Kexueyuan Shanghai Kunchong Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Acervo centenário fundado a partir da coleção jesuíta do Museu Heude (1868), com cerca de um milhão de espécimes de insetos e pesquisa entomológica da Academia Chinesa de Ciências.",
+      "description": "Localizado na Fenglin Rd 300 em Xuhui (integrado ao Instituto de Fisiologia Vegetal e Ecologia do CAS), herda parte do histórico acervo científico de naturalistas do século XIX em Xujiahui, exibindo coleópteros, lepidópteros raros, camuflagens extremas, insetário vivo e morfologia microscópica.",
+      "historical_context": "Tem origem na coleção naturalista iniciada pelo padre jesuíta Pierre Heude em Zikawei em 1868, posteriormente incorporada pela Academia Chinesa de Ciências após 1953.",
+      "why_visit": "Combina história científica colonial-moderna da biologia na China com a contemplação minuciosa de morfologias biológicas e sistemas sensoriais de artrópodes.",
+      "personal_relevance": "Instituição de ciência pura pouco turística no roteiro ocidental, excelente contraponto biológico e sistemático dentro de Xangai.",
+      "highlights": [
+        "Genealogia ligada ao Museu Heude de 1868 (Zikawei)",
+        "Mais de um milhão de espécimes catalogados na coleção científica",
+        "Sala de espécies vivas, mimetismo e taxonomia comparada"
+      ],
+      "categories": [
+        "science",
+        "wildlife",
+        "nature",
+        "society"
+      ],
+      "tags": [
+        "上海昆虫博物馆",
+        "Academia Chinesa de Ciências",
+        "entomologia",
+        "Xuhui"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 15,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente 09:00–16:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã ou início da tarde em Xuhui",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Ingresso econômico (~15 CNY) junto à entrada de pesquisa do CAS em Fenglin Rd."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sipe.cas.cn/",
+          "title": "Dados institucionais e visitação do Museu Entomológico de Xangai (CAS)",
+          "publisher": "Chinese Academy of Sciences / Shanghai Entomological Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-821",
+      "name": {
+        "pt": "Museu dos Exames Imperiais da China (Nanquim)",
+        "zh": "中国科举博物馆",
+        "en": "Imperial Examination Museum of China",
+        "pinyin": "Zhongguo Keju Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Museu subterrâneo monumental construído sob o antigo Salão de Exames de Jiangnan (1168), dissecando o sistema meritocrático burocrático chinês com funcionamento noturno até 22:00.",
+      "description": "Escavado a quatro níveis abaixo do solo no sítio histórico do Jiangnan Gongyuan — que chegou a acomodar mais de 20 mil celas individuais de exame — o visitante desce por uma rampa silenciosa por camadas estratigráficas até o acervo: cabines reconstruídas de candidatos, roupas com colas micrográficas proibidas, rolos originais de provas imperiais e arquitetura em espelho d'água e pedra escura.",
+      "historical_context": "O Jiangnan Gongyuan em Nanquim foi o maior complexo de exames provinciais (xiangshi) do império Qing e Ming, selecionando boa parte da elite administrativa chinesa até 1905.",
+      "why_visit": "Arqueologia pura da burocracia imperial, do mérito letrado e da vigilância examinadora — com atmosfera espacial contemplativa aberta até tarde da noite.",
+      "personal_relevance": "Forte apelo intelectual e arquitetônico: descer quatro pavimentos silenciosos sob Nanquim para ler a engenharia institucional do Estado imperial chinês.",
+      "highlights": [
+        "Arquitetura subterrânea de descida em 4 níveis sob espelho d'água histórico",
+        "Celas reconstituídas de confinamento de três dias e nove dias de exame",
+        "Aberto diariamente em horário estendido noturno até 22:00"
+      ],
+      "categories": [
+        "imperial",
+        "architecture",
+        "philosophy",
+        "confucianism",
+        "night"
+      ],
+      "tags": [
+        "中国科举博物馆",
+        "arquitetura subterrânea",
+        "história noturna",
+        "Nanquim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 09:00–22:00 (última entrada por volta de 21:00–21:30)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Fim da tarde estendendo até a noite (após 19:00 fica menos lotado que a rua externa Fuzimiao)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Diferenciar o silêncio interno do subsolo do tumulto turístico da área de Fuzimiao ao redor: ir depois das 18:30 melhora muito a experiência arquitetônica."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.kjbwg.com/",
+          "title": "Portal oficial do Museu dos Exames Imperiais da China (horários e ingressos)",
+          "publisher": "Imperial Examination Museum of China Nanjing",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-863",
+      "name": {
+        "pt": "Museu da Numismática da China (Pequim)",
+        "zh": "中国钱币博物馆",
+        "en": "China Numismatic Museum",
+        "pinyin": "Zhongguo Qianbi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu nacional do Banco Popular da China no antigo edifício bancário da rua Xijiaominxiang, documentando moedas em forma de faca/pá, cédulas Jiaozi Song e história monetária.",
+      "description": "Instalado nos edifícios neoclássicos de antigos bancos republicanos da histórica Rua Financeira Xijiaominxiang (nº 17, atrás do Grande Salão do Povo), exibe conchas cauri neolíticas, fundições em forma de faca e pá dos Reinos Combatentes, placas de impressão do primeiro papel-moeda do mundo (Jiaozi da Dinastia Song), prata sycee, papel-moeda das bases revolucionárias comunistas e cédulas do Renminbi.",
+      "historical_context": "Funciona em dois marcos arquitetônicos financeiros do início do século XX (antigo Continental Bank e Beiyang Baoshang Bank) administrado pelo Banco Popular da China.",
+      "why_visit": "História institucional da moeda como tecnologia de confiança, controle fiscal e soberania do Estado em edifício bancário preservado.",
+      "personal_relevance": "Leitura econômica e política rara a poucos passos da Praça Tiananmen, quase vazia comparada ao fluxo do Museu Nacional.",
+      "highlights": [
+        "História do primeiro papel-moeda estatal (Jiaozi) e matrizes de impressão",
+        "Moedas de bronze em forma de ferramentas e barras de prata sycee",
+        "Edifícios financeiros republicanos preservados em Xijiaominxiang"
+      ],
+      "categories": [
+        "imperial",
+        "politics",
+        "society",
+        "architecture"
+      ],
+      "tags": [
+        "中国钱币博物馆",
+        "numismática",
+        "Xijiaominxiang",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã em dia útil",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Entrada gratuita mediante reserva nominal (passaporte necessário por estar nas proximidades imediatas do perímetro de Tiananmen; linha de informação +86-10-66081385)."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cnm.com.cn/",
+          "title": "Portal do Museu da Numismática da China (horário, gratuidade e reservas)",
+          "publisher": "China Numismatic Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-818",
+      "name": {
+        "pt": "Museu Nacional do Guarda-Chuva da China (Hangzhou Qiaoxi)",
+        "zh": "中国伞博物馆",
+        "en": "China Umbrella Museum",
+        "pinyin": "Zhongguo San Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "hangzhou",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Museu dedicado à engenharia leve de hastes articuladas em bambu, impermeabilização com óleo de tungue e evolução global dos guarda-chuvas no complexo fabril reconvertido do Grande Canal.",
+      "description": "Situado no bloco histórico industrial de Qiaoxi às margens do Grande Canal de Hangzhou (em antigos galpões têxteis e armazéns da época republicana), analisa os mecanismos articulados de varetas de bambu, resinas impermeabilizantes à base de óleo de tungue ('youzhisan' de papel oleado), sistemas dobráveis e estilos regionais do sul da China.",
+      "historical_context": "Parte do conjunto de museus artesanais implantados em antigos armazéns de fábrica do canal em Gongshu (Hangzhou).",
+      "why_visit": "Transforma um objeto cotidiano em lição surpreendente sobre articulação mecânica leve, materiais compósitos naturais e adaptação climática do Jiangnan.",
+      "personal_relevance": "Exemplifica a Campanha III (museus dedicados a um único artefato em patrimônio industrial adaptado).",
+      "highlights": [
+        "Mecanismos de articulação em bambu e papel oleado com tungue",
+        "Integração ao distrito fabril reconvertido de Qiaoxi no Grande Canal",
+        "Entrada gratuita no mesmo passeio dos museus de leques e tesouras"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "architecture",
+        "daily"
+      ],
+      "tags": [
+        "中国伞博物馆",
+        "Grande Canal",
+        "Qiaoxi",
+        "Hangzhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.25,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–16:30",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã ou tarde no bloco Qiaoxi junto à Ponte Gongchen",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Fica lado a lado com o Museu das Facas, Tesouras e Espadas e o Museu do Leque no mesmo conjunto de antigos armazéns de Qiaoxi."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://hz.bendibao.com/",
+          "title": "Horário e gratuidade dos museus do Grande Canal de Qiaoxi em Hangzhou",
+          "publisher": "Hangzhou Bendibao / Administração de Museus do Canal",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-819",
+      "name": {
+        "pt": "Museus das Facas, Tesouras e Espadas e do Leque da China (Qiaoxi)",
+        "zh": "中国刀剪剑博物馆与中国扇博物馆",
+        "en": "China Knife, Scissors & Sword Museum and Fan Museum",
+        "pinyin": "Zhongguo Daojianjian Bowuguan yu Shan Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "hangzhou",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Par de museus especializados em antigas fábricas e armazéns de têxteis e armazéns da Ponte Gongchen dedicados à metalurgia de corte Zhang Xiaoquan e à cultura dos leques.",
+      "description": "Instalados nos galpões industriais reconvertidos da antiga fábrica Tongyi Gong Yarn Mill (1896) e dos armazéns do Grande Canal, o Museu de Facas, Tesouras e Espadas detalha o forjamento em aço composto da casa tradicional Zhang Xiaoquan (1628), têmpera, afiação e armas brancas chinesas; o museu vizinho exibe mecânica de dobragem e pintura literária em leques.",
+      "historical_context": "Marca histórica Zhang Xiaoquan fundada em Hangzhou em 1628, somada à reconversão patrimonial do complexo fabril têxtil Tongyi Gong do fim do século XIX.",
+      "why_visit": "Une metalurgia tradicional de lâminas laminadas ('steel inlay in wrought iron'), patrimônio industrial têxtil de tijolos e acesso gratuito.",
+      "personal_relevance": "Forte interesse em metalurgia de lâminas, reuso industrial de armazéns portuários e museologia ultraespecífica.",
+      "highlights": [
+        "Técnica metalúrgica de aço embutido em ferro forjado das tesouras Zhang Xiaoquan",
+        "Reuso arquitetônico da antiga fiação Tongyi Gong (século XIX) em Qiaoxi",
+        "Coleção complementar de armas brancas, ferramentas domésticas e leques dobráveis"
+      ],
+      "categories": [
+        "industry",
+        "art",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "中国刀剪剑博物馆",
+        "metalurgia",
+        "patrimônio industrial",
+        "Hangzhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–16:30",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã ou tarde integrado com o Museu do Guarda-Chuva",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Excelente passeio a pé pela margem oeste da Ponte Gongchen do Grande Canal."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://hz.bendibao.com/",
+          "title": "Guia integrado dos museus de Qiaoxi (Facas/Tesouras/Espadas e Leques)",
+          "publisher": "Hangzhou Bendibao / Grande Canal Qiaoxi",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-842",
+      "name": {
+        "pt": "Museu Têxtil de Xangai (Antiga Fiação Shenxin Nº 9)",
+        "zh": "上海纺织博物馆",
+        "en": "Shanghai Textile Museum",
+        "pinyin": "Shanghai Fangzhi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Museu da indústria têxtil chinesa instalado na histórica Fiação Shenxin nº 9 às margens do riacho Suzhou, documentando teares Jacquard primitivos, fiação mecanizada e história operária.",
+      "description": "Na Macau Rd 150 em Putuo (sobre o sítio da emblemática Fiação Shenxin nº 9, palco de célebres greves operárias em 1948), percorre seis mil anos da fibra e tecnologia têxtil em Xangai: da introdução da máquina manual de descaroçar algodão de Huang Daopo às grandes fábricas mecanizadas do rio Suzhou, fibras espaciais modernas e memória sindical do século XX.",
+      "historical_context": "A Fiação Shenxin nº 9 pertenceu à família industrial Rong e foi cenário da histórica greve operária de fevereiro de 1948 na Xangai pré-1949.",
+      "why_visit": "A história da mecanização industrial moderna em Xangai começou na fiação de algodão e seda; excelente leitura paralela entre teares históricos, programação mecânica por cartões e luta sindical.",
+      "personal_relevance": "Une história dos teares mecânicos, memória operária em Xangai e reconversão industrial ao longo do riacho Suzhou.",
+      "highlights": [
+        "Sítio histórico da Fiação Shenxin nº 9 e episódio operário de 1948",
+        "Teares tradicionais, máquinas de fiação mecanizadas e fibras tecnológicas",
+        "Proximidade imediata ao polo M50 ao longo do riacho Suzhou"
+      ],
+      "categories": [
+        "industry",
+        "communism",
+        "society",
+        "architecture"
+      ],
+      "tags": [
+        "上海纺织博物馆",
+        "Shenxin nº 9",
+        "riacho Suzhou",
+        "Xangai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.75,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:30–16:00 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Combinar com caminhada pelo riacho Suzhou e M50 Art District",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Entrada gratuita em Putuo (próximo à estação Jiangning Rd da Linha 13)."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E6%B5%B7%E7%BA%BA%E7%BB%87%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "title": "Museu Têxtil de Xangai — localização, horários e histórico Shenxin nº 9",
+          "publisher": "Wikipedia / Shanghai Textile Museum",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-040",
+      "origin": "JS-819",
+      "target": "ZJ-817",
+      "kind": "same_theme",
+      "note": "Ábacos em Nantong e padrões metrológicos em Hangzhou formam a história chinesa do cálculo quantitativo e da padronização."
+    },
+    {
+      "id": "rel-gem03-041",
+      "origin": "SH-840",
+      "target": "BJ-002",
+      "kind": "complements",
+      "note": "Enquanto a Galeria dos Relógios de Pequim exibe autômatos imperiais, Xangai preserva a transição para a indústria relojoeira mecânica moderna."
+    },
+    {
+      "id": "rel-gem03-042",
+      "origin": "SD-813",
+      "target": "SH-838",
+      "kind": "same_theme",
+      "note": "Engenharia mecânica de precisão em pequena escala: fechaduras históricas em Yantai e ferramentas fabris em Xangai."
+    },
+    {
+      "id": "rel-gem03-043",
+      "origin": "JS-820",
+      "target": "JS-818",
+      "kind": "nearby",
+      "note": "Dois museus técnicos altamente especializados em Zhenjiang passíveis de combinação no mesmo dia."
+    },
+    {
+      "id": "rel-gem03-044",
+      "origin": "ZJ-818",
+      "target": "ZJ-819",
+      "kind": "nearby",
+      "note": "Integram o mesmo conjunto de galpões industriais reconvertidos em Qiaoxi às margens do Grande Canal de Hangzhou."
+    },
+    {
+      "id": "rel-gem03-045",
+      "origin": "SH-842",
+      "target": "SH-838",
+      "kind": "same_historical_period",
+      "note": "Documentam em Xangai a formação da classe operária fabril entre a indústria têxtil republicana e o artesanato industrial socialista."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-ultra-specialized-museums",
+      "name": "A China dos Museus Extremamente Especializados",
+      "kind": "thematic",
+      "members": [
+        "JS-819",
+        "SD-813",
+        "JS-820",
+        "SH-840",
+        "SH-841",
+        "JS-821",
+        "BJ-863",
+        "ZJ-818",
+        "ZJ-819",
+        "SH-842"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-836",
+  "name": {
+    "pt": "Salão Ancestral Chen em Guangzhou (Museu de Arte Popular de Guangdong)",
+    "zh": "广州陈家祠（广东民间工艺博物馆）",
+    "en": "Chen Clan Ancestral Hall (Guangdong Folk Arts Museum)",
+    "pinyin": "Guangzhou Chenjiaci"
+  },
+  "entity_type": "museum",
+  "region_id": "GD",
+  "city_id": "guangzhou",
+  "base_city_id": "guangzhou",
+  "parent_id": null,
+  "summary": "Obra-prima arquitetônica Lingnan do século XIX (1894) financiada coletivamente por clãs Chen para hospedar candidatos aos exames imperiais — coberta de entalhes em madeira, cerâmica policromada de telhado ('Shiwan'), estuque e ferro forjado.",
+  "description": "Concluído em 1894 com doações de famílias Chen de 72 condados de Guangdong como academia e pousada em Guangzhou para estudantes que prestavam os exames provinciais Qing, o conjunto impressiona por converter cada beiral, viga, biombo de madeira e cumeeira cerâmica em suporte artesanal densíssimo de entalhe cantonesa e louça vitrificada de Shiwan. Hoje abriga o Museu de Arte Popular de Guangdong, acessível a passaportes estrangeiros mediante reserva prévia na conta oficial (sem venda presencial na bilheteria — conferir fechamento às TERÇAS!).",
+  "historical_context": "Construído entre 1888 e 1894 como santuário clânico acadêmico e convertido em Museu de Arte Popular em 1959.",
+  "why_visit": "Destaque arquitetônico sulista de fácil acesso direto pela estação Chenjiaci do metrô, com tarifa simbólica de 10 CNY e aviso essencial de fechamento às terças.",
+  "personal_relevance": "Une história social do sistema de exames imperiais a artesanato monumental sulista de madeira, ferro e cerâmica.",
+  "highlights": [
+    "Ornamentação arquitetônica Lingnan monumental em 19 edifícios ligados por pátios (cumeeiras de Shiwan e biombos vazados)",
+    "ATENÇÃO: Fecha às TERÇAS-FEIRAS (exceto feriados) — NÃO às segundas!",
+    "Ingresso 10 CNY; sem bilheteria presencial, suporta passaporte na reserva online oficial (levar passaporte original + QR code)"
+  ],
+  "categories": [
+    "architecture",
+    "art",
+    "imperial",
+    "confucianism"
+  ],
+  "tags": [
+    "陈家祠",
+    "Lingnan",
+    "Guangzhou",
+    "artesanato"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 10,
+    "maximum": 10,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Qua–Seg 09:00–17:30 (última entrada 17:00)",
+    "closed_days": [
+      "Terça-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro ameno em Guangzhou; altíssima procura durante o Ano Novo Chinês pede reserva 1–3 dias antes."
+    ],
+    "best_time": "Manhã logo às 09:00 entre quarta e sexta-feira diretamente da estação Chenjiaci (Linhas 1 e 8)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.lyriktrip.com/",
+      "title": "Suporte de passaporte na reserva oficial WeChat, tarifa 10 CNY e horário 09:00–17:30",
+      "publisher": "LyrikTrip / Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "url": "https://www.kkday.com/",
+      "title": "Confirmação do fechamento regular às terças-feiras e contato de suporte (+86-20-81819653)",
+      "publisher": "KKday / Beeneast",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Artesanato & Arquitetura Lingnan (G3-B031)."
+  ],
+  "active": true
+}

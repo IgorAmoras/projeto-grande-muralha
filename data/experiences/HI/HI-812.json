@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HI-812",
+  "name": {
+    "pt": "Museu Provincial de Hainan (Naufrágio Huaguangjiao I e História Marítima de Qiongzhou)",
+    "zh": "海南省博物馆",
+    "en": "Hainan Provincial Museum",
+    "pinyin": "Hainansheng Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HI",
+  "city_id": "haikou",
+  "base_city_id": "haikou",
+  "parent_id": null,
+  "summary": "Museu estadual gratuito em Haikou destacando os achados subaquáticos do naufrágio Song Huaguangjiao I no Mar da China Meridional e o patrimônio de tecelagem tradicional do povo Li — com balcão manual dedicado para passaporte estrangeiro.",
+  "description": "Localizado na Avenida Guoxing nº 68 em Haikou (arquitetura contemporânea em pedra clara de 44.000 m²), guarda o famoso acervo subaquático resgatado do navio mercante da Dinastia Song do Sul 'Huaguangjiao nº 1' (porcelanas de exportação de Fujian e Jingdezhen em carga fechada no Mar da China Meridional), além das salas etnográficas dedicadas ao brocado de algodão Li ('Lijin') — técnica têxtil mais antiga ainda viva na ilha — e história da emigração de Hainan ao Sudeste Asiático.",
+  "historical_context": "Principal repositório arqueológico marítimo de Hainan e do comércio ultramarino da Dinastia Song no Estreito de Qiongzhou e Ilhas Paracel.",
+  "why_visit": "Ótima âncora intelectual de verão tropical em pleno fevereiro (~20–24 °C), complementando o passeio de rua pelo bairro histórico Qilou de Haikou (`HI-810`) e explicando como passaporte estrangeiro é tratado no balcão manual.",
+  "personal_relevance": "História marítima asiática e têxtil pré-industrial combinadas com clima ameno de escape invernal.",
+  "highlights": [
+    "Carga subaquática do navio Song Huaguangjiao I do Mar da China Meridional",
+    "Tecelagem tradicional em tear de cintura e brocados do povo indígena Li",
+    "Política explícita para estrangeiros: atendimento presencial com passaporte no guichê manual (gratuito)"
+  ],
+  "categories": [
+    "archaeology",
+    "imperial",
+    "architecture",
+    "society"
+  ],
+  "tags": [
+    "海南省博物馆",
+    "arqueologia subaquática",
+    "Haikou",
+    "Rota Marítima da Seda"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.hainanmuseum.org/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno (fev): clima tropical ameno em Haikou — alta temporada turística doméstica durante a semana do Ano Novo Chinês."
+    ],
+    "best_time": "Manhã em dia útil antes da visita vespertina à Rua Qilou de Haikou (HI-810)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.hainanmuseum.org/",
+      "title": "Portal oficial Museu Provincial de Hainan — horários, gratuidade e balcão presencial para passaportes estrangeiros",
+      "publisher": "Hainan Provincial Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Expansão Regional Hainan (G3-B022). Portadores de passaporte estrangeiro sem Permanent Residence ID devem dirigir-se diretamente ao guichê manual da bilheteria."
+  ],
+  "active": true
+}

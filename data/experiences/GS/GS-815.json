@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "GS-815",
+  "name": {
+    "pt": "Ferrovia de Alta Velocidade Lanzhou–Urumqi (1.776 km pelo Corredor de Hexi, Montes Qilian e Gobi)",
+    "en": "Lanzhou–Xinjiang High-Speed Railway (Modern Steel Silk Road)",
+    "zh": "兰新高速铁路（兰州—西宁—张掖—嘉峪关—吐鲁番—乌鲁木齐）",
+    "pinyin": "Lánxīn Gāosù Tiělù"
+  },
+  "entity_type": "route",
+  "region_id": "GS",
+  "city_id": "lanzhou",
+  "base_city_id": "lanzhou",
+  "parent_id": null,
+  "summary": "Linha de alta velocidade de 1.776 km conectando Lanzhou, Xining, Zhangye, Jiayuguan, Turpan e Urumqi (~10,5–11,5 h ponta a ponta) ao longo da Rota da Seda: sobe a 3.600 m nos Montes Qilian nevados, corta o Deserto de Gobi com barreiras contra tempestades de areia e passa ao lado de ruínas da Muralha Ming.",
+  "description": "Em operação contínua todo o ano, a Lanxin HSR destaca-se pela engenharia adaptada simultaneamente a gelo-degelo alpino nos Montes Qilian (entre Xining e Zhangye, atingindo 3.600 m de altitude) e ventos extremos com tempestades de areia no Corredor de Gobi/Turpan — protegida por longas galerias corta-vento e balastros especiais. Ideal para viagem em trechos sucessivos conectando diretamente as fichas já cadastradas de Gansu, Qinghai e Xinjiang.",
+  "historical_context": "Inaugurada integralmente em dezembro de 2014 como o maior eixo ferroviário de alta velocidade de longa distância através de desertos e cordilheiras do oeste chinês.",
+  "why_visit": "Transforma o deslocamento entre Gansu, Qinghai e Xinjiang em uma aula contínua de geografia extrema e engenharia ferroviária contra neve e vento desértico.",
+  "personal_relevance": null,
+  "highlights": [
+    "1.776 km conectando Planalto Tibetano (Xining/Qilian 3.600 m), Danxia de Zhangye, Jiayuguan, Turpan e Urumqi",
+    "Engenharia ferroviária de contraste: túneis alpinos anti-congelamento + galerias corta-vento no deserto",
+    "Totalmente operacional no inverno para estrangeiros com passaporte via 12306"
+  ],
+  "categories": [
+    "transport",
+    "engineering",
+    "geology",
+    "mountains",
+    "nature"
+  ],
+  "tags": [
+    "alta-velocidade",
+    "rota-da-seda",
+    "montes-qilian",
+    "gobi",
+    "corredor-de-hexi"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 6.0,
+    "deep_dive": 11.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 150,
+    "maximum": 600,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Trens diários de alta velocidade durante todo o dia (conforme grade 12306).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Inverno (fev–mar): picos dos Montes Qilian cobertos de neve e visibilidade límpida do deserto de Gobi com baixíssimo fluxo turístico."
+    ],
+    "best_time": "Quebrar em trechos diurnos (Xining → Zhangye Oeste → Jiayuguan Sul → Turpan Norte → Urumqi).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.travelchinaguide.com/",
+      "title": "TravelChinaGuide & China.com.cn — Lanzhou–Urumqi HSR Route, 3,600m Qilian Engineering & Stops",
+      "publisher": "TravelChinaGuide / China.com.cn",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Custo varia de ~150 CNY (trecho médio em 2ª classe) a ~550–600 CNY ponta a ponta."
+  ],
+  "active": true
+}

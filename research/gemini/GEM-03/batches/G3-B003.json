@@ -1,0 +1,1169 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "suifenhe",
+      "name": "Suifenhe",
+      "zh": "绥芬河",
+      "region_id": "HL"
+    },
+    {
+      "id": "jinzhou",
+      "name": "Jinzhou",
+      "zh": "锦州",
+      "region_id": "LN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "JL-815",
+      "name": {
+        "pt": "Salão de Exposições da História da Ocupação do Nordeste e Unidade 100 (Changchun)",
+        "en": "Exhibition Museum of Northeast China Occupied by Enemy",
+        "zh": "东北沦陷史陈列馆",
+        "pinyin": "Dōngběi Lúnxiànshǐ Chénlièguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Museu histórico-documental autônomo adjacente ao setor leste do Palácio de Manchukuo (`JL-001`), dedicado aos 14 anos de ocupação japonesa do Nordeste (1931–1945) e apresentando uma exposição permanente específica sobre os crimes de guerra biológica da Unidade 100 em Changchun.",
+      "description": "Localizado no nº 5 da Guangfu North Road (distrito de Kuancheng, Changchun), o edifício recentemente modernizado organiza três grandes exposições permanentes: a cronologia dos 14 anos de ocupação militar, o acervo documental transnacional e testemunhos de vítimas sobre a guerra bacteriológica/química conduzida pela Unidade 100 do Exército Kwantung (equivalente agrícola-veterinário e humano da Unidade 731 de Harbin), e a galeria dedicada à guerrilha do Exército Unido Anti-Japonês do Nordeste.",
+      "historical_context": "Diferentemente do Palácio Imperial (`JL-001`), focado na arquitetura da corte títere de Puyi, este salão documenta o aparato militar-científico do Exército Kwantung em Xinjing e os arquivos dos julgamentos de pós-guerra.",
+      "why_visit": "Completa criticamente a visita ao Palácio de Manchukuo (`JL-001`) e dialoga diretamente com o Memorial da Unidade 731 em Harbin (`HL-005`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Exposição dedicada aos crimes de guerra biológica da Unidade 100 do Exército Kwantung",
+        "Documentação de arquivo sobre os 14 anos de ocupação da Manchúria (1931–1945)",
+        "Localização imediata ao lado do setor leste do Palácio de Manchukuo (JL-001)"
+      ],
+      "categories": ["politics", "military", "science", "cold_war"],
+      "tags": ["unidade-100", "ocupacao-japonesa", "manchukuo", "changchun", "arquivo-historico"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente ~08:30–17:30 (última entrada 16:30; conferir possível fechamento às segundas).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Combinar em jornada estendida com o Museu do Palácio Imperial de Manchukuo (JL-001).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.news.cn/",
+          "title": "Xinhuanet — Exhibition Museum of Northeast China Occupied by Enemy (Unit 100 & 14-Year Struggle)",
+          "publisher": "Xinhua",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "highlights"]
+        },
+        {
+          "url": "https://www.trip.com/",
+          "title": "Changchun Occupation History Museum — Opening Hours & Booking",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Acesso frequentemente integrado ou articulado ao complexo JL-001 (ingresso do palácio ~70 CNY; conferir gratuidade autônoma do salão leste)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-816",
+      "name": {
+        "pt": "Avenida Xinmin e Conjunto dos Oito Ministérios de Manchukuo (Arquitetura Xingya · Renovação 2025)",
+        "en": "Xinmin Street Historic District & Former Eight Ministries of Manchukuo",
+        "zh": "新民大街历史文化街区（伪满国务院及八大部建筑群）",
+        "pinyin": "Xīnmín Dàjiē Lìshǐ Wénhuà Jiēqū"
+      },
+      "entity_type": "historic_district",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Eixo urbanístico de 1.445 metros da antiga capital 'Xinjing' (1932–1945) concentrando os monumentais edifícios dos Oito Ministérios e do Conselho de Estado de Manchukuo em estilo 'Xingya' (estrutura moderna coroada por telhados orientais), abertos por completo ao público após a demolição de 3.700 m de muros em julho de 2025.",
+      "description": "Originalmente chamada Shuntian Avenue no Plano da Grande Xinjing, a Avenida Xinmin preserva a maior concentração de arquitetura colonial-estatal do Extremo Oriente dos anos 1930 — Conselho de Estado, Ministérios da Guerra, Justiça, Economia e Transportes — hoje reutilizados como faculdades médicas da Universidade de Jilin. Em 05/07/2025, o projeto municipal 'Derrubar Muros para Abrir o Verde' removeu 3,7 km de muros de alvenaria, abriu 13 jardins e inaugurou o Museu de História e Cultura de Changchun na antiga sede do jornal local.",
+      "historical_context": "Projetada por urbanistas japoneses após 1932 como espinha dorsal do poder do estado-fantoche de Manchukuo, expressando na pedra o hibridismo ideológico 'pan-asiático' (arquitetura Xingya / Manchu); listada entre as Ruas Históricas e Culturais Nacionais da China.",
+      "why_visit": "Permite ler fisicamente em um passeio a pé gratuito a morfologia espacial de um Estado totalitário-colonial dos anos 1930, recém-transformada em 'museu a céu aberto sem muros' em julho de 2025.",
+      "personal_relevance": null,
+      "highlights": [
+        "Conjunto completo dos antigos Ministérios e Conselho de Estado de Manchukuo em estilo 'Xingya'",
+        "Requalificação 'Derrubar Muros para Abrir o Verde' (05/07/2025): 3,7 km de muros demolidos + novo Museu Histórico de Changchun",
+        "Passeio gratuito ao ar livre da Praça Cultural (Metrô Linha 2) até a Praça Xinmin"
+      ],
+      "categories": ["architecture", "politics", "urbanism", "military"],
+      "tags": ["manchukuo", "arquitetura-xingya", "xinjing", "oito-ministerios", "renovacao-2025"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Avenida e parques abertos 24h; exposições internas (Conselho de Estado e Museu de História de Changchun) com agendamento diurno.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: a ausência de folhagem densa nos bosques arborizados da avenida revela inteiramente as fachadas monumentais."],
+        "best_time": "Caminhada norte–sul desde o Palácio Geológico (JL-817) pela Avenida Xinmin no fim da manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.jl.gov.cn/",
+          "title": "Jilin Provincial Government & Xinhua — Xinmin Street Historical District Wall-Removal Opening (July 5, 2025)",
+          "publisher": "Jilin Provincial Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "historical_context"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Conferir reserva específica caso deseje entrar nas salas expositivas internas do antigo Conselho de Estado."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-817",
+      "name": {
+        "pt": "Palácio Geológico de Changchun · Museu de Geologia da Universidade de Jilin (Fundações do Novo Palácio de 1938)",
+        "en": "Changchun Geological Palace (Jilin University Museum of Geology)",
+        "zh": "长春地质宫（吉林大学地质博物馆）",
+        "pinyin": "Chángchūn Dìzhìgōng"
+      },
+      "entity_type": "museum",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Edifício monumental de 1954 na extremidade norte da Avenida Xinmin, erguido diretamente sobre as fundações de concreto inacabadas (1938) do planejado Novo Palácio Imperial de Puyi, abrigando hoje um dos melhores museus de geologia, cristais e dinossauros da Ásia.",
+      "description": "Localizado no nº 938 da West Minzhu Avenue (Campus Chaoyang da Universidade de Jilin), o Palácio Geológico ilustra uma palimpsesto político-arquitetônico único: em 1938 Manchukuo lançou ali as fundações gigantescas do futuro palácio imperial definitivo de Puyi; interrompida pela Segunda Guerra, a base de concreto foi reaproveitada em 1952–1954 pela RPC (projeto de Wang Fuchen) para sediar o Instituto Geológico do Nordeste e formar gerações de geólogos (inclusive das campanhas de Daqing).",
+      "historical_context": "Construção simbólica da transição entre o urbanismo colonial de Xinjing (1938) e o projeto científico-extrativo da República Popular nos anos 1950.",
+      "why_visit": "Palimpsesto físico raro da história política da Manchúria + excelente acervo geológico e paleontológico no extremo norte da Avenida Xinmin.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício de 1954 erguido sobre as fundações e subsolo originais de 1938 do Novo Palácio de Puyi",
+        "Museu de Geologia da Universidade de Jilin com esqueletos de dinossauros, minerais e cristais raros",
+        "Eixo axial direto com a Avenida Xinmin (JL-816)"
+      ],
+      "categories": ["geology", "paleontology", "architecture", "politics", "science"],
+      "tags": ["palimpsesto-arquitetonico", "1938-1954", "geologia", "universidade-jilin"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Geralmente ~08:30–16:30; confirmar operação nas férias universitárias de inverno pelo +86-431-88502476.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": ["Atenção: museu universitário sujeito a ajustes durante as férias acadêmicas de fevereiro."],
+        "best_time": "Fachada externa visível o ano inteiro na Praça Cultural; confirmar antes o acesso interno de estrangeiros ao campus.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.jl.gov.cn/",
+          "title": "Jilin Provincial Government & Wikipedia — Changchun Geological Palace (1938 Foundation / 1954 Building)",
+          "publisher": "Jilin Government / Wikipedia",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Conferir política vigente do campus da Universidade de Jilin para estrangeiros."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-818",
+      "name": {
+        "pt": "Templo Confucionista de Jilin (Arquitetura Qing e Memória da Expansão Imperial no Nordeste)",
+        "en": "Jilin Confucian Temple Museum",
+        "zh": "吉林文庙博物馆",
+        "pinyin": "Jílín Wénmiào Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "JL",
+      "city_id": "jilin-city",
+      "base_city_id": "jilin-city",
+      "parent_id": null,
+      "summary": "Um dos quatro grandes complexos confucionistas preservados da China (construído a partir de 1736 na Dinastia Qing, à margem do Rio Songhua), documentando como o aparelho estatal e os exames imperiais foram institucionalizados na fronteira manchu — gratuito e aberto até 20:30.",
+      "description": "Localizado no nº 2 da Nanchang Road (Jilin City), o complexo com telhados amarelos imperiais reúne pátios cerimoniais, o Salão Dacheng, estelas imperiais e museu dedicado à educação confucionista, burocracia imperial e ritos cívicos Qing no Nordeste.",
+      "historical_context": "Fundado em 1736 (ano 1 de Qianlong) por iniciativa do general de Jilin e dos mandarins locais para consolidar a legitimidade confucionista nas fronteiras manchus do Império Qing.",
+      "why_visit": "Raro exemplar confucionista imperial em plena Manchúria com acesso gratuito e horário estendido noturno até 20:30 em Jilin City.",
+      "personal_relevance": null,
+      "highlights": [
+        "Um dos quatro maiores templos confucionistas preservados da China (1736, Dinastia Qing)",
+        "Entrada gratuita e funcionamento estendido até 20:30 (ter–dom; fecha às segundas)",
+        "História da administração burocrática imperial Qing na fronteira manchu"
+      ],
+      "categories": ["confucianism", "imperial", "architecture", "politics", "philosophy"],
+      "tags": ["confucionismo", "dinastia-qing", "jilin", "gratuito", "noturno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 09:00–20:30 (última entrada 20:00; confirmar possível ajuste para 08:30–16:30 no inverno rigoroso).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Fim de tarde em Jilin City após observar a geada wusong pela manhã e visitar o Museu de Jilin (JL-810).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Jilin Confucian Temple Museum — Opening Hours & Free Admission",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-819",
+      "name": {
+        "pt": "Antigo Centro de Gestão de Criminosos de Guerra de Fushun (Prisão e 'Reeducação' de Puyi)",
+        "en": "Fushun War Criminals Management Center (Reopened Free June 2025)",
+        "zh": "抚顺战犯管理所旧址陈列馆",
+        "pinyin": "Fǔshùn Zhànfàn Guǎnlǐsuǒ Jiùzhǐ"
+      },
+      "entity_type": "museum",
+      "region_id": "LN",
+      "city_id": "fushun",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Sítio prisional histórico em Fushun onde o último imperador da China (Aisin-Gioro Puyi, de 1950 a 1959), oficiais de Manchukuo e centenas de prisioneiros de guerra japoneses passaram pelo processo de custódia, interrogatório e 'reforma ideológica' — reaberto gratuitamente em junho de 2025 após grande reforma.",
+      "description": "Localizado no nº 43 da Ningyuan Street (distrito de Shuncheng, Fushun — originalmente uma prisão construída pelo Japão em 1936), o complexo preserva muralhas, celas, oficina de trabalho, refeitório, sala de tribunal especial de 1956 e a cela/enfermaria onde Puyi escreveu as primeiras versões de suas memórias ('De Imperador a Cidadão'). Desde a reinauguração em junho de 2025 passou a oferecer entrada gratuita mediante reserva.",
+      "historical_context": "Cenário de um dos experimentos prisionais e políticos mais singulares da Guerra Fria asiática: em vez de execuções em massa, o Estado chinês conduziu quase uma década de 'reeducação' antes de anistiar os últimos prisioneiros japoneses e conceder perdão a Puyi em 1959.",
+      "why_visit": "Ponto chave para compreender o arco histórico completo de Puyi (complementando `BJ-001` Cidade Proibida e `JL-001` Palácio de Manchukuo) e analisar criticamente o sistema prisional e de reforma política dos anos 1950 — reaberto grátis em 2025!",
+      "personal_relevance": null,
+      "highlights": [
+        "Prisão original construída pelo Japão em 1936 onde Puyi ficou detido entre 1950 e 1959",
+        "Reabertura permanente GRATUITA em junho de 2025 após restauração integral",
+        "Visitas guiadas gratuitas incluídas às 10:00 e 14:00 (processamento manual com passaporte na entrada)"
+      ],
+      "categories": ["politics", "cold_war", "communism", "military", "imperial"],
+      "tags": ["puyi", "prisao-historica", "reeducacao", "fushun", "reabertura-2025", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 09:00–16:00/16:30 (última entrada e reservas até 15:00).",
+        "closed_days": ["segunda-feira, exceto feriados", "véspera e 2 primeiros dias do Ano-Novo Lunar (05–07/02/2027)"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro (fecha na véspera, dia 1 e dia 2 do Ano-Novo Lunar)."],
+        "best_time": "Faixa das 10:00–11:00 ou 14:00–15:00 (combinável no mesmo dia em Fushun com a Mina Oeste LN-006).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.fushun.gov.cn/",
+          "title": "Fushun Municipal Government — Fushun War Criminals Management Center Free Reopening (June 2025)",
+          "publisher": "Fushun Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros podem usar passaporte físico no balcão caso o WeChat exija ID chinês."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-820",
+      "name": {
+        "pt": "Museu do Campo de Prisioneiros Aliados de Mukden (Segunda Guerra · Shenyang)",
+        "en": "Shenyang WWII Allied Prisoners Camp Site Museum (Mukden Camp)",
+        "zh": "沈阳二战盟军战俘营旧址陈列馆",
+        "pinyin": "Shěngyáng Èrzhàn Méngjūn Zhànfúyíng Jiùzhǐ"
+      },
+      "entity_type": "museum",
+      "region_id": "LN",
+      "city_id": "shenyang",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Sítio preservado do antigo campo de prisioneiros de guerra de Mukden (distrito de Dadong, Shenyang), onde mais de 2.000 soldados e oficiais aliados capturados nas Filipinas, Singapura e Hong Kong (incluindo o Gen. Jonathan Wainwright) foram forçados a trabalhar em fábricas de munição até a libertação em 1945.",
+      "description": "Localizado no nº 30-3 da Ditan Street (Dadong District), o complexo conserva alojamentos originais de tijolos dos prisioneiros, a guarita, o hospital do campo e exposições bilíngues reconstruindo as rotas do Pacífico até a Manchúria, o trabalho escravo industrial na fábrica MKK vizinha e a operação de resgate de paraquedistas do OSS em agosto de 1945.",
+      "historical_context": "Único campo preservado de prisioneiros de guerra ocidentais da Segunda Guerra Mundial em território continental chinês; operou entre 1942 e agosto de 1945 como elo industrial-militar do complexo bélico de Mukden.",
+      "why_visit": "Ponto raro de história militar global pouco conhecido em roteiros ocidentais, gratuito e próximo aos Armazéns Dongmaoku (`LN-817`) no mesmo distrito de Dadong.",
+      "personal_relevance": null,
+      "highlights": [
+        "Único campo de prisioneiros aliados da 2ª Guerra Mundial preservado e musealizado na China",
+        "Articulação direta entre prisioneiros do Pacífico e o complexo industrial-militar de Shenyang/Mukden",
+        "Entrada gratuita (ter–dom 09:00–16:30 no inverno, última entrada 16:00)"
+      ],
+      "categories": ["military", "politics", "industry"],
+      "tags": ["segunda-guerra", "mukden", "prisioneiros-aliados", "shenyang", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Novembro–junho: ter–dom 09:00–16:30 (última entrada 16:00); julho–outubro: até 17:00.",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Combinar no mesmo setor leste (Dadong) com Dongmaoku (LN-817).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ln.gov.cn/",
+          "title": "Liaoning Provincial Government — Shenyang WWII Allied Prisoners Camp Site Museum",
+          "publisher": "Liaoning Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte para registro."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-821",
+      "name": {
+        "pt": "Memorial da Campanha de Liaoshen e Salão Panorâmico 360° (Jinzhou)",
+        "en": "Liaoshen Campaign Memorial Museum (Jinzhou)",
+        "zh": "辽沈战役纪念馆",
+        "pinyin": "Liáoshěn Zhànyì Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "LN",
+      "city_id": "jinzhou",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Grande memorial militar e arquitetônico da Guerra Civil Chinesa em Jinzhou (Liaoning), abrigando o primeiro salão de pintura panorâmica de 360° da China (circunferência superior a 100 metros combinada a maquetes físicas e som/luz sobre a Batalha de Jinzhou em 1948) e parque externo de artilharia e aviões.",
+      "description": "Localizado no nº 1 da Seção 5 da Beijing Road em Jinzhou (corredor ferroviário estratégico entre Pequim e Shenyang pelo Passo de Shanhaiguan), o complexo articula arquitetura comemorativa monumental, galerias sobre a logística e mobilização da Campanha de Liaoshen (set–nov 1948) — primeira das três grandes campanhas que decidiram a vitória comunista na Guerra Civil — e a rotonda panorâmica de 360° retratando o cerco de 31 horas a Jinzhou.",
+      "historical_context": "A conquista de Jinzhou em outubro de 1948 selou o corredor terrestre da Manchúria e alterou irreversivelmente o equilíbrio militar da Guerra Civil Chinesa; o Salão Panorâmico foi inaugurado nos anos 1980 após intercâmbio técnico com pintores panorâmicos soviéticos.",
+      "why_visit": "Permite analisar em detalhe a engenharia de representação militar e propaganda histórica chinesa através de uma pintura panorâmica 360° monumental e gratuita.",
+      "personal_relevance": null,
+      "highlights": [
+        "Primeiro salão de pintura panorâmica de 360° da China (>100 m de tela contínua + diorama tridimensional)",
+        "Análise militar estratégica da Campanha de Liaoshen (1948) e controle do corredor Shanhaiguan–Shenyang",
+        "Entrada gratuita (ter–dom 09:00–16:30, última entrada 16:00)"
+      ],
+      "categories": ["military", "politics", "communism", "art", "architecture"],
+      "tags": ["guerra-civil-chinesa", "panorama-360", "jinzhou", "propaganda-militar", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 09:00–16:30 (última entrada 16:00).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Parada intermediária na rota de trem-bala Pequim ↔ Shenyang via Jinzhou.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/",
+          "title": "China Daily & Liaoning Gov — Liaoshen Campaign Memorial Museum & Panoramic Hall",
+          "publisher": "China Daily / Liaoning Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "highlights"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte original na triagem de entrada."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-822",
+      "name": {
+        "pt": "Ponte Quebrada do Rio Yalu (Fronteira China–Coreia do Norte em Dandong)",
+        "en": "Yalu River Broken Bridge (Dandong)",
+        "zh": "鸭绿江断桥",
+        "pinyin": "Yālùjiāng Duànqiáo"
+      },
+      "entity_type": "historic_site",
+      "region_id": "LN",
+      "city_id": "dandong",
+      "base_city_id": "dandong",
+      "parent_id": null,
+      "summary": "Ponte metálica ferroviário-rodoviária de 1909–1911 sobre o Rio Yalu, bombardeada pela aviação norte-americana em novembro de 1950 durante a Guerra da Coreia e mantida até hoje como coto estrutural de aço crivado de estilhaços terminando abruptamente no meio do rio congelado diante de Sinuiju (Coreia do Norte).",
+      "description": "A poucos minutos a pé da Estação Ferroviária de Dandong, a metade chinesa remanescente da ponte (30 CNY para caminhar sobre o tabuleiro; passeio pela orla gratuito) permite examinar de perto as treliças rebitadas, o mecanismo giratório central de abertura naval de 1911, centenas de marcas de estilhaços de bombardeio de 1950 e a vista imediata para a vizinha Ponte da Amizade Sino-Coreana e a margem norte-coreana de Sinuiju.",
+      "historical_context": "Construída pelos engenheiros japoneses da Coreia colonial entre 1909 e 1911; em novembro de 1950 bombardeiros B-29 destruíram o vão norte-coreano para cortar o suprimento dos Voluntários do Povo Chinês na Guerra da Coreia.",
+      "why_visit": "Ícone físico inconfundível da Guerra Fria no Leste Asiático — especialmente melancólico e surreal no inverno de fevereiro com o Rio Yalu coberto de placas de gelo.",
+      "personal_relevance": null,
+      "highlights": [
+        "Treliça ferroviária de 1911 seccionada em 1950 e preservada sobre o meio do Rio Yalu",
+        "Marcas originais de estilhaços da Guerra da Coreia e vista frontal de Sinuiju (Coreia do Norte)",
+        "Operação diária de inverno (08:00/08:30–17:00) a 30 CNY; passaporte físico obrigatório para estrangeiros"
+      ],
+      "categories": ["cold_war", "military", "engineering", "politics", "photography"],
+      "tags": ["guerra-da-coreia", "rio-yalu", "dandong", "ponte-historica", "fronteira"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (nov–mar): diariamente 08:00/08:30–17:00 (última entrada 16:00–16:30); verão: 07:30–20:30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: o Rio Yalu parcialmente congelado e a neblina matinal criam uma atmosfera de Guerra Fria singular."],
+        "best_time": "Meio da manhã ou pôr do sol em Dandong, combinando no mesmo dia com o Memorial da Guerra da Coreia (LN-010).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Yalu River Broken Bridge (Dandong) — Winter Hours, 30 CNY & Passport Rules",
+          "publisher": "Trip.com / Lyriktrip",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.foreign_visitor_access"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros devem comprar na bilheteria presencial com passaporte físico ou via Trip.com/Klook."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-820",
+      "name": {
+        "pt": "Museu da Memória da Ferrovia Oriental Chinesa em Suifenhe (Antiga Estação Russa de 1902)",
+        "en": "Suifenhe Chinese Eastern Railway Memory Museum (1902 Old Station)",
+        "zh": "绥芬河中东铁路记忆馆",
+        "pinyin": "Suífēnhé Zhōngdōng Tiělù Jìyìguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "suifenhe",
+      "base_city_id": "mudanjiang",
+      "parent_id": null,
+      "summary": "Instalado na histórica sala de espera ferroviária de 1902 em estilo russo da estação fronteiriça de Suifenhe (Heilongjiang, fronteira com a Rússia / Vladivostok), com notável cobertura interna em treliças metálicas de grande vão e acervo gratuito sobre a ligação ferroviária trans-manchuriana.",
+      "description": "Localizado na Zhanqian Road de Suifenhe (ponto de entrada leste da Ferrovia Oriental Chinesa vindo da Sibéria/Primorie), o edifício de 1902 impressiona pela engenharia da cobertura em arco de aço rebitado no saguão de passageiros e reúne fotografias, aparelhos de telegrafia e documentação multilíngue (russo, chinês e japonês) da cidade de fronteira mais cosmopolita do início do século XX no Extremo Oriente russo-chinês.",
+      "historical_context": "Primeira grande estação em território chinês no braço leste da Ferrovia Oriental Chinesa (1902), ponto de encontro entre a rede transiberiana russa e a Manchúria até os conflitos fronteiriços sino-soviéticos e a reabertura comercial pós-1990.",
+      "why_visit": "Junto com o Museu de Harbin (`HL-002`) e a Rotunda de Hengdaohezi (`HL-815`), completa o eixo transcontinental russo-chinês na fronteira leste nevada.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício histórico da antiga estação fronteiriça de 1902 com treliças metálicas de grande vão",
+        "Documentação multilíngue da circulação ferroviária transiberiana e de fronteira sino-russa",
+        "Entrada gratuita (08:30–11:30 e 13:30–17:00, última entrada 16:45)"
+      ],
+      "categories": ["transport", "architecture", "politics", "engineering"],
+      "tags": ["suifenhe", "ferrovia-oriental-chinesa", "1902", "fronteira-russa", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "08:30–11:30 e 13:30–17:00 (última entrada 16:45; confirmar pausa do almoço).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã ou tarde (evitando o intervalo de almoço 11:30–13:30).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Suifenhe Chinese Eastern Railway Memory Museum — 1902 Old Station & Hours",
+          "publisher": "Trip.com / Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "historical_context"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte na fronteira/estação de Suifenhe."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-821",
+      "name": {
+        "pt": "Museu de História Judaica de Harbin (Nova Sinagoga de 1921 e Circuito Judaico em Daoli)",
+        "en": "Harbin Jewish History Museum (New Synagogue, 1918–1921)",
+        "zh": "哈尔滨犹太人活动旧址群（犹太新会堂）",
+        "pinyin": "Hā'ěrbīn Yóutài Xīnhuìtáng"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Maior sinagoga preservada da China (concluída em 1921 pelo arquiteto Joseph Yuryevich Levikin na nº 162 Jingwei Street, Daoli), abrigando o Museu de História e Cultura Judaica de Harbin no coração de um conjunto nacional tombado de 14 edifícios da diáspora judaica russo-manchuriana.",
+      "description": "No auge da década de 1920–1930, Harbin abrigou mais de 20.000 judeus fugidos de pogroms czaristas e da Revolução Russa — a maior comunidade judaica do Extremo Oriente na época — que moldaram o comércio, a música e a imprensa da cidade antes do êxodo sob a ocupação japonesa e o pós-guerra. A visita liga a Nova Sinagoga (museu na Jingwei St) à vizinha Antiga Sinagoga de 1909 na Tongjiang St 82 (hoje sala de concertos).",
+      "historical_context": "Unidade Nacional de Proteção Cultural composta por 14 sítios históricos (sinagogas, escola, hospital e bancos da comunidade em Daoli e Nangang).",
+      "why_visit": "Capítulo surpreendente e raramente conhecido no Brasil da história moderna da Manchúria e da imigração euro-asiática em Harbin.",
+      "personal_relevance": null,
+      "highlights": [
+        "Nova Sinagoga (1918–1921): maior edifício sinagogal preservado da China",
+        "Circuito a pé conectando a Nova Sinagoga (Jingwei St 162) à Antiga Sinagoga (Tongjiang St 82)",
+        "Documentação da maior comunidade judaica do Extremo Oriente entre 1900 e 1945"
+      ],
+      "categories": ["politics", "architecture", "society", "urbanism"],
+      "tags": ["historia-judaica", "sinagoga", "imigracao", "harbin", "daoli"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, ~09:00–16:00 (ou 08:30–17:00 sazonal); confirmar situação local na semana da viagem.",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Combinar a pé em Daoli com o circuito da Catedral de Santa Sofia / Rua Central.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Synagogue_(Harbin)",
+          "title": "New Synagogue Harbin & Jewish Heritage Sites — History & Hours",
+          "publisher": "Wikipedia / Harbin Ice Festival Ref",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Conferir eventual taxa simbólica (~0–20 CNY) e portar passaporte."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-822",
+      "name": {
+        "pt": "Igreja de Santa Sofia, Igreja de Santo Alekseyev (1931) e Legado Ortodoxo de Harbin",
+        "en": "Harbin Russian Orthodox Architectural Heritage (St. Sophia & St. Alekseyev Churches)",
+        "zh": "哈尔滨东正教历史建筑（圣索菲亚教堂与圣阿列克谢耶夫教堂）",
+        "pinyin": "Hā'ěrbīn Dōngzhèngjiào Lìshǐ Jiànzhù"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Eixo arquitetônico da presença cristã ortodoxa russa em Harbin (1907–1931): a icônica Catedral neobizantina de Santa Sofia (1907, Museu de Arquitetura de Harbin, 15–20 CNY) e a barroca Igreja de Santo Alekseyev em tijolo vermelho (1931, Nangang, em uso religioso ativo), além da réplica 1:1 em madeira sem pregos da destruída Catedral de São Nicolau (1900–1966) em Volga Manor.",
+      "description": "Enquanto a Praça de Santa Sofia em Daoli concentra o cartaz turístico invernal de Harbin (com museu arquitetônico interno a 15–20 CNY e iluminação noturna até 21:00 no inverno), a menos visitada Igreja de Santo Alekseyev na Shike Street (Nangang) revela outra camada da memória religiosa russa — construída entre 1930–1935 em estilo barroco moscovita e convertida em igreja católica em 1980. Já a lendária Catedral de madeira sem pregos de São Nicolau (demolida em 1966 na Revolução Cultural) possui reconstrução estrutural 1:1 como museu de arte fora do centro (Volga Manor).",
+      "historical_context": "O desenvolvimento ferroviário czarista e a imigração dos russos brancos após 1917 transformaram Harbin no maior centro ortodoxo russo da Ásia Oriental, deixando templos marcados pelas convulsões do século XX.",
+      "why_visit": "Permite comparar três destinos distintos do patrimônio ortodoxo russo em Harbin: musealização urbana (Santa Sofia), ressignificação litúrgica (Santo Alekseyev) e reconstrução de memória perdida em 1966 (São Nicolau).",
+      "personal_relevance": null,
+      "highlights": [
+        "Catedral de Santa Sofia (1907): arquitetura bizantina em tijolo vermelho com museu de arquitetura urbana (15–20 CNY)",
+        "Igreja de Santo Alekseyev (1931, Shike St): exemplar barroco russo fora do fluxo turístico principal (exterior livre)",
+        "Memória da destruição em 1966 da Catedral de madeira sem pregos de São Nicolau (réplica 1:1 em Volga Manor)"
+      ],
+      "categories": ["architecture", "politics", "society", "photography", "night"],
+      "tags": ["ortodoxia-russa", "santa-sofia", "harbin", "1907", "memoria-historica"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Praça Santa Sofia 24h (interior ~08:30–17:00, estendido até ~21:00 no inverno); Sto. Alekseyev livre por fora (interior em horários litúrgicos).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: iluminação noturna da cúpula verde de Santa Sofia sob neve e geada cria forte contraste arquitetônico."],
+        "best_time": "Fim de tarde/anoitecer em Santa Sofia; manhã em Nangang para Santo Alekseyev junto ao HIT Museum (HL-823).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral_in_Harbin",
+          "title": "St. Sophia Cathedral, St. Alekseyev Church & St. Nicholas Legacy — Architecture & Hours",
+          "publisher": "Wikipedia / Klook / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "historical_context"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Nota: a entrada em Volga Manor custa ~150–188 CNY à parte caso queira ver a réplica de São Nicolau."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-823",
+      "name": {
+        "pt": "Museu Histórico do Instituto de Tecnologia de Harbin (Antigo Consulado Russo de 1906 · Art Nouveau)",
+        "en": "Harbin Institute of Technology Museum (1906 Russian Art Nouveau Building)",
+        "zh": "哈尔滨工业大学博物馆（公司街59号）",
+        "pinyin": "Hā'ěrbīn Gōngyè Dàxué Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Museu histórico fora do campus central, instalado em uma mansão Art Nouveau de 1906 (antigo Consulado Geral da Rússia Imperial em Nangang, nº 59 Gongshi Street), narrando a fundação da escola ferroviária sino-russa em 1920 até a formação da elite de engenharia pesada e controle da China, aberto todos os dias durante as férias de inverno.",
+      "description": "Distinto do Museu Espacial do HIT (`HL-004`, localizado no Science Park em Hexing Road), este prédio histórico de 1906 em Nangang documenta as origens bilíngues russo-chinesas do Instituto Técnico de Harbin (criado em 1920 para formar engenheiros ferroviários e industriais para a Ferrovia Oriental Chinesa), seu papel na transferência técnica soviética dos anos 1950 ('o berço dos engenheiros da Nova China') e documentos científicos raros — com entrada gratuita e funcionamento contínuo de segunda a domingo durante as férias universitárias de jan–fev.",
+      "historical_context": "Construído em 1906 como Consulado Geral Russo em Harbin e tombado como patrimônio histórico; em 1920 fundou-se ali a Escola Politécnica Sino-Russa de Harbin, origem do atual HIT.",
+      "why_visit": "Combina joia arquitetônica Art Nouveau russa de 1906 com a história da engenharia e das universidades técnicas chinesas — e funciona às segundas-feiras em janeiro e fevereiro!",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício Art Nouveau de 1906 (ex-Consulado Geral da Rússia) no nº 59 da Gongshi Street",
+        "Aberto TODOS OS DIAS (segunda a domingo 08:30–17:00) durante as férias de inverno (jan–fev), exceto véspera e dias 1–2 do Ano-Novo Lunar",
+        "História da transferência técnica russo-soviética para a engenharia chinesa desde 1920"
+      ],
+      "categories": ["science", "engineering", "architecture", "politics", "cold_war"],
+      "tags": ["art-nouveau-1906", "aberto-segunda-inverno", "hit", "engenharia-chinesa", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Período letivo: ter–dom 08:30–17:00 (última entrada 16:30); Férias de inverno (jan–fev): segunda a domingo 08:30–17:00.",
+        "closed_days": ["feriados nacionais do dia", "véspera e 2 primeiros dias do Ano-Novo Lunar (05–07/02/2027)"],
+        "reservation_required": true,
+        "reservation_url": "https://museum.hit.edu.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (jan–fev): janela rara com abertura inclusive às segundas-feiras (reservar via WeChat 哈尔滨工业大学 com passaporte durante férias/picos)."],
+        "best_time": "Segunda-feira de inverno em fevereiro de 2027 (exceto 08/02? Conferir calendário após 05–07/02/2027).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://museum.hit.edu.cn/",
+          "title": "HIT Museum Official Site — Opening Hours (Winter Vacation Open Mondays), Free Entry & Reservation",
+          "publisher": "Harbin Institute of Technology",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria Histórica e Política (G3-B003). Complementa HL-004 (Museu Espacial do HIT). Tel. oficial: +86-451-86281516."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-011",
+      "origin": "JL-815",
+      "target": "JL-001",
+      "kind": "nearby",
+      "note": "Adjacentes em Kuancheng (Changchun), contrapondo o palácio cerimonial de Manchukuo à documentação de ocupação militar e da Unidade 100."
+    },
+    {
+      "id": "rel-gem03-012",
+      "origin": "JL-815",
+      "target": "HL-005",
+      "kind": "same_theme",
+      "note": "Documentação paralela da guerra biológica japonesa na Manchúria: Unidade 100 em Changchun (JL-815) e Unidade 731 em Harbin (HL-005)."
+    },
+    {
+      "id": "rel-gem03-013",
+      "origin": "JL-816",
+      "target": "JL-817",
+      "kind": "nearby",
+      "note": "Avenida Xinmin (Oito Ministérios de Manchukuo) desemboca diretamente ao norte no Palácio Geológico, erguido sobre as fundações de 1938 do Novo Palácio de Puyi."
+    },
+    {
+      "id": "rel-gem03-014",
+      "origin": "LN-819",
+      "target": "JL-001",
+      "kind": "same_historical_period",
+      "note": "Arco biográfico e político de Puyi: do Palácio de Manchukuo em Changchun (1932–1945) à prisão e 'reeducação' em Fushun (1950–1959)."
+    },
+    {
+      "id": "rel-gem03-015",
+      "origin": "LN-820",
+      "target": "LN-817",
+      "kind": "nearby",
+      "note": "Ambos no distrito de Dadong em Shenyang, documentando o conflito mundial (campo de prisioneiros aliados) e a logística do pós-guerra (Dongmaoku 1951)."
+    },
+    {
+      "id": "rel-gem03-016",
+      "origin": "LN-822",
+      "target": "LN-010",
+      "kind": "nearby",
+      "note": "Eixo da Guerra da Coreia em Dandong combinando o Memorial nacional (LN-010) à evidência física da Ponte Quebrada sobre o Rio Yalu (LN-822)."
+    },
+    {
+      "id": "rel-gem03-017",
+      "origin": "HL-820",
+      "target": "HL-815",
+      "kind": "same_theme",
+      "note": "Patrimônio da Ferrovia Oriental Chinesa no braço leste (Heilongjiang): estação fronteiriça de Suifenhe (1902) e rotunda de Hengdaohezi (1903)."
+    },
+    {
+      "id": "rel-gem03-018",
+      "origin": "HL-821",
+      "target": "HL-822",
+      "kind": "same_historical_period",
+      "note": "Diásporas euro-asiáticas em Harbin no início do século XX: a comunidade judaica em Daoli e as igrejas ortodoxas russas de Santa Sofia e Santo Alekseyev."
+    },
+    {
+      "id": "rel-gem03-019",
+      "origin": "HL-823",
+      "target": "HL-004",
+      "kind": "part_of",
+      "note": "Dois museus complementares do HIT em Harbin: a sede histórica de 1906 em Gongshi St (HL-823) e o Museu Espacial no Science Park (HL-004)."
+    },
+    {
+      "id": "rel-gem03-020",
+      "origin": "LN-821",
+      "target": "LN-003",
+      "kind": "same_theme",
+      "note": "Grandes memoriais militares modernos de Liaoning cobrindo a ocupação de 1931 (Shenyang) à Campanha de Liaoshen de 1948 (Jinzhou)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-manchukuo-and-occupation",
+      "name": "Manchúria Ocupada e Manchukuo: Palácios, Ministérios, Crimes de Guerra e Memória de Puyi",
+      "kind": "historical",
+      "members": ["JL-001", "JL-815", "JL-816", "JL-817", "LN-003", "LN-008", "LN-819", "LN-820", "HL-005"]
+    },
+    {
+      "id": "group-gem03-harbin-eurasian-city",
+      "name": "Harbin Euro-Asiática: Ferrovia Oriental, Sinagogas, Igrejas Russas e Engenharia",
+      "kind": "thematic",
+      "members": ["HL-002", "HL-003", "HL-004", "HL-006", "HL-820", "HL-821", "HL-822", "HL-823"]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-876",
+  "name": {
+    "pt": "Museu Nacional do Cinema da China em Pequim (CNFM — Arquitetura, Câmeras e IMAX Noturno)",
+    "zh": "中国电影博物馆",
+    "en": "China National Film Museum (CNFM, Beijing)",
+    "pinyin": "Zhongguo Dianying Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Maior museu nacional dedicado inteiramente ao cinema em Chaoyang (Pequim): mais de 20 galerias sobre história cinematográfica chinesa desde 1905, câmeras/projetores mecânicos de película, estúdios de efeitos práticos e programação noturna nos fins de semana.",
+  "description": "Inaugurado para o centenário do cinema chinês em um edifício amplo de fachadas pretas envidraçadas no distrito de Chaoyang (Rua Nanying nº 9), o Museu Nacional do Cinema mapeia mais de um século de linguagem audiovisual chinesa: do cinema mudo xangaiense dos anos 1920–1930 aos estúdios socialistas de Changchun/Pequim, da Quinta Geração (Chen Kaige, Zhang Yimou) e cinema documental independente às técnicas mecânicas de captação de som, trucagens de câmera, projeção 35 mm/70 mm e animação artesanal em recorte e nanquim. Nos fins de semana (sábado e domingo), o térreo permanece aberto até 20:30 com exibições em grandes telas.",
+  "historical_context": "Aberto em 2005 em Pequim para comemorar o centenário do filme 'Dingjunshan' (1905), marco inicial da história cinematográfica chinesa.",
+  "why_visit": "Conexão direta com a afinidade por cinema e cultura audiovisual — unindo história técnica de projetores e lentes à história política chinesa.",
+  "personal_relevance": "Ideal para quem aprecia cinema experimental/clássico e tecnologia ótico-mecânica pré-digital, funcionando inclusive com ingresso de cinema caso a cota geral se esgote.",
+  "highlights": [
+    "Acervo completo de câmeras de película, lentes anamórficas, estúdios de som analógico e centenário do cinema chinês",
+    "Gratuito mediante reserva por mini-programa ('Yingbo Zhiyou') ou site oficial com opção explícita de PASSAPORTE; quem compra ingresso de sala IMAX/comercial do dia geralmente entra direto",
+    "Ter–Sex 09:00–17:00; Sáb–Dom galerias principais até 17:00 e térreo/átrio estendido até 20:30!"
+  ],
+  "categories": [
+    "cinema",
+    "art",
+    "technology",
+    "architecture",
+    "politics"
+  ],
+  "tags": [
+    "中国电影博物馆",
+    "cinema",
+    "Pequim",
+    "CNFM"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3.0,
+    "recommended": 5.0,
+    "deep_dive": 7.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Sex 09:00–17:00 (entra até 16:30); Sáb–Dom 09:00–20:30 (pisos 2–4 encerram 17:00, piso 1 segue até 20:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "http://www.cnfm.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Excelente refúgio indoor aquecido contra o frio cortante de fevereiro em Pequim."
+    ],
+    "best_time": "Dia útil de manhã com reserva via passaporte, ou fim de semana se quiser combinar museu + sessão noturna no complexo",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "http://www.cnfm.org.cn/",
+      "title": "Site oficial do Museu Nacional do Cinema com suporte para reserva por passaporte, horários e gratuidade das galerias",
+      "publisher": "China National Film Museum / Museumschina",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_url",
+        "visit.foreign_visitor_access",
+        "visit.opening_hours",
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Cinema & Museus Especializados (G3-B028). Fica no nordeste de Chaoyang próximo a 798; deslocamento por táxi/aplicativo costuma ser mais direto que baldeações de metrô."
+  ],
+  "active": true
+}

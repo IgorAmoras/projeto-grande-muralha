@@ -16,5 +16,8 @@ O relevo cárstico de Guizhou abriu espaço para o refletor do FAST. As pontes s
 - [[GZ-810|Museu Provincial de Guizhou · Culturas Miao, Dong e História do Sudoeste]]
 - [[GZ-811|Sítio e Memorial da Conferência de Zunyi (1935)]]
 - [[GZ-812|Megacomplexo Urbano Huaguoyuan e a 'Casa Branca' de Guiyang]]
+- [[GZ-813|Mercado Cultural e Noturno Qingyun (Antiga Malharia de Guiyang)]]
+- [[GZ-814|Reserva Natural de Caohai em Weining (Grous-de-Pescoço-Preto no Planalto Kárstico)]]
+- [[GZ-815|Parque Nacional Mineiro de Wanshan (Antiga Mina de Mercúrio e Cinábrio de Guizhou)]]
 
 [[Portal|Voltar ao início]]

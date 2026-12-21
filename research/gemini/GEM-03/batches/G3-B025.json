@@ -1,0 +1,622 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "weining",
+      "name": "Weining",
+      "zh": "威宁",
+      "region_id": "GZ"
+    },
+    {
+      "id": "rongcheng",
+      "name": "Rongcheng",
+      "zh": "荣成",
+      "region_id": "SD"
+    },
+    {
+      "id": "baoshan",
+      "name": "Baoshan (Gaoligongshan)",
+      "zh": "保山",
+      "region_id": "YN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HL-832",
+      "name": {
+        "pt": "Reserva Nacional de Zhalong em Fevereiro: Grous-de-Coroa-Vermelha na Neve (Qiqihar)",
+        "zh": "齐齐哈尔扎龙自然保护区冬季雪地观鹤",
+        "en": "Zhalong National Nature Reserve (Winter Red-Crowned Cranes)",
+        "pinyin": "Zhalong Ziran Baohuqu"
+      },
+      "entity_type": "nature",
+      "region_id": "HL",
+      "city_id": "qiqihar",
+      "base_city_id": "qiqihar",
+      "parent_id": null,
+      "summary": "Pântanos de junco congelados e nevados a 26 km de Qiqihar onde bandos semi-selvagens de grous-de-coroa-vermelha alçam voo programado três vezes ao dia mesmo sob -20 °C em fevereiro.",
+      "description": "Um dos raros ecossistemas palustres boreais facilmente acessíveis em pleno rigor do inverno da Manchúria. Na paisagem monocromática de juncos dourados sobre gelo e neve fofa em Qiqihar, grous-de-coroa-vermelha ('Grus japonensis') concentram-se na área de manejo da Reserva de Zhalong. No cronograma de inverno (1/nov–30/abr), a soltura/voo coletivo de observação ocorre em horários pontuais (10:00, 12:30 e 15:00) e dura apenas alguns minutos intensos de sobrevoo — razão pela qual chegar à plataforma com 25 minutos de antecedência é decisivo.",
+      "historical_context": "Estabelecida originalmente em 1979 como uma das primeiras grandes áreas úmidas protegidas da China nordestina para reprodução e reintrodução de grou-de-coroa-vermelha.",
+      "why_visit": "Cena visual raríssima em fevereiro que reforça a prioridade da Manchúria de inverno com um contraste biológico vivo contra a neve e o aço das cidades industriais.",
+      "personal_relevance": "Contraste atmosférico quase cinematográfico ('Tarkovski em -20 °C') combinável em linha férrea com Harbin e Daqing.",
+      "highlights": [
+        "Três janelas diárias de soltura e voo na neve no inverno (10:00, 12:30 e 15:00; cada sessão dura ~2 minutos no ar)",
+        "Ingresso de baixa temporada ~45–60 CNY + carrinho elétrico interno recomendado (~10 CNY por trecho devido à distância congelada)",
+        "Exige proteção extrema contra frio (-20 °C com vento aberto) e baterias extras / aquecedores colados em câmeras"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "snow",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "扎龙自然保护区",
+        "丹顶鹤",
+        "Qiqihar",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 45,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (nov–abr): ~08:30–16:00 (bilheteria encerra ~15:00; voos de grous às 10:00, 12:30 e 15:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro é auge absoluto da paisagem de junco dourado com neve em Zhalong; vento aberto e temperaturas frequentemente abaixo de -20 °C."
+        ],
+        "best_time": "Sessão das 10:00 ou das 12:30 (chegando à plataforma de voo pelo menos 25–30 minutos antes)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hlj.gov.cn/",
+          "title": "Calendário de inverno de Zhalong em Qiqihar e relevância ecológica da reserva",
+          "publisher": "Governo de Heilongjiang / Qunar / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "seasonality",
+            "visit.opening_hours",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Fauna Selvagem de Inverno (G3-B025). Os voos são atividades manejadas de conservação em semicativeiro para aves residentes da estação, distintas de migração totalmente selvagem sem manejo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-816",
+      "name": {
+        "pt": "Vila de Aves Migratórias de Wucheng e Estrada Submersa no Lago Poyang (Inverno)",
+        "zh": "鄱阳湖吴城候鸟小镇冬季观鹤",
+        "en": "Wucheng Migratory Bird Town, Poyang Lake",
+        "pinyin": "Poyanghu Wucheng Houniao Xiaozhen"
+      },
+      "entity_type": "nature",
+      "region_id": "JX",
+      "city_id": "yongxiu",
+      "base_city_id": "yongxiu",
+      "parent_id": null,
+      "summary": "Na estação seca de fevereiro, a redução extrema do maior lago de água doce da China expõe vastas planícies de lama onde inverna a maior parte dos grous-siberianos ('Leucogeranus leucogeranus') do planeta.",
+      "description": "Quando o Rio Yangtzé recua no inverno, a bacia do Lago Poyang retrai-se drasticamente, transformando o antigo porto mercantil fluvial de Wucheng (com 2.000 anos de história na confluência de dois rios) no epicentro asiático de aves aquáticas invernantes: cerca de 98% da população mundial estimada de grou-siberiano branco, além de cegonhas-orientais, gansos-campestres e cisnes. O trajeto pela 'estrada sobre as águas' de Yongwu (seca e emoldurada por pastagens douradas em fevereiro) liga os pontos de observação de Dahuchi e Shizishan com infraestrutura de telescópios e acesso gratuito ao núcleo da vila.",
+      "historical_context": "Wucheng foi um dos grandes entrepostos comerciais fluviais da província de Jiangxi até o século XX, antes de declinar economicamente e reemergir como corredor internacional de observação de aves.",
+      "why_visit": "Fevereiro representa exatamente o pico final da janela anual de concentração máxima de grous migratórios 100% selvagens.",
+      "personal_relevance": "Une história de cidade portuária decadente/esquecida (Paigong Xiang) a fenômeno hidrológico e ornitológico de escala planetária.",
+      "highlights": [
+        "Pico de invernada (dez–fev) da maior concentração global de grou-siberiano branco em estado totalmente selvagem",
+        "Travessia de inverno pela Estrada Yongwu (em Dahuchi) e vielas históricas da antiga cidade mercantil de Wucheng",
+        "Vila e plataformas principais abertas gratuitamente; requer binóculo ou teleobjetiva por distância de proteção"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "photography",
+        "architecture",
+        "contemplation"
+      ],
+      "tags": [
+        "鄱阳湖",
+        "吴城",
+        "白鹤",
+        "Jiangxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4.0,
+        "recommended": 6.0,
+        "deep_dive": 8.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Vila aberta 24h; plataformas de observação e centro de visitantes ativos durante todo o dia (melhor ao amanhecer e pôr do sol)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro concentra máxima densidade de aves pouco antes da partida migratória rumo à Sibéria em março; clima úmido e ventoso exige corta-vento."
+        ],
+        "best_time": "Amanhecer (06:30–09:00) ou fim de tarde (16:00–18:00) nas plataformas de Dahuchi e Shizishan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.forestry.gov.cn/",
+          "title": "Papel de Poyang Lake / Wucheng como principal sítio mundial de invernada de Leucogeranus leucogeranus e abertura em fevereiro",
+          "publisher": "Administração Nacional de Florestas / CCTV / JXNews",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "wildlife",
+            "seasonality",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.trip.com/",
+          "title": "Acesso gratuito à vila e plataformas de Wucheng durante o inverno",
+          "publisher": "Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Fauna Selvagem de Inverno (G3-B025). Uso de drones é estritamente proibido para não perturbar bandos migratórios."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GZ-814",
+      "name": {
+        "pt": "Reserva Natural de Caohai em Weining (Grous-de-Pescoço-Preto no Planalto Kárstico)",
+        "zh": "贵州威宁草海黑颈鹤越冬观鸟",
+        "en": "Caohai National Nature Reserve (Black-Necked Cranes)",
+        "pinyin": "Weining Caohai"
+      },
+      "entity_type": "nature",
+      "region_id": "GZ",
+      "city_id": "weining",
+      "base_city_id": "weining",
+      "parent_id": null,
+      "summary": "Lago natural de planalto a ~2.170 m no extremo oeste de Guizhou — principal refúgio invernal da subpopulação oriental do grou-de-pescoço-preto, única espécie de grou exclusiva de altas altitudes.",
+      "description": "Cercado por terras agrícolas frias do Planalto Yunnan–Guizhou, o pântano raso de Caohai recebe entre novembro e março centenas de grous-de-pescoço-preto ('Grus nigricollis'), gansos-de-cabeça-listrada e patos-ferrugíneos. Ao amanhecer de fevereiro, névoa espessa cobre os juncos enquanto os grous caminham nos taludes úmidos próximos às passarelas ecológicas de Suohuangcang, Huyelin e ao cais de Jiangjiawan, revelando uma Guizhou de altitude árida-fria radicalmente distinta das cavernas e cachoeiras tropicais mais famosas da província.",
+      "historical_context": "Elevada a reserva nacional em 1992 após drenagens agrícolas dos anos 1970 terem quase extinto o corpo d'água original.",
+      "why_visit": "Fevereiro corresponde exatamente à janela estável de sol de inverno no planalto antes da dispersão de primavera.",
+      "personal_relevance": "Descoberta fora do radar ocidental convencional: lago cársico de planalto frio com espécie endêmica de altitude.",
+      "highlights": [
+        "Habitat invernal central (nov–mar) do grou-de-pescoço-preto em altitude (~2.170 m)",
+        "Passarelas de observação silenciosa em Suohuangcang, Huyelin e margem do lago abertas no inverno",
+        "Forte contraste cultural e climático dentro de Guizhou: ar seco, névoa matinal e luz nítida de inverno"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "草海",
+        "黑颈鹤",
+        "Weining",
+        "Guizhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 5.0,
+        "deep_dive": 7.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acesso diurno às passarelas periféricas e parques úmidos durante todo o dia (melhor amanhecer e entardecer)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro é pleno período de invernada (nov–mar); manhãs próximas ou abaixo de 0 °C na altitude exigem agasalho corta-vento."
+        ],
+        "best_time": "Amanhecer em dias claros (07:30–10:00) ou pôr do sol em Suohuangcang / Jiangjiawan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.guizhoulky.cn/",
+          "title": "Papel ecológico de Caohai para o grou-de-pescoço-preto oriental e período de invernada nov–mar",
+          "publisher": "Academia Florestal de Guizhou / Xinhuanet",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "wildlife",
+            "seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Fauna Selvagem de Inverno (G3-B025). Manter distância silenciosa e nunca usar drones perto de áreas de alimentação."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SD-815",
+      "name": {
+        "pt": "Enseada de Yandunjiao e Casas de Algas Marinhas com Cisnes-Bravos em Rongcheng",
+        "zh": "荣成烟墩角冬季大天鹅栖息地",
+        "en": "Yandunjiao Village (Whooper Swans & Seaweed-Roofed Houses)",
+        "pinyin": "Rongcheng Yandunjiao"
+      },
+      "entity_type": "nature",
+      "region_id": "SD",
+      "city_id": "rongcheng",
+      "base_city_id": "rongcheng",
+      "parent_id": null,
+      "summary": "Vila pesqueira da ponta leste de Shandong com casas vernaculares cobertas de algas marinhas onde milhares de cisnes-bravos siberianos invernam junto ao mar aberto até fevereiro.",
+      "description": "Na extremidade oriental da Península de Shandong — conhecida nacionalmente pela neve litorânea ('xuewozi') —, a enseada rasa e termalmente protegida de Yandunjiao transforma-se de novembro a março em ancoradouro natural para milhares de cisnes-bravos selvagens ('Cygnus cygnus') vindos da Sibéria. Ao redor da enseada alinham-se casas tradicionais de pedra de granito coroadas por espessos telhados curvos feitos de erva-marinha seca ('haicaofang'), uma arquitetura vernacular costeira resiliente ao vento salgado do Mar Amarelo.",
+      "historical_context": "Pescadores locais alimentam complementarmente e preservam a pequena enseada desde os anos 1980, consolidando Rongcheng como principal santuário de inverno para cisnes-bravos no norte chinês.",
+      "why_visit": "Acesso gratuito 24h direto pela beira da vila em pleno fevereiro, juntando fauna siberiana invernal e arquitetura vernacular rara.",
+      "personal_relevance": "Atmosfera silenciosa ao amanhecer gelado com possibilidade de neve sobre telhados de algas marinhas.",
+      "highlights": [
+        "Acesso gratuito 24h sem necessidade de ingresso nem reserva prévia à enseada costeira",
+        "Coexistência de grandes bandos de cisnes-bravos invernantes (pico dez–fev) e arquitetura vernacular 'haicaofang'",
+        "A cerca de 20 km da estação ferroviária de alta velocidade de Rongcheng"
+      ],
+      "categories": [
+        "wildlife",
+        "architecture",
+        "nature",
+        "snow",
+        "photography"
+      ],
+      "tags": [
+        "烟墩角",
+        "大天鹅",
+        "海草房",
+        "Rongcheng"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Enseada e aldeia abertas 24h diariamente",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro é o auge final da presença densa de cisnes antes do degelo e retorno migratório; vento marítimo muito forte exige corta-vento e proteção térmica."
+        ],
+        "best_time": "Amanhecer ou fim de tarde (horários de maior atividade vocal e voo dos cisnes)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chinanews.com.cn/",
+          "title": "Temporada de inverno nov–mar em Yandunjiao, acesso aberto 24h gratuito e presença de casas tradicionais de algas marinhas",
+          "publisher": "China News / Baidu / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Fauna Selvagem de Inverno (G3-B025). Acesso prático saindo da estação HSR Rongcheng por carro ou aplicativo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-819",
+      "name": {
+        "pt": "Reserva Nacional de Gaoligongshan (Setor Baihualing — Observação de Aves e Normativa para Estrangeiros)",
+        "zh": "高黎贡山国家级自然保护区（百花岭冬季观鸟步道）",
+        "en": "Gaoligongshan National Nature Reserve (Baihualing Winter Birding)",
+        "pinyin": "Baoshan Gaoligongshan Baihualing"
+      },
+      "entity_type": "nature",
+      "region_id": "YN",
+      "city_id": "baoshan",
+      "base_city_id": "baoshan",
+      "parent_id": null,
+      "summary": "Corredor de biodiversidade vertical entre o vale do Rio Nujiang e cristas de quase 3.500 m em Yunnan — excelente para observação de aves em fevereiro (estação seca), porém sujeito a autorização prévia oficial para estrangeiros.",
+      "description": "Considerada um dos maiores focos de biodiversidade temperada-subtropical da Ásia, a cordilheira de Gaoligongshan abriga mais de 500 espécies de aves e raros gibões-hoolock-orientais ('Hoolock tianxing') ao longo da antiga rota comercial da Estrada Sul da Seda (Trilha Nanzhao / Tang). Em fevereiro, a ausência de chuvas de verão e de sanguessugas torna trilhas ecológicas comunitárias de borda em Baihualing (como os famosos esconderijos manejados de observação ornitológica) excepcionalmente produtivas. Todavia, trata-se de fronteira sensível e unidade de proteção rigorosa: estrangeiros estão legalmente sujeitos a autorização administrativa prévia municipal/florestal antes de ingressar nas zonas de reserva.",
+      "historical_context": "Corredor ancestral de passagens trans-himalaias rumo a Myanmar que ganhou proteção nacional a partir dos anos 1980.",
+      "why_visit": "Importante tanto pelo valor ecológico em fevereiro quanto pelo registro claro e transparente das regras de acesso estrangeiro antes de planejar desvios para o oeste de Yunnan.",
+      "personal_relevance": "Biodiversidade real fora do circuito óbvio, porém com alerta documental essencial sobre controle de fronteira e permissão administrativa.",
+      "highlights": [
+        "Fevereiro pertence à 'janela de ouro' da estação seca (menos chuva, trilhas firmes, início de floração alpina)",
+        "Baihualing tornou-se referência comunitária chinesa em abrigos éticos de observação ornitológica de floresta montana",
+        "ATENÇÃO CRÍTICA: Regulamentos locais exigem aprovação administrativa prévia (governo/autoridade da reserva) para estrangeiros entrarem na unidade"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "mountains",
+        "photography"
+      ],
+      "tags": [
+        "高黎贡山",
+        "百花岭",
+        "Yunnan",
+        "autorização estrangeiros"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4.0,
+        "recommended": 8.0,
+        "deep_dive": 14.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acesso diurno restrito às zonas autorizadas e horários definidos pelos postos de controle da reserva",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Fevereiro (estação seca): excelente visibilidade e ausência de chuvas/sanguessugas; madrugadas perto de 0 °C em cristas elevadas."
+        ],
+        "best_time": "Confirmar antecipadamente junto ao Escritório de Administração da Reserva de Gaoligongshan (Baoshan) e polícia local se o trecho específico aceita registro com passaporte",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.longyang.gov.cn/",
+          "title": "Regulamento administrativo exigindo aprovação prévia para estrangeiros entrarem na Reserva Nacional de Gaoligongshan (Longyang/Baoshan)",
+          "publisher": "Governo do Distrito de Longyang (Baoshan)",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.reservation_required"
+          ]
+        },
+        {
+          "url": "https://www.chinatravelplaces.com/",
+          "title": "Condições climáticas favoráveis da estação seca de fevereiro na borda de Gaoligongshan",
+          "publisher": "China Travel Places / Global Zoology",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Fauna Selvagem de Inverno (G3-B025). Nunca entrar em trilhas não desenvolvidas ou zonas-núcleo sem permissão por escrito emitida em Baoshan/Nujiang."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-226",
+      "origin": "HL-832",
+      "target": "HL-828",
+      "kind": "nearby",
+      "note": "Complementa o inverno extremo de Heilongjiang: mercados matinais congelados em Harbin + sobrevoo de grous-de-coroa-vermelha sobre a neve de Zhalong em Qiqihar."
+    },
+    {
+      "id": "rel-gem03-227",
+      "origin": "JX-816",
+      "target": "JX-001",
+      "kind": "nearby",
+      "note": "Conexão regional no norte de Jiangxi unindo as rotas de inverno das aves migratórias no Lago Poyang à arqueologia cerâmica de Jingdezhen."
+    },
+    {
+      "id": "rel-gem03-228",
+      "origin": "GZ-814",
+      "target": "GZ-813",
+      "kind": "related_to",
+      "note": "Contraste extremo dentro de Guizhou: vida noturna de mercado industrial reconvertido em Guiyang vs. planalto úmido e silencioso de Caohai a 2.170 m."
+    },
+    {
+      "id": "rel-gem03-229",
+      "origin": "SD-815",
+      "target": "SD-814",
+      "kind": "same_theme",
+      "note": "Rota costeira hibernal do Mar Amarelo em Shandong ligando arquitetura vernacular pesqueira com cisnes siberianos em Rongcheng aos templos costeiros de Laoshan."
+    },
+    {
+      "id": "rel-gem03-230",
+      "origin": "YN-819",
+      "target": "YN-817",
+      "kind": "nearby",
+      "note": "Proximidade imediata no oeste de Yunnan (Baoshan–Tengchong): campos geotérmicos vulcânicos livres de permissão especial ao lado da cordilheira controlada de Gaoligongshan."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-winter-wildlife-sanctuaries",
+      "name": "Fauna Selvagem de Fevereiro: Grous, Cisnes Siberianos e Corredores de Inverno",
+      "kind": "thematic",
+      "members": [
+        "HL-832",
+        "JX-816",
+        "GZ-814",
+        "SD-815",
+        "YN-819"
+      ]
+    }
+  ]
+}

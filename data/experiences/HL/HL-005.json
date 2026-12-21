@@ -48,15 +48,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (corte 16:00 no prédio novo)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [],
@@ -127,13 +129,26 @@
       "supports": [
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.news.cn/",
+      "title": "Unit 731 Museum Harbin — reserva gratuita 3 dias antes e corte às 16:00",
+      "publisher": "Xinhua / Beijing Daily",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "A orientação provincial indica metrô 1, Xinjiang Dajie (新疆大街), saída 2, cerca de 300 m a pé. O sistema por faixas horárias foi anunciado em 2024. Reconfirmar reserva com passaporte, setores abertos e restrições a fotos.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Gem-03 Dimensão B2: exige reserva nominal prévia gratuita com 3 dias de antecedência; corte do prédio principal às 16:00."
   ],
   "active": true
 }

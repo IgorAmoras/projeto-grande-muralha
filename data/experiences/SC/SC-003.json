@@ -43,17 +43,19 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Qui e Dom 09:00–17:00 (corte 16:30); SEXTA E SÁBADO 09:00–20:30 (corte 19:30–20:00!)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
     "best_time": null,
     "availability": "unverified",
@@ -107,10 +109,24 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.cdmuseum.com/",
+      "title": "Chengdu Museum — reserva com 14 dias e abertura noturna de sexta e sábado até 20:30",
+      "publisher": "Chengdu Museum / Baidu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
-  "notes": [],
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva abre com 14 DIAS de antecedência; sextas e sábados funcionam em horário noturno estendido até 20:30 na Praça Tianfu (destaques: galerias de marionetes de sombra, rinoceronte monolítico de pedra Han e arqueologia de Chengdu)."
+  ],
   "active": true
 }

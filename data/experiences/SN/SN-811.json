@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo (horário de inverno tipicamente 9h30 às 17h; confirmar no canal oficial).",
+    "opening_hours": "Qua–Seg 09:00–17:30 (corte ~16:30) — confirmar folgas sazonais de segunda/terça",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
-    "reservation_required": true,
+    "reservation_required": false,
     "reservation_url": "https://www.sxhm.com/",
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -99,13 +99,26 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.sxhm.com/",
+      "title": "Shaanxi History Museum Qin-Han — entrada direta gratuita sem reserva prévia (independente da sede principal de Xiaozhai)",
+      "publisher": "Shaanxi History Museum / Sina",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Reserva independente da sede principal (SN-004): abre 5 dias antes às 17h30 via WeChat oficial do Museu de História de Shaanxi; requer passaporte original.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ao contrário da sede principal saturada de Xiaozhai em Xi'an, o Museu Qin-Han passou a permitir entrada direta gratuita SEM reserva prévia via verificação de documento na entrada (os ingressos das duas sedes NÃO são intercambiáveis)."
   ],
   "active": true
 }

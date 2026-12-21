@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h–17h30. Bilheteria e entrada até 17h.",
+    "opening_hours": "Ter–Dom 09:00–17:30 (última entrada 17:00)",
     "closed_days": [
-      "Segunda-feira, salvo feriados oficiais."
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
@@ -182,6 +182,19 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.nywmuseum.org.cn/",
+      "title": "Separação operacional entre Setor do Túmulo (10 CNY, tel 020-36182920) e Palácio (gratuito), horário 09:00–17:30 e reserva extra para câmara inferior",
+      "publisher": "Nanyue King Museum / LyrikTrip",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -189,7 +202,8 @@
   "notes": [
     "Metrô Yuexiu Park, saída E, 867 Jiefang North Road. Inteira comum de 10 CNY. O guia de 2026 admite compra presencial com identificação, enquanto a página geral pede reserva nominal. Para descer, reservar separadamente no WeChat do museu, gratuitamente, com um dia de antecedência. Confirmar aceitação de passaporte em ambos os controles. Visita guiada às 9h30, até 20 lugares, idioma a verificar.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Dimensão B4 (2026-12-21): O Museu Nanyue divide-se em dois núcleos distantes (~2 km) com regras distintas: Setor do Túmulo Real (10 CNY; subsolo da câmara funerária exige reserva extra e sistema para estrangeiros merece checagem pelo +86-20-36182920) vs. Setor do Palácio Real (`GD-008`, gratuito e com suporte direto a passaporte via WeChat)."
   ],
   "active": true
 }

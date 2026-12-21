@@ -20,5 +20,9 @@ Da planície às ilhas do Mar Amarelo, as provas da história assumem formas div
 - [[SD-810|Museu da Marinha do Exército Popular de Libertação da China e Submarino Nuclear Changzheng-1]]
 - [[SD-811|Museu da Ferrovia Jiaoji em Jinan (Estação Histórica de 1904)]]
 - [[SD-812|Museu da Antiga Residência do Governador Alemão de Qingdao (1907)]]
+- [[SD-813|Museu da Fechadura da China (Yantai)]]
+- [[SD-814|Palácio Taiqing no Monte Laoshan (Taoísmo Marítimo em Qingdao)]]
+- [[SD-815|Enseada de Yandunjiao e Casas de Algas Marinhas com Cisnes-Bravos em Rongcheng]]
+- [[SD-816|Museu da Cerâmica e Vidro Esmaltado de Zibo (Vidraria Histórica e Fornos do Norte)]]
 
 [[Portal|Voltar ao início]]

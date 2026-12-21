@@ -10,6 +10,7 @@ generated: true
 - [[BJ-837|Centro de Arte Fotográfica Three Shadows (Caochangdi)]]
 - [[BJ-842|Cinemateca Nacional da China · Cinema de Arte Xiaoxitian]]
 - [[BJ-859|Museu da Mídia da Universidade de Comunicação da China (CUC)]]
+- [[BJ-876|Museu Nacional do Cinema da China em Pequim (CNFM — Arquitetura, Câmeras e IMAX Noturno)]]
 - [[CQ-814|Três Pontes Naturais de Wulong (Carste do Sul da China · UNESCO)]]
 - [[GD-821|Ilha Shamian, Bairro Histórico Yongqing Fang e Casa Ancestral de Bruce Lee]]
 - [[HK-015|Museu M+]]
@@ -24,5 +25,6 @@ generated: true
 - [[SH-803|Museu do Cinema de Xangai]]
 - [[SH-822|Grand Cinema de Xangai (1933 · Obra-Prima Art Déco de László Hudec)]]
 - [[SH-829|Rockbund Art Museum · Arte Contemporânea no Antigo Edifício da Royal Asiatic Society (1932)]]
+- [[SN-823|Museu do Cinema dos Antigos Estúdios de Xi'an (Xiying Film Park)]]
 
 [[Portal|Voltar ao início]]

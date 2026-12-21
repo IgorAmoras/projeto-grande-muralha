@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "LN-826",
+  "name": {
+    "pt": "Mansão do Marechal Zhang e Museu Financeiro da Manchúria em Shenyang",
+    "zh": "沈阳张氏帅府博物馆与金融博物馆",
+    "en": "Marshal Zhang's Mansion & Shenyang Financial Museum",
+    "pinyin": "Shenyang Zhangshi Shuaifu"
+  },
+  "entity_type": "museum",
+  "region_id": "LN",
+  "city_id": "shenyang",
+  "base_city_id": "shenyang",
+  "parent_id": null,
+  "summary": "Complexo arquitetônico eclético da era dos senhores da guerra em Shenyang (1914–1931): reúne pátio tradicional Qing, vila romana-barroca onde ocorreu o golpe que consolidou o Nordeste e o antigo banco da família Zhang (Bianye Bank).",
+  "description": "A poucas quadras da Cidade Proibida de Shenyang (`LN-004`), a Mansão dos marechais Zhang Zuolin e seu filho Zhang Xueliang condensa em um único quarteirão a turbulenta transição entre o fim do Império Qing, os senhores da guerra republicanos apoiados ou pressionados pelo Japão no Nordeste, o assassinato de Zhang Zuolin na ferrovia de Huanggutun (1928), a queda de 1931 e a história que desembocaria no Incidente de Xi'an em 1936. O ingresso conjunto cobre ainda o suntuoso antigo Edifício do Banco de Fronteira ('Bianye Yinhang', hoje Museu Financeiro de Shenyang), preservando o salão bancário original dos anos 1920 em estuque e figuras de cera históricas.",
+  "historical_context": "Construído por etapas entre 1914 e 1930 como sede pessoal e militar do governo Fengtian da Manchúria até a ocupação japonesa de setembro de 1931.",
+  "why_visit": "Peça política ausente para conectar a arquitetura Qing de `LN-004`, a ferrovia oriental chinesa e o surgimento de Manchukuo (`JL-001`).",
+  "personal_relevance": "Arquitetura híbrida sino-ocidental dos anos 1920 somada ao salão bancário histórico da Manchúria.",
+  "highlights": [
+    "Sede real de poder da clique de Fengtian (Zhang Zuolin & Zhang Xueliang) entre 1914 e 1931",
+    "Inclui o Museu Financeiro de Shenyang no histórico edifício bancário Bianye (estuque e cofres da década de 1920)",
+    "Baixa temporada (10/out–9/abr): 09:00–17:00 (entra até 16:30); fechado às segundas; ingresso conjunto ~48 CNY"
+  ],
+  "categories": [
+    "politics",
+    "architecture",
+    "military",
+    "imperial"
+  ],
+  "tags": [
+    "张氏帅府",
+    "沈阳金融博物馆",
+    "Shenyang",
+    "Manchúria"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 24,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Baixa temporada (10/out–9/abr): Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro rigorosamente frio nos pátios abertos, alternados com ambientes internos aquecidos nos edifícios bancário e romano."
+    ],
+    "best_time": "Terça a sexta-feira de manhã (comprando bilhete conjunto que inclui a mansão e o Museu Financeiro)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Tarifas de ingresso conjunto (~48 CNY), horário de baixa temporada out–abr (09:00–17:00) e fechamento às segundas",
+      "publisher": "Qunar / Baidu",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria Histórica (G3-B030)."
+  ],
+  "active": true
+}

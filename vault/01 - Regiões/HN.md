@@ -23,5 +23,8 @@ Documentos de bambu, seda e cerâmica mostram como circulavam dados, crenças e 
 - [[HN-812|Centro Internacional de Cultura e Artes de Meixihu (Zaha Hadid · Changsha)]]
 - [[HN-813|Museu de Arte Fotográfica Xie Zilong (Arquitetura Monolítica em Concreto Branco)]]
 - [[HN-814|Centro de Exposições China Power Valley · Base Ferroviária CRRC Zhuzhou]]
+- [[HN-815|Centro Nacional de Supercomputação em Changsha (Sistema Tianhe)]]
+- [[HN-816|Museu das Lâminas Qin de Liye (Xiangxi · Longshan)]]
+- [[HN-817|Sistema de Trânsito Ferroviário Virtual Autônomo 'ART / Zhigui' em Zhuzhou]]
 
 [[Portal|Voltar ao início]]

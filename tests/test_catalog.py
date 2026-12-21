@@ -70,7 +70,12 @@ class CatalogTests(unittest.TestCase):
         html=render(self.d)
         self.assertEqual(html,render(load()))
         self.assertIn('HK-021',html)
+        self.assertIn('graph-canvas',html)
+        self.assertIn('great-wall-workspace',html)
+        self.assertIn('compareScenarios',html)
         self.assertNotIn('/*DATA*/',html)
+        self.assertNotIn('/*APP*/',html)
+        self.assertNotIn('/*STYLE*/',html)
         self.assertNotIn('fetch(',html)
         self.d['experiences'][0]['name']['pt']='</script><script>alert(1)</script>'
         self.assertNotIn('<script>alert(1)',render(self.d))

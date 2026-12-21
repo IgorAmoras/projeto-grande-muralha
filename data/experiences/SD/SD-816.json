@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "SD-816",
+  "name": {
+    "pt": "Museu da Cerâmica e Vidro Esmaltado de Zibo (Vidraria Histórica e Fornos do Norte)",
+    "zh": "淄博中国陶瓷琉璃馆",
+    "en": "Zibo China Ceramics and Colored Glaze Museum",
+    "pinyin": "Zibo Zhongguo Taoci Liuliguan"
+  },
+  "entity_type": "museum",
+  "region_id": "SD",
+  "city_id": "zibo",
+  "base_city_id": "zibo",
+  "parent_id": null,
+  "summary": "Grande museu nacional gratuito em Zibo unindo milênios de cerâmica do norte da China e a tradição singular de vidro colorido ('liuli') de Boshan — acessível em fevereiro mediante reserva pelo mini-programa no Alipay.",
+  "description": "Enquanto Jingdezhen domina a imaginação da porcelana sulista, Zibo (Boshan) concentra no norte da China uma história complementar igualmente fascinante de fornos a carvão e manufatura de vidro esmaltado colorido ('liuli') remontando aos períodos Yuan–Ming–Qing. Instalado no Centro Cultural de Zibo (Rua Huaguang nº 320), o museu estadual percorre da cerâmica negra fina de Longshan e porcelanas celadon do norte às técnicas químicas de óxidos metálicos e sopro de vidro artístico e industrial.",
+  "historical_context": "Zibo combina tradição arqueológica da cultura Dawenkou/Longshan com um dos centros históricos mais antigos da manufatura de vidro e esmalte da Ásia Oriental.",
+  "why_visit": "Complementa perfeitamente o eixo de Jingdezhen mostrando química de vidros esmaltados e cerâmica de fornos do norte — com reserva via Alipay.",
+  "personal_relevance": "Técnica de materiais inorgânicos e coloração por óxidos metálicos em galeria ampla climatizada gratuita.",
+  "highlights": [
+    "Acervo raro dedicado especificamente a vidro colorido ('liuli') de Boshan além de porcelanas de fornos do norte",
+    "Entrada gratuita nas exposições permanentes (alguns espaços imersivos cobram à parte)",
+    "Reserva obrigatória pelo mini-programa do ALIPAY ('淄博陶瓷琉璃博物馆', até 7 dias antes); Ter–Dom 09:00–17:00"
+  ],
+  "categories": [
+    "industry",
+    "technology",
+    "art",
+    "archaeology"
+  ],
+  "tags": [
+    "淄博陶瓷琉璃馆",
+    "liuli",
+    "Zibo",
+    "Shandong"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 40,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados/férias conforme aviso)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Clima interno climatizado em fevereiro; feriados podem ampliar horário."
+    ],
+    "best_time": "Manhã entre terça e sexta com reserva feita previamente via mini-programa no Alipay",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.baidu.com/",
+      "title": "Reserva via Alipay (até 7 dias antes), gratuidade da coleção permanente e horário Ter–Dom 09:00–17:00",
+      "publisher": "Baidu / Zibo Culture Center",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.opening_hours",
+        "cost",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Técnicas Regionais (G3-B031)."
+  ],
+  "active": true
+}

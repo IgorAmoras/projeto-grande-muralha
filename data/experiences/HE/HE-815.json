@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "HE-815",
+  "name": {
+    "pt": "Observatório Astronômico Nacional de Xinglong (CAS · Serra de Yanshan)",
+    "zh": "中国科学院国家天文台兴隆观测基地",
+    "en": "Xinglong Station · National Astronomical Observatories (NAOC)",
+    "pinyin": "Xinglong Guance Jidi"
+  },
+  "entity_type": "site",
+  "region_id": "HE",
+  "city_id": "xinglong",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Principal base de astronomia óptica da China continental nas montanhas Yanshan (telescópio refletor de 2,16 m e o gigantesco espectrógrafo multifibras LAMOST); visitação restrita que exige declaração prévia explícita para cidadãos não chineses.",
+  "description": "Implantada a ~960 m de altitude ao sul do pico principal das Montanhas Yanshan em Hebei (distrito de Chengde, ~2h a nordeste de Pequim), abriga nove grandes cúpulas ópticas operantes incluindo o telescópio de 2,16 metros e o espectrógrafo de campo amplo Guo Shoujing (LAMOST, capaz de obter milhares de espectros simultâneos). Por ser base científica ativa de ponta, não opera como ponto turístico livre.",
+  "historical_context": "Fundada a partir de 1968 nos contrafortes de Yanshan como principal estação óptica dos Observatórios Astronômicos Nacionais da Academia Chinesa de Ciências.",
+  "why_visit": "Ícone vivo da instrumentação astrofísica e óptica chinesa contemporânea — documentado aqui sobretudo por sua política estrita de acesso científico e segurança para estrangeiros.",
+  "personal_relevance": "Forte interesse técnico em óptica, telescópios robóticos de fibras e astronomia observacional.",
+  "highlights": [
+    "Complexo óptico do telescópio LAMOST (Guo Shoujing) e refletor de 2,16 m",
+    "Localização em céu escuro nas montanhas de Yanshan (Hebei)",
+    "Política explícita de notificação prévia obrigatória para visitantes estrangeiros"
+  ],
+  "categories": [
+    "astronomy",
+    "science",
+    "technology",
+    "engineering",
+    "mountains"
+  ],
+  "tags": [
+    "兴隆观测基地",
+    "LAMOST",
+    "astronomia ativa",
+    "acesso restrito"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Apenas em programas autorizados / grupos de divulgação científica pré-aprovados",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "http://www.xinglong-naoc.cn/",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Inverno (fev): madrugadas geladas e nevascas ocasionais em Yanshan; sem aprovação formal prévia não há acesso na portaria."
+    ],
+    "best_time": "Apenas se integrar grupo científico/acadêmico com autorização antecipada declarando nacionalidade",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "http://www.xinglong-naoc.cn/",
+      "title": "Regulamento oficial de visitação da Estação de Xinglong (exigência de declaração prévia especial para estrangeiros)",
+      "publisher": "NAOC Xinglong Station",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "visit.reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha História da Ciência (G3-B017). REGRA OFICIAL EXATA: grupos com qualquer visitante não-chinês precisam notificar e obter autorização expressa antecipada — visita espontânea na porta é recusada."
+  ],
+  "active": true
+}

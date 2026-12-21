@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "LN-828",
+  "name": {
+    "pt": "Mirante da Mina a Céu Aberto Ocidental de Fushun (Escala Monumental da Bacia Carbonífera)",
+    "zh": "抚顺西露天矿观景台",
+    "en": "Fushun West Open-Pit Mine Observation Deck",
+    "pinyin": "Fushun Xilutiankuang Guanjingtai"
+  },
+  "entity_type": "industry",
+  "region_id": "LN",
+  "city_id": "fushun",
+  "base_city_id": "fushun",
+  "parent_id": null,
+  "summary": "Anfiteatro colossal de extração carbonífera e xisto betuminoso escavado continuamente por mais de um século (6,6 km × 2,2 km × >400 m de profundidade) — peça central para ler o declínio e a restauração ambiental pós-extrativa de Fushun.",
+  "description": "Enquanto `LN-006` (Museu do Carvão de Fushun) concentra o relato técnico e histórico da mineração sob a era japonesa, Manchukuo e RPC, o Mirante da Mina Ocidental a Céu Aberto (Rua Guchengzi nº 1, bairro Wanghua) coloca o visitante fisicamente diante da cicatriz geológica mais monumental da história energética do Nordeste chinês: uma cratera elíptica em terraços descendentes de xisto, carvão e argila onde locomotivas elétricas mineradoras circulavam em espirais descendentes por mais de 100 anos antes da transição atual para recuperação ecológica. ATENÇÃO OPERACIONAL PARA FEVEREIRO: tanto o museu quanto o mirante enfrentam fechamentos intermitentes no inverno rigoroso — checar por telefone antes de embarcar de Shenyang.",
+  "historical_context": "Iniciada em escala industrial no início do século XX pela Ferrovia do Sul da Manchúria (Mantetsu) e expandida maciçamente após 1949; encerrou a lavra principal recentemente rumo a projeto ecológico.",
+  "why_visit": "Representa literalmente a pergunta central da Campanha Manchúria: o que resta materialmente após um século de extrativismo pesado?",
+  "personal_relevance": "Impacto visual e geotécnico inigualável em escala industrial, funcionando em dupla imediata com `LN-006`.",
+  "highlights": [
+    "Cava a céu aberto histórica de escala quilométrica (~6,6 × 2,2 km) em transição ecológica",
+    "Conjugado fisicamente ao Museu do Carvão de Fushun (`LN-006`, ~30 CNY, horário usual 08:30–15:00)",
+    "ALERTA DE INVERNO: sujeito a fechamento temporário no inverno rigoroso de fevereiro — ligar obrigatoriamente para 024-52512425 na véspera!"
+  ],
+  "categories": [
+    "industry",
+    "geology",
+    "architecture",
+    "communism",
+    "contemplation"
+  ],
+  "tags": [
+    "西露天矿",
+    "Fushun",
+    "mineração",
+    "Manchúria"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Referência regular ~08:30–15:00 (sujeito a interrupções ou fechamentos invernais em fevereiro; checar antes de viajar)",
+    "closed_days": [
+      "Possível fechamento às segundas ou fechamentos sazonais de inverno por baixa demanda/clima"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Frio cortante aberto na borda da cava de xisto em fevereiro com alto risco de fechamento operacional sazonal temporário."
+    ],
+    "best_time": "Confirmar obrigatoriamente abertura telefônica (+86-24-52512425) antes de sair de Shenyang rumo a Wanghua",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.fushun.gov.cn/",
+      "title": "História centenária da Mina Ocidental de Fushun e localização em Wanghua",
+      "publisher": "Governo de Fushun / Trip.com",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "url": "https://you.ctrip.com/",
+      "title": "Tarifa ~30 CNY, janela curta 08:30–15:00, telefone 024-52512425 e alerta recorrente de fechamentos temporários de inverno",
+      "publisher": "Ctrip / Trip.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Manchúria Industrial (G3-B030). Não viajar sem confirmação telefônica prévia em fevereiro."
+  ],
+  "active": true
+}

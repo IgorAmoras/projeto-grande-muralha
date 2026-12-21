@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-815",
+  "name": {
+    "pt": "China Voice Valley e Sala de Exposição de IA da iFlytek (Hefei)",
+    "zh": "中国声谷与科大讯飞人工智能展厅",
+    "en": "China Voice Valley & iFlytek AI Exhibition Hall",
+    "pinyin": "Zhongguo Shenggu yu Keda Xunfei Rengong Zhineng Zhanting"
+  },
+  "entity_type": "museum",
+  "region_id": "AH",
+  "city_id": "hefei",
+  "base_city_id": "hefei",
+  "parent_id": null,
+  "summary": "Polo nacional de síntese de fala, processamento de linguagem natural e modelos Spark LLM da iFlytek em Hefei; visitação guiada dependente de agendamento prévio institucional.",
+  "description": "Situado na zona de alta tecnologia de Hefei, o China Voice Valley reúne a infraestrutura pública e corporativa chinesa de reconhecimento automático de fala, tradução simultânea em mandarim e dialetos, diagnóstico médico por IA e o salão de demonstrações da iFlytek (Spark / Xinghuo LLM).",
+  "historical_context": "Nascido em 1999 de pesquisadores da USTC em Hefei e estruturado como primeira base industrial estatal voltada exclusivamente à tecnologia de voz e IA da China.",
+  "why_visit": "Permite observar como o Estado chinês e empresas universitárias especializadas converteram uma cidade média do interior (Hefei) num polo central de IA aplicada e quântica.",
+  "personal_relevance": "Caso exemplar de política industrial e pesquisa em IA/processamento de sinais na China.",
+  "highlights": [
+    "Demonstrações de síntese de fala, transcrição em dialetos e modelos Spark",
+    "Conexão institucional histórica entre a USTC e a indústria tecnológica de Hefei",
+    "Contraste com o polo quântico do Museu de Ciência de Anhui"
+  ],
+  "categories": [
+    "ai",
+    "technology",
+    "industry",
+    "science"
+  ],
+  "tags": [
+    "中国声谷",
+    "iFlytek",
+    "Hefei",
+    "IA"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Mediante agendamento prévio em dias úteis",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "year_round"
+    ],
+    "best_time": "Apenas por aprovação institucional ou visita corporativa/acadêmica agendada",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "O salão corporativo da iFlytek / China Voice Valley exige agendamento prévio de visita técnica e não opera com bilheteria de turismo avulso."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.iflytek.com/",
+      "title": "Informações corporativas sobre o China Voice Valley e sala de exposições iFlytek em Hefei",
+      "publisher": "iFlytek / Hefei High-Tech Zone",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "foreign_visitor_access",
+        "reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

@@ -1,0 +1,875 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "songyuan",
+      "name": "Songyuan",
+      "zh": "松原",
+      "region_id": "JL"
+    },
+    {
+      "id": "mohe",
+      "name": "Mohe",
+      "zh": "漠河",
+      "region_id": "HL"
+    },
+    {
+      "id": "yichun",
+      "name": "Yichun",
+      "zh": "伊春",
+      "region_id": "HL"
+    },
+    {
+      "id": "yanji",
+      "name": "Yanji",
+      "zh": "延吉",
+      "region_id": "JL"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "JL-819",
+      "name": {
+        "pt": "Pesca Tradicional no Gelo do Lago Chagan (Temporada de Inverno até Fim de Fevereiro)",
+        "en": "Chagan Lake Winter Ice Fishing",
+        "zh": "查干湖冬捕",
+        "pinyin": "Chágànhú Dōngbǔ"
+      },
+      "entity_type": "event",
+      "region_id": "JL",
+      "city_id": "songyuan",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Patrimônio Imaterial Nacional da China no Lago Chagan (Songyuan, Jilin): pesca milenar sob quase 1 metro de gelo utilizando redes quilométricas tracionadas manualmente e por cabrestantes movidos a cavalos, ativa diariamente do fim de dezembro até o final de fevereiro.",
+      "description": "Enquanto a cerimônia de abertura e o leilão midiático do 'Primeiro Peixe' ocorrem no final de dezembro (~28/12), as operações cotidianas de perfuração do gelo, passagem das varas guia sob a lâmina gelada e içamento de toneladas de peixes por guinchos a cavalo prosseguem por cerca de 60 dias durante janeiro e fevereiro — oferecendo em fevereiro a oportunidade de observar a técnica tradicional em pleno inverno rigoroso (-20 a -30 °C) sem o tumulto extremo da abertura.",
+      "historical_context": "Derivada das tradições sazonais de pesca de inverno das estepes Khitan (Dinastia Liao) e Jurchen-Mongol na bacia do Rio Nen; reconhecida como Patrimônio Cultural Imaterial Nacional.",
+      "why_visit": "Combina etnografia viva de trabalho coletivo no gelo, engenharia artesanal de tração por cabrestante sob o gelo e paisagem desolada de inverno na estepe de Jilin dentro da janela da viagem de fevereiro de 2027.",
+      "personal_relevance": null,
+      "highlights": [
+        "Passagem de redes subglaciais tracionadas por cabrestantes a cavalo sob gelo espesso",
+        "Temporada regular ativa por todo o mês de fevereiro (menor lotação que na abertura de dezembro)",
+        "Frio severo da planície (-20 °C a -30 °C) com gastronomia local de peixe fresco de inverno"
+      ],
+      "categories": ["festivals", "society", "daily", "snow", "food"],
+      "tags": ["pesca-no-gelo", "patrimonio-imaterial", "lago-chagan", "fevereiro", "inverno-extremo"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 5.0,
+        "deep_dive": 8.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 150,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Operações diárias de pesca de inverno no gelo sujeitas às condições de espessura do gelo e clima (saídas matinais).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Sazonal (fim de dezembro a final de fevereiro); fevereiro corresponde à segunda metade e reta final da safra de pesca no gelo."],
+        "best_time": "Segunda ou terceira semana de fevereiro de 2027, confirmando localmente em Songyuan os horários exatos de puxada das redes.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.gojilin.gov.cn/",
+          "title": "Go Jilin & Harbin Ice Festival — Chagan Lake Winter Fishing Seasonal Window (Late Dec–Late Feb)",
+          "publisher": "Jilin Provincial Government / Reference",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "historical_context", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). O acesso às áreas abertas do lago/observação costuma variar entre gratuito e ingressos de parques/transporte local (~0–150 CNY); proteger eletrônicos contra frio extremo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-824",
+      "name": {
+        "pt": "Lago Jingpo no Inverno (Cascata Congelada Diaoshuilou e Pesca no Gelo · Mudanjiang)",
+        "en": "Jingpo Lake in Winter (Frozen Diaoshuilou Waterfall & Ice Fishing)",
+        "zh": "镜泊湖冬季（吊水楼冰瀑与冬捕）",
+        "pinyin": "Jìngpōhú Dōngjì"
+      },
+      "entity_type": "natural_area",
+      "region_id": "HL",
+      "city_id": "mudanjiang",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Maior lago de barragem vulcânica em altitude da China (formado por derrame basáltico há cerca de 10.000 anos ao sul de Mudanjiang), onde em fevereiro a Cachoeira Diaoshuilou congela em uma muralha azulada de gelo com saltos diários em águas abertas por mergulhadores de inverno ao lado de pesca tradicional sob o gelo.",
+      "description": "Em dezembro–fevereiro, as águas que caem da borda basáltica de Diaoshuilou solidificam-se em dezenas de metros de colunas e estalactites translúcidas sobre um caldeirão escuro mantido parcialmente descongelado pela turbulência térmica — onde mergulhadores locais executam saltos de penhasco a -25 °C enquanto o lago principal abriga redes de pesca sob o gelo.",
+      "historical_context": "Lago vulcânico formado por erupções basálticas do Holoceno no curso do Rio Mudanjiang; próximo também à antiga capital medieval do Reino de Bohai (Shangjing).",
+      "why_visit": "Une geologia vulcânica rara com espetáculo invernal radical de água congelada e mergulho extremo em fevereiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "Cachoeira basáltica Diaoshuilou transformada em paredão de gelo azulado no inverno",
+        "Lago de barragem lávica vulcânica + pesca tradicional sob o gelo até fevereiro",
+        "Acesso por trem-bala até Mudanjiang (~1h30 de Harbin) + ônibus/carro até o Portão Norte"
+      ],
+      "categories": ["geology", "snow", "nature", "photography", "contemplation"],
+      "tags": ["cascata-congelada", "lago-vulcanico", "mudanjiang", "fevereiro", "pesca-no-gelo"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 5.0,
+        "deep_dive": 7.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 100,
+        "maximum": 110,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Área cênica operacional ~08:00–17:00 no inverno (dezembro–fevereiro).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (dez–fev): cascata totalmente congelada; grandes puxadas de pesca dependem da espessura e segurança do gelo."],
+        "best_time": "Manhã ensolarada de fevereiro após pernoite em Mudanjiang.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Jingpo Lake Winter Guide — Frozen Diaoshuilou Waterfall, Hours & 100–110 CNY Entry",
+          "publisher": "Trip.com / Loongwander",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Evitar áreas não demarcadas do gelo; temperaturas rotineiras entre -20 °C e -30 °C."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-825",
+      "name": {
+        "pt": "Vale da Neve da China (Dongsheng) e Travessia Invernal de 15 km pelo Monte Yangcao",
+        "en": "China Snow Valley (Dongsheng Forest Farm) & Mount Yangcao Winter Traverse",
+        "zh": "中国雪谷（东升林场）与羊草山穿越",
+        "pinyin": "Zhōngguó Xuěgǔ (Dōngshēng Línchǎng)"
+      },
+      "entity_type": "trail",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Vila madeireira rústica (Dongsheng Forest Farm) na encosta norte do Monte Yangcao, menos comercial e muito mais silenciosa que a vizinha comercial 'Snow Town', ponto de partida da clássica travessia invernal de 15 km (5–7 h) por floresta subártica com até 1–3 m de neve em fevereiro.",
+      "description": "A ~5 h de transporte rodoviário desde Harbin, Dongsheng preserva casas rurais aquecidas por leitos de tijolo (kang) e entrada gratuita no vilarejo (a trilha pelo cume até o lado sul tem taxa ambiental de ~40 CNY, com opção de despacho da bagagem por ~50 CNY para caminhar leve ou usar trenó a cavalo/moto de neve em trechos íngremes). Em fevereiro, os pinheiros e bétulas exibem camadas espessas de geada e neve profunda a -15/-30 °C.",
+      "historical_context": "Antigo acampamento estatal de extração florestal (Dongsheng Linchang) nas Montanhas Zhangguangcai reconvertido após as restrições ao corte madeireiro na rota mais famosa de trekking de inverno do Nordeste.",
+      "why_visit": "Alternativa autêntica e rústica à supercomercializada Xuexiang, combinando arquitetura vernacular de madeira aquecida por kang, trilha subártica real de inverno e paisagem silenciosa.",
+      "personal_relevance": null,
+      "highlights": [
+        "Vilarejo rústico com entrada livre (sem ingresso pesado de entrada como em Xuexiang)",
+        "Travessia de 15 km pelo cume do Monte Yangcao (1–3 m de neve em fevereiro, taxa de trilha ~40 CNY)",
+        "Logística estabelecida de envio de malas (~50 CNY) entre pousadas antes da caminhada"
+      ],
+      "categories": ["snow", "nature", "mountains", "contemplation", "daily"],
+      "tags": ["snow-valley", "dongsheng", "trekking-inverno", "yangcaoshan", "fevereiro"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 5.0,
+        "recommended": 7.0,
+        "deep_dive": 14.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Vilarejo acessível 24h; travessia do Monte Yangcao recomendada apenas pela manhã para cruzar antes do escurecer.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Pico em dezembro–fevereiro (-15 °C a -30 °C no cume); exigir crampões simples (grampos), óculos escuros contra reflexo e aquecedores químicos para celular."],
+        "best_time": "Chegada a Dongsheng no dia anterior e subida ao Monte Yangcao pela manhã (~07:30–08:30) em fevereiro.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "China Snow Valley (Dongsheng) & Yangcaoshan Traverse — February Winter Trail & Fees",
+          "publisher": "Trip.com / Ctrip",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Se descer para o lado de Snow Town (Xuexiang), atentar que Xuexiang cobra ingresso próprio separado na saída/entrada sul."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-826",
+      "name": {
+        "pt": "Vila Ártica de Beijicun em Mohe (Extremo Norte da China sob -35 °C em Fevereiro)",
+        "en": "Mohe Arctic Village (Beijicun, Northernmost China in Winter)",
+        "zh": "漠河北极村",
+        "pinyin": "Mòhé Běijícūn"
+      },
+      "entity_type": "village",
+      "region_id": "HL",
+      "city_id": "mohe",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Vilarejo mais setentrional habitado da China (53°33'N, às margens congeladas do Rio Heilongjiang/Amur em frente à Sibéria russa), marcado por temperaturas de -30 a -40 °C em fevereiro, pôr do sol precoce entre 15:30 e 16:00 e arquitetura subártica em toras de madeira.",
+      "description": "Situada a ~75–80 km da estação ferroviária de Mohe (acesso via trem noturno `K7041` desde Harbin + traslado de 2h), a vila (68 CNY) simboliza a fronteira extrema norte do território chinês, reunindo o Correio Mais ao Norte da China, o marco geomântico do extremo norte sobre o Rio Amur congelado e a experiência cotidiana de adaptação humana ao frio subártico severo.",
+      "historical_context": "Povoamento fronteiriço da região de Xing'an/Grande Khingan ligado historicamente às rotas da corrida do ouro no Rio Amur (século XIX), guarnições de fronteira e extração florestal da era moderna.",
+      "why_visit": "Experiência física e existencial de limite geográfico em fevereiro: a Sibéria do outro lado do rio congelado, silêncio subártico e dias curtíssimos de inverno.",
+      "personal_relevance": null,
+      "highlights": [
+        "Latitude ~53°33'N: extremo norte da China diante da Sibéria pelo Rio Heilongjiang/Amur congelado",
+        "Pôr do sol em fevereiro por volta das 15:30–16:00 com temperaturas de -30 °C a -40 °C",
+        "Ingresso de entrada ~68 CNY (meia para estudantes/60–64; grátis 65+)"
+      ],
+      "categories": ["snow", "nature", "contemplation", "daily", "photography"],
+      "tags": ["extremo-norte", "mohe", "siberia-fronteira", "frio-extremo", "fevereiro"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 6.0,
+        "recommended": 12.0,
+        "deep_dive": 24.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 68,
+        "maximum": 68,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Área do vilarejo aberta 24h; pontos internos (como o Correio Mais ao Norte) ~08:30–17:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (jan–fev): escurece às 15:30–16:00; concentrar passeios externos entre 09:00 e 15:00 e levar baterias aquecidas junto ao corpo."],
+        "best_time": "Chegada matinal pelo trem K7041 em fevereiro, planejando 2 dias inteiros por conta da luz curta e distâncias.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.mohe.gov.cn/",
+          "title": "Mohe Municipal Government & Klook — Beijicun Arctic Village 68 CNY Entry & February Daylight Guide",
+          "publisher": "Mohe Government / Klook",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Ônibus locais no inverno circulam em poucos horários (~25–30 CNY) entre a cidade de Mohe (Xilinji) e Beijicun (~75–80 km)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-827",
+      "name": {
+        "pt": "Floresta Primitiva de Pinheiros Coreanos de Wuying na Neve (Pequeno Khingan · Yichun)",
+        "en": "Wuying National Forest Park (Korean Pine Forest in Winter, Yichun)",
+        "zh": "伊春五营国家森林公园（红松林海冬季）",
+        "pinyin": "Yīchūn Wǔyíng Guójiā Sēnlín Gōngyuán"
+      },
+      "entity_type": "natural_area",
+      "region_id": "HL",
+      "city_id": "yichun",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Maior reserva primitiva contínua de pinheiro-coreano (Pinus koraiensis) da Ásia nas Montanhas do Pequeno Khingan (Yichun, antiga capital madeireira estatal da China), oferecendo passarelas de madeira silenciosas na floresta nevada em fevereiro e memória das antigas linhas florestais de bitola estreita.",
+      "description": "Enquanto o Museu Florestal de Yichun documenta a história social dos acampamentos de lenhadores (cabanas mukeleng e ferrovias florestais de bitola estreita antes da proibição nacional de corte), o Parque de Wuying permite caminhar em pleno inverno entre pinheiros seculares cobertos de neve até o Lago congelado Tianci e observar pequenas locomotivas florestais preservadas.",
+      "historical_context": "Coração histórico da Longjiang Forest Industry Group (森工), onde a transição ecológica pós-proibição do desmatamento transformou antigas reservas de madeira em parques florestais de inverno.",
+      "why_visit": "Paisagem de taiga silenciosa radicalmente diferente de qualquer floresta brasileira, articulada diretamente à história do ciclo extrativo-florestal da Manchúria.",
+      "personal_relevance": null,
+      "highlights": [
+        "Floresta primitiva secular de pinheiros-coreanos (Pinus koraiensis) coberta de neve em fevereiro",
+        "Articulação direta com a história ferroviária florestal de bitola estreita do Pequeno Khingan",
+        "Acessível no inverno (~08:00–16:30) ou via conexões turísticas do trem Lindu Hao desde Harbin"
+      ],
+      "categories": ["nature", "snow", "contemplation", "industry", "photography"],
+      "tags": ["taiga", "pequeno-khingan", "yichun", "ferrovia-florestal", "silencio"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno: diariamente ~08:00–16:30 (chegar de manhã antes da queda térmica das 16:00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Dezembro a fevereiro: pico de neve e geada nos pinheiros do Pequeno Khingan (-20 a -30 °C); transporte público rural escasso no inverno (preferir traslado/táxi desde Yichun ou pacote do trem Lindu Hao)."],
+        "best_time": "Manhã entre 09:00 e 14:00 em fevereiro.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Wuying National Forest Park (Yichun) — Winter Schedule 08:00–16:30 & Korean Pine Trails",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Faixa de custo aproximada para entrada de inverno + traslado interno."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-820",
+      "name": {
+        "pt": "Parque Folclórico Coreano-Chinês de Yanji no Inverno (Prefeitura Autônoma de Yanbian)",
+        "en": "China Korean Folk Custom Park (Yanji, Winter)",
+        "zh": "中国朝鲜族民俗园",
+        "pinyin": "Zhōngguó Cháoxiǎnzú Mínsúyuán"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "JL",
+      "city_id": "yanji",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Vila arquitetônica tradicional de pátios e telhados curvos da minoria coreano-chinesa (Chaoxianzu) em Yanji (fronteira Jilin–Coreia do Norte), combinando arquitetura rural de inverno iluminada à noite com a vibrante cultura gastronômica e bilíngue coreano-mandarim de Yanbian.",
+      "description": "Localizado na capital da Prefeitura Autônoma Coreana de Yanbian (acessível por trem-bala de Changchun ou a partir do Monte Changbai), o parque reproduz em escala real conjuntos habitacionais tradicionais coreanos com lareiras/ondol e pátios cobertos de neve, oferecendo visitação noturna no inverno até as 20:00 por 30 CNY. Serve também de base cultural antes ou depois de explorar mercados de manhã e culinária coreano-dongbei de Yanji.",
+      "historical_context": "Yanbian abriga desde o final do século XIX e início do século XX a maior comunidade étnica coreana da China (Chaoxianzu), com identidade linguística, arquitetônica e culinária própria dentro do mosaico da Manchúria.",
+      "why_visit": "Expande o repertório cultural da Manchúria além do eixo russo-japonês-han, cobrindo a identidade fronteiriça coreano-chinesa de Yanji em operação confirmada de inverno até 20:00.",
+      "personal_relevance": null,
+      "highlights": [
+        "Arquitetura tradicional coreano-chinesa sob neve com iluminação noturna de inverno até 20:00",
+        "Porta de entrada para a cultura bilíngue (coreano/chinês) e gastronomia de Yanbian (sopa de peixe picante, macarrão frio no inverno, kimchi local)",
+        "Ingresso acessível (30 CNY adulto; 15 CNY meia-entrada)"
+      ],
+      "categories": ["society", "architecture", "daily", "food", "snow", "night"],
+      "tags": ["yanji", "yanbian", "chaoxianzu", "cultura-coreana", "inverno-noturno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno: diariamente 09:00–20:00 (última entrada 19:30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno: pátios nevados com iluminação noturna até 20:00."],
+        "best_time": "Fim de tarde entrando antes do pôr do sol para ver telhados na neve e a iluminação noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "China Korean Folk Custom Park (Yanji) — Winter Hours 09:00–20:00 & 30 CNY Ticket",
+          "publisher": "Lyriktrip / Qunar",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Aluguel de trajes típicos e ensaios fotográficos são cobrados à parte (~50–150+ CNY)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-823",
+      "name": {
+        "pt": "Cultura dos Grandes Banhos Públicos de Inverno do Nordeste ('Dongbei Xiyu' · Shenyang)",
+        "en": "Northeastern Public Bathhouse Culture (Dongbei Xiyu · e.g., Qinghe Peninsula Shenyang)",
+        "zh": "东北洗浴文化（沈阳清河半岛等大型温泉洗浴中心）",
+        "pinyin": "Dōngběi Xǐyù Wénhuà"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "LN",
+      "city_id": "shenyang",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Instituição social e arquitetônica singular de inverno na Manchúria (especialmente Shenyang, 'capital dos banhos públicos da China'): megacomplexos 24 horas que evoluíram de casas de banho operárias de fábrica para palácios comunitários com termas, esfoliação tradicional (zaojin), saunas de barro/sal (hanzheng), áreas de descanso com pijamas padronizados e gastronomia noturna.",
+      "description": "Enquanto no inverno externo as ruas atingem -20 °C, moradores passam 6 a 12 horas — ou pernoitam — em megacasa de banhos como o Qinghe Peninsula Hot Spring Resort (Shenyang). O ritual divide-se em zona termal segregada por gênero (nudez obrigatória nas piscinas após higienização prévia, além da vigorosa esfoliação 'cuozao/zaojin') e amplos andares unissex onde todos vestem pijamas iguais para ler, suar em domos térmicos, comer espetos e descansar até em salões compartilhados.",
+      "historical_context": "Descendente direto das grandes casas de banho coletivas das fábricas estatais do Nordeste nos anos 1950–1980 (quando casas operárias não tinham chuveiro individual aquecido), transformado pós-anos 2000 em fenômeno de lazer e convivência de inverno sem paralelo no mundo.",
+      "why_visit": "Observação antropológica e relaxamento físico real após dias congelantes de exploração na Manchúria: permite compreender como o frio extremo e a cultura fabril moldaram uma instituição social única.",
+      "personal_relevance": null,
+      "highlights": [
+        "Continuidade sociológica dos antigos banhos coletivos das fábricas do Nordeste aos megacomplexos atuais 24h",
+        "Ritual completo: piscinas termais segregadas + esfoliação tradicional (cuozao) + salões unissex com pijama padronizado",
+        "Complexos 24h em Shenyang permitem pernoite em salões de descanso mediante apresentação de passaporte (~179–269 CNY)"
+      ],
+      "categories": ["society", "daily", "food", "popular", "night"],
+      "tags": ["dongbei-xiyu", "banhos-publicos", "cultura-operaria", "shenyang", "24h", "inverno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 5.0,
+        "deep_dive": 10.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 179,
+        "maximum": 269,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Mega-complexos como Qinghe Peninsula funcionam 24h no inverno (piscinas/áreas aquáticas ~09:00–22:00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (fev–mar): auge da frequência local e opção útil inclusive para descansar de madrugada após trens/chegadas tardias."],
+        "best_time": "Fim de tarde/noite após caminhada congelante por Shenyang ou chegada noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Shenyang Qinghe Peninsula & Dongbei Xiyu Bathhouse Culture — 24h Hours & 179–269 CNY Guide",
+          "publisher": "Bendibao / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.foreign_visitor_access"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Nudez é padrão nas áreas de piscina segregadas por sexo; passaporte físico obrigatório para pernoite; gastos internos registrados em pulseira."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-828",
+      "name": {
+        "pt": "Mercado Matinal de Inverno da Rua Hongzhuan (05h30 sob -20 °C em Harbin)",
+        "en": "Hongzhuan Street Morning Market (Harbin Daoli)",
+        "zh": "哈尔滨红专街早市",
+        "pinyin": "Hā'ěrbīn Hóngzhuānjiē Zǎoshì"
+      },
+      "entity_type": "market",
+      "region_id": "HL",
+      "city_id": "harbin",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Vibrante mercado popular de madrugada no coração histórico de Daoli (entre as ruas Tongjiang e Jingwei, a passos da Rua Central em Harbin), operando das 05:00 às 09:30 sob temperaturas abaixo de -20 °C em meio a nuvens espessas de vapor de sopas ferventes, pãezinhos de soja glutinosa (niandoubao) e frutas congeladas naturalmente ao ar livre (dongli).",
+      "description": "Em fevereiro, antes mesmo do amanhecer, dezenas de barracas aquecidas por fogareiros de rua servem caldo de carneiro apimentado (yangzatang), bolinhos doces fritos (youzhagao), tofu quente com molho umami (doufunao), pãezinhos de feijão amarelo pegajoso (niandoubao) e peras e caquis congelados ao relento (dongli / dongshizi) — transformados por ciclos de congelamento noturno em sobremesas negras e suculentas por dentro.",
+      "historical_context": "Tradição de mercados matinais populares de inverno do Nordeste onde o próprio clima subzero funciona como câmara frigorífica natural ao ar livre para conservar carnes, peixes, dumplings e frutas.",
+      "why_visit": "Imersão sensorial autêntica e barata (~15–40 CNY em comida) na vida cotidiana de Harbin antes das 08:30 da manhã.",
+      "personal_relevance": null,
+      "highlights": [
+        "Contraste visual e térmico único: nuvens de vapor de caldeirões ferventes a -20 °C ao amanhecer",
+        "Degustação de especialidades dongbei de inverno: niandoubao, yangzatang, youzhagao e peras congeladas dongli",
+        "Localização imediata em Daoli ao lado da Nova Sinagoga (HL-821) e da Catedral de Santa Sofia (HL-822)"
+      ],
+      "categories": ["markets", "food", "daily", "snow", "photography"],
+      "tags": ["mercado-matinal", "madrugada", "harbin", "dongbei", "inverno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente ~05:00–09:30 (auge entre 06:00 e 08:30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (fev–mar): frio intenso matinal exigindo botas antiderrapantes, luvas térmicas e celular protegido junto ao corpo."],
+        "best_time": "Chegar entre 06:30 e 07:30 antes de os feirantes desmontarem às 09:00.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.globaltimes.cn/",
+          "title": "Global Times & Trip.com — Harbin Hongzhuan Morning Market 05:00–09:30 & Winter Delicacies",
+          "publisher": "Global Times / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Entrada livre na rua; gasto típico de café da manhã 15–40 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-821",
+      "name": {
+        "pt": "Parque Florestal Nacional de Jingyuetan no Inverno (Trilhas na Neve, Museu Vasa e Esqui · Changchun)",
+        "en": "Changchun Jingyuetan National Forest Park in Winter (Vasa Skiing & Forest)",
+        "zh": "长春净月潭国家森林公园（冬季与瓦萨博物馆）",
+        "pinyin": "Chángchūn Jìngyuètán"
+      },
+      "entity_type": "park",
+      "region_id": "JL",
+      "city_id": "changchun",
+      "base_city_id": "changchun",
+      "parent_id": null,
+      "summary": "Imensa floresta plantada de coníferas em torno do reservatório glacial de Changchun (30 CNY), sede anual em janeiro da etapa chinesa da maratona sueca de esqui cross-country Vasaloppet e mantendo em fevereiro trilhas florestais nevadas, Museu gratuito da Cultura Vasa e pistas de esqui acessíveis por metrô/VLT urbano.",
+      "description": "Originalmente construída em 1934 como barragem de abastecimento hídrico e proteção ambiental de Xinjing — reflorestada continuamente ao longo do século XX até formar a maior floresta artificial da Ásia adjacente a uma capital — a área de Jingyuetan transforma-se no inverno em um silencioso labirinto de pinheiros sob neve com o Museu Vasa gratuito, esculturas monumentais de neve e estação de esqui recreativa (09:00–16:00).",
+      "historical_context": "Nasceu como reservatório hidráulico em 1934 e consolidou a partir de 2003 a parceria sino-sueca da prova Vasaloppet de esqui nórdico em Changchun.",
+      "why_visit": "Respiro de natureza subártica silenciosa e esportes de neve acessível por transporte urbano dentro de Changchun, equilibrando a visita aos museus industriais e de Manchukuo.",
+      "personal_relevance": null,
+      "highlights": [
+        "Maior floresta artificial de coníferas adjacente a uma metrópole na Ásia (origem hidráulica de 1934)",
+        "Museu gratuito do Festival Vasa (Vasaloppet China) e trilhas de esqui nórdico ativas em fevereiro",
+        "Ingresso acessível do parque (30 CNY adulto; VLT/ônibus internos 10–20 CNY)"
+      ],
+      "categories": ["nature", "snow", "contemplation", "festivals"],
+      "tags": ["jingyuetan", "vasaloppet", "floresta-inverno", "esqui", "changchun"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 170,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Parque: 06:00–19:00 (bilheterias/serviços ~08:30–16:30); Estação de esqui: 09:00–16:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Inverno (dez–fev): floresta totalmente nevada e pistas ativas (prova principal da Vasaloppet ocorre no início de janeiro)."],
+        "best_time": "Manhã ensolarada de fevereiro chegando cedo pela linha ligeira de trem urbano de Changchun.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ijingyuetan.com/",
+          "title": "Jingyuetan National Forest Park Official Site — Winter Hours, 30 CNY Park Ticket & Vasa Skiing",
+          "publisher": "Jingyuetan Scenic Area",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.seasonality"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha I Manchúria de Inverno (G3-B004). Ingresso do parque 30 CNY; esqui opcional ~120–140 CNY por 3 horas com equipamento."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-021",
+      "origin": "JL-819",
+      "target": "HL-824",
+      "kind": "same_theme",
+      "note": "Duas expressões vivas da pesca tradicional sob o gelo no inverno da Manchúria (Lago Chagan em Songyuan e Lago Jingpo em Mudanjiang)."
+    },
+    {
+      "id": "rel-gem03-022",
+      "origin": "HL-828",
+      "target": "HL-821",
+      "kind": "nearby",
+      "note": "A Rua Hongzhuan (mercado matinal das 05:00–09:30) corta diretamente entre a Rua Tongjiang e a Rua Jingwei ao lado da Nova Sinagoga de Harbin."
+    },
+    {
+      "id": "rel-gem03-023",
+      "origin": "HL-824",
+      "target": "HL-815",
+      "kind": "nearby",
+      "note": "Ambos acessíveis a partir do polo ferroviário de Mudanjiang, permitindo combinar o depósito russo de 1903 com a cascata congelada de Jingpo."
+    },
+    {
+      "id": "rel-gem03-024",
+      "origin": "HL-825",
+      "target": "HL-001",
+      "kind": "same_theme",
+      "note": "Contraste direto na experiência de neve de Heilongjiang: o parque monumental urbano de gelo em Harbin vs. a travessia rústica subártica por Dongsheng."
+    },
+    {
+      "id": "rel-gem03-025",
+      "origin": "JL-821",
+      "target": "JL-813",
+      "kind": "same_historical_period",
+      "note": "O reservatório de Jingyuetan (1934) e a Estação de Tratamento de Água (1932) nasceram integrados ao mesmo sistema hidráulico urbano da Changchun dos anos 1930."
+    },
+    {
+      "id": "rel-gem03-026",
+      "origin": "LN-823",
+      "target": "LN-001",
+      "kind": "related_to",
+      "note": "A cultura contemporânea de banhos 24h do Nordeste (Dongbei Xiyu) descende sociologicamente dos grandes complexos de banho das fábricas pesadas de Tiexi."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-manchuria-deep-winter",
+      "name": "Manchúria Congelada em Fevereiro: Pesca no Gelo, Taiga, Ártico e Banhos Públicos",
+      "kind": "seasonal",
+      "members": ["HL-001", "HL-812", "HL-813", "HL-814", "HL-824", "HL-825", "HL-826", "HL-827", "HL-828", "JL-005", "JL-811", "JL-819", "JL-820", "JL-821", "LN-823"]
+    }
+  ]
+}

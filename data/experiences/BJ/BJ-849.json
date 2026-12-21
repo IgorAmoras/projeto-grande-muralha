@@ -52,15 +52,15 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 15,
+    "minimum": 0,
     "maximum": 15,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00; férias de inverno/feriados podem manter aberto às segundas conforme aviso)",
     "closed_days": [
-      "segunda-feira (exceto feriados e férias escolares)"
+      "Segunda-feira (exceto férias/feriados conforme aviso anual)"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.gmc.org.cn/",
@@ -98,13 +98,26 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.gmc.org.cn/",
+      "title": "Tarifa de 15 CNY, horário 09:00–16:30 e regra de fechamento às segundas (flexibilizada em férias)",
+      "publisher": "Geological Museum of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 15 Yangrou Hutong, Xisi, Xicheng (Metrô Linha 4 Estação Xisi). Ingresso adulto 15 CNY (WeChat 中国地质博物馆 ou guichê presencial com passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Dimensão B3 (2026-12-21): Ingresso regular adulto 15 CNY; reserva prévia pela conta oficial WeChat '中国地质博物馆'."
   ],
   "active": true
 }

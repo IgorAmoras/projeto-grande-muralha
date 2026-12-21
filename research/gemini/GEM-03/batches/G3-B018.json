@@ -1,0 +1,729 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "xingan",
+      "name": "Xing'an (Guilin)",
+      "zh": "兴安",
+      "region_id": "GX"
+    },
+    {
+      "id": "putian",
+      "name": "Putian",
+      "zh": "莆田",
+      "region_id": "FJ"
+    },
+    {
+      "id": "lishui",
+      "name": "Lishui",
+      "zh": "丽水",
+      "region_id": "ZJ"
+    },
+    {
+      "id": "huaian",
+      "name": "Huai'an",
+      "zh": "淮安",
+      "region_id": "JS"
+    },
+    {
+      "id": "jingyang",
+      "name": "Jingyang (Xianyang)",
+      "zh": "泾阳",
+      "region_id": "SN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "GX-813",
+      "name": {
+        "pt": "Canal Lingqu da Dinastia Qin (214 a.C. · Xing'an)",
+        "zh": "桂林兴安灵渠",
+        "en": "Lingqu Canal (Xing'an, 214 BCE)",
+        "pinyin": "Guilin Xing'an Lingqu"
+      },
+      "entity_type": "site",
+      "region_id": "GX",
+      "city_id": "xingan",
+      "base_city_id": "guilin",
+      "parent_id": null,
+      "summary": "Mais antigo canal de contorno do mundo (214 a.C.) ainda em operação, ligando artificialmente as bacias do Rio Yangtzé (Xiang) e do Rio das Pérolas (Li) por partidor hidráulico em 'boca de arado' e 36 comportas antigas.",
+      "description": "Mandado construir por Qin Shi Huang em 214 a.C. para sustentar logística militar rumo a Lingnan, resolveu o cruzamento do divisor de águas entre os rios Xiang (bacia do Yangtzé) e Li (bacia do Pérola): o dique de pedra 'Huazui' (arado de água) divide o fluxo do Xiang em proporção controlada 7:3 entre Canal Norte e Canal Sul, usando vertedouros curvos ('Big/Small Tianping') para sangrar cheias e sucessivas eclusas primitivas de comporta ('Doumen') para vencer a declividade.",
+      "historical_context": "Ao lado de Dujiangyan e do Canal Zhengguo, compõe o trio fundador da grande engenharia hidráulica estatal Qin do século III a.C.",
+      "why_visit": "Qual engenheiro ou viajante imagina navegar ou percorrer a pé uma interligação artificial entre duas bacias continentais construída no século III a.C. com comportas de equilíbrio ainda visíveis?",
+      "personal_relevance": "Sistema hidráulico de divisão proporcional de fluxo ('70/30 feedforward + overflow regulation') do século III a.C.",
+      "highlights": [
+        "Partidor de fluxo em 'arado de pedra' Huazui e vertedouros duplos Tianping",
+        "Restos das antigas comportas em sequência ('Doumen') precursoras das eclusas modernas",
+        "Acesso fácil por trem regional a partir de Guilin"
+      ],
+      "categories": [
+        "engineering",
+        "ancient_history",
+        "imperial",
+        "science",
+        "nature"
+      ],
+      "tags": [
+        "灵渠",
+        "Qin Shi Huang",
+        "Dujiangyan",
+        "hidráulica antiga"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 45,
+        "maximum": 125,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente ~08:30–17:00",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): vazão menor torna toda a alvenaria submersa dos partidores e comportas bem mais legível."
+        ],
+        "best_time": "Manhã clara em fevereiro partindo de trem de Guilin até Xing'an Norte",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários (08:30–17:00), ingresso base (~45 CNY) e combo fluvial (~125 CNY) do Canal Lingqu",
+          "publisher": "CITS Guilin / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Visita a pé cobre perfeitamente os mecanismos hidráulicos sem necessidade do pacote de barco (~125 CNY)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "FJ-816",
+      "name": {
+        "pt": "Barragem Histórica Anti-Salinidade de Mulanbei (Putian · 1083)",
+        "zh": "福建莆田木兰陂",
+        "en": "Mulanbei Irrigation Weir (Putian, 1083)",
+        "pinyin": "Putian Mulanbei"
+      },
+      "entity_type": "site",
+      "region_id": "FJ",
+      "city_id": "putian",
+      "base_city_id": "quanzhou",
+      "parent_id": null,
+      "summary": "Barragem de alvenaria de granito da Dinastia Song do Norte (concluída em 1083 após dois fracassos) projetada para barrar simultaneamente a intrusão da maré salgada do Pacífico e irrigar a planície costeira de Putian por mais de 940 anos.",
+      "description": "Em Putian (Fujian), antes de 1083 as marés oceânicas invadiam o Rio Mulan inutilizando o vale agrícola, e duas tentativas anteriores haviam sido destruídas pelas enchentes de tufão. A solução do engenheiro Song Li Hong e aliados deslocou o açude rio acima para apoio em fundação rochosa granítica sólida com 32 vãos em 'peito de ganço' (entalhes duplos encaixados por ferro fundido) e comportas manuais de madeira regulando descarga doce versus retenção marinha.",
+      "historical_context": "Reconhecida internacionalmente (Patrimônio Mundial da Engenharia de Irrigação ICID) e operante continuamente desde 1083 d.C.",
+      "why_visit": "Problema clássico de controle bi-direcional estuarino: conter água doce na seca e sangrar cheias sem romper sob maré oceânica — tudo em blocos de granito encaixados há quase mil anos e acesso grátis 24h.",
+      "personal_relevance": "Caso exemplar da 'China Antes da Eletricidade': barreira mecânica estuarina com mais de 940 anos de operação ativa.",
+      "highlights": [
+        "32 pilares de granito com encaixe trava-peito sem argamassa moderna de cimento",
+        "Sistema milenar de bloqueio à salinização costeira e irrigação contínua",
+        "Acesso gratuito 24 horas entre Quanzhou e Fuzhou"
+      ],
+      "categories": [
+        "engineering",
+        "science",
+        "ancient_history",
+        "nature"
+      ],
+      "tags": [
+        "木兰陂",
+        "Dinastia Song",
+        "Putian",
+        "hidráulica costeira"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.25,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Área do açude e parque abertos gratuitamente 24h (memorial anexo em horário comercial diurno)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): clima ameno em Fujian; nível baixo facilita observar os degraus hidráulicos da alvenaria Song."
+        ],
+        "best_time": "Manhã ou fim de tarde combinada com deslocamento no corredor ferroviário costeiro Fuzhou–Quanzhou–Xiamen",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Gratuidade e visitação diurna/24h da barragem histórica Mulanbei em Putian",
+          "publisher": "Trip.com / Heritage ICID Records",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Acesso gratuito direto sem ingressos para a estrutura da barragem."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-821",
+      "name": {
+        "pt": "Sistema Hidráulico em Arco Tongjiyan (Lishui · 505 d.C.)",
+        "zh": "浙江丽水通济堰",
+        "en": "Tongjiyan Arch-Dam Irrigation System (505 CE)",
+        "pinyin": "Lishui Tongjiyan"
+      },
+      "entity_type": "site",
+      "region_id": "ZJ",
+      "city_id": "lishui",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Mais antiga barragem em arco conhecida no mundo (505 d.C., Dinastias do Sul) ainda em serviço no Rio Songyin — e o mais antigo viaduto aqueduto documentado cruzando um ribeirão em ângulo tridimensional.",
+      "description": "Situada em Bihu (distrito de Liandu, Lishui, inserida no complexo Guyan Huaxiang), a barragem de pedra de 275 m de extensão curva-se em arco montante para distribuir empuxo contra as encostas, enquanto suas tomadas conduzem a água através de um 'aqueduto-ponte de pedra' tridimensional ('Shihan') que passa por cima de outro curso d'água sem misturar sedimentos nem fluxos. Estelas de regulamentos hídricos Tang/Song detalham distribuição equitativa e manutenção comunitária.",
+      "historical_context": "Construída originalmente em 505 d.C. por Zhan Nanzhao e Si Mabiao na Dinastia Liang, com estelas de gestão hidráulica imperial subsequentes ainda erguidas no local.",
+      "why_visit": "Une dois marcos mundiais de mecânica estrutural e hidráulica antiga: barragem em arco de 505 d.C. e cruzamento elevado de canais ('grade separation') muito antes das ferrovias.",
+      "personal_relevance": "Forte apelo de engenharia civil histórica combinada a vilarejo silencioso fora da rota clássica de Hangzhou.",
+      "highlights": [
+        "Barragem em arco de alvenaria de 505 d.C. ainda desviando água na estação agrícola",
+        "Viaduto aqueduto antigo ('Shihan') cruzando um riacho natural sem misturar correntes",
+        "Estelas Song de regulamentação pública da água in situ"
+      ],
+      "categories": [
+        "engineering",
+        "ancient_history",
+        "science",
+        "architecture"
+      ],
+      "tags": [
+        "通济堰",
+        "barragem em arco",
+        "505 d.C.",
+        "Lishui"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente 08:00–17:00 (integrado ao setor Guyan Huaxiang)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; névoa matinal invernal no rio Oujiang cria atmosfera pictórica tranquila."
+        ],
+        "best_time": "Manhã em dias úteis a partir de Lishui (trem-bala desde Hangzhou/Wenzhou)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários (08:00–17:00) e ingresso integrado (~50 CNY com barco) para o sistema Tongjiyan em Lishui",
+          "publisher": "Trip.com / Heritage ICID",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Acesso vinculado ao bilhete da zona cênica Guyan Huaxiang (~50 CNY incluindo balsa de travessia)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-825",
+      "name": {
+        "pt": "Canal Zhengguo e Cânion do Rio Jing (Jingyang · 246 a.C.)",
+        "zh": "陕西泾阳郑国渠",
+        "en": "Zhengguo Canal Scenic & Hydraulic Site (246 BCE)",
+        "pinyin": "Shaanxi Jingyang Zhengguoqu"
+      },
+      "entity_type": "site",
+      "region_id": "SN",
+      "city_id": "jingyang",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Obra estratégica do engenheiro hidráulico Zheng Guo em 246 a.C. — originalmente concebida pelo Estado de Han para drenar recursos de Qin, acabou fertilizando 2,8 milhões de mu em Guanzhong e viabilizando a unificação imperial.",
+      "description": "No cânion profundo onde o Rio Jing rompe o planalto rochoso ao norte de Xi'an (Jingyang), o sítio documenta o 'canal-mãe' cavado por dez anos entre 246 e 236 a.C. com engenhosa tomada oblíqua aproveitando o silte rico em fertilizantes naturais do rio — complementado ao longo de dois milênios pelos canais sucessores Baiqu e Longdong ao longo da encosta calcária.",
+      "historical_context": "Episódio célebre das Memórias Históricas (Shiji) de Sima Qian: o projeto hidráulico que paradoxalmente garantiu o superávit agrícola da Dinastia Qin em Shaanxi.",
+      "why_visit": "Reúne geopolítica da unificação Qin, tomada de água carregada de sedimentos férteis sem entupimento imediato da rede e formação espetacular de cascatas congeladas no desfiladeiro em fevereiro.",
+      "personal_relevance": "Leitura estratégica do controle de recursos hídricos como base material do poder político imperial de Qin.",
+      "highlights": [
+        "Sucessão histórica das tomadas de água Qin (Zhengguo), Han (Baiqu) e modernas no mesmo cânion",
+        "Sítio geotérmico/cárstico com cascatas congeladas no desfiladeiro em fevereiro",
+        "A cerca de 1 hora ao norte de Xi'an, com tarifa de baixa temporada no inverno"
+      ],
+      "categories": [
+        "engineering",
+        "ancient_history",
+        "politics",
+        "geology",
+        "nature"
+      ],
+      "tags": [
+        "郑国渠",
+        "Dinastia Qin",
+        "Sima Qian",
+        "Shaanxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diurno no inverno (08:30–17:00; sujeito a eventuais ajustes de segurança em nevascas)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): vigora tarifa de baixa temporada (~50–60 CNY + ônibus interno obrigatório ~30 CNY) com cascatas geladas no cânion do rio Jing."
+        ],
+        "best_time": "Manhã ensolarada em fevereiro para evitar vento sombreado tardio no fundo do cânion",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.snjingyang.gov.cn/",
+          "title": "Governo de Jingyang — tabela de baixa temporada (dez–fev) do Canal Zhengguo (~50–60 CNY + ônibus)",
+          "publisher": "Governo de Jingyang / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Ônibus interno do parque (~30 CNY) é indispensável devido à extensão ao longo do cânion."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HA-817",
+      "name": {
+        "pt": "Barragem e Projeto Hidráulico Xiaolangdi no Rio Amarelo (Luoyang)",
+        "zh": "洛阳黄河小浪底水利枢纽",
+        "en": "Yellow River Xiaolangdi Dam & Hydraulic Hub",
+        "pinyin": "Huanghe Xiaolangdi Shuili Shuniu"
+      },
+      "entity_type": "monument",
+      "region_id": "HA",
+      "city_id": "luoyang",
+      "base_city_id": "luoyang",
+      "parent_id": null,
+      "summary": "Obra hidromecânica monumental ao norte de Luoyang encarregada de regular o fluxo sedimentar extremo do Rio Amarelo ('Diaoshui Diaosha' — lavagem de assoreamento no verão e reservatório calmo em fevereiro).",
+      "description": "Situada na última garganta antes da Planície do Norte da China (40 km ao norte de Luoyang), essa barragem de enrocamento de 154 m de altura resolve um dos problemas mais extremos da engenharia civil mundial: gerir o rio mais carregado de silte sólido do planeta sem que o reservatório assoreie por completo. O complexo possui galerias subterrâneas de turbinas e túneis de descarga de areia monumental.",
+      "historical_context": "Concluída entre 1994 e 2001 como projeto estratégico nacional no médio-baixo curso do Rio Amarelo.",
+      "why_visit": "Mesmo sem as espetaculares descargas turbilhonadas de areia ('Diaoshui Diaosha', exclusivas de junho–julho), fevereiro oferece tarifa reduzida (40 CNY), escala colossal sobre a garganta e zero multidões junto às estruturas de descarga.",
+      "personal_relevance": "Forte paralelo de engenharia de controle sedimentar com a Bacia das Três Gargantas — aqui o desafio não é só energia, mas transporte bifásico sólido-líquido.",
+      "highlights": [
+        "Escala monumental da barragem na última garganta antes da planície norte-chinesa",
+        "Engenharia específica de descarga de areia e regulação sedimentar do Rio Amarelo",
+        "Tarifa reduzida de baixa temporada em fevereiro (40 CNY vs 60 CNY no pico)"
+      ],
+      "categories": [
+        "engineering",
+        "architecture",
+        "industry",
+        "nature"
+      ],
+      "tags": [
+        "小浪底",
+        "Rio Amarelo",
+        "engenharia sedimentar",
+        "Luoyang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente 08:00–17:30",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "CRÍTICO EM FEVEREIRO: estação seca ('kushuiqi') — NÃO ocorrem descargas gigantescas de jatos de lama (só vistas em jun–jul na janela anual de Diaoshui Diaosha); tarifa cai para 40 CNY."
+        ],
+        "best_time": "Manhã clara em dia útil partindo de Luoyang",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Operação de inverno (08:00–17:30, tarifa reduzida 40 CNY nov–fev) e sazonalidade do Diaoshui Diaosha em Xiaolangdi",
+          "publisher": "Baidu Travel / Ctrip",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Transparência sazonal essencial: não esperar os famosos jatos amarelos de lavagem de silte em fevereiro."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-823",
+      "name": {
+        "pt": "Complexo Hidráulico Qingkou e Museu do Transporte Imperial por Canal Caoyun (Huai'an)",
+        "zh": "淮安清口枢纽遗产区与中国漕运博物馆",
+        "en": "Qingkou Hydraulic Complex & China Canal Transport Museum (Huai'an)",
+        "pinyin": "Huai'an Qingkou Shuniu yu Caoyun Bowuguan"
+      },
+      "entity_type": "site",
+      "region_id": "JS",
+      "city_id": "huaian",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Centro de comando hidráulico e tributário do Grande Canal Ming–Qing onde engenheiros de Pan Jixun desenvolveram a estratégia 'conter água limpa do Rio Huai para varrer a lama do Rio Amarelo'.",
+      "description": "Em Huai'an ('Capital do Grande Canal' onde residiu o Superintendente-Geral do Transporte de Grãos Imperiais — Caoyun Zongdu), o sítio reúne o parque arqueológico-hidráulico da antiga interseção tripla entre o Rio Amarelo antigo, o Rio Huai e o Grande Canal (Complexo Qingkou / Grandes Diques de Hongze e diques guia de alvenaria) e o Museu Nacional do Transporte Caoyun ao lado das fundações originais do palácio administrativo do canal.",
+      "historical_context": "Entre os séculos XV e XIX, quando o Rio Amarelo invadiu o curso do Huai, Qingkou exigiu o maior aparato contínuo de diques, vertedouros e comportas da história imperial chinesa para garantir o fluxo de grãos até Pequim.",
+      "why_visit": "Integra geopolítica fiscal-logística ('Caoyun': impostos pagos em grãos transportados por barcaças até a capital imperial) com mecânica fluvial de sedimentação.",
+      "personal_relevance": "Leitura fascinante de sistema acoplado: logística tributária do império dependendo diretamente de estabilidade hidráulica fluvial.",
+      "highlights": [
+        "Princípio de Pan Jixun ('束水攻沙 / 蓄清刷黄') preservado nas obras históricas de Qingkou",
+        "Museu do Transporte Caoyun junto à antiga residência do Superintendente Imperial",
+        "Passarela e cais histórico aberto gratuitamente ao longo do antigo canal em Huai'an"
+      ],
+      "categories": [
+        "engineering",
+        "imperial",
+        "politics",
+        "transport"
+      ],
+      "tags": [
+        "清口枢纽",
+        "中国漕运博物馆",
+        "Grande Canal",
+        "Huai'an"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Áreas fluviais de canal abertas 24h; museus fechados frequentemente às segundas (horário comercial ~09:00–17:00)",
+        "closed_days": [
+          "Segunda-feira (áreas internas de museu)"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; combinável no eixo ferroviário entre Yangzhou (JS-008) e Xuzhou."
+        ],
+        "best_time": "Manhã no complexo arqueológico Caoyun e tarde nos remanescentes hidráulicos de Qingkou",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zghaq.gov.cn/",
+          "title": "Patrimônio Caoyun e complexo hidráulico Qingkou em Huai'an (Grande Canal UNESCO)",
+          "publisher": "Huai'an District / China Canal Heritage",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Infraestrutura Hidráulica (G3-B018). Consultar tarifário atual específico do Museu Caoyun no local (faixa fluvial externa gratuita)."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-100",
+      "origin": "GX-813",
+      "target": "SC-011",
+      "kind": "same_historical_period",
+      "note": "Junto com Zhengguo (SN-825) e Dujiangyan (SC-011), Lingqu completa a tríade máxima das grandes obras hidráulicas Qin do século III a.C."
+    },
+    {
+      "id": "rel-gem03-101",
+      "origin": "SN-825",
+      "target": "GX-813",
+      "kind": "same_historical_period",
+      "note": "Dois braços complementares da expansão estatal Qin no século III a.C.: aumento da base agrícola em Shaanxi (Zhengguo) e logística fluvial ao sul (Lingqu)."
+    },
+    {
+      "id": "rel-gem03-102",
+      "origin": "FJ-816",
+      "target": "ZJ-821",
+      "kind": "same_theme",
+      "note": "Soluções pré-modernas contrastantes de mecânica hidráulica em alvenaria do sudeste chinês: barragem em arco/aqueduto (Tongjiyan, 505) e barreira anti-salinidade costeira (Mulanbei, 1083)."
+    },
+    {
+      "id": "rel-gem03-103",
+      "origin": "JS-823",
+      "target": "JS-008",
+      "kind": "complements",
+      "note": "O grande panorama museológico em Yangzhou (JS-008) encontra seu laboratório real histórico e administrativo ao norte no eixo de Huai'an (Qingkou / Caoyun)."
+    },
+    {
+      "id": "rel-gem03-104",
+      "origin": "HA-817",
+      "target": "JS-823",
+      "kind": "same_theme",
+      "note": "Mil anos de engenharia de controle do silte do Rio Amarelo: dos diques históricos de Qingkou até as galerias de lavagem sedimentar de Xiaolangdi."
+    },
+    {
+      "id": "rel-gem03-105",
+      "origin": "HA-817",
+      "target": "ZJ-816",
+      "kind": "complements",
+      "note": "O caso físico de engenharia em campo (Xiaolangdi no Rio Amarelo) ilustra diretamente as seções de controle fluvial do Museu Nacional da Água em Hangzhou."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-hydraulic-china",
+      "name": "A China dos Sistemas Hidráulicos (Canais Qin, Barragens Song e Controle Sedimentar)",
+      "kind": "thematic",
+      "members": [
+        "GX-813",
+        "FJ-816",
+        "ZJ-821",
+        "SN-825",
+        "HA-817",
+        "JS-823",
+        "SC-011",
+        "JS-008",
+        "ZJ-816",
+        "HB-001",
+        "HA-814"
+      ]
+    }
+  ]
+}

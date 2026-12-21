@@ -38,5 +38,13 @@ De um canal em pedra de Nanyue a uma entrega aérea em Shenzhen, acompanhe como 
 - [[GD-827|Antigo Forno-Dragão Nanfeng de Shiwan (500 Anos em Operação Contínua)]]
 - [[GD-828|Cidade Antiga de Nantou (Aldeia Urbana + Muralha Ming de 1394 em Shenzhen)]]
 - [[GD-829|Estação Ferroviária Subterrânea de Futian (Maior Estação de Trem-Bala Subterrânea da Ásia)]]
+- [[GD-830|Centro de Exposição Industrial de Shenzhen (Civic Center)]]
+- [[GD-831|Hotel White Swan (Cisne Branco · Ilha Shamian, 1983)]]
+- [[GD-832|Navegação Noturna pelo Rio das Pérolas (Guangzhou · Shamian ↔ Torre de Cantão)]]
+- [[GD-833|Madrugada de Mingau de Vísceras Frescas 'Zhuzazhou' em Shunde (Foshan)]]
+- [[GD-834|Torres Fortificadas Diaolou de Kaiping (Zilicun · Liyuan · Majianglong)]]
+- [[GD-835|Museu do Metrô de Guangzhou (Tuneladora TBM em Escala Real e Sinalização Urbana)]]
+- [[GD-836|Salão Ancestral Chen em Guangzhou (Museu de Arte Popular de Guangdong)]]
+- [[GD-837|Ponte Flutuante Guangji e Casa de Chá Zaiyang em Chaozhou (Engenharia Móvel Song e Gongfucha)]]
 
 [[Portal|Voltar ao início]]

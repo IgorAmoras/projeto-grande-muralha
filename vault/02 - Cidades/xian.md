@@ -21,5 +21,8 @@ generated: true
 - [[SN-815|Festival das Lanternas da Muralha de Xi'an (Edição 2027)]]
 - [[SN-816|Museu do Sítio da Porta Hanguangmen (Seção Original da Muralha Imperial Tang)]]
 - [[SN-818|Parque Arqueológico Nacional do Palácio Daming (Sede Imperial Tang)]]
+- [[SN-822|Mosteiro Guanyin Antigo nas Montanhas Zhongnan (Xi'an)]]
+- [[SN-823|Museu do Cinema dos Antigos Estúdios de Xi'an (Xiying Film Park)]]
+- [[SN-824|Mercado Matinal Muçulmano de Sajinqiao (Xi'an · 06:00–09:00)]]
 
 [[Portal|Voltar ao início]]

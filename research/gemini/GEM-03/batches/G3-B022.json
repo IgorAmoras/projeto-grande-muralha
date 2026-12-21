@@ -1,0 +1,720 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "shigatse",
+      "name": "Shigatse (Xigazê)",
+      "zh": "日喀则",
+      "region_id": "XZ"
+    },
+    {
+      "id": "ruijin",
+      "name": "Ruijin",
+      "zh": "瑞金",
+      "region_id": "JX"
+    },
+    {
+      "id": "beihai",
+      "name": "Beihai",
+      "zh": "北海",
+      "region_id": "GX"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "XZ-813",
+      "name": {
+        "pt": "Novo Museu do Tibete em Lhasa (Sede Contemporânea)",
+        "zh": "西藏博物馆新馆",
+        "en": "Tibet Museum (New Hall, Lhasa)",
+        "pinyin": "Xizang Bowuguan Xinguan"
+      },
+      "entity_type": "museum",
+      "region_id": "XZ",
+      "city_id": "lhasa",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "Sede museológica renovada e gratuita de Lhasa exibindo selos imperiais Ming–Qing em tibetano/chinês, thangkas, textos astronômicos/médicos em folhas médicas e cultura material do planalto, com suporte confirmado a passaporte estrangeiro.",
+      "description": "Situado na Avenida Norbulingka nº 19 em Lhasa, o novo complexo inaugurado recentemente apresenta amplas galerias climatizadas de história política das relações Tibete–Império, manuscritos de medicina tradicional tibetana ('Sowa Rigpa'), thangkas bordados, metalurgia ritual, selos oficiais e etnografia das regiões tibetanas. Ao contrário do Potala (onde a reserva de passaporte individual online trava e exige agência), o Museu do Tibete prevê explicitamente retirada/registro presencial com passaporte no balcão da Portaria Norte.",
+      "historical_context": "Principal museu nacional-regional da Região Autônoma do Tibete inaugurado originalmente em 1999 e profundamente reconstruído em nova sede nos anos 2020.",
+      "why_visit": "Oferece contextualização histórica e material sólida e climatizada no rigor do inverno de Lhasa com regra clara de acesso por passaporte.",
+      "personal_relevance": "Essencial para ler fontes materiais e diplomáticas tibetanas junto ao Potala e mosteiros de Lhasa (respeitando sempre a exigência de Permissão de Entrada no Tibete).",
+      "highlights": [
+        "Suporte confirmado a passaportes estrangeiros no balcão da Portaria Norte caso o mini-programa trave",
+        "Coleção de manuscritos médicos/astronômicos, thangkas e documentos administrativos Ming–Qing",
+        "Horário de baixa temporada (1/nov–30/abr): Ter–Dom 10:00–17:30 (entrada gratuita)"
+      ],
+      "categories": [
+        "buddhism",
+        "politics",
+        "imperial",
+        "architecture",
+        "art"
+      ],
+      "tags": [
+        "西藏博物馆",
+        "Lhasa",
+        "Tibete",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Baixa temporada (1/nov–30/abr): Ter–Dom 10:00–17:30 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.tibetmuseum.com.cn/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Inverno (fev): museu gratuito, mas TODA entrada de estrangeiro na Região Autônoma do Tibete exige Permissão de Viagem ao Tibete (TTP) via agência local autorizada e guia acompanhante."
+        ],
+        "best_time": "Manhã após aclimatação em Lhasa (~3.650 m)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.tibetmuseum.com.cn/",
+          "title": "Portal oficial Museu do Tibete — horário invernal 10:00–17:30, gratuidade e guichê norte para passaportes estrangeiros",
+          "publisher": "Tibet Museum Lhasa",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional (G3-B022). Marcado 'restricted' no nível regional porque estrangeiros não podem entrar livremente em Lhasa sem Tibet Travel Permit (TTP) e agência; dentro de Lhasa o museu aceita passaporte no guichê da Portaria Norte."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XZ-814",
+      "name": {
+        "pt": "Mosteiro Tashilhunpo (Sede do Panchen Lama em Shigatse)",
+        "zh": "扎什伦布寺",
+        "en": "Tashilhunpo Monastery (Shigatse)",
+        "pinyin": "Zhaxilunbusi"
+      },
+      "entity_type": "monument",
+      "region_id": "XZ",
+      "city_id": "shigatse",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "Fundado em 1447 pelo 1º Dalai Lama e sede histórica dos Panchen Lamas a 3.840 m em Shigatse; abre normalmente em fevereiro, porém NÃO participa da isenção gratuita de 'Winter in Tibet' (que exclui mosteiros) e exige Alien's Travel Permit.",
+      "description": "Erguido contra a encosta árida do Monte Nyiseri em Shigatse (acessível por ferrovia a partir de Lhasa), forma uma cidade monástica completa com muros ocre-vermelhos, salões de debate filosófico, stupas funerárias de prata e ouro dos Panchen Lamas e a maior estátua interna de bronze dourado de Buda Maitreya sentado (26,2 m, erguida em 1914). Em fevereiro, ao contrário das atrações estatais A-rated isentas pela campanha 'Winter in Tibet', templos e mosteiros cobram tarifa de baixa temporada (~55 CNY).",
+      "historical_context": "Fundado em 1447 por Gendun Drup (1º Dalai Lama), tornando-se uma das seis grandes sedes da escola Gelugpa.",
+      "why_visit": "Documenta uma diferença operacional decisiva no Tibete em fevereiro: a isenção da campanha 'Winter in Tibet' NÃO cobre mosteiros religiosos, e Shigatse exige também a Alien's Travel Permit além da Tibet Travel Permit.",
+      "personal_relevance": "Forte impacto arquitetônico-contemplativo em altitude extrema e conexão ferroviária cênica pelo vale do Yarlung Tsangpo.",
+      "highlights": [
+        "Buda Maitreya de bronze dourado de 26,2 m de altura e complexos funerários de Shigatse",
+        "Acesso ferroviário pelo vale do Yarlung Tsangpo desde Lhasa",
+        "Distinção legal essencial: isenção 'Winter in Tibet' NÃO inclui mosteiros; Shigatse exige Alien's Travel Permit"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "contemplation",
+        "mountains"
+      ],
+      "tags": [
+        "扎什伦布寺",
+        "Shigatse",
+        "Winter in Tibet",
+        "Gelugpa"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 55,
+        "maximum": 55,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Aberto diariamente no inverno (tarifa reduzida ~55 CNY; pico 100 CNY)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "CRÍTICO EM FEVEREIRO: 'Winter in Tibet' (até meados de março) torna gratuitos pontos estatais A-level como o Potala, MAS EXCLUI templos e mosteiros — Tashilhunpo cobra ~55 CNY e exige TTP + Alien's Travel Permit + guia."
+        ],
+        "best_time": "Manhã clara em Shigatse quando monges debatem e a luz baixa incide sobre os telhados dourados",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xizang.gov.cn/",
+          "title": "Regras oficiais 'Winter in Tibet' (exclusão de templos/mosteiros), tarifa reduzida 55 CNY e exigência de Alien's Travel Permit em Shigatse",
+          "publisher": "Governo da Região Autônoma do Tibete / MCT / Trip.com",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional (G3-B022). Estrangeiros só acessam Shigatse mediante Tibet Travel Permit (TTP) + Alien's Travel Permit providenciados por operadora credenciada em Lhasa com pelo menos 15+ dias de antecedência."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HI-812",
+      "name": {
+        "pt": "Museu Provincial de Hainan (Naufrágio Huaguangjiao I e História Marítima de Qiongzhou)",
+        "zh": "海南省博物馆",
+        "en": "Hainan Provincial Museum",
+        "pinyin": "Hainansheng Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HI",
+      "city_id": "haikou",
+      "base_city_id": "haikou",
+      "parent_id": null,
+      "summary": "Museu estadual gratuito em Haikou destacando os achados subaquáticos do naufrágio Song Huaguangjiao I no Mar da China Meridional e o patrimônio de tecelagem tradicional do povo Li — com balcão manual dedicado para passaporte estrangeiro.",
+      "description": "Localizado na Avenida Guoxing nº 68 em Haikou (arquitetura contemporânea em pedra clara de 44.000 m²), guarda o famoso acervo subaquático resgatado do navio mercante da Dinastia Song do Sul 'Huaguangjiao nº 1' (porcelanas de exportação de Fujian e Jingdezhen em carga fechada no Mar da China Meridional), além das salas etnográficas dedicadas ao brocado de algodão Li ('Lijin') — técnica têxtil mais antiga ainda viva na ilha — e história da emigração de Hainan ao Sudeste Asiático.",
+      "historical_context": "Principal repositório arqueológico marítimo de Hainan e do comércio ultramarino da Dinastia Song no Estreito de Qiongzhou e Ilhas Paracel.",
+      "why_visit": "Ótima âncora intelectual de verão tropical em pleno fevereiro (~20–24 °C), complementando o passeio de rua pelo bairro histórico Qilou de Haikou (`HI-810`) e explicando como passaporte estrangeiro é tratado no balcão manual.",
+      "personal_relevance": "História marítima asiática e têxtil pré-industrial combinadas com clima ameno de escape invernal.",
+      "highlights": [
+        "Carga subaquática do navio Song Huaguangjiao I do Mar da China Meridional",
+        "Tecelagem tradicional em tear de cintura e brocados do povo indígena Li",
+        "Política explícita para estrangeiros: atendimento presencial com passaporte no guichê manual (gratuito)"
+      ],
+      "categories": [
+        "archaeology",
+        "imperial",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "海南省博物馆",
+        "arqueologia subaquática",
+        "Haikou",
+        "Rota Marítima da Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.hainanmuseum.org/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): clima tropical ameno em Haikou — alta temporada turística doméstica durante a semana do Ano Novo Chinês."
+        ],
+        "best_time": "Manhã em dia útil antes da visita vespertina à Rua Qilou de Haikou (HI-810)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hainanmuseum.org/",
+          "title": "Portal oficial Museu Provincial de Hainan — horários, gratuidade e balcão presencial para passaportes estrangeiros",
+          "publisher": "Hainan Provincial Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional Hainan (G3-B022). Portadores de passaporte estrangeiro sem Permanent Residence ID devem dirigir-se diretamente ao guichê manual da bilheteria."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-813",
+      "name": {
+        "pt": "Museu da Cerâmica Chinesa de Jingdezhen",
+        "zh": "景德镇中国陶瓷博物馆",
+        "en": "Jingdezhen China Ceramics Museum",
+        "pinyin": "Jingdezhen Zhongguo Taoci Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JX",
+      "city_id": "jingdezhen",
+      "base_city_id": "jingdezhen",
+      "parent_id": null,
+      "summary": "Maior acervo enciclopédico nacional dedicado à química mineral dos esmaltes, engenharia de fornos a lenha/gás e evolução cronológica completa da porcelana chinesa em Jingdezhen.",
+      "description": "Em Changjiang (Jingdezhen, Jiangxi), complementa perfeitamente o Museu dos Fornos Imperiais (`JX-001`, focado nas ruínas e fragmentos reais do forno Ming/Qing) com uma linha contínua de mais de dois milênios de ciência cerâmica: caulim e pedra china ('petuntse'), controle térmico atmosférico (oxidação vs. redução de cobre e ferro para o azul-e-branco e sangue-de-boi), porcelanas Song, Yuan, Ming, Qing e até esculturas de cerâmica da era republicana e socialista (incluindo o célebre 'Wuyu Luohan' / Arhat Pensativo que viralizou).",
+      "historical_context": "Primeiro grande museu especializado de cerâmica da RPC (fundado em 1954 e transferido em 2015 para a grande sede contemporânea atual).",
+      "why_visit": "Indispensável para compreender a ciência de materiais e química de alta temperatura (~1.300 °C) por trás de Jingdezhen antes de caminhar pelos fornos históricos de Taoyangli.",
+      "personal_relevance": "Une ciência dos materiais refratários, química inorgânica de óxidos metálicos e história industrial artesanal em Jiangxi.",
+      "highlights": [
+        "Evolução técnica completa da formulação caulim + petuntse e queima redutora a 1.300 °C",
+        "Acervo enciclopédico de peças intactas complementando os fragmentos arqueológicos do Museu dos Fornos Imperiais (JX-001)",
+        "Entrada gratuita mediante reserva estrita antecipada em 3 janelas diárias"
+      ],
+      "categories": [
+        "science",
+        "engineering",
+        "art",
+        "industry",
+        "imperial"
+      ],
+      "tags": [
+        "景德镇陶瓷博物馆",
+        "ciência dos materiais",
+        "porcelana",
+        "Jiangxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Ano inteiro; ingressos liberam 5 dias antes em 3 lotes (08:00, 12:00 e 18:00) via mini-programa '畅游景德镇' — sem reserva NÃO entra!"
+        ],
+        "best_time": "Manhã no Museu da Cerâmica seguida de noite no Museu dos Fornos Imperiais (JX-001, aberto até 22:00!)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.jingdezhenzgtcbwg.cn/",
+          "title": "Portal oficial do Museu da Cerâmica de Jingdezhen (horários, gratuidade e regra estrita de reserva)",
+          "publisher": "Jingdezhen China Ceramics Museum / Sohu",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional Jiangxi (G3-B022). Reserva pelo canal '畅游景德镇' 5 dias antes é obrigatória; confirmar suporte a passaporte para estrangeiros via assistência turística local."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-814",
+      "name": {
+        "pt": "Memorial e Antiga Sede da República Soviética Chinesa em Ruijin (Yeping · 1931–34)",
+        "zh": "瑞金中央革命根据地纪念馆与叶坪革命旧址",
+        "en": "Ruijin Central Revolutionary Base Memorial & Yeping Complex",
+        "pinyin": "Ruijin Zhongyang Geming Genjudi Jinianguan"
+      },
+      "entity_type": "site",
+      "region_id": "JX",
+      "city_id": "ruijin",
+      "base_city_id": "nanchang",
+      "parent_id": null,
+      "summary": "Capital proto-estatal do Soviete de Jiangxi (1931–1934) às vésperas da Grande Marcha, preservando num vilarejo rural o Primeiro Banco Estatal Vermelho, correios, prensa estatal e sala da assembleia em taipa e templo de clã.",
+      "description": "Em Ruijin (sudeste montanhoso de Jiangxi), o Memorial Central e os complexos preservados de Yeping, Shazhouba ('Poço Vermelho') e Ersuidà reconstroem a experiência administrativa pouco conhecida anterior a Yan'an: entre 1931 e outubro de 1934 funcionou ali um mini-Estado completo rural ('República Soviética da China'), dotado de ministérios em antigos salões ancestrais familiares, impressoras de cédulas próprias, correio, tribunal e oficinas bélicas de retaguarda antes do colapso militar da 5ª campanha de cerco.",
+      "historical_context": "Ponto exato de partida da Grande Marcha em outubro de 1934 após a queda da Base Revolucionária Central de Jiangxi–Fujian.",
+      "why_visit": "Arqueologia institucional rara de um Estado revolucionário provisório anterior à Guerra Civil tardia e à República Popular — tudo preservado gratuitamente em escala rural silenciosa.",
+      "personal_relevance": "Forte interesse para 'Arqueologia do Poder': como instituições estatais (moeda, imprensa, direito, correio) foram improvisadas em templos ancestrais rurais de 1931.",
+      "highlights": [
+        "Templos ancestrais de Yeping adaptados nos anos 1931–34 como ministérios, banco e correios soviéticos",
+        "Ponto inicial histórico da Grande Marcha (outubro de 1934)",
+        "Entrada gratuita (Museu Nacional Nível 1) com registro antecipado ou QR no local"
+      ],
+      "categories": [
+        "communism",
+        "politics",
+        "military",
+        "architecture"
+      ],
+      "tags": [
+        "瑞金",
+        "República Soviética Chinesa",
+        "Grande Marcha",
+        "Jiangxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 08:30–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.themuseum.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; clima relativamente ameno em fevereiro no sul de Jiangxi."
+        ],
+        "best_time": "Dia inteiro dividindo manhã no Memorial / Yeping e tarde em Shazhouba / Ersuidà",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.themuseum.cn/",
+          "title": "Portal oficial Ruijin Central Revolutionary Base Memorial — gratuidade, horários (08:30–17:00) e reservas",
+          "publisher": "Ruijin Central Revolutionary Base Memorial",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional Jiangxi (G3-B022). Conecta-se cronologicamente com Jinggangshan (JX-812), Nanchang (JX-003) e Yan'an (SN-008 / SN-826)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GX-814",
+      "name": {
+        "pt": "Rua Antiga de Arcadas Qilou de Beihai (Porto de 1876 · Golfo de Tonquim)",
+        "zh": "广西北海老街（珠海路骑楼建筑群）",
+        "en": "Beihai Old Arcade Street (Zhuhai Road Qilou)",
+        "pinyin": "Beihai Laojie (Zhuhailu Qilou)"
+      },
+      "entity_type": "neighborhood",
+      "region_id": "GX",
+      "city_id": "beihai",
+      "base_city_id": "nanning",
+      "parent_id": null,
+      "summary": "Corredor portuário de 1,4 km em arcadas 'qilou' nascido após a abertura forçada de Beihai como porto de tratado em 1876 — arquitetura híbrida sino-portuária aberta gratuitamente 24h com clima ameno de 18 °C em fevereiro.",
+      "description": "Ao longo da Rua Zhuhai (junto ao antigo porto de Beihai no Golfo de Tonquim, frente ao Vietnã), centenas de sobrados estreitos de 2–3 andares estendem seus pavimentos superiores sobre a calçada apoiados em arcadas abobadadas contínuas ('qilou') que protegem simultaneamente das chuvas tropicais e do sol. Erguidas a partir do fim do século XIX (após o Tratado de Yantai de 1876 incluir consulados europeus, alfândega imperial e bancos marítimos), compõem junto a Haikou e Guangzhou a trilogia portuária qilou do extremo sul.",
+      "historical_context": "Consolidada entre 1883 e os anos 1920 como frente comercial do sul de Guangxi no Golfo de Tonquim após o Tratado de Yantai (1876).",
+      "why_visit": "Oferece escala íntima cotidiana à beira-mar sem bilheteria nem reserva, em temperatura invernal muito agradável para caminhadas vespertinas e noturnas em Guangxi.",
+      "personal_relevance": "Leitura comparada de arquitetura portuária climática ('qilou') entre Beihai, Haikou e Cantão.",
+      "highlights": [
+        "1,4 km contínuos de arcadas qilou portuárias dos séculos XIX–XX com entrada gratuita 24h",
+        "História portuária ligada ao Tratado de Yantai (1876) e consulados europeus no Golfo de Tonquim",
+        "Clima ameno costeiro em fevereiro propício a caminhadas ao entardecer"
+      ],
+      "categories": [
+        "architecture",
+        "urbanism",
+        "daily",
+        "politics",
+        "photography"
+      ],
+      "tags": [
+        "北海老街",
+        "Qilou",
+        "Guangxi",
+        "Golfo de Tonquim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Rua aberta gratuitamente 24h (lojas e pequenos cafés típicos ~08:00–22:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): temperaturas frequentemente entre 15 e 22 °C — agradável refúgio climático costeiro de Guangxi."
+        ],
+        "best_time": "Fim de tarde (16:30–19:30) para luz dourada e acendimento das arcadas",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Gratuidade, funcionamento 24h da via histórica e arquitetura Qilou de Beihai",
+          "publisher": "Qunar / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Expansão Regional Guangxi (G3-B022). Pequenas casas expositivas internas podem cobrar ingresso separado; o trajeto arquitetônico das ruas é inteiramente gratuito."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-127",
+      "origin": "XZ-813",
+      "target": "XZ-810",
+      "kind": "nearby",
+      "note": "Eixo histórico-documental em Lhasa: enquanto o Potala impõe o desafio da reserva via agência, o Museu do Tibete garante leitura contextual aceitando passaporte no guichê Norte."
+    },
+    {
+      "id": "rel-gem03-128",
+      "origin": "XZ-814",
+      "target": "XZ-810",
+      "kind": "complements",
+      "note": "Conexão direta em fevereiro de Lhasa para Shigatse — ilustrando a diferença entre atrações estatais isentas (Potala) e mosteiros tarifados que exigem Alien's Travel Permit (Tashilhunpo)."
+    },
+    {
+      "id": "rel-gem03-129",
+      "origin": "HI-812",
+      "target": "HI-810",
+      "kind": "nearby",
+      "note": "Programa completo de 1 dia em Haikou unindo a arqueologia marítima e têxtil Li do Museu de Hainan à arquitetura portuária de Qilou."
+    },
+    {
+      "id": "rel-gem03-130",
+      "origin": "JX-813",
+      "target": "JX-001",
+      "kind": "complements",
+      "note": "Dupla museológica obrigatória em Jingdezhen: química dos materiais e linha histórica completa no Museu da Cerâmica (dia) + fornos Ming/Qing em Taoyangli (noite até 22:00)."
+    },
+    {
+      "id": "rel-gem03-131",
+      "origin": "JX-814",
+      "target": "JX-812",
+      "kind": "same_historical_period",
+      "note": "Arco histórico 1927–1934 no sul de Jiangxi: da consolidação guerrilheira inicial em Jinggangshan à estruturação proto-estatal do Soviete Chinês em Ruijin."
+    },
+    {
+      "id": "rel-gem03-132",
+      "origin": "GX-814",
+      "target": "HI-810",
+      "kind": "same_theme",
+      "note": "Arquitetura portuária climática 'qilou' dos séculos XIX–XX em cidades vizinhas do Golfo de Tonquim e Estreito de Qiongzhou (Beihai e Haikou)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-regional-frontier-deepening",
+      "name": "Fronteiras Regionais: Tibete, Golfo de Tonquim, Mar da China Meridional e Soviete de Jiangxi",
+      "kind": "geographic",
+      "members": [
+        "XZ-813",
+        "XZ-814",
+        "HI-812",
+        "HI-810",
+        "JX-813",
+        "JX-814",
+        "GX-814"
+      ]
+    }
+  ]
+}

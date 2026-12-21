@@ -1,0 +1,854 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "chaozhou",
+      "name": "Chaozhou",
+      "zh": "潮州",
+      "region_id": "GD"
+    },
+    {
+      "id": "manzhouli",
+      "name": "Manzhouli",
+      "zh": "满洲里",
+      "region_id": "NM"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SD-816",
+      "name": {
+        "pt": "Museu da Cerâmica e Vidro Esmaltado de Zibo (Vidraria Histórica e Fornos do Norte)",
+        "zh": "淄博中国陶瓷琉璃馆",
+        "en": "Zibo China Ceramics and Colored Glaze Museum",
+        "pinyin": "Zibo Zhongguo Taoci Liuliguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SD",
+      "city_id": "zibo",
+      "base_city_id": "zibo",
+      "parent_id": null,
+      "summary": "Grande museu nacional gratuito em Zibo unindo milênios de cerâmica do norte da China e a tradição singular de vidro colorido ('liuli') de Boshan — acessível em fevereiro mediante reserva pelo mini-programa no Alipay.",
+      "description": "Enquanto Jingdezhen domina a imaginação da porcelana sulista, Zibo (Boshan) concentra no norte da China uma história complementar igualmente fascinante de fornos a carvão e manufatura de vidro esmaltado colorido ('liuli') remontando aos períodos Yuan–Ming–Qing. Instalado no Centro Cultural de Zibo (Rua Huaguang nº 320), o museu estadual percorre da cerâmica negra fina de Longshan e porcelanas celadon do norte às técnicas químicas de óxidos metálicos e sopro de vidro artístico e industrial.",
+      "historical_context": "Zibo combina tradição arqueológica da cultura Dawenkou/Longshan com um dos centros históricos mais antigos da manufatura de vidro e esmalte da Ásia Oriental.",
+      "why_visit": "Complementa perfeitamente o eixo de Jingdezhen mostrando química de vidros esmaltados e cerâmica de fornos do norte — com reserva via Alipay.",
+      "personal_relevance": "Técnica de materiais inorgânicos e coloração por óxidos metálicos em galeria ampla climatizada gratuita.",
+      "highlights": [
+        "Acervo raro dedicado especificamente a vidro colorido ('liuli') de Boshan além de porcelanas de fornos do norte",
+        "Entrada gratuita nas exposições permanentes (alguns espaços imersivos cobram à parte)",
+        "Reserva obrigatória pelo mini-programa do ALIPAY ('淄博陶瓷琉璃博物馆', até 7 dias antes); Ter–Dom 09:00–17:00"
+      ],
+      "categories": [
+        "industry",
+        "technology",
+        "art",
+        "archaeology"
+      ],
+      "tags": [
+        "淄博陶瓷琉璃馆",
+        "liuli",
+        "Zibo",
+        "Shandong"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados/férias conforme aviso)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima interno climatizado em fevereiro; feriados podem ampliar horário."
+        ],
+        "best_time": "Manhã entre terça e sexta com reserva feita previamente via mini-programa no Alipay",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.baidu.com/",
+          "title": "Reserva via Alipay (até 7 dias antes), gratuidade da coleção permanente e horário Ter–Dom 09:00–17:00",
+          "publisher": "Baidu / Zibo Culture Center",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.reservation_required",
+            "visit.opening_hours",
+            "cost",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Museus Especializados & Técnicas Regionais (G3-B031)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-836",
+      "name": {
+        "pt": "Salão Ancestral Chen em Guangzhou (Museu de Arte Popular de Guangdong)",
+        "zh": "广州陈家祠（广东民间工艺博物馆）",
+        "en": "Chen Clan Ancestral Hall (Guangdong Folk Arts Museum)",
+        "pinyin": "Guangzhou Chenjiaci"
+      },
+      "entity_type": "museum",
+      "region_id": "GD",
+      "city_id": "guangzhou",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Obra-prima arquitetônica Lingnan do século XIX (1894) financiada coletivamente por clãs Chen para hospedar candidatos aos exames imperiais — coberta de entalhes em madeira, cerâmica policromada de telhado ('Shiwan'), estuque e ferro forjado.",
+      "description": "Concluído em 1894 com doações de famílias Chen de 72 condados de Guangdong como academia e pousada em Guangzhou para estudantes que prestavam os exames provinciais Qing, o conjunto impressiona por converter cada beiral, viga, biombo de madeira e cumeeira cerâmica em suporte artesanal densíssimo de entalhe cantonesa e louça vitrificada de Shiwan. Hoje abriga o Museu de Arte Popular de Guangdong, acessível a passaportes estrangeiros mediante reserva prévia na conta oficial (sem venda presencial na bilheteria — conferir fechamento às TERÇAS!).",
+      "historical_context": "Construído entre 1888 e 1894 como santuário clânico acadêmico e convertido em Museu de Arte Popular em 1959.",
+      "why_visit": "Destaque arquitetônico sulista de fácil acesso direto pela estação Chenjiaci do metrô, com tarifa simbólica de 10 CNY e aviso essencial de fechamento às terças.",
+      "personal_relevance": "Une história social do sistema de exames imperiais a artesanato monumental sulista de madeira, ferro e cerâmica.",
+      "highlights": [
+        "Ornamentação arquitetônica Lingnan monumental em 19 edifícios ligados por pátios (cumeeiras de Shiwan e biombos vazados)",
+        "ATENÇÃO: Fecha às TERÇAS-FEIRAS (exceto feriados) — NÃO às segundas!",
+        "Ingresso 10 CNY; sem bilheteria presencial, suporta passaporte na reserva online oficial (levar passaporte original + QR code)"
+      ],
+      "categories": [
+        "architecture",
+        "art",
+        "imperial",
+        "confucianism"
+      ],
+      "tags": [
+        "陈家祠",
+        "Lingnan",
+        "Guangzhou",
+        "artesanato"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 10,
+        "maximum": 10,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Qua–Seg 09:00–17:30 (última entrada 17:00)",
+        "closed_days": [
+          "Terça-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno em Guangzhou; altíssima procura durante o Ano Novo Chinês pede reserva 1–3 dias antes."
+        ],
+        "best_time": "Manhã logo às 09:00 entre quarta e sexta-feira diretamente da estação Chenjiaci (Linhas 1 e 8)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.lyriktrip.com/",
+          "title": "Suporte de passaporte na reserva oficial WeChat, tarifa 10 CNY e horário 09:00–17:30",
+          "publisher": "LyrikTrip / Bendibao",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "url": "https://www.kkday.com/",
+          "title": "Confirmação do fechamento regular às terças-feiras e contato de suporte (+86-20-81819653)",
+          "publisher": "KKday / Beeneast",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Artesanato & Arquitetura Lingnan (G3-B031)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-837",
+      "name": {
+        "pt": "Ponte Flutuante Guangji e Casa de Chá Zaiyang em Chaozhou (Engenharia Móvel Song e Gongfucha)",
+        "zh": "潮州广济桥与载阳茶馆",
+        "en": "Guangji Bridge & Zaiyang Teahouse (Chaozhou)",
+        "pinyin": "Chaozhou Guangjiqiao yu Zaiyang Chaguan"
+      },
+      "entity_type": "architecture",
+      "region_id": "GD",
+      "city_id": "chaozhou",
+      "base_city_id": "chaozhou",
+      "parent_id": null,
+      "summary": "Única ponte antiga da China com seção central móvel formada por 18 barcaças de madeira encadeadas que se abrem diariamente ao pôr do sol para passagem de navegação — combinada à cultura viva do chá Fenghuang Dancong e ópera na Casa Zaiyang.",
+      "description": "Cruzando o Rio Han fora do centro murado de Chaozhou, a Ponte Guangji (originária da Dinastia Song, 1171) combina pilares maciços de pedra em forma de proa com pavilhões cobertos e uma engenhosa abertura central de quase cem metros fechada por 18 pontões flutuantes desacoplados diariamente ao redor das 17:30 ('guohe chaiqiao' — literalmente 'desmontar a ponte após cruzar o rio'). A poucas quadras na Rua dos Arcos (Paifang Jie), casas tradicionais como a Zaiyang mantêm o ritual altamente concentrado do chá Fenghuang Dancong ('gongfucha') ao som de cordas e trechos cantados de ópera Chaozhou.",
+      "historical_context": "Iniciada em 1171 na Dinastia Song do Sul; a combinação entre pilares de pedra resistentes a cheias e ponte flutuante removível no vão central tornou-se ícone da engenharia fluvial pré-moderna chinesa.",
+      "why_visit": "Combina mecanismo cinemático de ponte móvel medieval às 17:30, gastronomia Teochew ímpar e tradição de chá gongfucha em clima ameno de fevereiro.",
+      "personal_relevance": "Engenharia fluvial de ponte articulada rara somada a ritual técnico de extração de chá em temperatura e tempo precisos.",
+      "highlights": [
+        "Mecanismo diário de abertura dos 18 barcos centrais da Ponte Guangji por volta das 17:30 ('guohe chaiqiao')",
+        "Ponte ~20 CNY (início 10:00 seg–sex / 09:00 fim de semana; entra até 17:00); show de luzes noturno visto de fora gratuitamente",
+        "Casa de Chá Zaiyang na Paifang Jie sem entrada de porta (~40–80 CNY por bule/apresentação de ópera Chaozhou)"
+      ],
+      "categories": [
+        "engineering",
+        "architecture",
+        "food",
+        "music",
+        "theater"
+      ],
+      "tags": [
+        "广济桥",
+        "Chaozhou",
+        "ponte móvel",
+        "gongfucha"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ponte Guangji: Seg–Sex 10:00–17:30, FDS 09:00–17:30 (entra até 17:00; desmontagem ~17:30). Zaiyang: 10:00–23:00",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno e verde no leste de Guangdong (~14–21 °C); excelente opção combinada de trem rápido de Shenzhen/Guangzhou."
+        ],
+        "best_time": "Entrar na Ponte Guangji às 15:45, acompanhar o desacoplamento das barcaças por volta das 17:30 na margem e seguir para o chá na Paifang Jie à noite",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Tarifa 20 CNY, horário 10:00/09:00–17:30 e manobra diária das 18 barcaças às 17:30 em Chaozhou",
+          "publisher": "Qunar / People.com.cn",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        },
+        {
+          "url": "https://www.trip.com/",
+          "title": "Funcionamento 10:00–23:00 e sessões de ópera/chá na Casa Zaiyang",
+          "publisher": "Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Engenharia Pré-Elétrica & Cultura do Chá (G3-B031)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-818",
+      "name": {
+        "pt": "Casa de Chá Centenária de Kashgar (Chá Condimentado e Dutar Ao Vivo na Cidade Antiga)",
+        "zh": "新疆喀什百年老茶馆",
+        "en": "Kashgar Century-Old Teahouse",
+        "pinyin": "Kashi Bainian Lao Chaguan"
+      },
+      "entity_type": "food",
+      "region_id": "XJ",
+      "city_id": "kashgar",
+      "base_city_id": "kashgar",
+      "parent_id": null,
+      "summary": "Salão de madeira de dois andares esculpido em estilo uigur no coração de Kashgar — ponto comunitário contínuo onde moradores e viajantes tomam chá de tijolo fervido com especiarias sobre tapetes ao som de alaúdes dutar até a meia-noite.",
+      "description": "Localizada na Rua Wusitangboyi dentro do bairro histórico de Kashgar (`XJ-811`), a famosa Casa de Chá Centenária funciona sem ingresso de entrada: basta subir a escada de madeira até as varandas envidraçadas ou o grande salão central acarpetado ('kang') onde moradores idosos e jovens dividem bules de chá preto de tijolo fervido com cardamomo, açafrão e mel, acompanhados de pão *naan* fresco quebrado no prato e geleias secas. Durante a tarde e o início da noite em pleno fevereiro frio de Xinjiang, músicos uigures improvisam repertório tradicional no *dutar* e *rawap*.",
+      "historical_context": "Ponto histórico tradicional de encontro comercial e musical da antiga Kashgar ligado às rotas caravaneiras da Bacia do Tarim.",
+      "why_visit": "Experiência sensorial pura de inverno em Xinjiang: interior aquecido com chá quente aromático e música instrumental ao vivo até 00:00.",
+      "personal_relevance": "Permite observar sociabilidade uigur cotidiana de modo lento e contemplativo fora de roteiros de ônibus.",
+      "highlights": [
+        "Sem ingresso de entrada — paga-se apenas o bule de chá condimentado / chá com leite de rosas + pão naan (~30–50 CNY)",
+        "Aberto no inverno aprox. 10:00–00:00 (atenção ao fuso horário social de Xinjiang, ~2h mais tarde que Pequim)",
+        "Música instrumental uigur ao vivo concentrada entre fim de tarde e início da noite"
+      ],
+      "categories": [
+        "food",
+        "music",
+        "daily",
+        "society",
+        "architecture"
+      ],
+      "tags": [
+        "百年老茶馆",
+        "Kashgar",
+        "Xinjiang",
+        "chá"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente ~10:00–00:00 (pico de movimento e música ao vivo entre 16:00 e 21:00 horário local)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno seco e frio de fevereiro em Kashgar torna a varanda de madeira aquecida com bule de chá quente especialmente acolhedora."
+        ],
+        "best_time": "Final da tarde (~16:30–19:30 horário de Pequim) após caminhar pelas oficinas de cobre e madeira da Cidade Antiga",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "Isenção de ingresso de porta, faixa ~30–50 CNY de consumo e funcionamento até 00:00 com música ao vivo",
+          "publisher": "Trip.com / Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China Sensorial & Sabores Desconhecidos (G3-B031). Lembrar do fuso social local (~2h depois do horário de Pequim) nas refeições em Xinjiang."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-827",
+      "name": {
+        "pt": "Museu Nacional das Lanternas da China em Zigong (Engenharia Luminosa Artesanal)",
+        "zh": "自贡中国彩灯博物馆",
+        "en": "China Lantern Museum (Zigong)",
+        "pinyin": "Zhongguo Caideng Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SC",
+      "city_id": "zigong",
+      "base_city_id": "zigong",
+      "parent_id": null,
+      "summary": "Único museu nacional dedicado exclusivamente à história técnica e artística da confecção de lanternas monumentais na China — explicando armações de aço/bambu, motores cinéticos e materiais inusitados como frascos de vidro e porcelana.",
+      "description": "Complementando o grandioso parque noturno do Festival de Lanternas de Zigong (`SC-014`) e a arqueologia do sal em Shenhai (`SC-822`), o Museu Nacional das Lanternas dentro do Parque Caideng (distrito Ziliujing) desmonta o mito de que o festival moderno seria apenas papel colorido: expõe desenhos estruturais em arame soldado, técnicas históricas de colagem de seda sobre bambu flexível e as célebres lanternas confeccionadas com milhares de xícaras de porcelana amarradas, ampolas médicas e garrafas preenchidas com água colorida iluminada internamente.",
+      "historical_context": "Fundado em Zigong — capital histórica da iluminação tradicional em Sichuan ligada à riqueza dos mercadores de sal desde Song–Qing.",
+      "why_visit": "Entrada gratuita durante o dia antes de partir às 16:30–18:00 para o complexo noturno ao ar livre (`SC-014`) no mês de fevereiro.",
+      "personal_relevance": "Mostra a engenharia estrutural e ótica por trás das instalações gigantescas vistas à noite em Zigong.",
+      "highlights": [
+        "Único museu nacional da China focado especificamente em engenharia e história das lanternas festivas",
+        "Exemplos clássicos de lanternas em porcelana amarrada, seda e vidro iluminado",
+        "Entrada gratuita mediante reserva no WeChat oficial ('中国彩灯博物馆'); Ter–Dom 09:00–17:30 (costuma abrir às segundas em feriado de Ano Novo!)"
+      ],
+      "categories": [
+        "art",
+        "engineering",
+        "festivals",
+        "architecture"
+      ],
+      "tags": [
+        "中国彩灯博物馆",
+        "Zigong",
+        "lanternas",
+        "Sichuan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:30 (última entrada 17:00; feriado do Festival da Primavera geralmente abre inclusive às segundas)",
+        "closed_days": [
+          "Segunda-feira fora de feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "http://www.lantern-museum.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro é o mês-chave de Zigong graças à temporada de inverno/Ano Novo do Festival de Lanternas."
+        ],
+        "best_time": "À tarde (14:00–16:00) antes de seguir diretamente para o acendimento das 18:00 no parque noturno (`SC-014`)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.lantern-museum.cn/",
+          "title": "Horário oficial 09:00–17:30, entrada gratuita mediante reserva e política de abertura durante feriado de Ano Novo",
+          "publisher": "China Lantern Museum / Qunar",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "visit.reservation_required",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Museus Especializados & Eventos de Fev/Mar 2027 (G3-B031)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-820",
+      "name": {
+        "pt": "Museu de Manzhouli e Arquitetura da Ferrovia Oriental Chinesa na Fronteira Tríplice",
+        "zh": "满洲里市博物馆与国门中东铁路建筑群",
+        "en": "Manzhouli Museum & Chinese Eastern Railway Heritage (with National Gate)",
+        "pinyin": "Manzhoulishi Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "manzhouli",
+      "base_city_id": "manzhouli",
+      "parent_id": null,
+      "summary": "Ponta ocidental extrema da Ferrovia Oriental Chinesa na tríplice fronteira China–Rússia–Mongólia: museu municipal gratuito em edifício gótico russo de 1926 somado ao histórico Portão Nacional e conjunto ferroviário-prisional czarista.",
+      "description": "Enquanto Harbin marcou o centro administrativo russo-ferroviário e Suifenhe o portão oriental (`HL-816`), Manzhouli — nas estepes gélidas de Hulunbuir sob -25 °C médios em fevereiro — constituía a estação de entrada ocidental onde a Ferrovia Transiberiana cruzava para a China rumo a Vladivostok. O Museu de Manzhouli funciona gratuitamente em uma notável construção gótica russa de 1926 originalmente erguida como colégio da Ferrovia Oriental; nas redondezas espalham-se casas de madeira russas, antiga prisão czarista, torre d'água de 1903 e o Complexo do Portão Nacional (5ª Geração, marco fronteiriço nº 41 e exposição sobre o 6º Congresso do PCCh em Moscou — notar que o Portão Nacional cobra ingresso separado ~60–80 CNY e exige conferência de aceitação de passaporte na entrada).",
+      "historical_context": "Nascida em 1901 como Estação 'Manchuria' na entrada da Ferrovia Oriental Chinesa sob concessão czarista russa, tornou-se entreposto fronteiriço entre URSS, Mongólia e China.",
+      "why_visit": "Fecha o arco geográfico completo da Ferrovia Oriental Chinesa no oeste da Manchúria histórica (Hulunbuir/NM), alinhando história ferroviária, geopolítica de fronteira e arquitetura russa no inverno extremo.",
+      "personal_relevance": "Conexão histórica direta com os trilhos russos de Harbin e com a trajetória clandestina do 6º Congresso do PCCh de 1928 via fronteira siberiana.",
+      "highlights": [
+        "Museu Municipal gratuito em prédio gótico russo de 1926 com pausa de almoço (09:00–12:00 e 14:30–17:30; fecha às segundas)",
+        "Complexo ferroviário histórico gratuito ao ar livre (torre d'água, estação, antiga prisão russa, rua sino-soviética)",
+        "Inverno extremo (-20 a -30 °C) com escurecimento completo já às ~16:30 — fazer visitas externas entre 10:00 e 15:00"
+      ],
+      "categories": [
+        "transport",
+        "architecture",
+        "politics",
+        "snow",
+        "cold_war"
+      ],
+      "tags": [
+        "满洲里",
+        "中东铁路",
+        "Ferrovia Oriental",
+        "fronteira"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu: Ter–Dom 09:00–12:00 (entra até 11:30) e 14:30–17:30 (entra até 17:00). Portão Nacional (out–abr): 09:00–17:30 (vende até 16:00)",
+        "closed_days": [
+          "Museu fecha às segundas-feiras (exceto feriados)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro polar (-20 a -30 °C) com sol curto se pondo por volta das 16:30; checar no guichê do Portão Nacional se aceitam passaporte além de ID chinês."
+        ],
+        "best_time": "Entre 09:30 e 14:30 nas ruas históricas/museu aproveitando a luz solar de fevereiro antes do anoitecer precoce das 16:30",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Horário de inverno do Portão Nacional (09:00–17:30 out–abr) e fechamento do Museu de Manzhouli às segundas",
+          "publisher": "Qunar / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "cost",
+            "visit.closed_days",
+            "seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Manchúria Ferroviária & Mongólia Interior (G3-B031). Confirmar previamente se a zona do Portão Nacional (41号界碑) permite passagem de estrangeiros com passaporte."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-820",
+      "name": {
+        "pt": "Sítio Histórico e Museu da Universidade Associada do Sudoeste (Xinan Lianda) em Kunming",
+        "zh": "昆明西南联大旧址与博物馆",
+        "en": "Site of the National Southwestern Associated University (Kunming)",
+        "pinyin": "Kunming Xinan Lianda Jiuzhi"
+      },
+      "entity_type": "museum",
+      "region_id": "YN",
+      "city_id": "kunming",
+      "base_city_id": "kunming",
+      "parent_id": null,
+      "summary": "Sítio original de 1938–1946 no campus da Universidade Normal de Yunnan onde Pequim (Beida), Tsinghua e Nankai fundiram-se no exílio de guerra sob bombardeios japoneses — formando vencedores do Nobel e o núcleo da ciência chinesa do século XX.",
+      "description": "Quando o exército japonês ocupou Pequim e Tianjin em 1937, estudantes e professores das três principais universidades do país marcharam por milhares de quilômetros até Kunming para improvisar salas de aula com paredes de barro e telhados de zinco entre 1938 e 1946 sob o nome de Universidade Associada do Sudoeste (Xinan Lianda). Em oito anos de escassez material e bombardeios aéreos, ensinaram e estudaram ali físicos como Yang Chen-Ning e Tsung-Dao Lee, o criador do projeto espacial chinês Deng Jiaxian, historiadores como Chen Yinke e escritores como Wen Yiduo. As cabanas preservadas, estela comemorativa e o museu contemporâneo gratuito em Wuhua constituem uma peregrinação direta pela história intelectual chinesa.",
+      "historical_context": "União universitária provisória de Peking University, Tsinghua e Nankai em Kunming durante a Segunda Guerra Sino-Japonesa (1938–1946).",
+      "why_visit": "Gratuito dentro de Kunming (clima excelente em fevereiro, ~14–18 °C), ligando diretamente a história da física moderna e do pensamento crítico chinês.",
+      "personal_relevance": "Conecta a geração científica que originou inclusive os engenheiros/físicos da era espacial e nuclear com a filosofia republicana chinesa.",
+      "highlights": [
+        "Salas originais preservadas de barro e zinco onde estudaram/ensinaram Yang Chen-Ning, Lee Tsung-Dao, Deng Jiaxian e Chen Yinke",
+        "Entrada gratuita; Ter–Dom 09:00–16:30 (entra até 16:00); fecha às segundas",
+        "Exige reserva prévia no WeChat ('西南联大博物馆') para ingresso pelo portão da Universidade Normal de Yunnan"
+      ],
+      "categories": [
+        "science",
+        "philosophy",
+        "politics",
+        "architecture",
+        "literature"
+      ],
+      "tags": [
+        "西南联大",
+        "Kunming",
+        "universidade",
+        "história da ciência"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro ameno e ensolarado em Kunming ('Cidade da Primavera') com excelente caminhada pelas alamedas universitárias."
+        ],
+        "best_time": "Manhã entre terça e sexta com reserva confirmada ou checagem na portaria da Rua 121 nº 298",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "Gratuidade, endereço na Rua 121 nº 298, fechamento às segundas e horário 09:00–16:30 mediante reserva",
+          "publisher": "Qunar",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days",
+            "cost",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha A China das Ideias & Ciência (G3-B031). Confirmar suporte de passaporte na reserva via WeChat antes de ir ao portão."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-270",
+      "origin": "SD-816",
+      "target": "JX-817",
+      "kind": "same_theme",
+      "note": "Diálogo nacional de tecnologia dos materiais: a porcelana imperial em caulim de Jingdezhen no sul versus o vidro esmaltado 'liuli' e os fornos a carvão do norte em Zibo."
+    },
+    {
+      "id": "rel-gem03-271",
+      "origin": "GD-836",
+      "target": "GD-007",
+      "kind": "nearby",
+      "note": "Circuito complementar no centro antigo de Guangzhou em metrô: arqueologia do Reino Nanyue (fechada às segundas) e artesanato Lingnan / academia clânica no Salão Chen (fechado às terças)."
+    },
+    {
+      "id": "rel-gem03-272",
+      "origin": "GD-837",
+      "target": "GD-833",
+      "kind": "same_theme",
+      "note": "Eixo cultural e gastronômico de Guangdong além das metrópoles: a cozinha cantonesa de Shunde ao lado da tradição de chá Gongfucha e engenharia de ponte flutuante em Chaozhou."
+    },
+    {
+      "id": "rel-gem03-273",
+      "origin": "XJ-818",
+      "target": "XJ-811",
+      "kind": "part_of",
+      "note": "O coração social vivo dentro das vielas da Cidade Antiga de Kashgar: descanso invernal com chá de especiarias e música uigur no andar superior de madeira."
+    },
+    {
+      "id": "rel-gem03-274",
+      "origin": "SC-827",
+      "target": "SC-014",
+      "kind": "complements",
+      "note": "Visita diurna obrigatória de preparação técnica antes da experiência noturna do Festival de Lanternas em Zigong durante fevereiro."
+    },
+    {
+      "id": "rel-gem03-275",
+      "origin": "NM-820",
+      "target": "HL-820",
+      "kind": "same_theme",
+      "note": "Pontas históricas espelhadas da mesma infraestrutura ferroviária czarista/Manchúria: a estação fronteiriça ocidental em Manzhouli (Hulunbuir) conectada pela Ferrovia Oriental ao centro de Harbin."
+    },
+    {
+      "id": "rel-gem03-276",
+      "origin": "YN-820",
+      "target": "YN-001",
+      "kind": "nearby",
+      "note": "Duas cápsulas temporais distintas da era republicana e de guerra em Kunming: os trilhos franceses métricos no Museu Ferroviário e a universidade exilada de Xinan Lianda."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-crafts-teahouses-and-border-rail",
+      "name": "Ofícios Regionais, Casas de Chá, Engenharia de Lanternas e Fronteira de Manzhouli",
+      "kind": "thematic",
+      "members": [
+        "SD-816",
+        "GD-836",
+        "GD-837",
+        "XJ-818",
+        "SC-827",
+        "NM-820",
+        "YN-820"
+      ]
+    }
+  ]
+}

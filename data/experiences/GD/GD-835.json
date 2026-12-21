@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-835",
+  "name": {
+    "pt": "Museu do Metrô de Guangzhou (Tuneladora TBM em Escala Real e Sinalização Urbana)",
+    "zh": "广州地铁博物馆",
+    "en": "Guangzhou Metro Museum",
+    "pinyin": "Guangzhou Ditie Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "GD",
+  "city_id": "guangzhou",
+  "base_city_id": "guangzhou",
+  "parent_id": null,
+  "summary": "Museu subterrâneo-pedagógico gratuito conectado diretamente à estação Wanshengwei — focado em engenharia de escavação de túneis (TBM em escala real), geologia cárstica de Guangzhou e sistemas de controle ferroviário urbano.",
+  "description": "Instalado diretamente sob a Torre C do Plaza Wansheng na saída A da estação Wanshengwei (Linhas 4 e 8), o Museu do Metrô de Guangzhou traduz de forma incomumente técnica os desafios de perfurar dezenas de linhas metropolitanas em solo pantanoso e calcário cárstico do Delta do Rio das Pérolas. Um dos destaques visuais mais didáticos é a réplica/seção em tamanho real da cabeça de corte e câmara de uma tuneladora ('Shield Tunneling Machine / Dun构机'), acompanhada de módulos sobre subestações de tração, controle automático de trens (CBTC) e gestão de emergências.",
+  "historical_context": "Inaugurado pelo Grupo Guangzhou Metro em 2016 como centro nacional de divulgação científica de engenharia metroviária.",
+  "why_visit": "Excelente parada técnica gratuita e facilmente encaixável dentro do metrô de Guangzhou sem enfrentar calor nem chuva.",
+  "personal_relevance": "Conecta diretamente engenharia geotécnica, tunelamento mecânico TBM e sistemas modernos de sinalização/controle automático urbano.",
+  "highlights": [
+    "Módulo expositivo de tuneladora TBM (shield machine), cortes geológicos do subsolo de Guangzhou e controle metroviário",
+    "Entrada gratuita (simulador de condução ou atividades especiais podem cobrar taxa reduzida opcional)",
+    "Ter–Sex 10:00–16:00 (entra até 15:00); Sáb–Dom 09:00–17:00 (entra até 16:00); requer reserva por WeChat"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "automation",
+    "science"
+  ],
+  "tags": [
+    "广州地铁博物馆",
+    "TBM",
+    "metrô",
+    "Guangzhou"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Sex 10:00–16:00 (última entrada 15:00); Sáb–Dom/feriados 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Museu inteiramente climatizado junto à estação de metrô Wanshengwei; ideal em qualquer condição climática de fevereiro."
+    ],
+    "best_time": "Dia útil entre 10:00 e 14:30 para evitar excursões escolares de fim de semana",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.haizhu.gov.cn/",
+      "title": "Horário diferenciado semana/fim de semana, localização na saída A da estação Wanshengwei e entrada gratuita mediante reserva",
+      "publisher": "Governo de Haizhu / Bendibao / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "visit.reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Técnicas (G3-B028). Visitantes estrangeiros devem confirmar previamente pelo atendimento se a reserva em WeChat aceita passaporte sem auxílio local."
+  ],
+  "active": true
+}

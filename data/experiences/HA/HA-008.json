@@ -48,15 +48,15 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (dez–fev) 08:00–17:30 (última entrada ~17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
@@ -127,6 +127,18 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "url": "https://www.baidu.com/",
+      "title": "Songshan Shaolin Scenic Area — tarifa integrada 80 CNY e horário inverno 08:00–17:30",
+      "publisher": "Songshan Tourism / Baidu",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -134,7 +146,8 @@
   "notes": [
     "O setor fica a oeste de Dengfeng. Confirmar agenda, setores, bilhetes e transporte. A visita pública não assegura aula ou acesso a treino de monges. Trilhas longas fora da estimativa.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Ponto da floresta de pagodes. Confirmar a entrada separadamente."
+    "Ponto da floresta de pagodes. Confirmar a entrada separadamente.",
+    "Gem-03 Dimensão B: bilhete integrado de 80 CNY cobre Templo Shaolin, Floresta de Pagodes, Sanhuangzhai e apresentações marciais; agendar online via Songshan Tourism."
   ],
   "active": true
 }

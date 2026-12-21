@@ -16,5 +16,9 @@ A muralha acompanha a serra em Jinshanling e avança sobre o mar em Shanhaiguan.
 - [[HE-810|Templo Longxing de Zhengding · Arquitetura Song e Guanyin de Bronze (21,3 m)]]
 - [[HE-811|Memorial e Antigo Quartel-General de Xibaipo (1948–1949)]]
 - [[HE-812|Estação Ferroviária de Xiong'an e Nova Área de Xiong'an (Cidade Inteligente e Teto Solar)]]
+- [[HE-813|Museu Industrial da China em Tangshan e Pavilhões Zhan Tianyou & Mao Yisheng]]
+- [[HE-814|Cangzhou · Exposição de Artes Marciais e Tradição do Bajiquan em Mengcun]]
+- [[HE-815|Observatório Astronômico Nacional de Xinglong (CAS · Serra de Yanshan)]]
+- [[HE-816|Templo Kaiyuan e Campanário de Madeira Tang em Zhengding (Hebei)]]
 
 [[Portal|Voltar ao início]]

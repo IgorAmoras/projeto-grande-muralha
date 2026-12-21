@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-825",
+  "name": {
+    "pt": "Museu de Paleontologia de Nanquim (Academia Chinesa de Ciências)",
+    "zh": "南京古生物博物馆",
+    "en": "Nanjing Museum of Palaeontology (CAS)",
+    "pinyin": "Nanjing Gushengwu Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "nanjing",
+  "base_city_id": "nanjing",
+  "parent_id": null,
+  "summary": "Um dos maiores museus especializados em paleontologia de invertebrados e evolução profunda do planeta (ligado ao Instituto NIGPAS da CAS), exibindo a fauna de Chengjiang da Explosão Cambriana (518 Ma) e fósseis do Jehol.",
+  "description": "Situado na Rua Beijing East nº 39 ao lado do Templo Jiming em Nanquim (e operado pelo Instituto de Geologia e Paleontologia da Academia Chinesa de Ciências — NIGPAS), percorre 3,8 bilhões de anos de história biológica com rigor científico de laboratório de pesquisa: fósseis originais extraordinários da Biota de Chengjiang (explosão cambriana), fauna Ediacarana, amonites, plantas fósseis e transição de dinossauros emplumados de Liaoning.",
+  "historical_context": "Vinculado ao prestigiado Nanjing Institute of Geology and Palaeontology (CAS), detentor de vários estratótipos globais (GSSP / 'pregos dourados') identificados na China.",
+  "why_visit": "Raro museu que não reduz paleontologia apenas a esqueletos de dinossauros para crianças, focando evolução profunda e geobiologia cambriana em localização central gratuita.",
+  "personal_relevance": "Forte densidade científica e conexão evolutiva com sítios geológicos como Chengjiang e Jehol; gratuito e silencioso em dias úteis.",
+  "highlights": [
+    "Exemplares originais da Explosão Cambriana de Chengjiang (518 milhões de anos)",
+    "Curadoria científica direta de pesquisadores do Instituto NIGPAS da CAS",
+    "Atenção ao calendário: fechado às segundas E terças (abre Qua–Dom)"
+  ],
+  "categories": [
+    "paleontology",
+    "science",
+    "geology",
+    "nature"
+  ],
+  "tags": [
+    "南京古生物博物馆",
+    "Explosão Cambriana",
+    "NIGPAS",
+    "Nanquim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.25,
+    "recommended": 2,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Qua–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.nmp.ac.cn/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ano inteiro; combinável perfeitamente a pé com o Templo Jiming e a Muralha Ming de Nanquim ao lado."
+    ],
+    "best_time": "Quarta ou quinta pela manhã mediante reserva prévia no WeChat oficial",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.nmp.ac.cn/",
+      "title": "Portal oficial do Museu de Paleontologia de Nanquim (horário Qua–Dom, gratuidade e reservas)",
+      "publisher": "Nanjing Museum of Palaeontology CAS",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha História da Ciência & Paleontologia (G3-B017). FECHA SEGUNDA E TERÇA — conferir aceitação de passaporte na reserva por WeChat."
+  ],
+  "active": true
+}

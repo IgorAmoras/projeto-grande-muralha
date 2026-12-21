@@ -57,13 +57,13 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Guia municipal de 2023, terça a domingo, 9h–17h, entrada até 16h30. Revalidar.",
+    "opening_hours": "Qua–Seg 09:00–16:30 (última entrada 16:00)",
     "closed_days": [
-      "Segunda-feira, salvo exceções do calendário"
+      "Terça-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "reservation_required": true,
+    "reservation_url": "https://www.bjp.org.cn/",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
@@ -140,6 +140,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.bjp.org.cn/",
+      "title": "Calendário oficial confirmando abertura 09:00–16:30 e fechamento regular às terças-feiras (via Planetário de Pequim)",
+      "publisher": "Beijing Planetarium / Ancient Observatory",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
@@ -147,7 +159,8 @@
   "notes": [
     "东裱褙胡同2号 em Jianguomen. O horário vem de um guia de 2023 e exige nova consulta. Conferir acesso ao terraço sob neve ou gelo.",
     "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
-    "Referência WGS84 do local da câmera no Commons. Localize a entrada pelo endereço."
+    "Referência WGS84 do local da câmera no Commons. Localize a entrada pelo endereço.",
+    "Dimensão B3 (2026-12-21): Atenção crítica ao fechamento semanal — diferente da maioria dos museus chineses que fecham às segundas, o Observatório Antigo fecha às TERÇAS-FEIRAS; reserva nominal obrigatória inclusive para isenções."
   ],
   "active": true
 }

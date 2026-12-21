@@ -60,15 +60,15 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno/baixa temporada: terça a domingo, 9h30 às 15h20 (última entrada 15h20).",
+    "opening_hours": "Inverno 09:30–15:20 (última entrada); fecha segundas-feiras (exceto feriados)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados)"
     ],
     "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "restricted",
     "seasonality": [
-      "Política 'Winter Tour Tibet' (9ª rodada anunciada de 15/10/2026 a 15/03/2027) isenta o ingresso principal (fora dela, baixa temporada 100 CNY), mas a reserva prévia permanece obrigatória. ATENÇÃO: verificar eventuais suspensões temporárias de emissão de Tibet Travel Permit para estrangeiros em fevereiro/março (período sensível anual em torno do Ano-Novo Tibetano/Losar e março)."
+      "CRÍTICO INVERNO ('Winter in Tibet' até ~15/mar): ingresso ao Potala fica GRATUITO (0 CNY), mas NÃO há venda presencial e estrangeiros exigem reserva via agência local autorizada com Tibet Travel Permit (7–10 dias de antecedência)."
     ],
     "best_time": "Apenas após 1–2 dias de aclimatação em Lhasa; chegar 1 hora antes do horário agendado.",
     "availability": "unverified",
@@ -98,6 +98,18 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "url": "https://www.xizang.gov.cn/",
+      "title": "Winter in Tibet — isenção de ingresso no Potala até meados de março e fluxo obrigatório de reserva por agência para estrangeiros",
+      "publisher": "Governo do Tibete / MCT",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -105,7 +117,8 @@
   "notes": [
     "REQUISITO LEGAL CRÍTICO PARA ESTRANGEIROS: viagens independentes ao Tibete não são permitidas. É obrigatório contratar agência tibetana licenciada com pelo menos 15–20 dias úteis de antecedência para emissão do Tibet Travel Permit (入藏函), que também coordena a reserva do Potala. Levar passaporte original e permissão original.",
     "Historicamente o Tibete costuma fechar temporariamente para emissão de novas permissões a estrangeiros entre o final de fevereiro e março (período do Losar/março); confirmar viabilidade para fevereiro de 2027 antes de emitir passagens.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Gem-03 Dimensão B2: durante o programa 'Winter in Tibet' em fevereiro o ingresso cai a 0 CNY, porém exige ainda reserva via agência autorizada em Lhasa."
   ],
   "active": true
 }

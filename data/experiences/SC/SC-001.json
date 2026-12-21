@@ -44,17 +44,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 36,
+    "maximum": 72,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Diurno regular 08:30–18:00 (entra até 17:00); em férias de inverno escolares (inclui fevereiro) costuma estender para 08:30–20:00 (entra até 18:00). Pavilhão de Restauro 09:00–18:00.",
     "closed_days": [],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "reservation_required": true,
+    "reservation_url": "https://www.sxd.cn/",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
     "best_time": null,
     "availability": "unverified",
@@ -123,10 +123,24 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.sxd.cn/",
+      "title": "Tarifa 72 CNY, extensão horária de férias de inverno até 20:00, reserva 5 dias antes e suporte a passaporte",
+      "publisher": "Sanxingdui Museum / PeopleApp / CDITV",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
-  "notes": [],
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Dimensão B3 (2026-12-21): Novo pavilhão adota reserva nominal estrita 5 dias antes com entrada de passaporte estrangeiro aceita tanto no sistema oficial quanto via parceiros autorizados (e passagem no guichê físico/canal sem Shenfenzheng com passaporte original)."
+  ],
   "active": true
 }

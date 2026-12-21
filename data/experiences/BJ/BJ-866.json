@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-866",
+  "name": {
+    "pt": "Museu de Ciência da Universidade Tsinghua",
+    "zh": "清华大学科学博物馆",
+    "en": "Tsinghua University Science Museum",
+    "pinyin": "Qinghua Daxue Kexue Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu universitário dedicado à história dos instrumentos científicos chineses e ocidentais, máquinas mecânicas de cálculo, cronômetros e pesquisa científica moderna em Tsinghua.",
+  "description": "Localizado atualmente no edifício Meng Minwei Sci-Tech Building (subsolo B2, campus da Tsinghua), exibe instrumentos históricos restaurados — modelos funcionais da carroça apontadora ao sul, relógios astronômicos, máquinas mecânicas de calcular, receptores de rádio, instrumentos ópticos e coleções laboratoriais de ensino de engenharia da própria Tsinghua.",
+  "historical_context": "Fundado formalmente em 2018 a partir da área de História da Ciência da Universidade Tsinghua como primeiro museu abrangente de instrumentos científicos históricos de uma universidade de pesquisa chinesa.",
+  "why_visit": "Trata instrumentos científicos como objetos epistemológicos concretos; visita muito mais técnica e silenciosa que um centro de ciência infantil.",
+  "personal_relevance": "Diretamente focado em história da ciência, controle mecânico histórico e instrumentação de laboratório.",
+  "highlights": [
+    "Instrumentos científicos históricos, calculadoras mecânicas e aparelhos ópticos",
+    "Modelos mecânicos funcionais da engenharia chinesa clássica",
+    "Localizado dentro do campus de Tsinghua (B2 Meng Minwei)"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "engineering",
+    "astronomy"
+  ],
+  "tags": [
+    "清华大学科学博物馆",
+    "instrumentos científicos",
+    "Tsinghua",
+    "Pequim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Qua–Dom 09:30–16:00 (confirmar calendário de férias de inverno da Tsinghua)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira",
+      "Possíveis fechamentos parciais em férias acadêmicas"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "academic_term",
+      "winter_good"
+    ],
+    "best_time": "Exige aprovação prévia do passe de acesso ao campus da Tsinghua",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "O museu em si é gratuito de quarta a domingo, porém o ENTRAR no campus da Universidade Tsinghua requer reserva altamente disputada do passe de visitante ou convite acadêmico; planejar juntamente com BJ-826 (Museu de Arte de Tsinghua, que fica fora do perímetro restrito ou tem entrada dedicada)."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.tsm.tsinghua.edu.cn/",
+      "title": "Portal oficial do Museu de Ciência da Universidade Tsinghua",
+      "publisher": "Tsinghua University Science Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "opening_hours",
+        "closed_days",
+        "foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

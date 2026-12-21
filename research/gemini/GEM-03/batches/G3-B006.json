@@ -1,0 +1,1046 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "linzhou",
+      "name": "Linzhou",
+      "zh": "林州",
+      "region_id": "HA"
+    },
+    {
+      "id": "zhenjiang",
+      "name": "Zhenjiang",
+      "zh": "镇江",
+      "region_id": "JS"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-816",
+      "name": {
+        "pt": "Museu Nacional da Água da China (Hangzhou)",
+        "zh": "中国水利博物馆",
+        "en": "National Water Museum of China",
+        "pinyin": "Zhongguo Shuili Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "hangzhou",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Pagode envidraçado de 129 m sobre um lago artificial que reúne dois milênios de hidráulica chinesa, de diques imperiais a turbinas e barragens modernas.",
+      "description": "Erguido em arquitetura 'torre-museu integrada' como um pagode de cristal flutuando em Xiaoshan, o museu documenta o controle de cheias do Rio Amarelo, eclusas do Grande Canal, engenharia costeira de muros contra marés do Qiantang, comportas, vertedouros e modelos físicos de grandes hidrelétricas. Um engenheiro encontra ali a transição de madeira, pedra e bambu para o controle hidromecânico moderno; o acesso ao topo do pagode oferece vista panorâmica da bacia do Qiantang.",
+      "historical_context": "Aprovado nacionalmente como museu temático dedicado à história da engenharia hidráulica chinesa e inaugurado em 2010 às margens do Qiantang, próximo ao distrito de Xiaoshan.",
+      "why_visit": "Trata a civilização chinesa como um problema contínuo de regulação de vazão, sedimentação e contenção de cheias, com forte leitura de mecânica dos fluidos e infraestrutura territorial.",
+      "personal_relevance": "Forte sintonia com controle e automação: barragens e canais históricos como malhas físicas de regulação de nível, vazão e energia potencial ao longo de séculos.",
+      "highlights": [
+        "Torre-pagode de vidro de 129 metros sobre espelho d'água",
+        "Seção de engenharia milenar contra marés do Rio Qiantang",
+        "Modelos hidráulicos, comportas e história de grandes hidrelétricas",
+        "Mirante no topo da torre (ingresso separado no balcão)"
+      ],
+      "categories": [
+        "engineering",
+        "architecture",
+        "technology",
+        "nature"
+      ],
+      "tags": [
+        "中国水利博物馆",
+        "engenharia hidráulica",
+        "Hangzhou",
+        "torre de vidro"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Terça a sexta pela manhã",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "As galerias permanentes são gratuitas e dispensam agendamento prévio na operação cotidiana; a subida ao topo do pagode tem taxa separada de 20 CNY adquirida no balcão interno."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://hz.bendibao.com/",
+          "title": "Guia prático de visitação, horários e ingresso da torre do Museu Nacional da Água da China",
+          "publisher": "Hangzhou Bendibao (referenciando comunicado oficial do museu)",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HA-814",
+      "name": {
+        "pt": "Canal Bandeira Vermelha (Hongqi Canal)",
+        "zh": "红旗渠",
+        "en": "Red Flag Canal",
+        "pinyin": "Hongqiqu"
+      },
+      "entity_type": "monument",
+      "region_id": "HA",
+      "city_id": "linzhou",
+      "base_city_id": "anyang",
+      "parent_id": null,
+      "summary": "'Via Láctea Artificial' cavada manualmente em penhascos calcários das Montanhas Taihang nos anos 1960 para desviar água por 70 km sem bombas elétricas.",
+      "description": "Construído entre 1960 e 1969 por trabalhadores do condado de Linxian usando cinzéis, dinamite e cordas suspensas em paredões verticais, o canal desvia águas do Rio Zhuozhang por gravidade controlada — com declive extremamente preciso para atravessar cânions e túneis na rocha viva. O complexo compreende o Memorial do Canal Bandeira Vermelha e a área cênica da Gruta da Juventude (Qingniandong), separados por cerca de 20 a 25 km ao longo do traçado.",
+      "historical_context": "Emblema da engenharia de mobilização de massa da era maoísta durante os anos 1960; a seção principal e dezenas de ramos somam mais de 1.500 km de rede secundária na região árida de Linzhou.",
+      "why_visit": "Obra-prima de topografia por gravidade, perfuração de túneis em rocha dura e monumentalidade socialista esculpida diretamente no maciço rochoso.",
+      "personal_relevance": "Une engenharia civil extrema, estética monumental de penhasco e história política chinesa dos anos 1960.",
+      "highlights": [
+        "Trecho em cornice escavado na face vertical da Gruta da Juventude (青年洞)",
+        "Divisor de águas de Fenshuiyuan e arquibancada de aquedutos",
+        "Memorial histórico com ferramentas manuais, plantas topográficas e fotografias da obra"
+      ],
+      "categories": [
+        "engineering",
+        "communism",
+        "politics",
+        "architecture",
+        "nature"
+      ],
+      "tags": [
+        "红旗渠",
+        "Linzhou",
+        "Taihang",
+        "engenharia hidráulica socialista"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 08:00–18:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_cold"
+        ],
+        "best_time": "Manhã inteira com deslocamento entre o Memorial e Qingniandong",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Ingresso integrado de ~80 CNY válido para o Memorial e a área da Gruta da Juventude (cerca de 20–25 km entre os dois núcleos). Em fevereiro, trilhas sombreadas nas encostas de Taihang podem ter vento frio e placas de gelo; confirmar acesso com passaporte no balcão."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hongqiqu.com/",
+          "title": "Portal oficial da área cênica do Canal Bandeira Vermelha",
+          "publisher": "Administração da Área Cênica Hongqiqu",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HE-813",
+      "name": {
+        "pt": "Museu Industrial da China em Tangshan e Pavilhões Zhan Tianyou & Mao Yisheng",
+        "zh": "中国（唐山）工业博物馆",
+        "en": "China (Tangshan) Industrial Museum",
+        "pinyin": "Zhongguo Tangshan Gongye Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "HE",
+      "city_id": "tangshan",
+      "base_city_id": "tangshan",
+      "parent_id": null,
+      "summary": "Museu de base industrial instalado no berço moderno do cimento, carvão e locomotivas de Tangshan, abrigando pavilhões dedicados a Zhan Tianyou e Mao Yisheng.",
+      "description": "Situado na Longze South Rd 43 ao pé do monte Dachengshan e em torno do complexo histórico da Fábrica de Cimento Qixin, o museu traça os 'primeiros marcos industriais da China moderna': a primeira mina mecanizada, a primeira ferrovia de bitola padrão (Tangxu), o primeiro cimento Portland e a primeira locomotiva a vapor chinesa ('Rocket of China'). Seus blocos incluem o Pavilhão Digital Mao Yisheng e o Pavilhão Prático Zhan Tianyou.",
+      "historical_context": "Tangshan concentrou no fim da dinastia Qing e no período republicano algumas das primeiras grandes plantas pesadas modernas do norte da China, reconstruindo seu tecido fabril novamente após o terremoto de 1976.",
+      "why_visit": "Conecta num único complexo ferrovia primitiva, siderurgia, manufatura de cimento e a biografia técnica dos dois grandes ícones da engenharia civil chinesa.",
+      "personal_relevance": "Leitura direta de infraestrutura ferroviária, engenharia pesada e origens da industrialização na China.",
+      "highlights": [
+        "Pavilhão Digital Mao Yisheng (engenharia de pontes)",
+        "Pavilhão Prático Zhan Tianyou (ferrovia Tangxu e tração a vapor)",
+        "Narrativa dos sete 'primeiros marcos industriais' de Tangshan"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "transport",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "唐山工业博物馆",
+        "Zhan Tianyou",
+        "Mao Yisheng",
+        "berço industrial"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Combinar no mesmo dia com o Parque Mineiro de Kailuan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Entrada básica documentada como gratuita em guias recentes, embora áreas ou experiências VR/imersivas possam cobrar ingresso avulso; verificar no local."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Ficha do Museu Industrial da China em Tangshan (endereços, pavilhões e horários)",
+          "publisher": "Ctrip / Qunar Travel Data",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "opening_hours",
+            "description",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-838",
+      "name": {
+        "pt": "Museu dos Artesãos e da Engenharia Fabril de Xangai",
+        "zh": "上海工匠馆",
+        "en": "Shanghai Craftsman Museum",
+        "pinyin": "Shanghai Gongjiangguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Museu no Palácio Cultural dos Trabalhadores dedicado à história da manufatura de precisão, usinagem, metrologia e ferramentas operárias de Xangai.",
+      "description": "Instalado no 1º andar do histórico Palácio Cultural dos Trabalhadores de Xangai (Xizang Middle Rd 120, perto da Praça do Povo), exibe instrumentos industriais históricos, peças de tornearia de alta tolerância, componentes de aviação e naval, matrizes, calibração de micro-mecanismos e biografias técnicas de operários-mestres ('工匠') que construíram a base industrial de Xangai.",
+      "historical_context": "Mantido pela Federação Sindical Municipal de Xangai em um edifício cívico histórico dos anos 1920/1950 na área central.",
+      "why_visit": "Raro museu focado não em cientistas teóricos, mas na cultura material de chão de fábrica: tolerâncias mecânicas, calibração e saber-fazer manual-industrial.",
+      "personal_relevance": "Dialoga diretamente com engenharia mecânica, instrumentação e história do trabalho industrial socialista.",
+      "highlights": [
+        "Instrumentos de metrologia de oficina e ferramentas de precisão chinesas",
+        "Componentes industriais das primeiras linhas de máquinas-ferramenta e micro-usinagem de Xangai",
+        "Integração ao histórico Palácio Cultural dos Trabalhadores na Praça do Povo"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "communism",
+        "society"
+      ],
+      "tags": [
+        "上海工匠馆",
+        "usinagem",
+        "cultura operária",
+        "Xangai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ter–Dom 09:00–16:30",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Manhã em dias úteis no centro de Xangai",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Localização central acessível pelo metrô Praça do Povo (People's Square); confirmar na portaria apresentação do passaporte estrangeiro."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://sh.bendibao.com/",
+          "title": "Horários e localização do Museu dos Artesãos de Xangai (Xizang Middle Rd 120)",
+          "publisher": "Shanghai Bendibao",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-839",
+      "name": {
+        "pt": "Exposição Naval e Estaleiro de Jiangnan (Ilha Changxing)",
+        "zh": "江南造船展示馆",
+        "en": "Jiangnan Shipyard Exhibition Hall",
+        "pinyin": "Jiangnan Zaochuan Zhanshiguan"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Espaço institucional do mais antigo estaleiro moderno da China (1865), com acesso individual restrito por situar-se em base naval e industrial ativa na Ilha Changxing.",
+      "description": "Documenta a trajetória iniciada no Arsenal de Jiangnan (1865, Auto-Fortalecimento Qing) até a construção contemporânea de navios de grande porte, navios de rastreamento espacial Yuanwang e porta-aviões na base de Changxing. O pavilhão exibe maquetes navais de grande escala, chapas de soldagem, sistemas de propulsão e painéis da indústria pesada marítima chinesa.",
+      "historical_context": "Fundado em 1865 por Zeng Guofan e Li Hongzhang em Gaochangmiao, foi transferido de sua planta histórica no Huangpu (hoje área do Museu de Xangai Expo / Museu Mundial da Expo) para a Ilha Changxing a partir de 2008.",
+      "why_visit": "É a peça central da história da construção naval e da engenharia militar-industrial chinesa; entretanto, por operar dentro de área industrial sensível, exige verificação rigorosa de permissão.",
+      "personal_relevance": "Alto interesse técnico naval e histórico, contrabalançado por barreiras reais de segurança para visitantes estrangeiros individuais.",
+      "highlights": [
+        "Linha do tempo desde o Arsenal de Jiangnan (1865) até grandes cascos modernos",
+        "Maquetes de navios espaciais, quebra-gelos e cargueiros pesados",
+        "Contexto da mudança industrial do rio Huangpu para a Ilha Changxing"
+      ],
+      "categories": [
+        "engineering",
+        "industry",
+        "military",
+        "technology"
+      ],
+      "tags": [
+        "江南造船展示馆",
+        "estaleiro Jiangnan",
+        "acesso restrito",
+        "Ilha Changxing"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 300,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Acesso mediante agendamento corporativo/institucional ou grupos autorizados",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "year_round"
+        ],
+        "best_time": "Apenas se houver aprovação formal via operadora autorizada de turismo industrial",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "ATENÇÃO OPERACIONAL: a visitação individual avulsa na portaria NÃO é permitida e não há venda direta de ingressos ao público comum; grupos autorizados de turismo industrial (~200–300 CNY) costumam exigir verificação de nacionalidade chinesa ou autorização especial de defesa/empresa."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cssc.net.cn/",
+          "title": "Referências sobre visitação em grupo e restrições de acesso ao Estaleiro Jiangnan (Ilha Changxing)",
+          "publisher": "Registros de Turismo Industrial de Xangai / CSSC",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "foreign_visitor_access",
+            "reservation_required",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-817",
+      "name": {
+        "pt": "Museu de Metrologia da China (Universidade Jiliang)",
+        "zh": "中国计量博物馆",
+        "en": "China Museum of Metrology",
+        "pinyin": "Zhongguo Jiliang Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "hangzhou",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Museu universitário único na China dedicado exclusivamente à ciência da medição: pesos antigos, balanças, padrões de comprimento, tempo e instrumentação física.",
+      "description": "Localizado no campus da Universidade Jiliang da China (Yifu Metrology Museum, Xueyuan St 258, Qiantang, Hangzhou), o acervo percorre a padronização de medidas de Qin Shi Huang aos padrões modernos do Sistema Internacional: réguas históricas, balanças de braço desigual, pesos padrão dinásticos, instrumentos elétricos, ópticos e de calibração laboratorial.",
+      "historical_context": "Mantido pela única universidade nacional especializada em metrologia e controle de qualidade da China (China Jiliang University), reunindo coleções acadêmicas e instrumentos doados por institutos nacionais de padrões.",
+      "why_visit": "Todo sistema de controle real começa na qualidade da medição; ver dois milênios de sensores mecânicos e padrões físicos chineses sintetizados num só acervo universitário é raro.",
+      "personal_relevance": "Diretamente ligado a instrumentação, calibração, incerteza de medição e história da padronização estatal chinesa.",
+      "highlights": [
+        "Pesos padrão da Dinastia Qin e balanças históricas chinesas",
+        "Instrumentos de metrologia elétrica, térmica, geométrica e de pressão",
+        "História da institucionalização de padrões nacionais como ferramenta de Estado"
+      ],
+      "categories": [
+        "science",
+        "technology",
+        "engineering",
+        "society"
+      ],
+      "tags": [
+        "中国计量博物馆",
+        "metrologia",
+        "instrumentação",
+        "Hangzhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Seg–Sex 08:30–16:30 (fechado nos fins de semana)",
+        "closed_days": [
+          "Sábado",
+          "Domingo",
+          "Férias escolares de inverno/verão sujeitas a confirmação"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "academic_term"
+        ],
+        "best_time": "Dia útil fora das férias acadêmicas chinesas",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "ALERTA DE SAZONALIDADE: em fevereiro as universidades chinesas frequentemente estão em recesso de inverno (hanjia) e com controle de acesso ao campus; confirmar previamente pelo telefone oficial (+86-571-86876589)."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cjlu.edu.cn/",
+          "title": "Página oficial do Museu de Metrologia Yifu da China Jiliang University",
+          "publisher": "China Jiliang University",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-818",
+      "name": {
+        "pt": "Memorial Mao Yisheng e Museu Tecnológico de Pontes e Túneis",
+        "zh": "茅以升纪念馆暨茅以升桥隧科技馆",
+        "en": "Mao Yisheng Memorial & Bridge-Tunnel Technology Museum",
+        "pinyin": "Mao Yisheng Jinianguan ji Qiaosui Kejiguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "zhenjiang",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Museu técnico em Zhenjiang dedicado ao pioneiro da engenharia estrutural chinesa Mao Yisheng e aos métodos de construção de grandes pontes e túneis.",
+      "description": "Localizado no Parque Mao Yisheng na ilha Shiye (sob a grandiosa Ponte Pênsil Runyang sobre o Yangtzé), documenta o projeto da Ponte do Rio Qiantang (primeira grande ponte rodoferroviária de dupla via projetada por engenheiro chinês nos anos 1930, demolida estrategicamente na guerra e reconstruída), técnicas de fundação em caixões pneumáticos, estais, pontes pênseis e escavação de túneis.",
+      "historical_context": "Homenageia Mao Yisheng (nascido em Zhenjiang, 1896–1989), PhD por Carnegie Tech que também participou do projeto estrutural do Grande Salão do Povo e da Ponte do Yangtzé em Wuhan.",
+      "why_visit": "Combina o museu de mecânica estrutural com a observação física da Ponte Runyang sobre o Yangtzé no entorno imediato.",
+      "personal_relevance": "Leitura excelente sobre engenharia civil chinesa do século XX, controle de fundações subaquáticas e dinâmica estrutural de vãos longos.",
+      "highlights": [
+        "Documentação original da construção e implosão tática da Ponte do Rio Qiantang",
+        "Maquetes de caixões submersos, tabuleiros estaiados e escavação de túneis",
+        "Vista direta para os vãos e torres da Ponte Runyang sobre o Yangtzé"
+      ],
+      "categories": [
+        "engineering",
+        "architecture",
+        "science",
+        "transport"
+      ],
+      "tags": [
+        "茅以升纪念馆",
+        "pontes e túneis",
+        "Zhenjiang",
+        "engenharia estrutural"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Meio período a partir de Nanquim ou Zhenjiang",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Site oficial informa gratuidade para as exposições permanentes mediante documento de identidade válido."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.mysjng.cn/",
+          "title": "Portal oficial do Memorial Mao Yisheng em Zhenjiang",
+          "publisher": "Mao Yisheng Memorial Zhenjiang",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-822",
+      "name": {
+        "pt": "Poço Profundo de Sal e Gás Natural Shenhai (1835)",
+        "zh": "燊海井",
+        "en": "Shenhai Deep Brine & Natural Gas Well",
+        "pinyin": "Shenhai Jing"
+      },
+      "entity_type": "site",
+      "region_id": "SC",
+      "city_id": "zigong",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Primeiro poço perfurado do mundo a ultrapassar 1.000 metros (1835) com brocas de percussão por cabos de bambu para extrair salmoura e gás natural na mesma coluna.",
+      "description": "Concluído em 1835 na era Daoguang após mais de uma década de percussão manual com torres de madeira amarrada ('tianche' de 18,4 m), o Poço Shenhai alcançou 1.001,42 metros de profundidade na bacia de Sichuan. O sítio mantém a torre erguida, sistemas de bombeamento tradicionais com tubos de bambu, tubulações de gás natural canalizando o combustível diretamente para tachos de ferro fundido ('yanguo') onde a salmoura ainda é fervida em demonstração viva.",
+      "historical_context": "Marco mundial da engenharia pré-elétrica de perfuração profunda em Zigong, antecedendo em décadas os poços de petróleo mecanizados do Ocidente e influenciando a história global da perfuração a cabo.",
+      "why_visit": "Ver um sistema completo pré-industrial de engenharia de subsolo — perfuração de 1 km, tubulação de gás natural e termodinâmica de evaporação — ainda montado em escala 1:1.",
+      "personal_relevance": "Responde exatamente à pergunta sobre qual tecnologia chinesa pré-moderna resolveu um problema extremo de engenharia profunda sem eletricidade ou aço moderno.",
+      "highlights": [
+        "Torre histórica de madeira Tianche de 18,4 metros",
+        "Poço de 1.001,42 metros concluído em 1835 por percussão a cabo",
+        "Demonstração ativa da queima de gás natural sob grandes tachos de salmoura"
+      ],
+      "categories": [
+        "engineering",
+        "science",
+        "industry",
+        "ancient_history"
+      ],
+      "tags": [
+        "燊海井",
+        "perfuração profunda",
+        "Zigong",
+        "história da engenharia"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 25,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 08:30–17:30",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Combinar no mesmo dia com o Museu da História da Indústria Salineira de Zigong (SC-012)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Complemento essencial ao Museu do Sal de Zigong (SC-012): lá estão os instrumentos de recuperação de brocas partidas; aqui está o poço vivo de 1 km em funcionamento demonstrativo."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zigong.gov.cn/",
+          "title": "Informações do sítio patrimônio nacional Shenhai Well em Zigong",
+          "publisher": "Governo Municipal de Zigong / guias turísticos regionais",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "opening_hours",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-862",
+      "name": {
+        "pt": "Superfábrica de Veículos Elétricos da Xiaomi (Yizhuang)",
+        "zh": "小米汽车超级工厂",
+        "en": "Xiaomi EV Super Factory",
+        "pinyin": "Xiaomi Qiche Chaoji Gongchang"
+      },
+      "entity_type": "activity",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Planta automatizada em Pequim E-Town com tours públicos gratuitos por oficinas de megafundição (hypercasting), estamparia, soldagem robótica e montagem de baterias.",
+      "description": "Situada em Yizhuang (Huanjing Rd 21), a fábrica abriu visitas públicas regulares por agendamento/sorteio no aplicativo Xiaomi EV. O roteiro inclui o showroom tecnológico e observação guiada das seis oficinas centrais de manufatura automatizada: fundição sob pressão integrada de grande porte, estamparia, carroceria robotizada ('lights-out' / alta automação), pintura, montagem final e linha de pacotes de bateria.",
+      "historical_context": "Inaugurada entre 2023 e 2024 como símbolo da transição chinesa de eletrônicos de consumo para manufatura automotiva elétrica e automação industrial em Pequim.",
+      "why_visit": "Poucas linhas chinesas de manufatura automatizada de última geração aceitam visitantes comuns em escala regular e gratuita.",
+      "personal_relevance": "Alvo direto de engenharia de controle e automação: robótica de soldagem, logística AGV, visão computacional e fundição estrutural.",
+      "highlights": [
+        "Observação das seis oficinas automatizadas (incluindo megafundição e carroceria)",
+        "Showroom técnico de plataformas elétricas, motores e integração térmica",
+        "Experiência de manufatura contemporânea no distrito industrial de Yizhuang"
+      ],
+      "categories": [
+        "automation",
+        "industry",
+        "engineering",
+        "technology"
+      ],
+      "tags": [
+        "小米汽车超级工厂",
+        "Yizhuang",
+        "automação industrial",
+        "EV"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Sessões programadas em dias úteis e fins de semana conforme calendário do App",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.xiaomiev.com/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "year_round",
+          "winter_good"
+        ],
+        "best_time": "Agendar com semanas de antecedência pelo sistema de sorteio do aplicativo",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "notes": [
+        "Requer inscrição nominal prévia no aplicativo oficial Xiaomi EV (titular maior de 18 anos; idosos acima de 65 e gestantes têm restrição às áreas de oficina). A aceitação de passaporte estrangeiro no formulário do aplicativo precisa ser validada antes da viagem."
+      ],
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xiaomiev.com/",
+          "title": "Portal oficial da Xiaomi EV e regras públicas de visitação à Superfábrica",
+          "publisher": "Xiaomi EV / Beijing Bendibao",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-033",
+      "origin": "ZJ-816",
+      "target": "SC-011",
+      "kind": "same_theme",
+      "note": "Do modelo conceitual à obra física: o Museu Nacional da Água sintetiza a evolução hidráulica cujo ápice clássico é Dujiangyan."
+    },
+    {
+      "id": "rel-gem03-034",
+      "origin": "HA-814",
+      "target": "HB-001",
+      "kind": "same_theme",
+      "note": "Contraste entre a engenharia de mobilização manual por gravidade dos anos 1960 (Hongqiqu) e o controle hidromecânico monumental contemporâneo (Três Gargantas)."
+    },
+    {
+      "id": "rel-gem03-035",
+      "origin": "HE-813",
+      "target": "HE-004",
+      "kind": "nearby",
+      "note": "Núcleos complementares da história da industrialização pesada moderna em Tangshan (cimento/ferrovia e mina subterrânea de carvão)."
+    },
+    {
+      "id": "rel-gem03-036",
+      "origin": "HE-813",
+      "target": "JS-818",
+      "kind": "same_theme",
+      "note": "Ambos os museus mantêm acervos dedicados à obra de engenharia civil e de pontes de Mao Yisheng."
+    },
+    {
+      "id": "rel-gem03-037",
+      "origin": "JS-818",
+      "target": "HB-004",
+      "kind": "complements",
+      "note": "O Memorial Mao Yisheng em Zhenjiang aprofunda a gênese técnica que culmina na travessia documentada no Museu de Pontes de Wuhan."
+    },
+    {
+      "id": "rel-gem03-038",
+      "origin": "SC-822",
+      "target": "SC-012",
+      "kind": "complements",
+      "note": "Visita combinada em Zigong: o Poço Shenhai preserva in situ a perfuração de 1 km e evaporação a gás descritas no Museu do Sal."
+    },
+    {
+      "id": "rel-gem03-039",
+      "origin": "ZJ-817",
+      "target": "SH-838",
+      "kind": "same_theme",
+      "note": "Padrões metrológicos acadêmicos em Hangzhou e cultura fabril de tolerância e precisão no chão de fábrica de Xangai."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-engineering-and-hydro-monuments",
+      "name": "A China das Máquinas e Obras Hidráulicas",
+      "kind": "thematic",
+      "members": [
+        "ZJ-816",
+        "HA-814",
+        "HE-813",
+        "SH-838",
+        "SH-839",
+        "ZJ-817",
+        "JS-818",
+        "SC-822",
+        "BJ-862"
+      ]
+    }
+  ]
+}

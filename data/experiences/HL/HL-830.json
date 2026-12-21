@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "HL-830",
+  "name": {
+    "pt": "Trem Turístico de Gelo e Neve 'Lindu Hao' (林都号 · Harbin ↔ Yichun pelo Pequeno Khingan)",
+    "en": "Lindu Hao Ice & Snow Sightseeing Train (Harbin–Yichun)",
+    "zh": "“林都号”冰雪旅游专列（哈尔滨—伊春）",
+    "pinyin": "Líndūhào Lǚyóu Zhuānliè"
+  },
+  "entity_type": "route",
+  "region_id": "HL",
+  "city_id": "yichun",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Trem turístico panorâmico especializado operado em parceria entre a China Railway Harbin e o município de Yichun, ligando Harbin às florestas nevadas do Pequeno Khingan (`HL-827`) com vagão observatório, gastronomia de inverno e logística integrada — exemplo contrastante ao serviço público popular dos trens lentos.",
+  "description": "Diferentemente dos trens comunitários lentos de serviço público (`SC-820`, `NM-813`), o 'Lindu Hao' é um serviço ferroviário turístico sazonal voltado para contemplação de inverno no corredor Harbin–Tieli–Yichun, com grandes janelas, salões temáticos de patrimônio imaterial e traslado direto aos parques florestais de Yichun (como Wuying).",
+  "historical_context": "Parte da nova geração de trens turísticos ferroviários temáticos chineses lançados nos anos 2020 pela China Railway Group para dinamizar rotas de inverno do Nordeste.",
+  "why_visit": "Ilustra com nitidez a diferença operacional e socioeconômica na China entre um trem turístico de luxo sazonal (`HL-830`) e os trens verdes comunitários (`SC-820`, `SN-819`).",
+  "personal_relevance": null,
+  "highlights": [
+    "Serviço turístico ferroviário sazonal dedicado ao corredor nevado do Pequeno Khingan",
+    "Contraste operacional direto com trens regulares noturnos (K7041) e trens comunitários lentos",
+    "Integração logística direta para Wuying e parques florestais de Yichun no inverno"
+  ],
+  "categories": [
+    "transport",
+    "snow",
+    "nature",
+    "food"
+  ],
+  "tags": [
+    "trem-turistico",
+    "lindu-hao",
+    "yichun",
+    "harbin",
+    "sazonal-inverno"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 6.0,
+    "recommended": 12.0,
+    "deep_dive": 24.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Partidas sazonais de inverno conforme calendário turístico da China Railway Harbin / Yichun (não é trem regular diário do 12306).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Operação turística especial na temporada de gelo e neve (dez–fev); há também trens regulares diários Harbin–Yichun como alternativa econômica."
+    ],
+    "best_time": "Verificar agenda e tarifas de pacote do inverno 2026/2027 antes de optar entre o pacote Lindu Hao e o trem regular para Yichun.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.trip.com/",
+      "title": "Lindu Hao Tourist Train (Harbin–Yichun) — Seasonal Winter Route & Park Connections",
+      "publisher": "Trip.com / 163 Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Como envolve venda por pacote turístico sazonal (e não apenas bilhete avulso 12306), manter custo null e acesso a estrangeiros unknown até cotação da temporada 2026/2027."
+  ],
+  "active": true
+}

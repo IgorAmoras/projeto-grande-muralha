@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-872",
+  "name": {
+    "pt": "Museu dos Cientistas da China (Centro Nacional de Difusão Científica · Pequim)",
+    "zh": "中国科学家博物馆",
+    "en": "China Scientists Museum",
+    "pinyin": "Zhongguo Kexuejia Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu nacional inaugurado recentemente dentro do Centro Nacional de Comunicação Científica e Tecnológica (Parque Olímpico) dedicado a manuscritos, cadernos de laboratório e trajetória institucional de cientistas, físicos e engenheiros chineses modernos.",
+  "description": "Situado na Rua Beichen East nº 3 (entrada pelo Portão Leste no complexo do Parque Olímpico de Pequim, próximo ao Museu de Ciência e Tecnologia), exibe cadernos originais de pesquisa, cartas científicas, instrumentos experimentais e relatos da construção das grandes infraestruturas de física, matemática, aeroespacial e engenharia da República Popular da China — focando no pensamento metodológico dos cientistas mais do que em maquetes infantis.",
+  "historical_context": "Aberto recentemente ao público no interior do National Communication Center for Science and Technology sob administração da CAST.",
+  "why_visit": "Complemento adulto e documental perfeito ao Museu de Ciência e Tecnologia vizinho (BJ-820), focado em pessoas, ideias e instrumentação primária.",
+  "personal_relevance": "Diretamente alinhado com história das ideias científicas e engenharia chinesa do século XX.",
+  "highlights": [
+    "Cadernos manuscritos originais e arquivos documentais de cientistas chineses modernos",
+    "Entrada gratuita no eixo do Parque Olímpico de Pequim",
+    "Arquitetura contemporânea monumental do Centro Nacional de Difusão Científica"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "engineering",
+    "politics",
+    "architecture"
+  ],
+  "tags": [
+    "中国科学家博物馆",
+    "história da ciência",
+    "Parque Olímpico",
+    "Pequim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:30–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.mmcs.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ano inteiro; visita aquecida combinável no mesmo dia com BJ-820."
+    ],
+    "best_time": "Manhã em dia útil mediante reserva nominal prévia",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.mmcs.org.cn/",
+      "title": "Portal oficial do Museu dos Cientistas da China — endereço, gratuidade, horários e agendamento",
+      "publisher": "China Scientists Museum / CCCST",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha História da Ciência (G3-B017). Verificar aceitação de passaporte estrangeiro no mini-programa '国家科技传播中心'."
+  ],
+  "active": true
+}

@@ -49,18 +49,20 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 100,
+    "maximum": 138,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (dez–fev) 09:00–16:30",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
-    "seasonality": [],
+    "seasonality": [
+      "Inverno (dez–fev): tarifa baixa de 100 CNY + 38 CNY ônibus/seguro; temperatura interna constante de 10–16 °C protege do frio úmido de Guizhou."
+    ],
     "best_time": null,
     "availability": "unverified",
     "event_date": null
@@ -124,13 +126,26 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://gs.ctrip.com/",
+      "title": "Zhijin Cave — horário inverno 09:00–16:30, tarifa baixa 100+38 CNY e clima constante 10–16 °C",
+      "publisher": "Qunar / Sina",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Referência WGS84 da caverna. Verificar bilhete de inverno, degraus, trajeto da saída ao transporte e autorização para fotografia. A duração não inclui o museu ou os outros núcleos do geoparque.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Gem-03 Dimensão B: temperatura constante subterrânea de 10–16 °C excelente em fevereiro; pacote adulto inverno ~130–138 CNY com ônibus obrigatório."
   ],
   "active": true
 }

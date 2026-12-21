@@ -1,0 +1,322 @@
+function ratingWidget(e,compact=false){
+ const id=e.id, r=rating(id), v=record(id), curVote=vote(id), sc=r?.score??null
+ const conflicts=experienceConflicts(e,state.plan[id]??null)
+ const tension=(sc>=8||r?.favorite||r?.must_do||curVote==='essential')&&conflicts.length
+ return `<div class="pref-box ${compact?'compact':''}">
+  <div class="pref-head"><small>Interesse pessoal · ${esc(members[state.person])}</small>${sc!=null?`<span class="score-pill">${sc}/10</span>`:'<span class="meta">Sem nota 1–10</span>'}</div>
+  <div class="score-strip" role="group" aria-label="Nota de 1 a 10 para ${esc(e.name.pt)}">
+   ${Array.from({length:10},(_,i)=>{const n=i+1;return `<button type="button" class="score-btn ${sc===n?'active':''}" data-do="setScore" data-id="${esc(id)}:${n}">${n}</button>`}).join('')}
+   ${sc!=null?btn('setScore','×',id+':0','score-clear'):''}
+  </div>
+  <div class="flag-row">
+   ${btn('toggleFlag','★ Favorito',id+':favorite','chip-btn '+(r?.favorite?'active-gold':''))}
+   ${btn('toggleFlag','◆ Inegociável',id+':must_do','chip-btn '+(r?.must_do?'active-red':''))}
+   ${btn('toggleFlag','🔍 Pesquisar mais',id+':research_more','chip-btn '+(r?.research_more?'active':''))}
+   ${btn('toggleFlag','✓ Já conheço',id+':already_know','chip-btn '+(r?.already_know?'active':''))}
+  </div>
+  <div class="row compact-row">
+   ${voteBox(id)}
+   ${add(id)}
+  </div>
+  ${v&&sc==null?`<p class="meta">Voto histórico preservado: <b>${esc(scale[v.vote])}</b>${v.reason?' · '+esc(v.reason):''}</p>`:''}
+  ${tension?`<div class="alert-box warn"><strong>Interesse alto · Atenção logística</strong><p>${conflicts.map(c=>esc(c.text)).join(' · ')}</p><small>A viabilidade logística não reduz sua nota pessoal.</small></div>`:''}
+ </div>`
+}
+function impactPreview(e){
+ const imp=incrementalImpact(e.id)
+ if(!imp)return ''
+ if(imp.alreadyIn)return `<div class="impact-box"><small>No cenário ativo (${esc(activeScenario().name)})</small><p>Esta experiência já faz parte da lista${state.plan[e.id]!=null?' · Dia '+state.plan[e.id]:' · Sem dia definido'}.</p></div>`
+ const parts=[]
+ if(imp.coveredByParent)parts.push(`Coberta pelo item principal ${esc(imp.coveredByParent.name.pt)} (0 h adicionais)`)
+ else parts.push(imp.deltaHours!=null?`+${imp.deltaHours} h sugeridas`:'Duração sugerida pendente')
+ const c=imp.cost
+ parts.push(c.minimum!=null&&c.maximum!=null?`+${c.currency} ${c.minimum}–${c.maximum}`:'Custo pendente')
+ if(imp.newRegion)parts.push('Adiciona nova região')
+ if(imp.newCity)parts.push('Adiciona nova cidade')
+ if(imp.newlyIsolated)parts.push('Ficaria geograficamente isolada')
+ return `<div class="impact-box"><small>Impacto incremental em ${esc(activeScenario().name)}</small><p>${parts.join(' · ')}</p>${imp.conflicts.length?`<p class="warn-text">${imp.conflicts.map(x=>esc(x.text)).join(' · ')}</p>`:''}</div>`
+}
+function contextualExperiencePanel(e,neighbors=[],nodes={}){
+ const id=e.id, v=e.visit, c=e.cost, h=e.duration_hours, coords=e.coordinates
+ const rel=D.relations.filter(r=>[r.origin,r.target].includes(id))
+ const children=E.filter(x=>x.parent_id===id)
+ const iss=issues(e)
+ return `<div class="ctx-panel">
+  <div class="ctx-top">
+   <small>${esc(ENTITY_PT[e.entity_type]||e.entity_type)} · ${esc(id)} · ${esc(R[e.region_id]?.name)}</small>
+   <div class="row">${link('ficha/'+id,'Ficha completa ↗','primary small-btn')}${hasGeo(e)?btn('syncMap','Ver no mapa',id,'small-btn'):''}</div>
+  </div>
+  <h2>${esc(e.name.pt)}</h2>
+  <p class="ctx-names">${[e.name.zh?`<span lang="zh">${esc(e.name.zh)}</span>`:'',esc(e.name.pinyin),esc(e.name.en),C[e.city_id]?esc(C[e.city_id].name):''].filter(Boolean).join(' · ')}</p>
+  <div class="ctx-gallery">
+   ${e.images.length?`<button type="button" class="ctx-photo-btn" data-do="zoom" data-id="${esc(id)}:0">${photo(e,0,true)}</button>${credit(e.images[0])}${e.images.length>1?`<div class="thumb-strip">${e.images.slice(0,4).map((im,i)=>btn('zoom',photo(e,i),id+':'+i,'thumb-btn')).join('')}</div>`:''}`:`${photo(e)}<span class="meta">Fotografia ainda não cadastrada</span>`}
+  </div>
+  <p class="ctx-summary">${esc(e.summary)}</p>
+  ${ratingWidget(e,true)}
+  ${impactPreview(e)}
+  <div class="ctx-facts">
+   <div><small>Duração (mín / sug / aprof)</small><b>${h.minimum??'—'} / ${h.recommended??'—'} / ${h.deep_dive??'—'} h</b></div>
+   <div><small>Preço</small><b>${c.minimum==null&&c.maximum==null?'A pesquisar':`${c.currency} ${c.minimum??'—'}–${c.maximum??'—'}`}</b></div>
+   <div><small>Disponibilidade</small><b>${avail[v.availability]}${v.event_date?' · '+date(v.event_date):''}</b></div>
+   <div><small>Estrangeiros</small><b>${foreignAccess[v.foreign_visitor_access]}</b></div>
+   <div><small>Horários</small><b>${esc(v.opening_hours||'A verificar')}</b></div>
+   <div><small>Localização</small><b>${hasGeo(e)?`${coords.latitude.toFixed(4)}, ${coords.longitude.toFixed(4)}`:'Coordenadas ausentes'}</b></div>
+  </div>
+  ${e.description?`<details open><summary>O que observar</summary><p>${esc(e.description)}</p></details>`:''}
+  ${e.historical_context?`<details><summary>Contexto histórico</summary><p>${esc(e.historical_context)}</p></details>`:''}
+  ${e.why_visit&&e.why_visit!==e.summary?`<details><summary>Por que conhecer</summary><p>${esc(e.why_visit)}</p></details>`:''}
+  ${e.highlights.length?`<div class="ctx-block"><small>Destaques</small><div>${e.highlights.map(x=>`<span class="chip">${esc(x)}</span>`).join(' ')}</div></div>`:''}
+  <div class="ctx-block"><small>Temas</small><div>${e.categories.map(k=>btn('filterTheme',esc(T[k]),k,'chip')).join(' ')}</div></div>
+  ${(rel.length||children.length||e.parent_id)?`<div class="ctx-block"><small>Relações e hierarquia</small>
+   ${e.parent_id?`<p class="meta">Parte de: ${btn('selectNode',esc(X[e.parent_id]?.name.pt||e.parent_id),e.parent_id,'chip')}</p>`:''}
+   ${children.length?`<p class="meta">Subexperiências: ${children.map(ch=>btn('selectNode',esc(ch.name.pt),ch.id,'chip')).join(' ')}</p>`:''}
+   ${rel.slice(0,8).map(r=>{const other=r.origin===id?r.target:r.origin, fam=REL_FAMILY_META[relFamily(r.kind)];return `<p class="rel-line"><span class="dot" style="background:${fam.color}"></span><b>${esc(REL_KIND_LABELS[r.kind]||r.kind)}:</b> ${esc(r.note)} ${X[other]?btn('selectNode',esc(X[other].name.pt),other,'chip'):esc(other)}</p>`}).join('')}
+  </div>`:''}
+  <details><summary>Fontes e estado da pesquisa (${e.research_status==='verified'?'Verificada':'Parcial'})</summary>
+   <p class="meta">Última revisão: ${date(e.last_verified)}</p>
+   ${e.sources.map(s=>`<p class="meta">${s.url?`<a target="_blank" rel="noopener" href="${esc(s.url)}">${esc(s.title)} ↗</a>`:esc(s.title)} · ${esc(s.publisher)} · ${esc(s.supports.join(', '))} ${s.accessed_at?date(s.accessed_at):''}</p>`).join('')}
+   ${iss.length?`<p class="warn-text">Pendências: ${iss.map(k=>flags[k]).join(' · ')}</p>`:'<p class="jade">Sem pendências operacionais registradas.</p>'}
+  </details>
+  <div class="row">${btn('local','Centralizar grafo local',id,'small-btn')}${link('ficha/'+id,'Abrir ficha editorial ↗','primary small-btn')}</div>
+ </div>`
+}
+function contextualRegionPanel(r){
+ const rows=E.filter(e=>e.region_id===r.id)
+ const cities=D.cities.filter(c=>c.region_id===r.id)
+ const done=rows.filter(e=>isEvaluated(e.id)).length
+ return `<div class="ctx-panel">
+  <small>Região · ${esc(r.id)} · ${esc(r.status)}</small>
+  <h2>${esc(r.name)} <i lang="zh">${esc(r.zh)}</i></h2>
+  ${X[r.cover]?photo(X[r.cover],0,true):''}
+  <p>${esc(r.context)}</p>
+  <p class="meta">${rows.length} fichas (${done} avaliadas) · ${cities.length} localidades · Base: ${esc(C[r.base]?.name||r.base)}</p>
+  <div class="row">${btn('filterRegion','Filtrar nesta região',r.id,'primary small-btn')}${link('regioes/'+r.id,'Página da região ↗','small-btn')}</div>
+  <div class="ctx-block"><small>Localidades</small><div>${cities.map(c=>btn('selectNode',esc(c.name),c.id,'chip')).join(' ')}</div></div>
+  <div class="ctx-block"><small>Experiências principais</small><div class="mini-list">${rows.slice(0,25).map(e=>btn('selectNode',`${esc(e.name.pt)}${userScore(e.id)!=null?' · '+userScore(e.id):''}`,e.id,'chip')).join(' ')}</div></div>
+ </div>`
+}
+function contextualCityPanel(c){
+ const rows=E.filter(e=>e.city_id===c.id||e.base_city_id===c.id)
+ return `<div class="ctx-panel">
+  <small>Localidade · ${esc(R[c.region_id]?.name)}</small>
+  <h2>${esc(c.name)} ${c.zh?`<i lang="zh">${esc(c.zh)}</i>`:''}</h2>
+  <p class="meta">${rows.length} experiências vinculadas ou tendo esta cidade como base.</p>
+  <div class="row">${btn('filterCity','Filtrar por esta cidade',c.id,'primary small-btn')}${btn('selectNode','Ver região',c.region_id,'small-btn')}</div>
+  <div class="ctx-block"><small>Experiências</small><div class="mini-list">${rows.map(e=>btn('selectNode',esc(e.name.pt),e.id,'chip')).join(' ')}</div></div>
+ </div>`
+}
+function contextualThemePanel(tId,tName){
+ const rows=E.filter(e=>e.categories.includes(tId))
+ return `<div class="ctx-panel">
+  <small>Tema · ${esc(tId)}</small>
+  <h2>${esc(tName)}</h2>
+  <p class="meta">${rows.length} experiências associadas a este tema em ${new Set(rows.map(e=>e.region_id)).size} regiões.</p>
+  <div class="row">${btn('filterTheme','Filtrar por este tema',tId,'primary small-btn')}</div>
+  <div class="ctx-block"><small>Experiências</small><div class="mini-list">${rows.slice(0,30).map(e=>btn('selectNode',esc(e.name.pt),e.id,'chip')).join(' ')}</div></div>
+ </div>`
+}
+function contextualClusterPanel(cl,nodes){
+ const rows=cl.members.map(id=>X[id]).filter(Boolean)
+ const favs=rows.filter(e=>isFavorite(e.id)).length
+ return `<div class="ctx-panel">
+  <small>Agrupamento inteligente · ${esc(cl.kindLabel)}</small>
+  <h2>${esc(cl.label)} ${cl.zh?`<i lang="zh">${esc(cl.zh)}</i>`:''}</h2>
+  <p class="meta">${rows.length} experiências agrupadas · ${rows.filter(e=>isEvaluated(e.id)).length} avaliadas · ${favs} favoritas.</p>
+  <div class="row">${btn('expandCluster','Expandir no grafo',cl.id,'primary small-btn')}</div>
+  <div class="ctx-block"><small>Experiências no agrupamento</small><div class="mini-list">${rows.slice(0,30).map(e=>btn('selectNode',esc(e.name.pt),e.id,'chip')).join(' ')}</div></div>
+ </div>`
+}
+function workspaceFiltersHtml(view){
+ const f=(key,name,o)=>sel('f:'+key,{'':name,...o},filters[key]||'',name)
+ return `<div class="side-section">
+  <input type="search" id="search" placeholder="Buscar PT, 中文, pinyin, tag…" aria-label="Pesquisar" value="${esc(filters.q)}">
+  <div class="side-grid">
+   ${f('region','Região',titles(D.regions))}
+   ${f('city','Cidade',titles(D.cities))}
+   ${f('theme','Tema',T)}
+   ${f('rated','Nota 1–10',{yes:'Com nota',no:'Sem nota','8plus':'Nota 8+','9plus':'Nota 9+'})}
+   ${f('vote','Voto histórico',scale)}
+   ${f('avail','Disponibilidade',avail)}
+   ${f('foreign','Estrangeiros',foreignAccess)}
+   ${f('dur','Duração',{'?':'Sem duração',a2:'Até 2 h',a4:'Até 4 h',a8:'Até 8 h'})}
+   ${f('hasGeo','Coordenadas',{yes:'Com WGS84',no:'Sem WGS84'})}
+   ${f('hasImg','Fotografia',{yes:'Com foto',no:'Sem foto'})}
+  </div>
+  <div class="flag-row">
+   ${btn('toggleFilterFlag','★ Favoritas','star','chip-btn '+(filters.star?'active-gold':''))}
+   ${btn('toggleFilterFlag','◆ Inegociáveis','must','chip-btn '+(filters.must?'active-red':''))}
+   ${btn('toggleFilterFlag','🔍 Pesquisar+','researchMore','chip-btn '+(filters.researchMore?'active':''))}
+   ${btn('toggleFilterFlag','✓ No cenário','fav','chip-btn '+(filters.fav?'active':''))}
+  </div>
+  <div class="row compact-row">
+   ${btn('hide',hideRejected?'Mostrar descartados':'Ocultar descartados','',hideRejected?'active':'')}
+   ${btn('reset','Limpar filtros')}
+  </div>
+ </div>
+ ${view==='grafo'?`<div class="side-section">
+  <small>Estrutura do grafo</small>
+  <div class="row compact-row">
+   ${btn('global',globalGraph?'Modo Global':'Modo Local','',globalGraph?'active':'')}
+   ${!globalGraph?sel('depth',{1:'1 nível',2:'2 níveis',3:'3 níveis'},depth,'Profundidade'):sel('groupBy',{region:'Agrupar: Regiões',city:'Agrupar: Cidades',theme:'Agrupar: Temas',none:'Todos os nós (1.200+)'},state.ui.groupBy,'Agrupamento')}
+  </div>
+  ${globalGraph&&expandedClusters.size?btn('collapseClusters',`Recolher agrupamentos (${expandedClusters.size})`,'','small-btn'):''}
+  <details><summary>Camadas de nós</summary><div class="layer-checks">
+   ${[['regions','Regiões'],['cities','Cidades'],['experiences','Experiências'],['events','Eventos'],['themes','Temas (aux.)'],['clusters','Conjuntos (aux.)'],['scenario','Cenário ativo']].map(([k,lbl])=>`<label class="chk"><input type="checkbox" data-layer="${k}" ${state.ui.layers[k]?'checked':''}> ${lbl}</label>`).join('')}
+  </div></details>
+  <details><summary>Tipos de conexão (6)</summary><div class="layer-checks">
+   ${Object.entries(REL_FAMILY_META).map(([k,m])=>`<label class="chk"><input type="checkbox" data-edge="${k}" ${state.ui.edgeKinds[k]?'checked':''}> <span class="dot" style="background:${m.color}"></span> ${m.label}</label>`).join('')}
+  </div></details>
+ </div>`:''}`
+}
+function exploreWorkspace(view='grafo'){
+ state.ui.perspective=view
+ const sc=activeScenario()
+ const chosen=matches()
+ const leftOpen=state.ui.leftOpen, rightOpen=state.ui.rightOpen
+ const selExp=X[graphId]
+ return `<div class="workspace ${state.fullscreen?'is-fullscreen':''}" id="workspace">
+  <div class="ws-bar">
+   <div class="ws-group">
+    ${btn('toggleLeft',leftOpen?'◧ Ocultar filtros':'◧ Filtros','','small-btn '+(leftOpen?'active':''))}
+    <div class="seg" role="tablist" aria-label="Perspectivas sincronizadas">
+     ${btn('perspective','◈ Grafo','grafo',view==='grafo'?'active':'')}
+     ${btn('perspective','⌖ Mapa','mapa',view==='mapa'?'active':'')}
+     ${btn('perspective','⊞ Logística','logistica',view==='logistica'?'active':'')}
+    </div>
+    <span class="meta" id="graph-stats">${chosen.length} de ${E.length} experiências</span>
+   </div>
+   <div class="ws-group">
+    <span class="meta hide-sm" id="ws-scenario-badge">Cenário: <b>${esc(sc.name)}</b> (${Object.keys(sc.items).length})</span>
+    <button type="button" class="small-btn" data-do="graphBack" ${canGraphBack()?'':'disabled'} title="Voltar no histórico de entidades">←</button>
+    <button type="button" class="small-btn" data-do="graphForward" ${canGraphForward()?'':'disabled'} title="Avançar no histórico de entidades">→</button>
+    ${btn('fullscreen',state.fullscreen?'⤢ Sair tela cheia':'⤢ Tela cheia','','small-btn '+(state.fullscreen?'active':''))}
+    ${btn('toggleRight',rightOpen?'Ficha ◨':'◨ Ficha','','small-btn '+(rightOpen?'active':''))}
+   </div>
+  </div>
+  <div class="ws-body">
+   <aside id="left-pane" class="ws-pane left ${leftOpen?'':'collapsed'}" aria-label="Busca e filtros">
+    ${workspaceFiltersHtml(view)}
+    <div class="side-section">
+     <small>Atalhos rápidos</small>
+     <div class="row compact-row">
+      ${link('descoberta','▶ Modo Descoberta','small-btn primary')}
+      ${link('roteiro','Planejar cenário','small-btn')}
+     </div>
+    </div>
+   </aside>
+   <section id="stage" class="ws-stage">
+    ${view==='grafo'?`
+     <canvas id="graph-canvas" tabindex="0" aria-label="Grafo interativo de conhecimento"></canvas>
+     <svg id="graph" aria-hidden="true"><g></g></svg>
+     <div class="stage-float top-left">
+      ${btn('plus','＋','','float-btn')}${btn('minus','−','','float-btn')}${btn('center','⌖ Centralizar','','float-btn')}${btn('fit','⊡ Enquadrar','','float-btn')}
+     </div>
+     <div id="graph-edge-tip" class="edge-tip" hidden></div>
+     <div class="stage-float bottom-left graph-legend-strip">
+      ${Object.entries(REL_FAMILY_META).map(([k,m])=>`<span title="${esc(m.desc)}"><i class="leg-line" style="border-color:${m.color};border-style:${m.dash.length?'dashed':'solid'}"></i>${m.label}</span>`).join('')}
+      <span class="meta">★ Favorita · ◆ Inegociável · Setas/Scroll/Clique</span>
+     </div>
+    `:view==='mapa'?`<div id="map-wrap"></div>`:`<div id="logistics-wrap"></div>`}
+   </section>
+   <aside id="right-pane" class="ws-pane right ${rightOpen?'':'collapsed'}" aria-label="Ficha da seleção">
+    <div id="info">${selExp?contextualExperiencePanel(selExp):''}</div>
+   </aside>
+  </div>
+ </div>`
+}
+function renderSynchronizedMap(targetId='map-wrap'){
+ const container=document.getElementById(targetId)||$('#results')
+ if(!container)return
+ if(mapInstance){mapInstance.remove();mapInstance=null}
+ const rows=matches().filter(e=>!hideRejected||vote(e.id)!=='rejected')
+ const points=rows.filter(hasGeo), missing=rows.filter(e=>!hasGeo(e))
+ container.innerHTML=`<div class="map-shell">
+  <div class="map-meta-bar">
+   <span><b>${points.length}</b> pontos WGS84 visíveis · <b>${missing.length}</b> sem coordenadas</span>
+   <span id="mapstatus" class="meta">Mapa sincronizado com filtros e seleção do grafo.</span>
+  </div>
+  <div id="map"></div>
+  <details class="missing-geo-box" ${points.length===0?'open':''}>
+   <summary>Registros sem coordenadas WGS84 (${missing.length}) — permanecem acessíveis para avaliação</summary>
+   <div class="missing-geo-list">${missing.length?missing.map(e=>`<button type="button" class="chip ${e.id===graphId?'active':''}" data-do="selectNode" data-id="${esc(e.id)}">${esc(e.name.pt)} (${esc(R[e.region_id]?.name)})</button>`).join(''):'<span class="meta">Todos os itens filtrados possuem coordenadas.</span>'}</div>
+  </details>
+ </div>`
+ const pos=e=>[e.coordinates.latitude,e.coordinates.longitude]
+ const m=mapInstance=L.map('map',{scrollWheelZoom:true,maxZoom:18}).setView([33,108],4)
+ const layer=L.layerGroup().addTo(m)
+ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).on('tileerror',()=>{$('#mapstatus')&&($('#mapstatus').textContent='Fundo cartográfico indisponível offline. Os marcadores continuam interativos.')}).addTo(m)
+ if(points.length){
+  const focus=X[graphId]
+  if(focus&&hasGeo(focus)&&points.some(p=>p.id===focus.id))m.setView(pos(focus),7)
+  else m.fitBounds(points.map(pos),{padding:[40,40],maxZoom:14})
+ }
+ function markers(){
+  layer.clearLayers()
+  const clusters=[]
+  for(const e of points){
+   const pixel=m.latLngToLayerPoint(pos(e))
+   const match=clusters.find(g=>g.pixel.distanceTo(pixel)<38)
+   if(match)match.items.push(e)
+   else clusters.push({pixel,items:[e]})
+  }
+  for(const {items} of clusters){
+   const e=items[0], multi=items.length>1
+   const hasSel=items.some(x=>x.id===graphId), hasFav=items.some(x=>isFavorite(x.id)), hasPlan=items.some(x=>x.id in state.plan)
+   const cls='pin '+e.region_id+(hasSel?' pin-selected':hasFav?' pin-fav':hasPlan?' pin-plan':'')
+   const html=multi?String(items.length):(hasFav?'★':'●')
+   const marker=L.marker(pos(e),{title:multi?items.length+' experiências':e.name.pt,icon:L.divIcon({className:cls,iconSize:[32,32],html})}).addTo(layer)
+   marker.on('click',()=>{
+    if(!multi){
+     graphId=e.id;pushGraphNav(e.id)
+     if($('#info')){state.ui.rightOpen=true;$('#right-pane')?.classList.remove('collapsed');$('#info').innerHTML=contextualExperiencePanel(e);markers()}
+     else go('ficha/'+e.id)
+    }else if(m.getZoom()>=17){
+     marker.bindPopup(items.map(x=>`<a href="#ficha/${esc(x.id)}">${esc(x.name.pt)}</a>`).join('<br>')).openPopup()
+    }else m.setView(pos(e),Math.min(18,m.getZoom()+2))
+   })
+  }
+ }
+ m.on('zoomend',markers);markers()
+}
+function drawLogisticsView(){
+ const wrap=$('#logistics-wrap');if(!wrap)return
+ const rows=matches().filter(e=>!hideRejected||vote(e.id)!=='rejected')
+ const byReg={}
+ rows.forEach(e=>{(byReg[e.region_id]??=[]).push(e)})
+ const sc=activeScenario()
+ const conflictsCount=rows.filter(e=>experienceConflicts(e,sc.items[e.id]??null).length>0).length
+ const restrictedCount=rows.filter(e=>e.visit.foreign_visitor_access==='restricted').length
+ const noGeoCount=rows.filter(e=>!hasGeo(e)).length
+ wrap.innerHTML=`<div class="log-shell">
+  <div class="log-summary">
+   <div><strong>${rows.length}</strong><span>experiências filtradas</span></div>
+   <div><strong>${Object.keys(byReg).length}</strong><span>regiões</span></div>
+   <div><strong>${conflictsCount}</strong><span>alertas de janela/calendário</span></div>
+   <div><strong>${restrictedCount}</strong><span>restrição estrangeiros</span></div>
+   <div><strong>${noGeoCount}</strong><span>sem WGS84</span></div>
+  </div>
+  <div class="log-groups">
+   ${Object.entries(byReg).map(([regId,items])=>`<section class="log-region">
+    <h3>${esc(R[regId]?.name||regId)} <i lang="zh">${esc(R[regId]?.zh||'')}</i> · ${items.length}</h3>
+    <div class="log-table">
+     ${items.map(e=>{
+      const conf=experienceConflicts(e,sc.items[e.id]??null), iss=issues(e), score=userScore(e.id)
+      const inPlan=e.id in sc.items
+      return `<div class="log-row ${e.id===graphId?'selected':''}" data-do="selectNode" data-id="${esc(e.id)}">
+       <div class="log-main">
+        <b>${esc(e.name.pt)}</b> ${isFavorite(e.id)?'<span class="gold">★</span>':''} ${isMustDo(e.id)?'<span class="red-txt">◆</span>':''} ${score!=null?`<span class="score-pill">${score}/10</span>`:''}
+        <div class="meta">${esc(C[e.city_id]?.name||'Cidade pendente')} · ${e.duration_hours.recommended!=null?e.duration_hours.recommended+' h':'Duração ?'} · ${avail[e.visit.availability]} · ${foreignAccess[e.visit.foreign_visitor_access]}</div>
+        ${conf.length?`<div class="warn-text">${conf.map(c=>esc(c.text)).join(' · ')}</div>`:''}
+        ${iss.length?`<div class="meta">Lacunas: ${iss.slice(0,4).map(k=>flags[k]).join(', ')}</div>`:''}
+       </div>
+       <div class="log-actions">
+        ${btn('plan',inPlan?'✓ Cenário':'+ Cenário',e.id,inPlan?'active small-btn':'small-btn')}
+        ${btn('local','Grafo',e.id,'small-btn')}
+       </div>
+      </div>`
+     }).join('')}
+    </div>
+   </section>`).join('')}
+  </div>
+ </div>`
+}

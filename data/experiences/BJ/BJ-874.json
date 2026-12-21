@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-874",
+  "name": {
+    "pt": "Museu Nacional de História Natural da China (Tianqiao · Pequim)",
+    "zh": "国家自然博物馆（北京自然博物馆）",
+    "en": "National Natural History Museum of China",
+    "pinyin": "Guojia Ziran Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Único museu nacional abrangente de história natural biológica na China, ao lado do Parque do Templo do Céu — paleontologia de vertebrados, evolução botânica e coleção anatômica preservada gratuitamente mediante disputa de reserva.",
+  "description": "Localizado na Rua Tianqiao Sul nº 126 (eixo histórico próximo à ala oeste do Templo do Céu), o edifício construído nos anos 1950 e ampliado ao longo de décadas abriga acervos monumentais do Triássico ao Pleistoceno chinês, esqueletos de dinossauros de Sichuan e Shandong, fósseis de mamíferos antigos da bacia do Loess, biologia comparada e salas históricas de anatomia.",
+  "historical_context": "Fundado na década de 1950 e elevado formalmente a Museu Nacional de História Natural da China em 2023 enquanto se prepara nova sede futura em Nanyuan.",
+  "why_visit": "Junta com o Museu Geológico (BJ-849) e o de Paleontologia de Nanquim (JS-825) a visão científica nacional sobre evolução e ciências naturais fora de centros interativos infantis modernos.",
+  "personal_relevance": "Forte densidade científica em evolução e paleontologia chinesa bem ao sul do eixo central de Pequim.",
+  "highlights": [
+    "Sede histórica de história natural junto ao Templo do Céu",
+    "Coleção paleontológica de vertebrados e mamíferos cenozoicos da China",
+    "Entrada gratuita mediante reserva em 3 janelas horárias diárias (liberação às 11:00)"
+  ],
+  "categories": [
+    "paleontology",
+    "science",
+    "wildlife",
+    "nature"
+  ],
+  "tags": [
+    "国家自然博物馆",
+    "história natural",
+    "Tianqiao",
+    "Pequim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.nnhm.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ano inteiro; ingressos liberados de 1 a 3 dias antes às 11:00 e bastante disputados em férias escolares de fevereiro."
+    ],
+    "best_time": "Reservar exatamente às 11:00 para janela de dia útil pela manhã",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.nnhm.org.cn/",
+      "title": "Regras oficiais do Museu Nacional de História Natural — reserva 1–3 dias antes às 11:00 e 3 turnos horários",
+      "publisher": "National Natural History Museum of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha História da Ciência & Paleontologia (G3-B017). Chegada restrita à janela horária reservada (9–11, 11–14 ou 14–16); conferir suporte a passaporte no portal oficial."
+  ],
+  "active": true
+}

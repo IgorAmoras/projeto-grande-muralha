@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "JL-815",
+  "name": {
+    "pt": "Salão de Exposições da História da Ocupação do Nordeste e Unidade 100 (Changchun)",
+    "en": "Exhibition Museum of Northeast China Occupied by Enemy",
+    "zh": "东北沦陷史陈列馆",
+    "pinyin": "Dōngběi Lúnxiànshǐ Chénlièguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "JL",
+  "city_id": "changchun",
+  "base_city_id": "changchun",
+  "parent_id": null,
+  "summary": "Museu histórico-documental autônomo adjacente ao setor leste do Palácio de Manchukuo (`JL-001`), dedicado aos 14 anos de ocupação japonesa do Nordeste (1931–1945) e apresentando uma exposição permanente específica sobre os crimes de guerra biológica da Unidade 100 em Changchun.",
+  "description": "Localizado no nº 5 da Guangfu North Road (distrito de Kuancheng, Changchun), o edifício recentemente modernizado organiza três grandes exposições permanentes: a cronologia dos 14 anos de ocupação militar, o acervo documental transnacional e testemunhos de vítimas sobre a guerra bacteriológica/química conduzida pela Unidade 100 do Exército Kwantung (equivalente agrícola-veterinário e humano da Unidade 731 de Harbin), e a galeria dedicada à guerrilha do Exército Unido Anti-Japonês do Nordeste.",
+  "historical_context": "Diferentemente do Palácio Imperial (`JL-001`), focado na arquitetura da corte títere de Puyi, este salão documenta o aparato militar-científico do Exército Kwantung em Xinjing e os arquivos dos julgamentos de pós-guerra.",
+  "why_visit": "Completa criticamente a visita ao Palácio de Manchukuo (`JL-001`) e dialoga diretamente com o Memorial da Unidade 731 em Harbin (`HL-005`).",
+  "personal_relevance": null,
+  "highlights": [
+    "Exposição dedicada aos crimes de guerra biológica da Unidade 100 do Exército Kwantung",
+    "Documentação de arquivo sobre os 14 anos de ocupação da Manchúria (1931–1945)",
+    "Localização imediata ao lado do setor leste do Palácio de Manchukuo (JL-001)"
+  ],
+  "categories": [
+    "politics",
+    "military",
+    "science",
+    "cold_war"
+  ],
+  "tags": [
+    "unidade-100",
+    "ocupacao-japonesa",
+    "manchukuo",
+    "changchun",
+    "arquivo-historico"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 70,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Diariamente ~08:30–17:30 (última entrada 16:30; conferir possível fechamento às segundas).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": "Combinar em jornada estendida com o Museu do Palácio Imperial de Manchukuo (JL-001).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.news.cn/",
+      "title": "Xinhuanet — Exhibition Museum of Northeast China Occupied by Enemy (Unit 100 & 14-Year Struggle)",
+      "publisher": "Xinhua",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "highlights"
+      ]
+    },
+    {
+      "url": "https://www.trip.com/",
+      "title": "Changchun Occupation History Museum — Opening Hours & Booking",
+      "publisher": "Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha I Manchúria Histórica e Política (G3-B003). Acesso frequentemente integrado ou articulado ao complexo JL-001 (ingresso do palácio ~70 CNY; conferir gratuidade autônoma do salão leste)."
+  ],
+  "active": true
+}

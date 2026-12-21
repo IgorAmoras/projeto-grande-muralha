@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-827",
+  "name": {
+    "pt": "Museu Nacional das Lanternas da China em Zigong (Engenharia Luminosa Artesanal)",
+    "zh": "自贡中国彩灯博物馆",
+    "en": "China Lantern Museum (Zigong)",
+    "pinyin": "Zhongguo Caideng Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "zigong",
+  "base_city_id": "zigong",
+  "parent_id": null,
+  "summary": "Único museu nacional dedicado exclusivamente à história técnica e artística da confecção de lanternas monumentais na China — explicando armações de aço/bambu, motores cinéticos e materiais inusitados como frascos de vidro e porcelana.",
+  "description": "Complementando o grandioso parque noturno do Festival de Lanternas de Zigong (`SC-014`) e a arqueologia do sal em Shenhai (`SC-822`), o Museu Nacional das Lanternas dentro do Parque Caideng (distrito Ziliujing) desmonta o mito de que o festival moderno seria apenas papel colorido: expõe desenhos estruturais em arame soldado, técnicas históricas de colagem de seda sobre bambu flexível e as célebres lanternas confeccionadas com milhares de xícaras de porcelana amarradas, ampolas médicas e garrafas preenchidas com água colorida iluminada internamente.",
+  "historical_context": "Fundado em Zigong — capital histórica da iluminação tradicional em Sichuan ligada à riqueza dos mercadores de sal desde Song–Qing.",
+  "why_visit": "Entrada gratuita durante o dia antes de partir às 16:30–18:00 para o complexo noturno ao ar livre (`SC-014`) no mês de fevereiro.",
+  "personal_relevance": "Mostra a engenharia estrutural e ótica por trás das instalações gigantescas vistas à noite em Zigong.",
+  "highlights": [
+    "Único museu nacional da China focado especificamente em engenharia e história das lanternas festivas",
+    "Exemplos clássicos de lanternas em porcelana amarrada, seda e vidro iluminado",
+    "Entrada gratuita mediante reserva no WeChat oficial ('中国彩灯博物馆'); Ter–Dom 09:00–17:30 (costuma abrir às segundas em feriado de Ano Novo!)"
+  ],
+  "categories": [
+    "art",
+    "engineering",
+    "festivals",
+    "architecture"
+  ],
+  "tags": [
+    "中国彩灯博物馆",
+    "Zigong",
+    "lanternas",
+    "Sichuan"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Ter–Dom 09:00–17:30 (última entrada 17:00; feriado do Festival da Primavera geralmente abre inclusive às segundas)",
+    "closed_days": [
+      "Segunda-feira fora de feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "http://www.lantern-museum.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro é o mês-chave de Zigong graças à temporada de inverno/Ano Novo do Festival de Lanternas."
+    ],
+    "best_time": "À tarde (14:00–16:00) antes de seguir diretamente para o acendimento das 18:00 no parque noturno (`SC-014`)",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "http://www.lantern-museum.cn/",
+      "title": "Horário oficial 09:00–17:30, entrada gratuita mediante reserva e política de abertura durante feriado de Ano Novo",
+      "publisher": "China Lantern Museum / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "visit.reservation_required",
+        "visit.closed_days"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha Museus Especializados & Eventos de Fev/Mar 2027 (G3-B031)."
+  ],
+  "active": true
+}

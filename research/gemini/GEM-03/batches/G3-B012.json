@@ -1,0 +1,929 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "dege",
+      "name": "Dege (Garzê)",
+      "zh": "德格",
+      "region_id": "SC"
+    },
+    {
+      "id": "ezhou",
+      "name": "Ezhou",
+      "zh": "鄂州",
+      "region_id": "HB"
+    },
+    {
+      "id": "zhaosu",
+      "name": "Zhaosu (Ili)",
+      "zh": "昭苏（伊犁）",
+      "region_id": "XJ"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SN-822",
+      "name": {
+        "pt": "Mosteiro Guanyin Antigo nas Montanhas Zhongnan (Xi'an)",
+        "zh": "终南山古观音禅寺",
+        "en": "Ancient Guanyin Zen Temple (Zhongnan Mountains)",
+        "pinyin": "Zhongnanshan Gu Guanyin Chansi"
+      },
+      "entity_type": "monument",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Santuário Chan Tang ao pé da cordilheira ermitã de Zhongnan famoso pela ginkgo milenar — mas em fevereiro, livre da multidão outonal, revela a austeridade monástica das montanhas de Qinling.",
+      "description": "Fundado na era Zhenguan da Dinastia Tang nos contrafortes ao sul de Xi'an, tornou-se célebre mundialmente pelas folhas douradas de sua árvore ginkgo de 1.400 anos em novembro. Em fevereiro, fora da alta temporada de outono, o mosteiro volta ao silêncio contemplativo tradicional da cadeia de Zhongnan — historicamente o principal retiro de eremitas taoistas e monges Chan da China.",
+      "historical_context": "Templo da tradição Zen/Chan nas Montanhas Zhongnan associado à linhagem Tang em Chang'an.",
+      "why_visit": "Em fevereiro oferece exatamente o oposto da foto viral de outono: silêncio monástico, pátios de inverno e proximidade ao território eremítico histórico dos Qinling.",
+      "personal_relevance": "Forte sintonia contemplativa e filosófica (Budismo Chan + geografia espiritual de Zhongnan).",
+      "highlights": [
+        "Ginkgo milenar da Dinastia Tang em dormência invernal silenciosa",
+        "Entrada gratuita no sopé norte das Montanhas Zhongnan",
+        "Contraste radical entre a paz de fevereiro e as filas de novembro"
+      ],
+      "categories": [
+        "buddhism",
+        "philosophy",
+        "contemplation",
+        "mountains"
+      ],
+      "tags": [
+        "古观音禅寺",
+        "Zhongnanshan",
+        "Budismo Chan",
+        "Xi'an"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.75,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Seg–Sex 09:00–16:30; sábados, domingos e feriados 08:30–17:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): árvore ginkgo sem folhas douradas, temperatura fria na encosta dos Qinling e acesso muito mais tranquilo."
+        ],
+        "best_time": "Manhã calma de fevereiro fora de datas de pico festivo",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horários regulares e política gratuita do Mosteiro Guanyin Antigo de Zhongnan",
+          "publisher": "Qunar / Bendibao",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & Religiões (G3-B012). Reservar previamente pelo canal oficial 'Zhongnan Chanyun' ou verificar entrada direta em baixa temporada."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SX-815",
+      "name": {
+        "pt": "Monte Wutai · Mosteiros de Inverno no Vale de Taihuai (Shanxi)",
+        "zh": "五台山台怀镇冬雪寺庙群",
+        "en": "Mount Wutai Taihuai Winter Monastery Cluster",
+        "pinyin": "Wutaishan Taihuaizhen Siqiao"
+      },
+      "entity_type": "site",
+      "region_id": "SX",
+      "city_id": "wutai",
+      "base_city_id": "taiyuan",
+      "parent_id": null,
+      "summary": "Núcleo monástico milenar a 1.700 m aberto durante todo o inverno sob neve e muros vermelhos (Xiantong, Pusading, Tayuan), enquanto os cinco picos de 3.000 m permanecem rigorosamente fechados.",
+      "description": "Principal montanha sagrada do Budismo chinês (Manjusri) reunindo dezenas de mosteiros históricos das tradições Han e tibetana Gelugpa concentrados na bacia de Taihuai — entre eles o Templo Xiantong (com salão de bronze sem vigas Ming), a grande stupa branca do Templo Tayuan e os degraus imperiais de Pusading. Em fevereiro os muros vermelhos cobertos de neve criam grande quietude contemplativa.",
+      "historical_context": "Centro transétnico de peregrinação imperial desde a Dinastia Wei do Norte até o período Qing, tombado como Patrimônio Cultural Mundial pela UNESCO em 2009.",
+      "why_visit": "Oferece convivência rara entre mosteiros budistas Han e lamaserias tibetanas sob rigoroso inverno montanhês a poucas horas de trem de Pequim/Taiyuan.",
+      "personal_relevance": "Forte interesse histórico, arquitetônico e filosófico em fevereiro nevado — desde que respeitadas as restrições alpinas de estação.",
+      "highlights": [
+        "Mosteiros Han (Xiantong, Shuxiang, Tayuan) e tibetanos (Pusading) sob neve no vale de Taihuai",
+        "Salão de Bronze e pavilhões de tijolos sem vigas ('Wuliangdian') da Dinastia Ming",
+        "Baixo movimento turístico e tarifas de inverno"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "snow",
+        "contemplation",
+        "mountains"
+      ],
+      "tags": [
+        "五台山",
+        "inverno",
+        "Taihuai",
+        "fechamento sazonal dos picos"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 8,
+        "deep_dive": 16
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 135,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Mosteiros do vale de Taihuai abertos diariamente em horário diurno (verão/inverno ~07:30–17:00)",
+        "closed_days": [
+          "Cinco picos elevados ('Dachaotai': Leste, Oeste, Sul, Norte e Centro) fechados de 1/nov a 15/mai!"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "CRÍTICO EM FEVEREIRO: o vale de Taihuai opera normalmente (muitas vezes com desconto ou campanhas sazonais de inverno), porém a subida aos Cinco Picos de 3.000 m ('大朝台') é ESTRITAMENTE PROIBIDA entre 1º de novembro e 15 de maio devido a nevascas e -30 °C."
+        ],
+        "best_time": "Concentrar 1 a 2 dias nos templos históricos do vale de Taihuai com vestimenta térmica pesada e calçado antiderrapante",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Regras sazonais de fechamento dos Cinco Picos (1 nov – 15 mai) e abertura do vale de Taihuai em Wutai",
+          "publisher": "Wutaishan Visitor Center / Baidu",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.seasonality",
+            "visit.closed_days",
+            "cost"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & Religiões (G3-B012). NUNCA planejar travessia dos Cinco Picos ('Chaotai') em fevereiro; limitar-se aos mosteiros do vale de Taihuai."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-816",
+      "name": {
+        "pt": "Mosteiro Tibetano Wudangzhao (Montanhas Daqing · Baotou)",
+        "zh": "五当召",
+        "en": "Wudangzhao Monastery",
+        "pinyin": "Wudangzhao"
+      },
+      "entity_type": "monument",
+      "region_id": "NM",
+      "city_id": "baotou",
+      "base_city_id": "baotou",
+      "parent_id": null,
+      "summary": "Maior mosteiro Gelugpa preservado da Mongólia Interior ocidental (1749), construído em aclive escalonado branco de estilo tibetano dentro de um vale silencioso das Montanhas Daqing.",
+      "description": "Erguido em meados do século XVIII durante o reinado Qianlong num desfiladeiro nevado a nordeste da cidade industrial pesada de Baotou, o complexo preserva autêntica arquitetura monástica tibetana em paredes trapezoidais brancas sem telhados de estilo Han chinês: Salão Sugqin, estátuas monumentais de bronze, thangkas históricos e mosteiros-colégio de filosofia budista.",
+      "historical_context": "Principal centro institucional do budismo tibetano Gelugpa na Mongólia Interior oeste (com Kumbum/Ta'er e Labrang forma um grande arco monástico transregional).",
+      "why_visit": "Contraste espacial vertiginoso: sair da siderurgia pesada da Baotou Steel para entrar em um vale alpino branco com arquitetura tibetana quase deserta em fevereiro.",
+      "personal_relevance": "Une contrastes industriais da Mongólia Interior com contemplação filosófica e silêncio invernal.",
+      "highlights": [
+        "Arquitetura tibetana autêntica escalonada nas Montanhas Daqing (1749)",
+        "Paredes caiadas contra encostas nevadas em fevereiro com pouquíssimos turistas",
+        "Proximidade geográfica da cidade siderúrgica de Baotou"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "contemplation",
+        "mountains",
+        "snow"
+      ],
+      "tags": [
+        "五当召",
+        "Baotou",
+        "Mongólia Interior",
+        "mosteiro tibetano"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (inverno) 08:30–17:00 (última entrada 16:00)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): temperaturas frias na serra Daqing, degraus frequentemente com neve/gelo (recomenda-se caminhar a pé desde a portaria em vez de ônibus e usar calçado antiderrapante)."
+        ],
+        "best_time": "Manhã clara combinada com retorno à Baotou no fim da tarde",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horário de inverno (08:30–17:00) e ingresso (60 CNY) de Wudangzhao em Baotou",
+          "publisher": "Ctrip / Trip.com",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & Religiões (G3-B012). Ingresso ~60 CNY (mais ~10 CNY se optar por transporte interno opcional)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-823",
+      "name": {
+        "pt": "Gráfica Monástica de Xilogravura de Dege (Derge Parkhang · Sichuan Ocidental)",
+        "zh": "德格印经院",
+        "en": "Dege Scripture Printing Monastery (Derge Parkhang)",
+        "pinyin": "Dege Yinjingyuan"
+      },
+      "entity_type": "monument",
+      "region_id": "SC",
+      "city_id": "dege",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Gráfica viva do século XVIII (1729) que preserva mais de 320 mil pranchas entalhadas em bétula e segue imprimindo cânones budistas, medicina tibetana e astronomia inteiramente à mão.",
+      "description": "Fundada em 1729 no vale remoto de Kham (Sichuan oeste), abriga a maior biblioteca viva de blocos xilogravados do mundo tibetano — reunindo o Kangyur, o Tengyur, textos das cinco grandes tradições e tratados de medicina, matemática e astronomia. Em corredores de madeira escuros iluminados por lanternas e claraboias estreitas, artesãos imprimem folha a folha usando papel artesanal de raízes e tinta cinábrio/fuligem sem eletricidade nas prensas.",
+      "historical_context": "Fundada pelo 42º príncipe tusi de Dege (Tenpa Tsering) em 1729; sobreviveu intacta às convulsões do século XX mantendo a transmissão técnica ininterrupta.",
+      "why_visit": "Combina numa única experiência arquitetura monástica, história da tecnologia de impressão pré-industrial, arquivo enciclopédico do saber tibetano e observação de trabalho artesanal contínuo.",
+      "personal_relevance": "Une 'A China Antes da Eletricidade', 'História dos Livros e Arquivos' e 'Filosofia Budista' num lugar literalmente extraordinário.",
+      "highlights": [
+        "Mais de 320.000 matrizes de madeira de bétula entalhadas frente e verso em prateleiras seculares",
+        "Impressão manual em dupla de artesãos com rolos de tinta preta e vermelha de cinábrio",
+        "Aberto durante todo o inverno (em duas janelas diárias: manhã e tarde)"
+      ],
+      "categories": [
+        "buddhism",
+        "literature",
+        "technology",
+        "architecture",
+        "contemplation"
+      ],
+      "tags": [
+        "德格印经院",
+        "xilogravura",
+        "arquivos vivos",
+        "Kham"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente 09:00–11:30 e 14:00–16:30 (intervalo fechado ao meio-dia!)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno (fev): aberta diariamente, porém estradas de alta altitude na rota G317 (passo Chola / Ganzi) têm gelo e frio rigoroso; verificar também eventual necessidade de permissão/política local para estrangeiros em Ganzi ocidental."
+        ],
+        "best_time": "Manhã (09:30) durante o turno ativo dos impressores manuais",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Horário bipartido (09:00–11:30 / 14:00–16:30), funcionamento invernal e ingresso (50 CNY) da Gráfica de Dege",
+          "publisher": "Ctrip / Patrimonio Imaterial Kham",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.seasonality"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & Religiões (G3-B012). Logística pesada a partir de Chengdu/Garzê; checar abertura rodoviária de inverno e status de acesso para estrangeiros no condado de Dege."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-825",
+      "name": {
+        "pt": "Pavilhão Guanyin na Rocha Submersa do Rio Yangtzé (Ezhou)",
+        "zh": "鄂州观音阁",
+        "en": "Ezhou Guanyin Pavilion (Yangtze River Reef Temple)",
+        "pinyin": "Ezhou Guanyinge"
+      },
+      "entity_type": "monument",
+      "region_id": "HB",
+      "city_id": "ezhou",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Santuário erguido sobre uma rocha solitária no meio do leito do Rio Yangtzé (fundações Song/Yuan): nas cheias apenas o telhado aparece na correnteza; em fevereiro (estiagem), revela toda a proa quebra-ondas de pedra.",
+      "description": "Localizado sobre o recife natural Longpanshi no meio do canal do Yangtzé em frente à antiga cidade de Ezhou (a 30 min de trem de Wuhan), o edifício de tijolo e madeira repousa sobre um quebra-mar triangular voltado contra a corrente fluvial ('Longpanshi'). Construído originalmente no século XIII–XIV e reconstruído em Ming/Qing, sobrevive há sete séculos às enchentes sazonais. Na estiagem invernal de fevereiro, o leito baixo do rio expõe quase toda a fundação rochosa cercada de seixos.",
+      "historical_context": "Celebrado desde a Dinastia Song ('Pavilhão de Longpanshi') como uma das construções hidráulico-religiosas mais resilientes da calha do médio Yangtzé.",
+      "why_visit": "Imagem de força contemplativa raríssima (um templo ancorado por engenharia de proa contra um dos maiores rios do mundo), perfeitamente combinável com Daye/Tonglushan ou Wuhan.",
+      "personal_relevance": "Une hidrodinâmica instintiva pré-moderna e estética silenciosa/melancólica ao nível da água.",
+      "highlights": [
+        "Proa quebra-águas de pedra voltada contra a correnteza do Rio Yangtzé",
+        "Em fevereiro (estação seca fluvial), exposição integral da rocha basal do recife",
+        "Acesso fácil e gratuito pela orla fluvial de Ezhou (trem-bala rápido desde Wuhan)"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "engineering",
+        "contemplation",
+        "photography"
+      ],
+      "tags": [
+        "观音阁",
+        "Rio Yangtzé",
+        "Ezhou",
+        "estiagem de inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1,
+        "deep_dive": 1.75
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Contemplação da orla do parque fluvial aberta 24h gratuitamente (entrada no interior do pavilhão insular sujeita a restrições hídricas/patrimoniais)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): período de ÁGUAS BAIXAS do Yangtzé — melhor época do ano para enxergar toda a base geológica do recife e o muro quebra-águas."
+        ],
+        "best_time": "Fim de tarde neblinado na beira do rio em Ezhou, combinando no mesmo dia com Daye/Tonglushan (HB-824)",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Observação sazonal de estiagem e visitação ao Parque Guanyinge em Ezhou",
+          "publisher": "Trip.com / Ezhou Cultural Tourism",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.seasonality",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & China Existencial (G3-B012). Experiência principal ocorre pela margem e passarela fluvial de Ezhou (acesso interno ao pavilhão sobre o recife normalmente controlado para preservação)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-822",
+      "name": {
+        "pt": "Museu das Estelas Epigráficas e Templo Confuciano Wenmiao de Suzhou",
+        "zh": "苏州碑刻博物馆（苏州文庙）",
+        "en": "Suzhou Museum of Stone Inscriptions (Confucian Temple)",
+        "pinyin": "Suzhou Beike Bowuguan"
+      },
+      "entity_type": "museum",
+      "region_id": "JS",
+      "city_id": "suzhou",
+      "base_city_id": "suzhou",
+      "parent_id": null,
+      "summary": "Antiga escola confuciana Song fundada em 1035 que guarda o quarteto das maiores estelas científicas e políticas da China medieval — incluindo o mapa estelar de 1247 e a planta urbana ortogonal de Pingjiang (1229).",
+      "description": "Na Rua Renmin nº 613 em Suzhou, dentro do antigo pátio arbóreo da academia fundada pelo estadista-pensador Fan Zhongyan em 1035, o museu preserva centenas de estelas gravadas em calcário: entre elas os quatro monumentos da Dinastia Song do Sul ('Sida Songbei'), destacando o 'Tianwentu' (planisfério celeste circular de 1.434 estrelas gravado em 1247) e o 'Pingjiangtu' (planta cartográfica urbana de precisão de Suzhou em 1229).",
+      "historical_context": "União exemplar entre instituição pedagógica neoconfuciana (Fan Zhongyan, 1035) e preservação material de cartografia astronômica e urbanística medieval.",
+      "why_visit": "Tranquilidade absoluta no inverno comparada aos jardins cheios de Suzhou, unindo história da astronomia, urbanismo cartográfico Song e filosofia política confuciana num só pátio gratuito.",
+      "personal_relevance": "Une história das ideias confucionistas, cartografia técnica e ciência astronômica gravada em pedra sem filas nem reservas.",
+      "highlights": [
+        "Estela astronômica Tianwentu (1247, mais antigo planisfério estelar gravado preservado em escala)",
+        "Estela urbanística Pingjiangtu (1229, mapa completo de canais e muralhas de Suzhou)",
+        "Entrada gratuita e dispensa atual de agendamento prévio"
+      ],
+      "categories": [
+        "confucianism",
+        "astronomy",
+        "science",
+        "philosophy",
+        "architecture"
+      ],
+      "tags": [
+        "苏州碑刻博物馆",
+        "Tianwentu",
+        "Pingjiangtu",
+        "Dinastia Song"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; pátio muito tranquilo e arborizado o ano todo."
+        ],
+        "best_time": "Manhã silenciosa antes de visitar o Jardim do Mestre das Redes ou Canglangting ao lado",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sz-trip.com/",
+          "title": "Regras atuais de entrada gratuita sem reserva prévia e horários do Museu de Estelas de Suzhou",
+          "publisher": "Suzhou Cultural Tourism / Wikipedia",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & História da Ciência (G3-B012). Museu suspendeu exigência geral de reserva online antecipada para visitas cotidianas."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-815",
+      "name": {
+        "pt": "Grande Buda da Montanha Hongguang (Urumqi)",
+        "zh": "乌鲁木齐红光山大佛寺",
+        "en": "Hongguangshan Great Buddha Temple (Urumqi)",
+        "pinyin": "Wulumuqi Hongguangshan Dafosi"
+      },
+      "entity_type": "monument",
+      "region_id": "XJ",
+      "city_id": "urumqi",
+      "base_city_id": "urumqi",
+      "parent_id": null,
+      "summary": "Monumento contemporâneo de 40,8 m em bronze dourado erguido no planalto norte nevado de Urumqi — marco inesperado da presença budista han na paisagem urbana da capital de Xinjiang.",
+      "description": "Situado no Parque Ecológico de Hongguangshan (zona norte de Urumqi), combina grande salão budista em eixo simétrico sobre colina árida com o maior Buda em pé do noroeste ('Xibei Dafo', 40,8 m de altura revestidos a ouro sobre bronze). Em fevereiro, coberto de neve ao redor das bétulas congeladas da orla urbana, cria contraste cultural incomum para o visitante acostumado a associar Urumqi exclusivamente à Rota da Seda islâmica.",
+      "historical_context": "Construído a partir do projeto de reflorestamento árido de Hongguangshan no início dos anos 2000.",
+      "why_visit": "Expõe a camada plural e menos esperada da geografia religiosa contemporânea de Urumqi em passeio urbano curto de inverno.",
+      "personal_relevance": "Contraponto estético e religioso de grande escala ao Museu de Xinjiang e mercados centrais de Urumqi.",
+      "highlights": [
+        "Estátua monumental de 40,8 m de altura dominando colina nevada no inverno",
+        "Leitura da diversidade religiosa urbana dentro da capital de Xinjiang",
+        "Visita urbana rápida a partir do centro de Urumqi"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "contemplation",
+        "urbanism"
+      ],
+      "tags": [
+        "红光山大佛",
+        "Urumqi",
+        "Xinjiang",
+        "monumento"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diurno (geralmente ~09:30–18:30 horário de Pequim; confirmar no inverno)",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (fev): temperaturas frequentemente abaixo de -10 °C e escadarias cobertas de neve em Urumqi."
+        ],
+        "best_time": "Manhã ensolarada de inverno para vista limpa rumo aos picos Bogda dos Tien Shan",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://gs.ctrip.com/",
+          "title": "Dados descritivos do Templo e Grande Buda de 40,8 m em Hongguangshan (Urumqi)",
+          "publisher": "Trip.com / Ctrip",
+          "source_type": "traveler",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Filosofia & Religiões (G3-B012). Valor exato de taxa de entrada ao parque/templo a reconfirmar na bilheteria local."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-816",
+      "name": {
+        "pt": "Túmulos Kurgans da Confederação Wusun e Corredor de Xiata (Ili · Zhaosu)",
+        "zh": "昭苏乌孙古墓群与夏塔古道",
+        "en": "Wusun Kurgan Burial Mounds & Xiata Ancient Trail",
+        "pinyin": "Zhaosu Wusun Gumuqun yu Xiata Gudao"
+      },
+      "entity_type": "site",
+      "region_id": "XJ",
+      "city_id": "zhaosu",
+      "base_city_id": "urumqi",
+      "parent_id": null,
+      "summary": "Dezenas de milhares de mamoas funerárias alinhadas de norte a sul na estepe de Ili — vestígios materiais do antigo reino nômade Wusun aliado da Dinastia Han ao longo das Montanhas Celestes.",
+      "description": "Nas planícies nevadas de Zhaosu e Tekes ao longo do vale do rio Ili, alinhamentos de grandes túmulos circulares em terra batida ('tudenmu', até dezenas de metros de diâmetro) marcam o antigo centro do poder da confederação Wusun descrita nas crônicas Han. A sul, o corredor do desfiladeiro de Xiata (antiga rota montanhosa trans-Tien Shan percorrida inclusive por monges peregrinos como Xuanzang rumo ao sul de Xinjiang) oferece geleiras frontais ao fundo do cânion.",
+      "historical_context": "O Estado Wusun controlou a bacia de Ili entre os séculos II a.C. e V d.C., mantendo aliança diplomática e matrimonial celebre ('Princesas Xijun e Jieyou') com a corte Han contra os Xiongnu.",
+      "why_visit": "Arqueologia e paisagem de estepe nômade inteiramente diferente do mundo agrícola han — mamoas silenciosas sob neve em frente à muralha branca dos Tien Shan.",
+      "personal_relevance": "Forte impacto geopolítico antigo (Han vs. nômades da Ásia Central) combinado à contemplação de estepe gelada.",
+      "highlights": [
+        "Alinhamentos monumentais de túmulos kurgans da Antiguidade nômade Wusun",
+        "Desfiladeiro histórico transmontano de Xiata diante do maciço Muzart",
+        "Região de Ili acessível por trem ou voo regional desde Urumqi via Yining"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "mountains",
+        "snow",
+        "contemplation"
+      ],
+      "tags": [
+        "乌孙古墓",
+        "夏塔",
+        "Ásia Central",
+        "Ili"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 6,
+        "deep_dive": 10
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": null,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Túmulos ao longo da rodovia de estepe abertos ao ar livre; Parque de Xiata com operação sazonal limitada no fundo do vale em fevereiro",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno (fev): travessias em altitude de Xiata ('Wusun Gudao' / 'Xiata Gudao') fechadas no inverno profundo; observação do vale inferior e túmulos das estepes exige carro preparado e verificação prévia de permissões locais em zona fronteiriça."
+        ],
+        "best_time": "Manhã clara para vista limpa da cordilheira Tien Shan sobre as mamoas de Zhaosu",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%AD%99",
+          "title": "História Wusun, alinhamentos funerários de Zhaosu e travessia histórica de Xiata",
+          "publisher": "Wikipedia / Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Campanha Arqueologia/Filosofia Geopolítica (G3-B012). Zhaosu fica próxima à fronteira oeste de Ili; confirmar exigência de registro policial ou acesso de inverno na hospedagem de Yining/Zhaosu."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem03-072",
+      "origin": "SC-823",
+      "target": "BJ-004",
+      "kind": "same_theme",
+      "note": "Enquanto o Museu da Impressão de Pequim documenta a evolução tecnológica editorial, Dege Parkhang mantém viva no cotidiano monástico a xilogravura artesanal de século XVIII."
+    },
+    {
+      "id": "rel-gem03-073",
+      "origin": "NM-816",
+      "target": "GS-812",
+      "kind": "same_theme",
+      "note": "Dois grandes complexos vivos da tradição monástica Gelugpa fora do Tibete central (Wudangzhao na Mongólia Interior e Labrang em Gansu/Amdo)."
+    },
+    {
+      "id": "rel-gem03-074",
+      "origin": "JS-822",
+      "target": "JS-003",
+      "kind": "same_theme",
+      "note": "O planisfério estelar gravado em 1247 no Templo Confuciano de Suzhou dialoga diretamente com a história da instrumentação astronômica preservada na Montanha Púrpura em Nanquim."
+    },
+    {
+      "id": "rel-gem03-075",
+      "origin": "JS-822",
+      "target": "JS-821",
+      "kind": "same_theme",
+      "note": "Ponte institucional confuciana em Jiangsu: da academia municipal Song de Fan Zhongyan em Suzhou ao sistema imperial de exames em Nanquim."
+    },
+    {
+      "id": "rel-gem03-076",
+      "origin": "HB-825",
+      "target": "HB-824",
+      "kind": "nearby",
+      "note": "Corredor patrimonial do médio Yangtzé ao leste de Wuhan combinando o Pavilhão de Ezhou na água e a antiga mina de cobre de Tonglushan em Daye."
+    },
+    {
+      "id": "rel-gem03-077",
+      "origin": "SX-815",
+      "target": "SN-822",
+      "kind": "same_theme",
+      "note": "Eremitério e vida monástica budista invernal em montanha sagrada (Wutai em Shanxi e Zhongnanshan em Shaanxi)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem03-philosophy-and-sacred-spaces",
+      "name": "A China das Ideias, Templos Isolados e Silêncio Monástico",
+      "kind": "thematic",
+      "members": [
+        "SN-822",
+        "SX-815",
+        "NM-816",
+        "SC-823",
+        "HB-825",
+        "JS-822",
+        "XJ-815",
+        "XJ-816",
+        "ZJ-813"
+      ]
+    }
+  ]
+}

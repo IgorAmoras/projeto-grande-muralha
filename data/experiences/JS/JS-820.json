@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-820",
+  "name": {
+    "pt": "Museu da Cultura do Vinagre da China (Zhenjiang)",
+    "zh": "中国醋文化博物馆",
+    "en": "China Vinegar Culture Museum",
+    "pinyin": "Zhongguo Cu Wenhua Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "zhenjiang",
+  "base_city_id": "nanjing",
+  "parent_id": null,
+  "summary": "Museu de bioengenharia tradicional e história alimentar junto à fábrica Hengshun (1840), detalhando fermentação sólida em camadas de arroz glutinoso e envelhecimento do vinagre negro.",
+  "description": "Construído no parque industrial da centenária fabricante Hengshun em Zhenjiang, explica o processo de fermentação alcoólica e acética sólida em tinas de barro e tanques industriais ao longo de dias e anos, contrastando a microbiologia artesanal com a planta fabril moderna visível no complexo.",
+  "historical_context": "A marca Hengshun remonta a 1840 e representa a capital nacional do vinagre escuro aromático chinês ('Zhenjiang Xiangcu').",
+  "why_visit": "Transforma um condimento cotidiano em história da engenharia bioquímica tradicional e da industrialização alimentar chinesa.",
+  "personal_relevance": "Une tecnologia pré-moderna de fermentação sólida em grande escala com antropologia alimentar regional.",
+  "highlights": [
+    "Oficinas históricas e modernas de fermentação de vinagre negro de Zhenjiang",
+    "Adegas de envelhecimento aromático e degustação de safras envelhecidas",
+    "Documentação técnica da transição artesanal para linhas industriais"
+  ],
+  "categories": [
+    "food",
+    "industry",
+    "science",
+    "daily"
+  ],
+  "tags": [
+    "中国醋文化博物馆",
+    "fermentação",
+    "vinagre negro",
+    "Zhenjiang"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.75,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 15,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "year_round",
+      "winter_good"
+    ],
+    "best_time": "Manhã durante o funcionamento das linhas da fábrica Hengshun",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "notes": [
+    "Fica em Dantu District (Zhenjiang), fora do centro antigo; fácil combinação de táxi no mesmo dia que o Memorial Mao Yisheng.",
+    "Dimensão B3 (2026-12-21): Tarifa adulta de referência 30 CNY (opções com oficina artesanal de vinagre disponíveis à parte); aberto diariamente 09:00–17:00."
+  ],
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.hengshun.cn/",
+      "title": "Informações de visitação e ingresso do Museu da Cultura do Vinagre Hengshun",
+      "publisher": "Jiangsu Hengshun Vinegar / guias turísticos",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "opening_hours",
+        "description"
+      ]
+    },
+    {
+      "url": "https://www.qunar.com/",
+      "title": "Tarifa padrão ~30 CNY e horário diário 09:00–17:00 em Zhenjiang",
+      "publisher": "Qunar / Ly.com",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "active": true
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "HB-826",
+  "name": {
+    "pt": "Museu Mineralógico e Paleontológico Yifu da Universidade de Geociências (Wuhan)",
+    "zh": "中国地质大学逸夫博物馆（武汉）",
+    "en": "Yifu Museum of China University of Geosciences (Wuhan)",
+    "pinyin": "Zhongguo Dizhi Daxue Yifu Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "HB",
+  "city_id": "wuhan",
+  "base_city_id": "wuhan",
+  "parent_id": null,
+  "summary": "Um dos melhores acervos universitários de geociências da China (Wuhan · CUG), exibindo cristais gigantes, meteoritos, tectônica de placas e fósseis da biota de Chengjiang e Guanling.",
+  "description": "Junto ao portão sul da China University of Geosciences (Lumo Rd 388, Hongshan, Wuhan), exibe milhares de amostras minerais cristalizadas, drusas raras, minerais estratégicos chineses, esqueletos completos de dinossauros e crinóides gigantes de Guizhou além de seções didáticas sobre geologia estrutural e prospecção mineira.",
+  "historical_context": "Construído a partir do acervo acadêmico formado desde 1952 (Instituto de Geologia de Pequim, posteriormente transferido para Wuhan).",
+  "why_visit": "Visita muito técnica e tranquila para quem aprecia geologia, mineralogia e história da evolução longe de parques turísticos.",
+  "personal_relevance": "Forte elo científico com as paisagens geológicas de Qinghai, Xinjiang e Guizhou vistas em outras regiões.",
+  "highlights": [
+    "Vasta coleção acadêmica de minerais raros, meteoritos e gemologia",
+    "Fósseis marinhos de crinóides (Guanling) e dinossauros jurássicos",
+    "Atenção ao horário escolar de inverno e fechamentos de férias acadêmicas"
+  ],
+  "categories": [
+    "geology",
+    "paleontology",
+    "science",
+    "nature"
+  ],
+  "tags": [
+    "中国地质大学",
+    "mineralogia",
+    "Wuhan",
+    "fósseis"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.25,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 40,
+    "maximum": 40,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Seg–Sex 08:15–12:00 e ~14:00–17:00 (inverno); Sáb–Dom 09:00–17:00 (fecha em férias de inverno universitárias!)",
+    "closed_days": [
+      "Férias escolares de inverno ('Hanjia') — confirmar calendário acadêmico antes de ir em fevereiro!"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "CRÍTICO EM FEVEREIRO: regulamento oficial registra fechamento durante as férias de inverno universitárias ('寒假闭馆') — checar datas exatas da reabertura de março/fim de fev!"
+    ],
+    "best_time": "Fim de fevereiro / início de março após retomada do semestre letivo",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.cug.edu.cn/",
+      "title": "Regulamento oficial do Museu Yifu (CUG Wuhan): tarifa 40 CNY, horários sazonais e fechamento em férias de inverno",
+      "publisher": "China University of Geosciences (Wuhan)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.seasonality"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Campanha História da Ciência & Geologia (G3-B017). ATENÇÃO FEV/2027: política padrão inclui fechamento no recesso universitário de inverno ('寒假闭馆')."
+  ],
+  "active": true
+}

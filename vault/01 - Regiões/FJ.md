@@ -17,5 +17,10 @@ O comércio marítimo deixou inscrições de diversas comunidades no porto de Qu
 - [[FJ-812|Teatro de Marionetes de Fios de Quanzhou (Patrimônio Imaterial)]]
 - [[FJ-813|Ilha Gulangyu · Centro do Órgão de Tubos Gigante e Museu do Piano]]
 - [[FJ-814|Três Bairros e Sete Vielas (Sanfang Qixiang) e Memorial Lin Zexu em Fuzhou]]
+- [[FJ-815|Templo Shaolin do Sul em Quanzhou (Encosta do Monte Qingyuan)]]
+- [[FJ-816|Barragem Histórica Anti-Salinidade de Mulanbei (Putian · 1083)]]
+- [[FJ-817|Conjuntos Tulou de Yongding (Zhenchenglou em Hongkeng e Chengqilou em Gaobei)]]
+- [[FJ-818|Museu de História do Tráfego Marítimo de Quanzhou (Casco Song e Estelas Multilíngues)]]
+- [[FJ-819|Estaleiro Imperial de Mawei e Museu da Cultura Naval de Fuzhou (1866)]]
 
 [[Portal|Voltar ao início]]

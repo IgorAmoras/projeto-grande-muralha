@@ -20,5 +20,9 @@ generated: true
 - [[GD-821|Ilha Shamian, Bairro Histórico Yongqing Fang e Casa Ancestral de Bruce Lee]]
 - [[GD-822|Festival de Lanternas do Ano-Novo Lunar do Parque Yuexiu (Edição 2027)]]
 - [[GD-824|Museu Provincial de Guangdong (Caixa de Tesouro Lacada em Zhujiang New Town)]]
+- [[GD-831|Hotel White Swan (Cisne Branco · Ilha Shamian, 1983)]]
+- [[GD-832|Navegação Noturna pelo Rio das Pérolas (Guangzhou · Shamian ↔ Torre de Cantão)]]
+- [[GD-835|Museu do Metrô de Guangzhou (Tuneladora TBM em Escala Real e Sinalização Urbana)]]
+- [[GD-836|Salão Ancestral Chen em Guangzhou (Museu de Arte Popular de Guangdong)]]
 
 [[Portal|Voltar ao início]]

@@ -29,5 +29,6 @@ generated: true
 - [[SC-816|Museu de Ciência e Tecnologia de Sichuan (Antigo Pavilhão de 1969 na Praça Tianfu)]]
 - [[SC-817|Museu da Universidade de Sichuan (Nova Sede · Etnografia do Sudoeste e História Natural)]]
 - [[SC-818|Museu de Imagem Contemporânea de Chengdu (Fotografia e Videoarte)]]
+- [[SC-824|Casa de Ópera de Sichuan Shufeng Yayun (Pátio Histórico e Camarins em Chengdu)]]
 
 [[Portal|Voltar ao início]]

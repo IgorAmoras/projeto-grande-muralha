@@ -58,10 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta a domingo, 9h às 16h (última entrada 15h30).",
+    "opening_hours": "Qua–Dom 09:00–16:00 (última entrada 15:30)",
     "closed_days": [
-      "segunda-feira",
-      "terça-feira (exceto feriados nacionais)"
+      "Segunda-feira",
+      "Terça-feira (exceto feriados nacionais)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -100,13 +100,27 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.visitbeijing.com.cn/",
+      "title": "Fechamento às segundas e terças, horário 09:00–16:00, gratuidade e entrada individual sem reserva mediante documento",
+      "publisher": "Visit Beijing / BJD",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 3 Xiangheyuan Street, Dongzhimenwai, Dongcheng (东城区东直门外香河园街3号). Visitantes individuais entram diretamente apresentando passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Dimensão B3 (2026-12-21): Atenção ao fechamento duplo semanal (SEGUNDAS E TERÇAS-FEIRAS!). Para visitantes individuais, a entrada é gratuita e dispensa reserva prévia mediante apresentação de passaporte na portaria."
   ],
   "active": true
 }

@@ -43,15 +43,15 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 21,
+    "maximum": 42,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 08:30–17:30 (bilheteria encerra 16:45, última entrada 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [],
@@ -107,10 +107,24 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "url": "https://www.sunlue.com/",
+      "title": "Tarifa ~42 CNY e horário 08:30–17:30 (última entrada 17:00) em Dashanpu (Zigong)",
+      "publisher": "Sunlue / 517sc",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
-  "notes": [],
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Dimensão B4 (2026-12-21): Ingresso adulto ~42 CNY; reserva nominal por janela horária recomendada especialmente perto do feriado de fevereiro."
+  ],
   "active": true
 }

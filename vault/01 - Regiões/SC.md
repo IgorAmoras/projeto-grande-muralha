@@ -46,5 +46,13 @@ As máscaras de Shu, os canais de Dujiangyan e os teares de Chengdu contam hist�
 - [[SC-817|Museu da Universidade de Sichuan (Nova Sede · Etnografia do Sudoeste e História Natural)]]
 - [[SC-818|Museu de Imagem Contemporânea de Chengdu (Fotografia e Videoarte)]]
 - [[SC-819|Centro de Lançamento de Satélites de Xichang (Base Espacial — Acesso Restrito)]]
+- [[SC-820|Trens Lentos Comunitários 5633/5634 da Velha Ferrovia Chengdu–Kunming (Daliangshan · Puxiong ↔ Panzhihua)]]
+- [[SC-821|Trem a Vapor de Bitola Estreita de Jiayang (Ferrovia Bashi de 762 mm · Qianwei)]]
+- [[SC-822|Poço Profundo de Sal e Gás Natural Shenhai (1835)]]
+- [[SC-823|Gráfica Monástica de Xilogravura de Dege (Derge Parkhang · Sichuan Ocidental)]]
+- [[SC-824|Casa de Ópera de Sichuan Shufeng Yayun (Pátio Histórico e Camarins em Chengdu)]]
+- [[SC-825|Montanha Frontal de Qingcheng (Palácios Jianfu, Caverna Tianshi e Shangqing)]]
+- [[SC-826|Cidade das Duas Bombas em Zitong (Antiga Sede da Academia Chinesa de Física Aplicada)]]
+- [[SC-827|Museu Nacional das Lanternas da China em Zigong (Engenharia Luminosa Artesanal)]]
 
 [[Portal|Voltar ao início]]

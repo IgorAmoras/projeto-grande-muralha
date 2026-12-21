@@ -50,13 +50,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 100,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno 08:30–16:30 (corte de entrada 16:30)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -192,6 +192,18 @@
       "supports": [
         "coordinates.system"
       ]
+    },
+    {
+      "url": "https://www.cnr.cn/",
+      "title": "Yungang Grottoes — horário inverno 08:30–16:30 e tarifa baixa de ~100 CNY com reserva obrigatória",
+      "publisher": "CNR / Yungang Academy",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -199,7 +211,8 @@
   "notes": [
     "O miniprograma 云冈石窟文旅 adotou janela de 15 dias, sem contar o dia corrente, em abril de 2026. Confirmar fluxo com passaporte. O guia municipal indica ônibus 603 da estação ferroviária e tarifa de inverno de 100 CNY. O horário 8h30–16h30 é do inverno 2025–26. Revalidar ambos.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Gem-03 Dimensão B: inverno ~100 CNY sem bilheteria presencial avulsa — exige reserva antecipada nominal."
   ],
   "active": true
 }

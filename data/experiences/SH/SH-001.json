@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-001",
+  "name": {
+    "pt": "Maglev de Xangai entre Longyang e Pudong",
+    "en": "Shanghai Maglev Train",
+    "zh": "上海磁浮列车示范运营线",
+    "pinyin": null
+  },
+  "entity_type": "transport",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "A experiência inteira da levitação magnética cabe em cerca de oito minutos de viagem por sentido.",
+  "description": "No trecho entre Longyang Road e o aeroporto de Pudong, procure identificar quando o trem termina de acelerar e começa a perder velocidade. O guia da operadora distingue os 431 km/h de projeto. A prefeitura informa até 300 km/h para o serviço ao passageiro.",
+  "historical_context": "A operadora descreve a linha demonstrativa de 30 km como um teste em escala urbana. O traçado em S introduz deliberadamente curvas, desníveis e travessias de rios, mesmo que uma ligação mais direta fosse mais curta.",
+  "why_visit": "Trinta quilômetros em oito minutos equivalem a cerca de 225 km/h de média. Que parte da curva de velocidade se consegue deduzir a partir de apenas esses dois valores? Compare a hipótese com uma segunda viagem.",
+  "personal_relevance": null,
+  "highlights": [
+    "Traçado em S",
+    "Aceleração e frenagem",
+    "Estação Longyang Road"
+  ],
+  "categories": [
+    "engineering",
+    "technology",
+    "transport",
+    "automation"
+  ],
+  "tags": [
+    "transport",
+    "上海磁浮列车示范运营线"
+  ],
+  "coordinates": {
+    "latitude": 31.204853,
+    "longitude": 121.5529,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.14,
+    "recommended": 0.25,
+    "deep_dive": 0.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 50,
+    "maximum": 50,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SH-001-01",
+      "type": "cover",
+      "author": "Hermann Luyken",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2014.11.15.141107_Maglev_train_Longyang_Road_Station_Shanghai.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/2014.11.15.141107_Maglev_train_Longyang_Road_Station_Shanghai.jpg",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Trem de levitação magnética em Longyang Road",
+      "caption_pt": "Trem de levitação magnética em Longyang Road · 15/11/2014",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Getting around Shanghai: Transport options and fares_Transportation",
+      "url": "https://english.shanghai.gov.cn/en-Transportation/20240102/44f499a17b324b25996f2d58fcbf5f23.html",
+      "publisher": "Governo Municipal de Xangai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "cost"
+      ]
+    },
+    {
+      "title": "Audio Guide · Shanghai Maglev Line",
+      "url": "https://wx.smtdc.com/wx_en/DisplayShow.aspx?Id=35",
+      "publisher": "Shanghai Maglev Transportation Development Co.",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "title": "Tap and go: Shanghai Maglev now accepts bank cards payment",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250614/a5c7bac93f024324ace770d3275d28b6.html",
+      "publisher": "Governo Municipal de Xangai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
+    },
+    {
+      "title": "Traveling between Shanghai's airports and city center_Public Transport",
+      "url": "https://english.shanghai.gov.cn/en-Individuals-Transportation-PublicTransport/20260813/7366238930024ac8b22e5adf82217bd8.html",
+      "publisher": "Governo Municipal de Xangai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "File:2014.11.15.141107 Maglev train Longyang Road Station Shanghai.jpg - Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3A2014.11.15.141107_Maglev_train_Longyang_Road_Station_Shanghai.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "O custo indica uma viagem simples na tarifa normal. A prefeitura também publica ida e volta por 80 CNY. Confirmar grade horária. O piloto de 2025 aceitava cartões estrangeiros por aproximação, sujeito ao emissor.",
+    "Conexão com a linha 2 em Longyang. A duração exclui espera e acesso ao metrô.",
+    "Durações estimadas para exploração, sem transporte nem filas.",
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+  ],
+  "active": true
+}

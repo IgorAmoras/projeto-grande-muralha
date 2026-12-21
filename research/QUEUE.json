@@ -263,10 +263,25 @@
     "theme": "Canais, jardins, história republicana e transporte",
     "research_type": "regional",
     "priority": 7,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Primeiro lote C010. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "SH-001",
+      "SH-002",
+      "SH-003",
+      "SH-004",
+      "SH-005",
+      "SH-006",
+      "SH-007",
+      "SH-008",
+      "SH-009",
+      "SH-010",
+      "SH-011",
+      "SH-012",
+      "SH-013",
+      "SH-014"
+    ]
   },
   {
     "id": "G07-JS",
@@ -995,6 +1010,33 @@
       "GD-008",
       "GD-009",
       "GD-010"
+    ]
+  },
+  {
+    "id": "C010-SH",
+    "region": "SH",
+    "city": null,
+    "theme": "Canais, jardins, história republicana e transporte",
+    "research_type": "batch",
+    "priority": 7,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C010.json",
+    "evidence": [
+      "SH-001",
+      "SH-002",
+      "SH-003",
+      "SH-004",
+      "SH-005",
+      "SH-006",
+      "SH-007",
+      "SH-008",
+      "SH-009",
+      "SH-010",
+      "SH-011",
+      "SH-012",
+      "SH-013",
+      "SH-014"
     ]
   }
 ]

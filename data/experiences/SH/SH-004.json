@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-004",
+  "name": {
+    "pt": "Museu de Ciência e Tecnologia de Xangai",
+    "en": "Shanghai Science and Technology Museum",
+    "zh": "上海科技馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "A sede de Pudong reúne experiências interativas de ciência quântica e inteligência artificial e uma floresta inspirada em Xishuangbanna.",
+  "description": "Comece por uma bancada mecânica e procure identificar entrada, resposta e variável não observada. Faça o mesmo na parte de IA. Na floresta, veja como raízes tabulares ou um conjunto de troncos de uma só árvore obrigam a repensar onde termina um indivíduo.",
+  "historical_context": "O museu começou a funcionar em 2001. Fechou para reforma em 2023 e reabriu em janeiro de 2026. A prefeitura descreve dez zonas permanentes reformuladas e mais de quatrocentos dispositivos interativos.",
+  "why_visit": "Em cada instalação, pergunte que fenômeno a experiência reproduz fisicamente e o que o visitante vê apenas por meio de uma simulação.",
+  "personal_relevance": null,
+  "highlights": [
+    "IA e ciência quântica",
+    "Aviação e materiais",
+    "Rainforest Realm"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "ai",
+    "engineering",
+    "nature"
+  ],
+  "tags": [
+    "museum",
+    "上海科技馆"
+  ],
+  "coordinates": {
+    "latitude": 31.220603,
+    "longitude": 121.538519,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 4,
+    "deep_dive": 7
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 45,
+    "maximum": 45,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "9h às 17h, entrada até 16h.",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SH-004-01",
+      "type": "cover",
+      "author": "Empire Du Milieu",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AShanghai_Science_and_Technology_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Science_and_Technology_Museum.jpg",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Fachada do Museu de Ciência e Tecnologia após a reforma",
+      "caption_pt": "Fachada do Museu de Ciência e Tecnologia após a reforma · 22/03/2026",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Shanghai Science and Technology Museum_Venues",
+      "url": "https://english.shanghai.gov.cn/en-ArtCulture-Venues/20261218/2253499c2417470398dc458a9a0522d6.html",
+      "publisher": "Governo Municipal de Xangai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "highlights",
+        "cost",
+        "visit.opening_hours",
+        "notes"
+      ]
+    },
+    {
+      "title": "Shanghai Science and Technology Museum unveils new upgrades",
+      "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260403/7f220139d38143baaa532c4bd634c600.html",
+      "publisher": "Governo Municipal de Xangai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "File:Shanghai Science and Technology Museum.jpg - Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AShanghai_Science_and_Technology_Museum.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Century Avenue 2000, metrô linha 2, saída 8 da estação Shanghai Science and Technology Museum. Entrada adulta geral. Conferir bilhetes dos cinemas IMAX e 4D.",
+    "O prédio de astronomia fica em outro ponto da cidade.",
+    "Durações estimadas para exploração, sem transporte nem filas.",
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+  ],
+  "active": true
+}

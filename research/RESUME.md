@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C018 integrado (Guizhou, Guangxi, Hainan). Consultar o manifesto em batches/C018.json. Continuar com G11-FJ · Porcelana, arquitetura, comércio marítimo e revolução. Conferir também DISCOVERIES por região.
+C019 integrado (Fujian, Anhui, Jiangxi). Consultar o manifesto em batches/C019.json. Continuar com G12-GS · Rota da Seda, desertos, água e acesso regional. Conferir também DISCOVERIES por região.

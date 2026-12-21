@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-001",
+  "name": {
+    "pt": "Huangshan, picos de granito e pintura de paisagem",
+    "en": "Mount Huangshan",
+    "zh": "黄山",
+    "pinyin": null
+  },
+  "entity_type": "mountain",
+  "region_id": "AH",
+  "city_id": "huangshan",
+  "base_city_id": "huangshan",
+  "parent_id": null,
+  "summary": "Procure como o granito se transforma em sucessivos planos de paisagem quando a névoa cobre os vales.",
+  "description": "Escolha um ponto de observação liberado no dia. Em vez de trocar de mirante a cada fotografia, repita o enquadramento e observe quais contornos desaparecem primeiro. No inverno uma foto de neve documenta uma condição possível. A visibilidade real depende do tempo.",
+  "historical_context": "Desde os Tang, Huangshan atrai poetas e pintores. Uma lenda registrada no século VIII relaciona a montanha à procura de um elixir de imortalidade. Sua importância para a pintura de paisagem é parte da inscrição da UNESCO.",
+  "why_visit": "Observe a função do vazio na paisagem. Quando o vale some, a distância entre picos precisa ser inferida por sobreposição, contraste e escala.",
+  "personal_relevance": null,
+  "highlights": [
+    "Agulhas de granito",
+    "Variações de visibilidade",
+    "Relação com a pintura chinesa"
+  ],
+  "categories": [
+    "geology",
+    "mountains",
+    "photography",
+    "art",
+    "contemplation",
+    "snow"
+  ],
+  "tags": [
+    "mountain",
+    "黄山"
+  ],
+  "coordinates": {
+    "latitude": 30.144,
+    "longitude": 118.1694,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 4,
+    "recommended": 7,
+    "deep_dive": 11
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Acesso parcial no inverno de 2026–27. Reabertura de Xihai e Tiandu depende de comunicado posterior."
+    ],
+    "best_time": null,
+    "availability": "seasonal",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "AH-001-01",
+      "type": "cover",
+      "author": "Yolky",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASnow_view_of_Huangshan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Snow_view_of_Huangshan.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Neve em Huangshan em um inverno anterior",
+      "caption_pt": "Neve em Huangshan em um inverno anterior · 19/02/2006",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mount Huangshan - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/547/",
+      "publisher": "UNESCO",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "title": "黄山风景区管委会公告！事关西海大峡谷、天都峰_澎湃号·政务_澎湃新闻-The Paper",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34577714",
+      "publisher": "Administração de Huangshan via The Paper",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.seasonality",
+        "notes"
+      ]
+    },
+    {
+      "title": "File:Snow view of Huangshan.jpg - Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3ASnow_view_of_Huangshan.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "File:Huangshan at sunrise in winter 1.jpg - Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File%3AHuangshan_at_sunrise_in_winter_1.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "A administração suspendeu em 01/12/2026 o acesso ao cânion Xihai, ao pico Tiandu e aos pontos do setor oeste até novo aviso. Lianhua permanecia fechado em rodízio. Não contar com esses setores em fevereiro sem aviso de reabertura.",
+    "Conferir teleféricos, gelo, última descida e necessidade de pernoite para uma exploração longa.",
+    "Durações estimadas para exploração, sem transporte nem filas.",
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+  ],
+  "active": true
+}

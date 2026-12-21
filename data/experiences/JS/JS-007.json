@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-007",
+  "name": {
+    "pt": "Museu Chinês da Ópera Kunqu",
+    "zh": "中国昆曲博物馆",
+    "en": "China Kunqu Opera Museum",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "suzhou",
+  "base_city_id": "suzhou",
+  "parent_id": null,
+  "summary": "Um antigo palco no salão de comerciantes de Shanxi permite examinar como instrumentos e arquitetura guiavam a atenção da plateia.",
+  "description": "O acervo reúne documentos, livros e objetos das artes cênicas. No palco do antigo Quanjin, observe os pontos de visão. Ao ouvir um registro de kunqu, procure a flauta de bambu e as entradas de tambor, matracas, gongos e pratos que pontuam as ações.",
+  "historical_context": "A tradição se desenvolveu em Kunshan durante a dinastia Ming. Em Suzhou, comerciantes de Shanxi financiaram a reconstrução do salão em 1879. O museu de teatro abriu ali em 1986.",
+  "why_visit": "Compare uma pausa do ator com uma interrupção da percussão. A cena pode mudar de direção mesmo sem uma frase nova.",
+  "personal_relevance": null,
+  "highlights": [
+    "Palco do salão Quanjin",
+    "Acervo teatral",
+    "Relação entre percussão e gesto"
+  ],
+  "categories": [
+    "theater",
+    "music",
+    "architecture",
+    "popular"
+  ],
+  "tags": [
+    "museum",
+    "中国昆曲博物馆"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Sessões de verão publicadas para julho e agosto não garantem espetáculo em fevereiro de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "JS-007-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_China_Kunqu_Museum_180420_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/The_China_Kunqu_Museum_180420_01.jpg",
+      "author": "Ohtashinichiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Museu Chinês da Ópera Kunqu em Suzhou",
+      "caption_pt": "Museu Chinês da Ópera Kunqu em Suzhou · 20/04/2018 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "094全晋会馆 - 苏州市园林和绿化管理局",
+      "url": "https://ylj.suzhou.gov.cn/szsylj/ylml/201912/023ecb40b7d04222bb762d52331e5777.shtml",
+      "publisher": "Governo municipal de Suzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "China Kunqu Opera Museum_China Kunqu Museum",
+      "url": "https://english.suzhou.gov.cn/szsenglish/szzgkqbwg/201611/0e903486b37b422c83a9c7bc369abb83.shtml",
+      "publisher": "Governo municipal de Suzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "苏州戏曲博物馆 - 苏州市文化广电和旅游局",
+      "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/yebo/202609/5fb56a4bf90d4282912d27ea2b594500.shtml",
+      "publisher": "Governo municipal de Suzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes",
+        "visit.seasonality"
+      ]
+    },
+    {
+      "title": "Kun Qu Opera · UNESCO",
+      "url": "https://ich.unesco.org/doc/src/00010-EN.pdf#page=15",
+      "publisher": "UNESCO",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "title": "全晋会馆",
+      "url": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%99%8B%E4%BC%9A%E9%A6%86",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "苏州戏曲博物馆",
+      "url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B7%9E%E6%88%8F%E6%9B%B2%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Zhongzhangjia Lane 14, Pingjiang. O museu de pingtan no número 3 é outro espaço. Verificar apresentação, legendas e eventual ingresso separado.",
+    "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+    "As referências cartográficas divergem entre o salão e o museu. Ponto suspenso até confirmação da entrada pública."
+  ],
+  "active": true
+}

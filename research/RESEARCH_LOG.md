@@ -45,3 +45,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C010 · 21/12/2026 · Xangai
 
 [14 fichas](batches/C010.json), 46 URLs distintas neste lote, 8 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/sh.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C011 · 21/12/2026 · Jiangsu
+
+[9 fichas](batches/C011.json), 50 URLs distintas neste lote, 8 relações, 3 conjuntos e 8 pistas. [Leitura aprofundada](sources/js.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

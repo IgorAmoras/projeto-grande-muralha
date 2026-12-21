@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C010 integrado (Xangai). Consultar o manifesto em batches/C010.json. Continuar com G06-MO · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.
+C011 integrado (Jiangsu). Consultar o manifesto em batches/C011.json. Continuar com G06-MO · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.

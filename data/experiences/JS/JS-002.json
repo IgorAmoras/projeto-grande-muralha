@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-002",
+  "name": {
+    "pt": "Memorial das Vítimas do Massacre de Nanquim · Jiangdongmen",
+    "zh": "侵华日军南京大屠杀遇难同胞纪念馆",
+    "en": "Memorial Hall of the Victims in Nanjing Massacre by Japanese Invaders",
+    "pinyin": null
+  },
+  "entity_type": "memorial",
+  "region_id": "JS",
+  "city_id": "nanjing",
+  "base_city_id": "nanjing",
+  "parent_id": null,
+  "summary": "Em Jiangdongmen, o lugar de uma execução coletiva passou a abrigar uma instituição de pesquisa e luto público.",
+  "description": "O memorial documenta escavações de 1983 e a preservação de restos humanos. Para preparar a visita, confronte a cronologia da exposição com os escritos de Minnie Vautrin durante a ocupação, digitalizados em Yale. O arquivo externo serve de leitura independente.",
+  "historical_context": "O memorial abriu em 15 de agosto de 1985. A coleção documental inscrita pela UNESCO em 2015 distingue registros de 1937–1938, investigações e processos de 1945–1947 e arquivos judiciais de 1952–1956.",
+  "why_visit": "Pergunte quando cada relato foi produzido, a quem se destinava e por que foi preservado. Reserve espaço para uma pausa depois da visita.",
+  "personal_relevance": null,
+  "highlights": [
+    "Jiangdongmen",
+    "História das escavações",
+    "Testemunhos contemporâneos como preparação"
+  ],
+  "categories": [
+    "military",
+    "politics",
+    "society"
+  ],
+  "tags": [
+    "memorial",
+    "侵华日军南京大屠杀遇难同胞纪念馆"
+  ],
+  "coordinates": {
+    "latitude": 32.0355278,
+    "longitude": 118.7435194,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "08h30–17h30, última entrada às 16h30.",
+    "closed_days": [
+      "Segunda, salvo feriados legais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.19371213.com.cn/guide/how/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Consultar eventuais mudanças no feriado de fevereiro de 2027 e confirmar qual exposição corresponde ao ingresso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "JS-002-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanjing_Massacre_Memorial_Hall%2C_outside_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nanjing_Massacre_Memorial_Hall%2C_outside_1.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Área externa do memorial de Jiangdongmen",
+      "caption_pt": "Área externa do memorial de Jiangdongmen · 03/02/2017 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "参观指南 | 侵华日军南京大屠杀遇难同胞纪念馆",
+      "url": "https://www.19371213.com.cn/guide/how/",
+      "publisher": "Memorial das Vítimas do Massacre de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.reservation_url",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
+    },
+    {
+      "title": "场馆 | 侵华日军南京大屠杀遇难同胞纪念馆",
+      "url": "https://www.19371213.com.cn/about/museum/",
+      "publisher": "Memorial das Vítimas do Massacre de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context",
+        "notes"
+      ]
+    },
+    {
+      "title": "“云”说文物（4） | 白骨为证 | 侵华日军南京大屠杀遇难同胞纪念馆",
+      "url": "https://www.19371213.com.cn/sylm/xwzx/202207/t20220722_3652427.html",
+      "publisher": "Memorial das Vítimas do Massacre de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "Vautrin",
+      "url": "https://divinity-adhoc.library.yale.edu/nanking/Vautrin.html",
+      "publisher": "Yale University Library",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "Documents of Nanjing Massacre - Memory of the World",
+      "url": "https://www.unesco.org/en/memory-world/documents-nanjing-massacre?hl=zh-CN",
+      "publisher": "UNESCO",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Nanjing Massacre Memorial Hall",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Massacre_Memorial_Hall",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Shuiximen Dajie 418. O guia oficial aceita passaporte e exige reserva nominal pelo WeChat, de um a sete dias antes, liberada às 8h. Três espaços têm agendamentos separados. Uma entrada no dia e limite informado de uma reserva mensal. Respeitar o luto e a sinalização local.",
+    "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+  ],
+  "active": true
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-001",
+  "name": {
+    "pt": "Museu de Nanquim",
+    "zh": "南京博物院",
+    "en": "Nanjing Museum",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "JS",
+  "city_id": "nanjing",
+  "base_city_id": "nanjing",
+  "parent_id": null,
+  "summary": "Uma rua subterrânea encena a Nanquim republicana, com estação de trem, correios e uma livraria sob um céu artificial.",
+  "description": "Os seis núcleos cobrem história, arte, patrimônio imaterial, meios digitais, período republicano e mostras especiais. Antes de descer à rua, procure no catálogo a lâmpada 雁足灯 do túmulo de Liu Fei, com dois pratos e pé de ganso. Uma inscrição em outra luminária escavada em Yangzhou ajudou a firmar a identificação do tipo.",
+  "historical_context": "Criado em 1933, o projeto do museu central atravessou a guerra com deslocamentos de acervos para o interior. A própria descrição da galeria republicana delimita a reconstrução aos setores médios e altos da sociedade urbana.",
+  "why_visit": "Experimente distinguir a fachada construída para a exposição, o objeto de época e o serviço que funciona hoje. A mesma vitrine pode combinar as três camadas.",
+  "personal_relevance": null,
+  "highlights": [
+    "Rua republicana",
+    "Galeria de história de Jiangsu",
+    "Acervo de luminárias Han",
+    "Núcleo de patrimônio imaterial"
+  ],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "imperial",
+    "art",
+    "urbanism",
+    "society"
+  ],
+  "tags": [
+    "museum",
+    "南京博物院"
+  ],
+  "coordinates": {
+    "latitude": 32.0425,
+    "longitude": 118.8194,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 5,
+    "deep_dive": 7
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "09h–17h, última entrada às 16h segundo guia de setembro de 2026.",
+    "closed_days": [
+      "Segunda, salvo feriados. Confirmar regra atual, pois o guia municipal de 2024 citava só a manhã."
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "O guia local de 2026 indica fechamento na véspera e no primeiro dia do ano lunar. Reconfirmar exceções para fevereiro de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "JS-001-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanjing_Museum_-_main_building.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Nanjing_Museum_-_main_building.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Edifício principal do Museu de Nanquim",
+      "caption_pt": "Edifício principal do Museu de Nanquim · 02/02/2017 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Museums & Galleries · Nanjing Museum",
+      "url": "https://english.nanjing.gov.cn/IWantto/Travel/PlacestoGo/MuseumsGalleries/",
+      "publisher": "Governo municipal de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes",
+        "description",
+        "cost"
+      ]
+    },
+    {
+      "title": "民国风情展",
+      "url": "https://www.njmuseum.com/zh/reviewDetails?id=535",
+      "publisher": "Museu de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "summary",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "雁足灯〖南京博物院〗",
+      "url": "https://www.njmuseum.com/zh/collectionDetails?id=421",
+      "publisher": "Museu de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "南京博物院 · entrevista sobre os seis pavilhões e a formação do acervo, p. 5",
+      "url": "https://www.njmuseum.com/files/nb/news/files/2019/10/24/d0e42355b5908556650010b38978f0da.pdf#page=5",
+      "publisher": "Museu de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "中共南京市委 南京市人民政府",
+      "url": "https://www.nanjing.gov.cn/zgnjsjb/jrtt/202409/t20240929_4776047.html",
+      "publisher": "Governo municipal de Nanquim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "notes"
+      ]
+    },
+    {
+      "title": "南京博物院游玩指南-南京博物院游玩攻略 - 南京慢慢看",
+      "url": "https://bm.manmankan.com/nanjing/202609/33581.shtml",
+      "publisher": "Nanjing Manmankan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.seasonality",
+        "notes"
+      ]
+    },
+    {
+      "title": "Nanjing Museum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nanjing_Museum",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Zhongshan East Road 321. Linha 2, Minggugong, saída 1, cerca de 600 m. Reserva nominal pelo miniprograma oficial WeChat. Guia de 2026 informa liberação às 18h com sete dias de antecedência. Confirmar procedimento de passaporte, peças em sala e exposições pagas.",
+    "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+  ],
+  "active": true
+}

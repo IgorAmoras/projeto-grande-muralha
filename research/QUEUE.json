@@ -290,10 +290,20 @@
     "theme": "Canais, jardins, história republicana e transporte",
     "research_type": "regional",
     "priority": 7,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Primeiro lote C011. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "JS-001",
+      "JS-002",
+      "JS-003",
+      "JS-004",
+      "JS-005",
+      "JS-006",
+      "JS-007",
+      "JS-008",
+      "JS-009"
+    ]
   },
   {
     "id": "G07-ZJ",
@@ -1037,6 +1047,28 @@
       "SH-012",
       "SH-013",
       "SH-014"
+    ]
+  },
+  {
+    "id": "C011-JS",
+    "region": "JS",
+    "city": null,
+    "theme": "Canais, jardins, história republicana e transporte",
+    "research_type": "batch",
+    "priority": 7,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C011.json",
+    "evidence": [
+      "JS-001",
+      "JS-002",
+      "JS-003",
+      "JS-004",
+      "JS-005",
+      "JS-006",
+      "JS-007",
+      "JS-008",
+      "JS-009"
     ]
   }
 ]

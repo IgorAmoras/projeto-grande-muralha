@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C004 integrado (Heilongjiang, Jilin). Consultar o manifesto em batches/C004.json. Continuar com G03-LN · Manchúria, ocupação, resistência, indústria e inverno. Conferir também DISCOVERIES por região.
+C005 integrado (Liaoning). Consultar o manifesto em batches/C005.json. Continuar com G04-CQ · Yangtzé, infraestrutura, guerra e taoismo. Conferir também DISCOVERIES por região.

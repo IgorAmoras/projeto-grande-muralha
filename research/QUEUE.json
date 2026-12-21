@@ -112,10 +112,21 @@
     "theme": "Manchúria, ocupação, resistência, indústria e inverno",
     "research_type": "regional",
     "priority": 3,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C005. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "LN-001",
+      "LN-002",
+      "LN-003",
+      "LN-004",
+      "LN-005",
+      "LN-006",
+      "LN-007",
+      "LN-008",
+      "LN-009",
+      "LN-010"
+    ]
   },
   {
     "id": "G04-CQ",
@@ -801,6 +812,29 @@
       "JL-003",
       "JL-004",
       "JL-005"
+    ]
+  },
+  {
+    "id": "C005-LN",
+    "region": "LN",
+    "city": null,
+    "theme": "Manchúria, ocupação, resistência, indústria e inverno",
+    "research_type": "batch",
+    "priority": 3,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C005.json",
+    "evidence": [
+      "LN-001",
+      "LN-002",
+      "LN-003",
+      "LN-004",
+      "LN-005",
+      "LN-006",
+      "LN-007",
+      "LN-008",
+      "LN-009",
+      "LN-010"
     ]
   }
 ]

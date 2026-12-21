@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "id": "LN-002",
+  "name": {
+    "pt": "Museu Ferroviário de Shenyang",
+    "zh": "沈阳铁路陈列馆",
+    "en": null,
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "LN",
+  "city_id": "shenyang",
+  "base_city_id": "shenyang",
+  "parent_id": null,
+  "summary": "Em Sujiatun, o acervo acompanha o trem e os sistemas que impedem dois trens de ocupar a mesma seção da via.",
+  "description": "Procure sinais, aparelhos de mudança de via e dispositivos de bloqueio. Tente reconstruir em papel quais estados o operador precisa conhecer antes de liberar uma rota. Depois compare a informação disponível na cabine de uma locomotiva a vapor com a da tração a diesel. Há também uma plataforma de época reconstituída.",
+  "historical_context": "O museu abriu em 2010 e ampliou o acesso público em 2017. Uma reportagem de setembro de 2026 identifica um vagão russo C20 de 1900, um carro de manutenção da Ferrovia do Sul da Manchúria de 1933 e um trem da família Hexie posto em serviço em 2009.",
+  "why_visit": "O material de manutenção permite perguntar como diferentes administrações mantiveram a rede operante, além de comparar as sucessivas tecnologias de tração.",
+  "personal_relevance": null,
+  "highlights": [
+    "Vagão C20",
+    "Carro de manutenção de 1933",
+    "Sinais e bloqueio ferroviário",
+    "Cabine a vapor"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "automation",
+    "industry",
+    "military"
+  ],
+  "tags": [
+    "Vagão C20",
+    "Carro de manutenção de 1933",
+    "Sinais e bloqueio ferroviário",
+    "Cabine a vapor"
+  ],
+  "coordinates": {
+    "latitude": 41.680694,
+    "longitude": 123.355806,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 3.5,
+    "deep_dive": 6
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "LN-002-01",
+      "type": "cover",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steam_Locomotives_in_Shenyang_Railway_Museum.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Steam_Locomotives_in_Shenyang_Railway_Museum.jpg",
+      "author": "Arnie97",
+      "alt_pt": "Locomotivas a vapor no Museu Ferroviário de Shenyang",
+      "caption_pt": "Locomotivas a vapor no Museu Ferroviário de Shenyang · 18/05/2017",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "LN-002-02",
+      "type": "gallery",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ND5-0016_%40_Shenyang_Railway_Museum.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/ND5-0016_%40_Shenyang_Railway_Museum.jpg",
+      "author": "Arnie97",
+      "alt_pt": "Locomotiva a diesel ND5-0016 em Shenyang",
+      "caption_pt": "Locomotiva a diesel ND5-0016 em Shenyang · 18/05/2017",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "沈铁陈列馆展现百年机车史",
+      "url": "https://epaper.lnd.com.cn/lswbepaper/pad/con/202609/24/content_339822.html",
+      "publisher": "Liaoshen Evening News",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context",
+        "highlights",
+        "notes"
+      ]
+    },
+    {
+      "title": "沈阳铁路陈列馆",
+      "url": "https://wap.lnrbxmt.com/news_details.html?id=538605",
+      "publisher": "Qiaoyuan · Liaoning Daily",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "notes"
+      ]
+    },
+    {
+      "title": "老厂房、真机车、列阵战机……这里的工业游，根本不是 “看展览”那么简单！",
+      "url": "https://kandian.sina.cn/article_1788500327_6a9a596701901qm46.html",
+      "publisher": "Sina · republicação",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Shenyang Railway Museum - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1158835",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Reportagens de 2026 descrevem cabines e áreas fotográficas abertas. Verificar acesso a cada veículo. Uma fonte secundária indica terça a domingo, 9h–16h, última entrada 15h30. Reconfirmar no inverno.",
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+  ],
+  "active": true
+}

@@ -3,8 +3,8 @@
   "branch": "research/censo-china-20261221",
   "started_at": "2026-12-21",
   "updated_at": "2026-12-21",
-  "checkpoint": "C020",
-  "last_commit": "351340c3058a462f7a108dcb0cd94ef5fc0368b9",
+  "checkpoint": "C021",
+  "last_commit": "8c2668fc78720b0d8a89053ce1dffcea75439a68",
   "current_region": "QH",
   "current_city": null,
   "current_theme": "Rota da Seda, desertos, água e acesso regional",
@@ -12,7 +12,9 @@
   "completed_regions": [],
   "pending": [
     "Calendário e acesso no inverno de 2027",
-    "Conferir fontes, mídias e coordenadas em COVERAGE.json"
+    "Conferir fontes, mídias e coordenadas em COVERAGE.json",
+    "Revisar rascunhos de HN, NM e SC em research/drafts antes de reservar IDs.",
+    "Conferir a devolução GEM-01 contra o catálogo atualizado."
   ],
   "errors": [
     "Sem histórico de research/ na base 21aab8f",
@@ -69,5 +71,10 @@
     "TJ",
     "YN",
     "ZJ"
-  ]
+  ],
+  "phase": "discovery",
+  "status": "paused_for_handoff",
+  "last_data_checkpoint": "C020",
+  "external_task": "GEM-01",
+  "drafts_outside_catalog": 12
 }

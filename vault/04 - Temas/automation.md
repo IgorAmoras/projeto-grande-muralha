@@ -12,6 +12,7 @@ generated: true
 - [[GD-002|Entrega por drone no Parque Central de Shenzhen]]
 - [[GD-003|Robotáxi da Pony.ai em Nanshan]]
 - [[GD-005|Fábrica inteligente da XPENG em Huangpu]]
+- [[GZ-001|Mirante do radiotelescópio FAST em Pingtang]]
 - [[HB-002|Travessia embarcada no elevador de navios]]
 - [[JL-002|Museu da FAW, do caminhão Jiefang à limusine Hongqi]]
 - [[LN-001|Museu da Indústria da China em Tiexi]]

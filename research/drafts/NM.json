@@ -1,0 +1,821 @@
+{
+  "regions": [
+    {
+      "id": "NM",
+      "name": "Mongólia Interior",
+      "zh": "内蒙古",
+      "base": "hohhot",
+      "cover": "NM-001",
+      "status": "Pesquisa parcial",
+      "context": "Uma coroa em forma de águia, uma antiga fortificação e um museu de terras raras revelam histórias da estepe em escalas muito diferentes."
+    }
+  ],
+  "cities": [
+    {
+      "id": "hohhot",
+      "name": "Hohhot",
+      "zh": "呼和浩特",
+      "region_id": "NM"
+    },
+    {
+      "id": "baotou",
+      "name": "Baotou",
+      "zh": "包头",
+      "region_id": "NM"
+    },
+    {
+      "id": "ordos",
+      "name": "Ordos",
+      "zh": "鄂尔多斯",
+      "region_id": "NM"
+    },
+    {
+      "id": "hailar",
+      "name": "Hailar",
+      "zh": "海拉尔",
+      "region_id": "NM"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "NM-001",
+      "name": {
+        "pt": "Museu da Mongólia Interior · nova sede",
+        "zh": "内蒙古博物院（新馆）",
+        "en": null,
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "hohhot",
+      "base_city_id": "hohhot",
+      "parent_id": null,
+      "summary": "Uma coroa de quase 1,4 kg, com uma águia no alto, reúne técnicas de metalurgia em um objeto de poder.",
+      "description": "A coroa 鹰顶金冠饰 foi encontrada por pastores nas dunas de Aluchaideng, no planalto de Ordos, no inverno de 1972. O museu distingue a faixa e o remate em forma de águia e identifica operações como fundição, martelamento, trefilação e incrustação. Pergunte quais marcas de trabalho sobrevivem na superfície. A mostra 六合同风, noticiada em 2026, reunia 169 peças ou conjuntos para contar a história de intercâmbios do Neolítico às dinastias Ming e Qing.",
+      "historical_context": "Fundada em 1957, a instituição passou por transferência de acervo e abriu sua nova sede em fase de testes em junho de 2025. Ao comparar catálogos e imagens, identifique a data do registro e a sede correspondente.",
+      "why_visit": "A coroa conecta a estepe à história da manufatura. Compare uma leitura técnica dos processos com o discurso sobre identidade coletiva adotado pela curadoria.",
+      "personal_relevance": null,
+      "highlights": [
+        "Águia e faixa de ouro",
+        "Metalurgia de Ordos",
+        "Arqueologia das estepes"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "art",
+        "society"
+      ],
+      "tags": [
+        "Águia e faixa de ouro",
+        "Metalurgia de Ordos",
+        "Arqueologia das estepes"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 4,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "NM-001-01",
+          "type": "cover",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%88%E5%A5%B4%E7%8E%8B%E9%87%91%E5%86%A0.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/%E5%8C%88%E5%A5%B4%E7%8E%8B%E9%87%91%E5%86%A0.jpg",
+          "author": "三猎",
+          "alt_pt": "Coroa de ouro com águia no Museu da Mongólia Interior",
+          "caption_pt": "Coroa de ouro com águia no Museu da Mongólia Interior · 02/01/2016, antiga sede",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "id": "NM-001-02",
+          "type": "gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Warring_States_Gold_Crown_%2819651538710%29.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Warring_States_Gold_Crown_%2819651538710%29.jpg",
+          "author": "Gary Todd",
+          "alt_pt": "Coroa de ouro na antiga galeria de história da Mongólia Interior",
+          "caption_pt": "Coroa de ouro na antiga galeria de história da Mongólia Interior · 14/07/2015",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "一眼震撼！国内唯一“胡冠”：雄鹰昂首 远望大地_鄂尔多斯市文化和旅游局",
+          "url": "https://wlj.ordos.gov.cn/ztzl_138803/whycccbhly/gzyw/202603/t20260312_1790021.html",
+          "publisher": "Museu da Mongólia Interior via Secretaria de Turismo de Ordos",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "highlights"
+          ]
+        },
+        {
+          "title": "铺展北疆民族交融画卷 _光明网",
+          "url": "https://reader.neamco.com/2025-12/16/content_38480064.htm",
+          "publisher": "Guangming Daily",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "内蒙古博物院（新馆）开馆试运行",
+          "url": "https://nm.people.com.cn/n2/2025/0621/c196667-41267083.html",
+          "publisher": "People’s Daily Online",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "“六合同风——内蒙古地区铸牢中华民族共同体意识主题展”在内蒙古博物院开展",
+          "url": "https://www.neac.gov.cn/seac/xwzx/202512/1185711.shtml",
+          "publisher": "Comissão Nacional de Assuntos Étnicos",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description"
+          ]
+        },
+        {
+          "title": "内蒙古博物院（新馆）6月20日预开放-新闻中心-内蒙古新闻网",
+          "url": "https://inews.nmgnews.com.cn/system/2025/05/30/030161408.shtml",
+          "publisher": "Inner Mongolia News",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Confirmar localização da coroa e duração da mostra. Em 2025 as reservas utilizavam o site, o WeChat ou 云游内博. O anúncio de abertura menciona o ponto 内蒙古博物院. Validar parada, ingresso com passaporte e horário de inverno da nova sede antes da visita.",
+        "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-002",
+      "name": {
+        "pt": "Templo Dazhao de Hohhot",
+        "zh": "大召寺",
+        "en": null,
+        "pinyin": null
+      },
+      "entity_type": "temple",
+      "region_id": "NM",
+      "city_id": "hohhot",
+      "base_city_id": "hohhot",
+      "parent_id": null,
+      "summary": "O Buda de prata, os dragões esculpidos e a pintura mural formam o trio artístico mais conhecido do templo.",
+      "description": "Na antiga área de Guihua, distrito de Yuquan, examine primeiro o volume do salão e depois a relação entre o Buda, as superfícies pintadas e as esculturas. Observe como a direção da luz altera a percepção do metal. Procure as três obras somente nos espaços de visita permitidos.",
+      "historical_context": "O conjunto de budismo tibetano remonta à dinastia Ming. A imprensa chinesa destaca o papel que o templo manteve sob os Ming e Qing. Um guia turístico situa a conclusão da primeira construção em 1580.",
+      "why_visit": "A iconografia aproxima Hohhot de outras cidades budistas. Ao comparar com Lhasa, observe como a arquitetura se insere em contextos urbanos distintos.",
+      "personal_relevance": null,
+      "highlights": [
+        "银佛 · Buda de prata",
+        "龙雕 · dragões esculpidos",
+        "壁画 · pinturas murais"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "art",
+        "contemplation"
+      ],
+      "tags": [
+        "银佛 · Buda de prata",
+        "龙雕 · dragões esculpidos",
+        "壁画 · pinturas murais"
+      ],
+      "coordinates": {
+        "latitude": 40.798769,
+        "longitude": 111.647917,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.5,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "NM-002-01",
+          "type": "cover",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%8F%AC%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E5%A4%A7%E5%8F%AC%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.jpg",
+          "author": "三猎",
+          "alt_pt": "Salão principal de Dazhao em Hohhot",
+          "caption_pt": "Salão principal de Dazhao em Hohhot · 04/01/2016, inverno",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "id": "NM-002-02",
+          "type": "gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_%2854071743678%29.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Dazhao_Temple_%2854071743678%29.jpg",
+          "author": "xiquinhosilva",
+          "alt_pt": "Templo Dazhao em Hohhot",
+          "caption_pt": "Templo Dazhao em Hohhot · 14/05/2024",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "北疆行丨呼和浩特：感受大召历史文化旅游区的魅力……",
+          "url": "https://nm.people.com.cn/n2/2024/0928/c196689-40993189.html",
+          "publisher": "People’s Daily Online",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "historical_context",
+            "summary",
+            "highlights"
+          ]
+        },
+        {
+          "title": "Dazhao Temple, Hohhot, Inner Mongolia",
+          "url": "https://www.travelchinaguide.com/attraction/inner_mongolia/hohhot/dazhao.htm",
+          "publisher": "TravelChinaGuide",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Dazhao Temple - Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1179294",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Pesquisar pelo nome chinês 大召寺 e pela cidade 呼和浩特. Respeitar os espaços de culto e solicitar permissão antes de fotografar. Reconfirmar salas, horário de inverno, cerimônias e emissão de ingresso para estrangeiros.",
+        "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+        "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-003",
+      "name": {
+        "pt": "Museu das Terras Raras de Baotou",
+        "zh": "包头稀土博物馆",
+        "en": null,
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "baotou",
+      "base_city_id": "baotou",
+      "parent_id": null,
+      "summary": "Uma exposição dentro de um instituto de pesquisa acompanha a passagem de amostras minerais a materiais funcionais e produtos acabados. A visita individual permanece incerta.",
+      "description": "Uma visita institucional de 2023 registrou seis núcleos, das origens da pesquisa às aplicações e relações com a neutralidade de carbono. A documentação de 2024 cita mais de 650 itens e uma seção sobre pesquisadores. Procure a narrativa da identificação de elementos por espectroscopia e a passagem dos estudos de Bayan Obo aos ímãs de neodímio, ferro e boro.",
+      "historical_context": "O acervo constrói uma história da pesquisa mineral e da política industrial chinesa. Os materiais localizados descrevem visitas de entidades chinesas e têm uma finalidade de formação institucional.",
+      "why_visit": "O valor desta visita está na possibilidade de ver juntos o material de origem, o componente e o equipamento que depende dele. Peça uma explicação sobre a escolha das amostras.",
+      "personal_relevance": null,
+      "highlights": [
+        "Matérias-primas",
+        "Materiais funcionais",
+        "Ímãs permanentes",
+        "História da espectroscopia"
+      ],
+      "categories": [
+        "science",
+        "industry",
+        "engineering",
+        "technology"
+      ],
+      "tags": [
+        "Matérias-primas",
+        "Materiais funcionais",
+        "Ímãs permanentes",
+        "História da espectroscopia"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "title": "九三学社全国传统教育基地： 包头稀土博物馆",
+          "url": "https://www.93.gov.cn/m/site/content.do?id=780204",
+          "publisher": "Sociedade Jiusan · departamento de divulgação",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "summary",
+            "historical_context",
+            "highlights",
+            "visit.reservation_required",
+            "notes"
+          ]
+        },
+        {
+          "title": "感悟稀土产业历史，凝聚新时代奋进力量 ——内蒙古煤矿安全培训中心开展主题党日 - 国家矿山安全监察局内蒙古局",
+          "url": "https://nmg.chinamine-safety.gov.cn/Item/10203.aspx",
+          "publisher": "Administração Nacional de Segurança de Minas · Mongólia Interior",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Dentro do Instituto de Pesquisa de Terras Raras de Baotou, 黄河大街36号, Jiuyuan. A fonte de 2024 exige agendamento e descreve gratuidade para membros de uma organização. Não comprova acesso público individual ou com passaporte estrangeiro. Obter confirmação expressa da instituição antes de planejar a visita. Não pressupor acesso aos laboratórios.",
+        "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-004",
+      "name": {
+        "pt": "Mausoléu cerimonial de Gêngis Khan",
+        "zh": "成吉思汗陵",
+        "en": null,
+        "pinyin": null
+      },
+      "entity_type": "memorial",
+      "region_id": "NM",
+      "city_id": "ordos",
+      "base_city_id": "ordos",
+      "parent_id": null,
+      "summary": "Em Ejin Horo, o chamado mausoléu funciona como cenotáfio e centro de culto à memória de Gêngis Khan.",
+      "description": "O Ministério da Cultura e Turismo usa o termo 衣冠冢 para o monumento simbólico. A apresentação regional remete à tradição de oito tendas brancas. Observe como uma celebração associada a estruturas móveis se materializa num edifício permanente, com uma grande imagem de Gêngis Khan no salão principal.",
+      "historical_context": "A administração de Ordos inclui a cerimônia em homenagem ao soberano na lista nacional de patrimônio cultural imaterial. Convém separar o monumento atual, a tradição ritual e a questão arqueológica do local de sepultamento.",
+      "why_visit": "Um monumento pode guardar a continuidade de uma instituição sem guardar os restos mortais da pessoa celebrada. O que recebe mais destaque nas legendas e no percurso?",
+      "personal_relevance": null,
+      "highlights": [
+        "Salão principal",
+        "Oito tendas brancas",
+        "Memória ritual mongol"
+      ],
+      "categories": [
+        "imperial",
+        "politics",
+        "architecture",
+        "popular"
+      ],
+      "tags": [
+        "Salão principal",
+        "Oito tendas brancas",
+        "Memória ritual mongol"
+      ],
+      "coordinates": {
+        "latitude": 39.371139,
+        "longitude": 109.779389,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "NM-004-01",
+          "type": "cover",
+          "source_url": "https://commons.wikimedia.org/wiki/File:GhinggisKhanMausoleum.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/GhinggisKhanMausoleum.jpg",
+          "author": "Fanghong",
+          "alt_pt": "Mausoléu cerimonial de Gêngis Khan em Ordos",
+          "caption_pt": "Mausoléu cerimonial de Gêngis Khan em Ordos · 12/08/2008, verão",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "id": "NM-004-02",
+          "type": "gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Genghis_khan_mausoleum.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Genghis_khan_mausoleum.jpg",
+          "author": "Samxli",
+          "alt_pt": "Complexo de homenagem a Gêngis Khan",
+          "caption_pt": "Complexo de homenagem a Gêngis Khan · agosto de 2007",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "文化和旅游部大众旅游服务栏目",
+          "url": "https://lyfw.mct.gov.cn/site/special/province?pkey=neimenggu&type=0",
+          "publisher": "Ministério da Cultura e Turismo da China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "notes"
+          ]
+        },
+        {
+          "title": "Genghis Khan's Mausoleum | govt.chinadaily.com.cn",
+          "url": "https://govt.chinadaily.com.cn/s/201712/12/WS5b7850ae498e855160e8d5d7/genghis-khans-mausoleum.html",
+          "publisher": "China Daily",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "highlights"
+          ]
+        },
+        {
+          "title": "Sacrificial ceremony to Genghis Khan",
+          "url": "https://regional.chinadaily.com.cn/innermongolia/2017-06/23/c_79164.htm",
+          "publisher": "China Daily",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "民俗风情_鄂尔多斯市人民政府",
+          "url": "https://www.ordos.gov.cn/sq_127930/csmp/msfq/",
+          "publisher": "Prefeitura de Ordos",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Mausoleum of Genghis Khan - Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3301848",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Na bandeira de Ejin Horo, fora do núcleo urbano de Ordos. Confirmar transporte de volta, dependências liberadas e condições de visita no inverno. A realização de rito público em fevereiro de 2027 não foi documentada.",
+        "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+        "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-005",
+      "name": {
+        "pt": "Memorial de Hailar e fortificação subterrânea",
+        "zh": "世界反法西斯战争海拉尔纪念园",
+        "en": null,
+        "pinyin": null
+      },
+      "entity_type": "memorial",
+      "region_id": "NM",
+      "city_id": "hailar",
+      "base_city_id": "hailar",
+      "parent_id": null,
+      "summary": "Em Hailar, na cidade de Hulunbuir, uma fortificação da ocupação japonesa foi transformada em memorial com exposição subterrânea.",
+      "description": "Compare o percurso pelos espaços históricos com as fotografias e objetos do museu da fortificação. Um relato institucional de 2025 menciona mais de sete mil registros fotográficos e materiais expostos. Observe o momento em que o percurso deixa a ruína e começa a interpretação museográfica.",
+      "historical_context": "O parque reutiliza vestígios de instalações do Exército de Kwantung na ocupação do nordeste. A documentação consultada descreve a visita como formação cívica. Para contextualizar a memória pública, vale procurar relatos dos trabalhadores e moradores nas legendas.",
+      "why_visit": "A comparação entre ambiente subterrâneo, coleção e linguagem comemorativa permite discutir a diferença entre experiência sensorial e evidência documental.",
+      "personal_relevance": null,
+      "highlights": [
+        "Galeria subterrânea",
+        "Museu da fortificação",
+        "Fotografias históricas"
+      ],
+      "categories": [
+        "military",
+        "politics",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "Galeria subterrânea",
+        "Museu da fortificação",
+        "Fotografias históricas"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "NM-005-01",
+          "type": "cover",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%96%E7%95%8C%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E6%88%98%E4%BA%89%E6%B5%B7%E6%8B%89%E5%B0%94%E7%BA%AA%E5%BF%B5%E5%9B%AD_%E5%A2%99.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E4%B8%96%E7%95%8C%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E6%88%98%E4%BA%89%E6%B5%B7%E6%8B%89%E5%B0%94%E7%BA%AA%E5%BF%B5%E5%9B%AD_%E5%A2%99.jpg",
+          "author": "維基小霸王",
+          "alt_pt": "Parede do memorial de Hailar",
+          "caption_pt": "Parede do memorial de Hailar · 26/07/2022, verão",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "id": "NM-005-02",
+          "type": "gallery",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%96%E7%95%8C%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E6%88%98%E4%BA%89%E6%B5%B7%E6%8B%89%E5%B0%94%E7%BA%AA%E5%BF%B5%E5%9B%AD_%E9%9A%A7%E9%81%93.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/%E4%B8%96%E7%95%8C%E5%8F%8D%E6%B3%95%E8%A5%BF%E6%96%AF%E6%88%98%E4%BA%89%E6%B5%B7%E6%8B%89%E5%B0%94%E7%BA%AA%E5%BF%B5%E5%9B%AD_%E9%9A%A7%E9%81%93.jpg",
+          "author": "維基小霸王",
+          "alt_pt": "Passagem subterrânea no memorial de Hailar",
+          "caption_pt": "Passagem subterrânea no memorial de Hailar · 26/07/2022",
+          "verified": true,
+          "local_path": null,
+          "season": null,
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ],
+      "sources": [
+        {
+          "title": "第三青年学习小组开展“探寻红色印记勇担时代使命”主题学习_党群工作_规划院",
+          "url": "https://www.forestry.gov.cn/c/ghy/dqgz/638714.jhtml",
+          "publisher": "Administração Nacional de Florestas e Pastagens da China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context",
+            "highlights"
+          ]
+        },
+        {
+          "title": "世界反法西斯战争海拉尔纪念园营业时间调整-海拉尔区人民政府",
+          "url": "https://hailar.gov.cn/OpennessContent/show/534242.html",
+          "publisher": "Governo distrital de Hailar",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "台湾青年访抗战遗址：忘记历史，历史会重演",
+          "url": "https://www.bjstb.gov.cn/bjtb/ztzk/hdzt83/2022lnqnfh/bjzx53/1316923/index.html",
+          "publisher": "Escritório de Assuntos de Taiwan de Pequim",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Em setembro de 2025 a administração distrital informava 9h–17h, bilheteria até 16h50. Confirmar abertura em fevereiro de 2027 e acesso com passaporte, sobretudo ao setor subterrâneo. Um relato de 2022 menciona degraus íngremes, úmidos e ambiente frio. Limitar a visita às áreas públicas sinalizadas.",
+        "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [],
+  "clusters": []
+}

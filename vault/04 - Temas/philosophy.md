@@ -10,6 +10,8 @@ generated: true
 - [[HA-006|Templo do Cavalo Branco]]
 - [[HB-005|Arquitetura taoista das montanhas Wudang]]
 - [[HN-004|Academia Yuelu · salão das preleções]]
+- [[JX-004|Academia da Gruta do Cervo Branco]]
+- [[MO-006|Casa do Mandarim e o pensamento de Zheng Guanying]]
 - [[SC-006|Cabana de Du Fu]]
 - [[SC-017|Monte Qingcheng]]
 - [[SD-004|Museu das Lâminas de Bambu das Tumbas Han de Yinqueshan]]

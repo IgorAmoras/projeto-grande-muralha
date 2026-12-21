@@ -1,0 +1,461 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "liye",
+      "name": "Liye",
+      "zh": "里耶",
+      "region_id": "HN"
+    },
+    {
+      "id": "biancheng",
+      "name": "Biancheng",
+      "zh": "边城",
+      "region_id": "HN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HN-011",
+      "name": {
+        "pt": "Museu das tabuletas Qin de Liye",
+        "zh": "里耶古城（秦简）博物馆",
+        "en": "Liye Ancient Town (Qin Slips) Museum",
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "HN",
+      "city_id": "liye",
+      "base_city_id": "liye",
+      "parent_id": null,
+      "summary": "Em um poço foram parar mais de 200 mil caracteres de uma administração local. Uma tabuada e um registro postal ajudam a reconstruir a vida do império Qin.",
+      "description": "Procure os nomes 九九乘法表 e 迁陵 nos recursos interpretativos. A tabuada oferece um ponto de entrada mesmo para quem não lê chinês clássico. Passe da repetição dos produtos à identificação de um destino postal. Observe como a mudança de função altera a disposição dos sinais na madeira.",
+      "historical_context": "O poço 1, escavado em 2002, preservou registros do condado de Qianling sobre impostos, Justiça, correio e medicina. O museu abriu em 2010 e reabriu em outubro de 2025. Na ocasião recebeu mais de 700 peças de escrita.",
+      "why_visit": "Quais dados viajavam para outra repartição e quais precisavam ficar para conferência local? O acervo permite fazer essa pergunta com documentos do cotidiano.",
+      "personal_relevance": null,
+      "highlights": [
+        "Tabuada de multiplicação",
+        "Correio de Qianling",
+        "Bronzes e cerâmicas",
+        "Área digital interativa"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "imperial",
+        "technology",
+        "society"
+      ],
+      "tags": [
+        "museum",
+        "里耶古城（秦简）博物馆"
+      ],
+      "coordinates": {
+        "latitude": 28.80168,
+        "longitude": 109.30379,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "09h–17h, última entrada às 16h30.",
+        "closed_days": [
+          "Segunda, salvo feriados legais"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Verificar calendário especial e transporte de volta em fevereiro de 2027. A modernização de 2025 não garante funcionamento de cada recurso digital."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "HN-011-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Liye_Qing_Slips%2C_multiplication_table.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Liye_Qing_Slips%2C_multiplication_table.jpg",
+          "author": "Ddayzzz",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "alt_pt": "Documento de Liye identificado pelo fotógrafo como possível tabuada Qin",
+          "caption_pt": "Documento de Liye identificado pelo fotógrafo como possível tabuada Qin · 03/05/2025 · registro de época",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "里耶古城遗址和秦简博物馆焕新开放 700余枚秦简移交-湖南省文物局",
+          "url": "https://wwj.hunan.gov.cn/wwj/c100310/c100313/202510/t20251031_33837727.html",
+          "publisher": "Departamento do Patrimônio de Hunan · Xinhua",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context",
+            "notes"
+          ]
+        },
+        {
+          "title": "Liye Ancient Town (Qin Slips) Museum",
+          "url": "https://www.enghunan.gov.cn/hneng/Services/Live/Community/LMEH/202510/t20251030_33836965.html",
+          "publisher": "Governo de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "highlights",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "notes"
+          ]
+        },
+        {
+          "title": "里耶秦简博物馆",
+          "publisher": "Wikipedia",
+          "url": "https://zh.wikipedia.org/wiki/%E9%87%8C%E8%80%B6%E7%A7%A6%E7%AE%80%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": null,
+      "notes": [
+        "Qincheng Road, 337, Longshan. Confirmar reserva, bilhetes distintos do parque arqueológico e se as peças indicadas são originais em sala. A gratuidade anual anunciada para o parque refere-se a 28 de outubro.",
+        "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+        "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-012",
+      "name": {
+        "pt": "Chadong e a travessia de Biancheng",
+        "zh": "边城茶峒古镇",
+        "en": "Chadong and the Laladu Ferry",
+        "pinyin": null
+      },
+      "entity_type": "historic_town",
+      "region_id": "HN",
+      "city_id": "biancheng",
+      "base_city_id": "biancheng",
+      "parent_id": null,
+      "summary": "Uma vila tomou o nome de um livro. As inscrições na torre e no rochedo contam duas histórias distintas da caligrafia de Shen Congwen.",
+      "description": "Leia um trecho de Cidade fronteiriça (边城) junto ao antigo cais. Procure a torre branca, as casas sobre pilares e a balsa 拉拉渡. Na margem oposta do Qingshui está Hong’an, em Chongqing. Compare as letras vermelhas sobre a rocha com o título na torre de entrada.",
+      "historical_context": "Em 2005, Chadong passou a se chamar Biancheng em homenagem ao romance. Long Qinglian imitou a caligrafia do escritor na inscrição do rochedo em 1993. Em 2026, um letreiro baseado na escrita do próprio autor foi apresentado na torre.",
+      "why_visit": "A comparação permite seguir o caminho de ida e volta entre geografia e ficção. O texto que descreveu a vila acabou mudando o seu nome e o que se vê nela.",
+      "personal_relevance": null,
+      "highlights": [
+        "Cais do Qingshui",
+        "Laladu",
+        "Caligrafia da torre e do rochedo"
+      ],
+      "categories": [
+        "literature",
+        "transport",
+        "popular",
+        "daily",
+        "photography"
+      ],
+      "tags": [
+        "historic_town",
+        "边城茶峒古镇"
+      ],
+      "coordinates": {
+        "latitude": 28.50509,
+        "longitude": 109.27985,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Filas extensas no feriado de outubro de 2025 servem de alerta. Navegação e procura no período festivo de fevereiro de 2027 ainda precisam de verificação."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "title": "Chadong Tourism and Leisure Block",
+          "url": "https://www.enghunan.gov.cn/hneng/Tourism/TourHunan/xiangxi_1/SportsRecreation_13/202411/t20241127_33512217.html",
+          "publisher": "Governo de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "highlights"
+          ]
+        },
+        {
+          "title": "〖湘西自治州〗碧水连三地 边城焕新韵-湖南省人民政府门户网站",
+          "url": "https://www.hunan.gov.cn/hnszf/hnyw/szdt/202510/t20251007_33820095.html",
+          "publisher": "Governo de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "visit.seasonality"
+          ]
+        },
+        {
+          "title": "〖湘西州〗“边城”归原乡 真迹慰乡愁——沈从文亲题“边城”墨宝荣归边城古镇-湖南省人民政府门户网站",
+          "url": "https://www.hunan.gov.cn/hnszf/hnyw/szdt/202605/t20260502_33969228.html",
+          "publisher": "Governo de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "边城镇 (花垣县)",
+          "publisher": "Wikipedia",
+          "url": "https://zh.wikipedia.org/wiki/%E8%BE%B9%E5%9F%8E%E9%95%87_%28%E8%8A%B1%E5%9E%A3%E5%8E%BF%29",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": null,
+      "notes": [
+        "Localidade do condado de Huayuan. A experiência inclui observar o cais em terra. Consultar serviço, tarifa e última volta antes de atravessar.",
+        "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+        "Ponto WGS84 aproximado de referência para o município, sem precisão para o cais."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-013",
+      "name": {
+        "pt": "Museu Geológico de Hunan",
+        "zh": "湖南省地质博物馆",
+        "en": "Hunan Museum of Geology",
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "HN",
+      "city_id": "changsha",
+      "base_city_id": "changsha",
+      "parent_id": null,
+      "summary": "Uma sala de levantamento topográfico e informação geográfica oferece outra maneira de visitar uma coleção de minerais.",
+      "description": "Escolha um cristal na galeria de gemas. Registre os dados de procedência visíveis e procure na sala de cartografia o que seria necessário para situá-lo em um mapa. As galerias de recursos geológicos, ecologia e evolução permitem mudar da escala da amostra para a da paisagem.",
+      "historical_context": "Segundo o departamento provincial, o museu foi fundado em 1958 e se especializou cedo na exposição de cristais. Entre suas pesquisas está o estudo de fósseis de panda gigante em Hunan.",
+      "why_visit": "O percurso convida a distinguir o que uma amostra revela sozinha do que só se descobre pela posição em que foi encontrada.",
+      "personal_relevance": null,
+      "highlights": [
+        "Minerais e gemas",
+        "Cartografia e informação geográfica",
+        "Evolução da vida"
+      ],
+      "categories": [
+        "geology",
+        "paleontology",
+        "science",
+        "engineering",
+        "technology"
+      ],
+      "tags": [
+        "museum",
+        "湖南省地质博物馆"
+      ],
+      "coordinates": {
+        "latitude": 28.11312,
+        "longitude": 112.988841,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "09h–17h, última entrada às 16h30.",
+        "closed_days": [
+          "Segunda, salvo feriados legais"
+        ],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Revalidar abertura das seis galerias, gratuidade geral e regras do feriado de fevereiro de 2027."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "HN-013-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hunan_Museum_of_Geology1.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hunan_Museum_of_Geology1.jpg",
+          "author": "Huangdan2060",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt_pt": "Museu Geológico de Hunan no distrito de Tianxin",
+          "caption_pt": "Museu Geológico de Hunan no distrito de Tianxin · 02/07/2018 · registro de época",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "湖南省地质博物馆入选国家一级博物馆 - 湖南省自然资源厅",
+          "url": "https://zrzyt.hunan.gov.cn/zrzyt/xxgk/gzdt/gzxx_1/202405/t20240521_33308158.html",
+          "publisher": "Departamento de Recursos Naturais de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context",
+            "cost"
+          ]
+        },
+        {
+          "title": "A Guide to Escape Summer Heat in Changsha",
+          "url": "https://www.enghunan.gov.cn/hneng/Tourism/GoldenTravelRoutes/202508/t20250819_33972697.html",
+          "publisher": "Governo de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "description",
+            "highlights",
+            "notes",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        },
+        {
+          "title": "湖南省地质博物馆门票预约系统 - 湖南省自然资源厅",
+          "url": "https://zrzyt.hunan.gov.cn/zrzyt/kepu/202504/t20250424_33652748.html",
+          "publisher": "Departamento de Recursos Naturais de Hunan",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "Hunan Museum of Geology",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hunan_Museum_of_Geology",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": null,
+      "notes": [
+        "Shanmuchong West Road, 49, Tianxin. O guia indica reserva na conta oficial 湖南省地质博物馆 do WeChat. Confirmar obrigatoriedade e aceite de passaporte. Pesquisa sobre pandas não garante exposição desses fósseis.",
+        "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+        "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [],
+  "clusters": []
+}

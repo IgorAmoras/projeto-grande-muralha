@@ -7,11 +7,14 @@ generated: true
 # Budismo
 
 - [[CQ-006|Relevos de Baodingshan em Dazu]]
+- [[GS-001|Grutas de Mogao]]
+- [[GS-004|Grutas do Templo Bingling]]
 - [[HA-005|Grutas de Longmen]]
 - [[HA-006|Templo do Cavalo Branco]]
 - [[HA-008|Mosteiro Shaolin e floresta de pagodes]]
 - [[HK-012|Ilha de Lantau]]
 - [[HK-013|Chi Lin Nunnery e Nan Lian Garden]]
+- [[NX-003|Garganta de Qingtongxia e as 108 estupas]]
 - [[SC-004|Museu de Sichuan]]
 - [[SC-015|Grande Buda de Leshan]]
 - [[SC-016|Monte Emei]]

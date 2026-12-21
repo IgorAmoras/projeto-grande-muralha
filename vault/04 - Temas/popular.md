@@ -18,5 +18,6 @@ generated: true
 - [[SH-014|Arte dos bonecos de Fujian e Taiwan em Qingpu]]
 - [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
 - [[TJ-004|Museu das gravuras de Ano-Novo de Yangliuqing]]
+- [[YN-008|Floresta de Pedra de Shilin]]
 
 [[Portal|Voltar ao início]]

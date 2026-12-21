@@ -22,5 +22,6 @@ generated: true
 - [[JL-004|Bonde cultural da linha 54 de Changchun]]
 - [[JS-001|Museu de Nanquim]]
 - [[SH-009|Liu Jiakun · A lua e o poço]]
+- [[YN-007|Lijiang · canais de Dayan e poços de três tanques]]
 
 [[Portal|Voltar ao início]]

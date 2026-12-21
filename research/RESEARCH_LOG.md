@@ -85,3 +85,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C020 · 21/12/2026 · Gansu, Ningxia
 
 [11 fichas](batches/C020.json), 40 URLs distintas neste lote, 7 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/gs.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C021 · 21/12/2026 · Documentação e passagem de trabalho
+
+[Relatório e índice dos 20 lotes](README.md), [missão GEM-01](GEMINI.md) e [12 rascunhos isolados](drafts/README.md). Nenhuma ficha nova neste checkpoint. As projeções da revisão C014, que mostravam 181 registros, foram regeneradas a partir dos 237 registros de C020. O teste de links do cofre detectou em C019 uma ambiguidade de colchetes em título de fonte. A correção foi feita no JSON de JX-002 e as notas foram reconstruídas. A bateria remota de C020 passou. A revisão de C021 inclui simulação dos três pacotes e conferência da separação pública e privada.

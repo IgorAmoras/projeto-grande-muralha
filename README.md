@@ -2,7 +2,9 @@
 
 **Personal Travel Knowledge Graph · Operação Grande Muralha**
 
-Atlas cultural estático para pesquisar, relacionar e comparar experiências. O catálogo inicial contém 21 fichas principais de Hong Kong, 28 de Sichuan e um evento ligado ao porto. São 44 temas, 18 conjuntos, 37 pontos WGS84 de referência e 54 fotografias vinculadas ao Wikimedia Commons. A pesquisa continua aberta.
+Atlas cultural em fase de descoberta. A edição de pesquisa C021 reúne **237 fichas em 110 localidades de 29 regiões**, com 145 relações, 77 conjuntos e 214 fotografias externas. A base inclui 221 experiências principais sem eventos, três subexperiências e 13 eventos. A pesquisa operacional permanece parcial.
+
+[Relatório e dossiês do censo](research/README.md) · [Missão do Gemini](research/GEMINI.md) · [Retomar a pesquisa](research/RESUME.md) · [Cobertura por tema](research/COVERAGE.json)
 
 ## Abrir agora
 

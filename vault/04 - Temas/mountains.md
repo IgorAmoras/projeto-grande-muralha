@@ -6,6 +6,9 @@ generated: true
 
 # Montanhas
 
+- [[AH-001|Huangshan, picos de granito e pintura de paisagem]]
+- [[GZ-002|Ponte do Cânion de Huajiang pelo centro de visitantes de Yundu]]
+- [[GZ-003|Ponte de Balinghe e centro de ciência das pontes]]
 - [[HB-005|Arquitetura taoista das montanhas Wudang]]
 - [[HE-001|Jinshanling e os tijolos assinados da Grande Muralha]]
 - [[HK-017|Dragon's Back]]

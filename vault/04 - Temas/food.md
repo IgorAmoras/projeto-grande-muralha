@@ -14,5 +14,7 @@ generated: true
 - [[SC-024|Museu da Culinária de Sichuan]]
 - [[SD-002|Museu da Cerveja Tsingtao]]
 - [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
+- [[YN-005|Florestas antigas de chá da montanha Jingmai]]
+- [[ZJ-002|Museu Nacional do Chá · Shuangfeng e Longjing]]
 
 [[Portal|Voltar ao início]]

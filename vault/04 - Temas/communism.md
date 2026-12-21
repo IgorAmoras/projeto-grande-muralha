@@ -7,6 +7,7 @@ generated: true
 # Comunismo
 
 - [[HN-006|Memorial de Mao Zedong em Shaoshan]]
+- [[JX-003|Memorial da Insurreição de Nanchang]]
 - [[LN-006|Museu do Carvão e mirante da Mina Oeste]]
 - [[SC-008|Complexo de Museus Jianchuan]]
 - [[SH-006|Memorial do Primeiro Congresso do Partido Comunista Chinês]]

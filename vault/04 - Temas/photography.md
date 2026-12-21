@@ -6,8 +6,16 @@ generated: true
 
 # Fotografia
 
+- [[AH-001|Huangshan, picos de granito e pintura de paisagem]]
+- [[AH-002|Hongcun pelo caminho da água]]
 - [[CQ-002|Monotrilho e mirante de Liziba]]
 - [[CQ-004|Teleférico do Yangtzé]]
+- [[FJ-003|Casas coletivas de terra de Tianluokeng]]
+- [[GS-001|Grutas de Mogao]]
+- [[GS-003|Colinas multicoloridas de Zhangye]]
+- [[GX-001|Terraços de Longji a partir de Dazhai]]
+- [[GX-002|Travessia do rio Li entre Guilin e Yangshuo]]
+- [[GZ-002|Ponte do Cânion de Huajiang pelo centro de visitantes de Yundu]]
 - [[HE-001|Jinshanling e os tijolos assinados da Grande Muralha]]
 - [[HE-002|Laolongtou, a muralha no mar de Bohai]]
 - [[HK-001|Victoria Peak]]
@@ -22,5 +30,8 @@ generated: true
 - [[JL-005|Gelo nos galhos à margem do Songhua, em Jilin]]
 - [[JS-005|Jardim do Mestre das Redes]]
 - [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
+- [[YN-002|Trem de bitola métrica de Jianshui a Tuanshan]]
+- [[YN-003|Terraços de arroz dos Hani em Yuanyang]]
+- [[YN-008|Floresta de Pedra de Shilin]]
 
 [[Portal|Voltar ao início]]

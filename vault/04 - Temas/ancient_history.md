@@ -8,6 +8,7 @@ generated: true
 
 - [[GD-007|Museu do Rei de Nanyue · tumba de Zhao Mo]]
 - [[GD-008|Palácio e jardim hidráulico de Nanyue]]
+- [[GS-005|Museu das tábuas de escrita de Gansu]]
 - [[HA-001|Museu de Yinxu · edifício novo]]
 - [[HA-002|Yinxu · palácios e tumba de Fu Hao]]
 - [[HA-003|Museu Nacional da Escrita Chinesa]]
@@ -25,5 +26,7 @@ generated: true
 - [[SC-011|Sistema de irrigação de Dujiangyan]]
 - [[SD-005|Museu de Shandong]]
 - [[SX-006|Museu de Shanxi, sede de Taiyuan]]
+- [[ZJ-001|Parque arqueológico da cidade de Liangzhu]]
+- [[ZJ-004|Museu do Sítio de Kuahuqiao]]
 
 [[Portal|Voltar ao início]]

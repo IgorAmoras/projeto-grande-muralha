@@ -1,0 +1,608 @@
+{
+  "regions": [],
+  "cities": [],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SC-029",
+      "name": {
+        "pt": "Museu da História do Sal de Zigong · salão Xiqin",
+        "en": "Zigong Salt History Museum",
+        "zh": "自贡市盐业历史博物馆",
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "SC",
+      "city_id": "zigong",
+      "base_city_id": "zigong",
+      "parent_id": "SC-012",
+      "summary": "Como retirar uma broca quebrada do fundo de um poço sem conseguir vê-la? Procure a ferramenta chamada 偏肩 e observe o papel de sua capa de bambu.",
+      "description": "O inventário divulgado em 2018 registrava mais de 700 peças ou conjuntos para abrir e reparar poços. Compare a ferramenta de resgate de brocas com a 五股须, projetada para recuperar tubos. Depois procure contratos e livros de contas. Uma falha mecânica podia imobilizar capital e mão de obra.",
+      "historical_context": "O salão Xiqin, empreendimento coletivo de comerciantes de sal de Shaanxi iniciado em 1736, reunia funções associativas e religiosas. Hoje o museu articula geologia, técnicas de produção e tributação do sal.",
+      "why_visit": "A especialização dos instrumentos permite reconstruir o que os trabalhadores precisavam descobrir a distância antes de escolher uma ferramenta.",
+      "personal_relevance": null,
+      "highlights": [
+        "Ferramentas de resgate 偏肩 e 五股须",
+        "Tributação do sal",
+        "Geologia de Zigong",
+        "Arquitetura de Xiqin"
+      ],
+      "categories": [
+        "industry",
+        "engineering",
+        "architecture",
+        "society"
+      ],
+      "tags": [
+        "museum",
+        "自贡市盐业历史博物馆"
+      ],
+      "coordinates": {
+        "latitude": 29.35167,
+        "longitude": 104.76861,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Referência de maio de 2026, 08h30–17h30, com última entrada às 17h. Confirmar exceções de feriados.",
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Há restauração setorial anunciada até janeiro de 2028. Confirmar as interdições específicas de fevereiro de 2027."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "SC-029-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Xiqin_Guild_Hall_%2846791575822%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AXiqin_Guild_Hall_%2846791575822%29.jpg",
+          "author": "David Stanley",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0/",
+          "alt_pt": "Salão Xiqin, Zigong, antes das obras anunciadas em 2026",
+          "caption_pt": "Salão Xiqin, Zigong, antes das obras anunciadas em 2026 · 20/09/2018",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "自贡市盐业历史博物馆",
+          "url": "https://www.zgjw.gov.cn/content/5029696fef93f",
+          "publisher": "Município de Zigong",
+          "supports": [
+            "historical_context",
+            "notes"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "镇馆之宝·世界唯一一套最完整的中国古代凿井、修治井工具群————四期——中央纪委国家监委网站",
+          "url": "https://www.ccdi.gov.cn/bwgsg/issue4/201804/t20180425_170702.html",
+          "publisher": "CCDI · acervo de Zigong",
+          "supports": [
+            "description",
+            "highlights",
+            "summary"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "西秦会馆石质文物修复公告",
+          "url": "https://www.sina.cn/news/detail/5363173256593489.html",
+          "publisher": "Museu da História do Sal · aviso divulgado por Turismo de Zigong",
+          "supports": [
+            "visit",
+            "notes"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "自贡市盐业历史博物馆优质服务提示_售票处_游客_微信",
+          "url": "https://www.sohu.com/a/1020407707_121106884",
+          "publisher": "Sohu · reprodução de orientações do museu",
+          "supports": [
+            "notes",
+            "visit"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "Zigong Salt History Museum",
+          "url": "https://en.wikipedia.org/wiki/Zigong_Salt_History_Museum",
+          "publisher": "Wikipedia",
+          "supports": [
+            "coordinates"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Jiefang Lu, 173. Comunicado de 06/11/2026 prevê interdições alternadas de áreas com esculturas em pedra até janeiro de 2028 e funcionamento das demais salas. Guia de maio de 2026 cita visita em inglês por 300 CNY para até dez pessoas. Reconfirmar disponibilidade, preço, passaporte e peças em exibição.",
+        "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+        "Ponto compartilhado com SC-012, que usa o museu como referência. Confirmar a entrada separadamente.",
+        "Parte de SC-012. Ao estimar horas, use as fichas individuais sem somar o complexo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-030",
+      "name": {
+        "pt": "Poço Shenhai e oficina de sal",
+        "en": "Shenhai Well",
+        "zh": "燊海井",
+        "pinyin": null
+      },
+      "entity_type": "industrial_site",
+      "region_id": "SC",
+      "city_id": "zigong",
+      "base_city_id": "zigong",
+      "parent_id": "SC-012",
+      "summary": "Na superfície há uma torre de 18,4 metros. Abaixo dela, o poço concluído em 1835 chegou a 1.001,42 metros de profundidade.",
+      "description": "Localize a torre, a casa do mecanismo de percussão e a grande roda que içava salmoura. Mais acima ficam os tachos de evaporação e o armazém. Refaça mentalmente o caminho do líquido e depois o do gás que alimentava os fogos. A mesma infraestrutura subterrânea integrou matéria-prima e combustível.",
+      "historical_context": "A perfuração tradicional por percussão alcançou gás natural e salmoura escura no período Qing. O conjunto preservou o arranjo da produção e passou por uma intervenção importante em 1984.",
+      "why_visit": "Que indícios na superfície permitiriam distinguir uma falha do equipamento de uma mudança no material encontrado em profundidade?",
+      "personal_relevance": null,
+      "highlights": [
+        "Torre 井架",
+        "Casa da roda 大车房",
+        "Oficina de evaporação 灶房"
+      ],
+      "categories": [
+        "engineering",
+        "industry",
+        "imperial",
+        "architecture"
+      ],
+      "tags": [
+        "industrial_site",
+        "燊海井"
+      ],
+      "coordinates": {
+        "latitude": 29.37694,
+        "longitude": 104.78556,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 sem confirmação de funcionamento específico."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "SC-030-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AZigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "alt_pt": "Instalações do poço Shenhai, em Zigong",
+          "caption_pt": "Instalações do poço Shenhai, em Zigong · 23/04/2014",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "燊海井_景区景点_自贡世界地质公园景区电子导览系统",
+          "url": "https://guide.ziggeopark.cn/sceneindex.php?id=6",
+          "publisher": "Geoparque Mundial de Zigong",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context",
+            "notes",
+            "highlights"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "燊海井景区-区县风采-大安区-四川·自贡人才工作网",
+          "url": "https://www.zgtalent.gov.cn/M/da-View-110-163.html",
+          "publisher": "Portal institucional de Zigong",
+          "supports": [
+            "historical_context",
+            "summary"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "燊海井",
+          "url": "https://zh.wikipedia.org/wiki/%E7%87%8A%E6%B5%B7%E4%BA%95",
+          "publisher": "Wikipedia",
+          "supports": [
+            "coordinates"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Da’an Jie, 289, distrito de Da’an. Confirmar acesso às áreas de observação, demonstrações do dia e regras de fotografia. Dados de produção histórica não garantem atividade durante a visita.",
+        "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+        "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+        "Parte de SC-012. Ao estimar horas, use as fichas individuais sem somar o complexo."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-031",
+      "name": {
+        "pt": "Cozinha das salinas de Zigong",
+        "en": "Zigong Salt Merchants’ Cuisine",
+        "zh": "自贡盐帮菜",
+        "pinyin": null
+      },
+      "entity_type": "food",
+      "region_id": "SC",
+      "city_id": "zigong",
+      "base_city_id": "zigong",
+      "parent_id": null,
+      "summary": "Compare o coelho servido frio, 冷吃兔, com a carne bovina preparada em caldo picante, 水煮牛肉. O ponto de comparação é como o tempero chega à boca em temperaturas diferentes.",
+      "description": "Além da pimenta e do gengibre, preste atenção à textura de uma preparação rápida em fogo alto. Procure no cardápio 鲜锅兔, outra apresentação de coelho, e 富顺豆花, a coalhada de soja de Fushun. Uma opção para quem come sozinho é comparar um prato principal e uma pequena porção de outro, se houver.",
+      "historical_context": "A tradição local associa a formação da cozinha yanbang à expansão da produção e do comércio de sal. Durante a prosperidade das salinas sob os Qing, migrantes de diversas regiões trouxeram suas práticas culinárias.",
+      "why_visit": "A refeição acrescenta à história das máquinas uma pergunta sobre quem circulava pela cidade e que hábitos trazia consigo.",
+      "personal_relevance": null,
+      "highlights": [
+        "冷吃兔 · coelho frio",
+        "水煮牛肉 · carne em caldo picante",
+        "富顺豆花 · tofu macio de Fushun"
+      ],
+      "categories": [
+        "food",
+        "society",
+        "industry",
+        "daily"
+      ],
+      "tags": [
+        "food",
+        "自贡盐帮菜"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.75,
+        "recommended": 1.5,
+        "deep_dive": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 sem confirmação de funcionamento específico."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "SC-031-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shuizhuniurou.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AShuizhuniurou.jpg",
+          "author": "Liu Nan",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "alt_pt": "Exemplo de 水煮牛肉, sem localização atribuída a Zigong",
+          "caption_pt": "Exemplo de 水煮牛肉, sem localização atribuída a Zigong · 08/02/2019",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "灯耀盐都 情满巴渝——解码自贡与重庆的双向奔赴",
+          "url": "https://www.cq.gov.cn/ywdt/jrcq/202605/t20260511_15664590_wap.html",
+          "publisher": "Município de Chongqing",
+          "supports": [
+            "historical_context",
+            "description",
+            "highlights"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "四川·访盐运水道 品盐帮美食",
+          "url": "https://zhuanti.mct.gov.cn/xcss2024_xcyfw/sichuan/detail/7521.html",
+          "publisher": "Ministério da Cultura e Turismo da China",
+          "supports": [
+            "description",
+            "highlights"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Experiência temática sem estabelecimento escolhido. Confirmar tamanho das porções, teor de pimenta e funcionamento no feriado. A foto ilustra o prato, sem vínculo com uma casa de Zigong.",
+        "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-032",
+      "name": {
+        "pt": "Museu de História Natural de Chengdu",
+        "en": "Chengdu Natural History Museum",
+        "zh": "成都自然博物馆（成都理工大学博物馆）",
+        "pinyin": null
+      },
+      "entity_type": "museum",
+      "region_id": "SC",
+      "city_id": "chengdu",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Comece pela formação da bacia de Sichuan e termine diante do pescoço do Mamenchisaurus de Hechuan. O que a rocha revela sobre os animais que ela preservou?",
+      "description": "Na sala de geologia, procure a relação entre a planície de Chengdu e os riscos geológicos regionais. Na de recursos minerais, compare materiais brutos com seu uso. Entre os exemplares divulgados estão o peixe fóssil de Dazhu e o meteorito de ferro de Longchang, além do grande saurópode.",
+      "historical_context": "O museu associado à Universidade de Tecnologia de Chengdu abriu em caráter experimental em 2022. A apresentação inicial reuniu seis salas permanentes sobre ambiente geológico, minerais, dinossauros, evolução e diversidade biológica.",
+      "why_visit": "Um único acervo permite comparar três arquivos físicos do passado, os sedimentos, os ossos e o metal extraterrestre.",
+      "personal_relevance": null,
+      "highlights": [
+        "合川马门溪龙",
+        "大竹重庆鱼",
+        "隆昌铁陨石",
+        "Formação da planície de Chengdu"
+      ],
+      "categories": [
+        "paleontology",
+        "geology",
+        "science"
+      ],
+      "tags": [
+        "museum",
+        "成都自然博物馆（成都理工大学博物馆）"
+      ],
+      "coordinates": {
+        "latitude": 30.68194,
+        "longitude": 104.14167,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 4,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Fevereiro de 2027 sem confirmação de funcionamento específico."
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [
+        {
+          "id": "SC-032-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dinosaur_skeletons_at_the_Chengdu_Natural_History_Museum.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3ADinosaur_skeletons_at_the_Chengdu_Natural_History_Museum.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt_pt": "Esqueleto do Mamenchisaurus de Hechuan em Chengdu",
+          "caption_pt": "Esqueleto do Mamenchisaurus de Hechuan em Chengdu · 03/05/2023",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "SC-032-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Side_view_of_Chengdu_Natural_History_Museum.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3ASide_view_of_Chengdu_Natural_History_Museum.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0 1.0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "alt_pt": "Vista lateral do Museu de História Natural de Chengdu",
+          "caption_pt": "Vista lateral do Museu de História Natural de Chengdu · 03/05/2023",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "CNTOSG(China National Tourist Office in Singapore) | 博物馆说 | 一馆藏山海：成都自然博物馆的沉浸之旅",
+          "url": "https://www.cnto.com.sg/%E5%8D%9A%E7%89%A9%E9%A6%86%E8%AF%B4-%E4%B8%80%E9%A6%86%E8%97%8F%E5%B1%B1%E6%B5%B7%EF%BC%9A%E6%88%90%E9%83%BD%E8%87%AA%E7%84%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E7%9A%84%E6%B2%89%E6%B5%B8%E4%B9%8B/",
+          "publisher": "Escritório Nacional de Turismo da China em Singapura",
+          "supports": [
+            "description",
+            "historical_context"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "有“矿”有恐龙！成都自然博物馆开馆啦",
+          "url": "https://m.thepaper.cn/newsDetail_forward_20849447",
+          "publisher": "The Paper · reportagem da abertura",
+          "supports": [
+            "description",
+            "historical_context",
+            "highlights"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "开馆试运行公众须知 · regulamento experimental",
+          "url": "https://www.cdmnh.com/?id=aboutus&name=page",
+          "publisher": "Museu de História Natural de Chengdu",
+          "supports": [
+            "notes"
+          ],
+          "source_type": "official",
+          "accessed_at": "2026-12-21"
+        },
+        {
+          "title": "十里店站",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%81%E9%87%8C%E5%BA%97%E7%AB%99",
+          "publisher": "Wikipedia",
+          "supports": [
+            "coordinates"
+          ],
+          "source_type": "reference",
+          "accessed_at": "2026-12-21"
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Linha 8, estação Shilidian, saída B segundo o guia experimental. O mesmo guia mencionava audioguia por QR. Verificar idioma, passaporte e regras atuais de ingresso. A antiga política de teste não assegura gratuidade. Checar empréstimos.",
+        "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+        "Marcador da estação Shilidian. Confirmar a entrada separadamente."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [],
+  "clusters": []
+}

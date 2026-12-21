@@ -65,3 +65,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C015 · 21/12/2026 · Macau
 
 [6 fichas](batches/C015.json), 25 URLs distintas neste lote, 3 relações, 2 conjuntos e 2 pistas. [Leitura aprofundada](sources/mo.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C016 · 21/12/2026 · Zhejiang
+
+[8 fichas](batches/C016.json), 37 URLs distintas neste lote, 7 relações, 2 conjuntos e 7 pistas. [Leitura aprofundada](sources/zj.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

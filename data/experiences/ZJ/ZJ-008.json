@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "id": "ZJ-008",
+  "name": {
+    "pt": "Museu dos Portos da China",
+    "zh": "中国港口博物馆",
+    "en": "China Port Museum",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "ZJ",
+  "city_id": "ningbo",
+  "base_city_id": "ningbo",
+  "parent_id": null,
+  "summary": "Um jogo de manobra com rebocador e uma janela para a conservação de um mercante Qing apresentam duas maneiras de estudar um navio.",
+  "description": "A galeria de portos modernos divide a atividade entre construção, operação e sistemas de apoio. Procure as maquetes de terminais de granéis e a simulação de atracação. A sala de arqueologia subaquática mantém uma área envidraçada para observar a conservação do Xiaobaijiao I. A ala científica acrescenta carga, inspeção e ondas.",
+  "historical_context": "Inaugurado em outubro de 2014 na área de Meishan, em Beilun, o museu traça a transformação dos portos chineses desde a Antiguidade e descreve a passagem da arqueologia de águas rasas para investigações em maior profundidade.",
+  "why_visit": "Compare as pistas disponíveis para explicar o movimento de uma embarcação moderna e as que sobrevivem quando o casco e a carga são recuperados séculos depois.",
+  "personal_relevance": null,
+  "highlights": [
+    "Manobra assistida",
+    "Maquetes de carga a granel",
+    "Xiaobaijiao I",
+    "Exploração científica"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "archaeology",
+    "science",
+    "industry"
+  ],
+  "tags": [
+    "museum",
+    "中国港口博物馆"
+  ],
+  "coordinates": {
+    "latitude": 29.7586667,
+    "longitude": 121.9056139,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 4,
+    "deep_dive": 6
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "09h–17h, entrada até 16h.",
+    "closed_days": [
+      "Segunda, salvo feriados e exceções"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Ciência e Oceano Digital somente às quartas, sábados e domingos. Galeria de história de Beilun suspensa desde 03/12/2026 conforme aviso sem data de retorno. Rever para fevereiro de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "ZJ-008-01",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phase_4_Dock_of_Beilun_Port%2C_2015-04-11_02.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Phase_4_Dock_of_Beilun_Port%2C_2015-04-11_02.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Contexto industrial do porto de Ningbo, fora das instalações do museu",
+      "caption_pt": "Contexto industrial do porto de Ningbo, fora das instalações do museu · 11/04/2015 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "宁波中国港口博物馆 · 港口科学探索馆",
+      "url": "https://portmuseum.cn/doc/zl/cszl/27618.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "宁波中国港口博物馆 · 宁波中国港口博物馆简介",
+      "url": "https://www.portmuseum.cn/doc/gk/jj/index.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "title": "宁波中国港口博物馆",
+      "url": "https://www.portmuseum.cn/doc/sx/gbzx/read/38124.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "summary"
+      ]
+    },
+    {
+      "title": "Ningbo museum showcases deep-sea discoveries",
+      "url": "https://www.ezhejiang.gov.cn/2025-08/05/c_1115232.htm",
+      "publisher": "Portal de Zhejiang",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "宁波中国港口博物馆 · 参观须知",
+      "url": "https://portmuseum.cn/doc/fw/wsyy/index.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "notes"
+      ]
+    },
+    {
+      "title": "宁波中国港口博物馆 · 票务服务",
+      "url": "https://www.portmuseum.cn/doc/fw/pwfw/index.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.seasonality"
+      ]
+    },
+    {
+      "title": "宁波中国港口博物馆 · “海濡之地——北仑史迹陈列”暂停开放",
+      "url": "https://portmuseum.cn/doc/sx/tzgg/read/39492.shtml",
+      "publisher": "Museu dos Portos da China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.seasonality"
+      ]
+    },
+    {
+      "title": "中国港口博物馆",
+      "publisher": "Wikipedia",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B8%AF%E5%8F%A3%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "交通指南 · 中国港口博物馆",
+      "publisher": "Museu dos Portos da China",
+      "url": "https://portmuseum.cn/doc/fw/jyzn/index.shtml",
+      "source_type": "official",
+      "supports": [
+        "notes"
+      ],
+      "accessed_at": "2026-12-21"
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Gangbo Road 6, Chunxiao, Beilun. Entrada A. Para individuais há registro local nominal, mas o guia não explicita passaporte estrangeiro comum. A foto contextualiza o porto comercial, fora da visita. Conferir funcionamento dos simuladores.",
+    "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
+    "Linha 1 de metrô até Changjiang Road 长江路, depois ônibus 721 até 港口博物馆. Confirmar frequência e último retorno.",
+    "O relato institucional descreve o jogo de manobra em 2022. A disponibilidade do equipamento para 2027 precisa de confirmação."
+  ],
+  "active": true
+}

@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "id": "ZJ-001",
+  "name": {
+    "pt": "Parque arqueológico da cidade de Liangzhu",
+    "zh": "良渚古城遗址公园",
+    "en": "Archaeological Ruins of Ancient Liangzhu City Park",
+    "pinyin": null
+  },
+  "entity_type": "site",
+  "region_id": "ZJ",
+  "city_id": "hangzhou",
+  "base_city_id": "hangzhou",
+  "parent_id": null,
+  "summary": "Há cerca de 5.100 anos, comunidades no delta do Yangtzé construíram barragens e diques que ajudavam a sustentar uma cidade e seus arrozais.",
+  "description": "Procure o relevo das plataformas de terra e os vestígios do núcleo palaciano. No mapa regional, separe barragens altas nas saídas dos vales e estruturas baixas na planície. Yaoshan e as obras periféricas integram o bem da UNESCO, mas o parque urbano cobre apenas parte dele.",
+  "historical_context": "A cidade floresceu entre cerca de 3300 e 2300 a.C. A presença desigual de jades em sepultamentos fornece evidência de hierarquia social. Dados de espeleotemas sustentam a hipótese de inundações no fim da ocupação sem resolver, sozinhos, a história política do abandono.",
+  "why_visit": "Que nível de coordenação era necessário para construir essas obras? Compare o que se deduz da escala do trabalho com o que se pode afirmar sobre quem o comandava.",
+  "personal_relevance": null,
+  "highlights": [
+    "Plataformas de terra",
+    "Núcleo palaciano",
+    "Sistema hidráulico regional",
+    "Reconstrução virtual"
+  ],
+  "categories": [
+    "archaeology",
+    "engineering",
+    "ancient_history",
+    "science"
+  ],
+  "tags": [
+    "site",
+    "良渚古城遗址公园"
+  ],
+  "coordinates": {
+    "latitude": 30.39556,
+    "longitude": 119.99083,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 4,
+    "deep_dive": 6
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 60,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "09h–17h segundo guia municipal, sujeito a atualização.",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Revalidar tarifas, pisos, transporte interno e horário de inverno para fevereiro de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "ZJ-001-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Archaeological_Ruins_of_Liangzhu_City_%2853697331313%29.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Archaeological_Ruins_of_Liangzhu_City_%2853697331313%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Área arqueológica de Liangzhu",
+      "caption_pt": "Área arqueológica de Liangzhu · 26/05/2023 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Archaeological Ruins of Liangzhu City - UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1592/",
+      "publisher": "UNESCO",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Earliest hydraulic enterprise in China, 5,100 years ago - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5748178/",
+      "publisher": "PNAS",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Collapse of the Liangzhu and other Neolithic cultures in the lower Yangtze region in response to climate change",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8626068/",
+      "publisher": "Science Advances",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Hangzhou · Archaeological Ruins of Ancient Liangzhu City Park, p. 21",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3039/site/attach/0/2506131246078428.pdf#page=23",
+      "publisher": "Guia turístico de Hangzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "cost",
+        "notes"
+      ]
+    },
+    {
+      "title": "Digital technology helps protect ancient sites, bring history to life",
+      "url": "https://ehangzhou.gov.cn/2026-10/20/c_299372.htm",
+      "publisher": "Município de Hangzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "highlights",
+        "notes"
+      ]
+    },
+    {
+      "title": "Liangzhu City",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Liangzhu_City",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Guia de Hangzhou indica Pingyao, junto à Fengdu Road e à rodovia 104, reserva pelo WeChat e ingresso de 60 CNY. Circuito motorizado opcional de 20 CNY e experiência de realidade virtual de 2025 a confirmar separadamente. Ponto do mapa representa o conjunto.",
+    "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+  ],
+  "active": true
+}

@@ -320,10 +320,19 @@
     "theme": "Canais, jardins, história republicana e transporte",
     "research_type": "regional",
     "priority": 7,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C016. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "ZJ-001",
+      "ZJ-002",
+      "ZJ-003",
+      "ZJ-004",
+      "ZJ-005",
+      "ZJ-006",
+      "ZJ-007",
+      "ZJ-008"
+    ]
   },
   {
     "id": "G08-SX",
@@ -1197,6 +1206,27 @@
       "MO-004",
       "MO-005",
       "MO-006"
+    ]
+  },
+  {
+    "id": "C016-ZJ",
+    "region": "ZJ",
+    "city": null,
+    "theme": "Canais, jardins, história republicana e transporte",
+    "research_type": "batch",
+    "priority": 7,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C016.json",
+    "evidence": [
+      "ZJ-001",
+      "ZJ-002",
+      "ZJ-003",
+      "ZJ-004",
+      "ZJ-005",
+      "ZJ-006",
+      "ZJ-007",
+      "ZJ-008"
     ]
   }
 ]

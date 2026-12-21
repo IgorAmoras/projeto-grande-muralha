@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C015 integrado (Macau). Consultar o manifesto em batches/C015.json. Continuar com G07-ZJ · Canais, jardins, história republicana e transporte. Conferir também DISCOVERIES por região.
+C016 integrado (Zhejiang). Consultar o manifesto em batches/C016.json. Continuar com G09-YN · Chá, ferrovias, terraços e geologia. Conferir também DISCOVERIES por região.

@@ -301,17 +301,62 @@
       }
     },
     "GS": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "dunhuang",
+        "jiayuguan",
+        "lanzhou",
+        "yongjing",
+        "zhangye"
+      ],
+      "main": 6,
+      "records": 6,
+      "themes": [
+        "ancient_history",
+        "archaeology",
+        "architecture",
+        "art",
+        "buddhism",
+        "engineering",
+        "festivals",
+        "geology",
+        "imperial",
+        "literature",
+        "markets",
+        "military",
+        "nature",
+        "night",
+        "photography",
+        "theater",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "GS-002",
+          "GS-005",
+          "GS-006"
+        ],
+        "coordinates": [
+          "GS-002",
+          "GS-005",
+          "GS-006"
+        ],
+        "visitor_access": [
+          "GS-002",
+          "GS-004",
+          "GS-005",
+          "GS-006"
+        ],
+        "hours": [
+          "GS-003",
+          "GS-005",
+          "GS-006"
+        ],
+        "cost": [
+          "GS-001",
+          "GS-003",
+          "GS-005"
+        ]
       }
     },
     "GX": {
@@ -1215,17 +1260,60 @@
       }
     },
     "NX": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "qingtongxia",
+        "yinchuan",
+        "zhongwei"
+      ],
+      "main": 4,
+      "records": 5,
+      "themes": [
+        "archaeology",
+        "architecture",
+        "art",
+        "buddhism",
+        "engineering",
+        "festivals",
+        "geology",
+        "imperial",
+        "literature",
+        "markets",
+        "nature",
+        "science",
+        "snow",
+        "technology",
+        "theater",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "NX-005"
+        ],
+        "coordinates": [
+          "NX-005"
+        ],
+        "visitor_access": [
+          "NX-001",
+          "NX-002",
+          "NX-003",
+          "NX-004",
+          "NX-005"
+        ],
+        "hours": [
+          "NX-001",
+          "NX-002",
+          "NX-003",
+          "NX-004",
+          "NX-005"
+        ],
+        "cost": [
+          "NX-001",
+          "NX-002",
+          "NX-003",
+          "NX-004",
+          "NX-005"
+        ]
       }
     },
     "QH": {
@@ -1914,49 +2002,49 @@
     }
   },
   "themes": {
-    "archaeology": 35,
-    "ancient_history": 21,
-    "imperial": 36,
+    "archaeology": 39,
+    "ancient_history": 22,
+    "imperial": 39,
     "politics": 31,
-    "military": 24,
+    "military": 25,
     "cold_war": 1,
     "communism": 8,
-    "engineering": 85,
+    "engineering": 89,
     "industry": 42,
     "automation": 16,
     "ai": 7,
-    "technology": 42,
-    "science": 29,
+    "technology": 43,
+    "science": 31,
     "astronomy": 7,
     "paleontology": 5,
     "philosophy": 15,
     "taoism": 5,
-    "buddhism": 18,
+    "buddhism": 21,
     "confucianism": 7,
-    "literature": 18,
-    "theater": 17,
+    "literature": 21,
+    "theater": 19,
     "music": 8,
-    "art": 58,
+    "art": 62,
     "cinema": 3,
     "martial_arts": 3,
-    "architecture": 78,
+    "architecture": 81,
     "brutalism": 0,
     "urbanism": 17,
-    "nature": 19,
-    "geology": 18,
+    "nature": 21,
+    "geology": 21,
     "mountains": 15,
-    "snow": 6,
+    "snow": 7,
     "wildlife": 2,
     "food": 10,
-    "markets": 8,
+    "markets": 10,
     "popular": 13,
     "society": 41,
     "daily": 28,
-    "festivals": 7,
-    "transport": 39,
+    "festivals": 9,
+    "transport": 42,
     "shopping": 2,
-    "night": 19,
+    "night": 20,
     "contemplation": 17,
-    "photography": 25
+    "photography": 27
   }
 }

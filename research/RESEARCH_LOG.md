@@ -81,3 +81,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C019 · 21/12/2026 · Fujian, Anhui, Jiangxi
 
 [11 fichas](batches/C019.json), 46 URLs distintas neste lote, 10 relações, 4 conjuntos e 7 pistas. [Leitura aprofundada](sources/fj.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C020 · 21/12/2026 · Gansu, Ningxia
+
+[11 fichas](batches/C020.json), 40 URLs distintas neste lote, 7 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/gs.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

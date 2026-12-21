@@ -507,10 +507,17 @@
     "theme": "Rota da Seda, desertos, água e acesso regional",
     "research_type": "regional",
     "priority": 12,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C020. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "GS-001",
+      "GS-002",
+      "GS-003",
+      "GS-004",
+      "GS-005",
+      "GS-006"
+    ]
   },
   {
     "id": "G12-NX",
@@ -519,10 +526,16 @@
     "theme": "Rota da Seda, desertos, água e acesso regional",
     "research_type": "regional",
     "priority": 12,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C020. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "NX-001",
+      "NX-002",
+      "NX-003",
+      "NX-004",
+      "NX-005"
+    ]
   },
   {
     "id": "G12-QH",
@@ -1387,6 +1400,43 @@
       "JX-002",
       "JX-003",
       "JX-004"
+    ]
+  },
+  {
+    "id": "C020-GS",
+    "region": "GS",
+    "city": null,
+    "theme": "Rota da Seda, desertos, água e acesso regional",
+    "research_type": "batch",
+    "priority": 12,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C020.json",
+    "evidence": [
+      "GS-001",
+      "GS-002",
+      "GS-003",
+      "GS-004",
+      "GS-005",
+      "GS-006"
+    ]
+  },
+  {
+    "id": "C020-NX",
+    "region": "NX",
+    "city": null,
+    "theme": "Rota da Seda, desertos, água e acesso regional",
+    "research_type": "batch",
+    "priority": 12,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C020.json",
+    "evidence": [
+      "NX-001",
+      "NX-002",
+      "NX-003",
+      "NX-004",
+      "NX-005"
     ]
   }
 ]

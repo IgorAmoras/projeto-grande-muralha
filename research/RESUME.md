@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C019 integrado (Fujian, Anhui, Jiangxi). Consultar o manifesto em batches/C019.json. Continuar com G12-GS · Rota da Seda, desertos, água e acesso regional. Conferir também DISCOVERIES por região.
+C020 integrado (Gansu, Ningxia). Consultar o manifesto em batches/C020.json. Continuar com G12-QH · Rota da Seda, desertos, água e acesso regional. Conferir também DISCOVERIES por região.

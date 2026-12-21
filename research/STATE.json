@@ -3,12 +3,12 @@
   "branch": "research/censo-china-20261221",
   "started_at": "2026-12-21",
   "updated_at": "2026-12-21",
-  "checkpoint": "C003",
-  "last_commit": "664060bed6516fa294a3a24b7d6d0e8caef1476d",
-  "current_region": "HL",
+  "checkpoint": "C004",
+  "last_commit": "50cc79b918d064f4bd6cdeb3f300076bb665ef26",
+  "current_region": "LN",
   "current_city": null,
   "current_theme": "Manchúria, ocupação, resistência, indústria e inverno",
-  "next_task": "G03-HL",
+  "next_task": "G03-LN",
   "completed_regions": [],
   "pending": [
     "Calendário e acesso no inverno de 2027",
@@ -19,30 +19,32 @@
     "Ver BLOCKERS.md para testes de navegador"
   ],
   "counts": {
-    "regions": 5,
-    "cities": 25,
-    "experiences": 80,
-    "relations": 30,
-    "clusters": 29,
-    "main": 77,
+    "regions": 7,
+    "cities": 28,
+    "experiences": 91,
+    "relations": 38,
+    "clusters": 32,
+    "main": 88,
     "children": 3,
     "events": 2,
     "goals": 0,
-    "sources": 216,
-    "source_urls": 158,
-    "images": 81,
+    "sources": 255,
+    "source_urls": 194,
+    "images": 84,
     "local_images": 0,
-    "wgs84": 53,
-    "structurally_valid": 80,
+    "wgs84": 54,
+    "structurally_valid": 91,
     "research_status": {
-      "partial": 80
+      "partial": 91
     },
-    "open_candidates": 17
+    "open_candidates": 24
   },
   "partial_regions": [
     "HA",
     "HK",
+    "HL",
     "HN",
+    "JL",
     "SC",
     "SN"
   ]

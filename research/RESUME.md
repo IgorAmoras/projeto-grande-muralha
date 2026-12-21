@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C003 integrado (Henan). Consultar o manifesto em batches/C003.json. Continuar com G03-HL · Manchúria, ocupação, resistência, indústria e inverno. Conferir também DISCOVERIES por região.
+C004 integrado (Heilongjiang, Jilin). Consultar o manifesto em batches/C004.json. Continuar com G03-LN · Manchúria, ocupação, resistência, indústria e inverno. Conferir também DISCOVERIES por região.

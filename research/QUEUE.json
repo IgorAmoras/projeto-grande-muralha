@@ -75,10 +75,17 @@
     "theme": "Manchúria, ocupação, resistência, indústria e inverno",
     "research_type": "regional",
     "priority": 3,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C004. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HL-001",
+      "HL-002",
+      "HL-003",
+      "HL-004",
+      "HL-005",
+      "HL-006"
+    ]
   },
   {
     "id": "G03-JL",
@@ -87,10 +94,16 @@
     "theme": "Manchúria, ocupação, resistência, indústria e inverno",
     "research_type": "regional",
     "priority": 3,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C004. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "JL-001",
+      "JL-002",
+      "JL-003",
+      "JL-004",
+      "JL-005"
+    ]
   },
   {
     "id": "G03-LN",
@@ -751,6 +764,43 @@
       "HA-008",
       "HA-009",
       "HA-010"
+    ]
+  },
+  {
+    "id": "C004-HL",
+    "region": "HL",
+    "city": null,
+    "theme": "Manchúria, ocupação, resistência, indústria e inverno",
+    "research_type": "batch",
+    "priority": 3,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C004.json",
+    "evidence": [
+      "HL-001",
+      "HL-002",
+      "HL-003",
+      "HL-004",
+      "HL-005",
+      "HL-006"
+    ]
+  },
+  {
+    "id": "C004-JL",
+    "region": "JL",
+    "city": null,
+    "theme": "Manchúria, ocupação, resistência, indústria e inverno",
+    "research_type": "batch",
+    "priority": 3,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C004.json",
+    "evidence": [
+      "JL-001",
+      "JL-002",
+      "JL-003",
+      "JL-004",
+      "JL-005"
     ]
   }
 ]

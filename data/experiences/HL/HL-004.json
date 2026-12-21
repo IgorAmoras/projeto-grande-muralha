@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "id": "HL-004",
+  "name": {
+    "pt": "Museu Espacial do Instituto de Tecnologia de Harbin",
+    "en": "Harbin Institute of Technology Space Museum",
+    "zh": "哈尔滨工业大学航天馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "HL",
+  "city_id": "harbin",
+  "base_city_id": "harbin",
+  "parent_id": null,
+  "summary": "Compare a representação do satélite Dongfanghong 1 com a cápsula de retorno do Jianbing 1 em uma universidade ligada à pesquisa espacial chinesa.",
+  "description": "A coleção reúne objetos e modelos. Procure na legenda de cada peça se o exemplar é original, réplica ou maquete. A exposição cobre o programa espacial chinês, a contribuição da universidade, a exploração mundial e o universo. Há audioguia por código QR, sem idioma inglês confirmado.",
+  "historical_context": "O museu surgiu em 1986 e mudou para uma instalação ampliada em 2020. Fica no parque científico da universidade, Hexing Lu, 95.",
+  "why_visit": "Uma pergunta para a visita é o que muda no projeto de um satélite quando uma parte dele precisa retornar à Terra.",
+  "personal_relevance": null,
+  "highlights": [
+    "Dongfanghong 1",
+    "Cápsula Jianbing 1",
+    "Pesquisa universitária"
+  ],
+  "categories": [
+    "science",
+    "engineering",
+    "technology",
+    "astronomy"
+  ],
+  "tags": [
+    "museum",
+    "harbin"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "8h30–17h, entrada até 16h30. Segundas abertas nas férias universitárias, salvo exceções de feriado.",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "哈工大博物馆、航天馆常见问题解答",
+      "url": "https://museum.hit.edu.cn/cjwtjd/main.psp",
+      "publisher": "Harbin Institute of Technology",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "cost",
+        "visit.foreign_visitor_access",
+        "notes",
+        "description"
+      ]
+    },
+    {
+      "title": "航天馆参观须知",
+      "url": "https://spacemuseum.hit.edu.cn/htg/pages/visitservice.html?page=1&place=1",
+      "publisher": "Harbin Institute of Technology",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "visit",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "哈尔滨工业大学航天馆：种下航天报国的种子 - 中华人民共和国教育部政府门户网站",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt16/hykxjs/202511/t20251107_1419361.html",
+      "publisher": "Guangming Daily · Ministério da Educação da China",
+      "accessed_at": "2026-12-21",
+      "source_type": "reference",
+      "supports": [
+        "summary",
+        "historical_context",
+        "highlights"
+      ]
+    },
+    {
+      "title": "收藏！南岗区“博物馆研学游”打卡指南来了↗-黑龙江省文化和旅游厅",
+      "url": "https://wlt.hlj.gov.cn/wlt/c114162/202401/c00_31703504.shtml",
+      "publisher": "Departamento de Cultura e Turismo de Heilongjiang",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Nas férias de inverno, reservar o acesso ao campus pelo WeChat oficial 哈尔滨工业大学, opção 校园参观预约, que aceita passaporte. O museu dispensa reserva individual adicional. Regra habitual de fechamento na véspera e nos dois primeiros dias do ano lunar. Confirmar calendário acadêmico.",
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+  ],
+  "active": true
+}

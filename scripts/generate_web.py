@@ -8,7 +8,10 @@ def render(data):
     def text(path):return (web/path).read_text(encoding='utf8')
     template = text('index.html')
     css = text('vendor/leaflet.css')+'\n'+text('css/style.css')
-    js = '\n'.join(text(f'js/{part}.js') for part in ('core','store','planning','graph','views','discover','pages','events'))
+    js = '\n'.join(text(f'js/{part}.js') for part in ('core','store','planning','globe','graph','views','discover','pages','events'))
+    # Geographic masks are bundled for file://, without remote map services.
+    mask = base64.b64encode((web/'vendor/earth.png').read_bytes()).decode()
+    js = js.replace('/*ANCHORS*/{}',text('vendor/anchors.json')).replace('/*EARTH*/',mask)
     media = {}
     for e in data['experiences']:
         for image in e['images']:

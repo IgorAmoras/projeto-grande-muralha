@@ -28,7 +28,31 @@ with sync_playwright() as pw:
         # Entrada principal: Grafo de Conhecimento
         check('grafo')
         assert p.locator('#graph-canvas').count()==1
-        click('plus');click('fit')
+        p.wait_for_function('!!globe.mask')
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-globo.png')
+        def settled():
+            p.wait_for_function('!globe.flight && !globe.frame')
+        tags=p.locator('.atlas-tag')
+        assert 1<=tags.count()<=6
+        assert p.evaluate("globeCode([104.21814,31.00308])==='SC'")
+        click('plus');settled()
+        assert p.evaluate('globe.zoom>1')
+        click('fit');settled()
+        tags.first.click();settled()
+        assert p.locator('#info h2').count()
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-regiao3d.png')
+        click('openIndex')
+        p.locator('[data-field="indexMode"]').select_option('none')
+        p.fill('#atlas-query','SC-001')
+        p.locator('#index-list [data-id="SC-001"]').click()
+        settled()
+        assert 'Sanxingdui' in p.inner_text('#info')
+        click('global')
+        assert 1<p.locator('.link-card').count()<=7
+        check('conexoes')
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-rede.png')
+        click('global')
+        click('fit');settled()
         # Alternar para perspectivas sincronizadas (Mapa e Logística)
         p.locator('[data-do="perspective"][data-id="mapa"]').click()
         p.wait_for_timeout(400)

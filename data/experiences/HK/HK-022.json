@@ -69,7 +69,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-022-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kung_Hei_Fat_Choi%21_%286834861529%29.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kung_Hei_Fat_Choi%21_%286834861529%29.jpg",
+      "author": "Michael Elleray",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Fogos sobre Victoria Harbour em 2012, edição anterior.",
+      "caption_pt": "Fogos sobre Victoria Harbour em 2012, edição anterior.",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": null,
@@ -81,12 +96,22 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "url": "https://www.info.gov.hk/gia/general/202609/07/P2026090700274.htm",
+      "title": "Anúncio dos fogos de 2027",
+      "publisher": "Governo de Hong Kong",
+      "source_type": "official",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "event_date"
+      ]
     }
   ],
   "research_status": "partial",
-  "last_verified": null,
+  "last_verified": "2026-12-20",
   "notes": [
-    "Data indicada pelo conselho. Falta confirmação oficial de horário, realização e acessos."
+    "O governo anunciou a data em setembro de 2026. Revalidar realização, horário, acesso e lotação."
   ],
   "active": true
 }

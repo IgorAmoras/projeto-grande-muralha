@@ -64,6 +64,12 @@ def load(private=False):
     if private:
         data['logistics'] = [read(ROOT/'private/logistics/research.json')]
     data['votes'] = read((ROOT/'private' if private else base)/'votes/council.json')
+    for e in data['experiences']:
+        for im in e['images']:
+            cache_file = ROOT/'assets/cache'/(im['id']+'.jpg')
+            if not im['local_path'] and cache_file.is_file():
+                check(cache_file.resolve().is_relative_to(ROOT/'assets/cache') and cache_file.read_bytes().startswith(b'\xff\xd8\xff'), 'Cache inválido')
+                im['local_path']=cache_file.relative_to(ROOT).as_posix()
     validate(data)
     return data
 
@@ -128,7 +134,7 @@ def validate(data):
             path = im['local_path']
             if path:
                 file = (ROOT/path).resolve()
-                check(file.is_relative_to(ROOT/'assets/images') and file.is_file() and file.suffix.lower() in ('.jpg','.jpeg','.webp','.png'), f'{k} · imagem inválida {path}')
+                check((file.is_relative_to(ROOT/'assets/images') or file.is_relative_to(ROOT/'assets/cache')) and file.is_file() and file.suffix.lower() in ('.jpg','.jpeg','.webp','.png'), f'{k} · imagem inválida {path}')
             else:
                 check(im.get('remote_url'), k+' · falta arquivo ou URL')
     for r in data['relations']:

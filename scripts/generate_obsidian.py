@@ -74,7 +74,8 @@ def generate(d, root=ROOT/'vault'):
         for s in e['sources']:
             title = f"[{s['title']}](<{s['url']}>)" if s['url'] else s['title']
             parts.append(' · '.join(filter(None,[title,s['publisher'],s['accessed_at'],', '.join(s['supports'])])))
-        parts+=['## Pendências',lines(issues(e)),f'[[Notas-{k}|Minhas notas]]']
+        personal_link = f'[[Notas-{k}|Minhas notas]]' if root != ROOT/'vault' else '[[Anotações|Minhas notas]]'
+        parts+=['## Pendências',lines(issues(e)),personal_link]
         note(3,k,'\n\n'.join(parts),e['categories'])
     for n,group in enumerate(['regions','cities'],1):
         for row in d[group]:
@@ -89,6 +90,7 @@ def generate(d, root=ROOT/'vault'):
     note(6,'Conselho',lines(link(v['experience_id'])+' · '+d['council']['members'][v['participant_id']]+' · '+d['council']['scale'][v['vote']] for v in d['votes']))
     note(8,'Logística',lines(research['hypotheses']+research['bases'])+'\n\n'+lines(x['name']+' · '+(x['date'] or 'a definir') for x in d['trip']['events']))
     note(9,'Pesquisa',lines(research['queue'])+'\n\n## Fila adicional\n'+lines(research['backlog'])+'\n\n## Objetivos\n'+lines(g['name']+' '+', '.join(map(link,g['members'])) for g in research['goals'])+'\n\n## Pendências\n'+lines(link(k)+' · '+', '.join(issues(e)) for k,e in exp.items()))
+    note(0,'Anotações','Use a pasta **10 - Notas pessoais** para anotações autorais. O build cria uma página por ficha com o prefixo Notas- seguido do ID. Essa pasta fica fora do Git. No perfil privado, cada ficha abre diretamente a respectiva página.')
     note(0,'Portal',f"## GREAT WALL · 长城计划\n\n{len(exp)} fichas · {len(d['regions'])} regiões\n\n"+listing(r['id'] for r in d['regions'])+'\n\n'+lines('[['+DIRS[i]+']]' for i in (1,2,4,5,6,7,8,9))+'\n\n## Atlas\n'+listing(exp))
     verify(root)
 

@@ -37,3 +37,18 @@ assert.ok(plan().includes('6 h'));assert.ok(plan().includes('HKD 4 – 6.5'))
 assert.equal(JSON.parse(localStorage.getItem(storage)).person,people[0])
 `,ctx)
 console.log('OK · catálogo, filtros, fichas, grafo, conselho, conflitos e lista')
+vm.runInNewContext(`
+const svgGroup={setAttribute(){},innerHTML:''},svgContainer={clientWidth:1280,clientHeight:720}
+const infoPanel={}
+const elements={'#graph':svgContainer,'#graph g':svgGroup,'#info':infoPanel}
+document.querySelector=k=>elements[k]
+drawGraph()
+assert.ok(svgGroup.innerHTML.includes('SC-001')&&svgGroup.innerHTML.includes('SC-002'))
+assert.ok(infoPanel.innerHTML.includes('Abrir ficha'))
+graphControl('plus');graphControl('center')
+globalGraph=true;drawGraph()
+assert.ok(svgGroup.innerHTML.includes('HK-001'))
+filters={region:'HK'};drawGraph()
+assert.ok(!svgGroup.innerHTML.includes('SC-001'))
+`,ctx)
+console.log('OK · SVG local, global e filtrado')

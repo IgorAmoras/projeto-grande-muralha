@@ -23,6 +23,10 @@ window.addEventListener('hashchange',()=>render(true))
 document.addEventListener('error',ev=>{
  if(ev.target.matches?.('.photo img')){
   const el=ev.target
+  if(el.dataset.original&&el.getAttribute('src')!==el.dataset.original){
+   el.src=el.dataset.original
+   return
+  }
   el.previousElementSibling.textContent='Foto indisponível'
   el.remove()
  }

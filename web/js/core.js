@@ -90,8 +90,11 @@ function art(e){
  }).join('')}</svg>`
 }
 function photo(e,i=0,eager=false){
- const im=e.images[i], src=im&&(D.media[im.id]||im.remote_url)
- return `<div class="photo ${e.region_id}">${art(e)}<span>${im?'Foto online':'Foto pendente'}</span>${src?`<img ${eager?'fetchpriority="high"':'loading="lazy"'} alt="${esc(im.alt_pt)}" src="${esc(src)}">`:''}</div>`
+ const im=e.images[i], originalUrl=im?.remote_url
+ const thumb=originalUrl?.startsWith('https://upload.wikimedia.org/wikipedia/commons/')?
+  originalUrl.replace('/commons/','/commons/thumb/')+'/960px-'+originalUrl.split('/').pop():originalUrl
+ const src=im&&(D.media[im.id]||thumb)
+ return `<div class="photo ${e.region_id}">${art(e)}<span>${im?'Foto online':'Foto pendente'}</span>${src?`<img ${eager?'fetchpriority="high"':'loading="lazy"'} data-original="${esc(originalUrl)}" alt="${esc(im.alt_pt)}" src="${esc(src)}">`:''}</div>`
 }
 function credit(im){return im?`<span class="credit">${esc(im.caption_pt)} · <a target="_blank" rel="noopener" href="${esc(im.source_url)}">${esc(im.author)}</a> · <a target="_blank" rel="noopener" href="${esc(im.license_url)}">${esc(im.license)}</a></span>`:''}
 function voteBox(id){

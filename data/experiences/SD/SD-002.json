@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "id": "SD-002",
+  "name": {
+    "pt": "Museu da Cerveja Tsingtao",
+    "en": "Tsingtao Beer Museum",
+    "zh": "青岛啤酒博物馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SD",
+  "city_id": "qingdao",
+  "base_city_id": "qingdao",
+  "parent_id": null,
+  "summary": "O antigo tanque de mosturação e a linha automatizada de Qingdao contam a história da produção em série a partir de um mesmo produto.",
+  "description": "Procure a antiga tina e observe quais operações dependiam de acesso físico do operador. Na área de produção moderna, identifique o que for visível sobre fluxo de recipientes, movimentação de materiais e interrupções. Um trecho visto pela janela permite levantar perguntas sobre gargalos, mesmo sem acesso aos dados de processo.",
+  "historical_context": "Uma fábrica de arquitetura alemã de 1903 abriga o museu inaugurado no centenário da cervejaria, em agosto de 2003.",
+  "why_visit": "Vale desenhar os fluxos antigo e atual e marcar quais etapas de fato ficaram visíveis ao visitante.",
+  "personal_relevance": null,
+  "highlights": [
+    "Tina de mosturação",
+    "Linha automatizada",
+    "Galpão de 1903"
+  ],
+  "categories": [
+    "industry",
+    "automation",
+    "engineering",
+    "architecture",
+    "food"
+  ],
+  "tags": [
+    "museum",
+    "青岛啤酒博物馆"
+  ],
+  "coordinates": {
+    "latitude": 36.07889,
+    "longitude": 120.34139,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 sem confirmação de funcionamento específico."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SD-002-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Tsingtao_Beer_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATsingtao_Beer_Museum.jpg",
+      "author": "K.Y.K.Z.K.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Edifício histórico da cervejaria Tsingtao",
+      "caption_pt": "Edifício histórico da cervejaria Tsingtao · 23/01/2019",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "国家一级博物馆，青岛3家上榜_青岛政务网",
+      "url": "https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202405/t20240522_8030276.shtml",
+      "publisher": "Município de Qingdao",
+      "supports": [
+        "historical_context",
+        "notes"
+      ],
+      "source_type": "official",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "这条线路，带你开启青岛工业遗产与城市记忆的时光巡礼_青岛政务网",
+      "url": "https://www.qingdao.gov.cn/ywdt/bmdt/202512/t20251223_10417150.shtml",
+      "publisher": "Município de Qingdao",
+      "supports": [
+        "description",
+        "highlights"
+      ],
+      "source_type": "official",
+      "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "青岛啤酒博物馆",
+      "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "publisher": "Wikipedia",
+      "supports": [
+        "coordinates"
+      ],
+      "source_type": "reference",
+      "accessed_at": "2026-12-21"
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Dengzhou Lu, 56, distrito de Shibei. Confirmar categoria de ingresso, exposição de equipamentos, atividade real da linha no feriado e restrições de gravação.",
+    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+  ],
+  "active": true
+}

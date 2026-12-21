@@ -53,3 +53,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C012 · 21/12/2026 · Shanxi
 
 [9 fichas](batches/C012.json), 45 URLs distintas neste lote, 7 relações, 2 conjuntos e 6 pistas. [Leitura aprofundada](sources/sx.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C013 · 21/12/2026 · Shandong
+
+[9 fichas](batches/C013.json), 36 URLs distintas neste lote, 6 relações, 3 conjuntos e 4 pistas. [Leitura aprofundada](sources/sd.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

@@ -13,3 +13,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C002 · 21/12/2026 · Hunan
 
 [10 fichas](batches/C002.json), 45 URLs distintas neste lote, 6 relações, 4 conjuntos e 8 pistas. [Leitura aprofundada](sources/hn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C003 · 21/12/2026 · Henan
+
+[10 fichas](batches/C003.json), 35 URLs distintas neste lote, 8 relações, 4 conjuntos e 4 pistas. [Leitura aprofundada](sources/ha.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

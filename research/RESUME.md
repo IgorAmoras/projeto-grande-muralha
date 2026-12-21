@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C002 integrado (Hunan). Consultar o manifesto em batches/C002.json. Continuar com G02-HA · Qin, Tang, Shang, Longmen, Shaolin e revolução. Conferir também DISCOVERIES por região.
+C003 integrado (Henan). Consultar o manifesto em batches/C003.json. Continuar com G03-HL · Manchúria, ocupação, resistência, indústria e inverno. Conferir também DISCOVERIES por região.

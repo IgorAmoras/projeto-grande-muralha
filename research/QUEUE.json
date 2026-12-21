@@ -52,10 +52,21 @@
     "theme": "Qin, Tang, Shang, Longmen, Shaolin e revolução",
     "research_type": "regional",
     "priority": 2,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C003. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HA-001",
+      "HA-002",
+      "HA-003",
+      "HA-004",
+      "HA-005",
+      "HA-006",
+      "HA-007",
+      "HA-008",
+      "HA-009",
+      "HA-010"
+    ]
   },
   {
     "id": "G03-HL",
@@ -717,6 +728,29 @@
       "HN-008",
       "HN-009",
       "HN-010"
+    ]
+  },
+  {
+    "id": "C003-HA",
+    "region": "HA",
+    "city": null,
+    "theme": "Qin, Tang, Shang, Longmen, Shaolin e revolução",
+    "research_type": "batch",
+    "priority": 2,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C003.json",
+    "evidence": [
+      "HA-001",
+      "HA-002",
+      "HA-003",
+      "HA-004",
+      "HA-005",
+      "HA-006",
+      "HA-007",
+      "HA-008",
+      "HA-009",
+      "HA-010"
     ]
   }
 ]

@@ -25,7 +25,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_rejects_bad_data(self):
         for path,value in [
-            ('trip.start','2026-02-30'), ('experiences.0.parent_id','HK-001'),
+            ('trip.start','2026-02-30'), ('experiences.0.parent_id',self.d['experiences'][0]['id']),
             ('experiences.0.coordinates.latitude',91),('experiences.0.cost.minimum',-1),
             ('experiences.0.duration_hours',dict(minimum=5,recommended=1,deep_dive=None)),
             ('experiences.0.categories',['bad_category']), ('experiences.0.region_id','ZZ'),

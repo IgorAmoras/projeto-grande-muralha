@@ -29,17 +29,63 @@
       }
     },
     "CQ": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "chongqing",
+        "dazu",
+        "fuling"
+      ],
+      "main": 6,
+      "records": 6,
+      "themes": [
+        "archaeology",
+        "art",
+        "buddhism",
+        "engineering",
+        "imperial",
+        "industry",
+        "military",
+        "night",
+        "philosophy",
+        "photography",
+        "politics",
+        "science",
+        "society",
+        "transport",
+        "urbanism"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "CQ-005"
+        ],
+        "coordinates": [
+          "CQ-003",
+          "CQ-004",
+          "CQ-005",
+          "CQ-006"
+        ],
+        "visitor_access": [
+          "CQ-001",
+          "CQ-002",
+          "CQ-003",
+          "CQ-004",
+          "CQ-005",
+          "CQ-006"
+        ],
+        "hours": [
+          "CQ-001",
+          "CQ-002",
+          "CQ-005",
+          "CQ-006"
+        ],
+        "cost": [
+          "CQ-001",
+          "CQ-002",
+          "CQ-003",
+          "CQ-004",
+          "CQ-005",
+          "CQ-006"
+        ]
       }
     },
     "FJ": {
@@ -181,17 +227,62 @@
       }
     },
     "HB": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "danjiangkou",
+        "wuhan",
+        "yichang"
+      ],
+      "main": 5,
+      "records": 5,
+      "themes": [
+        "ancient_history",
+        "archaeology",
+        "architecture",
+        "art",
+        "automation",
+        "engineering",
+        "imperial",
+        "industry",
+        "mountains",
+        "music",
+        "philosophy",
+        "science",
+        "society",
+        "taoism",
+        "technology",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "HB-002",
+          "HB-004"
+        ],
+        "coordinates": [
+          "HB-002",
+          "HB-003",
+          "HB-004",
+          "HB-005"
+        ],
+        "visitor_access": [
+          "HB-001",
+          "HB-002",
+          "HB-003",
+          "HB-004",
+          "HB-005"
+        ],
+        "hours": [
+          "HB-001",
+          "HB-002",
+          "HB-004",
+          "HB-005"
+        ],
+        "cost": [
+          "HB-001",
+          "HB-002",
+          "HB-004",
+          "HB-005"
+        ]
       }
     },
     "HE": {
@@ -1052,49 +1143,49 @@
     }
   },
   "themes": {
-    "archaeology": 17,
-    "ancient_history": 13,
-    "imperial": 11,
-    "politics": 18,
-    "military": 11,
+    "archaeology": 19,
+    "ancient_history": 14,
+    "imperial": 13,
+    "politics": 19,
+    "military": 13,
     "cold_war": 1,
     "communism": 6,
-    "engineering": 28,
-    "industry": 14,
-    "automation": 5,
+    "engineering": 35,
+    "industry": 16,
+    "automation": 6,
     "ai": 0,
-    "technology": 9,
-    "science": 9,
+    "technology": 11,
+    "science": 11,
     "astronomy": 2,
     "paleontology": 1,
-    "philosophy": 5,
-    "taoism": 2,
-    "buddhism": 11,
+    "philosophy": 7,
+    "taoism": 3,
+    "buddhism": 12,
     "confucianism": 2,
     "literature": 6,
     "theater": 5,
-    "music": 2,
-    "art": 22,
+    "music": 3,
+    "art": 25,
     "cinema": 3,
     "martial_arts": 2,
-    "architecture": 29,
+    "architecture": 30,
     "brutalism": 0,
-    "urbanism": 10,
+    "urbanism": 12,
     "nature": 10,
     "geology": 6,
-    "mountains": 8,
+    "mountains": 9,
     "snow": 5,
     "wildlife": 2,
     "food": 5,
     "markets": 3,
     "popular": 7,
-    "society": 12,
+    "society": 16,
     "daily": 14,
     "festivals": 5,
-    "transport": 9,
+    "transport": 14,
     "shopping": 1,
-    "night": 14,
+    "night": 15,
     "contemplation": 5,
-    "photography": 10
+    "photography": 12
   }
 }

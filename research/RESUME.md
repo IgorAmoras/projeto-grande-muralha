@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C005 integrado (Liaoning). Consultar o manifesto em batches/C005.json. Continuar com G04-CQ · Yangtzé, infraestrutura, guerra e taoismo. Conferir também DISCOVERIES por região.
+C006 integrado (Chongqing, Hubei). Consultar o manifesto em batches/C006.json. Continuar com G05-BJ · Pequim imperial e científica, muralhas e portos. Conferir também DISCOVERIES por região.

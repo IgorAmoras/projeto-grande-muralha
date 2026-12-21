@@ -135,10 +135,17 @@
     "theme": "Yangtzé, infraestrutura, guerra e taoismo",
     "research_type": "regional",
     "priority": 4,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C006. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "CQ-001",
+      "CQ-002",
+      "CQ-003",
+      "CQ-004",
+      "CQ-005",
+      "CQ-006"
+    ]
   },
   {
     "id": "G04-HB",
@@ -147,10 +154,16 @@
     "theme": "Yangtzé, infraestrutura, guerra e taoismo",
     "research_type": "regional",
     "priority": 4,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C006. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HB-001",
+      "HB-002",
+      "HB-003",
+      "HB-004",
+      "HB-005"
+    ]
   },
   {
     "id": "G05-BJ",
@@ -835,6 +848,43 @@
       "LN-008",
       "LN-009",
       "LN-010"
+    ]
+  },
+  {
+    "id": "C006-CQ",
+    "region": "CQ",
+    "city": null,
+    "theme": "Yangtzé, infraestrutura, guerra e taoismo",
+    "research_type": "batch",
+    "priority": 4,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C006.json",
+    "evidence": [
+      "CQ-001",
+      "CQ-002",
+      "CQ-003",
+      "CQ-004",
+      "CQ-005",
+      "CQ-006"
+    ]
+  },
+  {
+    "id": "C006-HB",
+    "region": "HB",
+    "city": null,
+    "theme": "Yangtzé, infraestrutura, guerra e taoismo",
+    "research_type": "batch",
+    "priority": 4,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C006.json",
+    "evidence": [
+      "HB-001",
+      "HB-002",
+      "HB-003",
+      "HB-004",
+      "HB-005"
     ]
   }
 ]

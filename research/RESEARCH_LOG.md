@@ -25,3 +25,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C005 · 21/12/2026 · Liaoning
 
 [10 fichas](batches/C005.json), 33 URLs distintas neste lote, 6 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/ln.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C006 · 21/12/2026 · Chongqing, Hubei
+
+[11 fichas](batches/C006.json), 52 URLs distintas neste lote, 9 relações, 3 conjuntos e 6 pistas. [Leitura aprofundada](sources/cq.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

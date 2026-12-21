@@ -61,3 +61,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C014 · 21/12/2026 · Feriados, ciência e dados de referência
 
 [SH-015 e 13 revisões](batches/C014.json). Fontes locais resolvem quatro nomes chineses e acrescentam contexto às festas de Zigong e Hong Kong. Sete pontos de referência em Shaanxi. [Calendário de inverno](sources/inverno.md). A primeira passagem de revisão de HK e SC responde a lacunas operacionais. A integração de Henan também corrigiu o teste de ciclo para usar o ID real do primeiro registro. GitHub Actions concluiu a bateria completa de C007 com sucesso.
+
+## C015 · 21/12/2026 · Macau
+
+[6 fichas](batches/C015.json), 25 URLs distintas neste lote, 3 relações, 2 conjuntos e 2 pistas. [Leitura aprofundada](sources/mo.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

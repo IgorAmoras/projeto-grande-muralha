@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C014 integrado. Conferir batches/C014.json e sources/inverno.md. Continuar com G06-MO e as lacunas abertas.
+C015 integrado (Macau). Consultar o manifesto em batches/C015.json. Continuar com G07-ZJ · Canais, jardins, história republicana e transporte. Conferir também DISCOVERIES por região.

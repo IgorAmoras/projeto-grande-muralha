@@ -251,10 +251,17 @@
     "theme": "Delta do Rio das Pérolas, tecnologia, artes marciais e Macau",
     "research_type": "regional",
     "priority": 6,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C015. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "MO-001",
+      "MO-002",
+      "MO-003",
+      "MO-004",
+      "MO-005",
+      "MO-006"
+    ]
   },
   {
     "id": "G07-SH",
@@ -1171,6 +1178,25 @@
       "SH-014",
       "SC-014",
       "HK-022"
+    ]
+  },
+  {
+    "id": "C015-MO",
+    "region": "MO",
+    "city": null,
+    "theme": "Delta do Rio das Pérolas, tecnologia, artes marciais e Macau",
+    "research_type": "batch",
+    "priority": 6,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C015.json",
+    "evidence": [
+      "MO-001",
+      "MO-002",
+      "MO-003",
+      "MO-004",
+      "MO-005",
+      "MO-006"
     ]
   }
 ]

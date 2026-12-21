@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0",
+  "id": "MO-004",
+  "name": {
+    "pt": "Museu do Grande Prêmio de Macau",
+    "zh": "澳門大賽車博物館",
+    "en": null,
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "MO",
+  "city_id": "macau",
+  "base_city_id": "macau",
+  "parent_id": null,
+  "summary": "O circuito de rua ganha outra escala em quatro pisos de acervo automobilístico e experiências de simulação.",
+  "description": "Procure a seção dedicada a Ayrton Senna. Compare a posição do piloto e a visibilidade em um monoposto histórico com as informações oferecidas pela simulação. O preço da entrada inclui uma utilização por pessoa de cada jogo ou equipamento interativo, sujeita à disponibilidade.",
+  "historical_context": "Em 1983, a trigésima edição do Grande Prêmio foi a primeira disputada em Fórmula 3. O brasileiro Ayrton Senna venceu essa edição. As fotos históricas da coleção documentam o Ralt RT3, cuja exposição atual vale revalidar.",
+  "why_visit": "Faça primeiro a leitura da corrida de 1983. Ao chegar ao simulador, tente identificar que informações do carro real se perdem quando a sensação de aceleração muda.",
+  "personal_relevance": null,
+  "highlights": [
+    "Fórmula 3 de 1983",
+    "Ayrton Senna",
+    "Simulação de corrida",
+    "Visita em português ou inglês"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "technology",
+    "society"
+  ],
+  "tags": [
+    "Fórmula 3 de 1983",
+    "Ayrton Senna",
+    "Simulação de corrida",
+    "Visita em português ou inglês"
+  ],
+  "coordinates": {
+    "latitude": 22.194906,
+    "longitude": 113.552933,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 3,
+    "deep_dive": 5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "MOP",
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "10h–18h, última entrada às 17h30.",
+    "closed_days": [
+      "Terça-feira"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "MO-004-01",
+      "type": "cover",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ralt_RT3_%28Ayrton_Senna%2C_1983_Macau_GP%29_front-left_2015_Grand_Prix_Museum.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ralt_RT3_%28Ayrton_Senna%2C_1983_Macau_GP%29_front-left_2015_Grand_Prix_Museum.jpg",
+      "author": "Morio",
+      "alt_pt": "Ralt RT3 de Ayrton Senna fotografado no Museu do Grande Prêmio",
+      "caption_pt": "Ralt RT3 de Ayrton Senna fotografado no Museu do Grande Prêmio · 03/05/2015, montagem histórica",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "MO-004-02",
+      "type": "gallery",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Macau_Grand_Prix.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Ayrton_Senna_Macau_Grand_Prix.jpg",
+      "author": "Calistemon",
+      "alt_pt": "Carro de Senna em exposição em Macau",
+      "caption_pt": "Carro de Senna em exposição em Macau · 1999, montagem histórica",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Horário de Funcionamento | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/open-hour",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
+    },
+    {
+      "title": "Aquisição de Bilhetes | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/ticketing",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "description",
+        "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Sessões de visitas guiadas | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/tours",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Orientações para a visita | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/visit-notes",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Planta de localização | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/guide/e-1-panel-5",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Planta de localização | Museu do Grande Prémio de Macau",
+      "url": "https://mgpm.macaotourism.gov.mo/pt/about/guide/c-1-f3-1",
+      "publisher": "Museu do Grande Prémio de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "澳門大賽車博物館",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/events/whatson/14317",
+      "publisher": "Turismo de Macau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Grand Prix Museum",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prix_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Rua de Luís Gonzaga Gomes, 431. Inteira de 80 MOP na bilheteria ou online. A sessão de 11h30 indica português ou inglês, por ordem de chegada, até 30 pessoas e cerca de 45 minutos sem as interações. Confirmar idioma do dia. Consultar autorização para vídeo. Evitar flash, tripé e acessórios conforme regulamento.",
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Referência aproximada do complexo em WGS84. Confirmar portaria separadamente."
+  ],
+  "active": true
+}

@@ -946,17 +946,47 @@
       }
     },
     "MO": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "macau"
+      ],
+      "main": 5,
+      "records": 6,
+      "themes": [
+        "architecture",
+        "art",
+        "daily",
+        "engineering",
+        "industry",
+        "literature",
+        "markets",
+        "philosophy",
+        "politics",
+        "science",
+        "society",
+        "technology",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
+        "image": [
+          "MO-002",
+          "MO-003"
+        ],
+        "coordinates": [
+          "MO-002",
+          "MO-005"
+        ],
+        "visitor_access": [
+          "MO-001",
+          "MO-002",
+          "MO-004",
+          "MO-005",
+          "MO-006"
+        ],
         "hours": [],
-        "cost": []
+        "cost": [
+          "MO-006"
+        ]
       }
     },
     "NM": {
@@ -1572,29 +1602,29 @@
     "archaeology": 28,
     "ancient_history": 19,
     "imperial": 31,
-    "politics": 29,
+    "politics": 30,
     "military": 22,
     "cold_war": 1,
     "communism": 7,
-    "engineering": 65,
-    "industry": 32,
+    "engineering": 69,
+    "industry": 34,
     "automation": 15,
     "ai": 7,
-    "technology": 32,
-    "science": 19,
+    "technology": 34,
+    "science": 20,
     "astronomy": 5,
     "paleontology": 2,
-    "philosophy": 13,
+    "philosophy": 14,
     "taoism": 5,
     "buddhism": 18,
     "confucianism": 6,
-    "literature": 11,
+    "literature": 12,
     "theater": 14,
     "music": 7,
-    "art": 48,
+    "art": 49,
     "cinema": 3,
     "martial_arts": 3,
-    "architecture": 61,
+    "architecture": 64,
     "brutalism": 0,
     "urbanism": 16,
     "nature": 13,
@@ -1603,12 +1633,12 @@
     "snow": 5,
     "wildlife": 2,
     "food": 8,
-    "markets": 5,
+    "markets": 6,
     "popular": 12,
-    "society": 27,
-    "daily": 17,
+    "society": 30,
+    "daily": 19,
     "festivals": 7,
-    "transport": 27,
+    "transport": 30,
     "shopping": 2,
     "night": 17,
     "contemplation": 11,

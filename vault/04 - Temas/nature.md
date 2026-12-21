@@ -16,5 +16,8 @@ generated: true
 - [[SC-025|Jiuzhaigou]]
 - [[SC-026|Huanglong]]
 - [[SC-028|Siguniangshan]]
+- [[SD-009|Monte Tai · via imperial da Porta Vermelha]]
+- [[SH-004|Museu de Ciência e Tecnologia de Xangai]]
+- [[TJ-002|Museu Marítimo Nacional da China]]
 
 [[Portal|Voltar ao início]]

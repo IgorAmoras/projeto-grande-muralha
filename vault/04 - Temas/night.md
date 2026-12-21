@@ -7,6 +7,7 @@ generated: true
 # Experiências noturnas
 
 - [[CQ-004|Teleférico do Yangtzé]]
+- [[GD-010|Museu de Arte da Ópera Cantonesa e palco sobre a água]]
 - [[HK-001|Victoria Peak]]
 - [[HK-003|Victoria Harbour]]
 - [[HK-005|Mong Kok]]
@@ -21,5 +22,6 @@ generated: true
 - [[SC-011|Sistema de irrigação de Dujiangyan]]
 - [[SC-014|Festival das Lanternas de Zigong]]
 - [[SC-021|Rua Jinli]]
+- [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
 
 [[Portal|Voltar ao início]]

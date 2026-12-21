@@ -8,6 +8,8 @@ generated: true
 
 - [[CQ-002|Monotrilho e mirante de Liziba]]
 - [[CQ-004|Teleférico do Yangtzé]]
+- [[HE-001|Jinshanling e os tijolos assinados da Grande Muralha]]
+- [[HE-002|Laolongtou, a muralha no mar de Bohai]]
 - [[HK-001|Victoria Peak]]
 - [[HK-003|Victoria Harbour]]
 - [[HK-004|Star Ferry]]
@@ -18,5 +20,7 @@ generated: true
 - [[HN-007|Wulingyuan · pilares e vales de arenito]]
 - [[HN-009|Furong · a vila filmada sobre a cascata]]
 - [[JL-005|Gelo nos galhos à margem do Songhua, em Jilin]]
+- [[JS-005|Jardim do Mestre das Redes]]
+- [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
 
 [[Portal|Voltar ao início]]

@@ -17,6 +17,12 @@ generated: true
 - [[SC-016|Monte Emei]]
 - [[SC-018|Mosteiro Wenshu]]
 - [[SC-027|Kangding e Tagong]]
+- [[SD-006|Museu de Qingzhou · esculturas de Longxing]]
 - [[SN-006|Beilin, a Floresta de Estelas de Xi’an]]
+- [[SX-001|Grutas de Yungang]]
+- [[SX-002|Mosteiro Huayan e sua biblioteca em miniatura]]
+- [[SX-003|Templo Suspenso de Hunyuan]]
+- [[SX-004|Pagode de madeira do templo Fogong]]
+- [[SX-007|Templo Foguang e Salão Leste]]
 
 [[Portal|Voltar ao início]]

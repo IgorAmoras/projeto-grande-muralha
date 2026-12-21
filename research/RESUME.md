@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C013 integrado (Shandong). Consultar o manifesto em batches/C013.json. Continuar com G06-MO · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.
+C014 integrado. Conferir batches/C014.json e sources/inverno.md. Continuar com G06-MO e as lacunas abertas.

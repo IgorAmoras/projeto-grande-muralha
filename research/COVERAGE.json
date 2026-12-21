@@ -1058,7 +1058,6 @@
           "SC-005",
           "SC-007",
           "SC-009",
-          "SC-014",
           "SC-019",
           "SC-022",
           "SC-023",
@@ -1245,8 +1244,8 @@
       "cities": [
         "shanghai"
       ],
-      "main": 13,
-      "records": 14,
+      "main": 14,
+      "records": 15,
       "themes": [
         "ai",
         "archaeology",
@@ -1257,13 +1256,17 @@
         "communism",
         "contemplation",
         "engineering",
+        "festivals",
+        "food",
         "imperial",
         "industry",
         "literature",
         "military",
         "music",
         "nature",
+        "night",
         "philosophy",
+        "photography",
         "politics",
         "popular",
         "science",
@@ -1306,16 +1309,19 @@
           "SH-010",
           "SH-012",
           "SH-013",
-          "SH-014"
+          "SH-014",
+          "SH-015"
         ],
         "hours": [
           "SH-001",
           "SH-007",
           "SH-009",
-          "SH-013"
+          "SH-013",
+          "SH-015"
         ],
         "cost": [
-          "SH-007"
+          "SH-007",
+          "SH-015"
         ]
       }
     },
@@ -1357,16 +1363,9 @@
           "SN-010"
         ],
         "coordinates": [
-          "SN-001",
-          "SN-002",
           "SN-003",
-          "SN-004",
-          "SN-005",
-          "SN-006",
           "SN-007",
-          "SN-008",
-          "SN-009",
-          "SN-010"
+          "SN-009"
         ],
         "visitor_access": [
           "SN-005",
@@ -1592,7 +1591,7 @@
     "literature": 11,
     "theater": 14,
     "music": 7,
-    "art": 47,
+    "art": 48,
     "cinema": 3,
     "martial_arts": 3,
     "architecture": 61,
@@ -1603,16 +1602,16 @@
     "mountains": 12,
     "snow": 5,
     "wildlife": 2,
-    "food": 7,
+    "food": 8,
     "markets": 5,
-    "popular": 11,
+    "popular": 12,
     "society": 27,
     "daily": 17,
-    "festivals": 6,
+    "festivals": 7,
     "transport": 27,
     "shopping": 2,
-    "night": 16,
+    "night": 17,
     "contemplation": 11,
-    "photography": 15
+    "photography": 16
   }
 }

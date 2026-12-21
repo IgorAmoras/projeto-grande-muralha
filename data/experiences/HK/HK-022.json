@@ -12,10 +12,10 @@
   "city_id": "hong-kong",
   "base_city_id": "hong-kong",
   "parent_id": "HK-003",
-  "summary": "Evento sazonal. Verificar acessos e horários.",
-  "description": null,
+  "summary": "O governo de Hong Kong anunciou os fogos para domingo, 7 de fevereiro de 2027. O comunicado trata do patrocínio e confirma apenas a data.",
+  "description": "Acompanhe a publicação das áreas de observação e dos bloqueios na orla antes de escolher um ponto. O anúncio de setembro não especifica horário nem duração. O calendário local lista 6, 8 e 9 de fevereiro como feriados do Ano-Novo Lunar e o dia 7 cai no domingo.",
   "historical_context": null,
-  "why_visit": "Evento sazonal. Verificar acessos e horários.",
+  "why_visit": "Acompanhe o contraste entre as fachadas iluminadas do porto e a coreografia dos fogos. A imagem do acervo mostra 2012.",
   "personal_relevance": null,
   "highlights": [],
   "categories": [
@@ -104,12 +104,24 @@
       "source_type": "official",
       "accessed_at": "2026-12-20",
       "supports": [
-        "event_date"
+        "event_date",
+        "summary",
+        "visit.event_date"
       ]
+    },
+    {
+      "title": "General holidays for 2027 published",
+      "publisher": "Governo de Hong Kong",
+      "url": "https://www.info.gov.hk/gia/general/202605/15/P2026051400300p.htm",
+      "supports": [
+        "description"
+      ],
+      "source_type": "official",
+      "accessed_at": "2026-12-21"
     }
   ],
   "research_status": "partial",
-  "last_verified": "2026-12-20",
+  "last_verified": "2026-12-21",
   "notes": [
     "O governo anunciou a data em setembro de 2026. Revalidar realização, horário, acesso e lotação."
   ],

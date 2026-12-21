@@ -280,7 +280,8 @@
       "SH-011",
       "SH-012",
       "SH-013",
-      "SH-014"
+      "SH-014",
+      "SH-015"
     ]
   },
   {
@@ -768,10 +769,20 @@
     "theme": "Festivais e calendário de inverno de 2027",
     "research_type": "thematic",
     "priority": 3,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "",
-    "evidence": []
+    "notes": "Ver sources/inverno.md e sources/sh.md. Rever horários antes do feriado.",
+    "evidence": [
+      "SH-015",
+      "HK-022",
+      "SC-014",
+      "SH-009",
+      "SH-010",
+      "SH-011",
+      "SH-012",
+      "SH-013",
+      "SH-014"
+    ]
   },
   {
     "id": "X-01",
@@ -1133,6 +1144,33 @@
       "SD-007",
       "SD-008",
       "SD-009"
+    ]
+  },
+  {
+    "id": "C014-CN",
+    "region": null,
+    "city": null,
+    "theme": "Lanternas, cartografia de Shaanxi e nomes de exposições",
+    "research_type": "batch",
+    "priority": 3,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver batches/C014.json",
+    "evidence": [
+      "SH-015",
+      "SN-001",
+      "SN-002",
+      "SN-004",
+      "SN-005",
+      "SN-006",
+      "SN-008",
+      "SN-010",
+      "SH-010",
+      "SH-011",
+      "SH-012",
+      "SH-014",
+      "SC-014",
+      "HK-022"
     ]
   }
 ]

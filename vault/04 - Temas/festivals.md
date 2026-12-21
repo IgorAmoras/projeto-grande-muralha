@@ -9,6 +9,7 @@ generated: true
 - [[HK-003|Victoria Harbour]]
 - [[HK-014|Wong Tai Sin Temple]]
 - [[HK-022|Fogos do Ano-Novo Lunar]]
+- [[HL-001|Parque Mundo de Gelo e Neve de Harbin]]
 - [[SC-014|Festival das Lanternas de Zigong]]
 
 [[Portal|Voltar ao início]]

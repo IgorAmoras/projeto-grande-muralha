@@ -6,6 +6,15 @@ generated: true
 
 # Civilizações antigas
 
+- [[HA-001|Museu de Yinxu · edifício novo]]
+- [[HA-002|Yinxu · palácios e tumba de Fu Hao]]
+- [[HA-003|Museu Nacional da Escrita Chinesa]]
+- [[HA-004|Museu do sítio de Erlitou]]
+- [[HA-010|Museu de Henan]]
+- [[HB-003|Museu Provincial de Hubei]]
+- [[HN-001|Museu de Hunan]]
+- [[HN-002|Mawangdui · cava da tumba 3]]
+- [[HN-003|Museu Jiandu de Changsha]]
 - [[SC-001|Museu de Sanxingdui]]
 - [[SC-002|Museu de Jinsha]]
 - [[SC-003|Museu de Chengdu]]

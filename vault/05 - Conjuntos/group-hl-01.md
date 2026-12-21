@@ -1,0 +1,15 @@
+---
+id: "group-hl-01"
+tags: ["great-wall"]
+generated: true
+---
+
+# A ferrovia e a cidade comercial de Harbin
+
+Hipótese de agrupamento. Verificar deslocamentos.
+
+- [[HL-002|Ferrovia Oriental Chinesa e a antiga ponte Binzhou]]
+- [[HL-003|Museu Ferroviário de Harbin, em Nangang]]
+- [[HL-006|Daowai e o barroco chinês de Harbin]]
+
+[[Portal|Voltar ao início]]

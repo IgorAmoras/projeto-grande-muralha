@@ -6,6 +6,8 @@ generated: true
 
 # Neve e gelo
 
+- [[HL-001|Parque Mundo de Gelo e Neve de Harbin]]
+- [[JL-005|Gelo nos galhos à margem do Songhua, em Jilin]]
 - [[SC-016|Monte Emei]]
 - [[SC-025|Jiuzhaigou]]
 - [[SC-028|Siguniangshan]]

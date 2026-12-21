@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-003",
+  "name": {
+    "pt": "Observatório Antigo de Pequim",
+    "zh": "北京古观象台",
+    "en": "Beijing Ancient Observatory",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Suba para examinar oito instrumentos Qing e volte ao pátio para comparar a geometria dos instrumentos com a de um relógio de sol.",
+  "description": "No salão Ziwei e nas alas, acompanhe a apresentação do céu chinês e da circulação de saberes ocidentais. No pátio procure a esfera armilar, o instrumento simplificado e os mostradores que usam o Sol, a Lua ou as estrelas. Compare cada escala com o eixo em torno do qual a peça parece girar.",
+  "historical_context": "Fundado em 1442 sob os Ming, o observatório serviu à corte Ming e Qing. A série histórica de observações chegou a 1929. A idade da instituição e a dos aparelhos do terraço são diferentes.",
+  "why_visit": "Escolha uma escala e pergunte que erro surgiria se a base fosse inclinada. Tente separar erros de instalação, leitura e previsão.",
+  "personal_relevance": null,
+  "highlights": [
+    "Terraço Qing",
+    "Salão Ziwei",
+    "Relógios solares e lunares"
+  ],
+  "categories": [
+    "astronomy",
+    "engineering",
+    "science",
+    "imperial"
+  ],
+  "tags": [
+    "北京古观象台",
+    "Terraço Qing",
+    "Salão Ziwei",
+    "Relógios solares e lunares"
+  ],
+  "coordinates": {
+    "latitude": 39.906261,
+    "longitude": 116.428538,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.75,
+    "recommended": 2,
+    "deep_dive": 3
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Guia municipal de 2023, terça a domingo, 9h–17h, entrada até 16h30. Revalidar.",
+    "closed_days": [
+      "Segunda-feira, salvo exceções do calendário"
+    ],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "BJ-003-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Instrument_of_Ancient_Observatory_in_Beijing%2C_China_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AInstrument_of_Ancient_Observatory_in_Beijing%2C_China_-_panoramio.jpg",
+      "author": "Aaron Zhu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Instrumento do Observatório Antigo em 29/06/2016",
+      "caption_pt": "Instrumento do Observatório Antigo em 29/06/2016",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Beijing Ancient Observatory",
+      "url": "https://english.beijing.gov.cn/beijinginfo/culture/culturaltreasures/cityofmuseums/list/202604/t20260427_4616639.html",
+      "publisher": "Governo Municipal de Pequim",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "historical_context",
+        "description"
+      ]
+    },
+    {
+      "title": "北京市文物局-北京古观象台",
+      "url": "https://wwj.beijing.gov.cn/bjww/362771/362772/545802/index.html",
+      "publisher": "Departamento Municipal de Patrimônio Cultural de Pequim",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Beijing Ancient Observatory",
+      "url": "https://english.beijing.gov.cn/specials/cyclingroutes/route4/map/202306/t20230609_3129222.html",
+      "publisher": "Governo Municipal de Pequim",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "visit.opening_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File%3AInstrument_of_Ancient_Observatory_in_Beijing%2C_China_-_panoramio.jpg",
+      "title": "Instrument of Ancient Observatory in Beijing, China · Camera location",
+      "publisher": "Wikimedia Commons · Aaron Zhu",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "东裱褙胡同2号 em Jianguomen. O horário vem de um guia de 2023 e exige nova consulta. Conferir acesso ao terraço sob neve ou gelo.",
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Referência WGS84 do local da câmera no Commons. Localize a entrada pelo endereço."
+  ],
+  "active": true
+}

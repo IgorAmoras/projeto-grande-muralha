@@ -6,12 +6,18 @@ generated: true
 
 # Experiências noturnas
 
+- [[CQ-004|Teleférico do Yangtzé]]
 - [[HK-001|Victoria Peak]]
 - [[HK-003|Victoria Harbour]]
 - [[HK-005|Mong Kok]]
 - [[HK-010|Bondes Ding Ding]]
 - [[HK-011|Temple Street Night Market]]
 - [[HK-022|Fogos do Ano-Novo Lunar]]
+- [[HL-001|Parque Mundo de Gelo e Neve de Harbin]]
+- [[HL-002|Ferrovia Oriental Chinesa e a antiga ponte Binzhou]]
+- [[HL-006|Daowai e o barroco chinês de Harbin]]
+- [[HN-009|Furong · a vila filmada sobre a cascata]]
+- [[HN-010|Fenghuang · cidade ribeirinha e memória literária]]
 - [[SC-011|Sistema de irrigação de Dujiangyan]]
 - [[SC-014|Festival das Lanternas de Zigong]]
 - [[SC-021|Rua Jinli]]

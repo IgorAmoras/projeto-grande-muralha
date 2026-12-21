@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-002",
+  "name": {
+    "pt": "Galeria dos Relógios e o autômato calígrafo",
+    "zh": "钟表馆",
+    "en": "Gallery of Clocks",
+    "pinyin": null
+  },
+  "entity_type": "gallery",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": "BJ-001",
+  "summary": "Uma pessoa molha o pincel em tinta. O boneco ajoelhado escreve oito caracteres. A pista para reconstruir o gesto está dentro do relógio.",
+  "description": "Na ficha 故00182638, procure a relação entre três discos e os deslocamentos do pincel. Dois codificam traços horizontais e verticais. O central altera a altura. A preparação da tinta ainda exige intervenção humana. Separe o mecanismo de escrever da função de marcar as horas.",
+  "historical_context": "O acervo combina relógios europeus e trabalho chinês. A corte Qing mantinha oficina própria. O museu documentou o autômato na remontagem da galeria, sem garantir que continue em vitrine ou funcione durante a visita.",
+  "why_visit": "Tente esboçar x, y e altura do pincel em função da mesma fase de rotação. Onde seria preciso interromper o contato com o papel para começar outro traço?",
+  "personal_relevance": null,
+  "highlights": [
+    "铜镀金写字人钟",
+    "Oficina imperial",
+    "Oito caracteres"
+  ],
+  "categories": [
+    "automation",
+    "engineering",
+    "technology",
+    "art",
+    "imperial"
+  ],
+  "tags": [
+    "钟表馆",
+    "铜镀金写字人钟",
+    "Oficina imperial",
+    "Oito caracteres"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.5,
+    "recommended": 1,
+    "deep_dive": 1.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 10,
+    "maximum": 10,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "钟表馆 - 故宫博物院",
+      "url": "https://www.dpm.org.cn/pavilion/225322.html",
+      "publisher": "Museu do Palácio",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "故宫博物院钟表馆改陈完成 以新面貌与观众见面 - 故宫博物院",
+      "url": "https://www.dpm.org.cn/show/248573.html",
+      "publisher": "Museu do Palácio",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "故宫青少版网站",
+      "url": "https://young.dpm.org.cn/info/303",
+      "publisher": "Museu do Palácio",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "铜镀金写字人钟 · 故00182638",
+      "url": "https://www.dpm.org.cn/ess/fully.html?aggs=1&category_id=90&index=fully&kw1=%E5%86%99%E5%AD%97%E4%BA%BA&objno_type=0&p=1&pagesize=11&search_type=binghan&single=1&tpl_file=fully_search",
+      "publisher": "Museu do Palácio",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Visit_The Palace Museum_Visit",
+      "url": "https://intl.dpm.org.cn/visit/tickets.html?l=en",
+      "publisher": "Museu do Palácio",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "cost",
+        "visit"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Suplemento de 10 CNY sobre BJ-001. A duração está dentro da visita ao palácio. O agregador desconsidera filhos quando o pai é selecionado, portanto some manualmente o suplemento. Verificar sala, sessão e exposição do objeto.",
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+  ],
+  "active": true
+}

@@ -6,6 +6,7 @@ generated: true
 
 # Artes marciais
 
-Sem itens.
+- [[HA-008|Mosteiro Shaolin e floresta de pagodes]]
+- [[LN-009|Museu da Cultura das Artes Marciais de Dalian]]
 
 [[Portal|Voltar ao início]]

@@ -6,9 +6,22 @@ generated: true
 
 # Sociedade
 
+- [[BJ-007|Museu de Telecomunicações de Pequim · China Unicom]]
+- [[CQ-003|Museu Industrial de Chongqing]]
+- [[CQ-005|Memorial do desastre do túnel de 5 de junho]]
+- [[HA-003|Museu Nacional da Escrita Chinesa]]
+- [[HB-001|Barragem das Três Gargantas pelos mirantes]]
+- [[HB-004|Museu das Pontes de Wuhan]]
 - [[HK-002|Victoria Park]]
+- [[HL-005|Memorial dos crimes da Unidade 731]]
+- [[HL-006|Daowai e o barroco chinês de Harbin]]
+- [[HN-003|Museu Jiandu de Changsha]]
+- [[HN-006|Memorial de Mao Zedong em Shaoshan]]
+- [[LN-003|Museu Histórico de 18 de Setembro]]
+- [[LN-008|Antiga prisão russo-japonesa de Lüshun]]
 - [[SC-008|Complexo de Museus Jianchuan]]
 - [[SC-009|Anren e propriedade da família Liu]]
 - [[SC-027|Kangding e Tagong]]
+- [[SN-008|Memorial da Revolução de Yan’an]]
 
 [[Portal|Voltar ao início]]

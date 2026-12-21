@@ -1,0 +1,724 @@
+{
+  "cities": [
+    {
+      "id": "wolong",
+      "name": "Wolong (Wenchuan)",
+      "zh": "卧龙（汶川）",
+      "region_id": "SC"
+    },
+    {
+      "id": "shangri-la",
+      "name": "Shangri-La (Tigre Saltador)",
+      "zh": "香格里拉（虎跳峡）",
+      "region_id": "YN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-845",
+      "name": {
+        "pt": "Museu de História do Partido Comunista da China",
+        "en": "Museum of the Communist Party of China",
+        "zh": "中国共产党历史展览馆",
+        "pinyin": "Zhōngguó Gòngchǎndǎng Lìshǐ Zhǎnlǎnguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Monumental museu inaugurado em 2021 no Parque Olímpico de Pequim (147 mil m²), apresentando em ordem cronológica completa (1921–presente) a narrativa histórica oficial do PCC, desde manuscritos originais e reconstruções da Longa Marcha até a era da reforma, da tecnologia e da política contemporânea.",
+      "description": "Erguido em colunata monumental de estilo cívico contemporâneo (nº 9 Beichen East Road, Chaoyang), reúne milhares de documentos arquivísticos originais, modelos em tamanho real (incluindo o barco de Nanhu, a sala da Conferência de Zunyi, a cápsula Shenzhou e a estação espacial), oferecendo a visão mais abrangente da historiografia política estatal chinesa — agora com entrada gratuita e sem necessidade de reserva prévia.",
+      "historical_context": "Inaugurado em junho de 2021 por ocasião do centenário do Partido Comunista Chinês, ao lado do Museu Nacional de Artes e Ofícios/Patrimônio Imaterial.",
+      "why_visit": "Indispensável para compreender como o Estado chinês contemporâneo narra e estrutura seu próprio século político; abolição da reserva prévia tornou a entrada direta com passaporte muito simples.",
+      "personal_relevance": null,
+      "highlights": [
+        "Gratuito e SEM necessidade de reserva prévia (basta apresentar passaporte físico original na entrada)",
+        "Entrada integrada permite visitar também sem reserva o vizinho Museu de Artes e Ofícios",
+        "Acervo enciclopédico de 1921 ao século XXI em 147 mil m² no Eixo Olímpico"
+      ],
+      "categories": [
+        "politics",
+        "communism",
+        "architecture",
+        "cold_war"
+      ],
+      "tags": [
+        "museum",
+        "党史馆",
+        "Olympic-Park",
+        "historia-politica",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 4.5,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.cpcmuseum.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Programa indoor excelente para dias frios de inverno em Pequim; combinável no mesmo dia com o Museu de Ciência e Tecnologia da China (BJ-820) no Parque Olímpico."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cpcmuseum.cn/",
+          "title": "中国共产党历史展览馆 — 取消预约机制及外国人持护照免预约入馆公告",
+          "publisher": "Museum of the Communist Party of China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada pelo lado sul da Praça Oeste ou entrada norte do B1 com passaporte original (sem reserva prévia). Metrô Linha 8/15 Estação Olympic Park.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-824",
+      "name": {
+        "pt": "Memorial da Batalha do Armazém Sihang (1937 · Parede Metralhada)",
+        "en": "Sihang Warehouse Battle Memorial",
+        "zh": "上海四行仓库抗战纪念馆",
+        "pinyin": "Shànghǎi Sìháng Cāngkù Kàngzhàn Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Armazém de concreto armado dos anos 1930 às margens do Riacho Suzhou cuja fachada oeste preserva literalmente centenas de marcas de balas e impactos de artilharia da famosa defesa de quatro dias dos 'Oitocentos Heróis' durante a Batalha de Xangai (outubro de 1937).",
+      "description": "Em plena área central de Jing'an (nº 21 Guangfu Road), a parede oeste restaurada com precisão forense — com 8 impactos de obus e mais de 420 perfurações de projéteis — funciona como monumento urbano aberto à praça, enquanto o interior do armazém histórico reconvertido narra a guerra urbana de 1937 sob o olhar direto da Concessão Internacional na margem oposta do riacho.",
+      "historical_context": "Construído em 1931–1935 como depósito conjunto de quatro bancos chineses; palco da resistência do 1º Batalhão do 524º Regimento (outubro de 1937), retratada no filme 'The Eight Hundred' (2020).",
+      "why_visit": "Une arquitetura industrial de concreto armado de 1935, preservação forense de combate urbano e fácil combinação a pé com o Museu Postal (SH-820) ao longo do Riacho Suzhou.",
+      "personal_relevance": null,
+      "highlights": [
+        "Fachada oeste preservada com centenas de marcas reais de balas e impactos de artilharia de 1937",
+        "Gratuito e sem obrigatoriedade de reserva prévia (visitas guiadas gratuitas às 10h, 11h, 14h e 15h)",
+        "Metrô Linha 8/12 Estação Qufu Road saída 3, junto à orla revitalizada do Riacho Suzhou"
+      ],
+      "categories": [
+        "military",
+        "architecture",
+        "politics",
+        "industry"
+      ],
+      "tags": [
+        "museum",
+        "四行仓库",
+        "1937",
+        "Suzhou-Creek",
+        "Shanghai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Programa indoor confortável no inverno de Xangai."
+        ],
+        "best_time": "Terça a sexta pela manhã, combinável a pé com SH-820 pelo Riacho Suzhou.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "上海四行仓库抗战纪念馆 — 免费免预约与开放时间指南",
+          "publisher": "Shanghai Bendibao / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 21 Guangfu Road, Jing'an (静安区光复路21号). Metrô Linha 8/12 Qufu Road saída 3.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-814",
+      "name": {
+        "pt": "Mausoléu de Sun Yat-sen na Montanha Púrpura (Nanquim)",
+        "en": "Sun Yat-sen Mausoleum (Zhongshanling)",
+        "zh": "南京中山陵",
+        "pinyin": "Nánjīng Zhōngshānlíng"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Obra-prima fundadora da arquitetura monumental chinesa moderna (Lü Yanzhi, 1926–1929), escalonando 392 degraus de granito na encosta sul da Montanha Púrpura em planta em forma de sino da liberdade e síntese entre concreto armado moderno e telhados azuis republicanos.",
+      "description": "Em um eixo cerimonial de perspectiva cuidadosamente calculada — de modo que, ao subir, veem-se apenas degraus e, ao olhar para trás do topo, veem-se apenas os patamares horizontais — o mausoléu do fundador da República da China traduz em pedra e concreto a transição da arquitetura imperial Ming (vizinha em Ming Xiaoling) para o nacionalismo republicano moderno.",
+      "historical_context": "Projetado pelo arquiteto Lü Yanzhi após concurso internacional de 1925 e concluído em 1929 para receber os restos mortais de Sun Yat-sen (1866–1925).",
+      "why_visit": "Chave arquitetônica e política indispensável de Nanquim, gratuita com suporte explícito a passaporte estrangeiro e vizinha ao Observatório da Montanha Púrpura (JS-003).",
+      "personal_relevance": null,
+      "highlights": [
+        "392 degraus monumentais em perspectiva óptica projetados por Lü Yanzhi (1926–1929)",
+        "Gratuito mediante reserva antecipada de 7 dias (suporta passaporte + assistência presencial no centro de visitantes)",
+        "ATENÇÃO: a câmara funerária interna abre apenas de terça a sexta-feira (fecha sáb/dom/seg)"
+      ],
+      "categories": [
+        "architecture",
+        "politics",
+        "urbanism",
+        "mountains"
+      ],
+      "tags": [
+        "architectural_complex",
+        "中山陵",
+        "Nanjing",
+        "Lu-Yanzhi",
+        "Republica"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Área do mausoléu: terça a domingo, 8h30 às 17h00 (última entrada 16h00); Câmara funerária interna: APENAS terça a sexta-feira.",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro e início de março coincidem com a floração das ameixeiras (Meihuashan) na vizinha Montanha Púrpura — grande fluxo em fins de semana; preferir terça a sexta."
+        ],
+        "best_time": "Terça a sexta pela manhã (para entrar também na câmara funerária interna).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.people.com.cn/",
+          "title": "南京中山陵 — 免费实名预约（支持护照）、开放时间与墓室周二至周五开放规则",
+          "publisher": "People's Daily Online / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Reserva 7 dias antes às 16h00 pelo WeChat 南京钟山风景区 ou 中山陵园票务中心 selecionando 'Passaporte' (estrangeiros sem WeChat podem solicitar assistência presencial com passaporte original no Centro de Visitantes).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SD-812",
+      "name": {
+        "pt": "Museu da Antiga Residência do Governador Alemão de Qingdao (1907)",
+        "en": "Qingdao Former German Governor's Residence Museum",
+        "zh": "青岛德国总督楼旧址博物馆（迎宾馆）",
+        "pinyin": "Qīngdǎo Déguó Zǒngdūlóu Jiùzhǐ Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SD",
+      "city_id": "qingdao",
+      "base_city_id": "qingdao",
+      "parent_id": null,
+      "summary": "Palacete-castelo em pedra granítica e Art Nouveau/Jugendstil alemão erguido entre 1905 e 1907 na encosta da Colina Signal em Qingdao, preservando mobiliário original centenário, sistemas de aquecimento de época e o quarto onde Mao Zedong se hospedou em 1957.",
+      "description": "Projetado pelo arquiteto alemão Werner Lazarowicz como residência do governador do protetorado alemão de Kiautschou (1898–1914), sobreviveu intacto às ocupações japonesa, republicana e à RPC — funcionando depois como Casa de Hóspedes de Estado (Yingbinguan), onde Mao Zedong presidiu reuniões estratégicas em 1957.",
+      "historical_context": "Concluído em 1907 em Qingdao e tombado como Patrimônio Cultural Nacional, sintetiza a história colonial alemã e a história política da RPC sob o mesmo teto.",
+      "why_visit": "Exemplar arquitetônico único no Leste Asiático (Jugendstil + castelo alemão intacto) com tarifa simbólica de inverno (13 CNY) e sem exigência de reserva.",
+      "personal_relevance": null,
+      "highlights": [
+        "Arquitetura alemã Jugendstil/Art Nouveau de 1905–1907 com interiores e lareiras intactos",
+        "Suíte preservada onde Mao Zedong se hospedou durante conferência em Qingdao (1957)",
+        "Tarifa de baixa temporada de inverno de apenas 13 CNY e acesso sem reserva prévia"
+      ],
+      "categories": [
+        "architecture",
+        "politics",
+        "art",
+        "urbanism"
+      ],
+      "tags": [
+        "museum",
+        "德国总督楼",
+        "Qingdao",
+        "Jugendstil",
+        "1907"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 13,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Inverno (1 nov – 31 mar): 9h00 às 17h00 (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Tarifa de baixa temporada (13 CNY) válida de 1º de novembro a 31 de março (toda a viagem fev–mar/2027)."
+        ],
+        "best_time": "Terça a sexta pela manhã, combinando a pé com a Colina Signal e o bairro histórico alemão.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qingdao.gov.cn/",
+          "title": "青岛德国总督楼旧址博物馆 — 淡季门票（13元）、免预约与开放时间",
+          "publisher": "Qingdao Municipal Portal / Reference",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Combina na mesma viagem a Qingdao com o Museu da Marinha e submarino nuclear (SD-810) e o Museu da Cerveja Tsingtao (SD-002).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-815",
+      "name": {
+        "pt": "Base de Pandas Gigantes de Wolong Shenshuping (Habitat de Montanha no Inverno)",
+        "en": "Wolong Shenshuping Giant Panda Base",
+        "zh": "卧龙中华大熊猫苑神树坪基地",
+        "pinyin": "Wòlóng Zhōnghuá Dàxióngmāo Yuàn Shénshùpíng Jīdì"
+      },
+      "entity_type": "natural_area",
+      "region_id": "SC",
+      "city_id": "wolong",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Centro de pesquisa, reprodução e preparação para reintrodução na natureza do Centro de Conservação de Pandas Gigantes da China, situado a 1.700 m de altitude no coração da Reserva Natural de Wolong — muito menos lotado que a base urbana de Chengdu e célebre pelos pandas brincando na neve em fevereiro.",
+      "description": "Reconstruída após o terremoto de Wenchuan de 2008 com apoio de Hong Kong (cujos residentes têm entrada gratuita), a base de Shenshuping integra os recintos amplos diretamente às encostas florestadas do vale de Wolong, oferecendo observação tranquila de dezenas de pandas gigantes em seu bioma real de montanha.",
+      "historical_context": "A Reserva Natural Nacional de Wolong (criada em 1963) integra o Patrimônio Mundial dos Santuários do Panda Gigante de Sichuan; o núcleo Shenshuping abriu em 2016.",
+      "why_visit": "Alternativa científica, montanhosa e serena à base superlotada de Chengdu (SC-010), especialmente mágica sob neve em fevereiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "Habitat real de montanha a 1.700 m de altitude com pandas ativos no frio e na neve de fevereiro",
+        "Frações do público da base urbana de Chengdu (SC-010)",
+        "Bate-volta rodoviário (~2h desde Chengdu) ou parada no caminho para Siguniangshan (SC-028)"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "mountains",
+        "snow",
+        "science"
+      ],
+      "tags": [
+        "natural_area",
+        "卧龙神树坪",
+        "pandas",
+        "Wolong",
+        "Sichuan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 85,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno: 9h00 às 17h00 (última entrada 16h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Pandas adoram o frio: fevereiro é excelente para vê-los ativos e eventualmente na neve a 1.700 m de altitude."
+        ],
+        "best_time": "Chegar logo às 9h00–10h30 no horário de alimentação matinal.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "卧龙中华大熊猫苑神树坪基地 — 冬季开放时间与门票价格",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa adulta ~85–90 CNY; cerca de 2h de carro/ônibus desde Chengdu pela rodovia de Dujiangyan/Yingxiu.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-813",
+      "name": {
+        "pt": "Garganta do Salto do Tigre (Desfiladeiro do Rio Jinsha no Inverno Seco)",
+        "en": "Tiger Leaping Gorge (Hutiao Xia)",
+        "zh": "虎跳峡",
+        "pinyin": "Hǔtiàoxiá"
+      },
+      "entity_type": "natural_area",
+      "region_id": "YN",
+      "city_id": "shangri-la",
+      "base_city_id": "lijiang",
+      "parent_id": null,
+      "summary": "Um dos desfiladeiros fluviais mais profundos da Terra (~3.790 m de desnível entre o rio Jinsha/alto Yangtzé e os picos nevados de Yulong e Haba), especialmente nítido, ensolarado e seguro para trilhas e fotografia durante a estação seca de inverno (novembro a abril).",
+      "description": "No setor do Salto do Tigre Superior (acessível em 1h30–2h desde Lijiang ou a caminho de Shangri-La), a água do rio Jinsha assume tons esmeralda intensos no inverno seco e expõe integralmente a lendária Pedra do Salto do Tigre no meio das corredeiras, sob céu azul límpido e paredões nevados de 5.500 metros.",
+      "historical_context": "Passagem histórica da Rota do Chá e dos Cavalos (Chama Gudao) entre as bacias Naxi de Lijiang e o planalto tibetano de Diqing/Shangri-La.",
+      "why_visit": "Escala tectônica e fluvial monumental em uma das janelas climáticas mais estáveis e fotogênicas do ano (inverno seco de Yunnan, sem deslizamentos de monção).",
+      "personal_relevance": null,
+      "highlights": [
+        "Desnível vertical de ~3.790 m entre o rio Jinsha e as montanhas nevadas Yulong e Haba",
+        "Inverno seco (fev–mar): céu limpo, água verde-esmeralda e baixo risco de deslizamentos",
+        "Ingresso acessível (45 CNY; escada rolante panorâmica opcional ~70–80 CNY ida/volta)"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "mountains",
+        "photography"
+      ],
+      "tags": [
+        "natural_area",
+        "虎跳峡",
+        "Jinsha",
+        "Yunnan",
+        "canyon"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 45,
+        "maximum": 125,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente, ~8h00–8h30 às 18h00 (última entrada ~17h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Estação seca (nov–abr) é a melhor época para visibilidade dos picos nevados e segurança nas trilhas; forte amplitude térmica e vento no cânion."
+        ],
+        "best_time": "Manhã ensolarada partindo de Lijiang (ou trilha alta de 1–2 dias para caminhantes experientes).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xgllhtx.cn/",
+          "title": "香格里拉虎跳峡景区 — 冬季开放时间与门票参考",
+          "publisher": "Tiger Leaping Gorge Scenic Area / Reference",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso básico 45 CNY (escada rolante panorâmica opcional ~70–80 CNY ida e volta). Acesso rodoviário de 1h30–2h desde Lijiang (YN-007).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-136",
+      "origin": "BJ-845",
+      "target": "BJ-827",
+      "kind": "complements",
+      "note": "Aprofunda no Parque Olímpico a narrativa política contemporânea iniciada no Museu Nacional da China (Tiananmen)."
+    },
+    {
+      "id": "rel-gem02-137",
+      "origin": "SH-824",
+      "target": "SH-820",
+      "kind": "nearby",
+      "note": "Ambos às margens do Riacho Suzhou a curta caminhada, ligando o patrimônio postal de 1924 ao armazém-fortaleza de 1937."
+    },
+    {
+      "id": "rel-gem02-138",
+      "origin": "JS-814",
+      "target": "JS-811",
+      "kind": "complements",
+      "note": "Conecta o Mausoléu de Sun Yat-sen na Montanha Púrpura ao Palácio Presidencial onde ele tomou posse em 1912."
+    },
+    {
+      "id": "rel-gem02-139",
+      "origin": "SD-812",
+      "target": "SD-810",
+      "kind": "nearby",
+      "note": "Ambos em Qingdao, permitindo combinar a arquitetura alemã de 1907 com o Museu da Marinha e submarino nuclear."
+    },
+    {
+      "id": "rel-gem02-140",
+      "origin": "SC-815",
+      "target": "SC-010",
+      "kind": "complements",
+      "note": "Contrasta a base de montanha e neve de Wolong Shenshuping com a base urbana de Chengdu."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-republican-and-ww2-memory",
+      "name": "Memória da República e da Guerra Sino-Japonesa (1912–1949)",
+      "kind": "thematic",
+      "members": [
+        "JS-814",
+        "JS-811",
+        "SH-824",
+        "BJ-830",
+        "GD-814"
+      ]
+    }
+  ]
+}

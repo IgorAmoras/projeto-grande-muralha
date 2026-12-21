@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-826",
+  "name": {
+    "pt": "Museu de Arte da Universidade Tsinghua",
+    "en": "Tsinghua University Art Museum",
+    "zh": "清华大学艺术博物馆",
+    "pinyin": "Qīnghuá Dàxué Yìshù Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu universitário projetado por Mario Botta (inaugurado em 2016), referência em história do design, arte, ciência e exposições curadas de padrão internacional em Pequim.",
+  "description": "Combina arquitetura geométrica contemporânea em pedra com acervo permanente de mobiliário Ming, têxteis, caligrafia, cerâmica e exposições temporárias de alto rigor acadêmico ligadas à pesquisa da Universidade Tsinghua.",
+  "historical_context": "Inaugurado em setembro de 2016 no campus da Universidade Tsinghua (Haidian), incorporando coleções acumuladas desde a antiga Academia Central de Artes e Design.",
+  "why_visit": "Atrai visitantes interessados em museografia universitária de pesquisa, arquitetura contemporânea autoral e no ecossistema da principal escola de engenharia da China.",
+  "personal_relevance": null,
+  "highlights": [
+    "Edifício geométrico em pedra projetado pelo arquiteto suíço Mario Botta",
+    "Acervo permanente de mobiliário clássico Ming, têxteis e artes decorativas",
+    "Exposições temporárias de história da arte, design e ciência curadas pela Tsinghua"
+  ],
+  "categories": [
+    "art",
+    "architecture",
+    "science",
+    "society"
+  ],
+  "tags": [
+    "museum",
+    "清华大学艺术博物馆",
+    "Tsinghua",
+    "Mario-Botta",
+    "Haidian"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 50,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.artmuseum.tsinghua.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Atenção ao recesso acadêmico de inverno e ao Festival da Primavera (05–13/02/2027), quando regras de entrada no campus podem variar."
+    ],
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.artmuseum.tsinghua.edu.cn/",
+      "title": "清华大学艺术博物馆 — 参观指南与票务",
+      "publisher": "Tsinghua University Art Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "REGRA CRÍTICA: o ingresso do museu (50 CNY padrão;特展 extra) NÃO concede acesso livre ao campus da Universidade Tsinghua; é necessário agendar separadamente a entrada no campus pelo sistema oficial (参观清华) e estrangeiros compram o ingresso do museu no balcão presencial com passaporte.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

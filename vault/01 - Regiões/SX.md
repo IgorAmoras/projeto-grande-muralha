@@ -17,5 +17,9 @@ Em Datong um rio separa uma antiga mina de carvão de um conjunto monumental de 
 - [[SX-007|Templo Foguang e Salão Leste]]
 - [[SX-008|Parque mineiro de Jinhuagong]]
 - [[SX-009|Museu do Carvão da China]]
+- [[SX-810|Templo Jinci em Taiyuan · Salão da Mãe Sagrada e Esculturas Song]]
+- [[SX-811|Cachoeira de Hukou no Rio Amarelo · Formações de Gelo de Inverno]]
+- [[SX-812|Festival 'Ano Chinês de Pingyao' (Celebração de Ano-Novo Lunar 2027)]]
+- [[SX-813|Grutas de Tianlongshan e Museu Digital do Retorno das Esculturas (Taiyuan)]]
 
 [[Portal|Voltar ao início]]

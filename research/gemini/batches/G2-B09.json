@@ -1,0 +1,731 @@
+{
+  "cities": [
+    {
+      "id": "panzhihua",
+      "name": "Panzhihua",
+      "zh": "攀枝花",
+      "region_id": "SC"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "SC-812",
+      "name": {
+        "pt": "Museu da Construção da Terceira Frente da China em Panzhihua",
+        "en": "China Third Front Construction Museum, Panzhihua",
+        "zh": "攀枝花中国三线建设博物馆",
+        "pinyin": "Pānzhīhuā Zhōngguó Sānxiàn Jiànshè Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SC",
+      "city_id": "panzhihua",
+      "base_city_id": "panzhihua",
+      "parent_id": null,
+      "summary": "O maior museu nacional dedicado especificamente à história social, industrial e geopolítica da Terceira Frente (1964–1980), situado na cidade siderúrgica criada do zero nos desfiladeiros de Panzhihua.",
+      "description": "Em Panzhihua (77 Sanxian Avenue) — cidade fundada a partir de 1965 exclusivamente para explorar minério de vanádio-titânio e abrigar a siderúrgica Panzhihua Iron & Steel no interior montanhoso de Sichuan —, o museu reúne documentos de planejamento, maquetes ferroviárias (Ferrovia Chengdu–Kunming), cartas de operários transferidos do litoral, ferramentas, uniformes e registros orais da mobilização industrial da Guerra Fria.",
+      "historical_context": "Inaugurado em 2015, o museu sintetiza a campanha da Terceira Frente (三线建设), que realocou milhões de trabalhadores e centenas de fábricas estratégicas para o interior montanhoso da China entre 1964 e 1980.",
+      "why_visit": "Oferece a visão macro-histórica e social indispensável para enquadrar o Projeto 816 (CQ-801), o Museu Industrial de Chongqing (CQ-003) e a transferência da Universidade Jiaotong (SN-007).",
+      "personal_relevance": null,
+      "highlights": [
+        "Maior acervo nacional dedicado à Terceira Frente (1964–1980)",
+        "Memória cotidiana de trabalhadores transferidos, engenharia ferroviária e siderurgia de montanha",
+        "Entrada gratuita sem necessidade de reserva online prévia"
+      ],
+      "categories": [
+        "cold_war",
+        "communism",
+        "industry",
+        "engineering",
+        "society",
+        "politics"
+      ],
+      "tags": [
+        "museum",
+        "中国三线建设博物馆",
+        "三线建设",
+        "Panzhihua"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Panzhihua tem clima seco e surpreendentemente ensolarado e ameno no inverno (15–22 °C em fevereiro), contraste marcante no sul de Sichuan."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Third_Front_(China)",
+          "title": "Third Front (China) - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 77 Sanxian Avenue, Panzhihua, Sichuan (攀枝花市三线大道77号). Gratuito mediante registro com documento/passaporte na entrada.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-812",
+      "name": {
+        "pt": "Biblioteca e Museu Qian Xuesen · Cibernética e Engenharia Aeroespacial",
+        "en": "Qian Xuesen Library & Museum (Shanghai Jiao Tong University)",
+        "zh": "上海交通大学钱学森图书馆",
+        "pinyin": "Shànghǎi Jiāotōng Dàxué Qián Xuésēn Túshūguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Museu nacional na Universidade Jiao Tong de Xangai dedicado a Qian Xuesen — autor de 'Engineering Cybernetics' (1954) e arquiteto dos programas chinês de engenharia de sistemas, controle, mísseis e espaço.",
+      "description": "Localizada no campus Xuhui da Universidade Jiao Tong (1800 Huashan Road), a biblioteca-museu preserva mais de 60.000 manuscritos, cadernos de cálculo, correspondências e um míssil Dongfeng-2A real no átrio central. Para um engenheiro de controle e automação, o acervo é extraordinário: acompanha a trajetória de Qian Xuesen do Caltech/JPL (onde formulou a obra seminal 'Engineering Cybernetics' sobre controle realimentado e sistemas dinâmicos) até seu retorno à China em 1955 e a introdução da engenharia de sistemas (系统工程) na indústria e no planejamento estatal chinês.",
+      "historical_context": "Inaugurada em 2011 no centenário de Qian Xuesen (1911–2009), alumni da Universidade Jiao Tong de Xangai, a instituição funciona como arquivo acadêmico e museu gratuito de história da ciência, cibernética e Guerra Fria.",
+      "why_visit": "Ponto de encontro direto entre a história da teoria de controle/cibernética ('Engineering Cybernetics'), a Guerra Fria (Caltech–China) e a engenharia aeroespacial chinesa.",
+      "personal_relevance": null,
+      "highlights": [
+        "Manuscritos, cadernos de equações e edições originais de 'Engineering Cybernetics' (1954)",
+        "Míssil Dongfeng-2A em escala real no átrio central e história da engenharia de sistemas",
+        "Entrada gratuita e sem reserva individual no campus Xuhui da SJTU"
+      ],
+      "categories": [
+        "automation",
+        "engineering",
+        "science",
+        "cold_war",
+        "technology",
+        "politics"
+      ],
+      "tags": [
+        "museum",
+        "钱学森图书馆",
+        "cibernética",
+        "SJTU",
+        "Xuhui"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Museu interno adequado ao inverno; confirmar eventual controle de entrada no campus Xuhui da SJTU durante o Festival da Primavera de 2027."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Qian_Xuesen",
+          "title": "Qian Xuesen - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 1800 Huashan Road, Xuhui, Xangai (徐汇区华山路1800号). Entrada individual gratuita sem reserva; grupos acima de 20 pessoas exigem agendamento prévio.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-819",
+      "name": {
+        "pt": "Memorial da Guerra de Túneis de Jiaozhuanghu (Shunyi)",
+        "en": "Jiaozhuanghu Tunnel Warfare Site Memorial",
+        "zh": "焦庄户地道战遗址纪念馆",
+        "pinyin": "Jiāozhuānghù Dìdàozhàn Yízhǐ Jìniànguǎn"
+      },
+      "entity_type": "memorial",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Rede preservada de túneis subterrâneos de guerrilha escavados por camponeses em Shunyi a partir de 1943, permitindo percorrer galerias originais, armadilhas, postos de observação e sistemas de ventilação.",
+      "description": "Em Longwantun (Shunyi, nordeste de Pequim), além das salas expositivas históricas, o visitante desce a um trecho preservado de 830 metros da rede original de 11,5 km de túneis escavados sob casas, estábulos e poços da aldeia durante a guerra antijaponesa. Observe as soluções de engenharia improvisada: portas-armadilha, chaminés disfarçadas para ventilação, câmaras de comando subterrâneas e saídas múltiplas interligando aldeias vizinhas.",
+      "historical_context": "Escavada a partir de 1943 pelos moradores de Jiaozhuanghu, a rede tornou-se o modelo mais célebre da 'guerra de túneis' (地道战) no norte da China, imortalizada também no cinema estatal de 1965.",
+      "why_visit": "Oferece contraste fascinante de escala e engenharia subterrânea entre os túneis rurais improvisados de 1943 e as megaescavações da Guerra Fria como o Projeto 816 (CQ-801).",
+      "personal_relevance": null,
+      "highlights": [
+        "Trecho preservado de 830 metros de túneis subterrâneos originais visitáveis",
+        "Soluções de ventilação oculta, postos de observação e engenharia defensiva rural",
+        "Entrada gratuita e sem reserva prévia"
+      ],
+      "categories": [
+        "military",
+        "communism",
+        "engineering",
+        "society",
+        "politics"
+      ],
+      "tags": [
+        "memorial",
+        "焦庄户地道战",
+        "Shunyi",
+        "túneis"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Túneis subterrâneos visitáveis no inverno; atenção a passagens baixas e estreitas (não recomendado para quem tem claustrofobia)."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tunnel_warfare",
+          "title": "Tunnel warfare - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 38 Jinianguan Road, Jiaozhuanghu, Longwantun, Shunyi (顺义区龙湾屯镇焦庄户村纪念馆路38号). Metrô Linha 15 até Fengbo (俸伯站) + ônibus Shun 31.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-820",
+      "name": {
+        "pt": "Museu de Ciência e Tecnologia da China (Pequim)",
+        "en": "China Science and Technology Museum",
+        "zh": "中国科学技术馆",
+        "pinyin": "Zhōngguó Kēxué Jìshùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "O museu nacional de ciência da China, no Parque Olímpico de Pequim, combina uma galeria de excelência sobre engenharia e ciência da China Antiga ('Glória da China') com seções de automação, robótica, energia e exploração espacial.",
+      "description": "Em Chaoyang (5 Beichen East Road), comece pelo primeiro piso na galeria 'Glória da China' (华夏之光), que apresenta modelos funcionais em grande escala de mecanismos históricos chineses (sismoscópio de Zhang Heng, relógio hidráulico de Su Song, tear mecânico, metalurgia e arquitetura de madeira), e suba depois às galerias contemporâneas de cibernética, robótica industrial, IA, energia nuclear e cápsulas espaciais chinesas.",
+      "historical_context": "Transferido para sua atual sede monumental de 102.000 m² no Parque Olímpico em 2009, é a principal instituição nacional de divulgação científica e história da tecnologia da China.",
+      "why_visit": "Conecta diretamente a engenharia mecânica chinesa antiga (Su Song, teares, hidráulica) com robótica e exploração espacial contemporâneas, com aceitação explícita de passaporte estrangeiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "Galeria 'Glória da China' com réplicas funcionais de autômatos hidráulicos e engenharia antiga",
+        "Galerias de robótica, automação, energia e exploração espacial chinesa",
+        "Aceitação explícita de passaporte estrangeiro no sistema oficial de reservas"
+      ],
+      "categories": [
+        "science",
+        "technology",
+        "engineering",
+        "automation",
+        "ai"
+      ],
+      "tags": [
+        "museum",
+        "中国科学技术馆",
+        "Parque Olímpico",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h30 às 17h (venda até 16h, entrada até 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais",
+          "véspera e 1º e 2º dias do Ano-Novo Lunar (5, 6 e 7 de fevereiro de 2027)"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.cstm.org.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fechado nos dias 5, 6 e 7 de fevereiro de 2027 (véspera e 1º/2º dias do Ano-Novo Lunar); reabre no restante do período de inverno."
+        ],
+        "best_time": "Terça a sexta na abertura (9h30), entrando pelo Portão Oeste.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.cstm.org.cn/",
+          "title": "中国科学技术馆官方网站",
+          "publisher": "China Science and Technology Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 5 Beichen East Road, Chaoyang (北辰东路5号); entrada pelo Portão Oeste e saída pelo Portão Leste. Metrô Linha 8 até Olympic Park ou South Gate of Forest Park.",
+        "Ingresso salão principal: 30 CNY (+30 CNY por cinema de efeitos especiais opcional). Reserva até 7 dias antes às 18h em cstm.org.cn ou WeChat; aceita passaporte estrangeiro.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-813",
+      "name": {
+        "pt": "Museu do Metrô de Xangai (Reinaugurado em 2026)",
+        "en": "Shanghai Metro Museum",
+        "zh": "上海地铁博物馆",
+        "pinyin": "Shànghǎi Dìtiě Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Renovado e reaberto em julho de 2026 em Minhang, documenta a engenharia de tunelamento em solo aluvial mole, sinalização automática CBTC e operação de uma das maiores redes metroviárias do mundo.",
+      "description": "Em Wuzhong Road nº 1799 (saída 1 da estação Ziteng Road, Linha 10), o museu renovado em 2026 apresenta modelos em corte de tuneladoras (TBM / 盾构机) desenhadas para o subsolo arenoso e saturado de água de Xangai, evolução de sistemas de controle e sinalização ferroviária urbana, simuladores de cabine e a história da expansão da rede desde a Linha 1 (1993) até as linhas totalmente automatizadas sem condutor.",
+      "historical_context": "Inaugurado originalmente em 2014 e amplamente modernizado com reinauguração em julho de 2026, o Museu do Metrô de Xangai é o primeiro museu chinês dedicado especificamente à engenharia e operação de metrôs.",
+      "why_visit": "Tema sob medida para engenheiros de controle e sistemas dinâmicos: tunelamento em solo mole, controle automático de trens e gestão de fluxo em escala de megacidade.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acervo renovado em julho de 2026 sobre tuneladoras TBM e engenharia geotécnica em Xangai",
+        "Sistemas de sinalização ferroviária, automação de trens sem condutor e simuladores",
+        "Entrada gratuita para visitantes individuais às terças-feiras (30 CNY nos demais dias)"
+      ],
+      "categories": [
+        "transport",
+        "engineering",
+        "automation",
+        "urbanism",
+        "technology"
+      ],
+      "tags": [
+        "museum",
+        "上海地铁博物馆",
+        "Minhang",
+        "metrô",
+        "automação"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 10h às 16h (última entrada 15h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Espaço interno climatizado; terças-feiras são gratuitas para visitantes individuais (confirmar funcionamento no Festival da Primavera de 2027)."
+        ],
+        "best_time": "Terça-feira às 10h (entrada gratuita).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum",
+          "title": "Shanghai Metro Museum - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 1799 Wuzhong Road, Minhang (闵行区吴中路1799号). Metrô Linha 10 até Ziteng Road (紫藤路站, saída 1).",
+        "Tarifa padrão 30 CNY; terças-feiras gratuitas para visitantes individuais.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-821",
+      "name": {
+        "pt": "Memorial Zhan Tianyou · Museu Ferroviário da China em Badaling",
+        "en": "Zhan Tianyou Memorial Hall (China Railway Museum Badaling Branch)",
+        "zh": "中国铁道博物馆詹天佑纪念馆",
+        "pinyin": "Zhōngguó Tiědào Bówùguǎn Zhān Tiānyòu Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Construído diretamente sobre o túnel histórico de Badaling da Ferrovia Pequim–Zhangjiakou (1909), celebra o engenheiro Zhan Tianyou e a engenhosa linha em zigue-zague ('人') que venceu a serra de Juyongguan.",
+      "description": "Em Yanqing, ao lado da Grande Muralha em Badaling, o museu guarda instrumentos topográficos originais, plantas de engenharia, o acoplador Janney e maquetes do célebre traçado ferroviário em forma do caractere '人' (switchback) desenhado por Zhan Tianyou (1861–1919) para vencer o gradiente íngreme de Qinglongqiao sem dependência de engenheiros estrangeiros. Hoje é possível chegar ao local justamente pela Ferrovia de Alta Velocidade Pequim–Zhangjiakou (trens autônomos de 350 km/h) que corre sob a mesma serra, conectando mais de um século de engenharia ferroviária.",
+      "historical_context": "A Ferrovia Pequim–Zhangjiakou (1905–1909) foi a primeira ferrovia principal projetada, financiada e construída integralmente por engenheiros chineses. O memorial integra a tríade do Museu Ferroviário da China junto às sedes Dongjiao (BJ-005) e Zhengyangmen (BJ-006).",
+      "why_visit": "Chegar de trem de alta velocidade autônomo (350 km/h) até o memorial da primeira ferrovia chinesa de 1909 — construída exatamente sob o mesmo maciço de Badaling — cria uma comparação técnica extraordinária.",
+      "personal_relevance": null,
+      "highlights": [
+        "Instrumentos topográficos, projetos e maquete do traçado em zigue-zague ('人') de 1909",
+        "Construído diretamente sobre o túnel histórico de Badaling da Ferrovia Pequim–Zhangjiakou",
+        "Acesso direto pela linha moderna de alta velocidade Pequim–Zhangjiakou até Badaling"
+      ],
+      "categories": [
+        "transport",
+        "engineering",
+        "industry",
+        "technology",
+        "politics"
+      ],
+      "tags": [
+        "museum",
+        "詹天佑纪念馆",
+        "Badaling",
+        "ferrovia"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 16h30 (venda e entrada até 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Frio intenso e vento forte na serra de Badaling em fevereiro; o memorial interno é aquecido e acessível pela estação Badaling da ferrovia S2 ou trem-bala Pequim–Zhangjiakou."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zhan_Tianyou",
+          "title": "Zhan Tianyou - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto: 20 CNY. Completa a tríade do Museu Ferroviário da China junto a BJ-005 e BJ-006.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-51",
+      "origin": "SC-812",
+      "target": "CQ-003",
+      "kind": "complements",
+      "note": "Enquadra a industrialização pesada de Chongqing dentro da política nacional da Terceira Frente documentada em Panzhihua."
+    },
+    {
+      "id": "rel-gem02-52",
+      "origin": "SC-812",
+      "target": "SN-007",
+      "kind": "same_historical_period",
+      "note": "Liga a transferência de trabalhadores e fábricas para Panzhihua à migração universitária da Jiaotong para o oeste."
+    },
+    {
+      "id": "rel-gem02-53",
+      "origin": "SH-812",
+      "target": "BJ-810",
+      "kind": "complements",
+      "note": "Conecta o arquivo intelectual de Qian Xuesen (cibernética e sistemas) em Xangai aos equipamentos de mísseis e espaço em Pequim."
+    },
+    {
+      "id": "rel-gem02-54",
+      "origin": "SH-812",
+      "target": "SN-007",
+      "kind": "related_to",
+      "note": "Ambos ligados à história institucional da Universidade Jiao Tong entre Xangai e Xi'an."
+    },
+    {
+      "id": "rel-gem02-55",
+      "origin": "SH-813",
+      "target": "SH-002",
+      "kind": "complements",
+      "note": "Compara a engenharia de tunelamento e sinalização do metrô de Xangai com a levitação magnética do Maglev."
+    },
+    {
+      "id": "rel-gem02-56",
+      "origin": "BJ-821",
+      "target": "BJ-005",
+      "kind": "complements",
+      "note": "Completa a tríade do Museu Ferroviário da China entre a sede de material rodante em Dongjiao e o túnel de 1909 em Badaling."
+    },
+    {
+      "id": "rel-gem02-57",
+      "origin": "BJ-820",
+      "target": "GD-810",
+      "kind": "same_theme",
+      "note": "Contrasta o museu nacional de ciência de Pequim (forte em engenharia chinesa antiga) com a sede de 2025 em Shenzhen focada em civilização digital."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-cybernetics-rail",
+      "name": "Cibernética, controle, metrô e engenharia ferroviária chinesa",
+      "kind": "thematic",
+      "members": [
+        "SH-812",
+        "SH-813",
+        "BJ-821",
+        "BJ-820",
+        "SH-002"
+      ]
+    }
+  ]
+}

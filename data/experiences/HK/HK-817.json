@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-817",
+  "name": {
+    "pt": "Museu de Ciência de Hong Kong (Máquina de Energia de 22 m)",
+    "en": "Hong Kong Science Museum",
+    "zh": "香港科學館",
+    "pinyin": "Xiānggǎng Kēxuéguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Museu interativo de engenharia e física em Tsim Sha Tsui célebre pela Máquina de Energia de 22 metros (maior máquina cinética de energia do mundo), aberto às segundas-feiras e gratuito às quartas.",
+  "description": "Localizado em Tsim Sha Tsui East ao lado do Hong Kong Museum of History, o museu reúne mais de 500 módulos interativos de eletricidade, magnetismo, robótica, telecomunicações e transportes. Seu átrio central de quatro andares abriga a monumental Energy Machine (22 m), na qual esferas percorrem trilhos gravitacionais e mecânicos acionando sistemas sonoros e cinéticos.",
+  "historical_context": "Inaugurado em 1991 pelo governo de Hong Kong com foco em aprendizagem experimental prática; mantém operação noturna nos fins de semana até 21:00.",
+  "why_visit": "Ótima opção aberta às segundas-feiras (fecha às quintas) e de custo baixíssimo (20 HKD, gratuito às quartas), com demonstrações mecânicas de grande escala.",
+  "personal_relevance": null,
+  "highlights": [
+    "Energy Machine de 22 metros (demonstrações diárias típicas às 11:00, 14:00 e 17:00)",
+    "Aberto às segundas-feiras (fecha às quintas-feiras) e até 21:00 aos sábados e domingos",
+    "Entrada gratuita às quartas-feiras para galerias permanentes (20 HKD nos demais dias)"
+  ],
+  "categories": [
+    "science",
+    "engineering",
+    "technology",
+    "automation"
+  ],
+  "tags": [
+    "aberto-segunda",
+    "maquina-de-energia",
+    "robotica",
+    "tsim-sha-tsui"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 0,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Seg/Ter/Qua/Sex 10:00–19:00; Sáb/Dom/Feriados 10:00–21:00; fechado às quintas e nos 2 primeiros dias do Ano-Novo Lunar (06–07/02/2027)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro (fechado nos dois primeiros dias do Ano-Novo Lunar)"
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://hk.science.museum/",
+      "title": "Hong Kong Science Museum — Official Visitor Info & Energy Machine",
+      "publisher": "Hong Kong Science Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "20 HKD entrada padrão (gratuita às quartas-feiras); exposições temporárias podem ter cobrança à parte.",
+    "Candidato D-G2-049 promovido em G2-B34. Atenção ao fechamento em 06–07/02/2027 (Ano-Novo Lunar)."
+  ],
+  "active": true
+}

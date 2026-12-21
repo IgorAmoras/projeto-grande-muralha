@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-859",
+  "name": {
+    "pt": "Museu da Mídia da Universidade de Comunicação da China (CUC)",
+    "en": "Media Museum of Communication University of China",
+    "zh": "中国传媒大学传媒博物馆",
+    "pinyin": "Zhōngguó Chuánméi Dàxué Chuánméi Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu universitário técnico em Pequim (Chaoyang) dedicado à história do rádio, televisão, cinema, transmissão analógica/digital e equipamentos de estúdio na China — com atenção crítica ao fechamento nas férias universitárias de inverno.",
+  "description": "Instalado no campus da Universidade de Comunicação da China (nº 1 Dingfuzhuang East Street, Chaoyang), o museu preserva transmissores de rádio históricos, câmeras cinematográficas e televisivas analógicas, mesas de edição, arquivos de radiodifusão estatal e equipamentos de comunicação de massa do século XX.",
+  "historical_context": "A CUC formou gerações de engenheiros de radiodifusão, cineastas e comunicadores chineses desde os anos 1950; seu museu funciona como arquivo material da infraestrutura audiovisual do país.",
+  "why_visit": "Acervo raro de engenharia de radiodifusão e cinema; porém exige verificação rigorosa de calendário acadêmico (fecha nos fins de semana, feriados e férias de inverno universitárias) e autorização de acesso ao campus.",
+  "personal_relevance": null,
+  "highlights": [
+    "Acervo técnico de transmissores de rádio, câmeras de TV/cinema e engenharia audiovisual chinesa",
+    "Alerta de calendário: fechado aos sábados, domingos, feriados e férias universitárias de inverno (crítico para fevereiro de 2027)",
+    "Acesso de visitantes externos sujeito a controle de portaria universitária ou agendamento de grupo"
+  ],
+  "categories": [
+    "cinema",
+    "technology",
+    "engineering",
+    "politics"
+  ],
+  "tags": [
+    "radiodifusao",
+    "cinema",
+    "universidade",
+    "acesso-restrito",
+    "ferias-inverno"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Segunda a sexta, 09:00–16:30 (última entrada 16:00); fechado fins de semana, feriados e férias universitárias.",
+    "closed_days": [
+      "sábado",
+      "domingo",
+      "feriados nacionais",
+      "férias acadêmicas de inverno/verão"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://mediamuseum.cuc.edu.cn",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Atenção: em fevereiro de 2027 pode estar fechado por férias universitárias de inverno; reabertura provável apenas no fim de fevereiro/início de março."
+    ],
+    "best_time": "Dia útil após o reinício do semestre letivo (final de fevereiro/início de março de 2027), confirmando antes pelo +86-10-65783703.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://mediamuseum.cuc.edu.cn/",
+      "title": "Communication University of China Media Museum — Official Hours & Access Policy",
+      "publisher": "Communication University of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-009 promovido em G2-B38. Classificado como restricted devido ao controle de campus para visitantes externos e fechamento nas férias de inverno."
+  ],
+  "active": true
+}

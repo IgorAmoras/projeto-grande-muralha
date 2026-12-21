@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-811",
+  "name": {
+    "pt": "Observatório Astronômico de Sheshan · Museu Astronômico de Xangai",
+    "en": "Shanghai Astronomical Museum (Sheshan Observatory)",
+    "zh": "上海天文博物馆（佘山天文台）",
+    "pinyin": "Shànghǎi Tiānwén Bówùguǎn (Shéshān Tiānwéntái)"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "No topo da colina oeste de Sheshan, o observatório histórico de 1900 abriga o telescópio refrator duplo francês de 40 cm ('Primeiro Telescópio do Extremo Oriente'), instrumentos meridianos e acervo de placas fotográficas celestes.",
+  "description": "Distinto do megamuseu contemporâneo de Lingang (SH-003), o Museu Astronômico de Sheshan preserva a instrumentação científica real do início do século XX. Sob a cúpula histórica do edifício principal encontra-se o telescópio refrator duplo de 40 cm (3 toneladas, fabricado na França em 1900–1901 e recentemente restaurado), que registrou as primeiras fotografias da Lua na China (1901), o eclipse solar de 1907 e duas passagens do cometa Halley (1910 e 1985). Veja também o círculo meridiano Prin de 1925 (usado na campanha internacional de longitudes), relógios astronômicos de precisão e o arquivo de placas de vidro fotográficas.",
+  "historical_context": "Fundado em 1900 por jesuítas franceses sobre o pico de West Sheshan (Songjiang) como primeiro observatório moderno da China equipado com grande cúpula e telescópio refrator, passou à Academia Chinesa de Ciências após 1949 e foi convertido em Museu Astronômico de Xangai em 2004.",
+  "why_visit": "Como a ótica de precisão e a cronometria mecânica de 1900 permitiram à China integrar campanhas internacionais de astrometria e longitude? Par histórico indispensável para o Museu de Astronomia de Xangai (SH-003) e o Observatório Antigo de Pequim (BJ-003).",
+  "personal_relevance": null,
+  "highlights": [
+    "Telescópio refrator duplo de 40 cm de 1900–1901 ('Primeiro Telescópio do Extremo Oriente')",
+    "Círculo meridiano Prin (1925), relógios de precisão e arquivo centenário de chapas fotográficas celestes",
+    "Edifício histórico de observatório no topo de West Sheshan (Songjiang)"
+  ],
+  "categories": [
+    "astronomy",
+    "science",
+    "engineering",
+    "technology",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "上海天文博物馆",
+    "佘山天文台",
+    "Songjiang",
+    "telescópio"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 12,
+    "maximum": 12,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Referência diária 8h30 às 16h30 (última entrada 16h).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": "https://www.sham.ac.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Acesso a pé pela trilha pavimentada do Parque Florestal de West Sheshan; confirmar eventual fechamento de manutenção ou mau tempo em fevereiro de 2027."
+    ],
+    "best_time": "Manhã em dia claro de inverno para combinar o observatório com a vista do topo de Sheshan.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.sham.ac.cn/",
+      "title": "上海天文博物馆官方网站",
+      "publisher": "Shanghai Astronomical Museum (SHAO, CAS)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context",
+        "cost",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Não confundir com SH-003 (Museu de Astronomia de Xangai em Lingang, Pudong): Sheshan fica no distrito de Songjiang (acesso via Metrô Linha 9 até Sheshan Station seguido de ônibus local ou táxi até West Sheshan).",
+    "Ingresso de referência: 12 CNY pago no local (muito menor e mais acessível que o megamuseu de Lingang).",
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+  ],
+  "active": true
+}

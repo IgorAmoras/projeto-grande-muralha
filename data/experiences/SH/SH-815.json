@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-815",
+  "name": {
+    "pt": "Museu de História Natural de Xangai",
+    "en": "Shanghai Natural History Museum",
+    "zh": "上海自然博物馆",
+    "pinyin": "Shànghǎi Zìrán Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Museu científico de referência instalado em edifício em espiral de náutilo projetado pela Perkins+Will no Parque de Esculturas de Jing'an, com cerca de 11 mil espécimes paleontológicos, biológicos e geológicos.",
+  "description": "Combina engenharia bioclimática (parede viva, átrio solar e fachada inspirada em estrutura celular) com dez áreas expositivas sobre origem do universo, evolução da vida, paleontologia chinesa e sistemas ecológicos.",
+  "historical_context": "Ramo do Museu de Ciência e Tecnologia de Xangai inaugurado em sua sede contemporânea de 45 mil m² no distrito de Jing'an em abril de 2015.",
+  "why_visit": "Integra arquitetura bioclimática premiada, paleontologia chinesa e museografia científica de grande escala no centro de Xangai.",
+  "personal_relevance": null,
+  "highlights": [
+    "Edifício em espiral de náutilo com fachada celular bioclimática da Perkins+Will",
+    "Cerca de 11 mil espécimes entre fósseis mesozoicos chineses, minerais e dioramas ecológicos",
+    "Integração direta com o Parque de Esculturas de Jing'an"
+  ],
+  "categories": [
+    "science",
+    "paleontology",
+    "geology",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "上海自然博物馆",
+    "Jingan",
+    "paleontologia",
+    "arquitetura"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.5,
+    "recommended": 4,
+    "deep_dive": 6
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 30,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.snhm.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ótimo programa interno para dias frios e chuvosos de fevereiro em Xangai."
+    ],
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.snhm.org.cn/",
+      "title": "上海自然博物馆官方网站 — 购票与参观指南",
+      "publisher": "Shanghai Natural History Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: 510 West Beijing Road, Jing'an (静安区北京西路510号). Metrô Linha 13, Estação Natural History Museum (自然博物馆站).",
+    "Compra nominal online com até 7 dias de antecedência (suporta passaporte; não há bilheteria presencial comum). Cinemas 4D pagos à parte.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

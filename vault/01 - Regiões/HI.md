@@ -10,5 +10,7 @@ Na costa de Hainan, antigos manuais de navegação e lançamentos espaciais ofer
 
 - [[HI-001|Museu do Mar do Sul da China em Tanmen]]
 - [[HI-002|Assistir a um lançamento espacial da orla pública de Wenchang]]
+- [[HI-810|Rua Histórica Qilou de Haikou e Cultura do Chá Laoba]]
+- [[HI-811|Centro de Ciência Espacial de Wenchang (Espaçoporto Orbital de Hainan)]]
 
 [[Portal|Voltar ao início]]

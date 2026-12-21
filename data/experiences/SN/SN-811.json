@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-811",
+  "name": {
+    "pt": "Museu de História de Shaanxi · Sede Qin-Han",
+    "en": "Shaanxi History Museum Qin-Han Branch",
+    "zh": "陕西历史博物馆秦汉馆",
+    "pinyin": "Shǎnxī Lìshǐ Bówùguǎn Qínhàn Guǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "SN",
+  "city_id": "qinhan-xixian",
+  "base_city_id": "xian",
+  "parent_id": null,
+  "summary": "Nova grande sede do Museu de História de Shaanxi dedicada exclusivamente às civilizações Qin e Han, erguida junto às ruínas de Xianyang em complexo arquitetônico de Zhang Jinqiu inspirado na Ursa Maior.",
+  "description": "Complementa a sede histórica de Xi'an (SN-004) com galerias monumentais sobre padronização estatal Qin, expansão da Rota da Seda Han, metalurgia, engenharia hidráulica, ciência e cosmologia imperial.",
+  "historical_context": "Inaugurada integralmente em 2024 na Cidade Nova de Qinhan (Xixian), adjacente às ruínas da antiga capital imperial Qin de Xianyang.",
+  "why_visit": "Permite mergulho aprofundado na primeira unificação imperial e na infraestrutura técnico-administrativa Qin–Han com menos congestionamento do que a sede central.",
+  "personal_relevance": null,
+  "highlights": [
+    "Exposição permanente dedicada exclusivamente à civilização Qin e Han",
+    "Arquitetura monumental de Zhang Jinqiu inspirada na constelação da Ursa Maior",
+    "Proximidade imediata com Han Yangling (SN-005) no corredor arqueológico de Xixian"
+  ],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "imperial",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "陕西历史博物馆秦汉馆",
+    "Qin",
+    "Han",
+    "Xixian"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.5,
+    "recommended": 4,
+    "deep_dive": 6
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo (horário de inverno tipicamente 9h30 às 17h; confirmar no canal oficial).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.sxhm.com/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Excelente alternativa ou complemento à sede principal de Xi'an no inverno."
+    ],
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.sxhm.com/",
+      "title": "陕西历史博物馆秦汉馆 — 预约及开放公告",
+      "publisher": "Shaanxi History Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Reserva independente da sede principal (SN-004): abre 5 dias antes às 17h30 via WeChat oficial do Museu de História de Shaanxi; requer passaporte original.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-830",
+  "name": {
+    "pt": "Ponte Marco Polo (Lugou), Fortaleza Wanping e Museu da Guerra de Resistência",
+    "en": "Marco Polo Bridge, Wanping Fortress and Museum of the War of Chinese People's Resistance Against Japanese Aggression",
+    "zh": "卢沟桥、宛平城与中国人民抗日战争纪念馆",
+    "pinyin": "Lúgōuqiáo, Wǎnpíngchéng yǔ Zhōngguó Rénmín Kàngrì Zhànzhēng Jìniànguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Conjunto histórico-militar em Fengtai unindo a ponte em arco de pedra da dinastia Jin (1189–1192) celebrada por Marco Polo, a cidadela murada Ming de Wanping (1640) e o principal museu nacional da Guerra Sino-Japonesa (1937–1945).",
+  "description": "Permite percorrer a ponte de 11 arcos com centenas de leões esculpidos em pedra, as muralhas de Wanping com marcas preservadas de estilhaços de 1937 e o amplo Museu da Guerra de Resistência, cujo diorama panorâmico e acervo documental cobrem o conflito iniciado pelo Incidente da Ponte Marco Polo em 7 de julho de 1937.",
+  "historical_context": "A ponte foi concluída em 1192 (dinastia Jin); a fortaleza Wanping em 1640 (dinastia Ming). O confronto de 7 de julho de 1937 no local marcou o início da guerra total sino-japonesa e da Segunda Guerra Mundial na Ásia.",
+  "why_visit": "Une engenharia de pontes medievais chinesas, fortificação Ming e o museu central de memória da Segunda Guerra Mundial na China, fora do circuito turístico convencional de Pequim.",
+  "personal_relevance": null,
+  "highlights": [
+    "Ponte Lugou (1189–1192) com 11 arcos de pedra e centenas de leões esculpidos",
+    "Fortaleza murada de Wanping (1640) com marcas de artilharia de 1937",
+    "Museu da Guerra de Resistência gratuito e SEM exigência de reserva para visitantes individuais"
+  ],
+  "categories": [
+    "military",
+    "politics",
+    "engineering",
+    "imperial"
+  ],
+  "tags": [
+    "museum",
+    "卢沟桥",
+    "抗日战争纪念馆",
+    "Fengtai",
+    "1937"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.5,
+    "recommended": 3.5,
+    "deep_dive": 5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Museu da Guerra de Resistência: 9h às 16h30 (última entrada 16h); Ponte Lugou no inverno (1 nov – 31 mar): 8h às 19h (museu da ponte 8h às 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais e datas comemorativas"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.1937china.com/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "A ponte é exposta ao vento de inverno; combinar a travessia rápida com a longa visita interna ao museu."
+    ],
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.1937china.com/",
+      "title": "中国人民抗日战争纪念馆 — 免预约参观公告与开放时间",
+      "publisher": "Museum of the War of Chinese People's Resistance Against Japanese Aggression",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Museu da Guerra de Resistência é gratuito e dispensa reserva prévia para indivíduos (apresentar passaporte na segurança); apenas o Salão do Diorama (半景画厅) pede reserva gratuita. A área da Ponte Lugou cobra ingresso separado (~20 CNY; confirmar valor vigente no local).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

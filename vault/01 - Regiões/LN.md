@@ -18,5 +18,10 @@ Da corte manchu às oficinas de Tiexi, o poder deixou marcas em pátios, trilhos
 - [[LN-008|Antiga prisão russo-japonesa de Lüshun]]
 - [[LN-009|Museu da Cultura das Artes Marciais de Dalian]]
 - [[LN-010|Memorial da Guerra da Coreia em Dandong]]
+- [[LN-810|Parque Cultural e Criativo 1905 · Antiga Fábrica de Máquinas Pesadas de Shenyang]]
+- [[LN-811|Parque Arqueológico e Museu de Niuheliang (Cultura Hongshan)]]
+- [[LN-812|Bonde Histórico Centenário Linha 201 de Dalian]]
+- [[LN-813|Mansão do Marechal Zhang (Zhang Xueliang) e Museu Financeiro de Shenyang]]
+- [[LN-814|Forte Norte de Dongjiguanshan e Sítios da Guerra Russo-Japonesa em Lüshun (Port Arthur)]]
 
 [[Portal|Voltar ao início]]

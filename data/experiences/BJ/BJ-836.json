@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-836",
+  "name": {
+    "pt": "Pista de Gelo Natural de Inverno de Shichahai (Qianhai e Houhai)",
+    "en": "Shichahai Winter Natural Ice Rink (Qianhai & Houhai)",
+    "zh": "北京什刹海冰场（前海与后海）",
+    "pinyin": "Běijīng Shíchàhǎi Bīngchǎng"
+  },
+  "entity_type": "event",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Clássico ritual de inverno do cotidiano pequinês sobre os lagos históricos congelados de Qianhai e Houhai, em meio aos hutongs e torres do Tambor e do Sino, com trenós de gelo, bicicletas no gelo e patinação de velocidade.",
+  "description": "Quando a camada de gelo natural dos lagos de Shichahai atinge estabilidade segura (>= 15 cm), o espelho d'água vira uma praça de inverno vibrante onde idosos patinadores de velocidade (no Houhai), famílias em cadeiras-trenó (bingche) e jovens em sessões noturnas iluminadas (Qianhai até 21h) celebram o frio de Pequim.",
+  "historical_context": "Tradição ligada aos exercícios militares no gelo ('bingxi') dos Oito Estandartes na dinastia Qing e popularizada como lazer urbano de massa em Pequim desde a década de 1950.",
+  "why_visit": "Experiência exclusivamente invernal (encerra normalmente em meados/fim de fevereiro conforme o degelo) que sintetiza a vida cotidiana dos hutongs de Pequim.",
+  "personal_relevance": null,
+  "highlights": [
+    "Sessão noturna iluminada no lago Qianhai até as 21h00",
+    "Pista de patinação de velocidade no lago Houhai (30–40 CNY + aluguel de patins 30 CNY)",
+    "Zona geral de trenós e bicicletas no gelo (100 CNY sem limite de tempo)"
+  ],
+  "categories": [
+    "snow",
+    "daily",
+    "popular",
+    "night",
+    "photography"
+  ],
+  "tags": [
+    "event",
+    "什刹海冰场",
+    "inverno",
+    "hutongs",
+    "Xicheng"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 30,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Qianhai: diariamente 8h00 às 21h00 (inclui sessão noturna); Houhai: diariamente 8h00 às 17h00 (sujeito às condições climáticas de gelo).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "ALERTA CLIMÁTICO: a pista depende da espessura do gelo (>= 15 cm) e costuma fechar em meados de fevereiro (logo após o Ano-Novo Lunar / início do degelo). Visitar preferencialmente nos primeiros dias de fevereiro de 2027 (07–14/02)."
+    ],
+    "best_time": "Fim de tarde em Qianhai para pegar o acendimento das luzes sobre o gelo.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.bjxch.gov.cn/",
+      "title": "什刹海冰场开放时间、分区票价与交通指南",
+      "publisher": "Xicheng District Government, Beijing",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "highlights"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Metrô Linha 8 (Estação Shichahai) ou Linha 6 (Beihai North) para Qianhai; Linha 2/19 (Jishuitan) para Houhai. Patinação de velocidade: 30 CNY (dia útil) / 40 CNY (fim de semana) + 30 CNY aluguel de patins (caução 200 CNY). Zona geral de trenós: 100 CNY.",
+    "Pendência de confirmação da data exata de encerramento do inverno 2027, mídia licenciada e coordenadas WGS84."
+  ],
+  "active": true
+}

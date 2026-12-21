@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-810",
+  "name": {
+    "pt": "Arquivo de Cinema de Hong Kong e Mostra de 25 Anos de Restauração",
+    "en": "Hong Kong Film Archive (HKFA)",
+    "zh": "香港電影資料館",
+    "pinyin": "Xiānggǎng Diànyǐng Zīliàoguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Instituição dedicada à preservação, restauração e exibição do patrimônio cinematográfico de Hong Kong em Sai Wan Ho, com exposição especial de 25º aniversário confirmada até 9 de maio de 2027.",
+  "description": "Visite a sala de exposições e o cinema de repertório em Sai Wan Ho (50 Lei King Road). Em fevereiro e março de 2027 estará em cartaz a mostra gratuita do 25º aniversário ('Treasure-Hunt Stories: A 25-Year Cinematic Journey' / 《香港電影資料館‧25搜影禮》, até 09/05/2027), que reconstrói em escala 1:1 um corredor de cofre climatizado de películas, uma parede de 4 metros de latas de filme e uma bancada real com ferramentas de conservação e restauração cinematográfica. Confira também a programação de sessões no cinema interno e o Centro de Recursos.",
+  "historical_context": "Inaugurado em 2001 sob gestão do Departamento de Lazer e Serviços Culturais (LCSD) de Hong Kong, o arquivo resgata, cataloga e restaura cópias em película, roteiros, cartazes e registros sonoros de uma das indústrias cinematográficas mais influentes da Ásia — do cinema cantonês clássico e das artes marciais à Nova Onda de Hong Kong. Esta ficha desenvolve as referências preliminares de research/drafts/HK-sources.json.",
+  "why_visit": "Como se resgatam e restauram fisicamente películas de nitrato e acetato espalhadas pela diáspora? Uma visão técnica rara sobre arquivística audiovisual, com exposição confirmada exatamente na janela de fevereiro–março de 2027.",
+  "personal_relevance": null,
+  "highlights": [
+    "Exposição gratuita de 25 anos ('25搜影禮') em cartaz até 09/05/2027",
+    "Recriação em escala 1:1 de cofre de películas, parede de latas de filme e bancada de restauração",
+    "Cinema de repertório e Centro de Recursos especializados em cinema de Hong Kong"
+  ],
+  "categories": [
+    "cinema",
+    "art",
+    "technology",
+    "society",
+    "popular"
+  ],
+  "tags": [
+    "museum",
+    "香港電影資料館",
+    "HKFA",
+    "Sai Wan Ho",
+    "restauração"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Segunda e quarta a domingo, 10h às 20h; fechado às terças (exceto feriados públicos) e nos dois primeiros dias do Ano-Novo Lunar (6 e 7 de fevereiro de 2027).",
+    "closed_days": [
+      "terça-feira, exceto feriados públicos",
+      "1º e 2º dias do Ano-Novo Lunar (6 e 7 de fevereiro de 2027)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Exposição de 25º aniversário anunciada até 09/05/2027, cobrindo toda a janela de fevereiro e início de março de 2027 (observando fechamento nos dias 6 e 7/02/2027 pelo Ano-Novo Lunar)."
+    ],
+    "best_time": "Quarta a sexta à tarde, combinando a mostra de restauração com eventual sessão no cinema do arquivo.",
+    "availability": "confirmed",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.filmarchive.gov.hk/en/web/hkfa/2026/25a-fa-exhib/pe-event-2026-25a-fa-exhib.html",
+      "title": "Treasure-Hunt Stories: A 25-Year Cinematic Journey - Hong Kong Film Archive",
+      "publisher": "Hong Kong Film Archive (LCSD)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.seasonality",
+        "visit.availability"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: 50 Lei King Road, Sai Wan Ho, Ilha de Hong Kong. MTR Island Line até Sai Wan Ho Station (Saída A), caminhada de 5 a 10 minutos.",
+    "Exposições gratuitas sem reserva; sessões especiais no cinema interno podem exigir retirada prévia de ingresso gratuito ou bilhete pago. Mostra complementar do 25º aniversário também anunciada no Hong Kong Heritage Museum (Sha Tin) até 29/03/2027.",
+    "Desenvolve referências levantadas em research/drafts/HK-sources.json.",
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+  ],
+  "active": true
+}

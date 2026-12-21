@@ -13,5 +13,7 @@ Os espaços da corte de Puyi, os estúdios de cinema e as oficinas de automóvei
 - [[JL-003|Antigos estúdios de cinema de Changchun]]
 - [[JL-004|Bonde cultural da linha 54 de Changchun]]
 - [[JL-005|Gelo nos galhos à margem do Songhua, em Jilin]]
+- [[JL-810|Museu de Jilin e Exposição da Chuva de Meteoritos de 1976]]
+- [[JL-811|Monte Changbai e Lago Vulcânico Tianchi no Inverno (Vertente Norte)]]
 
 [[Portal|Voltar ao início]]

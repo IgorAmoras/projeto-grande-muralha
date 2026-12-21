@@ -1,0 +1,734 @@
+{
+  "regions": [],
+  "cities": [],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-858",
+      "name": {
+        "pt": "Museu da Grande Muralha da China em Badaling (Nova Sede Reaberta em Outubro de 2026)",
+        "en": "China Great Wall Museum (Badaling — Reopened Oct 2026)",
+        "zh": "中国长城博物馆",
+        "pinyin": "Zhōngguó Chángchéng Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu nacional dedicado à engenharia militar, logística de fronteira e arqueologia da Grande Muralha da China, totalmente reconstruído e reaberto em 24 de outubro de 2026 em Badaling com entrada gratuita sem reserva e abertura às segundas-feiras (fecha às terças).",
+      "description": "Após mais de quatro anos de reconstrução integral iniciada em abril de 2022, a nova sede do Museu da Grande Muralha em Badaling reabriu em 24/10/2026 em fase operacional aberta ao público. O acervo analisa técnicas construtivas regionais (terra socada, pedra, tijolo Ming), sistemas de comunicação por torres de fumaça, armas de guarnição e a geopolítica das fronteiras norte.",
+      "historical_context": "Instituição de referência nacional sobre os sistemas defensivos lineares da China (Estados Combatentes, Qin, Han e Ming), renovada no contexto do Parque Cultural Nacional da Grande Muralha.",
+      "why_visit": "Novidade absoluta de final de 2026 para a viagem de fev–mar/2027: gratuito, sem reserva (limite de 4.000 visitantes/dia) e aberto às segundas-feiras (fecha às terças).",
+      "personal_relevance": null,
+      "highlights": [
+        "Nova sede integralmente reconstruída e reaberta em 24 de outubro de 2026",
+        "Aberto às segundas-feiras (fecha às terças-feiras), gratuito e sem reserva antecipada",
+        "Análise técnica de engenharia defensiva, logística de guarnição e sinalização militar"
+      ],
+      "categories": ["military", "engineering", "archaeology", "architecture"],
+      "tags": ["grande-muralha", "reabertura-2026", "aberto-segunda", "sem-reserva", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Quarta a segunda, 09:00–17:00 (última entrada 16:30).",
+        "closed_days": ["terça-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; limite diário de 4.000 visitantes por ordem de chegada na fase de operação inicial."],
+        "best_time": "Segunda-feira de manhã (quando outros museus de Pequim estão fechados), combinando com o trem suburbano S2 ou trem-bala Pequim Norte → Badaling.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.beijing.gov.cn/",
+          "title": "Beijing Municipal Government — China Great Wall Museum Reopening (Oct 24, 2026)",
+          "publisher": "Beijing Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-007 promovido em G2-B38. Portar passaporte original para triagem na catraca."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-859",
+      "name": {
+        "pt": "Museu da Mídia da Universidade de Comunicação da China (CUC)",
+        "en": "Media Museum of Communication University of China",
+        "zh": "中国传媒大学传媒博物馆",
+        "pinyin": "Zhōngguó Chuánméi Dàxué Chuánméi Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu universitário técnico em Pequim (Chaoyang) dedicado à história do rádio, televisão, cinema, transmissão analógica/digital e equipamentos de estúdio na China — com atenção crítica ao fechamento nas férias universitárias de inverno.",
+      "description": "Instalado no campus da Universidade de Comunicação da China (nº 1 Dingfuzhuang East Street, Chaoyang), o museu preserva transmissores de rádio históricos, câmeras cinematográficas e televisivas analógicas, mesas de edição, arquivos de radiodifusão estatal e equipamentos de comunicação de massa do século XX.",
+      "historical_context": "A CUC formou gerações de engenheiros de radiodifusão, cineastas e comunicadores chineses desde os anos 1950; seu museu funciona como arquivo material da infraestrutura audiovisual do país.",
+      "why_visit": "Acervo raro de engenharia de radiodifusão e cinema; porém exige verificação rigorosa de calendário acadêmico (fecha nos fins de semana, feriados e férias de inverno universitárias) e autorização de acesso ao campus.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acervo técnico de transmissores de rádio, câmeras de TV/cinema e engenharia audiovisual chinesa",
+        "Alerta de calendário: fechado aos sábados, domingos, feriados e férias universitárias de inverno (crítico para fevereiro de 2027)",
+        "Acesso de visitantes externos sujeito a controle de portaria universitária ou agendamento de grupo"
+      ],
+      "categories": ["cinema", "technology", "engineering", "politics"],
+      "tags": ["radiodifusao", "cinema", "universidade", "acesso-restrito", "ferias-inverno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Segunda a sexta, 09:00–16:30 (última entrada 16:00); fechado fins de semana, feriados e férias universitárias.",
+        "closed_days": ["sábado", "domingo", "feriados nacionais", "férias acadêmicas de inverno/verão"],
+        "reservation_required": true,
+        "reservation_url": "https://mediamuseum.cuc.edu.cn",
+        "foreign_visitor_access": "restricted",
+        "seasonality": ["Atenção: em fevereiro de 2027 pode estar fechado por férias universitárias de inverno; reabertura provável apenas no fim de fevereiro/início de março."],
+        "best_time": "Dia útil após o reinício do semestre letivo (final de fevereiro/início de março de 2027), confirmando antes pelo +86-10-65783703.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://mediamuseum.cuc.edu.cn/",
+          "title": "Communication University of China Media Museum — Official Hours & Access Policy",
+          "publisher": "Communication University of China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-009 promovido em G2-B38. Classificado como restricted devido ao controle de campus para visitantes externos e fechamento nas férias de inverno."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-829",
+      "name": {
+        "pt": "Estação Ferroviária Subterrânea de Futian (Maior Estação de Trem-Bala Subterrânea da Ásia)",
+        "en": "Futian Underground High-Speed Railway Station (Shenzhen)",
+        "zh": "福田站",
+        "pinyin": "Fútián Zhàn"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "GD",
+      "city_id": "shenzhen",
+      "base_city_id": "shenzhen",
+      "parent_id": null,
+      "summary": "Megaestrutura ferroviária totalmente subterrânea de 147.000 m² em três níveis sob o CBD de Futian (Shenzhen), integrando 8 trilhos de alta velocidade (ligação direta em ~14 min para Hong Kong West Kowloon) às Linhas 2, 3 e 11 do metrô.",
+      "description": "Escavada sob o cruzamento da Shennan Avenue com a Yitian Road, Futian é a maior estação subterrânea de trem-bala da Ásia e segunda do mundo em escala (atrás apenas da Grand Central de Nova York). Organiza-se em três subsolos contínuos (B1 baldeação multimodal com metrô; B2 saguão de embarque; B3 4 plataformas-ilha e 8 vias de alta velocidade) iluminados por poços de luz zenital e praças rebaixadas.",
+      "historical_context": "Inaugurada em dezembro de 2015 como peça-chave da linha expressa Guangzhou–Shenzhen–Hong Kong (XRL), exemplifica o urbanismo tridimensional de altíssima densidade da Grande Baía.",
+      "why_visit": "Fácil de experimentar organicamente ao cruzar entre Shenzhen e Hong Kong West Kowloon (~14 min de trem-bala), observando engenharia subterrânea multimodal em escala monumental.",
+      "personal_relevance": null,
+      "highlights": [
+        "147.000 m² totalmente subterrâneos em 3 níveis sob o centro financeiro de Shenzhen",
+        "Ligação direta em ~14 minutos de trem-bala até Hong Kong West Kowloon",
+        "Integração multimodal tridimensional com Metrô de Shenzhen Linhas 2, 3 e 11"
+      ],
+      "categories": ["engineering", "transport", "urbanism", "architecture"],
+      "tags": ["trem-bala", "estacao-subterranea", "shenzhen", "xrl", "engenharia-civil"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1.0,
+        "deep_dive": 1.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 68,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente acompanhando operação ferroviária e metroviária (~06:30–23:00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Integrar naturalmente no deslocamento Shenzhen ↔ Hong Kong West Kowloon.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Futian_railway_station",
+          "title": "Futian Railway Station — Underground Architecture & Multimodal Layout",
+          "publisher": "Wikipedia / XRL Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-068 promovido em G2-B38. Acesso gratuito aos saguões B1; passagem XRL Futian–Hong Kong West Kowloon ~68 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-835",
+      "name": {
+        "pt": "Balsa Pública de 2 CNY no Rio Huangpu (Linhas Dongjin e Dongfu · Bund ↔ Lujiazui)",
+        "en": "Shanghai Huangpu River 2 RMB Public Ferry (Dongjin & Dongfu Lines)",
+        "zh": "上海轮渡东金线（与东复线）",
+        "pinyin": "Shànghǎi Lúndù Dōngjīn Xiàn"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Travessia cotidiana de transporte público por 2 CNY no Rio Huangpu ligando o Bund (Puxi) aos arranha-céus de Lujiazui (Pudong) em 5–10 minutos, entregando do convés aberto superior a mesma vista de cruzeiros turísticos de 120–150 CNY.",
+      "description": "A Linha Dongjin (Terminal Jinling East Road ↔ Dongchang Road) opera das 07:00 às 18:30 com partidas a cada ~15 minutos, ideal para o pôr do sol sobre o skyline futurista de Pudong. Para a travessia noturna iluminada após 18:30, a vizinha Linha Dongfu (Fuxing East Road ↔ Dongchang Road) segue operando até cerca de 21:00 pela mesma tarifa de 2 CNY.",
+      "historical_context": "O sistema público de balsas do Rio Huangpu opera desde 1911 e foi durante décadas a principal artéria diária de trabalhadores entre Puxi e Pudong antes dos túneis e pontes modernos.",
+      "why_visit": "Combina cotidiano urbano autêntico, fotografia arquitetônica de nível cinematográfico (Bund neoclássico vs. Lujiazui cyberpunk) e custo simbólico de 2 CNY.",
+      "personal_relevance": null,
+      "highlights": [
+        "Tarifa pública de 2 CNY (cartão de transporte, QR Alipay/WeChat ou dinheiro)",
+        "Convés aberto no 2º andar com visão desobstruída do Bund e das torres de Lujiazui",
+        "Linha Dongjin até 18:30 (pôr do sol) e Linha Dongfu até ~21:00 (skyline noturno)"
+      ],
+      "categories": ["transport", "daily", "urbanism", "photography", "night"],
+      "tags": ["balsa-2-cny", "huangpu", "bund", "lujiazui", "skyline-noturno"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 0.75,
+        "deep_dive": 1.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 2,
+        "maximum": 4,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Linha Dongjin: 07:00–18:30 (~15 min intervalo); Linha Dongfu (noturna): até ~21:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Crepúsculo (~17:30–18:15 na Dongjin) ou noite (19:00–20:30 na Dongfu) para fotografar Lujiazui aceso.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://english.shanghai.gov.cn/",
+          "title": "Shanghai Municipal Government — Huangpu River Public Ferry (Dongjin & Dongfu Lines)",
+          "publisher": "Shanghai Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-044 promovido em G2-B38. 2 CNY por trecho (4 CNY ida e volta)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HK-820",
+      "name": {
+        "pt": "Bonde do Pico (Peak Tram — Engenharia Funicular de 1888, 6ª Geração)",
+        "en": "The Peak Tram (1888 Funicular Railway, 6th Generation)",
+        "zh": "山頂纜車",
+        "pinyin": "Shāndǐng Lǎnchē"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Primeiro sistema ferroviário funicular da Ásia (inaugurado em 1888) operando hoje com composições de 6ª geração em inclinação extrema de até 25,7° entre Central e o Victoria Peak, criando forte ilusão óptica de inclinação nos arranha-céus.",
+      "description": "Partindo do terminal reformado de Garden Road em Central, o funicular tracionado por cabo de aço vence cerca de 396 metros de desnível em 1,27 km, operando diariamente das 07:30 às 23:00 com frequência de 10–15 minutos. A 6ª geração ampliou a capacidade e as janelas panorâmicas superiores, preservando a engenharia de contrapeso funicular histórica.",
+      "historical_context": "Projetado pelo engenheiro escocês Alexander Findlay Smith e aberto em maio de 1888, revolucionou o acesso à montanha mais alta da Ilha de Hong Kong.",
+      "why_visit": "Marco clássico da engenharia ferroviária funicular combinado à vista panorâmica noturna mais emblemática da densidade vertical de Hong Kong.",
+      "personal_relevance": null,
+      "highlights": [
+        "Sistema funicular histórico em operação contínua desde 1888 (6ª geração modernizada)",
+        "Gradiente acentuado (até 25,7°) com efeito visual de inclinação dos arranha-céus de Mid-Levels",
+        "Operação diária estendida até 23:00 (HK$ 82 só ida / HK$ 116 ida e volta)"
+      ],
+      "categories": ["engineering", "transport", "urbanism", "photography", "night"],
+      "tags": ["funicular", "1888", "victoria-peak", "hong-kong"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 82,
+        "maximum": 182,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente 07:30–23:00 (frequência 10–15 min); Sky Terrace 428: 08:30–22:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": "https://www.thepeak.com.hk/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Subir ao entardecer ou manhã cedo; na volta pode-se descer a pé ou de ônibus 15 para evitar filas.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.thepeak.com.hk/",
+          "title": "The Peak Hong Kong — Peak Tram Hours & Ticket Prices",
+          "publisher": "The Peak Tramways Company",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-053 promovido em G2-B38. Somente Peak Tram: HK$ 82 ida / HK$ 116 ida e volta; combo com Sky Terrace 428: HK$ 146 / HK$ 182."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HK-821",
+      "name": {
+        "pt": "PMQ · Antigos Alojamentos de Policiais Casados (Modernismo Utilitário de 1951)",
+        "en": "PMQ (Former Police Married Quarters, 1951)",
+        "zh": "元創方 PMQ",
+        "pinyin": "Yuánchuàngfāng PMQ"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Conjunto modernista utilitário de 1951 em Central (dois blocos de 7 andares sobre as fundações de granito de 1889 da Central School, onde estudou Sun Yat-sen), revitalizado em 2014 como centro gratuito de design, ateliês independentes e patrimônio arquitetônico.",
+      "description": "Localizado no nº 35 da Aberdeen Street (Central/Sheung Wan), o PMQ preserva a estética funcionalista do pós-guerra — corredores externos contínuos, escadarias abertas e módulos habitacionais padronizados dos antigos alojamentos de policiais chineses — convertidos em estúdios de design, livrarias independentes e galerias, mantendo expostas no subsolo arqueológico as fundações originais de 1889 da Central School.",
+      "historical_context": "Edifício Histórico Grau 3 de Hong Kong: sobre o terreno da Central School (1889, alma mater de Sun Yat-sen), ergueram-se em 1951 os blocos Hollywood e Staunton, salvos da demolição imobiliária pela iniciativa Conserving Central.",
+      "why_visit": "Reconversão exemplar de arquitetura modernista de pós-guerra com acesso gratuito diário das 07:00 às 23:00, integrável à caminhada arquitetônica por Central/Tai Kwun.",
+      "personal_relevance": null,
+      "highlights": [
+        "Arquitetura modernista funcionalista de 1951 (blocos Hollywood e Staunton de 7 andares)",
+        "Fundações de granito expostas de 1889 da Central School (onde estudou Sun Yat-sen)",
+        "Entrada gratuita diariamente das 07:00 às 23:00 (ateliês e lojas ~12:00–19:00)"
+      ],
+      "categories": ["architecture", "art", "urbanism", "daily"],
+      "tags": ["modernismo-1951", "reconversao", "design-independente", "central", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Complexo aberto diariamente 07:00–23:00; estúdios e lojas ~12:00–19:00; cafés 09:00–23:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde (13:00–18:00) com todos os estúdios abertos, combinando com Tai Kwun nas proximidades.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.pmq.org.hk/",
+          "title": "PMQ Hong Kong — Heritage History & Opening Hours",
+          "publisher": "PMQ Management",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-047 promovido em G2-B38."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-811",
+      "name": {
+        "pt": "Estúdio de Cinema Ocidental de Zhenbeibu (Cenário de 'Sorgo Vermelho' em Fortalezas Ming-Qing)",
+        "en": "Zhenbeibu Western Film Studio (Yinchuan, Ningxia)",
+        "zh": "镇北堡西部影城",
+        "pinyin": "Zhènběibǎo Xībù Yǐngchéng"
+      },
+      "entity_type": "venue",
+      "region_id": "NX",
+      "city_id": "yinchuan",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Duas fortalezas de fronteira de terra batida das dinastias Ming e Qing nos arredores de Yinchuan (Ningxia) transformadas pelo escritor Zhang Xianliang em estúdio cinematográfico histórico — cenário de 'Sorgo Vermelho' (Zhang Yimou, 1987), 'New Dragon Gate Inn' e 'A Chinese Odyssey'.",
+      "description": "Localizado no distrito de Xixia (~40 min do centro de Yinchuan), o complexo preserva duas cidadelas militares reais de barro socado (Cidade Ming e Cidade Qing) e a Rua Velha de Yinchuan, onde mais de uma centena de filmes marcantes da Quinta Geração do cinema chinês e do cinema wuxia de Hong Kong foram rodados utilizando a aridez dramática das Montanhas Helan.",
+      "historical_context": "Erguidas originalmente como guarnições fronteiriças Ming-Qing contra incursões das estepes, as ruínas foram consagradas internacionalmente após a vitória de 'Sorgo Vermelho' (Zhang Yimou) no Festival de Berlim em 1988.",
+      "why_visit": "Interseção única entre arquitetura militar de terra batida da fronteira noroeste e história do cinema chinês autoral e wuxia, reforçando a cobertura de Ningxia (`NX`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Cenário real de 'Sorgo Vermelho' (Zhang Yimou, Urso de Ouro 1988), 'New Dragon Gate Inn' e 'A Chinese Odyssey'",
+        "Fortalezas militares autênticas de terra batida das dinastias Ming e Qing aos pés das Montanhas Helan",
+        "Acesso direto por 80 CNY (meia 40 CNY), aberto diariamente inclusive no inverno (09:00–17:00)"
+      ],
+      "categories": ["cinema", "architecture", "military", "photography"],
+      "tags": ["quinta-geracao", "zhang-yimou", "sorgo-vermelho", "ningxia", "terra-socada"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (01/11–15/04): 09:00–17:00; verão (16/04–15/10): 08:00–18:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; no inverno o frio seco do deserto reduz muito o fluxo de turistas."],
+        "best_time": "Manhã ensolarada de inverno com luz oblíqua sobre as muralhas de barro.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.travelchinaguide.com/",
+          "title": "Zhenbeibu Western Film Studio — Hours, Tickets & Filmography",
+          "publisher": "TravelChinaGuide / Qunar",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-231 promovido em G2-B38. Ingresso adulto 80 CNY (meia 40 CNY estudantes; gratuito 60+)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-820",
+      "name": {
+        "pt": "Museu Marítimo Jianchuan de Chongqing (Contratorpedeiro 166 'Zhuhai' no Rio Yangtzé)",
+        "en": "Chongqing Jianchuan Maritime Museum (Type 051 Destroyer 166 'Zhuhai')",
+        "zh": "重庆建川海疆博物馆（166驱逐舰）",
+        "pinyin": "Chóngqìng Jiànchuān Hǎijiāng Bówùguǎn (166 Qūzhújiàn)"
+      },
+      "entity_type": "museum",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Contratorpedeiro lança-mísseis Tipo 051 'Zhuhai' (casco 166, da era final da Guerra Fria, desativado em 2020) rebocado rio acima pelo Yangtzé até o interior montanhoso de Chongqing e aberto integralmente à visitação diurna e noturna.",
+      "description": "Ancorado em Jiubin Road (distrito de Jiulongpo, próximo à Estação Xiejiawan da Linha 2), o navio de guerra de 132 metros permite percorrer convés de mísseis, canhões navais, ponte de comando, centro de operações de combate (CIC) e alojamentos originais. Possui ingresso combinado (70–78 CNY) com o vizinho Complexo de Museus em Abrigos Antiaéreos Jianchuan (`CQ-801`).",
+      "historical_context": "Comissionado em 1991 como o último e mais avançado contratorpedeiro da classe Tipo 051 (Luda) construído pela China, realizou viagens diplomáticas históricas às Américas antes de ser transformado em navio-museu em Chongqing em 2021.",
+      "why_visit": "Visitar um contratorpedeiro real de guerra no meio de uma metrópole interiorana a 1.500 km do mar — inclusive em sessão noturna (18:00–22:00) — e combinar no mesmo bilhete com os bunkers antiaéreos Jianchuan.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acesso interno real à ponte de comando, centro de combate (CIC), canhões e conveses do Contratorpedeiro 166",
+        "Sessão noturna disponível (18:00–22:00 por 40 CNY) com o navio iluminado no Rio Yangtzé",
+        "Ingresso combinado (70–78 CNY) com o Complexo de Abrigos Antiaéreos Jianchuan (CQ-801)"
+      ],
+      "categories": ["military", "engineering", "cold_war", "technology", "night"],
+      "tags": ["contratorpedeiro-166", "navio-museu", "jianchuan", "guerra-fria", "chongqing"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 78,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diurno: 09:00–17:30 (bilheteria até 16:30, entrada até 17:00); noturno (navio 166): 18:00–22:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Combinar à tarde com o Complexo de Bunkers Jianchuan (CQ-801) e encerrar no Contratorpedeiro 166 ao anoitecer.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.jc-museum.cn/",
+          "title": "Jianchuan Museum — Chongqing Maritime Museum (166 Destroyer) Hours & Tickets",
+          "publisher": "Jianchuan Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-094 promovido em G2-B38. Diurno 50 CNY; noturno 40 CNY; combo com Complexo Jianchuan (CQ-801) 70–78 CNY."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-191",
+      "origin": "CQ-820",
+      "target": "CQ-801",
+      "kind": "nearby",
+      "note": "Operados conjuntamente pelo grupo Jianchuan em Jiulongpo com ingresso combinado (70–78 CNY), unindo os abrigos antiaéreos da fábrica militar (CQ-801) ao Contratorpedeiro 166."
+    },
+    {
+      "id": "rel-gem02-192",
+      "origin": "GD-829",
+      "target": "HE-812",
+      "kind": "same_theme",
+      "note": "Duas obras-primas da engenharia ferroviária de alta velocidade chinesa (estação subterrânea de Futian e estação solar de Xiong'an)."
+    },
+    {
+      "id": "rel-gem02-193",
+      "origin": "HK-821",
+      "target": "SH-834",
+      "kind": "same_theme",
+      "note": "Exemplos premiados de reconversão adaptativa do século XX (modernismo de 1951 em Hong Kong e cinturão industrial de Yangpu em Xangai)."
+    }
+  ],
+  "clusters": []
+}

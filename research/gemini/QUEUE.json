@@ -1,0 +1,476 @@
+{
+  "operation": "GEM-02",
+  "checkpoint": "G2-C33",
+  "reserved_range": "810-899 por região (provisório, validado sem colisão com C021 e GEM-01)",
+  "reserved_prefixes": [
+    "rel-gem02-",
+    "group-gem02-"
+  ],
+  "tasks": [
+    {
+      "id": "G2-B01",
+      "theme": "Guerra Fria, arquitetura socialista, cinema nacional, bibliotecas e engenharia de pontes",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "BJ-810",
+        "BJ-811",
+        "TJ-810",
+        "HB-810",
+        "SH-810",
+        "SD-810",
+        "BJ-812"
+      ]
+    },
+    {
+      "id": "G2-B02",
+      "theme": "IA/robótica em Shenzhen, arquitetura crítica em Hangzhou, fauna de inverno, Rota da Seda Han e cinema de HK",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "GD-810",
+        "GD-811",
+        "ZJ-810",
+        "HL-810",
+        "GS-810",
+        "HK-810",
+        "SN-810"
+      ]
+    },
+    {
+      "id": "G2-B03",
+      "theme": "Confucionismo estatal, evento Ano-Novo Lunar 2027 (Ditan), paleontologia IVPP, astronomia Sheshan, subcultura Chengdu, arte Chongqing e Museu Provincial de Guizhou",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "BJ-813",
+        "BJ-814",
+        "BJ-815",
+        "SC-810",
+        "SH-811",
+        "CQ-810",
+        "GZ-810"
+      ]
+    },
+    {
+      "id": "G2-B04",
+      "theme": "Academias Song, música Nanyin, leilão eletrônico de flores KIFA, esculturas Song Jinci, taoismo Quanzhen, Grande Baía e aves migratórias",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "HA-810",
+        "FJ-810",
+        "YN-810",
+        "SX-810",
+        "BJ-816",
+        "GD-812",
+        "YN-811"
+      ]
+    },
+    {
+      "id": "G2-B05",
+      "theme": "Expansão das 4 regiões ausentes em C021: Qinghai (QH), Xinjiang (XJ), Mongólia Interior (NM) e Tibete (XZ)",
+      "status": "done",
+      "count": 8,
+      "ids": [
+        "QH-810",
+        "QH-811",
+        "XJ-810",
+        "XJ-811",
+        "NM-810",
+        "NM-811",
+        "XZ-810",
+        "XZ-811"
+      ]
+    },
+    {
+      "id": "G2-B06",
+      "theme": "Liaoning, Jilin, Guangxi, Anhui, Hainan e Macau: reconversão industrial, meteorito de Jilin, palácio Ming, qilou e patrimônio macaense",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "LN-810",
+        "JL-810",
+        "GX-810",
+        "AH-810",
+        "HI-810",
+        "MO-810"
+      ]
+    },
+    {
+      "id": "G2-B08",
+      "theme": "Patrimônio industrial nacional: Siderúrgica de Hanyang, Hanyangzao, Eastern Suburb Memory, Daqing Oilfield, Today Art Museum e Red Brick Art Museum",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "HB-811",
+        "HB-812",
+        "SC-811",
+        "HL-811",
+        "BJ-817",
+        "BJ-818"
+      ]
+    },
+    {
+      "id": "G2-B09",
+      "theme": "Guerra Fria, Terceira Frente, cibernética (Qian Xuesen), túneis de Jiaozhuanghu, ciência e ferrovia/metrô",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "SC-812",
+        "SH-812",
+        "BJ-819",
+        "BJ-820",
+        "SH-813",
+        "BJ-821"
+      ]
+    },
+    {
+      "id": "G2-B10",
+      "theme": "Modernismo socialista (Chongqing 1954, Xangai 1955), urbanismo noturno, Taijiquan Chenjiagou, ópera Zhengyici, Maijishan e Marquês de Haihun",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "CQ-811",
+        "SH-814",
+        "CQ-812",
+        "HA-811",
+        "BJ-822",
+        "GS-811",
+        "JX-810"
+      ]
+    },
+    {
+      "id": "G2-B11",
+      "theme": "Gastronomia Shunde, mercados Panjiayuan/Kaifeng, vulcanismo de inverno Changbaishan/Wudalianchi, Librairie Avant-Garde e Museu dos Jardins",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "GD-813",
+        "BJ-823",
+        "HA-812",
+        "JL-811",
+        "HL-812",
+        "JS-810",
+        "BJ-824"
+      ]
+    },
+    {
+      "id": "G2-B12",
+      "theme": "Grandes museus cívicos e acadêmicos: NAMOC, Tsinghua, Museu Nacional da China, História Natural Xangai, Seda Hangzhou e Shaanxi Qin-Han",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-825",
+        "BJ-826",
+        "BJ-827",
+        "SH-815",
+        "ZJ-811",
+        "SN-811"
+      ]
+    },
+    {
+      "id": "G2-B13",
+      "theme": "Arquitetura sino-soviética (Centro de Exposições Pequim), modernismo científico (Planetário 1957, Ilha da Ciência/EAST), Wuhan Univ., The Mills, HK Railway e West Bund/TANK",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "BJ-828",
+        "BJ-829",
+        "HB-813",
+        "HK-811",
+        "HK-812",
+        "AH-811",
+        "SH-816"
+      ]
+    },
+    {
+      "id": "G2-B14",
+      "theme": "Arqueologia neolítica (Hemudu, Banpo, Niuheliang) e marcos político-militares (Whampoa, Zunyi, Palácio Presidencial Nanquim, Ponte Marco Polo)",
+      "status": "done",
+      "count": 7,
+      "ids": [
+        "ZJ-812",
+        "GD-814",
+        "GZ-811",
+        "JS-811",
+        "BJ-830",
+        "SN-812",
+        "LN-811"
+      ]
+    },
+    {
+      "id": "G2-B15",
+      "theme": "Universidades históricas (PKU, Xiamen), Biblioteca Xangai Leste e filosofia/budismo (Yonghegong, Mosteiro Labrang, Templo Famen)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-831",
+        "BJ-832",
+        "SH-817",
+        "FJ-811",
+        "GS-812",
+        "SN-813"
+      ]
+    },
+    {
+      "id": "G2-B16",
+      "theme": "Urbanismo cyberpunk noturno (Huaguoyuan Guiyang), casa de chá Jiaotong e circuito nacional de música independente (School Bar/DDC, VOX, OCT-LOFT B10, Yuyintang)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "GZ-812",
+        "CQ-813",
+        "BJ-833",
+        "HB-814",
+        "GD-815",
+        "SH-818"
+      ]
+    },
+    {
+      "id": "G2-B17",
+      "theme": "Teatro/ópera tradicional (Marionetes Quanzhou, Qinqiang Yisushe, NCPA) e gastronomia/antropologia alimentar (Super Wenheyou, Wuhan guozao, Shantou Qilou/Gongfu Tea)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "FJ-812",
+        "SN-814",
+        "BJ-834",
+        "HN-810",
+        "HB-815",
+        "GD-816"
+      ]
+    },
+    {
+      "id": "G2-B18",
+      "theme": "Fauna, zonas úmidas e geologia de inverno: Zhalong (grous na neve), Lago Poyang, Grande Cânion de Enshi, Cachoeira Hukou congelada, Xishuangbanna CAS e Mai Po Ramsar",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "HL-813",
+        "JX-811",
+        "HB-816",
+        "SX-811",
+        "YN-812",
+        "HK-813"
+      ]
+    },
+    {
+      "id": "G2-B19",
+      "theme": "Rota da Seda (Jiaohe/Karez, Kizil, Leitai, Museu de Ningxia) e festivais de lanternas confirmados para 2027 (Qinhuai 41ª ed., Muralha de Xi'an)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "XJ-812",
+        "XJ-813",
+        "GS-813",
+        "NX-810",
+        "JS-812",
+        "SN-815"
+      ]
+    },
+    {
+      "id": "G2-B20",
+      "theme": "Infraestrutura obscura (Museus da Água de Pequim 1908 e Xangai 1883), Dafen Oil Painting Village, Pista de Gelo Shichahai, Casa de Porcelana Tianjin e Lam Tsuen/Che Kung 2027",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-835",
+        "SH-819",
+        "GD-817",
+        "BJ-836",
+        "TJ-811",
+        "HK-814"
+      ]
+    },
+    {
+      "id": "G2-B21",
+      "theme": "Fotografia contemporânea (Three Shadows), Museu Postal Xangai 1924, patrimônio ferroviário (Guangzhou, Jiaoji Jinan, Bonde 201 Dalian) e A4 Art Museum Chengdu",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-837",
+        "SH-820",
+        "GD-818",
+        "SD-811",
+        "LN-812",
+        "SC-813"
+      ]
+    },
+    {
+      "id": "G2-B22",
+      "theme": "Arquitetura Song (Longxing Zhengding), geografia revolucionária (Xibaipo, Jinggangshan), Livraria 24h Sanlian Taofen, Universidade Sun Yat-sen e Carste de Wulong",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "HE-810",
+        "HE-811",
+        "JX-812",
+        "BJ-838",
+        "GD-819",
+        "CQ-814"
+      ]
+    },
+    {
+      "id": "G2-B23",
+      "theme": "Sistemas dinâmicos e aeroespacial: Amortecedor 1.000 t da Shanghai Tower (125F), Museu da Aviação Xiaotangshan, Museu Sci-Fi Chengdu, Auto Pequim, Luzes Futian e Museu Aeroespacial CALT",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "SH-821",
+        "BJ-839",
+        "SC-814",
+        "BJ-840",
+        "GD-820",
+        "BJ-841"
+      ]
+    },
+    {
+      "id": "G2-B24",
+      "theme": "Cinemateca Nacional (Xiaoxitian), Grand Cinema Art Déco 1933, Museu de Suzhou (I. M. Pei), Capital Shang Zhengzhou, Lingyin gratuito (dez/2025) e Shamian/Yongqing Fang/Bruce Lee",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-842",
+        "SH-822",
+        "JS-813",
+        "HA-813",
+        "ZJ-813",
+        "GD-821"
+      ]
+    },
+    {
+      "id": "G2-B25",
+      "theme": "Eventos 2027 (Yuexiu Lanterns, Zhaolin Ice Lanterns, Longtan Temple Fair) e tríade de Pavilhões de Planejamento Urbano (Pequim, Xangai, Chongqing)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "GD-822",
+        "HL-814",
+        "BJ-843",
+        "BJ-844",
+        "SH-823",
+        "CQ-815"
+      ]
+    },
+    {
+      "id": "G2-B26",
+      "theme": "Museu do PCC (sem reserva), Armazém Sihang 1937, Mausoléu Sun Yat-sen, Residência Alemã Qingdao 1907, Pandas de Wolong na neve e Garganta do Salto do Tigre",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-845",
+        "SH-824",
+        "JS-814",
+        "SD-812",
+        "SC-815",
+        "YN-813"
+      ]
+    },
+    {
+      "id": "G2-B27",
+      "theme": "Bibliotecas robóticas de nova geração (Shenzhen Norte e Pequim Snøhetta) e grandes museus gratuitos (Xangai Leste, Zhejiang Zhijiang, Artes e Ofícios Pequim, Ciência Sichuan)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "GD-823",
+        "BJ-846",
+        "SH-825",
+        "ZJ-814",
+        "BJ-847",
+        "SC-816"
+      ]
+    },
+    {
+      "id": "G2-B28",
+      "theme": "Órgão de tubos de Gulangyu, chá matinal de Yangzhou, Ano Chinês de Pingyao 2027, Sanjie Liangxiang/Laoyoufen Nanning, Três Pagodes de Dali e Mansão Zhang Xueliang",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "FJ-813",
+        "JS-815",
+        "SX-812",
+        "GX-811",
+        "YN-814",
+        "LN-813"
+      ]
+    },
+    {
+      "id": "G2-B29",
+      "theme": "Museus abertos às segundas e grandes sínteses: Museu da Capital (sem reserva), Museu de Tianjin, Primeira Escola Normal Hunan, Museu Univ. Sichuan, Museu Marítimo Lingang e Museu de Guangdong",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-848",
+        "TJ-812",
+        "HN-811",
+        "SC-817",
+        "SH-826",
+        "GD-824"
+      ]
+    },
+    {
+      "id": "G2-B30",
+      "theme": "Meixihu Zaha Hadid, Museu das Três Gargantas (sem reserva), Museu de Yunnan, Museu de Gansu, Museu Geológico da China (1916) e World Expo Museum Xangai",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "HN-812",
+        "CQ-816",
+        "YN-815",
+        "GS-814",
+        "BJ-849",
+        "SH-827"
+      ]
+    },
+    {
+      "id": "G2-B31",
+      "theme": "Geografia literária de Lu Xun (Pequim e Xangai/Uchiyama), Museu de Ningbo (Wang Shu), Seis Dinastias Nanquim, Alfândega Jianghan Wuhan e Defesa Costeira HK",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-850",
+        "SH-828",
+        "ZJ-815",
+        "JS-816",
+        "HB-817",
+        "HK-815"
+      ]
+    },
+    {
+      "id": "G2-B32",
+      "theme": "Sanfang Qixiang Fuzhou, Imagem Contemporânea Chengdu, Templo do Céu e Palácio de Verão no inverno, Rockbund Art Museum gratuito (mai/2025) e Museu de Arte de Macau",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "FJ-814",
+        "SC-818",
+        "BJ-851",
+        "BJ-852",
+        "SH-829",
+        "MO-811"
+      ]
+    },
+    {
+      "id": "G2-B33",
+      "theme": "Acústica/metalurgia (Templo do Grande Sino 1420), Palácio de Arte da China, SWCAC Fumihiko Maki, Torre da Garça Amarela noturna, Grutas 3D Tianlongshan e Tai Kwun (Herzog & de Meuron)",
+      "status": "done",
+      "count": 6,
+      "ids": [
+        "BJ-853",
+        "SH-830",
+        "GD-825",
+        "HB-818",
+        "SX-813",
+        "HK-816"
+      ]
+    },
+    {
+      "id": "G2-B07",
+      "theme": "Enriquecimento de mídia licenciada (Wikimedia Commons) e coordenadas WGS84 para as fichas GEM-02 em ambiente sem bloqueio HTTPS",
+      "status": "deferred_vpn_blocker",
+      "count": 0,
+      "ids": []
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "xichang",
+      "name": "Xichang",
+      "zh": "西昌",
+      "region_id": "SC"
+    },
+    {
+      "id": "huangshi",
+      "name": "Huangshi",
+      "zh": "黄石",
+      "region_id": "HB"
+    },
+    {
+      "id": "zhuzhou",
+      "name": "Zhuzhou",
+      "zh": "株洲",
+      "region_id": "HN"
+    },
+    {
+      "id": "golmud",
+      "name": "Golmud",
+      "zh": "格尔木",
+      "region_id": "QH"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "AH-812",
+      "name": {
+        "pt": "Museu Histórico da Universidade de Ciência e Tecnologia da China (USTC · Hefei)",
+        "en": "USTC University History Museum (Hefei)",
+        "zh": "中国科学技术大学校史馆",
+        "pinyin": "Zhōngguó Kēxué Jìshù Dàxué Xiàoshǐguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "AH",
+      "city_id": "hefei",
+      "base_city_id": "hefei",
+      "parent_id": null,
+      "summary": "Museu histórico da principal universidade científica chinesa (fundada em 1958 em Pequim por Qian Xuesen e Guo Yonghuai e transferida para Hefei em 1970), documentando o programa nuclear/espacial 'Duas Bombas, Um Satélite' e a física quântica contemporânea.",
+      "description": "Localizado no Campus Leste da USTC em Hefei, o museu reúne arquivos científicos originais, cadernos de pesquisa, instrumentos de laboratório e a trajetória da geração fundadora da ciência chinesa moderna até os avanços recentes em computação quântica e ciência da informação.",
+      "historical_context": "Criada em 1958 pela Academia Chinesa de Ciências sob liderança intelectual de Qian Xuesen (pioneiro da cibernética e engenharia aeroespacial) e transferida para Hefei durante a Revolução Cultural em 1970.",
+      "why_visit": "Memória científica singular ligada diretamente a Qian Xuesen, cibernética e física moderna — porém exige convite ou anfitrião interno para ingresso de visitantes externos no campus.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acervo dedicado a Qian Xuesen, Guo Yonghuai e à história da física/computação na China",
+        "Horário peculiar: abre seg/qua/sex 14:00–17:30 e sáb/dom 09:30–17:30 (fecha terças e quintas)",
+        "Acesso ao campus restrito a visitantes com convite/registro via docente, estudante ou departamento anfitrião"
+      ],
+      "categories": ["science", "technology", "cold_war", "politics"],
+      "tags": ["qian-xuesen", "ustc", "hefei", "acesso-restrito", "historia-da-ciencia"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Seg/Qua/Sex 14:00–17:30 (última entrada 17:00); Sáb/Dom 09:30–17:30.",
+        "closed_days": ["terça-feira", "quinta-feira"],
+        "reservation_required": true,
+        "reservation_url": "https://www.ustc.edu.cn/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": ["Ano inteiro (conferir funcionamento nas férias universitárias de inverno em fevereiro)."],
+        "best_time": "Visitar apenas com convite/anfitrião acadêmico pré-combinado (+86-551-63607293).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ustc.edu.cn/",
+          "title": "University of Science and Technology of China — University History Museum Hours & Campus Access",
+          "publisher": "USTC",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-184 promovido em G2-B39. Classificado como restricted: campus não permite entrada espontânea de turistas sem anfitrião interno."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-819",
+      "name": {
+        "pt": "Centro de Lançamento de Satélites de Xichang (Base Espacial — Acesso Restrito)",
+        "en": "Xichang Satellite Launch Center",
+        "zh": "西昌卫星发射中心",
+        "pinyin": "Xīchāng Wèixīng Fāshè Zhōngxīn"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "SC",
+      "city_id": "xichang",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Histórica base militar espacial nas montanhas de Liangshan (Sichuan), ativa desde 1984 nos programas Longa Marcha, BeiDou e missões lunares Chang'e — mantida no atlas com alerta crítico de fechamento geral para portadores de passaporte estrangeiro.",
+      "description": "Localizada no município de Zeyuan (condado de Mianning, ~60 km a noroeste de Xichang), a base abriga plataformas de lançamento, torres umbilicais e centro de comando responsáveis pela maior parte dos lançamentos geoestacionários chineses. Embora receba visitas turísticas domésticas mediante agências autorizadas fora de janelas de missão, a base militar é em regra fechada a estrangeiros.",
+      "historical_context": "Construída a partir de 1970 no contexto estratégico da Terceira Frente (interior montanhoso de difícil alcance aéreo), entrou em operação em 1984 e tornou-se o principal espaçoporto interior da China.",
+      "why_visit": "Registro documental fundamental da infraestrutura aeroespacial da Terceira Frente; para visitantes estrangeiros, recomenda-se priorizar o Centro de Ciência Espacial de Wenchang (HI-811) ou museus aeroespaciais abertos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Principal espaçoporto interior da China (Terceira Frente, programa BeiDou e missões lunares)",
+        "Alerta crítico: base militar ativa geralmente interditada a portadores de passaporte estrangeiro",
+        "Fechamentos repentinos mesmo para visitantes domésticos em períodos de montagem ou lançamento"
+      ],
+      "categories": ["engineering", "technology", "cold_war", "military"],
+      "tags": ["espacoporto", "terceira-frente", "acesso-restrito", "aeroespacial"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Visitas domésticas ~08:30–17:00 sujeitas a bloqueios por agenda de lançamentos; estrangeiros em regra não admitidos.",
+        "closed_days": ["períodos de preparação e lançamento de foguetes"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": ["Restrito a cidadãos chineses salvo autorização institucional excepcional."],
+        "best_time": "Não planejar visita espontânea com passaporte estrangeiro; considerar Wenchang (HI-811) como alternativa.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
+          "title": "Xichang Satellite Launch Center — History & Restricted Military Access",
+          "publisher": "Wikipedia / Travel Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-103 promovido em G2-B39 com documentação explícita de restrição para estrangeiros."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-822",
+      "name": {
+        "pt": "Parque Nacional da Mina de Ferro de Daye (Maior Cratera de Mineração a Céu Aberto da Ásia)",
+        "en": "Huangshi National Mine Park (Daye Iron Mine)",
+        "zh": "黄石国家矿山公园（亚洲第一天坑）",
+        "pinyin": "Huángshí Guójiā Kuàngshān Gōngyuán"
+      },
+      "entity_type": "geological_site",
+      "region_id": "HB",
+      "city_id": "huangshi",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Primeiro parque nacional de patrimônio mineiro da China (Huangshi, ~1h de Wuhan), centrado na colossal cratera em terraços da Mina de Ferro de Daye (444 m de profundidade — 'Cratera nº 1 da Ásia'), cuja extração metalúrgica remonta à Dinastia Han e alimentou a Siderúrgica de Hanyang.",
+      "description": "Em operação moderna desde 1890 sob Zhang Zhidong (que integrou Daye, Hanyang e Pingxiang no primeiro complexo siderúrgico moderno da Ásia) e explorada artesanalmente desde 226 d.C., a mina criou uma paisagem industrial monumental em anéis concêntricos de rocha e vegetação reflorestada sobre rejeitos, acompanhada de museu de engenharia mineral e maquinário pesado preservado.",
+      "historical_context": "Eixo histórico da industrialização pesada chinesa desde o Movimento de Autofortalecimento Qing (1890) até o Primeiro Plano Quinquenal da RPC (1950s); primeiro National Mine Park da China.",
+      "why_visit": "Paisagem pós-industrial de escala geológica rara no mundo, facilmente combinada em bate-volta desde Wuhan com o Museu Zhang Zhidong / Siderúrgica de Hanyang (`HB-811`).",
+      "personal_relevance": null,
+      "highlights": [
+        "Cratera monumental em terraços de 444 m de profundidade ('Cratera nº 1 da Ásia')",
+        "Mais de 1.700 anos de história metalúrgica ligados à Siderúrgica de Hanyang (1890)",
+        "Aberto diariamente (08:30–17:30) com ingresso acessível (~40–45 CNY)"
+      ],
+      "categories": ["industry", "geology", "engineering", "photography"],
+      "tags": ["mineracao", "siderurgia", "daye", "hubei", "paisagem-industrial"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 45,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente, 08:30–17:30 (última entrada 17:00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã ou tarde ensolarada de inverno para nitidez máxima na borda da cratera.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.huangshi.gov.cn/",
+          "title": "Huangshi Municipal Government — Huangshi National Mine Park (Daye Iron Mine)",
+          "publisher": "Huangshi Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-117 promovido em G2-B39. Ingresso adulto 40–45 CNY; meia 20 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-821",
+      "name": {
+        "pt": "Raffles City Chongqing · Passarela Horizontal Crystal a 250 m (Moshe Safdie)",
+        "en": "Raffles City Chongqing — The Crystal Skybridge Exploration Deck",
+        "zh": "重庆来福士探索舱",
+        "pinyin": "Chóngqìng Láifúshì Tànsuǒcāng"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Arranha-céu horizontal de 300 metros de comprimento suspenso a 250 m de altura sobre quatro torres curvas na confluência dos rios Yangtzé e Jialing (Chaotianmen), projetado por Moshe Safdie com mirante panorâmico de 270° e piso de vidro.",
+      "description": "Inaugurado na ponta histórica de Chaotianmen (nº 8 Jiesheng Street, Metrô Linha 1 Chaotianmen), o complexo de oito torres curvas sustenta no 47º andar 'The Crystal' — uma viga habitada de aço e vidro de 12.000 toneladas com jardins elevados, plataforma de observação (Exploration Deck) e a passarela externa com arnês Cloud Walk a 250 m sobre o encontro das águas barrentas do Yangtzé com o verde do Jialing.",
+      "historical_context": "Concluído em 2019–2020 como marco da reconfiguração hipermoderna de Chaotianmen, inspirando-se formalmente nas velas dos barcos tradicionais do Yangtzé.",
+      "why_visit": "Obra estrutural espetacular de engenharia de grande vão em altura e ponto privilegiado para observar o anoitecer cyberpunk de Chongqing sobre a confluência dos dois rios.",
+      "personal_relevance": null,
+      "highlights": [
+        "Arranha-céu horizontal 'The Crystal' de 300 m suspenso a 250 m sobre quatro torres",
+        "Mirante de 270° e piso de vidro sobre a confluência dos rios Yangtzé e Jialing",
+        "Aberto diariamente até 22:00 (última entrada 21:15; ingresso ~120 CNY / combo Cloud Walk ~198 CNY)"
+      ],
+      "categories": ["architecture", "engineering", "urbanism", "night", "photography"],
+      "tags": ["moshe-safdie", "skybridge", "chaotianmen", "cyberpunk", "engenharia-estrutural"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 120,
+        "maximum": 220,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente, 10:00–22:00 (última entrada 21:15).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; levar agasalho no inverno pelo vento a 250 m de altura."],
+        "best_time": "Entrar ~17:30 para ver a confluência à luz do dia, o pôr do sol e a iluminação noturna completa.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.welcomecq.cn/",
+          "title": "Raffles City Chongqing Exploration Deck — Hours & Ticket Tiers",
+          "publisher": "Chongqing Tourism / Trip Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-086 promovido em G2-B39. Ingresso mirante ~120 CNY; combo Cloud Walk ~198 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-822",
+      "name": {
+        "pt": "Museu de História Natural de Chongqing (Dinossauros Jurássicos de Sichuan · Beibei)",
+        "en": "Chongqing Natural History Museum (Beibei)",
+        "zh": "重庆自然博物馆",
+        "pinyin": "Chóngqìng Zìrán Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Um dos maiores museus de história natural e paleontologia da China (aos pés da Montanha Jinyun, em Beibei), com esqueletos monumentais de dinossauros jurássicos da Bacia de Sichuan (Mamenchisaurus, Szechuanosaurus) e entrada gratuita sem reserva para individuais.",
+      "description": "Herdeiro do histórico Instituto Científico da China Ocidental fundado em 1930 por Lu Zuofu em Beibei, o edifício contemporâneo reúne seis grandes galerias permanentes — destaque absoluto para o Salão dos Dinossauros com esqueletos originais completos da Bacia de Sichuan-Chongqing, evolução geológica do Yangtzé e biogeografia do sudoeste.",
+      "historical_context": "Fundado em 1930 como centro pioneiro de ciência natural no interior chinês (refúgio científico durante a Segunda Guerra Sino-Japonesa); transferido para a nova sede monumental em Beibei em 2015.",
+      "why_visit": "Entrada gratuita sem necessidade de reserva prévia para individuais (basta apresentar passaporte) e acervo paleontológico jurássico de primeira grandeza.",
+      "personal_relevance": null,
+      "highlights": [
+        "Esqueletos originais monumentais de Mamenchisaurus e dinossauros jurássicos da Bacia de Sichuan",
+        "Entrada gratuita e SEM reserva prévia para visitantes individuais com passaporte",
+        "Arquitetura contemporânea aos pés da Montanha Jinyun em Beibei"
+      ],
+      "categories": ["paleontology", "science", "geology", "nature"],
+      "tags": ["dinossauros", "beibei", "sem-reserva", "gratuito", "paleontologia"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:30).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã de dia útil via Metrô Linha 6 (Zhuangyuanbei) + ônibus 560/583 ou táxi curto.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.museums.io/",
+          "title": "Chongqing Natural History Museum — Hours & No-Reservation Individual Entry",
+          "publisher": "Chongqing Natural History Museum / Bendibao",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-089 promovido em G2-B39. Portar passaporte original para entrada direta."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-836",
+      "name": {
+        "pt": "M50 Creative Park (Antiga Fábrica Têxtil Chunming de 1937 em Moganshan Road)",
+        "en": "M50 Creative Park (50 Moganshan Road)",
+        "zh": "M50创意园",
+        "pinyin": "M50 Chuàngyìyuán"
+      },
+      "entity_type": "district",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Principal distrito pioneiro de arte contemporânea de Xangai, instalado nos galpões de tijolo, telhados dente-de-serra e passarelas industriais da antiga Fábrica Têxtil Chunming (1937) às margens do Rio Suzhou, com mais de 100 galerias e ateliês gratuitos.",
+      "description": "Localizado no nº 50 da Moganshan Road (distrito de Putuo, próximo ao Metrô Linha 13 Jiangning Road / Zhongtan Road), o M50 preserva estruturas fabris dos anos 1930 aos anos 1990 sem higienização excessiva, abrigando galerias históricas de vanguarda (como ShanghART), estúdios independentes, livrarias de arte e fotografia e o corredor de grafite da Moganshan Road.",
+      "historical_context": "Originalmente a Fiação Xinhe (1937) e depois Fábrica Têxtil Chunming; a partir do ano 2000 artistas ocuparam os galpões desativados, salvando o conjunto da demolição e criando o equivalente xangaiense da 798 de Pequim.",
+      "why_visit": "Reconversão industrial autêntica com acesso gratuito a dezenas de galerias experimentais de arte, vídeo e fotografia às margens do Rio Suzhou.",
+      "personal_relevance": null,
+      "highlights": [
+        "Galpões têxteis históricos de 1937–1990 preservados junto ao Rio Suzhou",
+        "Mais de 100 galerias contemporâneas, ateliês e espaços de fotografia com entrada gratuita",
+        "Atenção: embora o pátio abra diariamente, a maioria das galerias internas fecha às segundas-feiras"
+      ],
+      "categories": ["art", "industry", "architecture", "photography", "urbanism"],
+      "tags": ["reconversao-industrial", "arte-contemporanea", "suzhou-creek", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Parque externo: 08:00–22:00; galerias e ateliês: ter–dom 10:00–18:00/18:30.",
+        "closed_days": ["maioria das galerias fechada às segundas-feiras"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Terça a sexta à tarde (13:00–17:30) para evitar multidões e encontrar todas as galerias abertas.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.travelchinaguide.com/",
+          "title": "M50 Creative Park Shanghai — History, Hours & Free Gallery Access",
+          "publisher": "TravelChinaGuide / LocalShanghai",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-032 promovido em G2-B39. Exposições temporárias pontuais podem cobrar 30–80 CNY."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-814",
+      "name": {
+        "pt": "Centro de Exposições China Power Valley · Base Ferroviária CRRC Zhuzhou",
+        "en": "Zhuzhou China Power Valley Exhibition Center (CRRC & AECC)",
+        "zh": "株洲中国动力谷展示中心",
+        "pinyin": "Zhūzhōu Zhōngguó Dònglìgǔ Zhǎnshì Zhōngxīn"
+      },
+      "entity_type": "museum",
+      "region_id": "HN",
+      "city_id": "zhuzhou",
+      "base_city_id": "changsha",
+      "parent_id": null,
+      "summary": "Vitrine industrial de engenharia pesada em Zhuzhou (a ~20 min de trem-bala de Changsha), capital chinesa da tração elétrica ferroviária (CRRC Zhuzhou) e motores aeronáuticos (AECC), exibindo locomotivas elétricas, eletrônica de potência IGBT, maglev e sistemas de controle ferroviário.",
+      "description": "Localizado na Xianyuehuan Road (distrito de Tianyuan, Zhuzhou), o centro reúne modelos técnicos, subsistemas de tração ferroviária, semicondutores de potência, turbinas aeronáuticas e a evolução da indústria pesada de Zhuzhou — berço da primeira locomotiva elétrica chinesa e polo central dos trens-bala Fuxing.",
+      "historical_context": "Zhuzhou foi escolhida no Primeiro Plano Quinquenal (1950s) como grande polo ferroviário e metalúrgico da China central, tornando-se hoje o maior cluster mundial de engenharia de tração elétrica sobre trilhos.",
+      "why_visit": "Nicho técnico raríssimo para engenheiros de controle, eletrônica de potência e sistemas ferroviários, a apenas 20 minutos de trem-bala de Changsha (exige confirmação telefônica prévia).",
+      "personal_relevance": null,
+      "highlights": [
+        "Coração da indústria chinesa de locomotivas elétricas, sistemas IGBT e trens-bala (CRRC Zhuzhou)",
+        "Bate-volta rápido desde Changsha (~20 min de trem-bala)",
+        "Funciona fortemente para delegações técnicas — confirmar acesso individual por telefone (+86 18073375082)"
+      ],
+      "categories": ["engineering", "industry", "transport", "automation", "technology"],
+      "tags": ["crrc", "locomotiva-eletrica", "eletronica-de-potencia", "zhuzhou", "engenharia-ferroviaria"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada ~16:30); confirmar disponibilidade individual.",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Dia útil após confirmação prévia pelo telefone +86 18073375082.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hndj.gov.cn/",
+          "title": "Hunan Government Portal — Zhuzhou China Power Valley Exhibition Center",
+          "publisher": "Hunan Provincial Portal",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-123 promovido em G2-B39. Acesso de estrangeiros marcado como unknown até confirmação telefônica prévia."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-812",
+      "name": {
+        "pt": "Parque Memorial General Building e Museu da Estrada Qinghai–Tibete (Golmud)",
+        "en": "Golmud General Building Park & Qinghai–Tibet Highway Museum",
+        "zh": "格尔木将军楼公园",
+        "pinyin": "Gé'ěrmù Jiāngjūnlóu Gōngyuán"
+      },
+      "entity_type": "historic_site",
+      "region_id": "QH",
+      "city_id": "golmud",
+      "base_city_id": "xining",
+      "parent_id": null,
+      "summary": "Sítio histórico nacional em Golmud (2.780 m de altitude, porta de entrada da Ferrovia e Rodovia Qinghai–Tibete), preservando o primeiro edifício moderno da cidade (1956, quartel-general do Gen. Mu Shengzhong) e o museu da épica engenharia em permafrost de altitude extrema.",
+      "description": "Localizado no cruzamento de Jinfeng Road com Kaituo Street em Golmud (prefeitura de Haixi, Qinghai), o parque gratuito articula o histórico General Building de 1956 (Monumento Nacional), o Museu da Rodovia Qinghai–Tibete, a Torre Memorial Tianlu (39,16 m, simbolizando a extensão combinada da rodovia e da ferrovia) e esculturas monumentais dedicadas aos engenheiros e trabalhadores que abriram a travessia das Montanhas Kunlun.",
+      "historical_context": "Em 1954–1956 o General Mu Shengzhong instalou em Golmud o posto avançado logístico que abriu a Rodovia Qinghai–Tibete em 7 meses, lançando as bases urbanas de Golmud e da futura Ferrovia Qinghai–Tibete.",
+      "why_visit": "Parada documental rara e gratuita para compreender a engenharia de infraestrutura em permafrost e altitude extrema no planalto tibetano, reforçando a cobertura de Qinghai (`QH`).",
+      "personal_relevance": null,
+      "highlights": [
+        "General Building (1956): primeiro edifício moderno de Golmud e sede histórica da obra Qinghai–Tibete",
+        "Museu da Rodovia Qinghai–Tibete com arquivos fotográficos e ferramentas da construção em permafrost",
+        "Torre Memorial Tianlu (39,16 m) e acesso público gratuito (parque 24h; pavilhões ~09:00–17:00)"
+      ],
+      "categories": ["engineering", "politics", "communism", "transport"],
+      "tags": ["qinghai-tibet", "permafrost", "golmud", "infraestrutura-extrema", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Parque aberto 24h; pavilhões internos (General Building / Museu) ~09:00–17:00/17:30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; altitude de 2.780 m e inverno muito frio e seco no planalto de Qaidam."],
+        "best_time": "Manhã ou início da tarde ao transitar por Golmud no eixo Xining–Lhasa.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.geermu.gov.cn/",
+          "title": "Golmud Municipal Government — General Building Park & Qinghai-Tibet Highway Heritage",
+          "publisher": "Golmud Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-237 promovido em G2-B39."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-194",
+      "origin": "HB-822",
+      "target": "HB-811",
+      "kind": "same_theme",
+      "note": "A Mina de Ferro de Daye (HB-822) foi a fornecedora original de minério da Siderúrgica de Hanyang (HB-811), formando o complexo siderúrgico Hanyeping de 1890."
+    },
+    {
+      "id": "rel-gem02-195",
+      "origin": "AH-812",
+      "target": "AH-811",
+      "kind": "same_theme",
+      "note": "Dois pilares científicos de Hefei: a história da USTC (AH-812) e a Ilha da Ciência / Tokamak EAST (AH-811)."
+    },
+    {
+      "id": "rel-gem02-196",
+      "origin": "SH-836",
+      "target": "SH-834",
+      "kind": "same_theme",
+      "note": "Reconversão industrial cultural em Xangai: galpões têxteis do M50 no Rio Suzhou e usina/silos de Yangpu no Rio Huangpu."
+    }
+  ],
+  "clusters": []
+}

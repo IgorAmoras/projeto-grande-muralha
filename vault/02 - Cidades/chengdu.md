@@ -22,5 +22,12 @@ generated: true
 - [[SC-022|Kuanzhai Alley]]
 - [[SC-023|Gastronomia de Sichuan]]
 - [[SC-024|Museu da Culinária de Sichuan]]
+- [[SC-810|Livraria Fangsuo em Taikoo Li e Cena Musical Independente de Yulin (Little Bar)]]
+- [[SC-811|Eastern Suburb Memory · Antiga Fábrica de Válvulas Eletrônicas Hongguang em Chengdu]]
+- [[SC-813|Museu de Arte A4 e Centro de Exposições Luxelakes (Chengdu)]]
+- [[SC-814|Museu de Ficção Científica de Chengdu (Zaha Hadid Architects)]]
+- [[SC-816|Museu de Ciência e Tecnologia de Sichuan (Antigo Pavilhão de 1969 na Praça Tianfu)]]
+- [[SC-817|Museu da Universidade de Sichuan (Nova Sede · Etnografia do Sudoeste e História Natural)]]
+- [[SC-818|Museu de Imagem Contemporânea de Chengdu (Fotografia e Videoarte)]]
 
 [[Portal|Voltar ao início]]

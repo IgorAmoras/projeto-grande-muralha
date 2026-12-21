@@ -1,0 +1,733 @@
+{
+  "cities": [
+    {
+      "id": "turpan",
+      "name": "Turpan",
+      "zh": "吐鲁番",
+      "region_id": "XJ"
+    },
+    {
+      "id": "kuqa",
+      "name": "Kuqa (Kucha / Baicheng)",
+      "zh": "库车",
+      "region_id": "XJ"
+    },
+    {
+      "id": "wuwei",
+      "name": "Wuwei",
+      "zh": "武威",
+      "region_id": "GS"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "XJ-812",
+      "name": {
+        "pt": "Ruínas da Cidade Escavada de Jiaohe e Sistema Hidráulico Subterrâneo Karez (Turpan)",
+        "en": "Jiaohe Ancient City Ruins and Turpan Karez Underground Irrigation System",
+        "zh": "吐鲁番交河故城与坎儿井地下水利系统",
+        "pinyin": "Tǔlǔfān Jiāohé Gùchéng yǔ Kǎn'érjǐng"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "XJ",
+      "city_id": "turpan",
+      "base_city_id": "urumqi",
+      "parent_id": null,
+      "summary": "Dupla extraordinária na Depressão de Turpan (Rota da Seda): a maior cidade antiga de terra crua esculpida de cima para baixo no planalto fluvial (Jiaohe, UNESCO) e a engenharia hidráulica gravitacional subterrânea dos aquedutos Karez.",
+      "description": "Em Jiaohe (capital do antigo reino de Jushi e sede do Protetorado Geral Tang das Regiões Ocidentais), ruas, mosteiros budistas e casas foram literalmente cavados na rocha-terra de um platô cercado por dois rios, sem muralhas artificiais. Nas proximidades, os canais Karez demonstram um dos três grandes feitos da engenharia chinesa antiga: túneis subterrâneos de quilômetros alimentados por degelo das montanhas Tian Shan para transportar água sem evaporação no deserto.",
+      "historical_context": "Jiaohe foi habitada do século II a.C. ao século XIV e inscrita na UNESCO (2014) como parte dos Corredores da Rota da Seda; o sistema Karez opera há mais de dois milênios em Turpan.",
+      "why_visit": "Combina engenharia hidráulica gravitacional de deserto e arqueologia urbana singular na Rota da Seda — no inverno, sem o calor extremo de +45 °C do verão de Turpan.",
+      "personal_relevance": null,
+      "highlights": [
+        "Jiaohe (UNESCO): cidade antiga esculpida negativamente em loess sobre platô fluvial",
+        "Karez (坎儿井): rede de poços verticais e túneis subterrâneos antievaporação alimentados por gravidade",
+        "Acesso por trem-bala desde Ürümqi (~1h até Turpan North)"
+      ],
+      "categories": [
+        "archaeology",
+        "engineering",
+        "ancient_history",
+        "geology"
+      ],
+      "tags": [
+        "archaeological_site",
+        "交河故城",
+        "坎儿井",
+        "Turpan",
+        "Rota-da-Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.5,
+        "recommended": 5,
+        "deep_dive": 6.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 135,
+        "maximum": 170,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Jiaohe: ~9h30 às 19h30 (horário reduzido no inverno); Karez no inverno: 10h00 às 18h00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno frio e seco em Turpan (bem abaixo das temperaturas escaldantes de verão), com baixíssima lotação turística."
+        ],
+        "best_time": "Bate-volta de 1 dia desde Ürümqi via trem-bala (Estação Turpan North).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.klook.com/",
+          "title": "吐鲁番交河故城与坎儿井门票价格与冬夏开放时间",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Jiaohe ~70 CNY + ônibus interno 25 CNY (~95 CNY total); Karez Folk Garden ~38–40 CNY. Levar passaporte para controles ferroviários e bilheterias em Xinjiang.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-813",
+      "name": {
+        "pt": "Grutas dos Mil Budas de Kizil (Antigo Reino de Kucha)",
+        "en": "Kizil Thousand Buddha Caves",
+        "zh": "克孜尔千佛洞（克孜尔石窟）",
+        "pinyin": "Kèzī'ěr Qiānfódòng"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "XJ",
+      "city_id": "kuqa",
+      "base_city_id": "kuqa",
+      "parent_id": null,
+      "summary": "Mais antigo complexo de grutas budistas da China (séculos III–VIII d.C., anterior a Dunhuang), esculpido em falésias ao norte do deserto de Taklamakan pelo antigo reino indo-europeu tocariano de Kucha, famoso pelos murais azuis de lápis-lazúli.",
+      "description": "Com mais de 230 cavernas escavadas na encosta do rio Muzart, Kizil preserva a transição estética direta da arte greco-budista de Gandhara e da Ásia Central para o leste da China — incluindo pinturas de histórias Jataka em losangos com pigmento azul de lápis-lazúli importado do Afeganistão e retratos de doadores tocarianos.",
+      "historical_context": "Principal centro monástico do reino de Kucha (terra natal do grande tradutor budista Kumarajiva, 344–413 d.C.), inscrito pela UNESCO em 2014.",
+      "why_visit": "Elo arqueológico perdido entre a Índia/Ásia Central helenística e o budismo chinês (Mogao, Yungang, Longmen), com visitas estritamente guiadas em grupos pequenos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Grutas budistas mais antigas da China (séc. III–VIII), anteriores a Dunhuang",
+        "Murais com azul de lápis-lazúli e forte influência indo-iraniana e helenística (Gandhara)",
+        "Visitação controlada em pequenos grupos (~10 pessoas) guiados por pesquisadores/guias"
+      ],
+      "categories": [
+        "archaeology",
+        "buddhism",
+        "art",
+        "ancient_history"
+      ],
+      "tags": [
+        "archaeological_site",
+        "克孜尔石窟",
+        "Kucha",
+        "Xinjiang",
+        "Rota-da-Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 70,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (out/nov – fim de mar): ~10h00 às 18h00 (sujeito a fechamento em tempestade de neve ou areia).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno frio no sul de Xinjiang com bem menos visitantes; confirmar abertura por telefone (0997-8636144) antes de fretar carro desde Kuqa (~70–80 km)."
+        ],
+        "best_time": "Manhã partindo de Kuqa em carro fretado (combinável com o Farol Han de Kizilgaha e as Ruínas de Subashi).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "克孜尔千佛洞 — 门票、冬季开放时间与龟兹研究院预约指南",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso regular 70 CNY (grutas especiais cobradas separadamente sob reserva antecipada). Reserva online obrigatória via WeChat 龟兹研究 ou miniprograma 龟兹研究院. Proibido fotografar ou levar bolsas/câmeras dentro das grutas (guarda-volumes na entrada).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GS-813",
+      "name": {
+        "pt": "Tumba Han de Leitai em Wuwei (Berço do 'Cavalo Galopante de Gansu')",
+        "en": "Leitai Han Tomb and Museum, Wuwei",
+        "zh": "武威雷台汉墓",
+        "pinyin": "Wǔwēi Léitái Hànmù"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "GS",
+      "city_id": "wuwei",
+      "base_city_id": "lanzhou",
+      "parent_id": null,
+      "summary": "Tumba subterrânea em abóbada de tijolos da dinastia Han Oriental em Wuwei (Corredor de Hexi) onde, em 1969, foi descoberta a famosa escultura de bronze 'Cavalo Galopante Pisando uma Andorinha' junto a um cortejo militar completo de 99 carruagens e cavaleiros de bronze.",
+      "description": "O visitante desce diretamente às câmaras funerárias originais da tumba nº 1 do general Zhang (passagens baixas de tijolo Han) e explora o museu adjacente dedicado à guarnição militar Han que abriu e protegeu o Corredor de Hexi — eixo estratégico da Rota da Seda.",
+      "historical_context": "Descoberta acidentalmente por agricultores que cavavam um abrigo antiaéreo em 1969 (em plena Guerra Fria!), revelando o maior cortejo funerário de cavalaria em bronze da dinastia Han.",
+      "why_visit": "Cruza arqueologia militar Han na Rota da Seda com a história curiosa de sua descoberta durante a campanha de túneis antiaéreos de 1969.",
+      "personal_relevance": null,
+      "highlights": [
+        "Descida às câmaras funerárias originais de tijolos da dinastia Han Oriental",
+        "História da descoberta em 1969 durante a escavação de abrigos antiaéreos da Guerra Fria",
+        "Acesso rápido no Corredor de Hexi (trem-bala Lanzhou–Wuwei)"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "military",
+        "imperial"
+      ],
+      "tags": [
+        "archaeological_site",
+        "雷台汉墓",
+        "Wuwei",
+        "Han",
+        "Rota-da-Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 45,
+        "maximum": 45,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Aproximadamente 8h30 às 17h00 no inverno (18h00 no verão); parque externo gratuito.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Nota importante: a peça original do 'Cavalo Galopante' está exposta no Museu Provincial de Gansu em Lanzhou; em Wuwei visita-se o sítio original e o cortejo/contextualização."
+        ],
+        "best_time": "Manhã ou início da tarde em parada ferroviária no Corredor de Hexi.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ctrip.com/",
+          "title": "武威雷台汉墓 — 门票价格与开放时间参考",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso da área da tumba e museu ~45 CNY; passagens internas estreitas/baixas dentro da tumba subterrânea.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NX-810",
+      "name": {
+        "pt": "Museu de Ningxia (Rota da Seda, Reino Tangute Xia Ocidental e Cultura Hui)",
+        "en": "Ningxia Museum",
+        "zh": "宁夏博物馆",
+        "pinyin": "Níngxià Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "NX",
+      "city_id": "yinchuan",
+      "base_city_id": "yinchuan",
+      "parent_id": null,
+      "summary": "Principal museu histórico da Região Autônoma Hui de Ningxia em Yinchuan, reunindo tesouros da Rota da Seda (o jarro de prata dourada sassânida de Guyuan), artefatos da dinastia Xia Ocidental (Tangute) e os arcos de pedra esculpidos de Huama.",
+      "description": "Complementa diretamente a Necrópole Imperial de Xia Ocidental (NX-001, inscrita como 60º Patrimônio Mundial da UNESCO na China em julho de 2025) ao apresentar a escrita tangute, a impressão em tipos móveis de madeira, o intercâmbio persa-sogdiano no corredor de Guyuan (incluindo o célebre jarro sassânida com cena da Guerra de Troia) e a história dos petróglifos das Montanhas Helan.",
+      "historical_context": "Sede moderna inaugurada em 2008 na Praça do Povo de Yinchuan (distrito de Jinfeng), abrigando o principal acervo arqueológico do corredor médio do Rio Amarelo.",
+      "why_visit": "Concentra peças únicas do intercâmbio persa-greco-chinês na Rota da Seda e aprofunda a compreensão da enigmática civilização Xia Ocidental (1038–1227).",
+      "personal_relevance": null,
+      "highlights": [
+        "Jarro de prata dourada sassânida de Guyuan (séc. V–VI) com relevos clássicos da Rota da Seda",
+        "Escrita tangute, bronzes e arquitetura funerária do Império Xia Ocidental",
+        "Gratuito em Yinchuan, complementando diretamente NX-001 (UNESCO 2025)"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "imperial",
+        "art"
+      ],
+      "tags": [
+        "museum",
+        "宁夏博物馆",
+        "Yinchuan",
+        "Xia-Ocidental",
+        "Rota-da-Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Excelente refúgio aquecido no inverno seco e frio de Yinchuan."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "宁夏博物馆 — 免费预约、开放时间与地址信息",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 6 Renmin Square East Street, Jinfeng, Yinchuan (金凤区人民广场东街6号). Gratuito mediante reserva 1–3 dias antes pelo WeChat 宁夏博物馆 (registro presencial assistido na entrada para quem não usa WeChat/passaporte).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-812",
+      "name": {
+        "pt": "41º Festival Internacional das Lanternas de Qinhuai (2026–2027)",
+        "en": "41st Nanjing Qinhuai Lantern Festival (2026–2027)",
+        "zh": "第41届中国·秦淮灯会（夫子庙与白鹭洲公园）",
+        "pinyin": "Dì 41 Jiè Qínhuái Dēnghuì"
+      },
+      "entity_type": "event",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "O mais tradicional festival de lanternas urbanas da China (tradição contínua desde o século IV/dinastia Ming), cuja 41ª edição já foi inaugurada em 17 de dezembro de 2026 e permanecerá acesa durante toda a viagem de fevereiro–março de 2027.",
+      "description": "Espalhado pelo bairro histórico do Templo de Confúcio (Fuzimiao, acesso gratuito nas ruas), pelo Parque Bailuzhou (sede principal de grandes instalações aquáticas iluminadas) e pelos canais do Rio Qinhuai (navegáveis em barcos tradicionais), une artesanato de lanternas de seda, arquitetura Ming–Qing e celebração popular do Ano-Novo Lunar e do Festival das Lanternas (20/02/2027).",
+      "historical_context": "Institucionalizado como grande evento imperial por Zhu Yuanzhang (fundador da dinastia Ming) em Nanquim no século XIV e inscrito como Patrimônio Cultural Imaterial Nacional.",
+      "why_visit": "Evento sazonal 100% confirmado dentro da janela exata da viagem (07/02–05/03/2027), oferecendo fotografia noturna vibrante e imersão direta no calendário festivo chinês.",
+      "personal_relevance": null,
+      "highlights": [
+        "41ª edição confirmada de 17/12/2026 até a primavera de 2027 (ativa durante todo fev–mar/2027)",
+        "Acendimento diário às 17h até 22h–23h no Parque Bailuzhou, Fuzimiao e Rio Qinhuai",
+        "Ruas históricas de Fuzimiao gratuitas; Parque Bailuzhou (~88–100 CNY) e barcos noturnos (~120 CNY)"
+      ],
+      "categories": [
+        "festivals",
+        "night",
+        "popular",
+        "photography",
+        "art"
+      ],
+      "tags": [
+        "event",
+        "秦淮灯会",
+        "Nanjing",
+        "2027",
+        "lanternas"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Iluminação diária aproximadamente das 17h00 às 22h00–23h00 (Parque Bailuzhou aberto desde 10h00).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Confirmado para toda a janela da viagem (07/02 a 05/03/2027); lotação extrema na semana do Ano-Novo Lunar e no Festival das Lanternas (20/02/2027) — preferir noites de dias úteis fora do pico."
+        ],
+        "best_time": "Chegar por volta das 17h00–17h30 em noite de dia útil (terça a quinta).",
+        "availability": "confirmed",
+        "event_date": "2026-12-17"
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.news.cn/",
+          "title": "第41届秦淮灯会白鹭洲展区2026年12月17日亮灯并延续至2027年春",
+          "publisher": "Xinhua News Agency",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "visit.opening_hours",
+            "visit.availability",
+            "visit.event_date"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ruas de Fuzimiao gratuitas (em dias de pico de feriado pode haver controle de fluxo/reserva gratuita); Parque Bailuzhou ~88–100 CNY; barco noturno no Rio Qinhuai ~120 CNY.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-815",
+      "name": {
+        "pt": "Festival das Lanternas da Muralha de Xi'an (Edição 2027)",
+        "en": "2027 Xi'an City Wall Spring Festival Lantern Festival",
+        "zh": "2027西安城墙新春灯会",
+        "pinyin": "2027 Xī'ān Chéngqiáng Xīnchūn Dēnghuì"
+      },
+      "entity_type": "event",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Exposição monumental de lanternas de Ano-Novo Lunar instalada ao longo da muralha fortificada da dinastia Ming de Xi'an, confirmada para o período de 1º de janeiro a 5 de abril de 2027.",
+      "description": "Transforma o topo da muralha Ming de 13,7 km (especialmente o setor sul entre os portões Yongning, Wenchang, Heping e Hanguang) em uma galeria aérea de esculturas luminosas monumentais inspiradas na poesia Tang, nos tesouros arqueológicos de Shaanxi e no signo lunar de 2027.",
+      "historical_context": "Realizado anualmente sobre a maior e mais bem preservada muralha urbana imperial da China (concluída em 1378 sob a dinastia Ming).",
+      "why_visit": "Evento 100% confirmado em toda a janela da viagem (01/01–05/04/2027), unindo fortificação militar Ming, vista panorâmica noturna de Xi'an e cultura festiva.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edição 2027 oficialmente confirmada de 01/01/2027 a 05/04/2027",
+        "Acendimento diário às 18h00 sobre a muralha Ming de 13,7 km",
+        "Acesso por múltiplos portões (Yongning, Hanguang, Wenchang, Heping), com metrô Linha 2 na Estação Yongningmen"
+      ],
+      "categories": [
+        "festivals",
+        "night",
+        "imperial",
+        "architecture",
+        "photography"
+      ],
+      "tags": [
+        "event",
+        "西安城墙灯会",
+        "Xian",
+        "2027",
+        "Ming"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 78,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acendimento diário às 18h00; recomendável subir à muralha por volta das 17h30 para pegar pôr do sol + luzes.",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Confirmado de 01/01/2027 a 05/04/2027 (cobre integralmente fev–mar/2027). Vento frio no topo da muralha à noite exige agasalho pesado."
+        ],
+        "best_time": "Subir às 17h30 em noite de dia útil para evitar as multidões do feriado central.",
+        "availability": "confirmed",
+        "event_date": "2027-01-01"
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "2027年西安城墙新春灯会时间（1月1日至4月5日）与门票政策",
+          "publisher": "Xi'an Bendibao / City Wall Scenic Area Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.availability",
+            "visit.event_date"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso regular de festival ~100 CNY (pré-venda/early-bird 78 CNY válida até 04/02/2027). Compra pelo miniprograma WeChat 西安城墙景区, Trip.com/Ctrip ou Meituan.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-103",
+      "origin": "XJ-812",
+      "target": "XJ-810",
+      "kind": "complements",
+      "note": "Os achados preservados pelo clima hiperárido de Turpan/Jiaohe são interpretados em contexto no Museu Regional de Xinjiang em Ürümqi."
+    },
+    {
+      "id": "rel-gem02-104",
+      "origin": "XJ-813",
+      "target": "GS-001",
+      "kind": "same_theme",
+      "note": "Traça a genealogia da arte rupestre budista na Rota da Seda: das grutas mais antigas de Kizil (séc. III–VIII) às Grutas de Mogao em Dunhuang."
+    },
+    {
+      "id": "rel-gem02-105",
+      "origin": "NX-810",
+      "target": "NX-001",
+      "kind": "complements",
+      "note": "O Museu de Ningxia aprofunda a escrita tangute, a cultura material e os contatos persas da civilização Xia Ocidental cujos túmulos (NX-001) viraram UNESCO em 2025."
+    },
+    {
+      "id": "rel-gem02-106",
+      "origin": "JS-812",
+      "target": "SN-815",
+      "kind": "same_theme",
+      "note": "Dois grandes festivais de lanternas de inverno oficialmente confirmados para toda a janela de fevereiro–março de 2027 em antigas capitais imperiais."
+    },
+    {
+      "id": "rel-gem02-107",
+      "origin": "GS-813",
+      "target": "GS-810",
+      "kind": "same_theme",
+      "note": "Liga a guarnição militar Han de Wuwei (Leitai) ao posto fronteiriço de Yumen Pass na extremidade oeste do Corredor de Hexi."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-silk-road-corridor",
+      "name": "Rota da Seda: do Corredor de Hexi às grutas e oásis do Tarim",
+      "kind": "thematic",
+      "members": [
+        "GS-813",
+        "GS-810",
+        "NX-810",
+        "XJ-812",
+        "XJ-813"
+      ]
+    },
+    {
+      "id": "group-gem02-lantern-festivals-2027",
+      "name": "Festivais de lanternas confirmados na janela fev–mar 2027",
+      "kind": "seasonal",
+      "members": [
+        "JS-812",
+        "SN-815",
+        "SH-015",
+        "SC-014",
+        "GS-006"
+      ]
+    }
+  ]
+}

@@ -6,14 +6,23 @@ generated: true
 
 # Festivais
 
+- [[BJ-814|Feira do Templo de Ditan · Festival da Primavera]]
+- [[BJ-843|Feira de Templo do Festival da Primavera de Longtan (Pequim)]]
+- [[GD-822|Festival de Lanternas do Ano-Novo Lunar do Parque Yuexiu (Edição 2027)]]
 - [[GS-006|Festival de Lanternas no Mercado Noturno de Dunhuang]]
 - [[HK-003|Victoria Harbour]]
 - [[HK-014|Wong Tai Sin Temple]]
 - [[HK-022|Fogos do Ano-Novo Lunar]]
+- [[HK-814|Festival dos Desejos de Lam Tsuen e Ano-Novo Lunar no Templo Che Kung (2027)]]
+- [[HK-822|Museu do Patrimônio de Hong Kong · Mostra 25 Anos do HKFA (até 29/03/2027)]]
 - [[HL-001|Parque Mundo de Gelo e Neve de Harbin]]
+- [[HL-814|Festival de Lanternas de Gelo do Parque Zhaolin (Harbin)]]
+- [[JS-812|41º Festival Internacional das Lanternas de Qinhuai (2026–2027)]]
 - [[NX-005|Festival dos Picos de Gelo de Helan]]
 - [[SC-014|Festival das Lanternas de Zigong]]
 - [[SH-015|Festival das Lanternas de Yuyuan e BFC]]
+- [[SN-815|Festival das Lanternas da Muralha de Xi'an (Edição 2027)]]
+- [[SX-812|Festival 'Ano Chinês de Pingyao' (Celebração de Ano-Novo Lunar 2027)]]
 - [[TJ-004|Museu das gravuras de Ano-Novo de Yangliuqing]]
 
 [[Portal|Voltar ao início]]

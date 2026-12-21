@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-811",
+  "name": {
+    "pt": "Ilha da Ciência de Hefei · Museu de Ciência Moderna e Divulgação do Tokamak EAST",
+    "en": "Hefei Science Island · Modern Science Museum and EAST Fusion Exhibit",
+    "zh": "合肥科学岛与合肥现代科技馆（EAST人造太阳展区）",
+    "pinyin": "Héféi Kēxué Dǎo yǔ Héféi Xiàndài Kējìguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "AH",
+  "city_id": "hefei",
+  "base_city_id": "hefei",
+  "parent_id": null,
+  "summary": "Centro de divulgação científica da Academia Chinesa de Ciências na Ilha da Ciência (Hefei), exibindo o modelo 1:100 do reator de fusão tokamak EAST ('Sol Artificial') e os sistemas de campos magnéticos estacionários.",
+  "description": "A península de Dongpu (Ilha da Ciência) concentra os Institutos de Ciências Físicas de Hefei (HFIPS/CAS), lar do tokamak supercondutor EAST e da instalação de campos magnéticos intensos. Como o reator real opera em regime restrito de pesquisa, o Museu de Ciência Moderna de Hefei oferece ao público geral o modelo técnico em escala do EAST, painéis de física de plasma, supercondutividade, lasers e sistemas de controle magnético.",
+  "historical_context": "Base científica criada pela Academia Chinesa de Ciências nos arredores de Hefei, protagonista mundial em confinamento magnético de plasma de longa duração.",
+  "why_visit": "Ponto de contato concreto com a fronteira chinesa em fusão nuclear controlada, supercondutividade e engenharia de controle de plasma.",
+  "personal_relevance": null,
+  "highlights": [
+    "Modelo técnico em escala 1:100 do tokamak supercondutor EAST ('Sol Artificial')",
+    "Seção dedicada a campos magnéticos estacionários intensos e supercondutores",
+    "Inserção na península de pesquisa da Academia Chinesa de Ciências (Ilha da Ciência)"
+  ],
+  "categories": [
+    "science",
+    "engineering",
+    "technology",
+    "automation"
+  ],
+  "tags": [
+    "museum",
+    "科学岛",
+    "EAST",
+    "fusao-nuclear",
+    "Hefei"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Horário diurno regular do Museu de Ciência Moderna de Hefei (confirmar dias abertos e reserva no canal oficial).",
+    "closed_days": [
+      "segunda-feira (padrão de museus científicos; confirmar calendário vigente)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.hf.cas.cn/",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Atenção: o hall real de controle do tokamak EAST NÃO é aberto a turistas individuais no cotidiano — abre apenas em dias especiais de ciência (como setembro) ou visitas institucionais pré-aprovadas. O Museu de Ciência Moderna na ilha é a opção pública regular."
+    ],
+    "best_time": "Dia útil mediante confirmação prévia de reserva.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.hf.cas.cn/",
+      "title": "中国科学院合肥物质科学研究院 — 科学岛与合肥现代科技馆科普开放信息",
+      "publisher": "Hefei Institutes of Physical Science, CAS",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "cost",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço do Museu de Ciência Moderna de Hefei: nº 350 Hubin Road, distrito de Luyang, Hefei (庐阳区湖滨路350号).",
+    "Acesso de estrangeiros ao museu na Ilha da Ciência deve ser confirmado previamente pelo canal oficial (合肥现代科技馆); acesso direto aos laboratórios do EAST exige convite/ofício institucional.",
+    "Pendência de horários exatos atualizados, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

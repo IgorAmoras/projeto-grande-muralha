@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "CQ-822",
+  "name": {
+    "pt": "Museu de História Natural de Chongqing (Dinossauros Jurássicos de Sichuan · Beibei)",
+    "en": "Chongqing Natural History Museum (Beibei)",
+    "zh": "重庆自然博物馆",
+    "pinyin": "Chóngqìng Zìrán Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "CQ",
+  "city_id": "chongqing",
+  "base_city_id": "chongqing",
+  "parent_id": null,
+  "summary": "Um dos maiores museus de história natural e paleontologia da China (aos pés da Montanha Jinyun, em Beibei), com esqueletos monumentais de dinossauros jurássicos da Bacia de Sichuan (Mamenchisaurus, Szechuanosaurus) e entrada gratuita sem reserva para individuais.",
+  "description": "Herdeiro do histórico Instituto Científico da China Ocidental fundado em 1930 por Lu Zuofu em Beibei, o edifício contemporâneo reúne seis grandes galerias permanentes — destaque absoluto para o Salão dos Dinossauros com esqueletos originais completos da Bacia de Sichuan-Chongqing, evolução geológica do Yangtzé e biogeografia do sudoeste.",
+  "historical_context": "Fundado em 1930 como centro pioneiro de ciência natural no interior chinês (refúgio científico durante a Segunda Guerra Sino-Japonesa); transferido para a nova sede monumental em Beibei em 2015.",
+  "why_visit": "Entrada gratuita sem necessidade de reserva prévia para individuais (basta apresentar passaporte) e acervo paleontológico jurássico de primeira grandeza.",
+  "personal_relevance": null,
+  "highlights": [
+    "Esqueletos originais monumentais de Mamenchisaurus e dinossauros jurássicos da Bacia de Sichuan",
+    "Entrada gratuita e SEM reserva prévia para visitantes individuais com passaporte",
+    "Arquitetura contemporânea aos pés da Montanha Jinyun em Beibei"
+  ],
+  "categories": [
+    "paleontology",
+    "science",
+    "geology",
+    "nature"
+  ],
+  "tags": [
+    "dinossauros",
+    "beibei",
+    "sem-reserva",
+    "gratuito",
+    "paleontologia"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": "Manhã de dia útil via Metrô Linha 6 (Zhuangyuanbei) + ônibus 560/583 ou táxi curto.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.museums.io/",
+      "title": "Chongqing Natural History Museum — Hours & No-Reservation Individual Entry",
+      "publisher": "Chongqing Natural History Museum / Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-089 promovido em G2-B39. Portar passaporte original para entrada direta."
+  ],
+  "active": true
+}

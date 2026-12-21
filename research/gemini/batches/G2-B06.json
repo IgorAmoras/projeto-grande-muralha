@@ -1,0 +1,714 @@
+{
+  "cities": [
+    {
+      "id": "hefei",
+      "name": "Hefei",
+      "zh": "合肥",
+      "region_id": "AH"
+    },
+    {
+      "id": "haikou",
+      "name": "Haikou",
+      "zh": "海口",
+      "region_id": "HI"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "LN-810",
+      "name": {
+        "pt": "Parque Cultural e Criativo 1905 · Antiga Fábrica de Máquinas Pesadas de Shenyang",
+        "en": "1905 Re-Creative Space (Former Shenyang Heavy Machinery Plant)",
+        "zh": "沈阳1905文化创意园",
+        "pinyin": "Shěnyáng Yījiǔlíngwǔ Wénhuà Chuàngyìyuán"
+      },
+      "entity_type": "industrial_site",
+      "region_id": "LN",
+      "city_id": "shenyang",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Antiga oficina da Fábrica de Máquinas Pesadas de Shenyang em Tiexi reconvertida em centro cultural com galerias, teatro independente, oficinas criativas e arquitetura fabril preservada.",
+      "description": "No coração do distrito industrial histórico de Tiexi (8 Xinghua North Street), o antigo pavilhão de máquinas pesadas preserva pontes rolantes, vigas metálicas e grande pé-direito industrial, hoje ocupados por espaços de exposição, estúdios de design, teatro de pequeno porte e cafés. Funciona como contraponto contemporâneo e vivo ao vizinho Museu da Indústria da China em Tiexi (LN-001).",
+      "historical_context": "Instalado na estrutura preservada de uma oficina da histórica Shenyang Heavy Machinery Plant (沈重), um dos pilares da indústria pesada do nordeste chinês no século XX, o espaço tornou-se símbolo da reconversão pós-industrial de Tiexi.",
+      "why_visit": "Mostra a transição concreta do cinturão de indústria pesada do nordeste (Dongbei) para economia criativa e teatro independente, a curta distância de LN-001.",
+      "personal_relevance": null,
+      "highlights": [
+        "Estrutura fabril preservada da antiga Fábrica de Máquinas Pesadas de Shenyang em Tiexi",
+        "Pontes rolantes, treliças metálicas e espaços de exposição e teatro independente",
+        "Complemento vivo ao Museu da Indústria da China (LN-001)"
+      ],
+      "categories": [
+        "industry",
+        "architecture",
+        "art",
+        "theater",
+        "urbanism"
+      ],
+      "tags": [
+        "industrial_site",
+        "沈阳1905文化创意园",
+        "Tiexi",
+        "Shenyang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente, referência 11h às 20h (espetáculos e bares podem encerrar mais tarde).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Espaço interno aquecido, excelente refúgio no inverno rigoroso de Shenyang em fevereiro."
+        ],
+        "best_time": "Tarde de fim de semana ou dias com programação teatral/exposições.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiexi_District,_Shenyang",
+          "title": "Tiexi District, Shenyang - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 8 Xinghua North Street, distrito de Tiexi, Shenyang (铁西区兴华北街8号). Entrada gratuita; exposições especiais e peças teatrais cobram ingresso separado.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-810",
+      "name": {
+        "pt": "Museu de Jilin e Exposição da Chuva de Meteoritos de 1976",
+        "en": "Jilin City Museum (Jilin Meteorite Shower Exhibition)",
+        "zh": "吉林市博物馆（吉林陨石雨陈列馆）",
+        "pinyin": "Jílín Shì Bówùguǎn (Jílín Yǔnshíyǔ Chénlièguǎn)"
+      },
+      "entity_type": "museum",
+      "region_id": "JL",
+      "city_id": "jilin-city",
+      "base_city_id": "jilin-city",
+      "parent_id": null,
+      "summary": "Abriga o maior meteorito pétreo conhecido do mundo — o Meteorito Jilin nº 1, de 1.770 kg — caído na chuva de meteoritos de 8 de março de 1976.",
+      "description": "No Pavilhão nº 2 do Museu de Jilin (100 Jilin Street), a galeria dedicada à chuva de meteoritos de 1976 exibe centenas de fragmentos recuperados na região, culminando no monumental Meteorito Jilin nº 1 (1.770 kg), acompanhado de dados científicos sobre a trajetória de entrada atmosférica, a cratera de impacto e a história social do evento — que ocorreu em um ano politicamente decisivo na China (1976). Atenção: a entrada é gratuita, mas o pavilhão de meteoritos exige reserva prévia em faixas horárias específicas.",
+      "historical_context": "Em 8 de março de 1976, uma chuva de meteoritos condritos H5 dispersou mais de 4 toneladas de fragmentos sobre a região de Jilin sem causar vítimas. O maior bloco (1.770 kg) foi escavado de uma cratera de 6,5 m de profundidade e tornou-se o maior meteorito pétreo individual já recuperado.",
+      "why_visit": "Raro encontro entre ciência planetária de classe mundial (o maior meteorito pétreo da Terra) e história cultural/política chinesa de 1976, combinável no inverno com o gelo nos galhos de Jilin (JL-005).",
+      "personal_relevance": null,
+      "highlights": [
+        "Meteorito Jilin nº 1 (1.770 kg): maior meteorito pétreo individual conhecido do mundo",
+        "Centenas de fragmentos condritos da chuva de 8 de março de 1976 e dados científicos",
+        "Entrada gratuita (com reserva obrigatória por horário para o pavilhão de meteoritos)"
+      ],
+      "categories": [
+        "astronomy",
+        "science",
+        "geology",
+        "society"
+      ],
+      "tags": [
+        "museum",
+        "吉林陨石雨陈列馆",
+        "meteorito",
+        "Jilin"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 21h (última entrada 20h30; turnos guiados do pavilhão de meteoritos ex. 9h30, 10h30, 13h30, 15h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Excelente complemento interno aquecido em fevereiro para a observação matinal de rime ice no rio Songhua (JL-005)."
+        ],
+        "best_time": "Tarde, após observar o gelo nos galhos pela manhã em JL-005.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jilin_(meteorite)",
+          "title": "Jilin (meteorite) - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 100 Jilin Street, distrito de Fengman, Jilin (丰满区吉林大街100号). O pavilhão principal não exige reserva, mas o Pavilhão nº 2 (Meteoritos) exige reserva real-name por horário no WeChat 吉林市博物馆; confirmar registro com passaporte estrangeiro.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GX-810",
+      "name": {
+        "pt": "Palácio dos Príncipes de Jingjiang e Pico Duxiu em Guilin",
+        "en": "Jingjiang Princes' Palace and Solitary Beauty Peak (Duxiu)",
+        "zh": "独秀峰·靖江王府",
+        "pinyin": "Dúxiùfēng · Jìngjiāng Wángfǔ"
+      },
+      "entity_type": "historical_site",
+      "region_id": "GX",
+      "city_id": "guilin",
+      "base_city_id": "guilin",
+      "parent_id": null,
+      "summary": "Cidadela principesca da dinastia Ming (1372) construída ao redor de um pináculo cárstico isolado no centro de Guilin, que depois abrigou a sala imperial de exames provinciais (Gongyuan) e hoje integra a Universidade Normal de Guangxi.",
+      "description": "Dentro das muralhas Ming de pedra calcária preservadas no coração de Guilin, observe a justaposição singular entre geologia cárstica e arquitetura de Estado: o Pico Duxiu (独秀峰, 66 m acima da planície, coberto por inscrições rupestres históricas, incluindo a famosa frase 'A paisagem de Guilin é a melhor sob o céu') ergue-se no quintal do palácio. O circuito inclui o antigo Salão de Exames Provinciais Qing (广西贡院), onde se pode estudar a arquitetura disciplinar dos exames keju.",
+      "historical_context": "Construído entre 1372 e 1392 para Zhu Shouqian, sobrinho-neto do imperador fundador Ming Hongwu, o palácio precedeu a Cidade Proibida de Pequim e serviu por 280 anos a 14 príncipes de Jingjiang antes de se tornar o campus histórico da Universidade Normal de Guangxi.",
+      "why_visit": "Integra geologia cárstica urbana, história dinástica Ming e arquitetura de exames imperiais em um único recinto no centro de Guilin.",
+      "personal_relevance": null,
+      "highlights": [
+        "Muralhas e cidadela principesca Ming (1372) anteriores à Cidade Proibida",
+        "Pico cárstico Duxiu (独秀峰) com inscrições rupestres históricas e vista panorâmica",
+        "Antiga sala de exames imperiais provinciais (广西贡院)"
+      ],
+      "categories": [
+        "imperial",
+        "architecture",
+        "geology",
+        "confucianism",
+        "politics"
+      ],
+      "tags": [
+        "historical_site",
+        "靖江王府",
+        "独秀峰",
+        "Guilin"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 100,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno/baixa temporada: 8h às 18h (última entrada 18h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima ameno em Guilin em fevereiro, com possível garoa; escadaria de pedra do Pico Duxiu pode ficar escorregadia."
+        ],
+        "best_time": "Manhã para subir o Pico Duxiu com menos névoa e fila.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jingjiang_Princes%27_Palace",
+          "title": "Jingjiang Princes' Palace - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto de referência: 100 CNY (costuma incluir guia do complexo).",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "AH-810",
+      "name": {
+        "pt": "Museu Provincial de Anhui (Sedes Shushan e Luyang)",
+        "en": "Anhui Museum (Shushan and Luyang Venues)",
+        "zh": "安徽博物院",
+        "pinyin": "Ānhuī Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "AH",
+      "city_id": "hefei",
+      "base_city_id": "hefei",
+      "parent_id": null,
+      "summary": "Museu provincial em Hefei que reúne bronzes monumentais do Estado de Chu (incluindo o grande tripé Zhu Ke Ding), arquitetura vernácula de Huizhou e os Quatro Tesouros do Estúdio.",
+      "description": "Operando em duas sedes — a moderna Sede Shushan (nova) e a histórica Sede Luyang (antiga, edifício sino-soviético dos anos 1950) —, o museu oferece leitura aprofundada da arqueologia do médio Yangtzé e do Rio Huai (cultura neolítica de Lingjiatan, bronzes do rei de Chu) e da cultura mercantil e arquitetônica de Huizhou (pátios, talhas em madeira e pedra, tinta e papel Xuan, complementando AH-002 e AH-003).",
+      "historical_context": "Fundado em 1956 em Hefei, o museu guarda o maior tripé de bronze (ding) do período dos Reinos Combatentes — o Zhu Ke Da Ding do túmulo do rei You de Chu — e preserva a antiga sede monumental de 1956 em Luyang como patrimônio arquitetônico socialista.",
+      "why_visit": "Combina arqueologia de elite do Estado de Chu, cultura material de Huizhou e, na sede Luyang, um exemplar preservado de arquitetura museológica dos anos 1950.",
+      "personal_relevance": null,
+      "highlights": [
+        "Bronzes monumentais do Estado de Chu (Zhu Ke Da Ding) e jades neolíticos de Lingjiatan",
+        "Galerias de arquitetura e mercadores de Huizhou (complementando AH-002 e AH-003)",
+        "Sede antiga (Luyang, 1956) com arquitetura monumental socialista preservada"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "architecture",
+        "art",
+        "literature"
+      ],
+      "tags": [
+        "museum",
+        "安徽博物院",
+        "Hefei",
+        "Chu",
+        "Huizhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Ambas as sedes: 9h às 17h (última entrada 16h30); Shushan fecha às segundas, Luyang fecha às terças.",
+        "closed_days": [
+          "segunda-feira (Sede Shushan)",
+          "terça-feira (Sede Luyang)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Museu interno adequado ao inverno; fins de semana e feriados na Sede Shushan exigem reserva prévia via WeChat/Alipay (安徽博物院); dias úteis dispensam reserva."
+        ],
+        "best_time": "Quarta a sexta (ambas as sedes abertas e sem necessidade de reserva).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anhui_Museum",
+          "title": "Anhui Museum - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Atenção aos dias de fechamento alternados: Sede Shushan fecha às segundas e Sede Luyang fecha às terças.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HI-810",
+      "name": {
+        "pt": "Rua Histórica Qilou de Haikou e Cultura do Chá Laoba",
+        "en": "Haikou Qilou Old Street and Laoba Tea Culture",
+        "zh": "海口骑楼老街",
+        "pinyin": "Hǎikǒu Qílóu Lǎojiē"
+      },
+      "entity_type": "historic_district",
+      "region_id": "HI",
+      "city_id": "haikou",
+      "base_city_id": "haikou",
+      "parent_id": null,
+      "summary": "O maior conjunto preservado de sobrados com arcadas (qilou) da China — cerca de 600 edifícios construídos por emigrantes retornados do Sudeste Asiático — integrado à cultura cotidiana do chá 'laoba' e gastronomia de Hainan.",
+      "description": "Caminhe pelas ruas Zhongshan, Bo'ai e Deshengsha sob quase 4 quilômetros de arcadas contínuas (骑楼) projetadas para proteger do sol tropical e das monções. Observe as fachadas híbridas com frontões barrocos, colunatas clássicas, relevos chineses e motivos do Sudeste Asiático (Nanyang), o Templo Tianhou de 700 anos e a Torre do Relógio de Haikou. À tarde ou ao entardecer, sente-se em uma casa de 'chá do papai' (老爸茶), instituição social popular de Hainan onde moradores passam horas tomando chá ou café local com dim sum, bolos e pratos como qingbuliang e arroz de frango de Wenchang.",
+      "historical_context": "Construída entre meados do século XIX e a primeira metade do século XX por chineses de Hainan que retornaram do Sudeste Asiático (Nanyang), a área de Qilou tornou-se referência nacional de preservação urbana viva.",
+      "why_visit": "Contrasta radicalmente com o inverno congelante do norte chinês em fevereiro (clima tropical ameno em Hainan), unindo arquitetura diaspórica Nanyang, cotidiano popular e gastronomia insular.",
+      "personal_relevance": null,
+      "highlights": [
+        "Cerca de 600 edifícios qilou preservados com arquitetura híbrida Nanyang–chinesa",
+        "Cultura social popular do chá laoba (老爸茶) e gastronomia regional de Hainan",
+        "Clima tropical agradável em fevereiro e iluminação noturna das arcadas"
+      ],
+      "categories": [
+        "architecture",
+        "urbanism",
+        "food",
+        "daily",
+        "night",
+        "markets"
+      ],
+      "tags": [
+        "historic_district",
+        "海口骑楼老街",
+        "老爸茶",
+        "Haikou",
+        "Nanyang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Ruas abertas 24h gratuitamente; lojas e casas de chá tipicamente das 9h às 21h–22h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro é alta estação de clima ameno e seco em Hainan (20–25 °C), excelente contraste térmico com o inverno do norte."
+        ],
+        "best_time": "Fim de tarde até o início da noite para observar as fachadas sob luz rasante e depois iluminadas.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Haikou_Arcade_Streets",
+          "title": "Haikou Arcade Streets - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso livre gratuito; despesas apenas com consumo opcional nas casas de chá laoba e barracas gastronômicas.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "MO-810",
+      "name": {
+        "pt": "Museu de Macau e Fortaleza do Monte",
+        "en": "Macao Museum and Mount Fortress",
+        "zh": "澳門博物館與大炮台",
+        "pinyin": "Àomén Bówùguǎn yǔ Dàpàotái"
+      },
+      "entity_type": "museum",
+      "region_id": "MO",
+      "city_id": "macau",
+      "base_city_id": "macau",
+      "parent_id": null,
+      "summary": "Escavado no interior da Fortaleza do Monte (1617–1626, construída pelos jesuítas) ao lado das Ruínas de São Paulo, o museu narra quatro séculos de encontro sino-português, comércio marítimo e vida urbana macaense.",
+      "description": "Suba a colina ao lado das Ruínas de São Paulo até a Fortaleza do Monte (acesso gratuito aos baluartes e canhões, 7h–19h), de onde se lê o contraste urbano vertiginoso entre a fortificação seiscentista e os cassinos modernos ao fundo. Dentro do bastião, o Museu de Macau organiza-se em três níveis: o encontro civilizatório e o comércio marítimo dos séculos XVI–XVII (navegação, imprensa móvel, cartografia e porcelana), as artes populares e a cultura macaense (língua patuá, arquitetura, festividades) e a Macau contemporânea.",
+      "historical_context": "A Fortaleza do Monte foi erguida entre 1617 e 1626 pelos jesuítas como núcleo defensivo da cidade portuguesa de Macau e resistiu ao ataque holandês de 1622. O Museu de Macau foi inaugurado em seu interior em 1998; ambos integram o Centro Histórico de Macau (Patrimônio Mundial UNESCO).",
+      "why_visit": "Oferece a síntese histórica mais direta da interface luso-chinesa na Ásia, diretamente complementar ao Museu Marítimo (MO-001) e à Casa do Mandarim (MO-006) — especialmente ressonante para um viajante brasileiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "Fortaleza do Monte (1617–1626) com baluartes, canhões e vista panorâmica de Macau",
+        "Galerias sobre comércio marítimo luso-chinês, cartografia, imprensa e cultura macaense",
+        "Entrada gratuita às terças-feiras e no dia 15 de cada mês (ingresso padrão 15 MOP)"
+      ],
+      "categories": [
+        "politics",
+        "military",
+        "architecture",
+        "society",
+        "popular",
+        "urbanism"
+      ],
+      "tags": [
+        "museum",
+        "澳門博物館",
+        "大炮台",
+        "Macau",
+        "UNESCO"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "MOP",
+        "minimum": 0,
+        "maximum": 15,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu de Macau: terça a domingo, 10h às 18h (última entrada 17h30); Jardim da Fortaleza do Monte: diariamente 7h às 19h (gratuito).",
+        "closed_days": [
+          "segunda-feira (apenas Museu de Macau, exceto feriados públicos)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima ameno em fevereiro em Macau; confirmar funcionamento no Ano-Novo Lunar (6–8 de fevereiro de 2027)."
+        ],
+        "best_time": "Terça-feira (entrada gratuita) pela manhã, ou fim de tarde na Fortaleza do Monte.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.macaumuseum.gov.mo/",
+          "title": "Macao Museum Official Website",
+          "publisher": "Cultural Affairs Bureau of the Macao SAR Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto: 15 MOP (gratuito às terças-feiras e no dia 15 de cada mês; Fortaleza do Monte sempre gratuita). Aceita patacas (MOP) e dólares de Hong Kong (HKD).",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-41",
+      "origin": "LN-810",
+      "target": "LN-001",
+      "kind": "nearby",
+      "note": "Ambos no distrito industrial histórico de Tiexi em Shenyang: o Museu da Indústria da China e a fábrica reconvertida 1905."
+    },
+    {
+      "id": "rel-gem02-42",
+      "origin": "JL-810",
+      "target": "JL-005",
+      "kind": "nearby",
+      "note": "Ambos em Jilin City, combinando o fenômeno invernal de gelo nos galhos pela manhã com o maior meteorito pétreo do mundo à tarde."
+    },
+    {
+      "id": "rel-gem02-43",
+      "origin": "AH-810",
+      "target": "AH-002",
+      "kind": "complements",
+      "note": "Contextualiza no museu provincial em Hefei a cultura arquitetônica e mercantil de Huizhou vista in loco em Hongcun."
+    },
+    {
+      "id": "rel-gem02-44",
+      "origin": "MO-810",
+      "target": "MO-001",
+      "kind": "complements",
+      "note": "Articula a narrativa terrestre e urbana do Museu de Macau com a história naval e cartográfica do Museu Marítimo."
+    },
+    {
+      "id": "rel-gem02-45",
+      "origin": "MO-810",
+      "target": "MO-006",
+      "kind": "complements",
+      "note": "Conecta o panorama geral da sociedade macaense ao pensamento reformista de Zheng Guanying na Casa do Mandarim."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-maritime-diaspora",
+      "name": "Portos, diáspora Nanyang e encontros marítimos no sul da China",
+      "kind": "historical",
+      "members": [
+        "HI-810",
+        "MO-810",
+        "FJ-810",
+        "GD-009"
+      ]
+    }
+  ]
+}

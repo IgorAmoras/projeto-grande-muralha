@@ -1,0 +1,717 @@
+{
+  "cities": [
+    {
+      "id": "qiqihar",
+      "name": "Qiqihar",
+      "zh": "齐齐哈尔",
+      "region_id": "HL"
+    },
+    {
+      "id": "yongxiu",
+      "name": "Yongxiu (Wucheng / Lago Poyang)",
+      "zh": "永修吴城",
+      "region_id": "JX"
+    },
+    {
+      "id": "enshi",
+      "name": "Enshi",
+      "zh": "恩施",
+      "region_id": "HB"
+    },
+    {
+      "id": "linfen",
+      "name": "Linfen (Jixian / Hukou)",
+      "zh": "临汾吉县",
+      "region_id": "SX"
+    },
+    {
+      "id": "xishuangbanna",
+      "name": "Xishuangbanna (Menglun)",
+      "zh": "西双版纳勐仑",
+      "region_id": "YN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HL-813",
+      "name": {
+        "pt": "Reserva Natural de Zhalong · Grous-da-Manchúria na Neve",
+        "en": "Zhalong National Nature Reserve (Winter Red-crowned Cranes)",
+        "zh": "扎龙国家级自然保护区（冬季雪地观鹤）",
+        "pinyin": "Zhālóng Guójiājí Zìrán Bǎohùqū"
+      },
+      "entity_type": "natural_area",
+      "region_id": "HL",
+      "city_id": "qiqihar",
+      "base_city_id": "harbin",
+      "parent_id": null,
+      "summary": "Maior zona úmida de caniços da Ásia e principal centro mundial de conservação do grou-da-manchúria (Grus japonensis), onde no auge do inverno (abaixo de -20 °C) os grous executam voos de treinamento sobre a neve.",
+      "description": "Enquanto a população selvagem migra para o sul no inverno, centenas de grous-da-manchúria mantidos no programa de reprodução e reintrodução em Zhalong permanecem durante o inverno rigoroso de Heilongjiang, criando o espetáculo fotográfico único de bandos brancos e pretos com coroa vermelha voando sobre caniços congelados em três sessões diárias de treinamento de voo.",
+      "historical_context": "Criada em 1979 e reconhecida como Sítio Ramsar em 1992, tornou-se referência internacional em conservação ex situ e reintrodução de aves ameaçadas.",
+      "why_visit": "Combina conservação biológica, paisagem subártica e fotografia de fauna de inverno inigualável, acessível por trem-bala desde Harbin (~1h30 até Qiqihar).",
+      "personal_relevance": null,
+      "highlights": [
+        "Três sessões diárias de voo dos grous-da-manchúria na neve no inverno (10h, 12h30 e 15h)",
+        "Sítio Ramsar de 2.100 km² de zonas úmidas congeladas em fevereiro",
+        "Tarifa de baixa temporada de inverno (~60 CNY + 10 CNY ônibus interno)"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "snow",
+        "photography"
+      ],
+      "tags": [
+        "natural_area",
+        "扎龙",
+        "丹顶鹤",
+        "Qiqihar",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1 nov – 15 abr): três sessões diárias de voo dos grous (~10h00, 12h30 e 15h00; sujeitas a cancelamento em nevasca ou vento extremo).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Temperatura frequentemente abaixo de -20 °C em fevereiro; exige vestimenta polar, proteção facial e baterias aquecidas para câmera."
+        ],
+        "best_time": "Chegar 20–30 minutos antes do voo das 10h00 ou 12h30.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hlj.gov.cn/",
+          "title": "扎龙生态旅游区冬季丹顶鹤放飞时间与淡季票价",
+          "publisher": "Heilongjiang Provincial Portal / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "highlights"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa de baixa temporada (16 nov – 31 mar): ~60 CNY + 10 CNY ônibus interno obrigatório devido ao frio extremo e distância (~2 km).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-811",
+      "name": {
+        "pt": "Lago Poyang e Vila de Aves Migratórias de Wucheng (Inverno)",
+        "en": "Poyang Lake Winter Migratory Birds & Wucheng Town",
+        "zh": "鄱阳湖冬季观鸟与吴城候鸟小镇",
+        "pinyin": "Póyánghú Dōngjì Guānniǎo yǔ Wúchéng Hòuniǎo Xiǎozhèn"
+      },
+      "entity_type": "natural_area",
+      "region_id": "JX",
+      "city_id": "yongxiu",
+      "base_city_id": "nanchang",
+      "parent_id": null,
+      "summary": "Maior lago de água doce da China em sua estação seca de inverno (novembro a fevereiro), quando os baixios expostos abrigam quase toda a população mundial do grou-siberiano (Leucogeranus leucogeranus) e centenas de milhares de aves migratórias.",
+      "description": "Na histórica vila portuária de Wucheng (antigo entreposto fluvial Ming–Qing, acesso gratuito), mirantes de observação, diques e a estrada sobre o lago permitem avistar bandos imensos de grous-siberianos, cisnes, gansos-cisnes e cegonhas-orientais em plena janela de fevereiro, com ônibus direto de observação de aves partindo de Nanchang.",
+      "historical_context": "Wucheng foi um dos quatro grandes entrepostos comerciais de Jiangxi nas dinastias Ming e Qing; hoje articula memória mercantil fluvial com a Reserva Natural Nacional do Lago Poyang.",
+      "why_visit": "Fevereiro é o último mês do pico invernal de aves migratórias antes da partida rumo à Sibéria em março — experiência natural rara e alinhada exatamente à data da viagem.",
+      "personal_relevance": null,
+      "highlights": [
+        "Quase toda a população mundial de grous-siberianos inverna no Lago Poyang (nov–fev)",
+        "Vila histórica de Wucheng gratuita com mirantes, antigas guildas e linha de ônibus direta desde Nanchang",
+        "Contraste dramático entre o lago na cheia de verão e os campos de gramíneas/lagoas secas no inverno"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "natural_area",
+        "鄱阳湖",
+        "吴城",
+        "aves-migratorias",
+        "Jiangxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 6,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Vila antiga de Wucheng e mirantes abertos o dia todo; pavilhões temáticos internos ~8h30–17h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Janelas ótimas em fevereiro de 2027 (antes da migração para o norte a partir do fim de fevereiro/março). Levar binóculo ou teleobjetiva e agasalho corta-vento."
+        ],
+        "best_time": "Amanhecer e fim de tarde em fevereiro.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "鄱阳湖吴城候鸟小镇冬季观鸟与南昌专线参考",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "A vila histórica de Wucheng é gratuita; pavilhões temáticos opcionais (como o Museu Internacional de Zonas Úmidas) cobram ingresso separado. Linha especial de ônibus de observação de aves opera a partir do Centro de Turismo de Nanchang.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-816",
+      "name": {
+        "pt": "Grande Cânion de Enshi · Qixingzhai e Fissura Geológica Yunlong",
+        "en": "Enshi Grand Canyon (Qixingzhai and Yunlong Ground Fissure)",
+        "zh": "恩施大峡谷（七星寨与云龙地缝）",
+        "pinyin": "Ēnshī Dàxiágǔ"
+      },
+      "entity_type": "natural_area",
+      "region_id": "HB",
+      "city_id": "enshi",
+      "base_city_id": "enshi",
+      "parent_id": null,
+      "summary": "Espetacular sistema cárstico no oeste montanhoso de Hubei (região autônoma Tujia e Miao), combinando uma fenda tectônica vertical de 3,6 km (Fissura Yunlong) e paredões calcários com o pilar monolítico 'Um Bastão de Incenso' (150 m).",
+      "description": "O percurso clássico de 4 a 5 horas desce primeiro à Fissura Yunlong — garganta estreita com cachoeiras e estratos sedimentares expostos — e sobe por teleférico e passarelas cravadas na falésia até Qixingzhai, revelando pináculos cársticos, dobras geológicas e uma escada rolante externa monumental na descida.",
+      "historical_context": "Integrado ao Geoparque Mundial da UNESCO de Enshi (designado em 2024), na fronteira geográfica entre a bacia de Sichuan/Chongqing e o oeste de Hubei.",
+      "why_visit": "Um dos maiores laboratórios de geomorfologia cárstica e engenharia de passarelas de montanha da China, acessível por trem-bala no eixo Wuhan–Chongqing.",
+      "personal_relevance": null,
+      "highlights": [
+        "Fissura Yunlong (fenda cárstica estreita com cascatas) e pináculo monolítico Yizhuxiang (150 m)",
+        "Geoparque Mundial UNESCO (2024) com tarifas reduzidas de baixa temporada em fevereiro",
+        "Passarelas suspensas em paredões verticais e escada rolante ao ar livre na montanha"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "mountains",
+        "photography"
+      ],
+      "tags": [
+        "natural_area",
+        "恩施大峡谷",
+        "Enshi",
+        "carste",
+        "geoparque"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 5.5,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 180,
+        "maximum": 345,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1 dez – 28 fev): bilheteria e entrada 8h30 às 15h00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": "https://www.esdaxiagu.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Em fevereiro vigora tarifa de baixa temporada (Qixingzhai 80 CNY + Yunlong 50 CNY = 130 CNY + 50 CNY transporte interno; teleférico 105 CNY e escadas rolantes 30 CNY opcionais). Possível gelo/geada nas passarelas altas — usar calçado antiderrapante."
+        ],
+        "best_time": "Chegar entre 8h30 e 10h30 (fechamento de entrada às 15h no inverno).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.esdaxiagu.com/",
+          "title": "恩施大峡谷官方网站 — 冬季淡季门票价格与入园时间",
+          "publisher": "Enshi Grand Canyon Scenic Area",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Base ferroviária em Enshi (linha de alta velocidade Wuhan–Yichang–Enshi–Chongqing). Custo base de inverno ~180 CNY (combo 130 + ônibus/funicular 50), chegando a ~345 CNY com teleférico de subida e elevadores/escada rolante.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SX-811",
+      "name": {
+        "pt": "Cachoeira de Hukou no Rio Amarelo · Formações de Gelo de Inverno",
+        "en": "Hukou Waterfall of the Yellow River (Winter Icefalls)",
+        "zh": "黄河壶口瀑布（冬季冰瀑玉壶）",
+        "pinyin": "Huánghé Húkǒu Pùbù"
+      },
+      "entity_type": "natural_area",
+      "region_id": "SX",
+      "city_id": "linfen",
+      "base_city_id": "taiyuan",
+      "parent_id": null,
+      "summary": "Maior cachoeira amarela do mundo no estreitamento súbito do Rio Amarelo (de 300 m para ~30 m) na fronteira Shanxi–Shaanxi, onde o inverno transforma a névoa turbulenta em cortinas monumentais de estalactites de gelo ('Bingpu Yuhu').",
+      "description": "Em dezembro–fevereiro, enquanto o jorro central de água carregada de sedimento do Planalto de Loess segue rugindo na garganta de arenito, o spray congelado esculpe paredes translúcidas de gelo de dezenas de metros ao longo das duas margens, frequentemente produzindo arco-íris de cristais de gelo sob o sol da manhã (~10h).",
+      "historical_context": "Símbolo geográfico e cultural central do Rio Amarelo, celebrado na literatura clássica e na Cantata do Rio Amarelo (1939).",
+      "why_visit": "Fenômeno hidrológico e criosférico raro (cachoeira turbulenta de sedimento + esculturas maciças de gelo), exclusivo da estação de inverno da viagem.",
+      "personal_relevance": null,
+      "highlights": [
+        "Estreitamento abrupto do Rio Amarelo de 300 m para ~30 m em garganta de arenito",
+        "Cortinas de gelo de inverno ('冰瀑玉壶') e arco-íris de cristais sob sol matinal",
+        "Possibilidade de visitar pela margem de Shanxi (Jixian/Linfen) ou Shaanxi (Yichuan/Yan'an)"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "snow",
+        "photography"
+      ],
+      "tags": [
+        "natural_area",
+        "壶口瀑布",
+        "Rio-Amarelo",
+        "gelo",
+        "Shanxi"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno: aproximadamente 8h00 às 17h00 (sujeito a restrições em áreas escorregadias como a Caverna do Dragão por segurança).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.hhhkpb.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Pico das formações de gelo entre dezembro e fevereiro; no inverno 2025–2026 houve campanha de isenção do ingresso principal até 10/02 (cobrando apenas ~20 CNY do ônibus interno) — checar campanha 2026–2027. Exige crampons/solado antiderrapante devido ao gelo negro."
+        ],
+        "best_time": "Manhã clara (~9h30–11h) para ver o arco-íris no gelo.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.hhhkpb.com/",
+          "title": "黄河壶口瀑布旅游区 — 冬季开放时间与门票政策",
+          "publisher": "Yellow River Hukou Waterfall Scenic Area",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acessível tanto pelo lado de Shanxi (desde Linfen) quanto pelo lado de Shaanxi (desde Yan'an/Xi'an). Tarifa regular ~80–100 CNY + ônibus interno ~20 CNY (salvo campanhas de inverno).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "YN-812",
+      "name": {
+        "pt": "Jardim Botânico Tropical de Xishuangbanna (Academia Chinesa de Ciências)",
+        "en": "Xishuangbanna Tropical Botanical Garden, CAS (XTBG)",
+        "zh": "中国科学院西双版纳热带植物园",
+        "pinyin": "Zhōngguó Kēxuéyuàn Xīshuāngbǎnnà Rèdài Zhíwùyuán"
+      },
+      "entity_type": "natural_area",
+      "region_id": "YN",
+      "city_id": "xishuangbanna",
+      "base_city_id": "kunming",
+      "parent_id": null,
+      "summary": "Maior jardim botânico e instituto de pesquisa de ecologia tropical da China (1.125 hectares em uma península do rio Luosuo, fundado em 1959 pela Academia Chinesa de Ciências), reunindo mais de 13 mil espécies tropicais e floresta primária calcária.",
+      "description": "Divide-se em Zona Oeste (jardins científicos temáticos de palmeiras, orquídeas, plantas aquáticas Victoria amazonica, etnobotânica Dai e museu de floresta tropical) e Zona Leste (floresta tropical primária intacta sobre carste de pedra verde), servindo como estação de campo ativa de biólogos do mundo inteiro.",
+      "historical_context": "Fundado em 1959 pelo botânico Cai Xitao sob a Academia Chinesa de Ciências (CAS), sendo hoje o maior centro de conservação de flora tropical da Ásia continental.",
+      "why_visit": "Contraste climático e biogeográfico absoluto com o norte congelado da China em fevereiro (22–28 °C secos e ensolarados), com rigor científico real da Academia Chinesa de Ciências.",
+      "personal_relevance": null,
+      "highlights": [
+        "Mais de 13.000 espécies tropicais e 38 jardins científicos temáticos da CAS",
+        "Floresta tropical primária sobre carste na Zona Leste + etnobotânica Dai",
+        "Clima seco e quente ideal em fevereiro–março, acessível via trem China–Laos até Xishuangbanna"
+      ],
+      "categories": [
+        "science",
+        "nature",
+        "wildlife",
+        "contemplation"
+      ],
+      "tags": [
+        "natural_area",
+        "西双版纳热带植物园",
+        "CAS",
+        "Xishuangbanna",
+        "botanica"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 6,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 180,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente, 8h00 às 18h00 (Portão Oeste; Portão da Ponte Pênsil 7h30–18h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": "https://www.xtbg.ac.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro e início de março estão na estação seca ideal de Xishuangbanna (sem monções, céu claro e temperaturas agradáveis)."
+        ],
+        "best_time": "Chegar cedo (~8h) e dedicar o dia inteiro (combinando Zona Oeste e Zona Leste).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xtbg.ac.cn/",
+          "title": "中国科学院西双版纳热带植物园 — 开放时间与门票指南",
+          "publisher": "Xishuangbanna Tropical Botanical Garden, CAS",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto 80 CNY; carrinhos elétricos internos opcionais (50 CNY Zona Oeste / 100 CNY parque completo). Acesso via estação de trem-bala Xishuangbanna (linha Kunming–Vientiane) + traslado rodoviário (~1h até Menglun).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HK-813",
+      "name": {
+        "pt": "Reserva Natural de Mai Po (Sítio Ramsar · Observação de Aves de Inverno)",
+        "en": "Mai Po Nature Reserve (Ramsar Wetland · WWF-Hong Kong)",
+        "zh": "米埔自然保護區",
+        "pinyin": "Mǐpǔ Zìrán Bǎohùqū"
+      },
+      "entity_type": "natural_area",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Sítio Ramsar de importância internacional no noroeste dos Novos Territórios (na fronteira com Shenzhen), gerido pelo WWF-Hong Kong e ponto vital da rota migratória Ásia Oriental–Australásia para dezenas de milhares de aves de inverno e o ameaçado colhereiro-de-cara-preta.",
+      "description": "Combina antigos viveiros tradicionais de camarão (gei wai), manguezais preservados, passarelas flutuantes sobre lamaçais de maré e observatórios camuflados de aves. Em contraste direto com a selva de arranha-céus de Shenzhen visível logo do outro lado da Baía de Deep Bay, oferece uma visão extraordinária de ecologia de fronteira.",
+      "historical_context": "Designada área restrita de conservação pelo governo de Hong Kong (AFCD) e listada sob a Convenção de Ramsar em 1995; gerida em parceria com o WWF-Hong Kong desde 1983.",
+      "why_visit": "Fevereiro está no auge da temporada de aves migratórias de inverno (nov–mar), revelando um lado quase desconhecido e cientificamente protegido de Hong Kong.",
+      "personal_relevance": null,
+      "highlights": [
+        "Temporada de pico de aves migratórias (nov–mar), incluindo o ameaçado colhereiro-de-cara-preta",
+        "Contraste visual surreal entre manguezais protegidos e o skyline futurista de Shenzhen ao fundo",
+        "Acesso estritamente controlado por reserva antecipada de visita guiada WWF-Hong Kong"
+      ],
+      "categories": [
+        "wildlife",
+        "nature",
+        "science",
+        "photography"
+      ],
+      "tags": [
+        "natural_area",
+        "米埔",
+        "Mai-Po",
+        "Ramsar",
+        "WWF"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 4,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 150,
+        "maximum": 450,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acesso exclusivamente mediante visita ecológica guiada pré-agendada pelo WWF-Hong Kong (ou licença individual AFCD para pesquisadores/observadores credenciados).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.wwf.org.hk/en/wetlands/booking/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Pico absoluto entre novembro e março; as vagas guiadas do WWF esgotam com semanas de antecedência."
+        ],
+        "best_time": "Manhã em visita guiada reservada com antecedência pelo portal do WWF-HK.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.wwf.org.hk/en/wetlands/booking/",
+          "title": "WWF-Hong Kong — Mai Po Nature Reserve Guided Eco-Visits & Permits",
+          "publisher": "WWF-Hong Kong / AFCD",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "NÃO é possível entrar de forma avulsa sem licença AFCD (Tipo A/B) ou tour guiado oficial do WWF-Hong Kong (que inclui o trâmite da permissão de entrada). A taxa varia conforme o programa guiado (tipicamente ~150–450 HKD).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-99",
+      "origin": "HL-813",
+      "target": "JX-811",
+      "kind": "same_theme",
+      "note": "Conecta os dois extremos invernais da conservação de grous na China: grous-da-manchúria na neve em Zhalong e grous-siberianos no Lago Poyang."
+    },
+    {
+      "id": "rel-gem02-100",
+      "origin": "JX-811",
+      "target": "HK-813",
+      "kind": "same_theme",
+      "note": "Ambos são Sítios Ramsar de inverno cruciais na rota migratória asiática, permitindo comparar zonas úmidas interiores (Poyang) e estuarinas (Mai Po)."
+    },
+    {
+      "id": "rel-gem02-101",
+      "origin": "SX-811",
+      "target": "NX-003",
+      "kind": "same_theme",
+      "note": "Liga dois pontos geomorfológicos e hidráulicos marcantes do Rio Amarelo: a Garganta de Qingtongxia (Ningxia) e a Cachoeira de Hukou congelada no inverno."
+    },
+    {
+      "id": "rel-gem02-102",
+      "origin": "HB-816",
+      "target": "GZ-004",
+      "kind": "same_theme",
+      "note": "Compara grandes estruturas cársticas do interior centro-sul chinês: o cânion/fissura aberta de Enshi e a caverna subterrânea de Zhijin."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-winter-wildlife-wetlands",
+      "name": "Fauna e zonas úmidas de inverno na China (grous e rotas migratórias)",
+      "kind": "seasonal",
+      "members": [
+        "HL-813",
+        "JX-811",
+        "HK-813",
+        "YN-811"
+      ]
+    }
+  ]
+}

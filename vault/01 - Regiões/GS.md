@@ -14,5 +14,10 @@ Documentos de madeira, murais de rotas comerciais e antigas fortalezas mostram c
 - [[GS-004|Grutas do Templo Bingling]]
 - [[GS-005|Museu das tábuas de escrita de Gansu]]
 - [[GS-006|Festival de Lanternas no Mercado Noturno de Dunhuang]]
+- [[GS-810|Passo de Yumen e Muralha de Terra Batida da Dinastia Han]]
+- [[GS-811|Grutas de Maijishan em Tianshui]]
+- [[GS-812|Mosteiro Labrang (Amdo / Xiahe)]]
+- [[GS-813|Tumba Han de Leitai em Wuwei (Berço do 'Cavalo Galopante de Gansu')]]
+- [[GS-814|Museu Provincial de Gansu (Cavalo Galopante de Bronze e Civilização da Rota da Seda)]]
 
 [[Portal|Voltar ao início]]

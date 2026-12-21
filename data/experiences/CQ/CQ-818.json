@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "CQ-818",
+  "name": {
+    "pt": "Estação de Metrô Hongtudi (94,47 m de Profundidade — Engenharia Subterrânea)",
+    "en": "Hongtudi Metro Station (94m Deep Underground Interchange)",
+    "zh": "红土地地铁站",
+    "pinyin": "Hóngtǔdì Dìtiězhàn"
+  },
+  "entity_type": "infrastructure",
+  "region_id": "CQ",
+  "city_id": "chongqing",
+  "base_city_id": "chongqing",
+  "parent_id": null,
+  "summary": "Estação de baldeação das Linhas 6 e 10 do metrô de Chongqing escavada a 94,47 metros de profundidade (equivalente a 31 andares), exigindo cerca de 5 minutos em cascata contínua de escadas rolantes até a superfície.",
+  "description": "Inaugurada na plataforma da Linha 10 em dezembro de 2017, Hongtudi tornou-se símbolo da engenharia geotécnica extrema de Chongqing, onde túneis metroviários precisam desviar de abrigos antiaéreos históricos, fundações profundas e desníveis topográficos severos. A descida por múltiplos lances de escadas rolantes de grande porte cria uma experiência espacial vertiginosa e quase ficcional.",
+  "historical_context": "Deteve por vários anos o recorde de estação de metrô mais profunda da China, posteriormente superado em 2022 por outra estação da própria rede de Chongqing (Hongyancun, 116 m).",
+  "why_visit": "Parada rápida, barata (tarifa normal de metrô) e impressionante de engenharia subterrânea real no deslocamento urbano por Chongqing.",
+  "personal_relevance": null,
+  "highlights": [
+    "Plataforma da Linha 10 a 94,47 metros abaixo da superfície (~31 andares)",
+    "Cascata de escadas rolantes com travessia vertical de ~5 minutos",
+    "Combinável no mesmo sistema com Hongyancun (Linha 9, 116 m)"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "urbanism",
+    "photography"
+  ],
+  "tags": [
+    "metro-profundo",
+    "geotecnia",
+    "cyberpunk",
+    "chongqing"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.5,
+    "recommended": 0.5,
+    "deep_dive": 1.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 2,
+    "maximum": 6,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Horário regular do CRT (~06:30–23:00)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Hongtudi_station",
+      "title": "Hongtudi Station — Chongqing Rail Transit Depth & Engineering",
+      "publisher": "Hongtudi Station",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Tarifa padrão do Metrô de Chongqing (CRT).",
+    "Candidato D-G2-092 promovido em G2-B35."
+  ],
+  "active": true
+}

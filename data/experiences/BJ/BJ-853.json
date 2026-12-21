@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-853",
+  "name": {
+    "pt": "Museu dos Sinos Antigos no Templo do Grande Sino (Sino Yongle de 46,5 t)",
+    "en": "Big Bell Temple Ancient Bell Museum (Dazhongsi)",
+    "zh": "北京大钟寺古钟博物馆",
+    "pinyin": "Běijīng Dàzhōngsì Gǔzhōng Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Museu especializado em acústica, metalurgia de fundição e história ritual dos sinos na China, instalado no Templo Juesheng (1733, Haidian) em torno do colossal Sino Yongle (fundido em 1420 com 46,5 toneladas de bronze e 230 mil caracteres budistas gravados em relevo).",
+  "description": "Pouquíssimo visitado por turistas estrangeiros, dedica galerias rigorosas à física acústica dos sinos chineses (incluindo os sinos de duas notas 'bianzhong' da era dos Reinos Combatentes e a ressonância de baixa frequência do Sino Yongle, audível a dezenas de quilômetros), moldagem em argila da dinastia Ming e centenas de sinos antigos de toda a China.",
+  "historical_context": "O Sino Yongle foi fundido por volta de 1420 sob o imperador Yongle (Ming) e transferido em 1743 para o Templo Juesheng (1733); o museu abriu em 1985.",
+  "why_visit": "Combina engenharia metalúrgica Ming de precisão extrema, física acústica de corpos vibrantes e tranquilidade rara em Haidian — sem reserva prévia (30 CNY; grátis às quartas para os 200 primeiros).",
+  "personal_relevance": null,
+  "highlights": [
+    "Sino Yongle (1420): 46,5 toneladas de bronze fundido em peça única com 230.000 caracteres gravados",
+    "Galerias de acústica física e engenharia de fundição de sinos chineses antigos",
+    "Sem necessidade de reserva online (30 CNY; gratuito às quartas-feiras para os primeiros 200 visitantes)"
+  ],
+  "categories": [
+    "engineering",
+    "science",
+    "music",
+    "imperial"
+  ],
+  "tags": [
+    "museum",
+    "大钟寺",
+    "永乐大钟",
+    "acustica",
+    "Haidian"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Metrô Linha 13 Estação Dazhongsi (大钟寺站). Compra direta na bilheteria sem reserva prévia."
+    ],
+    "best_time": "Quarta-feira às 9h00 (entrada gratuita aos 200 primeiros) ou qualquer manhã útil.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.beijing.gov.cn/",
+      "title": "北京大钟寺古钟博物馆 — 免预约参观、30元门票及周三前200名免票政策",
+      "publisher": "Beijing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Localizado em Beisanhuan West Road nº 31A, Haidian. Ingresso adulto 30 CNY (meia 15 CNY; gratuito às quartas-feiras para os primeiros 200 visitantes).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

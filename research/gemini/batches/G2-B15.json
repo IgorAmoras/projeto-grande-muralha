@@ -1,0 +1,725 @@
+{
+  "cities": [
+    {
+      "id": "xiamen",
+      "name": "Xiamen",
+      "zh": "厦门",
+      "region_id": "FJ"
+    },
+    {
+      "id": "xiahe",
+      "name": "Xiahe (Gannan)",
+      "zh": "夏河",
+      "region_id": "GS"
+    },
+    {
+      "id": "baoji",
+      "name": "Baoji (Fufeng)",
+      "zh": "宝鸡扶风",
+      "region_id": "SN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-831",
+      "name": {
+        "pt": "Universidade de Pequim · Lago Weiming e Museu Sackler",
+        "en": "Peking University · Weiming Lake and Sackler Museum",
+        "zh": "北京大学（未名湖与赛克勒考古与艺术博物馆）",
+        "pinyin": "Běijīng Dàxué (Wèimínghú yǔ Sàikèlè Bówùguǎn)"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Campus histórico da Universidade de Pequim nos antigos jardins imperiais Qing de Yanyuan, berço do Movimento de 4 de Maio e lar do Museu de Arqueologia e Arte Arthur M. Sackler.",
+      "description": "Combina o paisagismo clássico do Lago Weiming e do Pagode Boya com edifícios universitários históricos de estilo sino-ocidental projetados por Henry Murphy nos anos 1920 e o rigoroso Museu Sackler de Arqueologia (gerido pelo departamento de arqueologia da PKU), formando um espaço único de memória intelectual chinesa.",
+      "historical_context": "Fundada em 1898 como Universidade Imperial de Pequim e transferida em 1952 para o antigo campus da Universidade Yenching em Haidian.",
+      "why_visit": "Coração simbólico do pensamento moderno, da filosofia e da ciência na China contemporânea, com museu arqueológico universitário de altíssimo nível.",
+      "personal_relevance": null,
+      "highlights": [
+        "Lago Weiming, Pagode Boya e arquitetura histórica de Yanyuan (anos 1920)",
+        "Museu Sackler de Arqueologia e Arte dentro do campus",
+        "Procedimento específico para estrangeiros via e-mail oficial com 7 dias de antecedência"
+      ],
+      "categories": [
+        "architecture",
+        "philosophy",
+        "archaeology",
+        "politics"
+      ],
+      "tags": [
+        "architectural_complex",
+        "北京大学",
+        "Weiming",
+        "Haidian",
+        "universidade"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Aberto ao público geralmente em fins de semana, feriados nacionais e férias de inverno/verão (confirmar janela exata por e-mail).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.pku.edu.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro coincide em parte com as férias acadêmicas de inverno da PKU, período em que o campus costuma abrir para visitantes — confirmar por e-mail."
+        ],
+        "best_time": "Manhã em fim de semana ou período de férias de inverno.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.pku.edu.cn/",
+          "title": "北京大学保卫部 — 外籍人士校园参观预约邮箱说明",
+          "publisher": "Peking University",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "REGRA CRÍTICA PARA ESTRANGEIROS: o miniprograma WeChat 参观北大 aceita apenas documento chinês. Portadores de passaporte devem enviar solicitação por e-mail para pkuvisit@pku.edu.cn (ou campus.visit@pku.edu.cn) com pelo menos 7 dias de antecedência (nome, nº passaporte, nacionalidade, data e horário) e entrar pelo Portão Lateral Leste (Metrô Linha 4, Estação Peking University East Gate saída A) com passaporte físico.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-832",
+      "name": {
+        "pt": "Templo Yonghegong (Palácio da Harmonia e da Paz)",
+        "en": "Yonghe Temple (Lama Temple)",
+        "zh": "雍和宫",
+        "pinyin": "Yōnghégōng"
+      },
+      "entity_type": "religious_site",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Antigo palácio do príncipe Yongzheng convertido em 1744 no mais importante mosteiro do budismo tibetano Gelug em Pequim, famoso pelo Buda Maitreya de 26 m esculpido em um único tronco de sândalo.",
+      "description": "Articula cinco pátios sucessivos em eixo imperial com telhados amarelos vitrificados, combinando estética palaciana manchu-han com iconografia tântrica tibetana, rodas de oração, estelas multilíngues (manchu, chinês, mongol e tibetano) e intensa devoção popular cotidiana.",
+      "historical_context": "Construído em 1694 como residência do futuro imperador Yongzheng e transformado em lamaseria imperial pelo imperador Qianlong em 1744, como instrumento diplomático-religioso da dinastia Qing junto ao Tibete e à Mongólia.",
+      "why_visit": "Síntese física da geopolítica religiosa do império Qing (aliança manchu–mongol–tibetana) e um dos templos vivos mais vibrantes de Pequim, aberto inclusive às segundas-feiras.",
+      "personal_relevance": null,
+      "highlights": [
+        "Estátua de Maitreya de 26 metros (18 m acima do solo) entalhada em um único tronco de sândalo",
+        "Estela quadrilingue de Qianlong (chinês, manchu, mongol e tibetano)",
+        "Aberto todos os dias, inclusive às segundas-feiras (ótimo encaixe quando museus fecham)"
+      ],
+      "categories": [
+        "buddhism",
+        "imperial",
+        "architecture",
+        "philosophy"
+      ],
+      "tags": [
+        "religious_site",
+        "雍和宫",
+        "Dongcheng",
+        "budismo-tibetano",
+        "Qing"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 25,
+        "maximum": 25,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno/primavera (1 nov – 31 mar): 9h às 16h30 (última entrada 16h); Verão/outono (1 abr – 31 out): 9h às 17h (última entrada 16h30).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Movimento extremo nos dias de Ano-Novo Lunar (06/02/2027) e dias 1 e 15 do mês lunar, quando costuma abrir mais cedo (às 7h)."
+        ],
+        "best_time": "Segunda-feira pela manhã (aproveitando que os museus de Pequim fecham às segundas).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.yonghegong.cn/",
+          "title": "雍和宫 — 门票预约与冬春季开放时间",
+          "publisher": "Yonghegong Lama Temple",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso 25 CNY; venda estritamente online antecipada (até ~10 dias antes) pelo WeChat 雍和宫游客信众服务 (não há bilheteria presencial comum). A poucos passos do Templo de Confúcio/Guozijian (BJ-813) e do Parque Ditan (BJ-814).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-817",
+      "name": {
+        "pt": "Biblioteca de Xangai · Sede Leste (Pudong)",
+        "en": "Shanghai Library East",
+        "zh": "上海图书馆东馆",
+        "pinyin": "Shànghǎi Túshūguǎn Dōngguǎn"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Uma das maiores bibliotecas públicas monolíticas do mundo (115 mil m², inaugurada em 2022), projetada pelo escritório Schmidt Hammer Lassen como um 'rochedo taihu' de vidro e mármore junto ao Parque do Século em Pudong.",
+      "description": "Em sete andares interligados por um átrio vertiginoso em degraus de bambu e claraboias, reúne 4,8 milhões de volumes, galerias de manuscritos raros e genealogias (jiapu), salas de design, música, ciência e tecnologia, além de sistemas automatizados de triagem robótica de livros.",
+      "historical_context": "Inaugurada oficialmente em setembro de 2022 em Pudong como novo polo cívico de conhecimento de Xangai.",
+      "why_visit": "Combina arquitetura pública monumental contemporânea, automação bibliotecária, exposições gratuitas de alta qualidade e excelente refúgio de leitura ou trabalho no inverno.",
+      "personal_relevance": null,
+      "highlights": [
+        "Átrio monumental em sete pavimentos projetado por Schmidt Hammer Lassen",
+        "Acesso gratuito sem necessidade de reserva prévia para visitação geral e exposições",
+        "Galerias temáticas de livros raros, design, tecnologia e automação de acervo"
+      ],
+      "categories": [
+        "architecture",
+        "literature",
+        "technology",
+        "society"
+      ],
+      "tags": [
+        "cultural_space",
+        "上海图书馆东馆",
+        "Pudong",
+        "biblioteca",
+        "arquitetura"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 20h30 (salas temáticas 4F–7F: 9h às 17h); segunda-feira: 13h30 às 20h30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": "https://www.library.sh.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Aberta todos os dias (incluindo segunda-feira à tarde), excelente para dias chuvosos de fevereiro em Xangai."
+        ],
+        "best_time": "Terça a sexta entre 10h e 16h para visitar também os pavimentos temáticos 4F–7F.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.library.sh.cn/",
+          "title": "上海图书馆东馆 — 开放时间与入馆须知",
+          "publisher": "Shanghai Library",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada geral gratuita e sem reserva; apenas assentos fixos do 3F (Reading Plaza) e palestras pedem reserva no miniprograma 上海图书馆. Metrô Linha 2, Estação Shanghai Science & Technology Museum.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "FJ-811",
+      "name": {
+        "pt": "Universidade de Xiamen · Arquitetura Jiageng e Museu de Antropologia",
+        "en": "Xiamen University · Jiageng Architecture and Siming Campus",
+        "zh": "厦门大学思明校区（嘉庚建筑群）",
+        "pinyin": "Xiàmén Dàxué Sīmíng Xiàoqū (Jiāgēng Jiànzhùqún)"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "FJ",
+      "city_id": "xiamen",
+      "base_city_id": "xiamen",
+      "parent_id": null,
+      "summary": "Campus litorâneo fundado em 1921 pelo filantropo ultramarino Tan Kah Kee (Chen Jiageng), consagrado pelo estilo arquitetônico 'Jiageng' (corpos ocidentais em granito e concreto coroados por telhados curvos de Fujian).",
+      "description": "Situado entre a montanha e o mar no distrito de Siming, o campus exibe o conjunto histórico Qunxian e Jiannan em estilo Jiageng, o Lago Furong, o Túnel Furong (antigo abrigo antiaéreo convertido em galeria de murais estudantis) e o histórico Museu de Antropologia da Universidade de Xiamen.",
+      "historical_context": "Fundada em 1921 por Tan Kah Kee com recursos da diáspora chinesa do Sudeste Asiático (Nanyang), tornando-se paradigma da arquitetura moderna da diáspora em Fujian.",
+      "why_visit": "Ilustra de forma única a conexão entre a diáspora chinesa marítima, arquitetura híbrida moderna e história intelectual do sul da China.",
+      "personal_relevance": null,
+      "highlights": [
+        "Conjunto arquitetônico Jiageng (1921–1950): síntese de concreto/granito e telhados Minnan",
+        "Túnel Furong (antigo abrigo antiaéreo universitário)",
+        "Clima subtropical agradável em fevereiro e março na costa de Fujian"
+      ],
+      "categories": [
+        "architecture",
+        "urbanism",
+        "society",
+        "photography"
+      ],
+      "tags": [
+        "architectural_complex",
+        "厦门大学",
+        "Jiageng",
+        "Xiamen",
+        "campus"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Entrada mediante sorteio diário por faixas horárias (2.000 vagas/dia útil; 8.000 em fins de semana/férias de inverno; 15.000 em feriados).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.xmu.edu.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Férias de inverno em fevereiro ampliam a cota diária para 8.000–15.000 visitantes; clima ameno no litoral de Fujian."
+        ],
+        "best_time": "Manhã em dia útil após sorteio confirmado.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.xmu.edu.cn/",
+          "title": "厦门大学访客预约系统 — 预约摇号与护照核验规定",
+          "publisher": "Xiamen University",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Gratuito; inscrição 3 dias antes no WeChat 厦门大学访客预约系统 com sorteio aleatório (sem entrada sem reserva). Portadores de passaporte devem passar pela mesa de verificação manual no Centro de Visitantes (entrada exclusiva pelo Novo Portão Sul).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GS-812",
+      "name": {
+        "pt": "Mosteiro Labrang (Amdo / Xiahe)",
+        "en": "Labrang Monastery",
+        "zh": "拉卜楞寺",
+        "pinyin": "Lābǔlèngsì"
+      },
+      "entity_type": "religious_site",
+      "region_id": "GS",
+      "city_id": "xiahe",
+      "base_city_id": "lanzhou",
+      "parent_id": null,
+      "summary": "Um dos seis grandes mosteiros da escola Gelug do budismo tibetano (fundado em 1709 em Gannan, Gansu), abrigando seis faculdades monásticas (lógica, medicina, astronomia/Kalachakra) e o maior corredor de rodas de oração do mundo (3,5 km).",
+      "description": "Localizado a 3.200 m de altitude fora da Região Autônoma do Tibete — dispensando o Tibet Travel Permit exigido para Lhasa —, Labrang é uma cidade monástica viva onde monges debatem filosofia budista no pátio do Salão de Assembleias e peregrinos percorrem diariamente mais de 1.700 rodas de oração ao redor de todo o perímetro.",
+      "historical_context": "Fundado em 1709 pelo primeiro Jamyang Zhepai Dorje, tornou-se o maior centro acadêmico do budismo tibetano na região cultural de Amdo.",
+      "why_visit": "Oferece imersão autêntica na universidade monástica tibetana (incluindo faculdades de lógica, medicina e calendário astronômico) sem as restrições burocráticas de entrada do Tibete.",
+      "personal_relevance": null,
+      "highlights": [
+        "Corredor de rodas de oração de 3,5 km (gratuito e aberto o dia todo)",
+        "Seis faculdades monásticas tradicionais, incluindo Filosofia, Medicina Tibetana e Kalachakra",
+        "Debates filosóficos monásticos à tarde e acesso livre de Tibet Travel Permit"
+      ],
+      "categories": [
+        "buddhism",
+        "philosophy",
+        "architecture",
+        "mountains"
+      ],
+      "tags": [
+        "religious_site",
+        "拉卜楞寺",
+        "Xiahe",
+        "Amdo",
+        "budismo-tibetano"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 4.5,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (8 out – 30 abr): 9h15 às 16h30 (última entrada nos salões ~15h30); Verão (1 mai – 7 out): 8h às 18h. Perímetro externo e corredor de rodas de oração abertos o dia todo.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Altitude ~3.200 m e frio rigoroso em fevereiro; o Grande Festival de Oração Monlam (正月法会) ocorre logo após o Ano-Novo Lunar (meados de fevereiro de 2027), com exibição de thangkas gigantes e esculturas de manteiga — confirmar datas lunares exatas."
+        ],
+        "best_time": "Manhã para visita guiada nos salões + tarde (~15h) para observar debates monásticos.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "拉卜楞寺 — 淡旺季开放时间与门票信息",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso combinado dos salões principais: 40 CNY (inclui guia monge em turnos); subida ao Pagode Gongtang opcional: 20 CNY. Fotos proibidas no interior dos templos; girar rodas no sentido horário.",
+        "Pendência de confirmação de fonte institucional direta, datas exatas do Monlam 2027, mídia licenciada e coordenadas WGS84."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-813",
+      "name": {
+        "pt": "Museu e Cripta Imperial Tang do Templo Famen",
+        "en": "Famen Temple and Tang Underground Palace Museum",
+        "zh": "法门寺与法门寺博物馆",
+        "pinyin": "Fǎménsì yǔ Fǎménsì Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SN",
+      "city_id": "baoji",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Sítio em Fufeng (Shaanxi) onde o desabamento do pagode Ming em 1981 revelou em 1987 a cripta selada da dinastia Tang (874 d.C.) intacta, contendo relíquia do dedo de Buda e o mais rico tesouro áulico Tang já escavado.",
+      "description": "O Museu do Templo Famen exibe o inventário completo encontrado na cripta subterrânea lacrada em 874 d.C.: o conjunto imperial completo de preparo de chá em prata dourada do imperador Xizong, as lendárias porcelanas celadon 'cor secreta' (mise ci, até então conhecidas apenas por textos), vidros islâmicos importados pela Rota da Seda, relicários encaixados uns nos outros e sedas bordadas com fios de ouro.",
+      "historical_context": "Templo imperial desde o século V, atingiu o auge sob os imperadores Tang (que veneravam periodicamente a relíquia em Chang'an) até o lacramento da cripta em 874 d.C., reaberta apenas em 1987.",
+      "why_visit": "Cápsula do tempo intacta da corte Tang de 874 d.C., cruzando budismo imperial, metalurgia de precisão, história do chá e intercâmbio com o mundo islâmico na Rota da Seda.",
+      "personal_relevance": null,
+      "highlights": [
+        "Tesouro da cripta Tang de 874 d.C.: porcelanas 'cor secreta' (秘色瓷) e serviço imperial de chá em prata dourada",
+        "Vidraria islâmica abássida trazida pela Rota da Seda no século IX",
+        "Cripta subterrânea original e templo antigo (acesso gratuito à área antiga; complexo cultural pago)"
+      ],
+      "categories": [
+        "archaeology",
+        "buddhism",
+        "imperial",
+        "ancient_history"
+      ],
+      "tags": [
+        "museum",
+        "法门寺",
+        "Tang",
+        "Baoji",
+        "Rota-da-Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 58,
+        "maximum": 78,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (1 dez – fim de fev): 9h às 17h (última entrada ~16h30); Alta temporada (1 mar – 30 nov): 8h30 às 17h30 (última entrada 17h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro tem tarifa de baixa temporada (58 CNY); a partir de 1º de março passa a 78 CNY. Exposição da relíquia do dedo de Buda ocorre em fins de semana, feriados e dias 1 e 15 do mês lunar."
+        ],
+        "best_time": "Bate-volta de 1 dia desde Xi'an (~120 km a oeste).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "法门寺文化景区 — 淡旺季门票与开放时间",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa do complexo cultural: 58 CNY (baixa, dez–fev) / 78 CNY (alta, mar–nov); ônibus interno opcional 20 CNY ida e volta.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-85",
+      "origin": "BJ-831",
+      "target": "BJ-826",
+      "kind": "nearby",
+      "note": "Os campi históricos da Universidade de Pequim e da Universidade Tsinghua são vizinhos em Haidian, representando os dois polos acadêmicos de ciências humanas e engenharia da China."
+    },
+    {
+      "id": "rel-gem02-86",
+      "origin": "BJ-832",
+      "target": "BJ-813",
+      "kind": "nearby",
+      "note": "Ambos em Dongcheng a 5 minutos a pé, permitindo contrastar a lamaseria imperial tibetana Qing com o Templo de Confúcio/Guozijian."
+    },
+    {
+      "id": "rel-gem02-87",
+      "origin": "GS-812",
+      "target": "QH-810",
+      "kind": "same_theme",
+      "note": "Dois grandes centros monásticos da escola Gelug na região cultural de Amdo (fora da Região Autônoma do Tibete), ambos acessíveis sem Tibet Travel Permit."
+    },
+    {
+      "id": "rel-gem02-88",
+      "origin": "SN-813",
+      "target": "SN-004",
+      "kind": "complements",
+      "note": "O tesouro intacto da cripta Tang de 874 d.C. em Famen aprofunda o acervo Tang do Museu de História de Shaanxi em Xi'an."
+    },
+    {
+      "id": "rel-gem02-89",
+      "origin": "SH-817",
+      "target": "TJ-810",
+      "kind": "same_theme",
+      "note": "Compara duas grandes bibliotecas cívicas contemporâneas chinesas (Xangai Leste e Tianjin Binhai) como arquitetura pública monumental."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-historic-universities",
+      "name": "Campi universitários históricos e arquitetura acadêmica da China",
+      "kind": "thematic",
+      "members": [
+        "BJ-831",
+        "BJ-826",
+        "HB-813",
+        "FJ-811"
+      ]
+    },
+    {
+      "id": "group-gem02-amdo-tibetan-buddhism",
+      "name": "Budismo tibetano de Amdo e diálogo imperial Qing",
+      "kind": "thematic",
+      "members": [
+        "GS-812",
+        "QH-810",
+        "BJ-832"
+      ]
+    }
+  ]
+}

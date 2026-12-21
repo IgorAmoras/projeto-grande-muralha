@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "XZ-812",
+  "name": {
+    "pt": "Ferrovia Qinghai–Tibete (Travessia Xining–Lhasa · Passo Tanggula a 5.072 m)",
+    "en": "Qinghai–Tibet Railway Journey (Xining to Lhasa · Tanggula Pass 5,072 m)",
+    "zh": "青藏铁路进藏列车",
+    "pinyin": "Qīngzàng Tiělù Jìnzàng Lièchē"
+  },
+  "entity_type": "route",
+  "region_id": "XZ",
+  "city_id": "lhasa",
+  "base_city_id": "xining",
+  "parent_id": null,
+  "summary": "Ferrovia mais alta do mundo (~21–22 h entre Xining e Lhasa), cruzando mais de 550 km de permafrost estabilizado por termossifões até o Passo Tanggula (5.072 m) em vagões selados com duplo sistema de enriquecimento de oxigênio — exige obrigatoriamente Tibet Travel Permit físico.",
+  "description": "Partindo de Xining (2.275 m) via Golmud (2.780 m), os trens pressurizados atravessam a Reserva de Hoh Xil (Kekexili) e atingem 5.072 m no Passo Tanggula antes de descer ao vale de Lhasa. Cada composição conta com dois sistemas de oxigenação (difusão ambiental na ventilação após Golmud + tomadas individuais de oxigênio em cada cabine/assento).",
+  "historical_context": "O trecho Golmud–Lhasa (1.142 km) foi inaugurado em julho de 2006 após superar desafios extremos de engenharia geotérmica em permafrost de alta altitude com estacas de resfriamento e viadutos elevados.",
+  "why_visit": "Uma das maiores obras de engenharia ferroviária e geotécnica do século XXI e travessia paisagística única no planeta — estritamente condicionada à emissão prévia do Tibet Travel Permit via agência credenciada.",
+  "personal_relevance": null,
+  "highlights": [
+    "Ponto ferroviário mais alto da Terra: Passo Tanggula a 5.072 m de altitude",
+    "Engenharia de permafrost com termossifões + vagões com duplo sistema de suprimento de oxigênio",
+    "Requisito obrigatório: passaporte + visto chinês + Tibet Travel Permit físico (via agência licenciada)"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "mountains",
+    "geology"
+  ],
+  "tags": [
+    "ferrovia-mais-alta",
+    "permafrost",
+    "tanggula-5072m",
+    "tibet-travel-permit",
+    "acesso-restrito"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 21.0,
+    "recommended": 22.0,
+    "deep_dive": 24.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 495,
+    "maximum": 820,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Partidas diárias de Xining (~21–22h de viagem; recomendável cabine Soft Sleeper ou Hard Sleeper).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Opera o ano inteiro; no inverno (fev–mar) combina com o Winter Tour Tibet (XZ-810), exigindo planejamento prévio de TTP."
+    ],
+    "best_time": "Embarcar em Xining à noite para cruzar Kekexili e o Passo Tanggula à luz do dia seguinte.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.tibettravel.org/",
+      "title": "Qinghai–Tibet Railway — Tanggula Pass 5,072m, Dual Oxygen System & Tibet Travel Permit",
+      "publisher": "Tibet Travel Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-258 promovido em G2-B40. Faixa de tarifa aproximada para Hard Sleeper (~495 CNY) a Soft Sleeper (~781–820 CNY) Xining–Lhasa; proibido embarcar cilindros pressurizados próprios de oxigênio."
+  ],
+  "active": true
+}

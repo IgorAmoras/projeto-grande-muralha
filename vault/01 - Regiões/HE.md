@@ -13,5 +13,8 @@ A muralha acompanha a serra em Jinshanling e avança sobre o mar em Shanhaiguan.
 - [[HE-003|Residência de montanha dos imperadores Qing em Chengde]]
 - [[HE-004|Parque Mineiro Nacional de Kailuan e galeria subterrânea]]
 - [[HE-005|Memorial do terremoto de Tangshan e ruínas da fundição]]
+- [[HE-810|Templo Longxing de Zhengding · Arquitetura Song e Guanyin de Bronze (21,3 m)]]
+- [[HE-811|Memorial e Antigo Quartel-General de Xibaipo (1948–1949)]]
+- [[HE-812|Estação Ferroviária de Xiong'an e Nova Área de Xiong'an (Cidade Inteligente e Teto Solar)]]
 
 [[Portal|Voltar ao início]]

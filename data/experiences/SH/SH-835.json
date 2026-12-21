@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-835",
+  "name": {
+    "pt": "Balsa Pública de 2 CNY no Rio Huangpu (Linhas Dongjin e Dongfu · Bund ↔ Lujiazui)",
+    "en": "Shanghai Huangpu River 2 RMB Public Ferry (Dongjin & Dongfu Lines)",
+    "zh": "上海轮渡东金线（与东复线）",
+    "pinyin": "Shànghǎi Lúndù Dōngjīn Xiàn"
+  },
+  "entity_type": "infrastructure",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Travessia cotidiana de transporte público por 2 CNY no Rio Huangpu ligando o Bund (Puxi) aos arranha-céus de Lujiazui (Pudong) em 5–10 minutos, entregando do convés aberto superior a mesma vista de cruzeiros turísticos de 120–150 CNY.",
+  "description": "A Linha Dongjin (Terminal Jinling East Road ↔ Dongchang Road) opera das 07:00 às 18:30 com partidas a cada ~15 minutos, ideal para o pôr do sol sobre o skyline futurista de Pudong. Para a travessia noturna iluminada após 18:30, a vizinha Linha Dongfu (Fuxing East Road ↔ Dongchang Road) segue operando até cerca de 21:00 pela mesma tarifa de 2 CNY.",
+  "historical_context": "O sistema público de balsas do Rio Huangpu opera desde 1911 e foi durante décadas a principal artéria diária de trabalhadores entre Puxi e Pudong antes dos túneis e pontes modernos.",
+  "why_visit": "Combina cotidiano urbano autêntico, fotografia arquitetônica de nível cinematográfico (Bund neoclássico vs. Lujiazui cyberpunk) e custo simbólico de 2 CNY.",
+  "personal_relevance": null,
+  "highlights": [
+    "Tarifa pública de 2 CNY (cartão de transporte, QR Alipay/WeChat ou dinheiro)",
+    "Convés aberto no 2º andar com visão desobstruída do Bund e das torres de Lujiazui",
+    "Linha Dongjin até 18:30 (pôr do sol) e Linha Dongfu até ~21:00 (skyline noturno)"
+  ],
+  "categories": [
+    "transport",
+    "daily",
+    "urbanism",
+    "photography",
+    "night"
+  ],
+  "tags": [
+    "balsa-2-cny",
+    "huangpu",
+    "bund",
+    "lujiazui",
+    "skyline-noturno"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.5,
+    "recommended": 0.75,
+    "deep_dive": 1.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 2,
+    "maximum": 4,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Linha Dongjin: 07:00–18:30 (~15 min intervalo); Linha Dongfu (noturna): até ~21:00.",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": "Crepúsculo (~17:30–18:15 na Dongjin) ou noite (19:00–20:30 na Dongfu) para fotografar Lujiazui aceso.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://english.shanghai.gov.cn/",
+      "title": "Shanghai Municipal Government — Huangpu River Public Ferry (Dongjin & Dongfu Lines)",
+      "publisher": "Shanghai Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-044 promovido em G2-B38. 2 CNY por trecho (4 CNY ida e volta)."
+  ],
+  "active": true
+}

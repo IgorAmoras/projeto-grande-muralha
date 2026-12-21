@@ -1,0 +1,893 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "dongguan",
+      "name": "Dongguan",
+      "zh": "东莞",
+      "region_id": "GD"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "JS-817",
+      "name": {
+        "pt": "Museu da Muralha da Cidade de Nanquim e Porta-Fortaleza Zhonghua (1366)",
+        "en": "Nanjing City Wall Museum & Zhonghua Gate Barbican",
+        "zh": "南京城墙博物馆与中华门瓮城",
+        "pinyin": "Nánjīng Chéngqiáng Bówùguǎn yǔ Zhōnghuámén Wèngchéng"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Maior museu da China dedicado exclusivamente à engenharia de muralhas urbanas, vizinho imediato da Porta Zhonghua (1366) — a maior barbacã fortificada preservada do mundo, com 27 casamatas subterrâneas para 3.000 soldados.",
+      "description": "Localizado no setor sul da muralha Ming de Nanquim (acesso pelo Metrô Linha 1, Estação Zhonghuamen), o conjunto articula a arquitetura contemporânea espelhada do Museu da Muralha da Cidade de Nanquim — que expõe tijolos inscritos com nomes de artesãos, sistemas logísticos de controle de qualidade Ming e arqueologia defensiva — à colossal Porta Zhonghua (três pátios concêntricos e quatro portões sucessivos em pedra e tijolo).",
+      "historical_context": "Construída entre 1366 e 1386 por ordem de Zhu Yuanzhang (Imperador Hongwu, fundador da Dinastia Ming), a muralha de Nanquim introduziu um sistema inédito de rastreabilidade estatal gravando em cada tijolo o nome da prefeitura, do capataz e do oleiro responsável.",
+      "why_visit": "Combina engenharia militar medieval de escala monumental, um museu gratuito de altíssimo rigor técnico e passeio noturno iluminado pela muralha ao lado do bairro histórico de Laomendong.",
+      "personal_relevance": null,
+      "highlights": [
+        "Porta Zhonghua (1366): maior barbacã fortificada preservada do mundo com 27 casamatas internas",
+        "Museu da Muralha de Nanquim (gratuito com reserva): tijolos inscritos e engenharia de fortificação Ming",
+        "Integração direta com caminhada noturna na muralha e bairro histórico de Laomendong"
+      ],
+      "categories": [
+        "military",
+        "engineering",
+        "architecture",
+        "ancient_history",
+        "night"
+      ],
+      "tags": [
+        "muralha-ming",
+        "barbacã",
+        "controle-de-qualidade",
+        "nanquim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 90,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu: ter–dom 09:00–17:00 (última entrada 16:00, fecha segundas); Porta Zhonghua: 08:30–17:00 (noturno 17:00–21:00 nov–mar)",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro (no inverno de 2027 coincide com o 41º Festival das Lanternas de Qinhuai)"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/",
+          "title": "China Daily — Nanjing City Wall Museum & Zhonghua Gate",
+          "publisher": "China Daily",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Museu da Muralha gratuito (reserva WeChat); Porta Zhonghua 50 CNY diurno; ingresso noturno/espetáculo 25–90 CNY.",
+        "Candidato D-G2-154 promovido em G2-B36."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-814",
+      "name": {
+        "pt": "Forte Norte de Dongjiguanshan e Sítios da Guerra Russo-Japonesa em Lüshun (Port Arthur)",
+        "en": "East Jiguanshan North Fort & Lushun (Port Arthur) Russo-Japanese War Sites",
+        "zh": "旅顺东鸡冠山北堡垒（旅顺军港历史区）",
+        "pinyin": "Lǚshùn Dōngjīguānshān Běibǎolěi"
+      },
+      "entity_type": "historic_site",
+      "region_id": "LN",
+      "city_id": "dalian",
+      "base_city_id": "dalian",
+      "parent_id": null,
+      "summary": "Fortificação subterrânea de concreto armado construída pelo Império Russo e palco do sangrento Cerco de Port Arthur (1904–1905), em Lüshun (Dalian) — com atenção estrita às zonas militares restritas a estrangeiros.",
+      "description": "O Forte Norte de Dongjiguanshan preserva galerias subterrâneas em concreto, paióis, trincheiras e postos de comando do cerco de 1904–1905 entre Rússia e Japão, marcando a transição para a guerra de trincheiras e artilharia pesada do século XX. O entorno de Lüshun inclui ainda o Museu de Lüshun e a antiga prisão russo-japonesa, enquanto áreas ativas do Porto Naval de Lüshun permanecem estritamente interditadas a estrangeiros.",
+      "historical_context": "O Cerco de Port Arthur (1904–1905) foi o primeiro conflito industrial moderno entre potências na Ásia Oriental, antecipando táticas de concreto fortificado, metralhadoras e guerra de minas da Primeira Guerra Mundial.",
+      "why_visit": "Sítio singular de história militar contemporânea e engenharia de fortificação em concreto armado; exige planejamento rigoroso quanto às restrições militares para passaportes estrangeiros.",
+      "personal_relevance": null,
+      "highlights": [
+        "Casamatas e galerias subterrâneas em concreto armado da Guerra Russo-Japonesa (1904–1905)",
+        "Alerta crítico: áreas ativas do Porto Naval de Lüshun são proibidas a estrangeiros sem autorização do PSB",
+        "Forte Dongjiguanshan e Museu de Lüshun exigem apresentação de passaporte físico na bilheteria"
+      ],
+      "categories": [
+        "military",
+        "politics",
+        "engineering",
+        "architecture"
+      ],
+      "tags": [
+        "guerra-russo-japonesa",
+        "port-arthur",
+        "fortificacao",
+        "acesso-restrito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 25,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (01/11–31/03): 08:00–16:00 (última entrada 15:30); verão: 07:30–17:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Ano inteiro (horário reduzido até 16:00 no inverno)"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.travelchinaguide.com/",
+          "title": "Lushunkou District Government & TravelChinaGuide — Foreigner Access & Dongjiguanshan Hours",
+          "publisher": "Lushunkou District Government & TravelChinaGuide",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Forte Norte de Dongjiguanshan ~25–30 CNY (passaporte físico obrigatório para estrangeiros).",
+        "Candidato D-G2-206 promovido em G2-B36. Classificado como restricted devido às restrições militares ativas na península de Lüshun."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "MO-813",
+      "name": {
+        "pt": "Fortaleza da Guia, Farol de 1865 e Túneis Militares Subterrâneos",
+        "en": "Guia Fortress, 1865 Lighthouse & Military Air-Raid Tunnels",
+        "zh": "東望洋炮台及燈塔（防空洞）",
+        "pinyin": "Dōngwàngyáng Pàotái jí Dēngtǎ"
+      },
+      "entity_type": "historic_site",
+      "region_id": "MO",
+      "city_id": "macau",
+      "base_city_id": "macau",
+      "parent_id": null,
+      "summary": "Ponto mais alto da península de Macau, combinando fortaleza seiscentista (1622–1638), o primeiro farol moderno da costa chinesa (1865), a Capela de Nossa Senhora da Guia e túneis antiaéreos militares escavados na rocha nos anos 1930.",
+      "description": "No topo da Colina da Guia (acessível a pé ou pelo menor teleférico do mundo a 2–3 MOP desde o Jardim da Flora), o complexo integra patrimônio UNESCO e infraestrutura militar subterrânea do século XX. O Complexo de Túneis Militares A é aberto gratuitamente com exposição histórica, enquanto o Complexo B opera mediante visitas guiadas agendadas.",
+      "historical_context": "A fortaleza defendeu o ataque holandês de 1622; o Farol da Guia (1865) serviu como referência geográfica oficial de Macau nos mapas náuticos; os túneis subterrâneos foram escavados em 1931 como quartéis e abrigos antiaéreos.",
+      "why_visit": "Reúne engenharia militar de três séculos (bateria costeira, farol óptico, abrigos antiaéreos) e vista panorâmica de 360° sobre Macau e Zhuhai, com acesso totalmente gratuito.",
+      "personal_relevance": null,
+      "highlights": [
+        "Farol da Guia (1865): primeiro farol moderno da costa da China (visitação externa)",
+        "Túneis Militares / Abrigos Antiaéreos da Colina da Guia (Complexo A gratuito ter–dom 10:00–17:00)",
+        "Teleférico da Guia por 2–3 MOP (fecha às segundas) e acesso gratuito à fortaleza"
+      ],
+      "categories": [
+        "military",
+        "architecture",
+        "engineering",
+        "photography"
+      ],
+      "tags": [
+        "farol",
+        "abrigos-antiaereos",
+        "macau",
+        "unesco",
+        "gratuito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "MOP",
+        "minimum": 0,
+        "maximum": 3,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Fortaleza: diária 09:00–18:00 (última entrada 17:30); Capela e Túnel A: ter–dom 10:00–17:00 (fecha segundas)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.gov.mo/",
+          "title": "Macao Government (IAM / DSCD) — Guia Fortress & Military Tunnels",
+          "publisher": "Macao Government (IAM / DSCD)",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita na fortaleza, capela e Túneis A; teleférico opcional 2 MOP ida / 3 MOP ida e volta.",
+        "Candidato D-G2-063 promovido em G2-B36."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-826",
+      "name": {
+        "pt": "Museu da Guerra do Ópio, Museu da Batalha Naval e Fortes de Humen (1839–1841)",
+        "en": "Opium War Museum, Naval Battle Museum & Humen Forts",
+        "zh": "鸦片战争博物馆（虎门炮台）",
+        "pinyin": "Yāpiàn Zhànzhēng Bówùguǎn (Hǔmén Pàotái)"
+      },
+      "entity_type": "museum",
+      "region_id": "GD",
+      "city_id": "dongguan",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Complexo histórico e museológico em Humen (Dongguan) que marca o ponto de inflexão da história moderna chinesa: os tanques onde Lin Zexu destruiu o ópio britânico em 1839, o Museu da Batalha Naval e as baterias costeiras de Weiyuan sob a Ponte de Humen.",
+      "description": "Distribuído em três polos interligados em Humen (Memorial Lin Zexu e Tanques de Destruição do Ópio, Museu da Batalha Naval + Forte Weiyuan na Ilha Weiyuan, e Forte Shajiao), o complexo documenta com grande densidade arquivística e arqueológica o choque militar, econômico e tecnológico entre o Império Qing e a Marinha Real Britânica na Primeira Guerra do Ópio (1839–1842).",
+      "historical_context": "Em junho de 1839, o comissário imperial Lin Zexu destruiu mais de 1.100 toneladas de ópio nos tanques de cal e água salgada de Humen, desencadeando a Primeira Guerra do Ópio e o início da era dos tratados desiguais.",
+      "why_visit": "Ponto zero da historiografia política moderna da China, unindo fortificações costeiras Qing preservadas diretamente abaixo da monumental Ponte Suspensa de Humen.",
+      "personal_relevance": null,
+      "highlights": [
+        "Tanques originais da destruição do ópio por Lin Zexu (1839)",
+        "Forte Weiyuan com casamatas de canhões Qing sob o vão da Ponte de Humen no estuário do Rio das Pérolas",
+        "Entrada gratuita com reserva real-name prévia (atenção: sede fecha segunda; Museu da Batalha Naval fecha terça)"
+      ],
+      "categories": [
+        "military",
+        "politics",
+        "imperial",
+        "architecture"
+      ],
+      "tags": [
+        "guerra-do-opio",
+        "lin-zexu",
+        "fortes-costeiros",
+        "gratuito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "08:30–17:30 (última entrada 17:00); Memorial Lin Zexu fecha às segundas; Museu da Batalha Naval fecha às terças; fortes externos abertos diariamente",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.dg.gov.cn/",
+          "title": "Dongguan Municipal Government — Opium War Museum & Humen Forts",
+          "publisher": "Dongguan Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita em todos os polos mediante reserva real-name no WeChat (鸦片战争博物馆) com passaporte.",
+        "Candidato D-G2-084 promovido em G2-B36. Fácil acesso de trem-bala até a Estação Humen (entre Guangzhou e Shenzhen)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-856",
+      "name": {
+        "pt": "Museu de Arte em Pedra de Pequim (Templo Wuta / Pagode do Trono de Diamante, 1473)",
+        "en": "Beijing Stone Carving Art Museum (Wuta Temple / Zhenjue Temple)",
+        "zh": "北京石刻艺术博物馆（五塔寺）",
+        "pinyin": "Běijīng Shíkè Yìshù Bówùguǎn (Wǔtǎsì)"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu ao ar livre silencioso em Haidian centrado no mais antigo pagode estilo Trono de Diamante da China (1473, inspirado em Bodh Gaya) e em mais de 2.600 estelas históricas, incluindo lápides bilíngues latim-chinês de astrônomos jesuítas da corte imperial.",
+      "description": "Situado à margem norte do Rio Chang em Haidian (nº 24 Wutasi Village, próximo ao Zoológico de Pequim), o jardim do antigo Templo Zhenjue reúne a escultura em pedra mais rica da capital: o Pagode das Cinco Torres (1473) densamente entalhado com motivos indo-tibetanos e budistas, além de uma floresta de estelas Ming e Qing que inclui inscrições de missionários e cientistas europeus que serviram no Observatório Imperial.",
+      "historical_context": "Construído na era Chenghua da Dinastia Ming (1473) a partir de um modelo do Templo Mahabodhi trazido por um monge indiano; hoje funciona como repositório central de epigrafia lapidar de Pequim.",
+      "why_visit": "Refúgio silencioso e intelectualmente denso em Pequim, cruzando arquitetura budista indo-chinesa, epigrafia imperial e memória científica jesuítica, com entrada gratuita às quartas-feiras.",
+      "personal_relevance": null,
+      "highlights": [
+        "Pagode do Trono de Diamante (1473): mais antigo exemplar do gênero na China",
+        "Mais de 2.600 estelas e esculturas em pedra, incluindo lápides bilíngues de missionários-cientistas",
+        "Entrada 20 CNY (gratuita às quartas-feiras mediante reserva)"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "ancient_history",
+        "science",
+        "contemplation"
+      ],
+      "tags": [
+        "trono-de-diamante",
+        "epigrafia",
+        "jesuitas",
+        "haidian",
+        "quarta-gratuita"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:30); fechado às segundas",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.bjstoneartmuseum.org.cn/",
+          "title": "Beijing Stone Carving Art Museum — Official Site",
+          "publisher": "Beijing Stone Carving Art Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "20 CNY tarifa padrão; gratuito às quartas-feiras (com limite diário).",
+        "Candidato D-G2-008 promovido em G2-B36."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-857",
+      "name": {
+        "pt": "Sítio Paleolítico do Homem de Pequim em Zhoukoudian (Patrimônio UNESCO)",
+        "en": "Zhoukoudian Peking Man Site",
+        "zh": "周口店北京人遗址",
+        "pinyin": "Zhōukǒudiàn Běijīngrén Yízhǐ"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Sítio arqueológico UNESCO na Montanha Longgu (Fangshan, 50 km a sudoeste de Pequim) onde foram descobertos os fósseis do Homo erectus pekinensis (~700.000–200.000 anos) e evidências antigas do uso controlado do fogo.",
+      "description": "Compreende o parque de cavernas calcárias escavadas (Localidade 1 — Caverna do Homem de Pequim, Caverna Superior) e o moderno Museu do Sítio de Zhoukoudian, que apresenta a estratigrafia geológica, ferramentas líticas paleolíticas, fauna quaternária e a história dramática da descoberta científica de 1929 por Pei Wenzhong e do desaparecimento dos fósseis originais em 1941.",
+      "historical_context": "Escavado sistematicamente desde a década de 1920 por equipes sino-internacionais (Pei Wenzhong, Teilhard de Chardin, Davidson Black), foi inscrito como Patrimônio Mundial da UNESCO em 1987.",
+      "why_visit": "Marco fundador da paleoantropologia asiática, com parque de escavação ao ar livre e museu científico rigoroso fora da rota massificada de Pequim.",
+      "personal_relevance": null,
+      "highlights": [
+        "Localidade 1 (Caverna do Homem de Pequim) com estratigrafia paleolítica preservada in situ",
+        "Museu científico detalhando a história da descoberta de 1929 e o mistério dos fósseis perdidos em 1941",
+        "Tarifa acessível (30 CNY cobrindo sítio arqueológico e museu)"
+      ],
+      "categories": [
+        "archaeology",
+        "paleontology",
+        "science",
+        "geology"
+      ],
+      "tags": [
+        "unesco",
+        "homo-erectus",
+        "paleoantropologia",
+        "fangshan"
+      ],
+      "coordinates": {
+        "latitude": 39.68333,
+        "longitude": 115.91667,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (11/10–31/03): ter–dom 09:00–16:00 (última entrada 15:30); verão: 09:00–16:30; fechado às segundas",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro (horário de inverno encerra entradas às 15:30)"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zkd.cn/",
+          "title": "Zhoukoudian Peking Man Site Museum — Official Site",
+          "publisher": "Zhoukoudian Peking Man Site Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "coordinates"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "30 CNY adulto (cobre museu + parque das cavernas); meia-entrada 15 CNY.",
+        "Candidato D-G2-017 promovido em G2-B36. Coordenadas aproximadas (39°41'N, 115°55'E) registradas conforme fonte de referência."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-816",
+      "name": {
+        "pt": "Museu do Sítio da Porta Hanguangmen (Seção Original da Muralha Imperial Tang)",
+        "en": "Hanguangmen Site Museum of the Xi'an Tang Royal City Wall",
+        "zh": "西安唐皇城墙含光门遗址博物馆",
+        "pinyin": "Xī'ān Táng Huángchéngqiáng Hánguāngmén Yízhǐ Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Museu arqueológico embutido no interior da própria Muralha de Xi'an, revelando em corte estratigráfico real as fundações de terra socada da Porta Hanguangmen (Dinastias Sui e Tang, séc. VI–X) e seu bueiro de drenagem subterrâneo original.",
+      "description": "Enquanto a maioria dos visitantes apenas caminha ou pedala sobre a muralha Ming de Xi'an, o Museu de Hanguangmen permite entrar dentro do núcleo da fortificação para observar diretamente as camadas sobrepostas de terra batida (hangtu) da Chang'an imperial Tang, os três vãos monumentais da porta original e o canal de drenagem hidráulica subterrânea.",
+      "historical_context": "A Porta Hanguangmen era a entrada sudoeste da Cidade Imperial de Chang'an (capital Sui-Tang, maior metrópole do mundo no século VII), usada por embaixadas estrangeiras e caravanas da Rota da Seda.",
+      "why_visit": "Incluído no ingresso padrão da Muralha de Xi'an (54 CNY), transforma o passeio turístico em uma aula concreta de arqueologia urbana e engenharia hidráulica/geotécnica antiga.",
+      "personal_relevance": null,
+      "highlights": [
+        "Corte estratigráfico real expondo a muralha de terra socada Sui–Tang sob a muralha Ming",
+        "Sistema original de drenagem subterrânea imperial preservado in situ",
+        "Incluído no ingresso geral da Muralha de Xi'an (54 CNY) com funcionamento estendido"
+      ],
+      "categories": [
+        "archaeology",
+        "engineering",
+        "ancient_history",
+        "imperial",
+        "architecture"
+      ],
+      "tags": [
+        "tang",
+        "changan",
+        "terra-socada",
+        "drenagem-antiga",
+        "muralha-xian"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 54,
+        "maximum": 54,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente 08:00–20:00/22:00 (acompanha o horário sazonal da Muralha de Xi'an)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro (em jan–abr/2027 combina com o Festival das Lanternas da Muralha SN-815)"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.travelchinaguide.com/",
+          "title": "TravelChinaGuide & Xi'an City Wall — Hanguangmen Site Museum",
+          "publisher": "TravelChinaGuide & Xi'an City Wall",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Incluído no ingresso padrão da Muralha de Xi'an (54 CNY adulto; 27 CNY estudantes).",
+        "Candidato D-G2-127 promovido em G2-B36."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-817",
+      "name": {
+        "pt": "Museu do Bronze de Baoji (Vaso He Zun — Inscrição Mais Antiga de 'China')",
+        "en": "Baoji Bronze Ware Museum",
+        "zh": "宝鸡青铜器博物院",
+        "pinyin": "Bǎojī Qīngtóngqì Bówùyuàn"
+      },
+      "entity_type": "museum",
+      "region_id": "SN",
+      "city_id": "baoji",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Maior museu temático de bronzes rituais da China, no berço da Dinastia Zhou Ocidental (a ~1h de trem-bala de Xi'an), abrigando o vaso He Zun (1038 a.C.) — a mais antiga inscrição conhecida dos caracteres 'Zhongguo' (中国, China).",
+      "description": "Instalado em um edifício monumental inspirado na geometria de vasos rituais em Baoji (Shaanxi), o museu expõe mais de 1.500 bronzes da Dinastia Zhou Ocidental (1046–771 a.C.) com longas inscrições fundidas em metal que funcionam como arquivos jurídicos, políticos e dinásticos diretos — com destaque absoluto para o He Zun, que registra a fundação da nova capital central ('habitar o país do centro' — 宅兹中国).",
+      "historical_context": "A bacia de Baoji foi o coração político dos fundadores da Dinastia Zhou; a metalurgia de moldes em peças compostas atingiu ali um grau extraordinário de precisão técnica e padronização ritual.",
+      "why_visit": "Acervo arqueológico e epigráfico de classe mundial com entrada gratuita e baixíssima lotação comparado a Xi'an, facilmente visitável em bate-volta ferroviário de alta velocidade.",
+      "personal_relevance": null,
+      "highlights": [
+        "Vaso He Zun (何尊): registro epigráfico mais antigo conhecido da expressão 'Zhongguo' (中国)",
+        "Coleção incomparável de bronzes inscritos da Dinastia Zhou Ocidental",
+        "Entrada gratuita mediante reserva real-name no WeChat (passaporte aceito)"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "politics",
+        "art"
+      ],
+      "tags": [
+        "he-zun",
+        "dinastia-zhou",
+        "bronzes-rituais",
+        "epigrafia",
+        "gratuito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:30); fechado às segundas",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.bjqtm.com/",
+          "title": "Baoji Bronze Ware Museum — Official Site",
+          "publisher": "Baoji Bronze Ware Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita com reserva obrigatória via WeChat oficial (宝鸡青铜器博物院) usando passaporte.",
+        "Candidato D-G2-131 promovido em G2-B36."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-184",
+      "origin": "JS-817",
+      "target": "SN-816",
+      "kind": "same_theme",
+      "note": "Dois grandes museus chineses dedicados à engenharia e estratigrafia de muralhas imperiais (Ming em Nanquim e Sui–Tang em Xi'an)."
+    },
+    {
+      "id": "rel-gem02-185",
+      "origin": "GD-826",
+      "target": "MO-813",
+      "kind": "same_theme",
+      "note": "Fortificações costeiras históricas do estuário do Rio das Pérolas ligadas à geopolítica marítima dos séculos XVII–XIX."
+    },
+    {
+      "id": "rel-gem02-186",
+      "origin": "BJ-857",
+      "target": "BJ-815",
+      "kind": "same_theme",
+      "note": "Circuito científico de paleoantropologia e paleontologia de Pequim ligando o sítio de Zhoukoudian ao Museu Paleozoológico (IVPP)."
+    }
+  ],
+  "clusters": []
+}

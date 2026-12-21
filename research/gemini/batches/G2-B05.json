@@ -1,0 +1,1027 @@
+{
+  "regions": [
+    {
+      "id": "QH",
+      "name": "Qinghai",
+      "zh": "青海",
+      "context": "Planalto tibetano nordeste, berço de grandes rios, mosteiros Gelug e memória secreta da indústria nuclear da Guerra Fria.",
+      "status": "partial",
+      "base": "xining",
+      "cover": "QH-810"
+    },
+    {
+      "id": "XJ",
+      "name": "Xinjiang",
+      "zh": "新疆",
+      "context": "Bacia do Tarim, oásis da Rota da Seda, arqueologia de múmias desérticas e arquitetura urbana islâmica em Kashgar.",
+      "status": "partial",
+      "base": "urumqi",
+      "cover": "XJ-810"
+    },
+    {
+      "id": "NM",
+      "name": "Mongólia Interior",
+      "zh": "内蒙古",
+      "context": "Estepes do norte, patrimônio nômade e paleontológico, terras raras e história industrial de fronteira.",
+      "status": "partial",
+      "base": "hohhot",
+      "cover": "NM-810"
+    },
+    {
+      "id": "XZ",
+      "name": "Tibete",
+      "zh": "西藏",
+      "context": "Planalto tibetano em alta altitude, arquitetura monástica monumental e políticas específicas de acesso e permissão para estrangeiros.",
+      "status": "partial",
+      "base": "lhasa",
+      "cover": "XZ-810"
+    }
+  ],
+  "cities": [
+    {
+      "id": "xining",
+      "name": "Xining",
+      "zh": "西宁",
+      "region_id": "QH"
+    },
+    {
+      "id": "haibei",
+      "name": "Haibei (Xihai)",
+      "zh": "海北西海镇",
+      "region_id": "QH"
+    },
+    {
+      "id": "urumqi",
+      "name": "Ürümqi",
+      "zh": "乌鲁木齐",
+      "region_id": "XJ"
+    },
+    {
+      "id": "kashgar",
+      "name": "Kashgar",
+      "zh": "喀什",
+      "region_id": "XJ"
+    },
+    {
+      "id": "hohhot",
+      "name": "Hohhot",
+      "zh": "呼和浩特",
+      "region_id": "NM"
+    },
+    {
+      "id": "baotou",
+      "name": "Baotou",
+      "zh": "包头",
+      "region_id": "NM"
+    },
+    {
+      "id": "lhasa",
+      "name": "Lhasa",
+      "zh": "拉萨",
+      "region_id": "XZ"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "QH-810",
+      "name": {
+        "pt": "Mosteiro Ta'er (Kumbum) em Xining",
+        "en": "Ta'er Monastery (Kumbum Monastery)",
+        "zh": "塔尔寺",
+        "pinyin": "Tǎ'ěrsì"
+      },
+      "entity_type": "religious_complex",
+      "region_id": "QH",
+      "city_id": "xining",
+      "base_city_id": "xining",
+      "parent_id": null,
+      "summary": "Um dos seis grandes mosteiros da escola Gelug do budismo tibetano, fundado no local de nascimento de Tsongkhapa, célebre pelas esculturas em manteiga de iaque, murais e bordados em relevo (barbola).",
+      "description": "Localizado a cerca de 2.600–2.700 m de altitude nos arredores de Xining (Huangzhong), o complexo combina arquitetura monástica tibetana e telhados de tradição chinesa han. Percorra o Grande Salão do Telhado Dourado (大金瓦殿), o Grande Salão das Assembleias (大经堂) e o pavilhão refrigerado das esculturas em manteiga (酥油花馆), junto aos murais e tapeçarias em relevo (堆绣) que formam as 'Três Maravilhas Artísticas' do mosteiro. No inverno, o fluxo turístico cai drasticamente, permitindo observar a devoção cotidiana de peregrinos e monges em silêncio.",
+      "historical_context": "Fundado em 1560 (dinastia Ming) no local onde nasceu Tsongkhapa (1357–1419), reformador e fundador da escola Gelug do budismo tibetano, Kumbum consolidou-se como elo histórico entre o Tibete, Qinghai e a corte imperial.",
+      "why_visit": "Permite vivenciar um grande mosteiro ativo da escola Gelug em alta altitude sem exigir a permissão especial do Tibete (入藏函), com tarifa reduzida de inverno em fevereiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "As 'Três Maravilhas': esculturas em manteiga (酥油花), murais e bordados em relevo (堆绣)",
+        "Grande Salão do Telhado Dourado e complexo monástico ativo a 2.600 m de altitude",
+        "Acesso direto a partir de Xining sem necessidade de Tibet Travel Permit"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "art",
+        "philosophy",
+        "contemplation"
+      ],
+      "tags": [
+        "religious_complex",
+        "塔尔寺",
+        "Kumbum",
+        "Xining",
+        "Gelug"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (1º nov a 31 mar): abertura às 8h, última entrada entre 16h30 e 17h30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Tarifa de inverno reduzida (40 CNY de nov a mar, ante 70 CNY na alta temporada). Em fevereiro o frio seco é intenso e degraus podem ter gelo; usar calçado antiderrapante."
+        ],
+        "best_time": "Entre 11h e 14h no inverno para temperaturas mais amenas e luz direta sobre os telhados dourados.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kumbum_Monastery",
+          "title": "Kumbum Monastery - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Regras estritas de respeito religioso: fotografia rigorosamente proibida no interior dos salões e do pavilhão de esculturas em manteiga; retirar chapéu/óculos escuros ao entrar nos templos e circular em sentido horário.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "QH-811",
+      "name": {
+        "pt": "Memorial da Cidade Atômica de Qinghai · Antiga Base Nuclear 221",
+        "en": "Qinghai Atomic City Memorial (Former Base 221)",
+        "zh": "青海原子城纪念馆（国营221基地）",
+        "pinyin": "Qīnghǎi Yuánzǐchéng Jìniànguǎn (Guóyíng Èr'èryī Jīdì)"
+      },
+      "entity_type": "memorial",
+      "region_id": "QH",
+      "city_id": "haibei",
+      "base_city_id": "xining",
+      "parent_id": null,
+      "summary": "Sítio da primeira base de pesquisa e desenvolvimento de armas nucleares da China (1958, Planta Estatal 221 em Haibei), onde foram desenvolvidas as primeiras bombas atômica e de hidrogênio — atenção: acesso historicamente restrito a cidadãos chineses.",
+      "description": "Localizada nas pradarias de Jinyintan (Xihai, Haibei), a antiga Planta 221 reúne o Memorial da Cidade Atômica e sítios históricos dispersos (campo de testes de detonação convencional, centro de comando subterrâneo e antigas oficinas). O registro no atlas cumpre dupla função documental: preservar a referência comparativa fundamental com o Projeto 816 (CQ-801) e alertar explicitamente sobre a restrição operacional severa a visitantes estrangeiros.",
+      "historical_context": "Construída a partir de 1958 sob sigilo máximo no planalto de Qinghai (~3.200 m de altitude), a Base 221 sediou o programa 'Duas Bombas, Um Satélite' (两弹一星) até sua desativação nos anos 1980 e transferência à administração civil em 1995.",
+      "why_visit": "Marco central da história da Guerra Fria e da ciência nuclear chinesa; entretanto, para viajantes estrangeiros exige verificação direta prévia pois os controles de segurança locais costumam vedar entrada com passaporte estrangeiro.",
+      "personal_relevance": null,
+      "highlights": [
+        "Berço das primeiras bombas atômica (1964) e termonuclear (1967) chinesas",
+        "Sítios de infraestrutura da Guerra Fria: centro de comando subterrâneo e áreas de teste",
+        "Restrição crítica de acesso: controle rigoroso por carteira de identidade chinesa"
+      ],
+      "categories": [
+        "cold_war",
+        "science",
+        "military",
+        "communism",
+        "engineering",
+        "politics"
+      ],
+      "tags": [
+        "memorial",
+        "青海原子城",
+        "221基地",
+        "acesso restrito",
+        "Haibei"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 160,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (nov a abr): referência 10h às 16h; fechado às segundas.",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Planalto a ~3.200 m extremamente frio em fevereiro; acesso de estrangeiros tipicamente vedado nos postos de controle — confirmar diretamente por telefone oficial (0970-8642653) antes de qualquer deslocamento."
+        ],
+        "best_time": "Verificar viabilidade legal para estrangeiros antes de planejar visita.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plant_221",
+          "title": "Plant 221 - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "ALERTA DE ACESSO: relatos operacionais de 2025–2026 indicam que visitantes estrangeiros normalmente não conseguem passar nos controles de identidade nem reservar entrada na Cidade Atômica 221 (exigência de RG chinês de 2ª geração). Mantida no catálogo como referência de Guerra Fria marcada explicitamente como restricted.",
+        "O memorial central é gratuito; o bilhete combinado para os sítios históricos dispersos da base custa cerca de 160 CNY.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-810",
+      "name": {
+        "pt": "Museu da Região Autônoma Uigur de Xinjiang",
+        "en": "Xinjiang Uygur Autonomous Region Museum",
+        "zh": "新疆维吾尔自治区博物馆",
+        "pinyin": "Xīnjiāng Wéiwú'ěrzú Zìzhìqū Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "XJ",
+      "city_id": "urumqi",
+      "base_city_id": "urumqi",
+      "parent_id": null,
+      "summary": "Principal museu de arqueologia da Bacia do Tarim e da Rota da Seda ocidental em Ürümqi, preservando as múmias desérticas de 3.800 anos ('Beleza de Loulan') e o raro brocado Han 'Cinco Estrelas Sobem no Leste'.",
+      "description": "Em sua sede renovada na Xibei Road nº 581, o museu reúne dois acervos arqueológicos insubstituíveis: no segundo andar, a galeria de múmias antigas preservadas naturalmente pela aridez extrema da Bacia do Tarim — incluindo a 'Beleza de Loulan' (楼兰美女, ~3.800 anos), a 'Princesa de Xiaohe' (小河公主) e tecidos de lã da Idade do Bronze —; nas galerias da Rota da Seda, o famoso protetor de braço em brocado de seda da dinastia Han descoberto em Niya com a inscrição astrológica '五星出东方利中国' (artefato nacional de 1º grau proibido de sair do país), além de manuscritos multilíngues em sogdiano, khotanês, tocariano e chinês.",
+      "historical_context": "Inaugurado em 1959 e amplamente modernizado em sua segunda fase recente, o museu sintetiza três milênios de circulação euroasiática nos oásis do Taklamakan.",
+      "why_visit": "Reúne a evidência material mais impressionante da conectividade pré-moderna entre Ásia Central, mundo iraniano-indiano e China imperial.",
+      "personal_relevance": null,
+      "highlights": [
+        "Galeria das Múmias do Tarim: 'Beleza de Loulan' e 'Princesa de Xiaohe' (~3.800 anos)",
+        "Brocado de seda Han '五星出东方利中国' (sítio de Niya, peça proibida de sair da China)",
+        "Documentos multilíngues e têxteis preservados pelo deserto da Rota da Seda"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "art",
+        "society",
+        "literature"
+      ],
+      "tags": [
+        "museum",
+        "新疆维吾尔自治区博物馆",
+        "Ürümqi",
+        "Loulan",
+        "Rota da Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 10h às 18h30 (última entrada 18h; fuso horário de Pequim).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno muito frio em Ürümqi em fevereiro, mas o museu é climatizado e tem movimento bem menor do que no verão."
+        ],
+        "best_time": "Terça a sexta na abertura (10h).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xinjiang_Regional_Museum",
+          "title": "Xinjiang Regional Museum - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 581 Xibei Road, distrito de Saybagh, Ürümqi (沙依巴克区西北路581号). Entrada gratuita mediante reserva obrigatória de 1 a 7 dias antes pelo WeChat 新疆维吾尔自治区博物馆; levar passaporte original e verificar atendimento no guichê manual para estrangeiros.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XJ-811",
+      "name": {
+        "pt": "Cidade Antiga de Kashgar e Mesquita Id Kah",
+        "en": "Kashgar Old City and Id Kah Mosque",
+        "zh": "喀什古城与艾提尕尔清真寺",
+        "pinyin": "Kāshí Gǔchéng yǔ Àitígǎ'ěr Qīngzhēnsì"
+      },
+      "entity_type": "historic_district",
+      "region_id": "XJ",
+      "city_id": "kashgar",
+      "base_city_id": "kashgar",
+      "parent_id": null,
+      "summary": "O maior oásis histórico da extremidade ocidental da Rota da Seda chinesa reúne arquitetura de adobe reconstruída, oficinas de cobre e madeira, casas de chá centenárias e a Mesquita Id Kah (1442).",
+      "description": "Caminhe pelas vielas labirínticas de tijolo de barro e varandas de madeira esculpida da Cidade Antiga de Kashgar (acesso livre 24h), observando oficinas de instrumentos musicais uigures (rawap, dutar), ferreiros, padarias de forno tandoor e casas de chá centenárias. Na praça central, visite a Mesquita Id Kah (艾提尕尔清真寺, fachada amarela de 1442 e pátio arborizado), respeitando os horários fechados de oração (especialmente entre ~14h e 16h30 e às sextas-feiras). Faça uma leitura urbana atenta para distinguir os trechos preservados das grandes obras de reconstrução sísmica e requalificação turística realizadas após 2009.",
+      "historical_context": "Encruzilhada estratégica onde se encontravam os ramos norte e sul da Rota da Seda antes dos passos do Pamir e do Tian Shan, Kashgar tem mais de dois mil anos de registro histórico.",
+      "why_visit": "A experiência urbana mais distinta da China em termos de arquitetura de terra, música de cordas centro-asiática, mercados e gastronomia uigur.",
+      "personal_relevance": null,
+      "highlights": [
+        "Mesquita Id Kah (1442), uma das maiores mesquitas históricas da China",
+        "Oficinas de luthiers uigures, cobre, cerâmica e casas de chá tradicionais",
+        "Arquitetura de adobe e varandas de madeira na extremidade ocidental da Rota da Seda"
+      ],
+      "categories": [
+        "architecture",
+        "urbanism",
+        "markets",
+        "food",
+        "music",
+        "daily"
+      ],
+      "tags": [
+        "historic_district",
+        "喀什古城",
+        "艾提尕尔清真寺",
+        "Kashgar",
+        "Rota da Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Cidade Antiga aberta 24h (gratuita); Mesquita Id Kah com referência 10h30 às 19h30, fechada durante orações (~14h–16h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno frio e seco em Kashgar em fevereiro; atenção ao fuso solar real (~2 horas atrás do horário oficial de Pequim)."
+        ],
+        "best_time": "Manhã (10h30–13h30 no horário de Pequim) para a Mesquita Id Kah e fim de tarde para mercados e casas de chá.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Id_Kah_Mosque",
+          "title": "Id Kah Mosque - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso de estrangeiros: Kashgar e a Cidade Antiga são abertos a estrangeiros com passaporte; reservar somente hotéis com licença para hospedar estrangeiros. Excursões para zonas de fronteira (Planalto do Pamir / Tashkurgan) exigem permissão de fronteira adicional via agência licenciada.",
+        "Ingresso da Mesquita Id Kah: referência 30 CNY. Cidade Antiga gratuita.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-810",
+      "name": {
+        "pt": "Museu da Mongólia Interior · Nova Sede 2025",
+        "en": "Inner Mongolia Museum (New Venue 2025)",
+        "zh": "内蒙古博物院新馆",
+        "pinyin": "Nèiménggǔ Bówùyuàn Xīnguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "hohhot",
+      "base_city_id": "hohhot",
+      "parent_id": null,
+      "summary": "Nova sede inaugurada em junho de 2025 em Hohhot, reunindo gigantescos fósseis de dinossauros das estepes, tesouros nômades Xiongnu e Liao e a história das civilizações das pradarias do norte.",
+      "description": "Em sua nova sede inaugurada em 20 de junho de 2025 na Xinhua East Street nº 76 (acesso direto pela Linha 1 do metrô), o museu apresenta quatro eixos extraordinários: a galeria paleontológica (incluindo o gigantesco Chaganosaurus / 查干诺尔龙 e faunas cretáceas do deserto de Gobi), os artefatos de ouro dos nômades Xiongnu (incluindo a célebre coroa de ouro de águia), os tesouros funerários da dinastia Liao (Khitan) e a cultura material mongol das estepes.",
+      "historical_context": "Fundado originalmente em 1957 como primeiro museu provincial de uma região autônoma chinesa, o Museu da Mongólia Interior migrou para sua nova sede monumental em junho de 2025, ampliando galerias e conservação. (Nota: utiliza ID NM-810 para evitar colisão com o rascunho NM-001 em research/drafts/NM.json.)",
+      "why_visit": "Oferece a síntese mais completa da história das estepes euroasiáticas dentro da China — dos Xiongnu e Khitan aos mongóis — somada a uma das maiores coleções paleontológicas do país.",
+      "personal_relevance": null,
+      "highlights": [
+        "Nova sede monumental aberta em junho de 2025 em Hohhot",
+        "Tesouros de ouro Xiongnu e artefatos funerários da dinastia Liao (Khitan)",
+        "Esqueletos gigantes de dinossauros e mamutes das estepes do norte"
+      ],
+      "categories": [
+        "archaeology",
+        "paleontology",
+        "ancient_history",
+        "art",
+        "society"
+      ],
+      "tags": [
+        "museum",
+        "内蒙古博物院",
+        "Hohhot",
+        "Xiongnu",
+        "dinossauros"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.nmgbwy.cn/",
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno rigoroso em Hohhot em fevereiro; museu interno aquecido com acesso direto de metrô."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.nmgbwy.cn/",
+          "title": "内蒙古博物院官方网站",
+          "publisher": "Inner Mongolia Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Novo endereço (2025): 76 Xinhua East Street, distrito de Saihan, Hohhot (赛罕区新华东街76号). Metrô Linha 1 até Inner Mongolia Museum Station (saídas A/F).",
+        "Entrada gratuita mediante reserva até 7 dias antes (lotes liberados às 20h) em nmgbwy.cn ou miniprograma WeChat 云游内博; confirmar registro presencial com passaporte.",
+        "Nota de coordenação: revisar consolidação futura com research/drafts/NM.json (NM-001) para evitar duplicidade ao integrar a região NM.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-811",
+      "name": {
+        "pt": "Museu das Terras Raras de Baotou · Cadeia Mineral e Tecnologia",
+        "en": "Baotou Rare Earth Museum",
+        "zh": "包头稀土博物馆",
+        "pinyin": "Bāotóu Xītǔ Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "baotou",
+      "base_city_id": "baotou",
+      "parent_id": null,
+      "summary": "Museu técnico em Baotou dedicado à química, separação metalúrgica e geopolítica das 17 terras raras extraídas da jazida de Bayan Obo — base material de ímãs permanentes, turbinas, robótica e semicondutores.",
+      "description": "Em Baotou — maior polo mundial de processamento de terras raras — o museu apresenta minerais da mina de Bayan Obo (白云鄂博), os processos químicos de extração e separação em cascata (ligados historicamente aos avanços do químico Xu Guangxian) e as aplicações em motores elétricos de precisão, atuadores robóticos, lasers e eletrônica de defesa. (Nota: utiliza ID NM-811 para evitar colisão com NM-003 em research/drafts/NM.json.)",
+      "historical_context": "A descoberta geológica da gigantesca jazida polimetálica de ferro e terras raras de Bayan Obo nos anos 1920–1950 transformou Baotou em peça-chave da industrialização pesada socialista e, no século XXI, em nó crítico da cadeia global de alta tecnologia.",
+      "why_visit": "Conecta diretamente química mineral, engenharia de processos de separação e geopolítica industrial contemporânea — tema central para engenheiros de automação e IA.",
+      "personal_relevance": null,
+      "highlights": [
+        "Amostras minerais da jazida de Bayan Obo e tabela das 17 terras raras",
+        "Processos industriais de separação em cascata e aplicação em ímãs permanentes e robótica",
+        "História industrial de Baotou como polo metalúrgico estratégico"
+      ],
+      "categories": [
+        "industry",
+        "science",
+        "engineering",
+        "geology",
+        "technology",
+        "politics"
+      ],
+      "tags": [
+        "museum",
+        "包头稀土博物馆",
+        "Baotou",
+        "terras raras",
+        "Bayan Obo"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": null,
+        "maximum": null,
+        "verified_at": null
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": null,
+        "closed_days": [],
+        "reservation_required": null,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Reconfirmar horários de inverno, gratuidade/tarifa e política de entrada com passaporte estrangeiro em Baotou antes da viagem."
+        ],
+        "best_time": "Manhã em dia útil.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District",
+          "title": "Bayan Obo Mining District - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Nota de coordenação: revisar consolidação futura com research/drafts/NM.json (NM-003) antes da integração final.",
+        "Dados operacionais (horário, preço, reserva com passaporte) mantidos como null/unknown por falta de confirmação oficial direta nesta rodada.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XZ-810",
+      "name": {
+        "pt": "Palácio de Potala no Inverno (Lhasa)",
+        "en": "Potala Palace (Winter Season)",
+        "zh": "布达拉宫",
+        "pinyin": "Bùdálā Gōng"
+      },
+      "entity_type": "historical_site",
+      "region_id": "XZ",
+      "city_id": "lhasa",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "A cidadela-palácio de 13 andares erguida a 3.700 metros sobre o Monte Vermelho em Lhasa — com isenção de ingresso confirmada na política 'Winter Tour Tibet' (15/10/2026 a 15/03/2027), exigindo permissão oficial de entrada no Tibete para estrangeiros.",
+      "description": "Suba lentamente os mais de 300 degraus da encosta do Monte Marpo Ri (após 1 a 2 dias de aclimatação à altitude de 3.700 m em Lhasa) para percorrer o Palácio Branco (sede administrativa histórica) e o Palácio Vermelho (capelas, estupas funerárias dos Dalai Lamas e murais). A construção em alvenaria de pedra, terra compactada, madeira e vigas sísmicas escalonadas é uma obra-prima de engenharia de montanha. Para estrangeiros, o acesso é rigorosamente mediado por agência licenciada local com Tibet Travel Permit (入藏函).",
+      "historical_context": "Iniciado originalmente no século VII sob o rei Songtsen Gampo e reconstruído em sua forma monumental atual a partir de 1645 sob o 5º Dalai Lama, o Palácio de Potala é Patrimônio Mundial da UNESCO desde 1994.",
+      "why_visit": "Arquitetura monumental de altitude única no planeta; em fevereiro de 2027 coincide com a 9ª rodada da campanha 'Winter Tour Tibet' (isenção de ingresso até 15/03/2027), desde que respeitada a logística obrigatória de permissão para estrangeiros.",
+      "personal_relevance": null,
+      "highlights": [
+        "Palácio Branco e Palácio Vermelho em 13 níveis a 3.700 m de altitude",
+        "Campanha 'Winter Tour Tibet' (15/10/2026 a 15/03/2027) com isenção de ingresso (reserva ainda obrigatória)",
+        "Requisito obrigatório para estrangeiros: Tibet Travel Permit (入藏函) via agência licenciada"
+      ],
+      "categories": [
+        "architecture",
+        "buddhism",
+        "imperial",
+        "politics",
+        "mountains",
+        "art"
+      ],
+      "tags": [
+        "historical_site",
+        "布达拉宫",
+        "Lhasa",
+        "Tibet Travel Permit",
+        "UNESCO"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno/baixa temporada: terça a domingo, 9h30 às 15h20 (última entrada 15h20).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Política 'Winter Tour Tibet' (9ª rodada anunciada de 15/10/2026 a 15/03/2027) isenta o ingresso principal (fora dela, baixa temporada 100 CNY), mas a reserva prévia permanece obrigatória. ATENÇÃO: verificar eventuais suspensões temporárias de emissão de Tibet Travel Permit para estrangeiros em fevereiro/março (período sensível anual em torno do Ano-Novo Tibetano/Losar e março)."
+        ],
+        "best_time": "Apenas após 1–2 dias de aclimatação em Lhasa; chegar 1 hora antes do horário agendado.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Potala_Palace",
+          "title": "Potala Palace - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "REQUISITO LEGAL CRÍTICO PARA ESTRANGEIROS: viagens independentes ao Tibete não são permitidas. É obrigatório contratar agência tibetana licenciada com pelo menos 15–20 dias úteis de antecedência para emissão do Tibet Travel Permit (入藏函), que também coordena a reserva do Potala. Levar passaporte original e permissão original.",
+        "Historicamente o Tibete costuma fechar temporariamente para emissão de novas permissões a estrangeiros entre o final de fevereiro e março (período do Losar/março); confirmar viabilidade para fevereiro de 2027 antes de emitir passagens.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "XZ-811",
+      "name": {
+        "pt": "Templo Jokhang e Circuito de Peregrinação Barkhor",
+        "en": "Jokhang Temple and Barkhor Kora Circuit",
+        "zh": "大昭寺与八廓街",
+        "pinyin": "Dàzhāosì yǔ Bākuòjiē"
+      },
+      "entity_type": "religious_complex",
+      "region_id": "XZ",
+      "city_id": "lhasa",
+      "base_city_id": "lhasa",
+      "parent_id": null,
+      "summary": "O coração espiritual de Lhasa desde o século VII une o templo mais sagrado do budismo tibetano ao circuito octogonal de circunambulação (kora) e mercado tradicional da rua Barkhor.",
+      "description": "Em torno do Templo Jokhang (大昭寺), o circuito Barkhor (八廓街) pulsa em sentido horário com peregrinos fazendo prostrações, girando rodas de oração e circulando entre oficinas de incenso, thangka, manteiga de iaque e casas de chá doce tibetanas. No interior do templo, observe a síntese arquitetônica indo-nepalesa, tibetana e Tang preservada ao redor da venerada estátua de Jowo Shakyamuni, e suba ao terraço dourado para a vista direta do Palácio de Potala.",
+      "historical_context": "Fundado no século VII durante o reinado de Songtsen Gampo e associado às princesas Bhrikuti (Nepal) e Wencheng (dinastia Tang), o Jokhang integra o conjunto Patrimônio Mundial da UNESCO de Lhasa.",
+      "why_visit": "Contrasta a escala estatal do Palácio de Potala (XZ-810) com a densidade devocional, sonora e cotidiana do bairro histórico tibetano de Barkhor.",
+      "personal_relevance": null,
+      "highlights": [
+        "Templo Jokhang (século VII): arquitetura sino-tibetano-nepalesa e terraço dourado",
+        "Circuito Barkhor (kora) com peregrinação viva, mercados e casas de chá tibetanas",
+        "Exige o mesmo Tibet Travel Permit (入藏函) de XZ-810 para estrangeiros"
+      ],
+      "categories": [
+        "buddhism",
+        "architecture",
+        "daily",
+        "markets",
+        "contemplation",
+        "society"
+      ],
+      "tags": [
+        "religious_complex",
+        "大昭寺",
+        "八廓街",
+        "Lhasa",
+        "Tibet Travel Permit"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 85,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Rua Barkhor aberta diariamente; acesso turístico ao interior do Templo Jokhang tipicamente no período da manhã e início da tarde (confirmar com guia/agência local).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "Sujeito às mesmas regras de Tibet Travel Permit e eventuais restrições de fevereiro/março descritas em XZ-810."
+        ],
+        "best_time": "Manhã cedo para acompanhar a peregrinação matinal no Barkhor e visitar o templo antes do fechamento turístico.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jokhang",
+          "title": "Jokhang - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Sujeito a Tibet Travel Permit (入藏函) e acompanhamento por guia licenciado; verificar se o ingresso do Jokhang (referência ~85 CNY fora de isenções) está incluído na campanha de inverno.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-34",
+      "origin": "QH-810",
+      "target": "XZ-810",
+      "kind": "same_theme",
+      "note": "Conecta o mosteiro natal de Tsongkhapa em Qinghai (acessível sem permissão especial) à sede histórica da escola Gelug em Lhasa."
+    },
+    {
+      "id": "rel-gem02-35",
+      "origin": "QH-811",
+      "target": "BJ-810",
+      "kind": "same_historical_period",
+      "note": "Liga a primeira base nuclear chinesa em Qinghai (1958) ao acervo nacional de defesa e Guerra Fria em Pequim."
+    },
+    {
+      "id": "rel-gem02-36",
+      "origin": "XJ-810",
+      "target": "XJ-811",
+      "kind": "complements",
+      "note": "O museu arqueológico em Ürümqi contextualiza os milênios de história da Bacia do Tarim vividos nas ruas e oficinas de Kashgar."
+    },
+    {
+      "id": "rel-gem02-37",
+      "origin": "XJ-810",
+      "target": "GS-810",
+      "kind": "same_theme",
+      "note": "Liga os achados Han de Niya e Loulan no Tarim à porta fronteiriça Han do Passo de Yumen em Dunhuang."
+    },
+    {
+      "id": "rel-gem02-38",
+      "origin": "NM-810",
+      "target": "BJ-815",
+      "kind": "same_theme",
+      "note": "Compara os grandes esqueletos de dinossauros das estepes da Mongólia Interior com o acervo filogenético do IVPP em Pequim."
+    },
+    {
+      "id": "rel-gem02-39",
+      "origin": "NM-811",
+      "target": "LN-005",
+      "kind": "same_theme",
+      "note": "Relaciona a cadeia mineral estratégica de terras raras e aço de Baotou à siderurgia histórica de Ansteel no nordeste."
+    },
+    {
+      "id": "rel-gem02-40",
+      "origin": "XZ-810",
+      "target": "XZ-811",
+      "kind": "nearby",
+      "note": "Os dois polos complementares do centro histórico de Lhasa: cidadela estatal no Monte Vermelho e peregrinação cotidiana no Barkhor."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-western-frontiers",
+      "name": "Fronteiras ocidentais: Planalto Tibetano, Bacia do Tarim e estepes do norte",
+      "kind": "geographic",
+      "members": [
+        "QH-810",
+        "XJ-810",
+        "XJ-811",
+        "NM-810",
+        "XZ-810",
+        "XZ-811"
+      ]
+    }
+  ]
+}

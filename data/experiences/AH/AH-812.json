@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "AH-812",
+  "name": {
+    "pt": "Museu Histórico da Universidade de Ciência e Tecnologia da China (USTC · Hefei)",
+    "en": "USTC University History Museum (Hefei)",
+    "zh": "中国科学技术大学校史馆",
+    "pinyin": "Zhōngguó Kēxué Jìshù Dàxué Xiàoshǐguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "AH",
+  "city_id": "hefei",
+  "base_city_id": "hefei",
+  "parent_id": null,
+  "summary": "Museu histórico da principal universidade científica chinesa (fundada em 1958 em Pequim por Qian Xuesen e Guo Yonghuai e transferida para Hefei em 1970), documentando o programa nuclear/espacial 'Duas Bombas, Um Satélite' e a física quântica contemporânea.",
+  "description": "Localizado no Campus Leste da USTC em Hefei, o museu reúne arquivos científicos originais, cadernos de pesquisa, instrumentos de laboratório e a trajetória da geração fundadora da ciência chinesa moderna até os avanços recentes em computação quântica e ciência da informação.",
+  "historical_context": "Criada em 1958 pela Academia Chinesa de Ciências sob liderança intelectual de Qian Xuesen (pioneiro da cibernética e engenharia aeroespacial) e transferida para Hefei durante a Revolução Cultural em 1970.",
+  "why_visit": "Memória científica singular ligada diretamente a Qian Xuesen, cibernética e física moderna — porém exige convite ou anfitrião interno para ingresso de visitantes externos no campus.",
+  "personal_relevance": null,
+  "highlights": [
+    "Acervo dedicado a Qian Xuesen, Guo Yonghuai e à história da física/computação na China",
+    "Horário peculiar: abre seg/qua/sex 14:00–17:30 e sáb/dom 09:30–17:30 (fecha terças e quintas)",
+    "Acesso ao campus restrito a visitantes com convite/registro via docente, estudante ou departamento anfitrião"
+  ],
+  "categories": [
+    "science",
+    "technology",
+    "cold_war",
+    "politics"
+  ],
+  "tags": [
+    "qian-xuesen",
+    "ustc",
+    "hefei",
+    "acesso-restrito",
+    "historia-da-ciencia"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Seg/Qua/Sex 14:00–17:30 (última entrada 17:00); Sáb/Dom 09:30–17:30.",
+    "closed_days": [
+      "terça-feira",
+      "quinta-feira"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.ustc.edu.cn/",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Ano inteiro (conferir funcionamento nas férias universitárias de inverno em fevereiro)."
+    ],
+    "best_time": "Visitar apenas com convite/anfitrião acadêmico pré-combinado (+86-551-63607293).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.ustc.edu.cn/",
+      "title": "University of Science and Technology of China — University History Museum Hours & Campus Access",
+      "publisher": "USTC",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-184 promovido em G2-B39. Classificado como restricted: campus não permite entrada espontânea de turistas sem anfitrião interno."
+  ],
+  "active": true
+}

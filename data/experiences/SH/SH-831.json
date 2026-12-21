@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-831",
+  "name": {
+    "pt": "Museu do Vidro de Xangai (Antiga Fábrica de Vidro de Baoshan)",
+    "en": "Shanghai Museum of Glass",
+    "zh": "上海玻璃博物馆",
+    "pinyin": "Shànghǎi Bōlí Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Parque museológico de ciência de materiais, design contemporâneo e memória fabril instalado nas antigas oficinas da fábrica de vidro de Baoshan, com demonstrações ao vivo de sopro em forno quente.",
+  "description": "Situado no nº 685 da West Changjiang Road (distrito industrial de Baoshan), o complexo reconverte estruturas da antiga Shanghai Light Industry Glass Factory em um dos museus de design e materiais mais bem executados da China. Abrange desde a história química e óptica do vidro até instalações de arte contemporânea, labirinto espelhado e o teatro de sopro a quente.",
+  "historical_context": "Exemplo premiado de reconversão de patrimônio industrial leve da periferia norte de Xangai, preservando chaminés, galpões e a memória operária da indústria vidreira do século XX.",
+  "why_visit": "Combina reconversão industrial de alta qualidade museográfica, ciência dos materiais e demonstrações térmicas ao vivo fora do circuito turístico padrão do Bund.",
+  "personal_relevance": null,
+  "highlights": [
+    "Reconversão exemplar de antiga fábrica de vidro no distrito de Baoshan",
+    "Narrativa museográfica que conecta ciência óptica, engenharia de materiais e arte contemporânea",
+    "Teatro de sopro de vidro ao vivo (Radiance Glass Blowing Theater)"
+  ],
+  "categories": [
+    "industry",
+    "science",
+    "art",
+    "architecture"
+  ],
+  "tags": [
+    "reconversao-industrial",
+    "ciencia-dos-materiais",
+    "baoshan",
+    "design"
+  ],
+  "coordinates": {
+    "latitude": 31.34556,
+    "longitude": 121.46722,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 60,
+    "maximum": 140,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo 10:00–17:00 (última entrada ~16:00–16:30); fechado às segundas",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.shmog.org/",
+      "title": "Shanghai Museum of Glass (SHMOG) — Official Visitor Information",
+      "publisher": "Shanghai Museum of Glass (SHMOG)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shanghai_Museum_of_Glass",
+      "title": "Shanghai Museum of Glass — Coordinates & History",
+      "publisher": "Shanghai Museum of Glass",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "60 CNY por pavilhão principal; teatro de sopro de vidro ao vivo 80 CNY separado (pacotes combinados disponíveis).",
+    "Candidato D-G2-027 promovido em G2-B34."
+  ],
+  "active": true
+}

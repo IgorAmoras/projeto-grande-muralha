@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-814",
+  "name": {
+    "pt": "Museu de Ficção Científica de Chengdu (Zaha Hadid Architects)",
+    "en": "Chengdu Science Fiction Museum",
+    "zh": "成都科幻馆",
+    "pinyin": "Chéngdū Kēhuànguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Edifício futurista em forma de nebulosa estelar flutuando sobre o Lago Jingrong (distrito de Pidu), projetado por Zaha Hadid Architects em tempo recorde (12 meses) para sediar a 81ª Worldcon (2023) e hoje dedicado à história da ficção científica chinesa ('O Problema dos Três Corpos') e da imaginação tecnológica.",
+  "description": "Com 59 mil m² de geometria paramétrica metálica, átrio em túnel temporal e espelhos d'água integrados, o museu celebra a revista 'Science Fiction World' (sediada em Chengdu desde 1979), a obra de Liu Cixin e a interseção entre astrofísica, IA, exploração espacial e estética cyberpunk.",
+  "historical_context": "Inaugurado em outubro de 2023 para a primeira Convenção Mundial de Ficção Científica (Worldcon / Prêmio Hugo) realizada na China, consagrando Chengdu como a 'capital da ficção científica' chinesa.",
+  "why_visit": "Alinhamento direto com o perfil de IA, ficção científica, arquitetura paramétrica futurista e cultura cyberpunk, com entrada gratuita mediante reserva.",
+  "personal_relevance": null,
+  "highlights": [
+    "Arquitetura paramétrica em nebulosa projetada por Zaha Hadid Architects (2023)",
+    "Exposições sobre ficção científica chinesa (Liu Cixin, Science Fiction World) e futuro tecnológico",
+    "Entrada gratuita mediante reserva nominal no WeChat oficial"
+  ],
+  "categories": [
+    "architecture",
+    "science",
+    "literature",
+    "ai",
+    "technology"
+  ],
+  "tags": [
+    "museum",
+    "成都科幻馆",
+    "Zaha-Hadid",
+    "sci-fi",
+    "Chengdu"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Cota diária aproximada de 5.000 visitantes; reservar antecipadamente pelo WeChat 成都科幻馆 e confirmar triagem manual com passaporte."
+    ],
+    "best_time": "Terça a sexta à tarde, ficando até o acendimento noturno da fachada sobre o lago.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.bendibao.com/",
+      "title": "成都科幻馆 — 免费实名预约与开放时间指南",
+      "publisher": "Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Localizado no distrito de Pidu (Lago Jingrong, acessível por bonde/metrô Linha 6 + deslocamento curto).",
+    "Pendência de confirmação do fluxo para passaporte estrangeiro, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

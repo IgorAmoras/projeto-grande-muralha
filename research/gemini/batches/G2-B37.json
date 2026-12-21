@@ -1,0 +1,761 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "jingzhou",
+      "name": "Jingzhou",
+      "zh": "荆州",
+      "region_id": "HB"
+    },
+    {
+      "id": "suizhou",
+      "name": "Suizhou",
+      "zh": "随州",
+      "region_id": "HB"
+    },
+    {
+      "id": "xiongan",
+      "name": "Xiong'an",
+      "zh": "雄安",
+      "region_id": "HE"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "TJ-813",
+      "name": {
+        "pt": "Museu Beijiang (Antigo Museu Hoangho Paiho · 1914 · Teilhard de Chardin)",
+        "en": "Beijiang Museum (Former Musée Hoangho Paiho, 1914)",
+        "zh": "北疆博物院旧址（天津自然博物馆旧址）",
+        "pinyin": "Běijiāng Bówùyuàn Jiùzhǐ"
+      },
+      "entity_type": "museum",
+      "region_id": "TJ",
+      "city_id": "tianjin",
+      "base_city_id": "tianjin",
+      "parent_id": null,
+      "summary": "Um dos museus científicos mais antigos e íntegros da China (1914), fundado pelo naturalista francês Émile Licent e palco das pesquisas paleontológicas e geológicas de Pierre Teilhard de Chardin no norte da China.",
+      "description": "Preservado no interior do campus da Universidade de Estudos Estrangeiros de Tianjin (nº 117 Machang Road, Hexi), o edifício histórico de tijolos em forma de '工' conserva vitrines de madeira originais e milhares de espécimes geológicos, fósseis quaternários (incluindo o crânio do elefante do Rio Amarelo) e coleções zoológicas e botânicas coletadas nas expedições dos anos 1910–1930.",
+      "historical_context": "Fundado em 1914 por Émile Licent como Musée Hoangho Paiho, tornou-se nos anos 1920 o laboratório de referência onde Teilhard de Chardin estruturou descobertas paleolíticas e paleontológicas de Ordos, Gansu e Zhoukoudian.",
+      "why_visit": "Cápsula do tempo rara da história da ciência do início do século XX na Ásia Oriental, totalmente gratuita e fora do turismo convencional.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício científico original de 1914 com vitrines históricas preservadas",
+        "Acervo diretamente ligado às expedições de Émile Licent e Pierre Teilhard de Chardin",
+        "Entrada gratuita, porém com cota diária reduzida (~200 vagas) exigindo reserva prévia"
+      ],
+      "categories": ["science", "paleontology", "architecture", "philosophy"],
+      "tags": ["teilhard-de-chardin", "historia-da-ciencia", "tianjin", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–16:30 (última entrada 16:00).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro; cota diária restrita (~200 visitantes/dia)."],
+        "best_time": "Manhã de dia útil após reservar com antecedência.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.tjnhm.com/",
+          "title": "Tianjin Natural History Museum — Beijiang Museum (Hoangho Paiho) Hours & Reservation",
+          "publisher": "Tianjin Natural History Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-197 promovido em G2-B37. Localizado em nº 117 Machang Road (Metrô Linha 1 Xiaobailou + 15 min a pé).",
+        "Estrangeiros devem portar passaporte original e verificar reserva pelo canal do Tianjin Natural History Museum."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-827",
+      "name": {
+        "pt": "Antigo Forno-Dragão Nanfeng de Shiwan (500 Anos em Operação Contínua)",
+        "en": "Nanfeng Ancient Kiln (Shiwan, Foshan)",
+        "zh": "南风古灶",
+        "pinyin": "Nánfēng Gǔzào"
+      },
+      "entity_type": "historic_site",
+      "region_id": "GD",
+      "city_id": "foshan",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Forno-dragão cerâmico a lenha erguido na Dinastia Ming (1506–1521) e mantido em operação contínua há mais de 500 anos em Shiwan (Foshan), reconhecido como o forno cerâmico a lenha mais antigo ainda em uso no mundo.",
+      "description": "Situado no nº 6 da Gaomiao Road em Shiwan (acesso direto pelo Metrô de Foshan Linha 2, Estação Shiwan), o complexo preserva o forno-dragão inclinado de 34 metros que aproveita a convecção natural da encosta para atingir altas temperaturas de queima, cercado por antigas oficinas de cerâmica, vielas Ming-Qing e ateliês contemporâneos.",
+      "historical_context": "Construído durante o reinado Zhengde da Dinastia Ming (1506–1521), consolidou Shiwan como a capital da cerâmica arquitetônica e escultórica do sul da China.",
+      "why_visit": "Engenharia térmica pré-industrial viva há cinco séculos, acessível facilmente de metrô a partir de Guangzhou/Foshan por 25 CNY.",
+      "personal_relevance": null,
+      "highlights": [
+        "Forno-dragão a lenha em operação contínua desde 1506–1521 (mais de 500 anos)",
+        "Engenharia térmica tradicional de tiragem natural em encosta",
+        "Acesso direto pelo Metrô de Foshan Linha 2 (Estação Shiwan) com ingresso de 25 CNY"
+      ],
+      "categories": ["industry", "engineering", "art", "ancient_history"],
+      "tags": ["forno-dragao", "ceramica", "shiwan", "foshan", "termodinamica-antiga"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 25,
+        "maximum": 25,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente, 08:30–17:30 (última entrada 17:00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã ou meio da tarde para explorar as oficinas e vielas antigas.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.fsnfgz.cn/",
+          "title": "Nanfeng Ancient Kiln (Shiwan) — Official Site",
+          "publisher": "Nanfeng Ancient Kiln",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-083 promovido em G2-B37. Ingresso adulto 25 CNY (meia 12,5 CNY); oficinas DIY cobradas à parte."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-828",
+      "name": {
+        "pt": "Cidade Antiga de Nantou (Aldeia Urbana + Muralha Ming de 1394 em Shenzhen)",
+        "en": "Nantou Ancient City (Shenzhen)",
+        "zh": "南头古城",
+        "pinyin": "Nántóu Gǔchéng"
+      },
+      "entity_type": "district",
+      "region_id": "GD",
+      "city_id": "shenzhen",
+      "base_city_id": "shenzhen",
+      "parent_id": null,
+      "summary": "Núcleo histórico de quase 1.700 anos (331 d.C.) incrustado como 'aldeia urbana' viva no coração da metrópole tecnológica de Shenzhen, combinando muralha Ming de 1394, prédios de concreto populares e intervenções de arquitetura contemporânea da Bienal de Urbanismo.",
+      "description": "Antiga sede administrativa do Condado de Xin'an (que governava conjuntamente Shenzhen e Hong Kong antes de 1842), Nantou comprime em 0,07 km² camadas superpostas de história: o Portão Sul Ming (1394), o Yamen histórico, guildas Qing, edifícios residenciais populares dos anos 1980–1990 e estúdios de design, bares de vinil e museus gratuitos inseridos por arquitetos contemporâneos.",
+      "historical_context": "Sede regional desde a Dinastia Jin Oriental (331 d.C.) e palco principal da Bienal Bi-Cidade de Urbanismo e Arquitetura Shenzhen–Hong Kong (UABB), que impulsionou sua requalificação sem expulsar a textura de aldeia urbana.",
+      "why_visit": "Melhor laboratório urbano real da China para ver como a hipermodernidade de Shenzhen colide com uma aldeia urbana densa e uma muralha do século XIV — totalmente gratuito.",
+      "personal_relevance": null,
+      "highlights": [
+        "Fusão arquitetônica entre muralha Ming (1394), aldeia urbana de concreto e design contemporâneo",
+        "Museu da Cidade Antiga de Nantou e pavilhões gratuitos (ter–dom 10:00–17:00/18:00)",
+        "Acesso direto pelo Metrô de Shenzhen Linha 12 (Estação Nantou Ancient City) e vida noturna independente"
+      ],
+      "categories": ["urbanism", "architecture", "daily", "night", "art"],
+      "tags": ["aldeia-urbana", "shenzhen", "uabb", "reconversao", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Ruas abertas 24h; museus e pavilhões internos ter–dom 10:00–17:00/18:00; lojas e cafés 10:00–22:00.",
+        "closed_days": ["museus internos fechados às segundas-feiras"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Chegar por volta das 15:00 para museus à luz do dia e permanecer até o anoitecer.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.nanshanmuseum.com/",
+          "title": "Nanshan Museum — Nantou Ancient City Museum Hours & Free Admission",
+          "publisher": "Nanshan Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-069 promovido em G2-B37. Acesso direto pela Linha 12 do Metrô de Shenzhen."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "MO-814",
+      "name": {
+        "pt": "Antigos Estaleiros de Lai Chi Vun em Coloane (Patrimônio Industrial Naval)",
+        "en": "Lai Chi Vun Shipyards (Coloane, Macau)",
+        "zh": "荔枝碗船廠片區",
+        "pinyin": "Lìzhīwǎn Chuánchǎng Piànqū"
+      },
+      "entity_type": "historic_site",
+      "region_id": "MO",
+      "city_id": "macau",
+      "base_city_id": "macau",
+      "parent_id": null,
+      "summary": "Maior conjunto preservado de estaleiros tradicionais de construção de juncos de madeira do sul da China, recentemente revitalizado em Coloane (Macau) como espaço gratuito de memória industrial marítima e arquitetura vernácula de madeira e zinco.",
+      "description": "Alinhados ao longo da baía calma de Lai Chi Vun em Coloane, os antigos galpões de carpintaria naval (ativos entre as décadas de 1950 e 1990) foram restaurados pelo Instituto Cultural de Macau mantendo estruturas de tesouras de madeira, rampas de lançamento sobre a água e exposições sobre a engenharia naval artesanal e a vida operária dos estaleiros.",
+      "historical_context": "Entre os anos 1950 e 1980, Lai Chi Vun concentrou a principal indústria de construção de barcos pesqueiros de madeira de Macau, antes do declínio frente aos cascos de aço e fibra.",
+      "why_visit": "Raro patrimônio industrial marítimo preservado fora da zona de cassinos de Macau, com entrada gratuita e abertura diária (inclusive segundas-feiras).",
+      "personal_relevance": null,
+      "highlights": [
+        "Galpões históricos de carpintaria naval restaurados à beira-mar em Coloane",
+        "Exposições gratuitas sobre engenharia de juncos de madeira e memória operária",
+        "Aberto todos os dias (seg–sex 10:00–18:00; fins de semana até 19:30)"
+      ],
+      "categories": ["industry", "architecture", "engineering", "daily"],
+      "tags": ["estaleiros", "coloane", "carpintaria-naval", "aberto-segunda", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "MOP",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Segunda a sexta 10:00–18:00; sábados, domingos e feriados 10:00–19:30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Tarde em Coloane combinando os estaleiros com a vila histórica de pescadores.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.macaotourism.gov.mo/",
+          "title": "Macao Government Tourism Office & ICM — Lai Chi Vun Shipyards",
+          "publisher": "MGTO / Cultural Affairs Bureau",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-064 promovido em G2-B37."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-820",
+      "name": {
+        "pt": "Museu de Jingzhou e Muralhas Antigas do Reino de Chu",
+        "en": "Jingzhou Museum & Ancient City Wall",
+        "zh": "荆州博物馆与荆州古城",
+        "pinyin": "Jīngzhōu Bówùguǎn yǔ Jīngzhōu Gǔchéng"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "jingzhou",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Um dos maiores museus arqueológicos regionais da China, no coração do antigo Reino de Chu (Hubei), abrigando acervos extraordinários de laca, seda pré-imperial, lâminas de bambu filosóficas e uma múmia masculina da Dinastia Han Ocidental (167 a.C.).",
+      "description": "Localizado no nº 166 da Jingzhong Road dentro da cidade murada histórica de Jingzhou (a ~1h20 de trem-bala de Wuhan), o museu destaca-se mundialmente pela conservação orgânica excepcional em tumbas alagadas do Reino de Chu: móveis e tambores laqueados (como o Tambor de Pássaro sobre Tigre), têxteis de seda bordada dos Reinos Combatentes, espadas de bronze de alta metalurgia e manuscritos em tiras de bambu.",
+      "historical_context": "Jingzhou (antiga Jinan) foi por mais de 400 anos a capital do poderoso Estado de Chu durante os períodos das Primaveras e Outonos e dos Reinos Combatentes, e ponto estratégico central na era dos Três Reinos.",
+      "why_visit": "Acervo arqueológico orgânico (seda, laca, bambu) de nível nacional com entrada gratuita e atmosfera serena em cidade histórica murada.",
+      "personal_relevance": null,
+      "highlights": [
+        "Maior coleção chinesa de lacas, sedas e manuscritos em bambu do Reino de Chu",
+        "Múmia masculina preservada da Dinastia Han Ocidental (167 a.C.)",
+        "Entrada gratuita (passaporte obrigatório na portaria) dentro da cidade murada de Jingzhou"
+      ],
+      "categories": ["archaeology", "ancient_history", "art", "philosophy"],
+      "tags": ["reino-de-chu", "laca", "manuscritos-bambu", "hubei", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:00–16:30).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã de dia útil saindo de Wuhan em trem-bala (~1h20).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.jzmsm.org/",
+          "title": "Jingzhou Museum — Official Visitor Information",
+          "publisher": "Jingzhou Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-115 promovido em G2-B37. Portar passaporte original para triagem na entrada."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-821",
+      "name": {
+        "pt": "Museu de Suizhou e Sítio Arqueológico da Tumba do Marquês Yi de Zeng (433 a.C.)",
+        "en": "Suizhou Museum & Marquis Yi of Zeng Tomb Site",
+        "zh": "随州博物馆（曾侯乙墓遗址）",
+        "pinyin": "Suízhōu Bówùguǎn (Zēng Hóu Yǐ Mù Yízhǐ)"
+      },
+      "entity_type": "museum",
+      "region_id": "HB",
+      "city_id": "suizhou",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Museu e parque arqueológico em Suizhou (Hubei) dedicados ao Estado de Zeng e ao sítio original da Tumba do Marquês Yi (433 a.C.), onde foi descoberto o lendário carrilhão de 65 sinos de bronze bianzhong de dupla nota.",
+      "description": "Enquanto o conjunto original principal dos sinos bianzhong está exposto no Museu Provincial de Hubei em Wuhan, o Museu de Suizhou e o sítio vizinho de Leigudun preservam o contexto arqueológico completo da escavação de 1978, bronzes rituais fundidos por cera perdida de precisão extraordinária, mapas estelares antigos das 28 mansões lunares e apresentações acústicas em réplicas fiéis.",
+      "historical_context": "A descoberta da tumba intacta do Marquês Yi de Zeng (433 a.C.) em Leigudun (Suizhou) em 1978 reescreveu a história da acústica musical, da astronomia e da metalurgia da China pré-imperial.",
+      "why_visit": "Complemento técnico e arqueológico indispensável para quem se fascina por acústica física, astronomia antiga e metalurgia de precisão da era dos Reinos Combatentes.",
+      "personal_relevance": null,
+      "highlights": [
+        "Contexto arqueológico original da Tumba do Marquês Yi de Zeng (433 a.C.)",
+        "Bronzes de fundição complexa por cera perdida e história das 28 mansões lunares",
+        "Entrada gratuita no Museu de Suizhou (reserva WeChat obrigatória com passaporte)"
+      ],
+      "categories": ["archaeology", "music", "science", "engineering", "ancient_history"],
+      "tags": ["bianzhong", "acustica", "marques-yi", "hubei", "gratuito"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:00).",
+        "closed_days": ["segunda-feira, exceto feriados nacionais"],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Bate-volta ferroviário de alta velocidade desde Wuhan (~1h).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.szbwg.net/",
+          "title": "Suizhou Museum — Official Hours, Free Admission & Reservation",
+          "publisher": "Suizhou Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours", "visit.closed_days", "visit.reservation_required"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-116 promovido em G2-B37. Apresentações musicais de bianzhong têm horários/bilheteria próprios no local."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-818",
+      "name": {
+        "pt": "Parque Arqueológico Nacional do Palácio Daming (Sede Imperial Tang)",
+        "en": "Daming Palace National Heritage Park",
+        "zh": "大明宫国家遗址公园",
+        "pinyin": "Dàmínggōng Guójiā Yízhǐ Gōngyuán"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Sítio arqueológico monumental de 3,2 km² em Xi'an — 4,5 vezes maior que a Cidade Proibida — que preservou as fundações imperiais, o Portão Danfeng e o museu subterrâneo da sede política da Dinastia Tang por mais de 220 anos.",
+      "description": "Localizado imediatamente ao norte da estação ferroviária de Xi'an (Metrô Daming Palace West / Daming Palace), o parque articula vastos gramados públicos gratuitos com uma zona arqueológica central paga (60 CNY) que inclui o Museu do Sítio do Portão Danfeng, o Museu Subterrâneo do Palácio Daming, maquetes em escala 1:15 de todo o complexo Tang e as plataformas monumentais dos salões Hanyuan e Linde.",
+      "historical_context": "Construído a partir de 634 d.C. sob os imperadores Taizong e Gaozong, o Palácio Daming foi o centro político e diplomático do Império Tang em seu apogeu cosmopolita (séculos VII–IX).",
+      "why_visit": "Permite dimensionar fisicamente a escala colossal do urbanismo imperial Tang (4,5× a Cidade Proibida) por meio de museografia arqueológica subterrânea de alto padrão.",
+      "personal_relevance": null,
+      "highlights": [
+        "Escala monumental de 3,2 km² (4,5 vezes a área da Cidade Proibida de Pequim)",
+        "Museu do Portão Danfeng com fundações originais preservadas in situ e Museu Subterrâneo do Palácio Daming",
+        "Tarifa de 60 CNY na zona arqueológica central (área externa do parque gratuita)"
+      ],
+      "categories": ["archaeology", "imperial", "architecture", "urbanism", "ancient_history"],
+      "tags": ["dinastia-tang", "changan", "arqueologia-urbana", "xian"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Zona paga inverno (16/10–14/04): 08:30–18:00 (bilheteria até 17:00); verão: 08:30–19:00; parque externo gratuito ~06:00–22:00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Manhã ensolarada de inverno para caminhar pelas plataformas imperiais e visitar o museu subterrâneo.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/",
+          "title": "Daming Palace National Heritage Park — Hours & Ticket Info",
+          "publisher": "China Daily / Xi'an Heritage Park",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "cost", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-126 promovido em G2-B37. Ingresso adulto 60 CNY (meia 30 CNY); parque muito extenso, há carrinhos elétricos opcionais."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HE-812",
+      "name": {
+        "pt": "Estação Ferroviária de Xiong'an e Nova Área de Xiong'an (Cidade Inteligente e Teto Solar)",
+        "en": "Xiong'an Railway Station & Xiong'an New Area",
+        "zh": "雄安新区（雄安站与启动区）",
+        "pinyin": "Xióng'ān Xīnqū (Xióng'ān Zhàn)"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "HE",
+      "city_id": "xiongan",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Porta de entrada futurista da 'Cidade do Futuro' planejada pelo Estado chinês a menos de 1 hora de trem-bala de Pequim Oeste/Daxing: estação oval em concreto aparente coroada por 42.000 m² de painéis solares BIPV (5,8 milhões kWh/ano) e infraestrutura urbana de gêmeo digital.",
+      "description": "Projetada pela AREP e China Railway Design Corporation com estética de 'gota de orvalho sobre folha de lótus', a Estação de Xiong'an integra operação ferroviária de 350 km/h, cobertura fotovoltaica de 42.000 m² que reduz o consumo energético em mais de 30%, pilares monumentais de concreto aparente e sistemas BIM/smart-grid conectados à área de partida da Nova Área de Xiong'an.",
+      "historical_context": "Anunciada em 2017 como polo estatal de desconcentração de funções não capitais de Pequim e laboratório nacional de planejamento urbano digital, energia limpa e transporte autônomo; expandiu em 2025–2026 sua conectividade no eixo Pequim–Hong Kong.",
+      "why_visit": "Bate-volta ferroviário de menos de 1 hora saindo de Pequim Oeste ou Aeroporto Daxing para observar em campo o maior experimento contemporâneo de planejamento estatal, cidade inteligente e engenharia ferroviária sustentável da China.",
+      "personal_relevance": null,
+      "highlights": [
+        "Cobertura fotovoltaica integrada (BIPV) de 42.000 m² gerando ~5,8 milhões de kWh/ano",
+        "Arquitetura monumental em concreto aparente e gêmeo digital urbano da Nova Área de Xiong'an",
+        "Conexão interurbana a 350 km/h a partir de Pequim Oeste e Aeroporto Daxing (~50 min)"
+      ],
+      "categories": ["engineering", "urbanism", "architecture", "transport", "technology", "brutalism"],
+      "tags": ["smart-city", "energia-solar", "trem-bala", "concreto-aparente", "xiongan"],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.5,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Estação e espaços públicos urbanos abertos diariamente (acompanha operação ferroviária).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": ["Ano inteiro"],
+        "best_time": "Bate-volta diurno saindo de Pequim Oeste ou combinando com chegada/saída pelo Aeroporto Daxing.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.xiongan.gov.cn/",
+          "title": "Xiong'an New Area Official Portal — Xiong'an Railway Station BIPV Solar Roof & Smart Grid",
+          "publisher": "Xiong'an New Area Management Committee",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["summary", "visit.opening_hours"]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Candidato D-G2-203 promovido em G2-B37. Custo estimado refere-se às passagens de trem-bala ida e volta desde Pequim (~80–120 CNY total); acesso à estação e áreas urbanas é gratuito."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-187",
+      "origin": "TJ-813",
+      "target": "BJ-857",
+      "kind": "same_theme",
+      "note": "Ligados historicamente pelas expedições de Pierre Teilhard de Chardin e pela paleontologia do início do século XX no norte da China."
+    },
+    {
+      "id": "rel-gem02-188",
+      "origin": "HB-821",
+      "target": "HB-820",
+      "kind": "same_theme",
+      "note": "Circuito arqueológico pré-imperial de Hubei conectando os estados de Zeng (Suizhou) e Chu (Jingzhou)."
+    },
+    {
+      "id": "rel-gem02-189",
+      "origin": "SN-818",
+      "target": "SN-816",
+      "kind": "same_theme",
+      "note": "Dois grandes sítios arqueológicos da capital imperial Tang de Chang'an em Xi'an (Palácio Daming e Porta Hanguangmen)."
+    },
+    {
+      "id": "rel-gem02-190",
+      "origin": "HE-812",
+      "target": "NM-812",
+      "kind": "same_theme",
+      "note": "Dois estudos de caso emblemáticos do urbanismo estatal planejado na China do século XXI (Xiong'an e Kangbashi/Ordos)."
+    }
+  ],
+  "clusters": []
+}

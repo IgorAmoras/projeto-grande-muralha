@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "NM-811",
+  "name": {
+    "pt": "Museu das Terras Raras de Baotou · Cadeia Mineral e Tecnologia",
+    "en": "Baotou Rare Earth Museum",
+    "zh": "包头稀土博物馆",
+    "pinyin": "Bāotóu Xītǔ Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "NM",
+  "city_id": "baotou",
+  "base_city_id": "baotou",
+  "parent_id": null,
+  "summary": "Museu técnico em Baotou dedicado à química, separação metalúrgica e geopolítica das 17 terras raras extraídas da jazida de Bayan Obo — base material de ímãs permanentes, turbinas, robótica e semicondutores.",
+  "description": "Em Baotou — maior polo mundial de processamento de terras raras — o museu apresenta minerais da mina de Bayan Obo (白云鄂博), os processos químicos de extração e separação em cascata (ligados historicamente aos avanços do químico Xu Guangxian) e as aplicações em motores elétricos de precisão, atuadores robóticos, lasers e eletrônica de defesa. (Nota: utiliza ID NM-811 para evitar colisão com NM-003 em research/drafts/NM.json.)",
+  "historical_context": "A descoberta geológica da gigantesca jazida polimetálica de ferro e terras raras de Bayan Obo nos anos 1920–1950 transformou Baotou em peça-chave da industrialização pesada socialista e, no século XXI, em nó crítico da cadeia global de alta tecnologia.",
+  "why_visit": "Conecta diretamente química mineral, engenharia de processos de separação e geopolítica industrial contemporânea — tema central para engenheiros de automação e IA.",
+  "personal_relevance": null,
+  "highlights": [
+    "Amostras minerais da jazida de Bayan Obo e tabela das 17 terras raras",
+    "Processos industriais de separação em cascata e aplicação em ímãs permanentes e robótica",
+    "História industrial de Baotou como polo metalúrgico estratégico"
+  ],
+  "categories": [
+    "industry",
+    "science",
+    "engineering",
+    "geology",
+    "technology",
+    "politics"
+  ],
+  "tags": [
+    "museum",
+    "包头稀土博物馆",
+    "Baotou",
+    "terras raras",
+    "Bayan Obo"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Reconfirmar horários de inverno, gratuidade/tarifa e política de entrada com passaporte estrangeiro em Baotou antes da viagem."
+    ],
+    "best_time": "Manhã em dia útil.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bayan_Obo_Mining_District",
+      "title": "Bayan Obo Mining District - Wikipedia",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "historical_context"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Nota de coordenação: revisar consolidação futura com research/drafts/NM.json (NM-003) antes da integração final.",
+    "Dados operacionais (horário, preço, reserva com passaporte) mantidos como null/unknown por falta de confirmação oficial direta nesta rodada.",
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+  ],
+  "active": true
+}

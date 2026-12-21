@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "JS-817",
+  "name": {
+    "pt": "Museu da Muralha da Cidade de Nanquim e Porta-Fortaleza Zhonghua (1366)",
+    "en": "Nanjing City Wall Museum & Zhonghua Gate Barbican",
+    "zh": "南京城墙博物馆与中华门瓮城",
+    "pinyin": "Nánjīng Chéngqiáng Bówùguǎn yǔ Zhōnghuámén Wèngchéng"
+  },
+  "entity_type": "architectural_complex",
+  "region_id": "JS",
+  "city_id": "nanjing",
+  "base_city_id": "nanjing",
+  "parent_id": null,
+  "summary": "Maior museu da China dedicado exclusivamente à engenharia de muralhas urbanas, vizinho imediato da Porta Zhonghua (1366) — a maior barbacã fortificada preservada do mundo, com 27 casamatas subterrâneas para 3.000 soldados.",
+  "description": "Localizado no setor sul da muralha Ming de Nanquim (acesso pelo Metrô Linha 1, Estação Zhonghuamen), o conjunto articula a arquitetura contemporânea espelhada do Museu da Muralha da Cidade de Nanquim — que expõe tijolos inscritos com nomes de artesãos, sistemas logísticos de controle de qualidade Ming e arqueologia defensiva — à colossal Porta Zhonghua (três pátios concêntricos e quatro portões sucessivos em pedra e tijolo).",
+  "historical_context": "Construída entre 1366 e 1386 por ordem de Zhu Yuanzhang (Imperador Hongwu, fundador da Dinastia Ming), a muralha de Nanquim introduziu um sistema inédito de rastreabilidade estatal gravando em cada tijolo o nome da prefeitura, do capataz e do oleiro responsável.",
+  "why_visit": "Combina engenharia militar medieval de escala monumental, um museu gratuito de altíssimo rigor técnico e passeio noturno iluminado pela muralha ao lado do bairro histórico de Laomendong.",
+  "personal_relevance": null,
+  "highlights": [
+    "Porta Zhonghua (1366): maior barbacã fortificada preservada do mundo com 27 casamatas internas",
+    "Museu da Muralha de Nanquim (gratuito com reserva): tijolos inscritos e engenharia de fortificação Ming",
+    "Integração direta com caminhada noturna na muralha e bairro histórico de Laomendong"
+  ],
+  "categories": [
+    "military",
+    "engineering",
+    "architecture",
+    "ancient_history",
+    "night"
+  ],
+  "tags": [
+    "muralha-ming",
+    "barbacã",
+    "controle-de-qualidade",
+    "nanquim"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.5,
+    "recommended": 3.5,
+    "deep_dive": 5.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 50,
+    "maximum": 90,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Museu: ter–dom 09:00–17:00 (última entrada 16:00, fecha segundas); Porta Zhonghua: 08:30–17:00 (noturno 17:00–21:00 nov–mar)",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro (no inverno de 2027 coincide com o 41º Festival das Lanternas de Qinhuai)"
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.chinadaily.com.cn/",
+      "title": "China Daily — Nanjing City Wall Museum & Zhonghua Gate",
+      "publisher": "China Daily",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Museu da Muralha gratuito (reserva WeChat); Porta Zhonghua 50 CNY diurno; ingresso noturno/espetáculo 25–90 CNY.",
+    "Candidato D-G2-154 promovido em G2-B36."
+  ],
+  "active": true
+}

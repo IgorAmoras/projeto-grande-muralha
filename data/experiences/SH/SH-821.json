@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-821",
+  "name": {
+    "pt": "Amortecedor de Massa Sintonizada de 1.000 t da Shanghai Tower (125º–126º Andar)",
+    "en": "Shanghai Tower 1,000-Ton Tuned Mass Damper (125F–126F 'Shanghai Eye')",
+    "zh": "上海中心大厦125层阻尼器与126层“上海慧眼”",
+    "pinyin": "Shànghǎi Zhōngxīn Dàshà 125 Céng Zǔníqì"
+  },
+  "entity_type": "engineering_landmark",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "No topo do arranha-céu mais alto da China (632 m), o visitante pode subir acima do observatório convencional (118º andar) para inspecionar de perto o pêndulo amortecedor de massa sintonizada (TMD) de 1.000 toneladas com amortecimento por correntes parasitas (eddy-current) nos andares 125 e 126.",
+  "description": "Enquanto o turismo comum para no 118º andar (180 CNY), o bilhete estendido dá acesso ao 125º e 126º pavimentos — o espaço técnico-expositivo mais alto da China — onde se vê o gigantesco bloco de massa de 1.000 t suspenso por cabos de aço e acoplado a um sistema eletromagnético de correntes parasitas projetado para atenuar oscilações induzidas por tufões e ventos de alta altitude.",
+  "historical_context": "Concluída em 2015 em Lujiazui (Gensler / Thornton Tomasetti), a Shanghai Tower foi a primeira supertorre do mundo a empregar um amortecedor de massa sintonizada de 1.000 toneladas com amortecimento eletromagnético por correntes parasitas.",
+  "why_visit": "Experiência sob medida para um engenheiro de controle e pesquisador de sistemas dinâmicos: ver ao vivo um oscilador acoplado de 1.000 toneladas controlando vibrações estruturais a 583 metros de altura.",
+  "personal_relevance": null,
+  "highlights": [
+    "Amortecedor de massa sintonizada (TMD) de 1.000 toneladas com freio eletromagnético (eddy-current) nos andares 125–126",
+    "Exposição técnica sobre engenharia de vento e dinâmica estrutural a 583 m de altitude",
+    "Escultura suspensa 'Shanghai Eye' (126º andar) e vista de 360° sobre Lujiazui"
+  ],
+  "categories": [
+    "engineering",
+    "automation",
+    "architecture",
+    "urbanism",
+    "night"
+  ],
+  "tags": [
+    "engineering_landmark",
+    "上海中心",
+    "阻尼器",
+    "TMD",
+    "Lujiazui"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 300,
+    "maximum": 398,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Torre: 8h30 às 22h00 (última entrada 21h30); 125F/126F TMD & Tianshi 632: 8h55 às 21h45 (última entrada ~21h15).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.shanghaitower.com/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Preferir dias de boa visibilidade em fevereiro; no 119º andar é necessário agendar no totem/QR o horário exato de subida ao 125º/126º andar."
+    ],
+    "best_time": "Fim de tarde (~16h30) para ver o pôr do sol e o acendimento noturno de Lujiazui.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.shanghaitower.com/",
+      "title": "上海中心大厦 — 118层观光厅及125/126层阻尼器套票与开放时间",
+      "publisher": "Shanghai Tower / Reference",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "ATENÇÃO AO BILHETE: o ingresso padrão de ~180 CNY dá acesso apenas ao 118º andar; para visitar o amortecedor nos andares 125 e 126 é preciso adquirir o combo (~300–398 CNY) ou fazer upgrade no 118º/119º andar. Levar passaporte.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

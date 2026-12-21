@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HE-812",
+  "name": {
+    "pt": "Estação Ferroviária de Xiong'an e Nova Área de Xiong'an (Cidade Inteligente e Teto Solar)",
+    "en": "Xiong'an Railway Station & Xiong'an New Area",
+    "zh": "雄安新区（雄安站与启动区）",
+    "pinyin": "Xióng'ān Xīnqū (Xióng'ān Zhàn)"
+  },
+  "entity_type": "infrastructure",
+  "region_id": "HE",
+  "city_id": "xiongan",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Porta de entrada futurista da 'Cidade do Futuro' planejada pelo Estado chinês a menos de 1 hora de trem-bala de Pequim Oeste/Daxing: estação oval em concreto aparente coroada por 42.000 m² de painéis solares BIPV (5,8 milhões kWh/ano) e infraestrutura urbana de gêmeo digital.",
+  "description": "Projetada pela AREP e China Railway Design Corporation com estética de 'gota de orvalho sobre folha de lótus', a Estação de Xiong'an integra operação ferroviária de 350 km/h, cobertura fotovoltaica de 42.000 m² que reduz o consumo energético em mais de 30%, pilares monumentais de concreto aparente e sistemas BIM/smart-grid conectados à área de partida da Nova Área de Xiong'an.",
+  "historical_context": "Anunciada em 2017 como polo estatal de desconcentração de funções não capitais de Pequim e laboratório nacional de planejamento urbano digital, energia limpa e transporte autônomo; expandiu em 2025–2026 sua conectividade no eixo Pequim–Hong Kong.",
+  "why_visit": "Bate-volta ferroviário de menos de 1 hora saindo de Pequim Oeste ou Aeroporto Daxing para observar em campo o maior experimento contemporâneo de planejamento estatal, cidade inteligente e engenharia ferroviária sustentável da China.",
+  "personal_relevance": null,
+  "highlights": [
+    "Cobertura fotovoltaica integrada (BIPV) de 42.000 m² gerando ~5,8 milhões de kWh/ano",
+    "Arquitetura monumental em concreto aparente e gêmeo digital urbano da Nova Área de Xiong'an",
+    "Conexão interurbana a 350 km/h a partir de Pequim Oeste e Aeroporto Daxing (~50 min)"
+  ],
+  "categories": [
+    "engineering",
+    "urbanism",
+    "architecture",
+    "transport",
+    "technology",
+    "brutalism"
+  ],
+  "tags": [
+    "smart-city",
+    "energia-solar",
+    "trem-bala",
+    "concreto-aparente",
+    "xiongan"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 120,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Estação e espaços públicos urbanos abertos diariamente (acompanha operação ferroviária).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro"
+    ],
+    "best_time": "Bate-volta diurno saindo de Pequim Oeste ou combinando com chegada/saída pelo Aeroporto Daxing.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "http://www.xiongan.gov.cn/",
+      "title": "Xiong'an New Area Official Portal — Xiong'an Railway Station BIPV Solar Roof & Smart Grid",
+      "publisher": "Xiong'an New Area Management Committee",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-203 promovido em G2-B37. Custo estimado refere-se às passagens de trem-bala ida e volta desde Pequim (~80–120 CNY total); acesso à estação e áreas urbanas é gratuito."
+  ],
+  "active": true
+}

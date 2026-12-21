@@ -1,0 +1,717 @@
+{
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "GD-823",
+      "name": {
+        "pt": "Biblioteca de Shenzhen · Sede Norte e Estante Robótica Subterrânea",
+        "en": "Shenzhen Library North & Automated Underground Robotic Book Stack",
+        "zh": "深圳图书馆北馆（地下智能立体书库）",
+        "pinyin": "Shēnzhèn Túshūguǎn Běiguǎn"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "GD",
+      "city_id": "shenzhen",
+      "base_city_id": "shenzhen",
+      "parent_id": null,
+      "summary": "Nova biblioteca pública de vanguarda em Longhua (Shenzhen) que abriga um impressionante depósito subterrâneo totalmente automatizado ('estante espacial') de vários andares onde robôs e transelevadores recuperam livros sob demanda em minutos.",
+      "description": "Em edifício monumental conectado ao Museu de Arte de Shenzhen (Nova Sede), combina salas de leitura gratuitas abertas até 21h–23h com uma infraestrutura logística robótica de armazenamento vertical de livros de 18 m de profundidade — acessível visualmente em janelas de observação e em visitas técnicas guiadas de fim de semana ('Exploração do Mar de Livros').",
+      "historical_context": "Inaugurada no final de 2023 como novo polo cívico-cultural de Longhua, tornando-se referência internacional em automação bibliotecária e arquitetura pública contemporânea.",
+      "why_visit": "Encontro perfeito entre engenharia de automação logística (AS/RS de livros), arquitetura contemporânea e cotidiano intelectual gratuito em Shenzhen.",
+      "personal_relevance": null,
+      "highlights": [
+        "Depósito subterrâneo automatizado ('立体书库') operado por robôs e sistemas de triagem",
+        "Entrada geral gratuita e SEM reserva (ter–dom 9h–21h; sala de jornais até 23h)",
+        "Visitas guiadas técnicas ao depósito subterrâneo nos fins de semana/feriados via WeChat 深圳图书馆"
+      ],
+      "categories": [
+        "automation",
+        "architecture",
+        "literature",
+        "technology",
+        "society"
+      ],
+      "tags": [
+        "cultural_space",
+        "深圳图书馆北馆",
+        "立体书库",
+        "robotica",
+        "Shenzhen"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 21h (1F leitura 7h–9h; sala de periódicos 21h–23h); segunda-feira fecha o prédio principal (periódicos 7h–23h).",
+        "closed_days": [
+          "segunda-feira para os andares principais (2F–5F)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Entrada geral sem reserva; para descer ao depósito subterrâneo robótico nos fins de semana, reservar 1 dia antes às 10h no WeChat 深圳图书馆."
+        ],
+        "best_time": "Terça a sexta à tarde ou fim de semana com vaga reservada para a visita ao depósito robótico.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.szlhq.gov.cn/",
+          "title": "深圳图书馆北馆 — 免预约开放时间与地下智能立体书库探秘预约",
+          "publisher": "Longhua District Government / Shenzhen Library",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Metrô Linha 4/6 Estação Hongshan (红山站), ao lado do Novo Museu de Arte de Shenzhen.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-846",
+      "name": {
+        "pt": "Biblioteca Municipal de Pequim (Snøhetta · Estante Robótica de 7,15 Milhões de Livros)",
+        "en": "Beijing Library (Sub-Center Tongzhou by Snøhetta)",
+        "zh": "北京城市图书馆（通州副中心）",
+        "pinyin": "Běijīng Chéngshì Túshūguǎn"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Obra-prima arquitetônica premiada da Snøhetta inaugurada em dezembro de 2023 no Subcentro Urbano de Pequim (Tongzhou), combinando o maior salão de leitura climatizado contínuo do mundo (sob colunas em copa de ginkgo) e a maior estante subterrânea robótica unitária da China (7,15 milhões de volumes).",
+      "description": "Em 75 mil m² de fachadas de vidro autoportantes de 16 m de altura, degraus topográficos imitando um vale de colinas e um subsolo (B1) operado inteiramente por transelevadores, esteiras e robôs móveis autônomos capazes de armazenar 7,15 milhões de livros, redefine o conceito de biblioteca cívica no século XXI — além de manter uma ala aberta 24 horas todos os dias.",
+      "historical_context": "Projetada pelo escritório norueguês Snøhetta com ECADI e inaugurada em dezembro de 2023 no Parque Green Heart de Tongzhou, vencendo o Prêmio IFLA de Biblioteca Pública do Ano 2024.",
+      "why_visit": "Síntese extraordinária de arquitetura paramétrica contemporânea e automação robótica de armazenamento de altíssima densidade em escala monumental.",
+      "personal_relevance": null,
+      "highlights": [
+        "Premiada como Biblioteca Pública do Ano 2024 pela IFLA (projeto Snøhetta)",
+        "Maior depósito subterrâneo robótico unitário da China no B1 (~7,15 milhões de livros)",
+        "Acesso gratuito (ter–dom 10h–20h) mais ala de biblioteca 24 horas o ano inteiro"
+      ],
+      "categories": [
+        "architecture",
+        "automation",
+        "literature",
+        "technology"
+      ],
+      "tags": [
+        "cultural_space",
+        "北京城市图书馆",
+        "Snohetta",
+        "robotica",
+        "Tongzhou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Prédio principal: terça a domingo, 10h00 às 20h00; Biblioteca 24h: aberta 24 horas todos os dias.",
+        "closed_days": [
+          "segunda-feira para o prédio principal (exceto feriados)"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.clcn.net.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Refúgio aquecido impressionante no inverno de Pequim; combinável no mesmo parque em Tongzhou com o Novo Museu do Grande Canal de Pequim."
+        ],
+        "best_time": "Terça a sexta à tarde, ficando até o pôr do sol para ver a iluminação interna das colunas de ginkgo através da fachada de vidro.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.clcn.net.cn/",
+          "title": "北京城市图书馆官方网站 — 开放时间与B1智能化立体书库介绍",
+          "publisher": "Capital Library of China",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Localizada no Parque Green Heart (Tongzhou, leste de Pequim). Acesso gratuito sem reserva para visitação geral (consulta profunda de acervo do depósito robótico no 1F pode exigir cadastro).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-825",
+      "name": {
+        "pt": "Museu de Xangai · Sede Leste (Pudong)",
+        "en": "Shanghai Museum East",
+        "zh": "上海博物馆东馆",
+        "pinyin": "Shànghǎi Bówùguǎn Dōngguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Nova megassede de 113 mil m² do Museu de Xangai inaugurada integralmente em 2024 em Pudong (ao lado da Biblioteca Leste SH-817), abrigando a mais completa narrativa museológica de bronzes, esculturas, cerâmicas, selos, moedas e tecnologia artesanal da China antiga.",
+      "description": "Em vinte galerias permanentes monumentais com iluminação de precisão e vitrines de baixíssimo reflexo, apresenta a sequência histórica completa da metalurgia chinesa do bronze (Shang/Zhou), numismática, jades, porcelanas e intercâmbios marítimos — com entrada gratuita SEM reserva prévia para as galerias permanentes e abertura às segundas-feiras (fecha às terças).",
+      "historical_context": "Inaugurada por etapas ao longo de 2024 na Avenida Century nº 1952 (Pudong) como expansão contemporânea do clássico Museu de Xangai da Praça do Povo.",
+      "why_visit": "Museu enciclopédico de classe mundial para passar 5 a 8 horas contínuas, gratuito, sem reserva para as galerias permanentes e ABERTO às segundas-feiras!",
+      "personal_relevance": null,
+      "highlights": [
+        "Galerias permanentes GRATUITAS e SEM necessidade de reserva (entrar pelo Portão Leste B1 com passaporte original)",
+        "ABERTO às segundas-feiras (fecha apenas às terças-feiras!)",
+        "Portal dedicado em inglês para reserva de espaços digitais/especiais (reservation.shanghaimuseum.net/en/)"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "art",
+        "architecture"
+      ],
+      "tags": [
+        "museum",
+        "上海博物馆东馆",
+        "Pudong",
+        "bronze",
+        "ceramica"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Quarta a segunda-feira, 10h00 às 18h00 (última entrada 17h00).",
+        "closed_days": [
+          "terça-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://reservation.shanghaimuseum.net/en/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Excelente opção de dia inteiro para segundas-feiras em Xangai (combinável a pé com a Biblioteca Leste SH-817)."
+        ],
+        "best_time": "Segunda ou quarta-feira às 10h00.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.shanghaimuseum.net/",
+          "title": "上海博物馆东馆 — 常设展免预约、开放时间与外籍护照入馆指南",
+          "publisher": "Shanghai Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 1952 Century Avenue, Pudong (entrada pedestre pelo Portão Leste B1 próximo à Dingxiang Road com passaporte físico). Apenas salas interativas/digitais e exposições especiais pagas pedem reserva.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-814",
+      "name": {
+        "pt": "Museu Provincial de Zhejiang · Nova Sede Zhijiang",
+        "en": "Zhejiang Provincial Museum (Zhijiang Branch)",
+        "zh": "浙江省博物馆（之江馆区）",
+        "pinyin": "Zhèjiāng Shěng Bówùguǎn (Zhījiāng Guǎnqū)"
+      },
+      "entity_type": "museum",
+      "region_id": "ZJ",
+      "city_id": "hangzhou",
+      "base_city_id": "hangzhou",
+      "parent_id": null,
+      "summary": "Nova sede monumental de 100 mil m² do Museu Provincial de Zhejiang (inaugurada em 2023 no Centro Cultural de Zhijiang, Hangzhou), reunindo dez mil anos de civilização do baixo Yangtzé — de Shangshan, Hemudu e Liangzhu aos celadons Longquan e à capital Song do Sul.",
+      "description": "Em cinco andares de museografia contemporânea impecável, exibe peças-tesouro como a célebre pintura de paisagem 'Habitação nas Montanhas Fuchun' (fragmento Shengshan, exibida em janelas específicas), a carruagem de bronze do reino de Yue, lacas de 8.000 anos e a evolução marítima e urbana de Zhejiang — com entrada gratuita e dispensa de reserva nos dias úteis.",
+      "historical_context": "Inaugurada em agosto de 2023 como principal sede do Museu Provincial de Zhejiang (fundado em 1929), ao lado da Biblioteca Provincial e do Museu do Patrimônio Imaterial de Zhejiang.",
+      "why_visit": "Consolida em um único museu de 5–6 horas todo o arco arqueológico e cultural de Zhejiang (Hemudu, Kuahuqiao, Liangzhu, Song do Sul), sem filas em dias úteis.",
+      "personal_relevance": null,
+      "highlights": [
+        "10.000 anos de história do baixo Yangtzé: culturas Shangshan, Kuahuqiao, Hemudu e Liangzhu",
+        "Gratuito e SEM necessidade de reserva prévia em dias úteis (terça a sexta-feira)",
+        "Integrado ao novo complexo cultural de Zhijiang em Hangzhou"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "art",
+        "architecture"
+      ],
+      "tags": [
+        "museum",
+        "浙江省博物馆",
+        "Zhijiang",
+        "Hangzhou",
+        "Jiangnan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.zjmuseum.com.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Dias úteis (ter–sex): entrada gratuita sem reserva; fins de semana e feriados: exige reserva online no WeChat 浙江省博物馆 (com totens de apoio na entrada)."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zjmuseum.com.cn/",
+          "title": "浙江省博物馆之江馆区 — 工作日免预约及开放时间指南",
+          "publisher": "Zhejiang Provincial Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Metrô de Hangzhou Linha 6 até a área de Zhijiang Cultural Center. Levar passaporte original.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-847",
+      "name": {
+        "pt": "Museu Nacional de Artes e Ofícios e Patrimônio Imaterial da China",
+        "en": "China National Arts and Crafts Museum & China Intangible Cultural Heritage Museum",
+        "zh": "中国工艺美术馆（中国非物质文化遗产馆）",
+        "pinyin": "Zhōngguó Gōngyì Měishùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Grande museu nacional inaugurado em 2022 no Eixo Central Norte (Parque Olímpico de Pequim), dedicado à alta engenharia artesanal e ao patrimônio imaterial das 56 etnias da China: entalhe monumental em jade, laca, porcelana, marcenaria sem pregos, instrumentos musicais guqin e marionetes.",
+      "description": "Em prédio de 91 mil m² inspirado no equilíbrio simétrico da arquitetura tradicional chinesa (nº 16 Hujing East Road), abriga obras-primas contemporâneas e históricas de manufatura de precisão extrema, além de demonstrações ao vivo de mestres artesãos e um teatro interno de óperas regionais e música tradicional.",
+      "historical_context": "Inaugurado em fevereiro de 2022 durante os Jogos Olímpicos de Inverno de Pequim, lado a lado com o Museu de História do PCC (BJ-845).",
+      "why_visit": "Reúne sob o mesmo teto a excelência material e técnica das tradições artesanais de toda a China, gratuito e combinável diretamente com BJ-845 e BJ-820.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acervo nacional de esculturas monumentais em jade, laca, cerâmica, têxteis e marcenaria sunmao",
+        "Entrada gratuita no Parque Olímpico (integrada ao lado de BJ-845)",
+        "Metrô Linha 8/15 Estação Olympic Park"
+      ],
+      "categories": [
+        "art",
+        "architecture",
+        "popular",
+        "theater"
+      ],
+      "tags": [
+        "museum",
+        "中国工艺美术馆",
+        "非遗馆",
+        "Olympic-Park",
+        "artesanato"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.gmfyg.org.cn/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fins de semana/feriados exigem reserva online antecipada; em dias úteis aceita registro presencial se houver vagas — e visitantes que entram pelo vizinho BJ-845 têm acesso facilitado."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.gmfyg.org.cn/",
+          "title": "中国工艺美术馆（中国非物质文化遗产馆）— 免费预约与开放时间",
+          "publisher": "China National Arts and Crafts Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 16 Hujing East Road, Chaoyang (Metrô Linha 8/15 Olympic Park). Reserva via WeChat 中国工美馆中国非遗馆.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SC-816",
+      "name": {
+        "pt": "Museu de Ciência e Tecnologia de Sichuan (Antigo Pavilhão de 1969 na Praça Tianfu)",
+        "en": "Sichuan Science and Technology Museum",
+        "zh": "四川科技馆",
+        "pinyin": "Sìchuān Kējìguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SC",
+      "city_id": "chengdu",
+      "base_city_id": "chengdu",
+      "parent_id": null,
+      "summary": "Museu científico gratuito sediado no monumental edifício de 1969 da Praça Tianfu em Chengdu (com a colossal estátua de Mao Zedong diante da fachada), destacando-se pelas galerias de hidráulica antiga de Dujiangyan, engenharia aeroespacial da Terceira Frente, robótica e física aplicada.",
+      "description": "O próprio edifício é um documento histórico raro da arquitetura política do final dos anos 1960 em Chengdu (originalmente Pavilhão de Exposições de Sichuan); no interior modernizado, cruza a engenharia de controle de água milenar de Sichuan (Dujiangyan) com aviação, robótica e computação.",
+      "historical_context": "Construído em 1968–1969 sobre o antigo sítio do Palácio Imperial Shu na Praça Tianfu e reconvertido em Museu de Ciência e Tecnologia de Sichuan em 2006.",
+      "why_visit": "Combina um marco icônico da arquitetura monumental da Revolução Cultural na Praça Tianfu com galerias técnicas gratuitas bem no centro de Chengdu.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício monumental de 1969 e estátua de Mao Zedong no eixo central da Praça Tianfu",
+        "Galerias sobre a engenharia hidráulica de Dujiangyan, aeroespacial e robótica",
+        "Entrada gratuita mediante reserva online (liberação 3 dias antes às 17h)"
+      ],
+      "categories": [
+        "science",
+        "engineering",
+        "architecture",
+        "communism",
+        "automation"
+      ],
+      "tags": [
+        "museum",
+        "四川科技馆",
+        "Tianfu-Square",
+        "Chengdu",
+        "1969"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 9h20 às 17h00 (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Metrô Linhas 1/2 Estação Tianfu Square; ao lado do Museu de Chengdu (SC-003). Confirmar entrada manual com passaporte estrangeiro."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "四川科技馆 — 免费实名预约（提前3天17:00放票）与开放时间",
+          "publisher": "Chengdu Bendibao / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Reserva gratuita 3 dias antes às 17h via WeChat 四川科技馆 ou app 天府科技云; confirmar registro presencial com passaporte no balcão.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-141",
+      "origin": "GD-823",
+      "target": "BJ-846",
+      "kind": "same_theme",
+      "note": "As duas grandes bibliotecas públicas chinesas de nova geração equipadas com depósitos subterrâneos totalmente robotizados (AS/RS) de milhões de livros."
+    },
+    {
+      "id": "rel-gem02-142",
+      "origin": "SH-825",
+      "target": "SH-817",
+      "kind": "nearby",
+      "note": "O Museu de Xangai Leste e a Biblioteca de Xangai Leste formam o novo eixo cultural de Pudong, ambos abertos às segundas-feiras."
+    },
+    {
+      "id": "rel-gem02-143",
+      "origin": "BJ-847",
+      "target": "BJ-845",
+      "kind": "nearby",
+      "note": "Situam-se lado a lado no Parque Olímpico de Pequim e compartilham o corredor de visitação gratuita do eixo central norte."
+    },
+    {
+      "id": "rel-gem02-144",
+      "origin": "ZJ-814",
+      "target": "ZJ-812",
+      "kind": "complements",
+      "note": "O Museu Provincial de Zhejiang (Zhijiang) sintetiza o acervo arqueológico regional que inclui Hemudu (ZJ-812) e Liangzhu (ZJ-001)."
+    },
+    {
+      "id": "rel-gem02-145",
+      "origin": "SC-816",
+      "target": "SC-003",
+      "kind": "nearby",
+      "note": "Ambos situam-se na Praça Tianfu no coração de Chengdu, contrapondo arquitetura monumental de 1969 (ciência/tecnologia) e história urbana."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-automated-civic-libraries",
+      "name": "Bibliotecas cívicas contemporâneas e estantes robóticas da China",
+      "kind": "thematic",
+      "members": [
+        "GD-823",
+        "BJ-846",
+        "SH-817",
+        "TJ-810",
+        "BJ-812"
+      ]
+    }
+  ]
+}

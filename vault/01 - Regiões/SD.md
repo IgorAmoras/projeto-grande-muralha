@@ -17,5 +17,8 @@ Da planície às ilhas do Mar Amarelo, as provas da história assumem formas div
 - [[SD-007|Qufu · templo, residência e cemitério de Confúcio]]
 - [[SD-008|Templo de Mêncio e residência da família Meng]]
 - [[SD-009|Monte Tai · via imperial da Porta Vermelha]]
+- [[SD-810|Museu da Marinha do Exército Popular de Libertação da China e Submarino Nuclear Changzheng-1]]
+- [[SD-811|Museu da Ferrovia Jiaoji em Jinan (Estação Histórica de 1904)]]
+- [[SD-812|Museu da Antiga Residência do Governador Alemão de Qingdao (1907)]]
 
 [[Portal|Voltar ao início]]

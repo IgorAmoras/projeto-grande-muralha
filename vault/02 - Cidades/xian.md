@@ -15,5 +15,11 @@ generated: true
 - [[SN-006|Beilin, a Floresta de Estelas de Xi’an]]
 - [[SN-007|Museu da transferência da Universidade Jiaotong para o oeste]]
 - [[SN-010|Museu de Arqueologia de Shaanxi]]
+- [[SN-810|Grande Mesquita de Huajuexiang e Bairro Muçulmano de Xi'an]]
+- [[SN-812|Museu Neolítico de Banpo]]
+- [[SN-814|Sociedade Yisu e Museu Chinês da Ópera Qinqiang]]
+- [[SN-815|Festival das Lanternas da Muralha de Xi'an (Edição 2027)]]
+- [[SN-816|Museu do Sítio da Porta Hanguangmen (Seção Original da Muralha Imperial Tang)]]
+- [[SN-818|Parque Arqueológico Nacional do Palácio Daming (Sede Imperial Tang)]]
 
 [[Portal|Voltar ao início]]

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-827",
+  "name": {
+    "pt": "Museu Nacional da China",
+    "en": "National Museum of China",
+    "zh": "中国国家博物馆",
+    "pinyin": "Zhōngguó Guójiā Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Maior museu histórico e enciclopédico da China, situado no lado leste da Praça Tiananmen em edifício monumental de 1959 ampliado em 2011, reunindo 'China Antiga' e 'O Caminho do Rejuvenescimento'.",
+  "description": "Condensa cinco milênios de cultura material — do gigantesco vaso de bronze Houmuwu Ding da dinastia Shang às relíquias Tang, Song, Ming e Qing — e, no mesmo edifício, a narrativa historiográfica estatal contemporânea do século XIX ao XXI.",
+  "historical_context": "Nascido da fusão do Museu de História da China e do Museu da Revolução Chinesa (ambos nos Dez Grandes Edifícios de 1959), passou por grande expansão arquitetônica concluída em 2011, atingindo cerca de 200 mil m².",
+  "why_visit": "Museu talhado para uma jornada de 6 a 8 horas contínuas, cruzando arqueologia dinástica de primeira linha, história política contemporânea e arquitetura monumental socialista.",
+  "personal_relevance": null,
+  "highlights": [
+    "Exposição permanente 'China Antiga' (古代中国) com bronzes Shang/Zhou, jades e peças imperiais",
+    "Exposição 'O Caminho do Rejuvenescimento' sobre história política moderna e contemporânea",
+    "Arquitetura monumental de 1959 no eixo leste da Praça Tiananmen"
+  ],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "politics",
+    "communism",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "中国国家博物馆",
+    "Tiananmen",
+    "historia",
+    "bronze"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3,
+    "recommended": 5,
+    "deep_dive": 8
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.chnmuseum.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Altíssima procura no inverno e no Festival da Primavera (05–13/02/2027); reservar pontualmente às 17h sete dias antes."
+    ],
+    "best_time": "Abertura às 9h em dia útil (terça a quinta).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.chnmuseum.cn/",
+      "title": "中国国家博物馆官方网站 — 参观须知与预约",
+      "publisher": "National Museum of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Reserva nominal online obrigatória 7 dias antes às 17h00 (sem bilheteria presencial). Aceita passaporte estrangeiro; entrada pelo Portão Norte com passaporte físico original (Metrô Linha 1, Tiananmen East).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

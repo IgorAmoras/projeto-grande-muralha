@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-841",
+  "name": {
+    "pt": "Museu Aeroespacial da China (Academia de Veículos de Lançamento, Donggaodi)",
+    "en": "China Aerospace Museum (CALT, Fengtai)",
+    "zh": "中国航天博物馆",
+    "pinyin": "Zhōngguó Hángtiān Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Principal museu dedicado ao programa de foguetes Longa Marcha, satélites e voos espaciais tripulados da China, localizado dentro do complexo histórico da Academia Chinesa de Tecnologia de Veículos de Lançamento (CALT) em Donggaodi (Fengtai).",
+  "description": "Exibe estágios reais e modelos em escala real dos foguetes Longa Marcha, cápsulas de retorno, motores de foguete a propelente líquido, documentação do satélite Dongfanghong-1 (1970) e a linhagem de engenharia aeroespacial iniciada sob liderança de Qian Xuesen.",
+  "historical_context": "Originalmente inaugurado em 1992 como Museu Aeroespacial da China (中华航天博物馆) dentro da sede histórica da CALT (antiga 5ª Academia do Ministério da Defesa, fundada em 1956).",
+  "why_visit": "Relata por dentro a história dos sistemas de guiamento, propulsão e controle aeroespacial da China, com alerta transparente sobre as regras de acesso ao perímetro da CALT.",
+  "personal_relevance": null,
+  "highlights": [
+    "Foguetes Longa Marcha, motores de propulsão e cápsulas espaciais chinesas",
+    "História do programa 'Duas Bombas, Um Satélite' e da engenharia de sistemas de Qian Xuesen",
+    "Localizado na histórica cidade-campus aeroespacial de Donggaodi (Fengtai)"
+  ],
+  "categories": [
+    "engineering",
+    "science",
+    "technology",
+    "cold_war"
+  ],
+  "tags": [
+    "museum",
+    "中国航天博物馆",
+    "CALT",
+    "foguetes",
+    "Fengtai"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 50,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "ATENÇÃO: por situar-se no complexo da Academia de Veículos de Lançamento (CALT), confirmar previamente via canal oficial se portadores de passaporte estrangeiro estão liberados na data pretendida."
+    ],
+    "best_time": "Terça a sexta pela manhã, após confirmação prévia de acesso para passaporte.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.visitbeijing.com.cn/",
+      "title": "中国航天博物馆 — 开放时间、地址与实名预约参考",
+      "publisher": "Beijing Municipal Bureau of Culture and Tourism / Reference",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: nº 1A Wanyuan Road, Fengtai (丰台区万源路甲1号). Reserva pelo WeChat 中国航天博物馆; marcado como foreign_visitor_access='restricted' até confirmação direta de liberação para passaporte estrangeiro dentro da área da CALT.",
+    "Pendência de tarifa atualizada exata, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-823",
+  "name": {
+    "pt": "Biblioteca de Shenzhen · Sede Norte e Estante Robótica Subterrânea",
+    "en": "Shenzhen Library North & Automated Underground Robotic Book Stack",
+    "zh": "深圳图书馆北馆（地下智能立体书库）",
+    "pinyin": "Shēnzhèn Túshūguǎn Běiguǎn"
+  },
+  "entity_type": "cultural_space",
+  "region_id": "GD",
+  "city_id": "shenzhen",
+  "base_city_id": "shenzhen",
+  "parent_id": null,
+  "summary": "Nova biblioteca pública de vanguarda em Longhua (Shenzhen) que abriga um impressionante depósito subterrâneo totalmente automatizado ('estante espacial') de vários andares onde robôs e transelevadores recuperam livros sob demanda em minutos.",
+  "description": "Em edifício monumental conectado ao Museu de Arte de Shenzhen (Nova Sede), combina salas de leitura gratuitas abertas até 21h–23h com uma infraestrutura logística robótica de armazenamento vertical de livros de 18 m de profundidade — acessível visualmente em janelas de observação e em visitas técnicas guiadas de fim de semana ('Exploração do Mar de Livros').",
+  "historical_context": "Inaugurada no final de 2023 como novo polo cívico-cultural de Longhua, tornando-se referência internacional em automação bibliotecária e arquitetura pública contemporânea.",
+  "why_visit": "Encontro perfeito entre engenharia de automação logística (AS/RS de livros), arquitetura contemporânea e cotidiano intelectual gratuito em Shenzhen.",
+  "personal_relevance": null,
+  "highlights": [
+    "Depósito subterrâneo automatizado ('立体书库') operado por robôs e sistemas de triagem",
+    "Entrada geral gratuita e SEM reserva (ter–dom 9h–21h; sala de jornais até 23h)",
+    "Visitas guiadas técnicas ao depósito subterrâneo nos fins de semana/feriados via WeChat 深圳图书馆"
+  ],
+  "categories": [
+    "automation",
+    "architecture",
+    "literature",
+    "technology",
+    "society"
+  ],
+  "tags": [
+    "cultural_space",
+    "深圳图书馆北馆",
+    "立体书库",
+    "robotica",
+    "Shenzhen"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 21h (1F leitura 7h–9h; sala de periódicos 21h–23h); segunda-feira fecha o prédio principal (periódicos 7h–23h).",
+    "closed_days": [
+      "segunda-feira para os andares principais (2F–5F)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Entrada geral sem reserva; para descer ao depósito subterrâneo robótico nos fins de semana, reservar 1 dia antes às 10h no WeChat 深圳图书馆."
+    ],
+    "best_time": "Terça a sexta à tarde ou fim de semana com vaga reservada para a visita ao depósito robótico.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.szlhq.gov.cn/",
+      "title": "深圳图书馆北馆 — 免预约开放时间与地下智能立体书库探秘预约",
+      "publisher": "Longhua District Government / Shenzhen Library",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Metrô Linha 4/6 Estação Hongshan (红山站), ao lado do Novo Museu de Arte de Shenzhen.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

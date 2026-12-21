@@ -18,5 +18,9 @@ Do vale do Huan ao antigo canal de Kaifeng, observe como as capitais gravavam de
 - [[HA-008|Mosteiro Shaolin e floresta de pagodes]]
 - [[HA-009|Ponte Zhou e vestígios do canal Bian]]
 - [[HA-010|Museu de Henan]]
+- [[HA-810|Academia Songyang e Ciprestes da Dinastia Han]]
+- [[HA-811|Chenjiagou · Berço do Taijiquan e Museu do Taijiquan da China]]
+- [[HA-812|Mercado Noturno da Torre do Tambor de Kaifeng]]
+- [[HA-813|Museu das Ruínas da Capital Shang de Zhengzhou (3.600 Anos)]]
 
 [[Portal|Voltar ao início]]

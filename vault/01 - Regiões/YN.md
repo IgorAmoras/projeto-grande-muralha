@@ -17,5 +17,11 @@ No sul, siga a água entre floresta, aldeia e arrozal. Mais ao norte, observe co
 - [[YN-007|Lijiang · canais de Dayan e poços de três tanques]]
 - [[YN-008|Floresta de Pedra de Shilin]]
 - [[YN-009|Vale dos Dinossauros de Lufeng · pavilhão do sítio]]
+- [[YN-810|Mercado de Flores de Dounan e Leilão Eletrônico KIFA em Kunming]]
+- [[YN-811|Parque do Lago Cuihu, Gaivotas Migratórias de Inverno e Academia Militar de Yunnan]]
+- [[YN-812|Jardim Botânico Tropical de Xishuangbanna (Academia Chinesa de Ciências)]]
+- [[YN-813|Garganta do Salto do Tigre (Desfiladeiro do Rio Jinsha no Inverno Seco)]]
+- [[YN-814|Três Pagodes do Templo Chongsheng em Dali (Reinos Nanzhao e Dali)]]
+- [[YN-815|Museu Provincial de Yunnan (Civilização do Bronze de Dian e Reinos Nanzhao–Dali)]]
 
 [[Portal|Voltar ao início]]

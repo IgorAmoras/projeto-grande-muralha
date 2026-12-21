@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-819",
+  "name": {
+    "pt": "Museu de Ciência e Tecnologia da Água de Xangai (Estação Yangshupu, 1883)",
+    "en": "Shanghai Waterworks Science and Technology Museum (Yangshupu Waterworks)",
+    "zh": "上海自来水科技馆（杨树浦水厂）",
+    "pinyin": "Shànghǎi Zìláishuǐ Kējìguǎn (Yángshùpǔ Shuǐchǎng)"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Museu técnico instalado no interior da histórica Estação de Tratamento de Água de Yangshupu (1883), um castelo industrial neogótico britânico de tijolos vermelhos ainda em operação ativa às margens do rio Huangpu.",
+  "description": "Primeira estação moderna de água encanada da China, projetada pelo arquiteto britânico J. W. Hart em estilo castelo gótico vitoriano e tombada como Patrimônio Cultural Nacional. O pequeno museu técnico em seu interior exibe a evolução do bombeamento, filtragem, controle de qualidade e automação do abastecimento de Xangai — com acesso estritamente limitado às terças-feiras por agendamento telefônico.",
+  "historical_context": "Inaugurada em 1883 em Yangpu (então concessão internacional), abastece Xangai há mais de 140 anos contínuos.",
+  "why_visit": "Raridade absoluta de patrimônio industrial ativo e engenharia hidráulica do século XIX, com janela restrita de visitação que a torna quase desconhecida mesmo entre moradores.",
+  "personal_relevance": null,
+  "highlights": [
+    "Estação de tratamento de água de 1883 em estilo castelo neogótico de tijolos ainda ativa",
+    "História da engenharia hidráulica e automação do abastecimento urbano de Xangai",
+    "Visitação gratuita restrita às terças-feiras (exige agendamento telefônico prévio)"
+  ],
+  "categories": [
+    "engineering",
+    "industry",
+    "architecture",
+    "technology"
+  ],
+  "tags": [
+    "museum",
+    "杨树浦水厂",
+    "Yangpu",
+    "hidraulica",
+    "1883"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "APENAS terças-feiras: 9h00–11h00 e 13h30–15h30 (fechado em feriados nacionais e nos demais dias da semana).",
+    "closed_days": [
+      "segunda-feira",
+      "quarta-feira",
+      "quinta-feira",
+      "sexta-feira",
+      "sábado",
+      "domingo",
+      "feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Como a estação segue em operação industrial, o acesso exige reserva telefônica prévia (021-65473329) e confirmação de entrada com passaporte."
+    ],
+    "best_time": "Terça-feira às 9h00 ou 13h30 (combinável com o passeio público na orla pós-industrial de Yangpu).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.shanghai.gov.cn/",
+      "title": "上海自来水科技馆（杨树浦水厂）开放时间与电话预约须知",
+      "publisher": "Shanghai Municipal People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: nº 830 Yangshupu Road, distrito de Yangpu (杨浦区杨树浦路830号). Reserva telefônica obrigatória: 021-65473329. Mesmo nos dias em que o museu fecha, a passarela pública da orla de Yangpu permite fotografar o castelo de tijolos pelo lado do rio.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

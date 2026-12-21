@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-813",
+  "name": {
+    "pt": "Museu de Arte A4 e Centro de Exposições Luxelakes (Chengdu)",
+    "en": "A4 Art Museum & Luxelakes A4X Art Center",
+    "zh": "成都A4美术馆与麓湖艺展中心（A4X）",
+    "pinyin": "Chéngdū A4 Měishùguǎn yǔ Lùhú Yìzhǎn Zhōngxīn"
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Instituição de arte contemporânea experimental e pesquisa espacial de Chengdu, com destaque para a arquitetura monolítica geométrica do Centro de Exposições de Luxelakes (projetado por Antoine Predock) na Nova Área de Tianfu.",
+  "description": "O ecossistema A4 — dividindo programação entre o Museu A4 em Luxehills e o A4X no Centro de Exposições de Luxelakes — dedica-se à arte midiática, instalações sonoras, design especulativo e residências artísticas internacionais, inserido em um dos conjuntos de arquitetura contemporânea de concreto e água mais ousados do oeste chinês.",
+  "historical_context": "Fundado em 2008 como espaço de arte contemporânea independente em Chengdu e institucionalizado como museu sem fins lucrativos em 2016 no complexo Luxelakes.",
+  "why_visit": "Combina arquitetura escultórica em concreto (Antoine Predock) com programação de arte experimental, mídia e design que foge do circuito histórico padrão de Chengdu.",
+  "personal_relevance": null,
+  "highlights": [
+    "Arquitetura contemporânea escultórica do Centro de Exposições Luxelakes (Antoine Predock)",
+    "Curadoria de arte contemporânea, mídia digital, instalações sonoras e residências internacionais",
+    "Acesso pelo Metrô de Chengdu Linha 1 (Estação Hongshi Park para Luxelakes)"
+  ],
+  "categories": [
+    "art",
+    "architecture",
+    "cinema",
+    "urbanism"
+  ],
+  "tags": [
+    "museum",
+    "A4美术馆",
+    "Luxelakes",
+    "Chengdu",
+    "arte-contemporanea"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 60,
+    "maximum": 90,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.a4residency.com/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Confirmar programação de exposições ativa em fevereiro–março de 2027 antes do deslocamento até a Nova Área de Tianfu."
+    ],
+    "best_time": "Terça a sexta à tarde.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.a4residency.com/",
+      "title": "成都A4美术馆官方网站 — 开放时间与地址",
+      "publisher": "A4 Art Museum Chengdu",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "A4 Art Museum (sede principal): nº 18 Sec. 2 Lushan Ave, Tianfu New Area; A4X Art Center: Luxelakes Exhibition Center (Metrô Linha 1 Estação Hongshi Park). Ingressos variam por exposição (~60–90 CNY).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

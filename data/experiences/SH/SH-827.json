@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "id": "SH-827",
+  "name": {
+    "pt": "Museu Mundial das Exposições Universais (World Expo Museum, Xangai)",
+    "en": "World Expo Museum (Shanghai)",
+    "zh": "上海世博会博物馆",
+    "pinyin": "Shànghǎi Shìbóhuì Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "SH",
+  "city_id": "shanghai",
+  "base_city_id": "shanghai",
+  "parent_id": null,
+  "summary": "Único museu oficial do mundo autorizado pelo Bureau International des Expositions (BIE), erguido sobre o terreno da Expo 2010 em Huangpu com uma monumental 'Nuvem da Alegria' metálica em treliça espacial e oito galerias sobre a história das exposições universais desde Londres 1851.",
+  "description": "Traça a história global da engenharia, das vanguardas arquitetônicas e das utopias tecnológicas apresentadas nas Exposições Universais (do Palácio de Cristal de 1851 e Torre Eiffel de 1889 à Expo Xangai 2010), com maquetes, filmes de arquivo e entrada gratuita SEM exigência de reserva prévia.",
+  "historical_context": "Inaugurado em maio de 2017 em cooperação entre o município de Xangai e o BIE (Paris), a poucos passos da Power Station of Art (SH-008).",
+  "why_visit": "Fascinante arquivo mundial de história da engenharia, urbanismo utópico e cultura expositiva moderna — gratuito, sem reserva e vizinho a SH-008.",
+  "personal_relevance": null,
+  "highlights": [
+    "Único museu oficial mundial do Bureau International des Expositions (desde Londres 1851 até hoje)",
+    "Estrutura espacial contemporânea 'Nuvem da Alegria' em aço e vidro",
+    "Gratuito e SEM necessidade de reserva prévia (Metrô Linha 13 Estação World Expo Museum)"
+  ],
+  "categories": [
+    "architecture",
+    "technology",
+    "urbanism",
+    "engineering"
+  ],
+  "tags": [
+    "museum",
+    "世博会博物馆",
+    "Huangpu",
+    "Expo",
+    "Shanghai"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h15).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.expo-museum.cn/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Combinável facilmente no mesmo passeio na margem de Huangpu com a Power Station of Art (SH-008)."
+    ],
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.expo-museum.cn/",
+      "title": "上海世博会博物馆官方网站 — 免费免预约与开放时间",
+      "publisher": "World Expo Museum Shanghai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: nº 818 Mengzi Road, Huangpu (Metrô Linha 13 World Expo Museum saída 2). Visitantes individuais entram gratuitamente com passaporte sem reserva prévia.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

@@ -9,5 +9,6 @@ generated: true
 [[HA|Henan]]
 
 - [[HA-010|Museu de Henan]]
+- [[HA-813|Museu das Ruínas da Capital Shang de Zhengzhou (3.600 Anos)]]
 
 [[Portal|Voltar ao início]]

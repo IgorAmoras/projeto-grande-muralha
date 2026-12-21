@@ -1,0 +1,897 @@
+{
+  "regions": [],
+  "cities": [
+    {
+      "id": "ordos",
+      "name": "Ordos",
+      "zh": "鄂尔多斯",
+      "region_id": "NM"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HK-818",
+      "name": {
+        "pt": "Rua Apliu em Sham Shui Po (Mercado de Eletrônica, Hardware e Retro-Tech)",
+        "en": "Apliu Street Electronics Flea Market (Sham Shui Po)",
+        "zh": "深水埗鴨寮街",
+        "pinyin": "Shēnshuǐbù Yāliáo Jiē"
+      },
+      "entity_type": "district",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Lendário mercado de rua de eletrônica, componentes DIY, áudio analógico, câmeras vintage e hardware usado em Sham Shui Po, vizinho ao Golden Computer Arcade.",
+      "description": "A poucos passos da saída A2 do MTR Sham Shui Po, a Rua Apliu concentra centenas de bancas e lojas especializadas em componentes eletrônicos, cabos, rádios, amplificadores hi-fi, equipamentos de medição, câmeras analógicas e eletrônica de segunda mão, formando com o vizinho Golden Computer Arcade o epicentro da cultura maker e cyberpunk de Hong Kong.",
+      "historical_context": "Evoluiu desde a década de 1970 de mercado de artigos usados para o principal corredor popular de hardware e áudio independente de Kowloon.",
+      "why_visit": "Contraste radical com o turismo de luxo de Central: um laboratório urbano vivo de eletrônica, áudio vintage e cotidiano de Kowloon.",
+      "personal_relevance": null,
+      "highlights": [
+        "Bancas de componentes eletrônicos DIY, áudio analógico, osciloscópios e câmeras vintage",
+        "Integração imediata com o Golden Computer Arcade (saída D2 do MTR Sham Shui Po)",
+        "Atmosfera de rua densa e fotogênica entre o meio da tarde e o anoitecer"
+      ],
+      "categories": [
+        "markets",
+        "technology",
+        "daily",
+        "urbanism",
+        "photography"
+      ],
+      "tags": [
+        "eletronica",
+        "hardware",
+        "sham-shui-po",
+        "cyberpunk",
+        "retro-tech"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Diariamente ~10:00–21:00/22:00 (melhor movimento entre 14:00 e 18:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://apliu-street.hk/",
+          "title": "Apliu Street Market — Visitor Guide & MTR Access",
+          "publisher": "Apliu Street Market",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso gratuito à rua; bancas de rua operam predominantemente em dinheiro (HKD).",
+        "Candidato D-G2-051 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HK-819",
+      "name": {
+        "pt": "Broadway Cinematheque e Livraria Kubrick (Yau Ma Tei)",
+        "en": "Broadway Cinematheque & Kubrick Bookstore",
+        "zh": "百老匯電影中心與Kubrick書店",
+        "pinyin": "Bǎilǎohuì Diànyǐng Zhōngxīn yǔ Kubrick Shūdiàn"
+      },
+      "entity_type": "venue",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Principal polo de cinema de arte, retrospectivas e cinema independente de Hong Kong em Yau Ma Tei, integrado à livraria-café Kubrick dedicada a cinema, filosofia, arte e literatura independente.",
+      "description": "Instalado em Prosperous Garden (3 Public Square Street, a 5 minutos da saída C do MTR Yau Ma Tei), o complexo reúne as salas de programação autoral da Broadway Cinematheque e a livraria-café Kubrick (homenagem a Stanley Kubrick), referência para cinéfilos, editores independentes e leitores de teoria cinematográfica e filosofia.",
+      "historical_context": "Inaugurada nos anos 1990 em Kowloon, tornou-se a âncora física da cinefilia alternativa de Hong Kong e parceira histórica de festivais e ciclos de cinema asiático experimental.",
+      "why_visit": "Ponto de encontro incontornável para quem ama cinema experimental, livros de teoria/filosofia e vida cultural independente fora do circuito comercial.",
+      "personal_relevance": null,
+      "highlights": [
+        "Programação permanente de cinema de arte, retrospectivas e cinema independente asiático",
+        "Livraria-café Kubrick com curadoria de cinema, filosofia, fotografia e edições independentes",
+        "Aberto todos os dias até 21:45 em Yau Ma Tei"
+      ],
+      "categories": [
+        "cinema",
+        "literature",
+        "philosophy",
+        "art"
+      ],
+      "tags": [
+        "cinema-de-arte",
+        "livraria-independente",
+        "kubrick",
+        "yau-ma-tei"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 0,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Livraria Kubrick: seg–dom 11:30–21:45; sessões da Cinematheque conforme programação diária",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.discoverhongkong.com/",
+          "title": "Hong Kong Tourism Board — Broadway Cinematheque & Kubrick",
+          "publisher": "Hong Kong Tourism Board",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso gratuito à livraria Kubrick; ingressos de cinema ~85–120 HKD conforme sessão.",
+        "Candidato D-G2-060 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-833",
+      "name": {
+        "pt": "Centro de Arte Fotográfica de Xangai (SCoP · West Bund)",
+        "en": "Shanghai Center of Photography (SCoP)",
+        "zh": "上海摄影艺术中心",
+        "pinyin": "Shànghǎi Shèyǐng Yìshù Zhōngxīn"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Instituição sem fins lucrativos dedicada exclusivamente à fotografia contemporânea e documental no corredor cultural de West Bund (Xuhui), fundada pelo fotojornalista vencedor do Pulitzer Liu Heung Shing.",
+      "description": "Localizado no nº 2555-1 da Longteng Avenue (próximo ao Metrô Yunjin Road, Linha 11), o SCoP apresenta exposições rigorosas de fotografia documental, história visual da China contemporânea e grandes nomes internacionais, em diálogo imediato com os museus vizinhos do West Bund.",
+      "historical_context": "Fundado em 2015 por Liu Heung Shing no processo de transformação da antiga faixa industrial portuária de Xuhui (West Bund) em distrito museológico.",
+      "why_visit": "Curadoria fotográfica focada e séria, integrável a uma caminhada de dia inteiro pelo West Bund e complementar ao Fotografiska Shanghai em Suzhou Creek.",
+      "personal_relevance": null,
+      "highlights": [
+        "Curadoria dedicada exclusivamente à fotografia documental e contemporânea",
+        "Integração imediata ao corredor de museus de West Bund (Long Museum, Tank Shanghai, Yuz)",
+        "Instituição fundada pelo fotojornalista Liu Heung Shing"
+      ],
+      "categories": [
+        "photography",
+        "art",
+        "architecture"
+      ],
+      "tags": [
+        "fotografia-documental",
+        "west-bund",
+        "scop",
+        "arte-contemporanea"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo 10:00–17:30 (última entrada 17:00); fechado às segundas",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.westbund.com/",
+          "title": "West Bund Official — Shanghai Center of Photography (SCoP)",
+          "publisher": "West Bund Official",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa típica ~40 CNY (varia conforme exposição em cartaz).",
+        "Candidato D-G2-026 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-834",
+      "name": {
+        "pt": "Orla Pós-Industrial de Yangpu (Parque das Ruínas da Usina Elétrica de Yangshupu, Silos e Green Hills)",
+        "en": "Yangpu Riverside Industrial Heritage Belt (Yangshupu Power Plant Ruins Park & Green Hills)",
+        "zh": "杨浦滨江工业遗存带",
+        "pinyin": "Yángpǔ Bīnjiāng Gōngyè Yícúndài"
+      },
+      "entity_type": "district",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Maior cinturão de patrimônio industrial ribeirinho preservado da China em Xangai: parque de ruínas da Usina Termelétrica de Yangshupu (1913) com chaminés de 105 m, silos de cinzas, guindastes monumentais e o edifício escalonado Green Hills.",
+      "description": "Considerada o berço da indústria moderna chinesa, a margem de Yangpu no Rio Huangpu foi convertida de 'cinturão de ferrugem' em um parque linear contínuo de pedestres e ciclistas sem apagar sua materialidade fabril. O percurso articula o Parque das Ruínas da Usina de Yangshupu (projeto de Zhang Ming / Universidade Tongji), guindastes portuários preservados, antigos silos de cinzas transformados em galerias, a antiga Fábrica Têxtil nº 17 e o Green Hills (antiga oficina de máquinas de tabaco reconvertida em jardim vertical de concreto).",
+      "historical_context": "A Usina Termelétrica de Yangshupu (1913) foi a maior termelétrica do Leste Asiático; a requalificação contemporânea da orla de Yangpu tornou-se referência internacional de preservação pós-industrial.",
+      "why_visit": "Caminhada gratuita de 3 a 4 horas de altíssima densidade arquitetônica e fotográfica, unindo ruína industrial autêntica, concreto brutalista, engenharia portuária e pôr do sol no Huangpu.",
+      "personal_relevance": null,
+      "highlights": [
+        "Parque das Ruínas da Usina Termelétrica de Yangshupu (1913) com chaminés gêmeas de 105 m",
+        "Silos de cinzas (Ash Silos Art Space), guindastes portuários e passarelas sobre dutos de carvão",
+        "Green Hills (绿之丘): antiga fábrica industrial convertida em terraços públicos de concreto e vegetação"
+      ],
+      "categories": [
+        "industry",
+        "architecture",
+        "urbanism",
+        "photography",
+        "brutalism"
+      ],
+      "tags": [
+        "reconversao-industrial",
+        "yangshupu",
+        "silos",
+        "usina-eletrica",
+        "citywalk"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Espaço público aberto 24h; pavilhões e cafés internos tipicamente 10:00–17:00/21:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro; fim de tarde e crepúsculo oferecem a melhor luz sobre guindastes e chaminés"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.shyp.gov.cn/",
+          "title": "Yangpu District Government — Yangpu Riverside Industrial Heritage Belt",
+          "publisher": "Yangpu District Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso gratuito 24h ao parque linear e às ruínas externas; cafés e galerias internas têm horários próprios.",
+        "Candidato D-G2-038 promovido em G2-B35. Vizinho geográfico direto do Museu da Água de Yangshupu (SH-819)."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-818",
+      "name": {
+        "pt": "Estação de Metrô Hongtudi (94,47 m de Profundidade — Engenharia Subterrânea)",
+        "en": "Hongtudi Metro Station (94m Deep Underground Interchange)",
+        "zh": "红土地地铁站",
+        "pinyin": "Hóngtǔdì Dìtiězhàn"
+      },
+      "entity_type": "infrastructure",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Estação de baldeação das Linhas 6 e 10 do metrô de Chongqing escavada a 94,47 metros de profundidade (equivalente a 31 andares), exigindo cerca de 5 minutos em cascata contínua de escadas rolantes até a superfície.",
+      "description": "Inaugurada na plataforma da Linha 10 em dezembro de 2017, Hongtudi tornou-se símbolo da engenharia geotécnica extrema de Chongqing, onde túneis metroviários precisam desviar de abrigos antiaéreos históricos, fundações profundas e desníveis topográficos severos. A descida por múltiplos lances de escadas rolantes de grande porte cria uma experiência espacial vertiginosa e quase ficcional.",
+      "historical_context": "Deteve por vários anos o recorde de estação de metrô mais profunda da China, posteriormente superado em 2022 por outra estação da própria rede de Chongqing (Hongyancun, 116 m).",
+      "why_visit": "Parada rápida, barata (tarifa normal de metrô) e impressionante de engenharia subterrânea real no deslocamento urbano por Chongqing.",
+      "personal_relevance": null,
+      "highlights": [
+        "Plataforma da Linha 10 a 94,47 metros abaixo da superfície (~31 andares)",
+        "Cascata de escadas rolantes com travessia vertical de ~5 minutos",
+        "Combinável no mesmo sistema com Hongyancun (Linha 9, 116 m)"
+      ],
+      "categories": [
+        "engineering",
+        "transport",
+        "urbanism",
+        "photography"
+      ],
+      "tags": [
+        "metro-profundo",
+        "geotecnia",
+        "cyberpunk",
+        "chongqing"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 0.5,
+        "deep_dive": 1.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 2,
+        "maximum": 6,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Horário regular do CRT (~06:30–23:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hongtudi_station",
+          "title": "Hongtudi Station — Chongqing Rail Transit Depth & Engineering",
+          "publisher": "Hongtudi Station",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa padrão do Metrô de Chongqing (CRT).",
+        "Candidato D-G2-092 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-819",
+      "name": {
+        "pt": "Parque Criativo Testbed 2 (Antiga Casa da Moeda e Gráfica Estatal de Eling)",
+        "en": "Testbed 2 Arts Center (Eling Erchang)",
+        "zh": "鹅岭二厂文创公园",
+        "pinyin": "Élǐng Èrchǎng Wénchuàng Gōngyuán"
+      },
+      "entity_type": "district",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Complexo fabril republicano e socialista no topo da colina de Eling (antiga gráfica do Banco Central de 1937 e Segunda Gráfica de Chongqing), reconvertido em parque criativo com terraços panorâmicos sobre os rios Jialing e Yangtzé.",
+      "description": "Empoleirado na crista de Eling acima da estação Liziba, o conjunto preserva fachadas industriais de tijolo, concreto aparente, escadarias metálicas externas e passarelas aéreas da antiga gráfica de cédulas e selos da era da guerra, hoje ocupado por estúdios, livrarias, cafés e o pequeno Museu da Memória da Erchang.",
+      "historical_context": "Fundada em 1937 como gráfica de papel-moeda do Banco Central da República da China durante o período em que Chongqing foi capital de guerra; após 1949 operou como Segunda Fábrica Gráfica de Chongqing.",
+      "why_visit": "Reconversão industrial cenográfica facilmente combinada em descida a pé do Parque Eling até a Estação Liziba do monotrilho, com vista de fim de tarde sobre a cidade-montanha.",
+      "personal_relevance": null,
+      "highlights": [
+        "Arquitetura fabril de 1937–1950 preservada em crista panorâmica de Yuzhong",
+        "Acesso gratuito 24h às áreas externas, becos industriais e mirantes",
+        "Percurso a pé em descida integrando Parque Eling → Testbed 2 → Monotrilho de Liziba"
+      ],
+      "categories": [
+        "industry",
+        "architecture",
+        "urbanism",
+        "art",
+        "photography"
+      ],
+      "tags": [
+        "reconversao-industrial",
+        "eling",
+        "capital-de-guerra",
+        "mirante"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Áreas externas 24h; lojas/cafés 10:00–21:00/22:00; Museu da Memória ~09:30–17:30 (fecha segundas)",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.meetchongqing.com/",
+          "title": "Meet Chongqing & Trip.com — Eling Erchang (Testbed 2) Visitor Info",
+          "publisher": "Meet Chongqing & Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita ao parque externo; galerias temporárias específicas podem cobrar ingresso separado.",
+        "Candidato D-G2-088 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-813",
+      "name": {
+        "pt": "Museu de Arte Fotográfica Xie Zilong (Arquitetura Monolítica em Concreto Branco)",
+        "en": "Xie Zilong Photography Museum",
+        "zh": "谢子龙影像艺术馆",
+        "pinyin": "Xiè Zǐlóng Yǐngxiàng Yìshùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HN",
+      "city_id": "changsha",
+      "base_city_id": "changsha",
+      "parent_id": null,
+      "summary": "Marco da arquitetura contemporânea em concreto aparente branco (10.600 m², projeto de Wei Chunyu / Universidade de Hunan) dedicado à fotografia artística e documental no Parque Úmido Yanghu, em Changsha.",
+      "description": "Concebido por Wei Chunyu como uma 'arca de luz e sombra' inspirada na pintura metafísica de Giorgio de Chirico, o edifício foi moldado em concreto branco aparente contínuo de geometria brutalista-minimalista, premiado pela ARCASIA. Abriga exposições permanentes gratuitas e grandes mostras temporárias de fotografia chinesa e internacional.",
+      "historical_context": "Inaugurado em 2017 em Changsha ao lado do Li Zijian Art Museum, consolidou-se como o maior museu privado sem fins lucrativos dedicado à imagem fotográfica na China central.",
+      "why_visit": "Obra-prima de arquitetura monolítica em concreto aparente combinada com acervo fotográfico sério e entrada gratuita nas galerias regulares.",
+      "personal_relevance": null,
+      "highlights": [
+        "10.600 m² de concreto aparente branco moldado de forma contínua (Prêmio ARCASIA)",
+        "Geometria metafísica de luz, sombra e pórticos monumentais à beira do lago Yanghu",
+        "Entrada gratuita para galerias regulares (mostras especiais 40–80 CNY)"
+      ],
+      "categories": [
+        "architecture",
+        "brutalism",
+        "photography",
+        "art"
+      ],
+      "tags": [
+        "concreto-aparente",
+        "wei-chunyu",
+        "fotografia",
+        "changsha"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo 10:00–18:00 (última entrada 17:30); fechado às segundas",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xie_Zilong_Photography_Museum",
+          "title": "Xie Zilong Photography Museum — Architecture & Visitor Guide",
+          "publisher": "Xie Zilong Photography Museum",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita para galerias permanentes/regulares; exposições temporárias especiais ~40–80 CNY.",
+        "Candidato D-G2-119 promovido em G2-B35."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "NM-812",
+      "name": {
+        "pt": "Museu de Ordos (MAD Architects) e Urbanismo Monumental de Kangbashi",
+        "en": "Ordos Museum (MAD Architects) & Kangbashi New District",
+        "zh": "鄂尔多斯康巴什与鄂尔多斯博物馆",
+        "pinyin": "È'ěrduōsī Kāngbāshí yǔ È'ěrduōsī Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "NM",
+      "city_id": "ordos",
+      "base_city_id": "ordos",
+      "parent_id": null,
+      "summary": "Ícone da arquitetura futurista chinesa projetado pelo escritório MAD Architects (casco metálico fluido sobre duna artificial) no centro do distrito planejado de Kangbashi, famoso caso de estudo do urbanismo hiper-monumental do século XXI.",
+      "description": "Localizado no nº 5 da Wenhua West Road em Kangbashi, o Museu de Ordos envolve seus amplos átrios internos iluminados por claraboias em uma concha orgânica revestida de lâminas metálicas inspiradas nas dunas do deserto de Gobi e nas tendas mongóis. O entorno do distrito planejado de Kangbashi — frequentemente estudado na geografia urbana contemporânea por sua escala monumental — completa a visita.",
+      "historical_context": "Concluído em 2011 no auge da construção da nova cidade de Kangbashi na Mongólia Interior; abriga acervos de história das estepes, cultura mongol e paleontologia do planalto de Ordos.",
+      "why_visit": "Combina um dos edifícios futuristas mais fotografados da China contemporânea (MAD Architects) com a observação direta do fenômeno urbano de Kangbashi, com entrada gratuita sem reserva para individuais.",
+      "personal_relevance": null,
+      "highlights": [
+        "Concha metálica orgânica e átrios cavernosos projetados por Ma Yansong / MAD Architects",
+        "Entrada gratuita para galerias permanentes sem necessidade de reserva prévia (apresentar passaporte)",
+        "Contexto urbano único do eixo monumental de Kangbashi na Mongólia Interior"
+      ],
+      "categories": [
+        "architecture",
+        "urbanism",
+        "photography",
+        "society"
+      ],
+      "tags": [
+        "mad-architects",
+        "kangbashi",
+        "futurismo",
+        "sem-reserva",
+        "gratuito"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo 09:00–17:30 (última entrada 17:00; estendido até 21:00 no verão); fechado às segundas",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ano inteiro (inverno rigoroso e ensolarado no planalto de Ordos)"
+        ],
+        "best_time": null,
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "http://www.ordosbwg.org.cn/",
+          "title": "Ordos Museum — Official Site",
+          "publisher": "Ordos Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita mediante apresentação de passaporte na triagem de segurança.",
+        "Candidato D-G2-249 promovido em G2-B35."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-180",
+      "origin": "SH-834",
+      "target": "SH-819",
+      "kind": "nearby",
+      "note": "A Orla Pós-Industrial de Yangpu integra-se geograficamente à histórica Estação de Água de Yangshupu (1883)."
+    },
+    {
+      "id": "rel-gem02-181",
+      "origin": "CQ-818",
+      "target": "CQ-817",
+      "kind": "same_theme",
+      "note": "Infraestruturas verticais extremas de transporte em Chongqing (metrô a 94 m e escada rolante/elevador público)."
+    },
+    {
+      "id": "rel-gem02-182",
+      "origin": "SH-833",
+      "target": "HN-813",
+      "kind": "same_theme",
+      "note": "Dois museus chineses de referência dedicados exclusivamente à fotografia artística e documental."
+    },
+    {
+      "id": "rel-gem02-183",
+      "origin": "HK-819",
+      "target": "HK-810",
+      "kind": "same_theme",
+      "note": "Circuito cinéfilo de Hong Kong ligando o arquivo histórico (HKFA) à programação independente da Broadway Cinematheque/Kubrick."
+    }
+  ],
+  "clusters": []
+}

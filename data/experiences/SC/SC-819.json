@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-819",
+  "name": {
+    "pt": "Centro de Lançamento de Satélites de Xichang (Base Espacial — Acesso Restrito)",
+    "en": "Xichang Satellite Launch Center",
+    "zh": "西昌卫星发射中心",
+    "pinyin": "Xīchāng Wèixīng Fāshè Zhōngxīn"
+  },
+  "entity_type": "infrastructure",
+  "region_id": "SC",
+  "city_id": "xichang",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Histórica base militar espacial nas montanhas de Liangshan (Sichuan), ativa desde 1984 nos programas Longa Marcha, BeiDou e missões lunares Chang'e — mantida no atlas com alerta crítico de fechamento geral para portadores de passaporte estrangeiro.",
+  "description": "Localizada no município de Zeyuan (condado de Mianning, ~60 km a noroeste de Xichang), a base abriga plataformas de lançamento, torres umbilicais e centro de comando responsáveis pela maior parte dos lançamentos geoestacionários chineses. Embora receba visitas turísticas domésticas mediante agências autorizadas fora de janelas de missão, a base militar é em regra fechada a estrangeiros.",
+  "historical_context": "Construída a partir de 1970 no contexto estratégico da Terceira Frente (interior montanhoso de difícil alcance aéreo), entrou em operação em 1984 e tornou-se o principal espaçoporto interior da China.",
+  "why_visit": "Registro documental fundamental da infraestrutura aeroespacial da Terceira Frente; para visitantes estrangeiros, recomenda-se priorizar o Centro de Ciência Espacial de Wenchang (HI-811) ou museus aeroespaciais abertos.",
+  "personal_relevance": null,
+  "highlights": [
+    "Principal espaçoporto interior da China (Terceira Frente, programa BeiDou e missões lunares)",
+    "Alerta crítico: base militar ativa geralmente interditada a portadores de passaporte estrangeiro",
+    "Fechamentos repentinos mesmo para visitantes domésticos em períodos de montagem ou lançamento"
+  ],
+  "categories": [
+    "engineering",
+    "technology",
+    "cold_war",
+    "military"
+  ],
+  "tags": [
+    "espacoporto",
+    "terceira-frente",
+    "acesso-restrito",
+    "aeroespacial"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.0
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 50,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Visitas domésticas ~08:30–17:00 sujeitas a bloqueios por agenda de lançamentos; estrangeiros em regra não admitidos.",
+    "closed_days": [
+      "períodos de preparação e lançamento de foguetes"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "Restrito a cidadãos chineses salvo autorização institucional excepcional."
+    ],
+    "best_time": "Não planejar visita espontânea com passaporte estrangeiro; considerar Wenchang (HI-811) como alternativa.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
+      "title": "Xichang Satellite Launch Center — History & Restricted Military Access",
+      "publisher": "Wikipedia / Travel Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Candidato D-G2-103 promovido em G2-B39 com documentação explícita de restrição para estrangeiros."
+  ],
+  "active": true
+}

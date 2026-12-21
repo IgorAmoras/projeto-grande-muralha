@@ -9,5 +9,6 @@ generated: true
 [[HI|Hainan]]
 
 - [[HI-002|Assistir a um lançamento espacial da orla pública de Wenchang]]
+- [[HI-811|Centro de Ciência Espacial de Wenchang (Espaçoporto Orbital de Hainan)]]
 
 [[Portal|Voltar ao início]]

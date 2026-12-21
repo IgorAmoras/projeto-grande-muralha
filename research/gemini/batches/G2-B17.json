@@ -1,0 +1,709 @@
+{
+  "cities": [
+    {
+      "id": "shantou",
+      "name": "Shantou",
+      "zh": "汕头",
+      "region_id": "GD"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "FJ-812",
+      "name": {
+        "pt": "Teatro de Marionetes de Fios de Quanzhou (Patrimônio Imaterial)",
+        "en": "Quanzhou String Puppet Theatre",
+        "zh": "泉州提线木偶戏（泉州木偶剧院）",
+        "pinyin": "Quánzhōu Tíxiàn Mù'ǒuxì"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "FJ",
+      "city_id": "quanzhou",
+      "base_city_id": "quanzhou",
+      "parent_id": null,
+      "summary": "Uma das artes cênicas mais antigas e tecnicamente sofisticadas da China (origens Han–Tang), onde mestres operam marionetes de madeira com 16 a mais de 30 fios simultâneos acompanhados por música tradicional Nanyin/Kuileidiao.",
+      "description": "Na sede oficial da Companhia de Marionetes de Quanzhou (nº 355 Quanshan Road) ou nos pequenos teatros da cidade antiga, bonecos articulados executam gestos de precisão mecânica surpreendente — servir chá, tocar pipa, desembainhar espadas e mudar expressões — em repertório contínuo transmitido há mais de mil anos.",
+      "historical_context": "Reconhecida como Patrimônio Cultural Imaterial Nacional da China e inscrita pela UNESCO em 2012 no Registro de Boas Práticas de Salvaguarda.",
+      "why_visit": "Fascina tanto pela profundidade teatral quanto pela biomecânica fina do controle multieixo por dezenas de fios tensionados manualmente.",
+      "personal_relevance": null,
+      "highlights": [
+        "Controle cinemático de marionetes com 16 a 30+ fios por um único mestre",
+        "Teatro oficial da Companhia de Quanzhou com ingressos populares (20–80 CNY)",
+        "Alternativa em pequenos teatros históricos junto ao Templo Kaiyuan (FJ-810)"
+      ],
+      "categories": [
+        "theater",
+        "music",
+        "popular",
+        "art"
+      ],
+      "tags": [
+        "cultural_space",
+        "泉州提线木偶",
+        "Quanzhou",
+        "marionetes",
+        "teatro"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Sessões conforme agenda semanal do Teatro de Marionetes de Quanzhou; pequenos teatros na cidade antiga operam múltiplas sessões diárias (14h–20h30).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Sessões extras costumam ser abertas durante o Festival da Primavera (05–13/02/2027), com altíssima procura."
+        ],
+        "best_time": "Reservar no teatro oficial às quintas-feiras às 10h00, quando abrem os lotes da semana seguinte.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "泉州木偶剧院与古城提线木偶戏演出购票指南",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Teatro oficial: 355 Quanshan Road, Fengze (丰泽区泉山路355号); ingressos 20/30/50/80 CNY liberados normalmente às quintas-feiras às 10h via miniprograma oficial WeChat (esgotam rapidamente). Alternativas comerciais diárias na Kaiyuan Shengshi Plaza (próximo ao Portão Oeste do Templo Kaiyuan).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-814",
+      "name": {
+        "pt": "Sociedade Yisu e Museu Chinês da Ópera Qinqiang",
+        "en": "Yisushe Opera Society and China Qinqiang Art Museum",
+        "zh": "西安易俗社与中国秦腔艺术博物馆",
+        "pinyin": "Xī'ān Yìsúshè yǔ Zhōngguó Qínqiāng Yìshù Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Fundada em 1912 em Xi'an como uma das três companhias teatrais reformistas históricas do mundo (ao lado do Teatro de Arte de Moscou e da Comédie-Française), reunindo o museu gratuito da ópera Qinqiang e apresentações diárias de ópera, sombras e marionetes.",
+      "description": "No quarteirão cultural Yisushe, a poucos passos da Torre do Sino, o Museu da Ópera Qinqiang documenta a matriz teatral mais antiga do noroeste chinês — ancestral vocal de várias óperas regionais, incluindo a Ópera de Pequim — e seu teatro no 4º andar oferece apresentações compactas (~50 min) de Qinqiang, teatro de sombras (piyingxi) e Laoqiang.",
+      "historical_context": "Fundada em agosto de 1912 por intelectuais da Revolução de 1911 com o lema de 'reformar os costumes e educar a sociedade', mantendo atividade teatral contínua há mais de um século.",
+      "why_visit": "Introduz com rigor histórico e vivência acústica direta a potente tradição vocal do noroeste chinês (Qinqiang), muitas vezes considerada o 'rock ancestral' da China.",
+      "personal_relevance": null,
+      "highlights": [
+        "Museu gratuito dedicado à história e instrumentação da ópera Qinqiang (10h–17h30)",
+        "Teatro de patrimônio imaterial no 4º andar com 5 sessões diárias (30–70 CNY)",
+        "Quarteirão histórico Yisushe de 1912 junto à Estação Bell Tower do metrô"
+      ],
+      "categories": [
+        "theater",
+        "music",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "museum",
+        "易俗社",
+        "秦腔",
+        "Xian",
+        "opera"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 70,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Museu: terça a domingo, 10h às 17h30; Teatro 4F: sessões diárias típicas às 11h, 13h, 15h, 17h e 19h30.",
+        "closed_days": [
+          "segunda-feira para o museu"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Programa interno excelente para o inverno seco e frio de Xi'an em fevereiro."
+        ],
+        "best_time": "Fim de tarde no museu seguido da sessão das 17h ou 19h30.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.klook.com/",
+          "title": "西安易俗社中国秦腔艺术博物馆与非遗剧场演出信息",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 282 Xiyi Road, distrito de Xincheng (新城区西一路282号). Metrô Linha 2 ou 6, Estação Bell Tower (钟楼站 saída D).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-834",
+      "name": {
+        "pt": "Centro Nacional de Artes Cênicas (NCPA · 'O Ovo Gigante')",
+        "en": "National Centre for the Performing Arts (NCPA)",
+        "zh": "国家大剧院",
+        "pinyin": "Guójiā Dàjùyuàn"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Casca elipsoidal monumental de titânio e vidro projetada por Paul Andreu (2007) flutuando sobre um espelho d'água artificial ao lado do Grande Salão do Povo, abrigando a Ópera, a Sala de Concertos e o Teatro Nacional.",
+      "description": "O acesso diurno (30 CNY no inverno) permite percorrer o túnel subaquático sob o espelho d'água, o foyer monumental sob a cúpula de 212 m de vão sem pilares internos, galerias de exposições cênicas e áreas técnicas — ou retornar à noite para concertos sinfônicos, ópera de Pequim e dança contemporânea em salas de acústica de referência mundial.",
+      "historical_context": "Inaugurado em dezembro de 2007 após intenso debate arquitetônico sobre a inserção de uma cúpula futurista de titânio a oeste da Praça Tiananmen.",
+      "why_visit": "Obra-prima de engenharia estrutural de grandes vãos, acústica arquitetônica e contraponto futurista direto aos edifícios monumentais de 1959 na Avenida Chang'an.",
+      "personal_relevance": null,
+      "highlights": [
+        "Casca de titânio e vidro de 212 m de eixo maior projetada por Paul Andreu",
+        "Acesso subterrâneo direto pela Estação Tiananmen West (Linha 1, saída C) sob o espelho d'água",
+        "Tarifa de visitação arquitetônica de inverno (30 CNY) e programação noturna de altíssimo nível"
+      ],
+      "categories": [
+        "architecture",
+        "engineering",
+        "theater",
+        "music"
+      ],
+      "tags": [
+        "architectural_complex",
+        "国家大剧院",
+        "NCPA",
+        "Paul-Andreu",
+        "Tiananmen"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Visitação diurna: terça a domingo, 9h às 17h (última entrada 16h30); espetáculos noturnos conforme programação.",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.chncpa.org/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Tarifa de baixa temporada (30 CNY) válida de 1º de setembro a 30 de abril, cobrindo toda a viagem de fevereiro–março de 2027."
+        ],
+        "best_time": "Manhã para visita arquitetônica ou noite para concerto/ópera + fotografia externa do espelho d'água iluminado.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chncpa.org/",
+          "title": "国家大剧院官方网站 — 参观开放时间与淡旺季票价",
+          "publisher": "National Centre for the Performing Arts",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 2 West Chang'an Avenue, Xicheng (西城区西长安街2号). Metrô Linha 1, Estação Tiananmen West saída C com passagem subterrânea direta. Compra nominal antecipada no site oficial ou WeChat 国家大剧院智慧管家.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HN-810",
+      "name": {
+        "pt": "Super Wenheyou e Pozi Street · Cenografia Urbana dos Anos 1980 e Gastronomia Xiang",
+        "en": "Super Wenheyou and Pozi Street, Changsha",
+        "zh": "长沙超级文和友与坡子街",
+        "pinyin": "Chángshā Chāojí Wénhéyǒu yǔ Pōzijiē"
+      },
+      "entity_type": "urban_district",
+      "region_id": "HN",
+      "city_id": "changsha",
+      "base_city_id": "changsha",
+      "parent_id": null,
+      "summary": "Megacenário vertical de sete andares (~20 mil m²) reconstruindo vielas, conjuntos residenciais, fliperamas, neons e botecos populares de Changsha dos anos 1980, encostado à rua gastronômica histórica de Pozi Street.",
+      "description": "Embora comercialmente célebre pela gastronomia picante de Hunan (lagostim de água doce, tofu fedido preto de Changsha, espetos e bolinhos de arroz açucarados), o Super Wenheyou funciona também como instalação de arqueologia urbana nostálgica — reunindo móveis reais, letreiros de neon, cabos suspensos e até um teleférico interno que remete à estética cyberpunk de Kowloon.",
+      "historical_context": "Aberto em sua versão expandida no Hisense Plaza em 2019, tornando-se fenômeno nacional de cultura pop urbana e nostalgia pós-industrial em Changsha.",
+      "why_visit": "Combina fotografia noturna de estética retro-cyberpunk em ambiente fechado com imersão direta na culinária picante Xiang de Changsha até a madrugada.",
+      "personal_relevance": null,
+      "highlights": [
+        "Reconstrução vertical de sete pavimentos da Changsha operária dos anos 1980 com neons e vielas",
+        "Aberto das 11h às 03h da madrugada, conectado à tradicional Pozi Street",
+        "Dica prática: para apenas explorar/fotografar sem fila de restaurante, entrar pelas portas laterais dos andares 3F–5F do Hisense Plaza"
+      ],
+      "categories": [
+        "food",
+        "urbanism",
+        "night",
+        "popular",
+        "photography"
+      ],
+      "tags": [
+        "urban_district",
+        "超级文和友",
+        "坡子街",
+        "Changsha",
+        "cyberpunk"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 150,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente, 11h às 03h (última entrada/pedidos por volta de 02h–02h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Ambiente interno excelente para noites frias e úmidas de fevereiro em Changsha; filas intensas durante o Festival da Primavera."
+        ],
+        "best_time": "11h na abertura ou 14h–16h para fotografar com menos multidão; após 21h para atmosfera noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.trip.com/",
+          "title": "长沙超级文和友（海信广场店）营业时间与排号指南",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "visit.opening_hours",
+            "highlights"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita para passeio e barracas de rua internas; para mesa no restaurante principal, retirar senha online no miniprograma WeChat 文和友 a partir das 11h.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-815",
+      "name": {
+        "pt": "Cultura Matinal 'Guozao' de Wuhan · Ruas Liangdao e Shanhaiguan",
+        "en": "Wuhan 'Guozao' Morning Breakfast Culture · Liangdao Street and Shanhaiguan Road",
+        "zh": "武汉“过早”文化：粮道街与山海关路",
+        "pinyin": "Wǔhàn Guòzǎo: Liángdàojie yǔ Shānhǎiguānlù"
+      },
+      "entity_type": "urban_district",
+      "region_id": "HB",
+      "city_id": "wuhan",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "A mais elaborada cultura de café da manhã de rua da China ('guozao', que em Wuhan significa literalmente 'celebrar a manhã'), vivida nas artérias populares de Liangdao Street (Wuchang) e Shanhaiguan Road (Hankou).",
+      "description": "Em contraste com o circuito turístico comercial de Hubu Alley, Liangdao Street e Shanhaiguan Road preservam a antropologia alimentar operária e portuária de Wuhan: macarrão seco quente com pasta de gergelim (reganmian), youbing recheado com shaomai de pimenta-do-reino, doupi de arroz glutinoso e ovo, sopa espessa de peixe com pimenta (hutangfen) mergulhada em youtiao e pastéis fritos jiguanjiao — tudo servido a partir das 06h da manhã.",
+      "historical_context": "Nascida da rotina de estivadores e trabalhadores portuários na confluência dos rios Yangtzé e Han, que precisavam de refeições hipercalóricas, rápidas e quentes ao amanhecer.",
+      "why_visit": "Uma das experiências mais autênticas de cotidiano urbano e antropologia alimentar da China, com custo baixíssimo (15–35 CNY).",
+      "personal_relevance": null,
+      "highlights": [
+        "Liangdao Street (Wuchang, Metrô Linha 7 Xiaodongmen): reganmian, youbing bao shaomai e sanxian doupi",
+        "Shanhaiguan Road (Hankou, Metrô Linha 1 Huangpu Rd): jiguanjiao e sopa de peixe hutangfen (06h–10h)",
+        "Custo típico de 15 a 35 CNY para provar múltiplas especialidades locais"
+      ],
+      "categories": [
+        "food",
+        "daily",
+        "popular",
+        "markets"
+      ],
+      "tags": [
+        "urban_district",
+        "武汉过早",
+        "粮道街",
+        "山海关路",
+        "Wuhan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Abertura das barracas por volta das 05h30–06h00; pico 07h00–09h00; itens como hutangfen esgotam até 10h00 (outras casas operam até 12h30–13h00).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "No frio úmido de fevereiro em Wuhan, o vapor das panelas de hutangfen e reganmian às 7h da manhã torna a experiência ainda mais marcante."
+        ],
+        "best_time": "Entre 07h00 e 08h30 em dia útil (ou após 11h para evitar filas longas nas casas que ficam abertas até o almoço).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.wuhan.gov.cn/",
+          "title": "武汉过早文化：粮道街与山海关路美食及营业时间指南",
+          "publisher": "Wuhan Municipal Portal / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "highlights"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Liangdao Street combina facilmente a pé com Tanhualin e a Ponte do Yangtzé (HB-810); Shanhaiguan Road combina com a orla de Hankou e as antigas concessões.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-816",
+      "name": {
+        "pt": "Bairro Qilou de Shantou (Xiaogongyuan), Museu Qiaopi e Cultura do Chá Gongfu Chaoshan",
+        "en": "Shantou Small Park Qilou Historic District, Qiaopi Museum and Chaoshan Gongfu Tea",
+        "zh": "汕头小公园骑楼群、侨批文物馆与潮汕工夫茶",
+        "pinyin": "Shàntóu Xiǎogōngyuán Qílóuqún, Qiáopī Wénwùguǎn yǔ Cháoshàn Gōngfuchá"
+      },
+      "entity_type": "urban_district",
+      "region_id": "GD",
+      "city_id": "shantou",
+      "base_city_id": "shantou",
+      "parent_id": null,
+      "summary": "Maior conjunto radial preservado de arcadas comerciais republicanas (qilou) da China em Shantou, reunindo o Museu de Cartas-Remessas da Diáspora (Qiaopi, Memória do Mundo UNESCO) e a cultura gastronômica e do chá Gongfu de Chaoshan.",
+      "description": "Irradiando a partir do Pavilhão Memorial de Sun Yat-sen, as avenidas Anping, Shengping e Guoping preservam décadas de arquitetura portuária sino-ocidental dos anos 1920–1930, o Museu Qiaopi (documentando a rede postal-financeira privada dos emigrantes chineses do Sudeste Asiático), casas de chá Gongfu (chá oolong Fenghuang Dancong preparado em ritual preciso) e a lendária culinária Chaoshan (hotpot de carne fresca cortada à mão, mingau de frutos do mar e mariscos crus marinados).",
+      "historical_context": "Aberto como porto comercial em 1860 e planejado em malha radial inspirada em Haussmann nos anos 1920–1930 com capital da diáspora Teochew/Chaoshan.",
+      "why_visit": "Combina urbanismo portuário radial único, história financeira da diáspora chinesa (Qiaopi) e uma das mais refinadas tradições gastronômicas e de chá da China.",
+      "personal_relevance": null,
+      "highlights": [
+        "Malha urbana radial de arcadas qilou dos anos 1920–1930 (acesso gratuito 24h)",
+        "Museu Qiaopi (侨批文物馆): arquivos da rede de cartas e remessas da diáspora (UNESCO)",
+        "Ritual do chá Gongfu (Fenghuang Dancong) e gastronomia Chaoshan sob clima subtropical ameno"
+      ],
+      "categories": [
+        "architecture",
+        "food",
+        "urbanism",
+        "society",
+        "daily"
+      ],
+      "tags": [
+        "urban_district",
+        "汕头小公园",
+        "侨批",
+        "潮汕工夫茶",
+        "Shantou"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Bairro histórico aberto 24h com iluminação noturna; museus locais (como Qiaopi) operam em horário diurno (tipicamente terça a domingo, 9h–17h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima ameno e ensolarado em fevereiro–março; atenção ao grande movimento de turismo doméstico durante o Festival da Primavera (05–13/02/2027), quando há restrições temporárias de trânsito na área central."
+        ],
+        "best_time": "Tarde nos museus e arcadas, seguindo para chá Gongfu e jantar Chaoshan com iluminação noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.gd.gov.cn/",
+          "title": "汕头小公园开埠区骑楼群与潮汕工夫茶文化参考",
+          "publisher": "Guangdong Provincial Portal / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Conexão ferroviária direta de alta velocidade a partir de Shenzhen/Guangzhou ou Xiamen (Estação Shantou).",
+        "Pendência de horários exatos do Museu Qiaopi, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-94",
+      "origin": "FJ-812",
+      "target": "FJ-810",
+      "kind": "nearby",
+      "note": "Ambos em Quanzhou, permitindo combinar a música milenar Nanyin/Templo Kaiyuan com o Teatro de Marionetes de Fios no mesmo dia."
+    },
+    {
+      "id": "rel-gem02-95",
+      "origin": "SN-814",
+      "target": "BJ-822",
+      "kind": "same_theme",
+      "note": "Conecta duas tradições teatrais históricas chinesas em espaços patrimoniais: a ópera Qinqiang de Xi'an (Yisushe, 1912) e a Ópera de Pequim no Teatro Zhengyici (1688)."
+    },
+    {
+      "id": "rel-gem02-96",
+      "origin": "BJ-834",
+      "target": "BJ-827",
+      "kind": "nearby",
+      "note": "Situados em extremidades opostas do eixo da Praça Tiananmen (NCPA a oeste, Museu Nacional a leste), contrapondo o titânio futurista de 2007 à monumentalidade de 1959."
+    },
+    {
+      "id": "rel-gem02-97",
+      "origin": "GD-816",
+      "target": "HI-810",
+      "kind": "same_theme",
+      "note": "Compara dois grandes conjuntos de arquitetura portuária qilou ligada à diáspora chinesa do Sudeste Asiático: Shantou (Guangdong) e Haikou (Hainan)."
+    },
+    {
+      "id": "rel-gem02-98",
+      "origin": "HB-815",
+      "target": "GD-813",
+      "kind": "same_theme",
+      "note": "Contrasta duas culturas gastronômicas regionais de alta identidade na China: o café da manhã operário 'guozao' de Wuhan e a alta técnica cantonesa de Shunde."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-regional-opera-puppetry",
+      "name": "Teatros históricos, óperas regionais e marionetes da China",
+      "kind": "thematic",
+      "members": [
+        "FJ-812",
+        "SN-814",
+        "BJ-822",
+        "JS-007",
+        "GD-010"
+      ]
+    }
+  ]
+}

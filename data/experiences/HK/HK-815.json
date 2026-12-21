@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-815",
+  "name": {
+    "pt": "Museu da Guerra de Resistência e Defesa Costeira de Hong Kong (Forte Lei Yue Mun)",
+    "en": "Hong Kong Museum of the War of Resistance and Coastal Defence",
+    "zh": "香港抗戰及海防博物館",
+    "pinyin": "Xiānggǎng Kàngzhàn jí Hǎifáng Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Antigo Forte de Lei Yue Mun (1887) no estreito leste de Hong Kong — rebatizado e reformulado no fim de 2024 — combinando casamatas subterrâneas britânicas, baterias de artilharia costeira, estação de torpedos Brennan e trilhas militares com vista estratégica sobre o porto.",
+  "description": "Fora dos roteiros comerciais de Hong Kong, o museu gratuito ocupa uma colina fortificada de 34 mil m²: no reduto principal (coberto por uma membrana tensionada contemporânea), galerias narram a Batalha de Hong Kong de dezembro de 1941, a guerrilha da Coluna do Rio Leste (Dongjiang) e a engenharia de defesa costeira desde as dinastias Ming/Qing até a era britânica; do lado de fora, a trilha histórica percorre bunkers, paióis e canhões de costa originais.",
+  "historical_context": "Construído pelo exército britânico em 1887 para defender o acesso leste de Victoria Harbour; aberto como Museu da Defesa Costeira em 2000 e renomeado em setembro de 2024 para Museu da Guerra de Resistência e Defesa Costeira de Hong Kong.",
+  "why_visit": "Combina engenharia militar de fortificações costeiras do século XIX (incluindo estação de torpedos!), história da Segunda Guerra em Hong Kong, entrada gratuita e abertura às segundas-feiras (fecha às quintas).",
+  "personal_relevance": null,
+  "highlights": [
+    "Forte britânico de 1887 com casamatas subterrâneas, canhões costeiros e antiga estação de torpedos Brennan",
+    "Trilha militar ao ar livre sobre o estreito de Lei Yue Mun com vista panorâmica do canal",
+    "Gratuito, sem reserva e ABERTO às segundas-feiras (fecha apenas às quintas e 06–07/02/2027)"
+  ],
+  "categories": [
+    "military",
+    "engineering",
+    "politics",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "香港抗戰及海防博物館",
+    "Lei-Yue-Mun",
+    "fortificacao",
+    "Hong-Kong"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Outubro a fevereiro: 10h00–17h00; Março a setembro: 10h00–18h00 (seg–qua, sex–dom).",
+    "closed_days": [
+      "quinta-feira, exceto feriados públicos",
+      "dois primeiros dias do Ano-Novo Lunar (06–07/02/2027)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Clima seco e ameno de fevereiro em Hong Kong é ideal para a trilha militar ao ar livre; atenção ao fechamento às quintas-feiras e em 06–07/02/2027."
+    ],
+    "best_time": "Manhã de dia útil (inclusive segunda-feira); combinável na linha MTR Island com o Arquivo de Cinema de Hong Kong (HK-810) em Sai Wan Ho!",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://hk.waranddefence.museum/",
+      "title": "Hong Kong Museum of the War of Resistance and Coastal Defence — Free Admission & Opening Hours",
+      "publisher": "Leisure and Cultural Services Department, HKSAR",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "MTR Island Line Estação Shau Kei Wan saída B2 (~15 min a pé); a apenas 1 estação de metrô do Hong Kong Film Archive (HK-810, Sai Wan Ho).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

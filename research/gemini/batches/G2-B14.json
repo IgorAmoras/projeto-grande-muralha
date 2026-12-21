@@ -1,0 +1,840 @@
+{
+  "cities": [
+    {
+      "id": "zunyi",
+      "name": "Zunyi",
+      "zh": "遵义",
+      "region_id": "GZ"
+    },
+    {
+      "id": "chaoyang-ln",
+      "name": "Chaoyang (Liaoning)",
+      "zh": "朝阳",
+      "region_id": "LN"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "ZJ-812",
+      "name": {
+        "pt": "Museu e Parque Arqueológico do Sítio de Hemudu",
+        "en": "Hemudu Site Museum",
+        "zh": "河姆渡遗址博物馆",
+        "pinyin": "Hémǔdù Yízhǐ Bówùguǎn"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "ZJ",
+      "city_id": "ningbo",
+      "base_city_id": "ningbo",
+      "parent_id": null,
+      "summary": "Sítio neolítico de 7.000 anos em Yuyao (Ningbo), berço da rizicultura irrigada no baixo Yangtzé, da carpintaria de encaixe macho-fêmea (sunmao) e das casas sobre palafitas (ganlan).",
+      "description": "Preserva a área de escavação com reconstrução das habitações sobre estacas de madeira e o museu com pás de escápula de búfalo, arroz carbonizado de sete milênios, cerâmica negra com motivos solares/aves, o mais antigo objeto laqueado conhecido da China e juntas estruturais de madeira sem pregos.",
+      "historical_context": "Descoberto em 1973 em Yuyao (município de Ningbo), provou que a bacia do Yangtzé foi um polo civilizacional neolítico tão antigo quanto o rio Amarelo.",
+      "why_visit": "Essencial para entender as origens técnicas da carpintaria estrutural chinesa (encaixes sunmao), da agricultura de arroz e da arquitetura sobre palafitas.",
+      "personal_relevance": null,
+      "highlights": [
+        "Evidências de rizicultura e carpintaria de encaixe macho-fêmea (榫卯) de ~7.000 anos",
+        "Área de escavação preservada com reconstruções de casas sobre palafitas (干栏式建筑)",
+        "Entrada gratuita no parque e museu arqueológico"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "engineering",
+        "architecture"
+      ],
+      "tags": [
+        "archaeological_site",
+        "河姆渡遗址",
+        "Ningbo",
+        "Neolitico",
+        "sunmao"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (8 out – 30 abr): 9h às 16h30 (última entrada 16h); Verão (1 mai – 7 out): 8h30 às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Horário de inverno vigente em fevereiro e março (09:00–16:30)."
+        ],
+        "best_time": "Terça a sexta pela manhã a partir de Ningbo.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.chnmus.net/",
+          "title": "河姆渡遗址博物馆 — 开放时间与免费参观信息",
+          "publisher": "Hemudu Site Museum / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Localização: Hemudu Town, Yuyao, Ningbo (宁波市余姚市河姆渡镇). Reserva nominal recomendada pelo miniprograma 河姆渡遗址公园; levar passaporte.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-814",
+      "name": {
+        "pt": "Memorial da Antiga Academia Militar de Whampoa",
+        "en": "Former Site of Whampoa Military Academy",
+        "zh": "黄埔军校旧址纪念馆",
+        "pinyin": "Huángpǔ Jūnxiào Jiùzhǐ Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "GD",
+      "city_id": "guangzhou",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Sítio histórico na Ilha Changzhou (Guangzhou) onde Sun Yat-sen fundou em 1924 a academia militar que formou lideranças tanto do Kuomintang quanto do Partido Comunista Chinês.",
+      "description": "Reúne o edifício reconstruído do quartel-general (original bombardeado em 1938), o monumento e memorial de Sun Yat-sen, o forte de Baihegang e o cemitério dos mártires da Expedição do Leste, documentando a Primeira Frente Unida, a assessoria militar soviética e a gênese dos exércitos modernos chineses.",
+      "historical_context": "Fundada em junho de 1924 por Sun Yat-sen com Chiang Kai-shek como comandante e Zhou Enlai como diretor do departamento político, moldou a história militar e política chinesa do século XX.",
+      "why_visit": "Chave indispensável para compreender a convergência e a posterior ruptura entre nacionalistas e comunistas na formação do Estado chinês moderno.",
+      "personal_relevance": null,
+      "highlights": [
+        "Quartel-general histórico da Academia Militar de 1924 na Ilha Changzhou",
+        "Acervo documental da Primeira Frente Unida (Sun Yat-sen, Chiang Kai-shek, Zhou Enlai)",
+        "Forte costeiro de Baihegang e cemitério da Expedição do Leste"
+      ],
+      "categories": [
+        "military",
+        "politics",
+        "communism"
+      ],
+      "tags": [
+        "museum",
+        "黄埔军校",
+        "Guangzhou",
+        "historia-militar",
+        "1924"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30); Cemitério da Expedição do Leste fecha entre 12h e 13h.",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.gzhpjx.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Clima ameno em Guangzhou em fevereiro e março; área vizinha a zona militar com proibição estrita de drones."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.gzhpjx.com/",
+          "title": "黄埔军校旧址纪念馆官方网站 — 参观须知与预约",
+          "publisher": "Whampoa Military Academy Memorial",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Gratuito; reserva nominal obrigatória por faixa horária até 7 dias antes via WeChat 黄埔军校旧址纪念馆票务预约 ou 辛亥黄埔参观预约; não aceita entrada sem reserva. Levar passaporte original.",
+        "Proibição absoluta de drones/aeromodelos devido à zona de gestão militar adjacente.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GZ-811",
+      "name": {
+        "pt": "Sítio e Memorial da Conferência de Zunyi (1935)",
+        "en": "Site of the Zunyi Conference",
+        "zh": "遵义会议会址",
+        "pinyin": "Zūnyì Huìyì Huìzhǐ"
+      },
+      "entity_type": "museum",
+      "region_id": "GZ",
+      "city_id": "zunyi",
+      "base_city_id": "guiyang",
+      "parent_id": null,
+      "summary": "Mansão sino-ocidental de dois andares em Zunyi onde, em janeiro de 1935 durante a Longa Marcha, o Politburo do PCC reorganizou seu comando militar e iniciou a ascensão de Mao Zedong à liderança estratégica.",
+      "description": "Integra a antiga residência do comandante local Bai Huizhang — com a sala preservada da conferência de janeiro de 1935 — ao grande pavilhão expositivo sobre a Longa Marcha, o cruzamento do rio Chishui (Quatro Travessias do Chishui) e a história política do Exército Vermelho em Guizhou.",
+      "historical_context": "Realizada entre 15 e 17 de janeiro de 1935, a Conferência de Zunyi é considerada o ponto de inflexão decisivo da Longa Marcha e da história do Partido Comunista Chinês.",
+      "why_visit": "Um dos sítios mais centrais da história política e militar da China do século XX, acessível por trem de alta velocidade a partir de Guiyang ou Chongqing.",
+      "personal_relevance": null,
+      "highlights": [
+        "Sala original da Conferência de Zunyi (15–17 de janeiro de 1935) em mansão híbrida dos anos 1930",
+        "Pavilhão expositivo detalhado sobre a estratégia militar da Longa Marcha",
+        "Acesso gratuito mediante reserva nominal oficial"
+      ],
+      "categories": [
+        "politics",
+        "military",
+        "communism",
+        "architecture"
+      ],
+      "tags": [
+        "museum",
+        "遵义会议会址",
+        "Zunyi",
+        "Longa-Marcha",
+        "1935"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Horário regular: 8h30 às 21h (última entrada 20h30); ATENÇÃO NO INVERNO (1 dez – 31 mar): abertura noturna suspensa (opera em horário diurno, salvo feriados como o Festival da Primavera).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais e férias escolares"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Durante fevereiro e março vigora o horário de inverno sem abertura noturna regular (exceto durante o Festival da Primavera, 05–13/02/2027)."
+        ],
+        "best_time": "Manhã em dia útil; bate-volta viável por trem-bala desde Guiyang ou Chongqing.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.zunyihy.cn/",
+          "title": "遵义会议纪念馆 — 免费预约与冬季开放时间说明",
+          "publisher": "Zunyi Conference Memorial Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Gratuito; reserva nominal pelo WeChat oficial 遵义会议纪念馆 ou Meituan (confirmar registro presencial com passaporte).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-811",
+      "name": {
+        "pt": "Palácio Presidencial de Nanquim (Museu da História Moderna da China)",
+        "en": "Nanjing Presidential Palace",
+        "zh": "南京总统府",
+        "pinyin": "Nánjīng Zǒngtǒngfǔ"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "Palimpsesto político de seis séculos em Nanquim: residência principesco Ming, sede do Vice-Rei de Liangjiang na dinastia Qing, palácio do Reino Celestial Taiping (1853–1864) e sede do Governo Nacionalista da República da China até 1949.",
+      "description": "Em três eixos paralelos de pátios, jardins clássicos (Jardim Xu) e edifícios neoclássicos republicanos (como o Edifício Zichao, escritório de Chiang Kai-shek, e a sala de posse de Sun Yat-sen em 1912), permite caminhar fisicamente por todas as grandes transições de poder da China moderna.",
+      "historical_context": "Sede do governo provisório de Sun Yat-sen (1912) e do governo nacionalista de 1927 a abril de 1949, quando foi tomado pelo Exército Popular de Libertação.",
+      "why_visit": "Poucos lugares no mundo condensam tamanha densidade de história política, rebeliões (Taiping), republicanismo e guerra civil em um único conjunto arquitetônico.",
+      "personal_relevance": null,
+      "highlights": [
+        "Camadas históricas sobrepostas: vice-reinado Qing, Reino Celestial Taiping e República da China",
+        "Edifício Zichao (escritório presidencial até 1949) e Jardim Xu",
+        "Acervo documental sobre a Revolução de 1911 e o período republicano"
+      ],
+      "categories": [
+        "politics",
+        "imperial",
+        "military",
+        "architecture"
+      ],
+      "tags": [
+        "architectural_complex",
+        "南京总统府",
+        "Nanjing",
+        "Taiping",
+        "Republica"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 35,
+        "maximum": 35,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Baixa temporada (15 out – fim de fev): 8h30 às 17h (última entrada 16h); Alta temporada (1 mar – 14 out): 8h30 às 18h (última entrada 17h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Atenção à virada de horário entre fevereiro (fecha 17h) e 1º de março (fecha 18h)."
+        ],
+        "best_time": "Terça a quinta logo na abertura às 8h30.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.njztf.cn/",
+          "title": "南京总统府 — 门票预约与淡旺季开放时间",
+          "publisher": "Nanjing Presidential Palace",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto 35 CNY; reserva nominal obrigatória pelo miniprograma WeChat 南京总统府 (sem bilheteria presencial comum). Portadores de passaporte retiram/validam acesso no guichê manual do centro de bilheteria.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-830",
+      "name": {
+        "pt": "Ponte Marco Polo (Lugou), Fortaleza Wanping e Museu da Guerra de Resistência",
+        "en": "Marco Polo Bridge, Wanping Fortress and Museum of the War of Chinese People's Resistance Against Japanese Aggression",
+        "zh": "卢沟桥、宛平城与中国人民抗日战争纪念馆",
+        "pinyin": "Lúgōuqiáo, Wǎnpíngchéng yǔ Zhōngguó Rénmín Kàngrì Zhànzhēng Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Conjunto histórico-militar em Fengtai unindo a ponte em arco de pedra da dinastia Jin (1189–1192) celebrada por Marco Polo, a cidadela murada Ming de Wanping (1640) e o principal museu nacional da Guerra Sino-Japonesa (1937–1945).",
+      "description": "Permite percorrer a ponte de 11 arcos com centenas de leões esculpidos em pedra, as muralhas de Wanping com marcas preservadas de estilhaços de 1937 e o amplo Museu da Guerra de Resistência, cujo diorama panorâmico e acervo documental cobrem o conflito iniciado pelo Incidente da Ponte Marco Polo em 7 de julho de 1937.",
+      "historical_context": "A ponte foi concluída em 1192 (dinastia Jin); a fortaleza Wanping em 1640 (dinastia Ming). O confronto de 7 de julho de 1937 no local marcou o início da guerra total sino-japonesa e da Segunda Guerra Mundial na Ásia.",
+      "why_visit": "Une engenharia de pontes medievais chinesas, fortificação Ming e o museu central de memória da Segunda Guerra Mundial na China, fora do circuito turístico convencional de Pequim.",
+      "personal_relevance": null,
+      "highlights": [
+        "Ponte Lugou (1189–1192) com 11 arcos de pedra e centenas de leões esculpidos",
+        "Fortaleza murada de Wanping (1640) com marcas de artilharia de 1937",
+        "Museu da Guerra de Resistência gratuito e SEM exigência de reserva para visitantes individuais"
+      ],
+      "categories": [
+        "military",
+        "politics",
+        "engineering",
+        "imperial"
+      ],
+      "tags": [
+        "museum",
+        "卢沟桥",
+        "抗日战争纪念馆",
+        "Fengtai",
+        "1937"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu da Guerra de Resistência: 9h às 16h30 (última entrada 16h); Ponte Lugou no inverno (1 nov – 31 mar): 8h às 19h (museu da ponte 8h às 17h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais e datas comemorativas"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.1937china.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "A ponte é exposta ao vento de inverno; combinar a travessia rápida com a longa visita interna ao museu."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.1937china.com/",
+          "title": "中国人民抗日战争纪念馆 — 免预约参观公告与开放时间",
+          "publisher": "Museum of the War of Chinese People's Resistance Against Japanese Aggression",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Museu da Guerra de Resistência é gratuito e dispensa reserva prévia para indivíduos (apresentar passaporte na segurança); apenas o Salão do Diorama (半景画厅) pede reserva gratuita. A área da Ponte Lugou cobra ingresso separado (~20 CNY; confirmar valor vigente no local).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SN-812",
+      "name": {
+        "pt": "Museu Neolítico de Banpo",
+        "en": "Xi'an Banpo Museum",
+        "zh": "西安半坡博物馆",
+        "pinyin": "Xī'ān Bànpō Bówùguǎn"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "SN",
+      "city_id": "xian",
+      "base_city_id": "xian",
+      "parent_id": null,
+      "summary": "Primeiro museu de sítio pré-histórico construído na RPC (1958), protegendo in situ uma aldeia neolítica da Cultura Yangshao (~6.000 anos) com fosso defensivo, casas semissubterrâneas e cerâmica pintada.",
+      "description": "Sob um grande pavilhão protetor de 1958 — hoje também patrimônio histórico da arqueologia chinesa — preservam-se os pisos, buracos de estacas, lareiras, fornos de cerâmica e sepultamentos infantis em urnas de uma comunidade matriarcal neolítica do vale do rio Wei, acompanhados pela icônica bacia de cerâmica com rosto humano e peixes.",
+      "historical_context": "Escavado entre 1954 e 1957 e inaugurado em 1958, foi o laboratório fundador da museologia de sítio arqueológico na China moderna.",
+      "why_visit": "Oferece acesso direto em Xi'an (por metrô) ao estrato pré-histórico anterior em quatro milênios às dinastias Qin e Han.",
+      "personal_relevance": null,
+      "highlights": [
+        "Aldeia neolítica Yangshao (~6.000 anos) preservada in situ sob pavilhão de 1958",
+        "Cerâmica pintada Yangshao (motivo rosto humano e peixe) e marcas pré-escrita",
+        "Acesso direto por metrô na zona leste de Xi'an"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "science"
+      ],
+      "tags": [
+        "archaeological_site",
+        "半坡博物馆",
+        "Yangshao",
+        "Xian",
+        "Neolitico"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 55,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Baixa temporada (1 dez – fim de fev): 8h às 17h (última entrada 16h30); Alta temporada (1 mar – 30 nov): 8h às 17h30 (última entrada 17h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": "https://www.bpmuseum.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Em fevereiro vigora tarifa de baixa temporada (40 CNY); a partir de 1º de março passa a 55 CNY."
+        ],
+        "best_time": "Manhã em dia útil.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bpmuseum.com/",
+          "title": "西安半坡博物馆 — 门票价格与淡旺季开放时间",
+          "publisher": "Xi'an Banpo Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Acesso fácil pelo Metrô de Xi'an Linha 1 (Estação Banpo / 半坡站); estrangeiros compram ingresso com passaporte.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "LN-811",
+      "name": {
+        "pt": "Parque Arqueológico e Museu de Niuheliang (Cultura Hongshan)",
+        "en": "Niuheliang Archaeological Site Park and Museum (Hongshan Culture)",
+        "zh": "牛河梁遗址博物馆",
+        "pinyin": "Niúhéliáng Yízhǐ Bówùguǎn"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "LN",
+      "city_id": "chaoyang-ln",
+      "base_city_id": "shenyang",
+      "parent_id": null,
+      "summary": "Centro cerimonial neolítico tardio da Cultura Hongshan (~5.500–5.000 anos) no oeste de Liaoning, célebre pelo Templo da Deusa, pelos altares circulares/quadrados de pedra e pelos dragões-porco de jade (yuzhulóng).",
+      "description": "Diferente de aldeias agrícolas comuns, Niuheliang era um grande complexo estritamente ritual e funerário composto por altares monumentais, túmulos em pirâmide escalonada de pedra e o Templo da Deusa (onde foi encontrada a cabeça de argila em tamanho real com olhos de jade), provando a existência de sociedades hierarquizadas e ritualística cosmogônica no nordeste chinês antes das dinastias históricas.",
+      "historical_context": "Escavado sistematicamente a partir de 1983 entre Jianping e Lingyuan (Chaoyang, Liaoning), integra a Lista Indicativa do Patrimônio Mundial da UNESCO.",
+      "why_visit": "Um dos sítios arqueológicos mais enigmáticos e menos turísticos da China, essencial para compreender a pluralidade de origens da civilização chinesa (além do rio Amarelo).",
+      "personal_relevance": null,
+      "highlights": [
+        "Templo da Deusa (女神庙) e túmulos rituais monumentais da Cultura Hongshan (~5.500 anos)",
+        "Jades cerimoniais Hongshan (dragão-porco 玉猪龙 e símbolos cosmogônicos)",
+        "Sítio arqueológico de baixíssima densidade turística no oeste de Liaoning"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "philosophy"
+      ],
+      "tags": [
+        "archaeological_site",
+        "牛河梁",
+        "Hongshan",
+        "Chaoyang",
+        "jade"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente, aproximadamente 9h às 16h30 (confirmar funcionamento de inverno antes do deslocamento).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Inverno seco e muito frio no oeste de Liaoning; checar se todos os pavilhões de escavação operam normalmente em fevereiro."
+        ],
+        "best_time": "Manhã a partir da estação de trem-bala Chaoyang (conexão rápida com Pequim e Shenyang).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.ctrip.com/",
+          "title": "牛河梁国家考古遗址公园 — 门票与开放时间参考",
+          "publisher": "Ctrip / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa de referência 60–80 CNY (com opção de carrinho interno entre os sítios). Acesso ferroviário via estação Chaoyang (linha de alta velocidade Pequim–Shenyang) + transporte rodoviário local.",
+        "Pendência de confirmação de fonte institucional direta, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-80",
+      "origin": "ZJ-812",
+      "target": "ZJ-001",
+      "kind": "complements",
+      "note": "Conecta o neolítico inicial de Hemudu (~7.000 anos) à cidade estatal neolítica tardia de Liangzhu (~5.000 anos), ambos na bacia do baixo Yangtzé."
+    },
+    {
+      "id": "rel-gem02-81",
+      "origin": "SN-812",
+      "target": "LN-811",
+      "kind": "same_theme",
+      "note": "Compara dois grandes polos neolíticos contemporâneos de regiões distintas da China: a aldeia agrícola Yangshao (rio Wei) e o centro ritual Hongshan (Liaoning)."
+    },
+    {
+      "id": "rel-gem02-82",
+      "origin": "GD-814",
+      "target": "JS-811",
+      "kind": "complements",
+      "note": "Traça a linha histórica da formação militar da República em Whampoa (1924) até a sede do Governo Nacionalista no Palácio Presidencial de Nanquim."
+    },
+    {
+      "id": "rel-gem02-83",
+      "origin": "GZ-811",
+      "target": "SN-008",
+      "kind": "complements",
+      "note": "Liga o ponto de virada da Longa Marcha em Zunyi (janeiro de 1935) ao destino final e base revolucionária em Yan'an."
+    },
+    {
+      "id": "rel-gem02-84",
+      "origin": "BJ-830",
+      "target": "LN-003",
+      "kind": "same_theme",
+      "note": "Conecta os dois marcos inaugurais da agressão japonesa e da guerra sino-japonesa: 18 de setembro de 1931 em Shenyang e 7 de julho de 1937 na Ponte Marco Polo."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-neolithic-origins",
+      "name": "Múltiplas origens neolíticas da China: Yangshao, Hemudu e Hongshan",
+      "kind": "thematic",
+      "members": [
+        "ZJ-812",
+        "SN-812",
+        "LN-811",
+        "ZJ-001"
+      ]
+    },
+    {
+      "id": "group-gem02-modern-political-turning-points",
+      "name": "Pontos de inflexão político-militares da China do século XX",
+      "kind": "thematic",
+      "members": [
+        "GD-814",
+        "JS-811",
+        "GZ-811",
+        "BJ-830"
+      ]
+    }
+  ]
+}

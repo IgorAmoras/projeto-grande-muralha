@@ -14,5 +14,7 @@ generated: true
 - [[HL-004|Museu Espacial do Instituto de Tecnologia de Harbin]]
 - [[HL-005|Memorial dos crimes da Unidade 731]]
 - [[HL-006|Daowai e o barroco chinês de Harbin]]
+- [[HL-810|Parque dos Tigres Siberianos de Harbin]]
+- [[HL-814|Festival de Lanternas de Gelo do Parque Zhaolin (Harbin)]]
 
 [[Portal|Voltar ao início]]

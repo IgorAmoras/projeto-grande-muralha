@@ -1,0 +1,720 @@
+{
+  "cities": [
+    {
+      "id": "shijiazhuang",
+      "name": "Shijiazhuang (Zhengding / Xibaipo)",
+      "zh": "石家庄（正定/西柏坡）",
+      "region_id": "HE"
+    },
+    {
+      "id": "jinggangshan",
+      "name": "Jinggangshan",
+      "zh": "井冈山",
+      "region_id": "JX"
+    },
+    {
+      "id": "wulong",
+      "name": "Wulong",
+      "zh": "武隆",
+      "region_id": "CQ"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "HE-810",
+      "name": {
+        "pt": "Templo Longxing de Zhengding · Arquitetura Song e Guanyin de Bronze (21,3 m)",
+        "en": "Longxing Temple of Zhengding",
+        "zh": "正定隆兴寺",
+        "pinyin": "Zhèngdìng Lóngxīngsì"
+      },
+      "entity_type": "religious_site",
+      "region_id": "HE",
+      "city_id": "shijiazhuang",
+      "base_city_id": "shijiazhuang",
+      "parent_id": null,
+      "summary": "Um dos maiores conjuntos preservados de arquitetura monumental de madeira da dinastia Song do Norte na China (celebrado por Liang Sicheng como 'o primeiro templo ao sul de Pequim'), abrigando o Pavilhão Moni cruciforme (1052), a biblioteca giratória de sutras de 1052 e a estátua de bronze de Guanyin de 21,3 metros (971 d.C.).",
+      "description": "Em Zhengding (a apenas ~1h15 de trem-bala desde Pequim), o Templo Longxing preserva exemplares estruturais raríssimos da carpintaria Song estudados exaustivamente pelos pioneiros da história da arquitetura chinesa (Liang Sicheng e Lin Huiyin), incluindo o único sistema de estante octogonal rotativa original do século XI ainda preservado e a mais alta estátua antiga de bronze fundido da China.",
+      "historical_context": "Fundado em 586 d.C. (dinastia Sui) e reconstruído em escala monumental a partir de 971 d.C. sob o imperador Taizu da dinastia Song do Norte.",
+      "why_visit": "Meca absoluta para quem aprecia engenharia estrutural em madeira antiga, história da arquitetura chinesa e metalurgia monumental Song, em bate-volta trivial de Pequim.",
+      "personal_relevance": null,
+      "highlights": [
+        "Estátua de bronze fundido de Guanyin de Mil Braços e 21,3 m (971 d.C.)",
+        "Pavilhão Moni (1052) com planta cruciforme e biblioteca giratória de madeira Song original",
+        "Fácil bate-volta de trem-bala desde Pequim (~1h15 até Shijiazhuang/Zhengding Airport)"
+      ],
+      "categories": [
+        "architecture",
+        "buddhism",
+        "engineering",
+        "ancient_history"
+      ],
+      "tags": [
+        "religious_site",
+        "隆兴寺",
+        "Zhengding",
+        "Song",
+        "Liang-Sicheng"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 38,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Inverno (1 nov – 30 abr): 8h30 às 17h00 (última entrada ~16h30); Verão (1 mai – 31 out): 8h00 às 17h30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Horário de inverno (08:30–17:00) vigente em fevereiro–março; cidade antiga de Zhengding tem também quatro pagodes históricos (bilhete combinado ~80 CNY)."
+        ],
+        "best_time": "Manhã em dia útil a partir de Pequim ou Shijiazhuang.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "正定隆兴寺 — 淡旺季开放时间与门票价格",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso presencial 50 CNY (descontos online a partir de ~38 CNY; combo dos 4 templos de Zhengding ~80 CNY).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HE-811",
+      "name": {
+        "pt": "Memorial e Antigo Quartel-General de Xibaipo (1948–1949)",
+        "en": "Xibaipo Revolutionary Memorial Hall and Former CCP Headquarters",
+        "zh": "西柏坡纪念馆与中共中央旧址",
+        "pinyin": "Xībǎipō Jìniànguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "HE",
+      "city_id": "shijiazhuang",
+      "base_city_id": "shijiazhuang",
+      "parent_id": null,
+      "summary": "Último quartel-general rural do Comitê Central do Partido Comunista Chinês antes da entrada em Pequim (maio de 1948 a março de 1949), de onde foram comandadas as três batalhas decisivas da Guerra Civil Chinesa (Liaoshen, Huaihai e Pingjin).",
+      "description": "Situado no condado de Pingshan (Shijiazhuang), reúne as casas modestas reconstruídas onde Mao Zedong, Zhou Enlai e Zhu De coordenaram a fase final da guerra civil (incluindo a sala telegráfica com mapas operacionais e a sala da 2ª Sessão Plenária do 7º Comitê Central) e um amplo museu documental sobre a transição da guerrilha rural para o governo nacional em 1949.",
+      "historical_context": "Conhecido na historiografia oficial como o ponto onde 'a Nova China veio de Xibaipo' (新中国从这里走来), marcando o elo final entre Yan'an (SN-008) e Pequim.",
+      "why_visit": "Completa o arco geográfico-político da revolução chinesa (Jinggangshan → Zunyi → Yan'an → Xibaipo → Pequim) com acervo militar-telegráfico detalhado.",
+      "personal_relevance": null,
+      "highlights": [
+        "Sala de operações militares e telégrafos que dirigiu as campanhas Liaoshen, Huaihai e Pingjin",
+        "Local da 2ª Sessão Plenária do 7º Comitê Central (março de 1949), que definiu o rumo urbano da RPC",
+        "Entrada gratuita mediante reserva nominal"
+      ],
+      "categories": [
+        "politics",
+        "military",
+        "communism"
+      ],
+      "tags": [
+        "museum",
+        "西柏坡",
+        "Hebei",
+        "Guerra-Civil",
+        "1949"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 9h00 às 17h00 (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Bate-volta rodoviário (~1h30) a partir de Shijiazhuang; clima frio e seco em fevereiro."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "西柏坡纪念馆 — 免费预约与开放时间指南",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Gratuito mediante reserva nominal pelo WeChat 西柏坡纪念馆; confirmar registro de passaporte na entrada.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-812",
+      "name": {
+        "pt": "Museu Revolucionário de Jinggangshan (Base Rural de 1927)",
+        "en": "Jinggangshan Revolutionary Museum",
+        "zh": "井冈山革命博物馆",
+        "pinyin": "Jǐnggāngshān Gémìng Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "JX",
+      "city_id": "jinggangshan",
+      "base_city_id": "nanchang",
+      "parent_id": null,
+      "summary": "Museu Nacional de Primeira Classe na serra de Jinggangshan (Jiangxi), documentando a criação da primeira base revolucionária rural comunista chinesa (1927–1929) e a formulação da estratégia de guerra de guerrilha de Mao Zedong e Zhu De.",
+      "description": "Localizado em Ciping (gratuito e independente do ingresso da área cênica montanhosa), apresenta armamentos improvisados, imprensa clandestina, reforma agrária inicial e o contexto geográfico-militar do maciço montanhoso onde nasceu o Exército Vermelho.",
+      "historical_context": "Em outubro de 1927, após a repressão urbana em Xangai e a Insurreição de Nanchang (JX-003), Mao Zedong conduziu remanescentes à serra de Jinggangshan, inaugurando a estratégia de 'cercar as cidades a partir do campo'.",
+      "why_visit": "Ponto zero da estratégia político-militar que definiu a revolução chinesa, com acervo rigoroso e visitas guiadas gratuitas em horários fixos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Acervo completo sobre a gênese da estratégia rural e do Exército Vermelho (1927–1929)",
+        "Gratuito e sem obrigação de comprar o ingresso geral do parque natural de Jinggangshan",
+        "Visitas guiadas gratuitas em horários programados durante manhã e tarde"
+      ],
+      "categories": [
+        "politics",
+        "military",
+        "communism",
+        "mountains"
+      ],
+      "tags": [
+        "museum",
+        "井冈山",
+        "Jiangxi",
+        "1927",
+        "historia-politica"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 8h00 às 17h00 (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.jgsgmbwg.com/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno úmido e nebuloso na serra de Jinggangshan; não é permitido entrar no museu com malas grandes."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.jgsgmbwg.com/",
+          "title": "井冈山革命博物馆官方网站 — 免费开放时间与参观须知",
+          "publisher": "Jinggangshan Revolutionary Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Visitantes individuais entram gratuitamente com documento/passaporte sem necessidade de reserva fora de feriados de pico; malas são proibidas na segurança.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-838",
+      "name": {
+        "pt": "Livraria 24 Horas Sanlian Taofen (Sede Meishuguan)",
+        "en": "Sanlian Taofen 24-Hour Bookstore (Meishuguan Flagship)",
+        "zh": "北京三联韬奋书店（美术馆总店）",
+        "pinyin": "Sānlián Tāofèn Shūdiàn (Měishùguǎn Zǒngdiàn)"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "A mais emblemática livraria intelectual e de humanidades de Pequim (fundada pela editora SDX Joint Publishing), famosa por pioneirismo no modelo 24 horas ('a luz noturna da cidade') a poucos passos do Museu Nacional de Arte (NAMOC).",
+      "description": "Em contraste com livrarias puramente cenográficas para fotos, a Sanlian Taofen (nº 22 Meishuguan East Street) é o verdadeiro ponto de encontro de acadêmicos, leitores de filosofia, história, cinema e ciências sociais de Pequim — mantendo estantes densas, café de leitura no subsolo e movimento silencioso até a madrugada.",
+      "historical_context": "Inaugurada em 1996 sob a linhagem editorial de Zou Taofen e da Editora Sanlian (1932), tornou-se em 2014 a primeira grande livraria estatal 24 horas de Pequim.",
+      "why_visit": "Combina imediatamente a pé com o NAMOC (BJ-825) e permite observar a vida intelectual noturna autêntica de Pequim.",
+      "personal_relevance": null,
+      "highlights": [
+        "Curadoria de excelência em filosofia, história, teoria política, arquitetura e cinema",
+        "Tradição de funcionamento 24 horas em Dongcheng",
+        "Vizinha imediata ao Museu Nacional de Arte da China (BJ-825)"
+      ],
+      "categories": [
+        "literature",
+        "philosophy",
+        "night",
+        "daily",
+        "society"
+      ],
+      "tags": [
+        "cultural_space",
+        "三联韬奋书店",
+        "livraria",
+        "Dongcheng",
+        "24h"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 100,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Operação tradicional 24 horas (verificar eventuais pausas breves de balanço anual ou Ano-Novo Lunar).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Refúgio aquecido perfeito em noites geladas de fevereiro em Pequim; confirmar expediente durante os dias 05–08/02/2027 (Festival da Primavera)."
+        ],
+        "best_time": "Noite (após 21h) para experimentar a atmosfera de leitura noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sdxjpc.com/",
+          "title": "北京三联韬奋书店（美术馆总店）地址与营业时间参考",
+          "publisher": "SDX Joint Publishing / Reference",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 22 Meishuguan East Street, Dongcheng (东城区美术馆东街22号, lado leste do NAMOC).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-819",
+      "name": {
+        "pt": "Campus Sul Histórico da Universidade Sun Yat-sen (Antiga Universidade Lingnan)",
+        "en": "Sun Yat-sen University South Campus (Historic Lingnan Red-Brick Complex)",
+        "zh": "中山大学南校园（康乐园早期建筑群）",
+        "pinyin": "Zhōngshān Dàxué Nánxiàoyuán"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "GD",
+      "city_id": "guangzhou",
+      "base_city_id": "guangzhou",
+      "parent_id": null,
+      "summary": "Campus arborizado de Kangleyuan em Haizhu (Guangzhou), fundado no início do século XX como Universidade Lingnan e célebre pelo conjunto tombado de edifícios de tijolos vermelhos e telhados verdes em estilo sino-ocidental sob figueiras centenárias.",
+      "description": "Reúne o Martin Hall (1905, primeiro edifício em concreto armado de estilo ocidental da China moderna), o Swasey Hall, o Memorial de Sun Yat-sen, o Museu da Universidade e a Casa Negra (residência histórica onde Chen Yinke viveu), constituindo um dos campi históricos mais significativos do sul da China — porém com restrição real de reserva autônoma para estrangeiros.",
+      "historical_context": "Originalmente campus da Universidade Lingnan (início do século XX) e incorporado à Universidade Sun Yat-sen (fundada por Sun Yat-sen em 1924) na reorganização universitária de 1952.",
+      "why_visit": "Alto valor arquitetônico e histórico (Martin Hall, 1905), registrado com alerta prático realista sobre a restrição do sistema de reserva apenas a IDs chineses.",
+      "personal_relevance": null,
+      "highlights": [
+        "Martin Hall (1905) e conjunto de edifícios de tijolos vermelhos com telhados verdes de Lingnan",
+        "Campus-jardim subtropical histórico em Haizhu (Guangzhou)",
+        "ALERTA DE ACESSO: sistema WeChat aceita apenas documento chinês — exige convite acadêmico ou de membro interno"
+      ],
+      "categories": [
+        "architecture",
+        "politics",
+        "society",
+        "urbanism"
+      ],
+      "tags": [
+        "architectural_complex",
+        "中山大学",
+        "Kangleyuan",
+        "Guangzhou",
+        "universidade"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Acesso mediante aprovação prévia; entrada pedestre pelo Portão Sul (nº 135 Xingang West Road).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": "https://www.sysu.edu.cn/",
+        "foreign_visitor_access": "restricted",
+        "seasonality": [
+          "O miniprograma oficial 中大逸码通行 aceita EXCLUSIVAMENTE cédula de identidade chinesa; estrangeiros NÃO podem fazer autoagendamento online e precisam de convite por docente/aluno/servidor da SYSU ou autorização prévia de departamento/museu."
+        ],
+        "best_time": "Manhã em dia útil caso possua convite acadêmico/pessoal confirmado.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.sysu.edu.cn/",
+          "title": "中山大学南校园参观预约规定与外籍人士入校途径",
+          "publisher": "Sun Yat-sen University / Haizhu District Gov",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Cadastrada explicitamente com foreign_visitor_access='restricted' para que o viajante saiba que não é possível entrar avulsamente sem convite interno ou contato acadêmico.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-814",
+      "name": {
+        "pt": "Três Pontes Naturais de Wulong (Carste do Sul da China · UNESCO)",
+        "en": "Wulong Karst Three Natural Bridges (Tiansheng Sanqiao)",
+        "zh": "武隆天生三桥",
+        "pinyin": "Wǔlóng Tiānshēng Sānqiáo"
+      },
+      "entity_type": "natural_area",
+      "region_id": "CQ",
+      "city_id": "wulong",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Maior aglomerado mundial de pontes naturais de calcário (Tianlong, Qinglong e Heilong, com até 281 m de altura), intercaladas por duas dolinas gigantescas (tiankeng) no Carste de Wulong, Patrimônio Mundial da UNESCO.",
+      "description": "O visitante desce de elevador panorâmico diretamente ao fundo da dolina sob paredões calcários monumentais, caminhando sob os três arcos naturais gigantescos e passando pela antiga estação postal histórica reconstruída no fundo do cânion (cenário de 'A Maldição da Flor Dourada' de Zhang Yimou e 'Transformers 4').",
+      "historical_context": "Inscrito na Lista do Patrimônio Mundial da UNESCO (2007) como parte do Carste do Sul da China; no fundo da dolina existia desde a dinastia Tang um posto de correios imperiais (Tianfu Guanyi).",
+      "why_visit": "Escala geológica colossal em bate-volta ferroviário desde Chongqing, complementando a paisagem urbana vertical da metrópole com arquitetura natural cárstica.",
+      "personal_relevance": null,
+      "highlights": [
+        "Três arcos naturais de calcário (até 281 m) e duas dolinas colossais (tiankeng)",
+        "Elevador panorâmico descendo diretamente às paredes da dolina",
+        "Tarifa de baixa temporada vigente de setembro a abril (125–155 CNY com transporte/elevador)"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "mountains",
+        "photography",
+        "cinema"
+      ],
+      "tags": [
+        "natural_area",
+        "武隆天生三桥",
+        "Wulong",
+        "carste",
+        "UNESCO"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 125,
+        "maximum": 155,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno/baixa temporada (1 set – 30 abr): 8h30 às 16h30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fundo do cânion úmido e frio no inverno (possível neblina cinematográfica e pisos escorregadios — usar calçado antiderrapante)."
+        ],
+        "best_time": "Manhã a partir de Chongqing (trem até Wulong + ônibus para Fairy Mountain Town).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "重庆武隆天生三桥冬季开放时间与套票价格指南",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Combo adulto de baixa temporada (ingresso + ônibus de transferência + elevador) ~125–155 CNY; reserva via WeChat 武隆景区 ou plataformas.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-116",
+      "origin": "HE-810",
+      "target": "SX-007",
+      "kind": "same_theme",
+      "note": "Ambos são marcos da arquitetura monumental chinesa de madeira (Tang/Song) redescobertos e documentados por Liang Sicheng e Lin Huiyin."
+    },
+    {
+      "id": "rel-gem02-117",
+      "origin": "JX-812",
+      "target": "GZ-811",
+      "kind": "complements",
+      "note": "Traça a linha evolutiva da base rural inicial (Jinggangshan, 1927) à virada estratégica da Longa Marcha (Zunyi, 1935)."
+    },
+    {
+      "id": "rel-gem02-118",
+      "origin": "HE-811",
+      "target": "SN-008",
+      "kind": "complements",
+      "note": "Conecta o quartel-general de Yan'an (1935–1947) ao quartel-general final de Xibaipo (1948–1949) antes da entrada em Pequim."
+    },
+    {
+      "id": "rel-gem02-119",
+      "origin": "BJ-838",
+      "target": "BJ-825",
+      "kind": "nearby",
+      "note": "A Livraria 24h Sanlian Taofen fica ao lado do Museu Nacional de Arte (NAMOC) em Dongcheng."
+    },
+    {
+      "id": "rel-gem02-120",
+      "origin": "CQ-814",
+      "target": "HB-816",
+      "kind": "same_theme",
+      "note": "Dois grandes sistemas cársticos monumentais do sudoeste/centro da China: as pontes naturais e dolinas de Wulong e o cânion/fissura de Enshi."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-revolution-geography",
+      "name": "Geografia política da Revolução Chinesa: Jinggangshan, Zunyi, Yan'an e Xibaipo",
+      "kind": "thematic",
+      "members": [
+        "JX-812",
+        "GZ-811",
+        "SN-008",
+        "HE-811",
+        "JX-003"
+      ]
+    }
+  ]
+}

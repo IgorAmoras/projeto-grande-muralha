@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-829",
+  "name": {
+    "pt": "Planetário de Pequim",
+    "en": "Beijing Planetarium",
+    "zh": "北京天文馆",
+    "pinyin": "Běijīng Tiānwénguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "BJ",
+  "city_id": "beijing",
+  "base_city_id": "beijing",
+  "parent_id": null,
+  "summary": "Primeiro planetário de grande porte da China (Pavilhão A de 1957 em modernismo socialista, somado ao Pavilhão B contemporâneo), com cúpulas de projeção, meteoritos e história da instrumentação astronômica.",
+  "description": "Articula o edifício histórico de 1957 (Pavilhão A, cúpula de projeção Zeiss original e arquitetura modernista dos primeiros anos da RPC) com o Pavilhão B (2004), exibindo relógios solares, meteoritos, instrumentos óticos e sessões imersivas em quatro teatros astronômicos.",
+  "historical_context": "Inaugurado em setembro de 1957 como marco da divulgação científica da Nova China na avenida Xizhimenwai, em frente ao Zoológico de Pequim e ao lado do Museu Paleozoológico (BJ-815).",
+  "why_visit": "Combina arquitetura científica da década de 1950 com acervos de astronomia moderna e fácil encadeamento a pé com BJ-815 e BJ-828.",
+  "personal_relevance": null,
+  "highlights": [
+    "Pavilhão A (1957), joia da arquitetura científica socialista chinesa",
+    "Cúpula astronômica, coleção de meteoritos e galerias de cosmologia",
+    "Ingresso de sessão nos teatros já inclui acesso às galerias expositivas"
+  ],
+  "categories": [
+    "astronomy",
+    "science",
+    "architecture",
+    "technology"
+  ],
+  "tags": [
+    "museum",
+    "北京天文馆",
+    "astronomia",
+    "Xicheng",
+    "1957"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 10,
+    "maximum": 45,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Segunda e quarta a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "terça-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.bjp.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "ATENÇÃO: fecha às terças-feiras (diferente da maioria dos museus de Pequim, que fecham às segundas), sendo ótima opção para segundas-feiras."
+    ],
+    "best_time": "Segunda-feira pela manhã.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.bjp.org.cn/",
+      "title": "北京天文馆官方网站 — 开放时间与购票指南",
+      "publisher": "Beijing Planetarium",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Entrada pelo Portão Leste (Metrô Linha 4, Estação Beijing Zoo / 动物园站, saída D). Reserva 3 a 5 dias antes pelo WeChat oficial 北京天文馆.",
+    "Pendência de confirmação do valor exato atualizado de bilheteria para estrangeiros com passaporte, mídia licenciada e coordenadas WGS84."
+  ],
+  "active": true
+}

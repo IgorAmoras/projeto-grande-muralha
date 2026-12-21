@@ -1,0 +1,23 @@
+. : O arquivo C:\Users\igor.duarte\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 não pode ser carregado 
+porque a execução de scripts foi desabilitada neste sistema. Para obter mais informações, consulte 
+about_Execution_Policies em https://go.microsoft.com/fwlink/?LinkID=135170.
+No linha:1 caractere:3
++ . 'C:\Users\igor.duarte\Documents\WindowsPowerShell\Microsoft.PowerSh ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ErrodeSegurança: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+=== SIMULAÇÃO SEQUENCIAL DE 4 LOTE(S) SOBRE C021 ===
+[G2-B01.json dry-run] rc=0
+[G2-B02.json dry-run] rc=0
+[G2-B03.json dry-run] rc=0
+[G2-B04.json dry-run] rc=0
+
+=== SIMULAÇÃO CUMULATIVA (C021 + GEM-01 + GEM-02 CONSOLIDADO) ===
+[Simulação consolidada sem --apply] rc=0
+[validate.py] rc=0 | OK · 273 fichas · 0 registros de voto
+[validate_images.py] rc=0 | 228 referências · 0 locais · 228 remotas
+[build.py] rc=0 | C:\Users\igor.duarte\.gemini\antigravity\brain\dcdf83b6-3fd3-47a6-8f9b-c67d5ae269f8\scratch\repo_gem02_sim · 273 fichas
+[validate.py --published] rc=0 | OK · 273 fichas · 0 registros de voto
+[unittest] rc=0 | OK
+
+SUCESSO TOTAL: 28 experiências, 33 relações, 11 conjuntos validados em C:\Users\igor.duarte\Documents\GEM-02\gem02-consolidated.json

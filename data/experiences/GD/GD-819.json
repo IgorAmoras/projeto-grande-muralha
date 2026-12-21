@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-819",
+  "name": {
+    "pt": "Campus Sul Histórico da Universidade Sun Yat-sen (Antiga Universidade Lingnan)",
+    "en": "Sun Yat-sen University South Campus (Historic Lingnan Red-Brick Complex)",
+    "zh": "中山大学南校园（康乐园早期建筑群）",
+    "pinyin": "Zhōngshān Dàxué Nánxiàoyuán"
+  },
+  "entity_type": "architectural_complex",
+  "region_id": "GD",
+  "city_id": "guangzhou",
+  "base_city_id": "guangzhou",
+  "parent_id": null,
+  "summary": "Campus arborizado de Kangleyuan em Haizhu (Guangzhou), fundado no início do século XX como Universidade Lingnan e célebre pelo conjunto tombado de edifícios de tijolos vermelhos e telhados verdes em estilo sino-ocidental sob figueiras centenárias.",
+  "description": "Reúne o Martin Hall (1905, primeiro edifício em concreto armado de estilo ocidental da China moderna), o Swasey Hall, o Memorial de Sun Yat-sen, o Museu da Universidade e a Casa Negra (residência histórica onde Chen Yinke viveu), constituindo um dos campi históricos mais significativos do sul da China — porém com restrição real de reserva autônoma para estrangeiros.",
+  "historical_context": "Originalmente campus da Universidade Lingnan (início do século XX) e incorporado à Universidade Sun Yat-sen (fundada por Sun Yat-sen em 1924) na reorganização universitária de 1952.",
+  "why_visit": "Alto valor arquitetônico e histórico (Martin Hall, 1905), registrado com alerta prático realista sobre a restrição do sistema de reserva apenas a IDs chineses.",
+  "personal_relevance": null,
+  "highlights": [
+    "Martin Hall (1905) e conjunto de edifícios de tijolos vermelhos com telhados verdes de Lingnan",
+    "Campus-jardim subtropical histórico em Haizhu (Guangzhou)",
+    "ALERTA DE ACESSO: sistema WeChat aceita apenas documento chinês — exige convite acadêmico ou de membro interno"
+  ],
+  "categories": [
+    "architecture",
+    "politics",
+    "society",
+    "urbanism"
+  ],
+  "tags": [
+    "architectural_complex",
+    "中山大学",
+    "Kangleyuan",
+    "Guangzhou",
+    "universidade"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2,
+    "recommended": 3,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Acesso mediante aprovação prévia; entrada pedestre pelo Portão Sul (nº 135 Xingang West Road).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.sysu.edu.cn/",
+    "foreign_visitor_access": "restricted",
+    "seasonality": [
+      "O miniprograma oficial 中大逸码通行 aceita EXCLUSIVAMENTE cédula de identidade chinesa; estrangeiros NÃO podem fazer autoagendamento online e precisam de convite por docente/aluno/servidor da SYSU ou autorização prévia de departamento/museu."
+    ],
+    "best_time": "Manhã em dia útil caso possua convite acadêmico/pessoal confirmado.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.sysu.edu.cn/",
+      "title": "中山大学南校园参观预约规定与外籍人士入校途径",
+      "publisher": "Sun Yat-sen University / Haizhu District Gov",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Cadastrada explicitamente com foreign_visitor_access='restricted' para que o viajante saiba que não é possível entrar avulsamente sem convite interno ou contato acadêmico.",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

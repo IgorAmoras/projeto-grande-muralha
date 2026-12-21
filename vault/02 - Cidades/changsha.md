@@ -13,5 +13,9 @@ generated: true
 - [[HN-003|Museu Jiandu de Changsha]]
 - [[HN-004|Academia Yuelu · salão das preleções]]
 - [[HN-005|Museu dos Fornos de Tongguan]]
+- [[HN-810|Super Wenheyou e Pozi Street · Cenografia Urbana dos Anos 1980 e Gastronomia Xiang]]
+- [[HN-811|Antiga Escola Normal nº 1 de Hunan (Academia Chengnan · Formação de Mao Zedong)]]
+- [[HN-812|Centro Internacional de Cultura e Artes de Meixihu (Zaha Hadid · Changsha)]]
+- [[HN-813|Museu de Arte Fotográfica Xie Zilong (Arquitetura Monolítica em Concreto Branco)]]
 
 [[Portal|Voltar ao início]]

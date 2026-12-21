@@ -1,0 +1,914 @@
+{
+  "operation": "GEM-02",
+  "checkpoint": "G2-C33",
+  "created_at": "2026-12-21",
+  "base_checkpoint": "C021",
+  "base_sha": "d9fc67f50d203e34469531973447f21255aadeb0",
+  "consolidated_package": "gem02-consolidated.json",
+  "batches": [
+    {
+      "batch_id": "G2-B01",
+      "file": "batches/G2-B01.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-810",
+        "BJ-811",
+        "TJ-810",
+        "HB-810",
+        "SH-810",
+        "SD-810",
+        "BJ-812"
+      ],
+      "relations": [
+        "rel-gem02-01",
+        "rel-gem02-02",
+        "rel-gem02-03",
+        "rel-gem02-04",
+        "rel-gem02-05",
+        "rel-gem02-06",
+        "rel-gem02-07",
+        "rel-gem02-08"
+      ],
+      "clusters": [
+        "group-gem02-coldwar-engineering",
+        "group-gem02-libraries-archives"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B02",
+      "file": "batches/G2-B02.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "GD-810",
+        "GD-811",
+        "ZJ-810",
+        "HL-810",
+        "GS-810",
+        "HK-810",
+        "SN-810"
+      ],
+      "relations": [
+        "rel-gem02-09",
+        "rel-gem02-10",
+        "rel-gem02-11",
+        "rel-gem02-12",
+        "rel-gem02-13",
+        "rel-gem02-14",
+        "rel-gem02-15",
+        "rel-gem02-16",
+        "rel-gem02-17"
+      ],
+      "clusters": [
+        "group-gem02-cinema-china",
+        "group-gem02-shenzhen-future",
+        "group-gem02-silk-road-frontier"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B03",
+      "file": "batches/G2-B03.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-813",
+        "BJ-814",
+        "BJ-815",
+        "SC-810",
+        "SH-811",
+        "CQ-810",
+        "GZ-810"
+      ],
+      "relations": [
+        "rel-gem02-18",
+        "rel-gem02-19",
+        "rel-gem02-20",
+        "rel-gem02-21",
+        "rel-gem02-22",
+        "rel-gem02-23",
+        "rel-gem02-24",
+        "rel-gem02-25",
+        "rel-gem02-26"
+      ],
+      "clusters": [
+        "group-gem02-paleontology-geology",
+        "group-gem02-astronomy-modern",
+        "group-gem02-spring-2027"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B04",
+      "file": "batches/G2-B04.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "HA-810",
+        "FJ-810",
+        "YN-810",
+        "SX-810",
+        "BJ-816",
+        "GD-812",
+        "YN-811"
+      ],
+      "relations": [
+        "rel-gem02-27",
+        "rel-gem02-28",
+        "rel-gem02-29",
+        "rel-gem02-30",
+        "rel-gem02-31",
+        "rel-gem02-32",
+        "rel-gem02-33"
+      ],
+      "clusters": [
+        "group-gem02-philosophy-schools",
+        "group-gem02-winter-wildlife",
+        "group-gem02-music-sound-night"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B05",
+      "file": "batches/G2-B05.json",
+      "new_regions": [
+        "QH",
+        "XJ",
+        "NM",
+        "XZ"
+      ],
+      "new_cities": [
+        "xining",
+        "haibei",
+        "urumqi",
+        "kashgar",
+        "hohhot",
+        "baotou",
+        "lhasa"
+      ],
+      "experiences": [
+        "QH-810",
+        "QH-811",
+        "XJ-810",
+        "XJ-811",
+        "NM-810",
+        "NM-811",
+        "XZ-810",
+        "XZ-811"
+      ],
+      "relations": [
+        "rel-gem02-34",
+        "rel-gem02-35",
+        "rel-gem02-36",
+        "rel-gem02-37",
+        "rel-gem02-38",
+        "rel-gem02-39",
+        "rel-gem02-40"
+      ],
+      "clusters": [
+        "group-gem02-western-frontiers"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B06",
+      "file": "batches/G2-B06.json",
+      "new_regions": [],
+      "new_cities": [
+        "hefei",
+        "haikou"
+      ],
+      "experiences": [
+        "LN-810",
+        "JL-810",
+        "GX-810",
+        "AH-810",
+        "HI-810",
+        "MO-810"
+      ],
+      "relations": [
+        "rel-gem02-41",
+        "rel-gem02-42",
+        "rel-gem02-43",
+        "rel-gem02-44",
+        "rel-gem02-45"
+      ],
+      "clusters": [
+        "group-gem02-maritime-diaspora"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B08",
+      "file": "batches/G2-B08.json",
+      "new_regions": [],
+      "new_cities": [
+        "daqing"
+      ],
+      "experiences": [
+        "HB-811",
+        "HB-812",
+        "SC-811",
+        "HL-811",
+        "BJ-817",
+        "BJ-818"
+      ],
+      "relations": [
+        "rel-gem02-46",
+        "rel-gem02-47",
+        "rel-gem02-48",
+        "rel-gem02-49",
+        "rel-gem02-50"
+      ],
+      "clusters": [
+        "group-gem02-industrial-belt"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B09",
+      "file": "batches/G2-B09.json",
+      "new_regions": [],
+      "new_cities": [
+        "panzhihua"
+      ],
+      "experiences": [
+        "SC-812",
+        "SH-812",
+        "BJ-819",
+        "BJ-820",
+        "SH-813",
+        "BJ-821"
+      ],
+      "relations": [
+        "rel-gem02-51",
+        "rel-gem02-52",
+        "rel-gem02-53",
+        "rel-gem02-54",
+        "rel-gem02-55",
+        "rel-gem02-56",
+        "rel-gem02-57"
+      ],
+      "clusters": [
+        "group-gem02-cybernetics-rail"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B10",
+      "file": "batches/G2-B10.json",
+      "new_regions": [],
+      "new_cities": [
+        "jiaozuo",
+        "tianshui"
+      ],
+      "experiences": [
+        "CQ-811",
+        "SH-814",
+        "CQ-812",
+        "HA-811",
+        "BJ-822",
+        "GS-811",
+        "JX-810"
+      ],
+      "relations": [
+        "rel-gem02-58",
+        "rel-gem02-59",
+        "rel-gem02-60",
+        "rel-gem02-61",
+        "rel-gem02-62",
+        "rel-gem02-63"
+      ],
+      "clusters": [
+        "group-gem02-socialist-monuments",
+        "group-gem02-martial-arts-lineages"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B11",
+      "file": "batches/G2-B11.json",
+      "new_regions": [],
+      "new_cities": [
+        "changbaishan",
+        "wudalianchi"
+      ],
+      "experiences": [
+        "GD-813",
+        "BJ-823",
+        "HA-812",
+        "JL-811",
+        "HL-812",
+        "JS-810",
+        "BJ-824"
+      ],
+      "relations": [
+        "rel-gem02-64",
+        "rel-gem02-65",
+        "rel-gem02-66",
+        "rel-gem02-67",
+        "rel-gem02-68"
+      ],
+      "clusters": [
+        "group-gem02-independent-bookstores",
+        "group-gem02-volcanoes-winter"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B12",
+      "file": "batches/G2-B12.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-825",
+        "BJ-826",
+        "BJ-827",
+        "SH-815",
+        "ZJ-811",
+        "SN-811"
+      ],
+      "relations": [
+        "rel-gem02-69",
+        "rel-gem02-70",
+        "rel-gem02-71",
+        "rel-gem02-72",
+        "rel-gem02-73"
+      ],
+      "clusters": [
+        "group-gem02-great-museums-beijing"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B13",
+      "file": "batches/G2-B13.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-828",
+        "BJ-829",
+        "HB-813",
+        "HK-811",
+        "HK-812",
+        "AH-811",
+        "SH-816"
+      ],
+      "relations": [
+        "rel-gem02-74",
+        "rel-gem02-75",
+        "rel-gem02-76",
+        "rel-gem02-77",
+        "rel-gem02-78",
+        "rel-gem02-79"
+      ],
+      "clusters": [
+        "group-gem02-sino-soviet-architecture"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B14",
+      "file": "batches/G2-B14.json",
+      "new_regions": [],
+      "new_cities": [
+        "zunyi",
+        "chaoyang-ln"
+      ],
+      "experiences": [
+        "ZJ-812",
+        "GD-814",
+        "GZ-811",
+        "JS-811",
+        "BJ-830",
+        "SN-812",
+        "LN-811"
+      ],
+      "relations": [
+        "rel-gem02-80",
+        "rel-gem02-81",
+        "rel-gem02-82",
+        "rel-gem02-83",
+        "rel-gem02-84"
+      ],
+      "clusters": [
+        "group-gem02-neolithic-origins",
+        "group-gem02-modern-political-turning-points"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B15",
+      "file": "batches/G2-B15.json",
+      "new_regions": [],
+      "new_cities": [
+        "xiamen",
+        "xiahe",
+        "baoji"
+      ],
+      "experiences": [
+        "BJ-831",
+        "BJ-832",
+        "SH-817",
+        "FJ-811",
+        "GS-812",
+        "SN-813"
+      ],
+      "relations": [
+        "rel-gem02-85",
+        "rel-gem02-86",
+        "rel-gem02-87",
+        "rel-gem02-88",
+        "rel-gem02-89"
+      ],
+      "clusters": [
+        "group-gem02-historic-universities",
+        "group-gem02-amdo-tibetan-buddhism"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B16",
+      "file": "batches/G2-B16.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "GZ-812",
+        "CQ-813",
+        "BJ-833",
+        "HB-814",
+        "GD-815",
+        "SH-818"
+      ],
+      "relations": [
+        "rel-gem02-90",
+        "rel-gem02-91",
+        "rel-gem02-92",
+        "rel-gem02-93"
+      ],
+      "clusters": [
+        "group-gem02-indie-music-china"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B17",
+      "file": "batches/G2-B17.json",
+      "new_regions": [],
+      "new_cities": [
+        "shantou"
+      ],
+      "experiences": [
+        "FJ-812",
+        "SN-814",
+        "BJ-834",
+        "HN-810",
+        "HB-815",
+        "GD-816"
+      ],
+      "relations": [
+        "rel-gem02-94",
+        "rel-gem02-95",
+        "rel-gem02-96",
+        "rel-gem02-97",
+        "rel-gem02-98"
+      ],
+      "clusters": [
+        "group-gem02-regional-opera-puppetry"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B18",
+      "file": "batches/G2-B18.json",
+      "new_regions": [],
+      "new_cities": [
+        "qiqihar",
+        "yongxiu",
+        "enshi",
+        "linfen",
+        "xishuangbanna"
+      ],
+      "experiences": [
+        "HL-813",
+        "JX-811",
+        "HB-816",
+        "SX-811",
+        "YN-812",
+        "HK-813"
+      ],
+      "relations": [
+        "rel-gem02-99",
+        "rel-gem02-100",
+        "rel-gem02-101",
+        "rel-gem02-102"
+      ],
+      "clusters": [
+        "group-gem02-winter-wildlife-wetlands"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B19",
+      "file": "batches/G2-B19.json",
+      "new_regions": [],
+      "new_cities": [
+        "turpan",
+        "kuqa",
+        "wuwei"
+      ],
+      "experiences": [
+        "XJ-812",
+        "XJ-813",
+        "GS-813",
+        "NX-810",
+        "JS-812",
+        "SN-815"
+      ],
+      "relations": [
+        "rel-gem02-103",
+        "rel-gem02-104",
+        "rel-gem02-105",
+        "rel-gem02-106",
+        "rel-gem02-107"
+      ],
+      "clusters": [
+        "group-gem02-silk-road-corridor",
+        "group-gem02-lantern-festivals-2027"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B20",
+      "file": "batches/G2-B20.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-835",
+        "SH-819",
+        "GD-817",
+        "BJ-836",
+        "TJ-811",
+        "HK-814"
+      ],
+      "relations": [
+        "rel-gem02-108",
+        "rel-gem02-109",
+        "rel-gem02-110",
+        "rel-gem02-111"
+      ],
+      "clusters": [
+        "group-gem02-obscure-infrastructure-china"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B21",
+      "file": "batches/G2-B21.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-837",
+        "SH-820",
+        "GD-818",
+        "SD-811",
+        "LN-812",
+        "SC-813"
+      ],
+      "relations": [
+        "rel-gem02-112",
+        "rel-gem02-113",
+        "rel-gem02-114",
+        "rel-gem02-115"
+      ],
+      "clusters": [
+        "group-gem02-rail-and-tram-heritage"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B22",
+      "file": "batches/G2-B22.json",
+      "new_regions": [],
+      "new_cities": [
+        "shijiazhuang",
+        "jinggangshan",
+        "wulong"
+      ],
+      "experiences": [
+        "HE-810",
+        "HE-811",
+        "JX-812",
+        "BJ-838",
+        "GD-819",
+        "CQ-814"
+      ],
+      "relations": [
+        "rel-gem02-116",
+        "rel-gem02-117",
+        "rel-gem02-118",
+        "rel-gem02-119",
+        "rel-gem02-120"
+      ],
+      "clusters": [
+        "group-gem02-revolution-geography"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B23",
+      "file": "batches/G2-B23.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "SH-821",
+        "BJ-839",
+        "SC-814",
+        "BJ-840",
+        "GD-820",
+        "BJ-841"
+      ],
+      "relations": [
+        "rel-gem02-121",
+        "rel-gem02-122",
+        "rel-gem02-123",
+        "rel-gem02-124",
+        "rel-gem02-125"
+      ],
+      "clusters": [
+        "group-gem02-dynamical-systems-aerospace"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B24",
+      "file": "batches/G2-B24.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-842",
+        "SH-822",
+        "JS-813",
+        "HA-813",
+        "ZJ-813",
+        "GD-821"
+      ],
+      "relations": [
+        "rel-gem02-126",
+        "rel-gem02-127",
+        "rel-gem02-128",
+        "rel-gem02-129",
+        "rel-gem02-130"
+      ],
+      "clusters": [
+        "group-gem02-chinese-cinema-circuits"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B25",
+      "file": "batches/G2-B25.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "GD-822",
+        "HL-814",
+        "BJ-843",
+        "BJ-844",
+        "SH-823",
+        "CQ-815"
+      ],
+      "relations": [
+        "rel-gem02-131",
+        "rel-gem02-132",
+        "rel-gem02-133",
+        "rel-gem02-134",
+        "rel-gem02-135"
+      ],
+      "clusters": [
+        "group-gem02-urban-planning-halls"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B26",
+      "file": "batches/G2-B26.json",
+      "new_regions": [],
+      "new_cities": [
+        "wolong",
+        "shangri-la"
+      ],
+      "experiences": [
+        "BJ-845",
+        "SH-824",
+        "JS-814",
+        "SD-812",
+        "SC-815",
+        "YN-813"
+      ],
+      "relations": [
+        "rel-gem02-136",
+        "rel-gem02-137",
+        "rel-gem02-138",
+        "rel-gem02-139",
+        "rel-gem02-140"
+      ],
+      "clusters": [
+        "group-gem02-republican-and-ww2-memory"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B27",
+      "file": "batches/G2-B27.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "GD-823",
+        "BJ-846",
+        "SH-825",
+        "ZJ-814",
+        "BJ-847",
+        "SC-816"
+      ],
+      "relations": [
+        "rel-gem02-141",
+        "rel-gem02-142",
+        "rel-gem02-143",
+        "rel-gem02-144",
+        "rel-gem02-145"
+      ],
+      "clusters": [
+        "group-gem02-automated-civic-libraries"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B28",
+      "file": "batches/G2-B28.json",
+      "new_regions": [],
+      "new_cities": [
+        "dali"
+      ],
+      "experiences": [
+        "FJ-813",
+        "JS-815",
+        "SX-812",
+        "GX-811",
+        "YN-814",
+        "LN-813"
+      ],
+      "relations": [
+        "rel-gem02-146",
+        "rel-gem02-147",
+        "rel-gem02-148",
+        "rel-gem02-149",
+        "rel-gem02-150"
+      ],
+      "clusters": [
+        "group-gem02-regional-gastronomy-rituals"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B29",
+      "file": "batches/G2-B29.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-848",
+        "TJ-812",
+        "HN-811",
+        "SC-817",
+        "SH-826",
+        "GD-824"
+      ],
+      "relations": [
+        "rel-gem02-151",
+        "rel-gem02-152",
+        "rel-gem02-153",
+        "rel-gem02-154",
+        "rel-gem02-155"
+      ],
+      "clusters": [
+        "group-gem02-monday-open-museums"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B30",
+      "file": "batches/G2-B30.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "HN-812",
+        "CQ-816",
+        "YN-815",
+        "GS-814",
+        "BJ-849",
+        "SH-827"
+      ],
+      "relations": [
+        "rel-gem02-156",
+        "rel-gem02-157",
+        "rel-gem02-158",
+        "rel-gem02-159",
+        "rel-gem02-160"
+      ],
+      "clusters": [
+        "group-gem02-provincial-flagship-museums"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B31",
+      "file": "batches/G2-B31.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-850",
+        "SH-828",
+        "ZJ-815",
+        "JS-816",
+        "HB-817",
+        "HK-815"
+      ],
+      "relations": [
+        "rel-gem02-161",
+        "rel-gem02-162",
+        "rel-gem02-163",
+        "rel-gem02-164",
+        "rel-gem02-165"
+      ],
+      "clusters": [
+        "group-gem02-lu-xun-geography"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B32",
+      "file": "batches/G2-B32.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "FJ-814",
+        "SC-818",
+        "BJ-851",
+        "BJ-852",
+        "SH-829",
+        "MO-811"
+      ],
+      "relations": [
+        "rel-gem02-166",
+        "rel-gem02-167",
+        "rel-gem02-168",
+        "rel-gem02-169",
+        "rel-gem02-170"
+      ],
+      "clusters": [
+        "group-gem02-photography-art-spaces"
+      ],
+      "status": "validated"
+    },
+    {
+      "batch_id": "G2-B33",
+      "file": "batches/G2-B33.json",
+      "new_regions": [],
+      "new_cities": [],
+      "experiences": [
+        "BJ-853",
+        "SH-830",
+        "GD-825",
+        "HB-818",
+        "SX-813",
+        "HK-816"
+      ],
+      "relations": [
+        "rel-gem02-171",
+        "rel-gem02-172",
+        "rel-gem02-173",
+        "rel-gem02-174",
+        "rel-gem02-175"
+      ],
+      "clusters": [
+        "group-gem02-heritage-adaptive-reuse"
+      ],
+      "status": "validated"
+    }
+  ],
+  "control_files": [
+    "STATE.json",
+    "QUEUE.json",
+    "COVERAGE.json",
+    "DISCOVERIES.json",
+    "MANIFEST.json",
+    "BLOCKERS.md",
+    "RESEARCH_LOG.md",
+    "RESUME.md"
+  ],
+  "dossiers": [
+    "dossiers/GEM02-DOSSIE.md"
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "BJ-853",
+      "name": {
+        "pt": "Museu dos Sinos Antigos no Templo do Grande Sino (Sino Yongle de 46,5 t)",
+        "en": "Big Bell Temple Ancient Bell Museum (Dazhongsi)",
+        "zh": "北京大钟寺古钟博物馆",
+        "pinyin": "Běijīng Dàzhōngsì Gǔzhōng Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Museu especializado em acústica, metalurgia de fundição e história ritual dos sinos na China, instalado no Templo Juesheng (1733, Haidian) em torno do colossal Sino Yongle (fundido em 1420 com 46,5 toneladas de bronze e 230 mil caracteres budistas gravados em relevo).",
+      "description": "Pouquíssimo visitado por turistas estrangeiros, dedica galerias rigorosas à física acústica dos sinos chineses (incluindo os sinos de duas notas 'bianzhong' da era dos Reinos Combatentes e a ressonância de baixa frequência do Sino Yongle, audível a dezenas de quilômetros), moldagem em argila da dinastia Ming e centenas de sinos antigos de toda a China.",
+      "historical_context": "O Sino Yongle foi fundido por volta de 1420 sob o imperador Yongle (Ming) e transferido em 1743 para o Templo Juesheng (1733); o museu abriu em 1985.",
+      "why_visit": "Combina engenharia metalúrgica Ming de precisão extrema, física acústica de corpos vibrantes e tranquilidade rara em Haidian — sem reserva prévia (30 CNY; grátis às quartas para os 200 primeiros).",
+      "personal_relevance": null,
+      "highlights": [
+        "Sino Yongle (1420): 46,5 toneladas de bronze fundido em peça única com 230.000 caracteres gravados",
+        "Galerias de acústica física e engenharia de fundição de sinos chineses antigos",
+        "Sem necessidade de reserva online (30 CNY; gratuito às quartas-feiras para os primeiros 200 visitantes)"
+      ],
+      "categories": [
+        "engineering",
+        "science",
+        "music",
+        "imperial"
+      ],
+      "tags": [
+        "museum",
+        "大钟寺",
+        "永乐大钟",
+        "acustica",
+        "Haidian"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 30,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Metrô Linha 13 Estação Dazhongsi (大钟寺站). Compra direta na bilheteria sem reserva prévia."
+        ],
+        "best_time": "Quarta-feira às 9h00 (entrada gratuita aos 200 primeiros) ou qualquer manhã útil.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.beijing.gov.cn/",
+          "title": "北京大钟寺古钟博物馆 — 免预约参观、30元门票及周三前200名免票政策",
+          "publisher": "Beijing Municipal Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Localizado em Beisanhuan West Road nº 31A, Haidian. Ingresso adulto 30 CNY (meia 15 CNY; gratuito às quartas-feiras para os primeiros 200 visitantes).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-830",
+      "name": {
+        "pt": "Palácio de Arte da China · Museu de Arte de Xangai (Antigo Pavilhão da Expo 2010)",
+        "en": "China Art Museum, Shanghai (Former Expo 2010 China Pavilion)",
+        "zh": "中华艺术宫（上海美术馆）",
+        "pinyin": "Zhōnghuá Yìshùgōng (Shànghǎi Měishùguǎn)"
+      },
+      "entity_type": "museum",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "Sediado no monumental Pavilhão da China da Expo 2010 em Pudong (projetado por He Jingtang em forma de consolo dougong vermelho gigante de 69 m de altura), constitui um dos maiores museus de arte moderna chinesa da Ásia — com acervo permanente gratuito.",
+      "description": "Em 64 mil m² de galerias monumentais escalonadas, reúne a arte moderna de Xangai desde o final da dinastia Qing, pintura revolucionária, xilogravura e gravura do século XX, além da famosa instalação multimídia panorâmica animada do rolo Song 'Ao Longo do Rio Durante o Festival Qingming' (ingresso especial ~20 CNY).",
+      "historical_context": "Construído para a Expo Xangai 2010 ('Coroa do Oriente') e convertido em sede do Museu de Arte de Xangai (China Art Museum) em outubro de 2012.",
+      "why_visit": "Arquitetura icônica de monumentalidade contemporânea chinesa em Pudong com vastas galerias gratuitas de arte moderna e história visual do século XX.",
+      "personal_relevance": null,
+      "highlights": [
+        "Edifício-ícone da Expo 2010 em forma de consolo dougong vermelho (He Jingtang, 69 m)",
+        "Galerias permanentes gratuitas de arte moderna e gravura chinesa",
+        "Acesso direto pelo Metrô Linha 8 (Estação China Art Museum saída 3)"
+      ],
+      "categories": [
+        "art",
+        "architecture",
+        "politics",
+        "urbanism"
+      ],
+      "tags": [
+        "museum",
+        "中华艺术宫",
+        "Expo-2010",
+        "Pudong",
+        "Shanghai"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3.5,
+        "deep_dive": 5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": "https://www.artmuseumonline.org/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Programa indoor confortável no inverno de Xangai; combinável de metrô com o World Expo Museum (SH-827) na margem oposta."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.artmuseumonline.org/",
+          "title": "中华艺术宫（上海美术馆）官方网站 — 常设展免费预约与开放时间",
+          "publisher": "China Art Museum, Shanghai",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 205 Shangnan Road, Pudong (Metrô Linha 8 China Art Museum saída 3 ou Linha 7 Yaohua Rd saída 1). Reserva gratuita pelo WeChat 上海美术馆 中华艺术宫 (levar passaporte).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GD-825",
+      "name": {
+        "pt": "Sea World Culture and Arts Center & Design Society (Fumihiko Maki · Shekou)",
+        "en": "Sea World Culture and Arts Center (SWCAC) & Design Society",
+        "zh": "深圳海上世界文化艺术中心（设计互联）",
+        "pinyin": "Shēnzhèn Hǎishàng Shìjiè Wénhuà Yìshù Zhōngxīn"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "GD",
+      "city_id": "shenzhen",
+      "base_city_id": "shenzhen",
+      "parent_id": null,
+      "summary": "Centro de design e arte contemporânea à beira-mar em Shekou (Shenzhen) projetado pelo mestre japonês Fumihiko Maki (Prêmio Pritzker), com três volumes em balanço voltados para a montanha, a cidade e a Baía de Shenzhen/Hong Kong, abrigando a Galeria de Design (parceria com o V&A de Londres) e o Museu da Reforma de Shekou.",
+      "description": "Em acesso público gratuito todos os dias até as 22h (incluindo o jardim suspenso panorâmico na cobertura), o SWCAC articula arquitetura modernista luminosa, exposições internacionais de design industrial/digital, teatro à beira-mar e a memória histórica da Zona Industrial de Shekou — o laboratório pioneiro de 1979 da abertura econômica chinesa.",
+      "historical_context": "Inaugurado em dezembro de 2017 como primeira obra de Fumihiko Maki na China, em parceria entre a China Merchants (Shekou) e o Victoria and Albert Museum (Londres).",
+      "why_visit": "Combina arquitetura Pritzker à beira-mar, curadoria internacional de design/tecnologia e o berço histórico de 1979 da reforma econômica de Shenzhen.",
+      "personal_relevance": null,
+      "highlights": [
+        "Projeto à beira-mar de Fumihiko Maki (Pritzker) com terraço público gratuito voltado para Hong Kong",
+        "Design Society: exposições de design industrial, mídia e parceria com o V&A Museum",
+        "Acesso direto pelo Metrô de Shenzhen Linhas 2/12 (Estação Sea World saída A)"
+      ],
+      "categories": [
+        "architecture",
+        "art",
+        "technology",
+        "urbanism"
+      ],
+      "tags": [
+        "cultural_space",
+        "海上世界文化艺术中心",
+        "Fumihiko-Maki",
+        "Shekou",
+        "Shenzhen"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 115,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Edifício e áreas públicas: diariamente 10h–22h; galerias expositivas: seg–sex 10h–19h (última entrada 18h30), sáb–dom 10h–21h (última entrada 20h30).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Aberto todos os dias da semana (incluindo segundas-feiras!); brisa marítima agradável em fevereiro em Shekou."
+        ],
+        "best_time": "Fim de tarde nas galerias seguido do pôr do sol no terraço panorâmico sobre a baía.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "深圳海上世界文化艺术中心 — 免费公共空间与展厅开放时间及票价",
+          "publisher": "Shenzhen Bendibao / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: nº 1187 Wanghai Road, Shekou, Nanshan (Metrô Linha 2/12 Estação Sea World saída A). Prédio e exposições permanentes de Shekou gratuitos; passe de exposições especiais ~90–115 CNY.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HB-818",
+      "name": {
+        "pt": "Torre da Garça Amarela Noturna ('Noite na Torre da Garça Amarela')",
+        "en": "Yellow Crane Tower Night Light Show ('Night on Yellow Crane Tower')",
+        "zh": "武汉《夜上黄鹤楼》夜间沉浸式光影演艺",
+        "pinyin": "Wǔhàn Yèshàng Huánghèlóu"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "HB",
+      "city_id": "wuhan",
+      "base_city_id": "wuhan",
+      "parent_id": null,
+      "summary": "Experiência noturna imersiva de projeção mapeada (projection mapping), dramaturgia e observação panorâmica do skyline iluminado do rio Yangtzé na lendária Torre da Garça Amarela (Colina da Serpente, Wuchang), celebrada há 1.800 anos por poetas Tang como Cui Hao e Li Bai.",
+      "description": "Em turno noturno independente do acesso diurno (19h30–22h00), combina projeções arquitetônicas de altíssima resolução sobre a fachada de cinco pavimentos (reconstruída em 1985), cenas teatrais nos pátios e a subida ao topo da torre para contemplar a Ponte do Yangtzé de 1957 (HB-810) e o espetáculo de luzes nas duas margens do rio.",
+      "historical_context": "Fundada originalmente em 223 d.C. como torre de vigia militar do Reino de Wu; a estrutura atual de 51,4 m foi inaugurada em 1985 a ~1 km do sítio original ocupado pela cabeceira da Ponte do Yangtzé.",
+      "why_visit": "Transforma o monumento clássico de Wuhan em experiência audiovisual noturna com vista privilegiada sobre a Ponte do Yangtzé (HB-810) e a megalópole iluminada.",
+      "personal_relevance": null,
+      "highlights": [
+        "Projeção mapeada monumental sobre a Torre da Garça Amarela e cenas noturnas nos pátios",
+        "Vista panorâmica noturna da Ponte do Yangtzé (HB-810) e do show de luzes das margens de Wuhan",
+        "ALERTA: ingresso noturno (120–150 CNY) é totalmente separado do ingresso diurno (70 CNY)"
+      ],
+      "categories": [
+        "night",
+        "architecture",
+        "theater",
+        "photography",
+        "urbanism"
+      ],
+      "tags": [
+        "architectural_complex",
+        "夜上黄鹤楼",
+        "Wuhan",
+        "projection-mapping",
+        "Yangtze"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 2.5,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 120,
+        "maximum": 150,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Sessão noturna: 19h30 às 22h00 (última entrada ~21h30–21h50; subida à torre liberada em turnos após 20h00 fora dos minutos de projeção).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Noite fria e ventosa no topo da Colina da Serpente em fevereiro; levar agasalho corta-vento."
+        ],
+        "best_time": "Segunda a quinta-feira (tarifa mais baixa ~120 CNY e menos multidão que sexta/sábado ~150 CNY).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.bendibao.com/",
+          "title": "武汉《夜上黄鹤楼》演出时间、门票价格与日夜不互通说明",
+          "publisher": "Wuhan Bendibao / Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "highlights"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Metrô Linha 5 Estação Yellow Crane Tower (司门口黄鹤楼站). Ingresso diurno (70 CNY) NÃO dá acesso à sessão noturna.",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SX-813",
+      "name": {
+        "pt": "Grutas de Tianlongshan e Museu Digital do Retorno das Esculturas (Taiyuan)",
+        "en": "Tianlongshan Grottoes & Digital Restoration Museum (Taiyuan)",
+        "zh": "太原天龙山石窟与国宝回归数字博物馆",
+        "pinyin": "Tàiyuán Tiānlóngshān Shíkū"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "SX",
+      "city_id": "taiyuan",
+      "base_city_id": "taiyuan",
+      "parent_id": null,
+      "summary": "Complexo rupestre budista das dinastias Wei Oriental, Qi do Norte e Tang (séculos VI–VIII) nos penhascos de Taiyuan — tristemente famoso pelo saque maciço nos anos 1920, hoje transformado em caso mundial pioneiro de reconstrução digital 3D e repatriação patrimonial (com a cabeça original do Buda da Gruta 8 devolvida em 2020), alcançado por um espetacular viaduto helicoidal de montanha.",
+      "description": "Unindo engenharia rodoviária cênica ('a estrada sobre as nuvens' em viaduto circular de aço nas encostas), 25 cavernas esculpidas em arenito e o Museu Digital de Tianlongshan (que escaneou a laser mais de 100 cabeças e estátuas dispersas em 29 museus internacionais para reunificá-las virtualmente em seus nichos originais), oferece uma lição dupla de arqueologia, ética patrimonial e visão computacional 3D.",
+      "historical_context": "Escavadas entre 534 e 755 d.C. perto da antiga capital de Jinyang (Taiyuan); a cabeça de Buda da Gruta 8 tornou-se a centésima relíquia repatriada à China em 2020.",
+      "why_visit": "Cruza escultura rupestre Tang de altíssima delicadeza, reconstrução digital 3D de patrimônio disperso e engenharia de viaduto de montanha a ~30 min do Templo Jinci (SX-810).",
+      "personal_relevance": null,
+      "highlights": [
+        "25 grutas budistas (séc. VI–VIII) e Museu Digital 3D reunificando esculturas de 29 museus do mundo",
+        "Cabeça original do Buda da Gruta 8 repatriada em 2020 exposta no Pavilhão do Tesouro Nacional",
+        "Acesso pelo impressionante viaduto rodoviário helicoidal na montanha (ônibus turístico 4 CNY desde Jinci SX-810)"
+      ],
+      "categories": [
+        "archaeology",
+        "buddhism",
+        "technology",
+        "engineering",
+        "mountains"
+      ],
+      "tags": [
+        "archaeological_site",
+        "天龙山石窟",
+        "Taiyuan",
+        "3D",
+        "Tang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente, ~8h30/9h00 às 17h00.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Montanha fria e sujeita a neve/gelo em fevereiro — verificar condições da estrada panorâmica no dia; ônibus local nº 1 sai do Portão Norte de Jinci (SX-810) por 4 CNY."
+        ],
+        "best_time": "Manhã em dia claro, combinando no mesmo dia com o Templo Jinci (SX-810).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.qunar.com/",
+          "title": "太原天龙山石窟与国宝馆 — 门票（50元）、开放时间与晋祠观光1号线交通",
+          "publisher": "Reference",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso adulto ~50 CNY + ônibus local desde o estacionamento P3 do Portão Norte de Jinci (4 CNY).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HK-816",
+      "name": {
+        "pt": "Tai Kwun · Antiga Delegacia Central, Prisão Victoria e Cubo JC Contemporary (Herzog & de Meuron)",
+        "en": "Tai Kwun — Centre for Heritage and Arts",
+        "zh": "香港大館（中區警署建築群與賽馬會藝方）",
+        "pinyin": "Xiānggǎng Dàguǎn"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "HK",
+      "city_id": "hong-kong",
+      "base_city_id": "hong-kong",
+      "parent_id": null,
+      "summary": "Reconversão patrimonial premiada pela UNESCO do antigo complexo colonial de segurança e justiça de Hong Kong (Delegacia Central, Magistratura e Prisão Victoria, 1841–2006) no coração de Central, acrescida por dois volumes contemporâneos de blocos de alumínio fundido assinados por Herzog & de Meuron (JC Contemporary e JC Cube).",
+      "description": "Em 16 edifícios históricos vitorianos e eduardianos preservados (incluindo celas originais da Prisão Victoria, o Pátio de Paradas e galerias de história carcerária/jurídica) contrapostos à fachada brutalista-metálica de alumínio reciclado do centro de arte contemporânea JC Contemporary, funciona gratuitamente todos os dias das 8h às 23h como o grande pátio cívico-cultural de Central.",
+      "historical_context": "Complexo jurídico-penal ativo entre 1841 e 2006 (onde Ho Chi Minh chegou a ficar detido em 1931); restaurado e reaberto em 2018 com intervenção contemporânea de Herzog & de Meuron (Prêmio UNESCO Ásia-Pacífico de Excelência 2019).",
+      "why_visit": "Referência mundial em diálogo entre restauro patrimonial de infraestrutura estatal/carcerária e arquitetura contemporânea em alumínio fundido — gratuito e no coração de Central.",
+      "personal_relevance": null,
+      "highlights": [
+        "16 edifícios históricos preservados (Prisão Victoria, Magistratura e Delegacia Central de 1841–1919)",
+        "JC Contemporary (Herzog & de Meuron): bloco escultórico de alumínio fundido reciclado para arte contemporânea",
+        "Acesso gratuito diário das 8h às 23h (galerias de arte terça a domingo, 11h–19h)"
+      ],
+      "categories": [
+        "architecture",
+        "art",
+        "politics",
+        "urbanism",
+        "night"
+      ],
+      "tags": [
+        "cultural_space",
+        "大館",
+        "Tai-Kwun",
+        "Herzog-de-Meuron",
+        "Central"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "HKD",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Complexo e pátios: diariamente 8h–23h; galerias JC Contemporary: terça a domingo, 11h–19h; exposições patrimoniais: diariamente 11h–19h.",
+        "closed_days": [
+          "segunda-feira apenas para as galerias JC Contemporary (pátios e patrimônio abrem diariamente)"
+        ],
+        "reservation_required": false,
+        "reservation_url": "https://www.taikwun.hk/",
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Excelente tanto de dia (galerias e celas históricas) quanto à noite (pátios iluminados e concertos/projeções ao ar livre)."
+        ],
+        "best_time": "Terça a domingo à tarde (15h–19h), ficando para a iluminação noturna do Pátio da Prisão.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.taikwun.hk/",
+          "title": "Tai Kwun — Opening Hours & Free General Admission",
+          "publisher": "Tai Kwun Centre for Heritage and Arts",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 10 Hollywood Road, Central (acesso direto pela Escada Rolante Central–Mid-Levels / MTR Central saída D2).",
+        "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-171",
+      "origin": "BJ-853",
+      "target": "BJ-851",
+      "kind": "same_theme",
+      "note": "Ambos exploram a física acústica imperial da dinastia Ming (o Sino Yongle de 1420 no Templo do Grande Sino e o Muro do Eco no Templo do Céu)."
+    },
+    {
+      "id": "rel-gem02-172",
+      "origin": "SH-830",
+      "target": "SH-827",
+      "kind": "complements",
+      "note": "Os dois legados museológicos diretos da Expo Xangai 2010: o antigo Pavilhão da China (Pudong) e o World Expo Museum (Huangpu)."
+    },
+    {
+      "id": "rel-gem02-173",
+      "origin": "SX-813",
+      "target": "SX-810",
+      "kind": "nearby",
+      "note": "Ligados diretamente pelo ônibus local nº 1 desde o Portão Norte de Jinci (4 CNY), compondo um dia extraordinário em Taiyuan."
+    },
+    {
+      "id": "rel-gem02-174",
+      "origin": "HK-816",
+      "target": "HK-811",
+      "kind": "same_theme",
+      "note": "As duas maiores referências de reconversão patrimonial contemporânea de Hong Kong: o complexo prisional-jurídico Tai Kwun e as fiações industriais The Mills."
+    },
+    {
+      "id": "rel-gem02-175",
+      "origin": "HB-818",
+      "target": "HB-810",
+      "kind": "nearby",
+      "note": "A Torre da Garça Amarela ergue-se diretamente acima da cabeceira leste da Ponte do Yangtzé (HB-810), oferecendo a melhor vista noturna da ponte."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-heritage-adaptive-reuse",
+      "name": "Reconversão patrimonial e arquitetura contemporânea de referência",
+      "kind": "thematic",
+      "members": [
+        "HK-816",
+        "HK-811",
+        "SH-829",
+        "SH-816",
+        "GD-825",
+        "ZJ-815"
+      ]
+    }
+  ]
+}

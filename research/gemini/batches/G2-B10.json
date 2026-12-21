@@ -1,0 +1,840 @@
+{
+  "cities": [
+    {
+      "id": "jiaozuo",
+      "name": "Jiaozuo (Wenxian / Chenjiagou)",
+      "zh": "焦作温县陈家沟",
+      "region_id": "HA"
+    },
+    {
+      "id": "tianshui",
+      "name": "Tianshui",
+      "zh": "天水",
+      "region_id": "GS"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "CQ-811",
+      "name": {
+        "pt": "Grande Salão do Povo de Chongqing (1954)",
+        "en": "Great Hall of the People, Chongqing",
+        "zh": "重庆人民大礼堂",
+        "pinyin": "Chóngqìng Rénmín Dàlǐtáng"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Obra-prima do modernismo socialista com forma nacional (1951–1954), combinando cúpula de grande vão em treliça de aço sem pilares centrais com silhueta inspirada no Templo do Céu.",
+      "description": "Em Yuzhong, observe primeiro o volume monumental a partir da Praça do Povo (acesso livre 24h, especialmente impactante com iluminação noturna) e depois entre no auditório de 65 metros de altura total (ingresso simbólico de 8 CNY). Projetado por Zhang Jiade sob condições severas de escassez de guindastes no pós-guerra — erguido com andaimes de bambu e casca metálica treliçada —, o edifício é um marco da arquitetura política dos primeiros anos da República Popular da China.",
+      "historical_context": "Iniciado em junho de 1951 e concluído em abril de 1954 por iniciativa da administração do Sudoeste (Deng Xiaoping, Liu Bocheng, He Long), foi tombado como Sítio Histórico e Cultural Nacional Protegido e citado internacionalmente na história da arquitetura moderna chinesa.",
+      "why_visit": "Permite estudar ao vivo o debate arquitetônico dos anos 1950 na China ('conteúdo socialista, forma nacional') e sua engenharia de grande vão com recursos limitados.",
+      "personal_relevance": null,
+      "highlights": [
+        "Cúpula de 65 m em treliça espacial de aço erguida entre 1951 e 1954 com andaimes de bambu",
+        "Síntese de engenharia moderna socialista com vocabulário arquitetônico imperial",
+        "Praça do Povo aberta 24h e entrada interna acessível (8 CNY)"
+      ],
+      "categories": [
+        "architecture",
+        "communism",
+        "politics",
+        "engineering",
+        "night",
+        "photography"
+      ],
+      "tags": [
+        "architectural_complex",
+        "重庆人民大礼堂",
+        "1954",
+        "Chongqing"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 8,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Interior: 8h às 18h (última entrada 17h30; sujeito a fechamento temporário em sessões políticas ou espetáculos); praça externa 24h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Acessível o ano todo; em frente situa-se o Museu das Três Gargantas de Chongqing."
+        ],
+        "best_time": "Fim de tarde para visitar o interior e permanecer na praça para a iluminação noturna.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Hall_of_the_People_(Chongqing)",
+          "title": "Great Hall of the People (Chongqing) - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso interno de referência: 8 CNY; praça externa gratuita.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "SH-814",
+      "name": {
+        "pt": "Centro de Exposições de Xangai · Antigo Palácio da Amizade Sino-Soviética (1955)",
+        "en": "Shanghai Exhibition Center (Former Sino-Soviet Friendship Building)",
+        "zh": "上海展览中心（中苏友好大厦）",
+        "pinyin": "Shànghǎi Zhǎnlǎn Zhōngxīn (Zhōng-Sū Yǒuhǎo Dàshà)"
+      },
+      "entity_type": "architectural_complex",
+      "region_id": "SH",
+      "city_id": "shanghai",
+      "base_city_id": "shanghai",
+      "parent_id": null,
+      "summary": "O maior monumento da arquitetura clássica stalinista preservado em Xangai (1955), com torre dourada, colunatas simétricas e grande abóbada central em Jing'an.",
+      "description": "Na Yan'an Middle Road nº 1000 (próximo à estação Jing'an Temple), a remoção recente das grades perimetrais permite caminhar livremente diante da praça frontal e ler a composição monumental neoclássica soviética de 1955 — coroada por uma agulha metálica dourada de 110 metros. O interior não opera como museu turístico avulso, mas pode ser visitado comprando ingresso ou fazendo credenciamento em exposições de arte, design ou feiras abertas ao público realizadas no espaço.",
+      "historical_context": "Construído entre 1954 e 1955 como Palácio da Amizade Sino-Soviética (中苏友好大厦) com projeto liderado por arquitetos soviéticos (Sergey Andreyev) sobre o antigo terreno dos Jardins Hardoon, marcou a presença simbólica da aliança sino-soviética na Guerra Fria em Xangai.",
+      "why_visit": "Contraste arquitetônico máximo com o concreto contemporâneo de West Bund (SH-802) e com o estilo nacional de Chongqing (CQ-811) construídos praticamente no mesmo ano (1954–1955).",
+      "personal_relevance": null,
+      "highlights": [
+        "Arquitetura monumental stalinista de 1955 com torre dourada de 110 m e colunatas simétricas",
+        "Praça externa aberta sem grades para leitura arquitetônica e fotografia urbana",
+        "Interior acessível durante feiras e exposições culturais sediadas no edifício"
+      ],
+      "categories": [
+        "architecture",
+        "cold_war",
+        "communism",
+        "politics",
+        "urbanism",
+        "photography"
+      ],
+      "tags": [
+        "architectural_complex",
+        "上海展览中心",
+        "中苏友好大厦",
+        "Jing'an"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1.5,
+        "deep_dive": 2.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Praça externa aberta diariamente; interior acessível apenas conforme calendário de exposições e feiras.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Verificar em fevereiro de 2027 se há exposição aberta ao público no salão central para acesso interno."
+        ],
+        "best_time": "Fim de tarde ou noite iluminada.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Exhibition_Center",
+          "title": "Shanghai Exhibition Center - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 1000 Yan'an Middle Road, Jing'an (静安区延安中路1000号). Metrô Linhas 2 ou 7 até Jing'an Temple.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "CQ-812",
+      "name": {
+        "pt": "Hongyadong e Paisagem Noturna Vertical da Ponte Qiansimen",
+        "en": "Hongyadong Cliffside Complex and Qiansimen Bridge Nightscape",
+        "zh": "重庆洪崖洞与千厮门大桥夜景",
+        "pinyin": "Chóngqìng Hóngyádòng yǔ Qiānsīmén Dàqiáo Yèjǐng"
+      },
+      "entity_type": "urban_landscape",
+      "region_id": "CQ",
+      "city_id": "chongqing",
+      "base_city_id": "chongqing",
+      "parent_id": null,
+      "summary": "Estrutura comercial de 11 andares empilhada em um penhasco de 75 metros sobre o rio Jialing — onde o 1º e o 11º andares dão ambos para a rua — compondo o arquétipo do urbanismo vertical cyberpunk de Chongqing.",
+      "description": "Em vez de ficar preso apenas nas galerias comerciais lotadas do interior, leia Hongyadong como experimento topográfico extremo: entre pelo 11º andar (Cangbai Road) e desça até o 1º andar (Jialing Binjiang Road) para experimentar a cidade tridimensional sem 'térreo único'. Depois, atravesse a pé a Ponte Estaiada Qiansimen (千厮门大桥) ou desça à margem oposta (Grande Teatro de Chongqing) para observar a iluminação noturna de inverno (acesa entre 18h–18h30 e 23h) fundindo palafitas reinterpretadas (吊脚楼), viadutos, monotrilho e arranha-céus na névoa fluvial.",
+      "historical_context": "Inaugurado em 2006 no sítio de uma antiga porta fluvial e encosta de casas sobre palafitas (diaojiaolou) de Yuzhong, o complexo tornou-se o ícone global da estética urbana vertical e cyberpunk de Chongqing.",
+      "why_visit": "Materializa o urbanismo multinível e a fotografia noturna cyberpunk de Chongqing em diálogo direto com o monotrilho de Liziba (CQ-002) e o teleférico (CQ-004).",
+      "personal_relevance": null,
+      "highlights": [
+        "Edificação de 11 andares em penhasco onde o 1º e o 11º pisos são ambos nível de rua",
+        "Vista panorâmica noturna a partir da Ponte Qiansimen e da margem do Grande Teatro",
+        "Iluminação de inverno acesa mais cedo (18h–18h30 às 23h) sob a neblina do Jialing"
+      ],
+      "categories": [
+        "urbanism",
+        "night",
+        "photography",
+        "architecture",
+        "popular"
+      ],
+      "tags": [
+        "urban_landscape",
+        "洪崖洞",
+        "千厮门大桥",
+        "cyberpunk",
+        "Chongqing"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Áreas externas 24h; iluminação noturna no inverno tipicamente das 18h–18h30 às 23h; lojas internas 9h–23h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "No inverno de fevereiro a iluminação liga mais cedo (~18h–18h30); durante o Festival da Primavera pode haver controle gratuito de reserva por lotação e fechamento de tráfego na Ponte Qiansimen para pedestres."
+        ],
+        "best_time": "Hora azul (18h30–19h30) na Ponte Qiansimen ou após 21h30 para evitar o pico extremo de multidão.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hongya_Cave",
+          "title": "Hongya Cave - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Gratuito; em feriados nacionais (Festival da Primavera), conferir exigência de reserva gratuita por QR code para entrada no interior do edifício.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HA-811",
+      "name": {
+        "pt": "Chenjiagou · Berço do Taijiquan e Museu do Taijiquan da China",
+        "en": "Chenjiagou Village and China Taijiquan Museum",
+        "zh": "陈家沟与中国太极拳博物馆",
+        "pinyin": "Chénjiāgōu yǔ Zhōngguó Tàijíquán Bówùguǎn"
+      },
+      "entity_type": "cultural_complex",
+      "region_id": "HA",
+      "city_id": "jiaozuo",
+      "base_city_id": "zhengzhou",
+      "parent_id": null,
+      "summary": "Aldeia ancestral do clã Chen em Wenxian (Henan), reconhecida como o berço histórico do estilo Chen de Taijiquan no século XVII, reunindo o Templo Ancestral, escolas vivas e o Museu do Taijiquan da China.",
+      "description": "Em Wenxian (Jiaozuo), a aldeia de Chenjiagou reúne o Salão Ancestral do Taijiquan (太极拳祖祠), o Museu do Taijiquan da China (que documenta linhagens, tratados clássicos de biomecânica e respiração, armas tradicionais e a difusão global dos estilos Chen, Yang, Wu e Sun) e pátios de escolas ativas onde praticantes treinam rotinas e empurrar-mãos (tuishou).",
+      "historical_context": "A historiografia marcial atribui ao general retirado Chen Wangting (século XVII, transição Ming–Qing) a sistematização das rotinas originais de Taijiquan em Chenjiagou; em 2020, o Taijiquan foi inscrito pela UNESCO como Patrimônio Cultural Imaterial da Humanidade.",
+      "why_visit": "Completa o triângulo essencial das artes marciais chinesas no atlas junto a Shaolin (HA-008), Wudang (HB-005) e Foshan/Wing Chun (GD-006).",
+      "personal_relevance": null,
+      "highlights": [
+        "Berço histórico documentado do estilo Chen de Taijiquan (século XVII)",
+        "Museu do Taijiquan da China e Salão Ancestral do clã Chen",
+        "Escolas marciais ativas com prática cotidiana em Wenxian"
+      ],
+      "categories": [
+        "martial_arts",
+        "philosophy",
+        "taoism",
+        "popular",
+        "society"
+      ],
+      "tags": [
+        "cultural_complex",
+        "陈家沟",
+        "太极拳",
+        "Wenxian",
+        "Henan"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 30,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente, referência 8h às 17h30 (última entrada 17h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno frio e seco na planície do Rio Amarelo em fevereiro; verificar horários de demonstrações marciais ao ar livre."
+        ],
+        "best_time": "Manhã para observar treinos matinais nas escolas e visitar o museu.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chen-style_tai_chi",
+          "title": "Chen-style tai chi - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Ingresso de referência: 30 a 40 CNY (inclui Salão Ancestral e Museu do Taijiquan).",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-822",
+      "name": {
+        "pt": "Teatro Zhengyici (1688) e Guilda Huguang · Palcos Históricos de Ópera de Pequim e Kunqu",
+        "en": "Zhengyici Peking Opera Theatre (1688) and Huguang Guild Hall",
+        "zh": "正乙祠戏楼与湖广会馆",
+        "pinyin": "Zhèngyǐcí Xìlóu yǔ Húguǎng Huìguǎn"
+      },
+      "entity_type": "theater",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Os dois palcos históricos de madeira mais emblemáticos de Pequim — Zhengyici (1688, o mais antigo teatro fechado de madeira preservado na China) e a Guilda Huguang (1807) — com encenações vivas de ópera Kunqu e Ópera de Pequim.",
+      "description": "Em Xicheng, o Teatro Zhengyici (220 Qianmen Xiheyan Street, 1688) preserva um palco de madeira pura de dois andares com acústica natural desenhada sem amplificação eletrônica — hoje aberto mediante ingresso de espetáculo noturno (19h30, com repertório regular de Kunqu e Ópera de Pequim como 'O Pavilhão das Peônias' e tributos a Mei Lanfang). Nas proximidades, a Guilda Huguang (3 Hufang Road, 1807) oferece também um museu diurno da ópera de Pequim e sessões noturnas de ópera, teatro e xiangsheng.",
+      "historical_context": "Construído em 1688 sob o imperador Kangxi (Qing) como guilda de banqueiros de Zhejiang, Zhengyici testemunhou a própria formação da Ópera de Pequim no século XIX e apresentações históricas de Mei Lanfang; a Guilda Huguang (1807) foi a primeira casa de ópera histórica restaurada como museu teatral na China.",
+      "why_visit": "Experiência acústica e arquitetônica insubstituível de teatro tradicional chinês em palco de madeira seiscentista, muito mais íntima e autêntica que grandes teatros modernos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Teatro Zhengyici (1688): palco fechado de madeira mais antigo preservado da China",
+        "Espetáculos noturnos de ópera Kunqu e Ópera de Pequim com acústica natural",
+        "Guilda Huguang (1807): museu diurno da Ópera de Pequim e palco histórico em Xicheng"
+      ],
+      "categories": [
+        "theater",
+        "music",
+        "architecture",
+        "imperial",
+        "night",
+        "art"
+      ],
+      "tags": [
+        "theater",
+        "正乙祠戏楼",
+        "湖广会馆",
+        "Kunqu",
+        "Ópera de Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 280,
+        "maximum": 880,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Zhengyici: acesso vinculado a espetáculos noturnos (tipicamente 19h30); Huguang: museu diurno 9h–16h/17h (fechado segundas) e espetáculos noturnos às 19h30–20h.",
+        "closed_days": [
+          "segunda-feira (museu diurno de Huguang; conferir agenda de Zhengyici)"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Espetáculos internos ideais para noites frias de fevereiro em Pequim; comprar ingressos com antecedência devido à lotação reduzida do teatro histórico."
+        ],
+        "best_time": "Noite (19h30) em Zhengyici para assistir a ópera Kunqu ou Ópera de Pequim.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zhengyici_Peking_Opera_Theatre",
+          "title": "Zhengyici Peking Opera Theatre - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Zhengyici não vende ingresso somente para visita arquitetônica: a entrada exige bilhete de espetáculo (faixa de referência 280 a 880 CNY conforme assento/camarote).",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "GS-811",
+      "name": {
+        "pt": "Grutas de Maijishan em Tianshui",
+        "en": "Maijishan Grottoes",
+        "zh": "麦积山石窟",
+        "pinyin": "Màijīshān Shíkū"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "GS",
+      "city_id": "tianshui",
+      "base_city_id": "tianshui",
+      "parent_id": null,
+      "summary": "Uma das Quatro Grandes Grutas Budistas da China, escavada em uma falésia cônica vertical de conglomerado vermelho em Tianshui, célebre pelas passarelas aéreas vertiginosas e milhares de esculturas de argila Wei do Norte e Song.",
+      "description": "Em Tianshui (extremo leste de Gansu, na rota entre Xi'an e Lanzhou), suba as passarelas metálicas ancoradas a dezenas de metros de altura na parede quase vertical de Maijishan para observar nichos e mais de 7.000 esculturas de argila policromada e pedra — famosas pela delicadeza facial e pelo 'Sorriso Oriental' da Gruta 44. Ao comprar o ingresso, exigir o Bilhete Tipo A (80 CNY + 30 CNY ônibus interno), pois o Bilhete B (25 CNY) não dá acesso às passarelas das grutas.",
+      "historical_context": "Escavadas continuamente desde o final do século IV (Qin Posterior) até a dinastia Qing, as 194 grutas preservadas de Maijishan integram o Patrimônio Mundial da UNESCO 'Rotas da Seda: corredor Chang'an–Tianshan'.",
+      "why_visit": "Completa o quarteto máximo da escultura rupestre chinesa junto a Mogao (GS-001), Longmen (HA-005) e Yungang (SX-001), destacando-se pela engenharia de passarelas em penhasco e pela estatuária em argila.",
+      "personal_relevance": null,
+      "highlights": [
+        "194 grutas e mais de 7.000 esculturas de argila em penhasco cônico vertical",
+        "Passarelas suspensas ancoradas diretamente na falésia (exige Bilhete Tipo A)",
+        "Patrimônio Mundial da UNESCO no corredor leste da Rota da Seda"
+      ],
+      "categories": [
+        "buddhism",
+        "art",
+        "archaeology",
+        "geology",
+        "mountains",
+        "architecture"
+      ],
+      "tags": [
+        "archaeological_site",
+        "麦积山石窟",
+        "Tianshui",
+        "UNESCO",
+        "Rota da Seda"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 110,
+        "maximum": 110,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1º nov a 31 mar): 9h às 17h (última entrada 16h30).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Em fevereiro, verificar previsão de neve ou gelo: condições severas de congelamento podem fechar temporariamente as passarelas elevadas das grutas."
+        ],
+        "best_time": "Meio da manhã ao início da tarde em dia seco de inverno.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maijishan_Grottoes",
+          "title": "Maijishan Grottoes - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Custo combinado de referência: Bilhete Tipo A com passarelas (80 CNY) + ônibus interno obrigatório de 3 km em subida (30 CNY) = 110 CNY. Grutas especiais de proteção máxima cobram taxa adicional separada.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JX-810",
+      "name": {
+        "pt": "Parque Arqueológico do Marquês de Haihun (Tumba de Liu He, Dinastia Han)",
+        "en": "Nanchang Han Dynasty Haihunhou Ruins Park (Tomb of Liu He)",
+        "zh": "南昌汉代海昏侯国遗址公园",
+        "pinyin": "Nánchāng Hàndài Hǎihūnhóuguó Yízhǐ Gōngyuán"
+      },
+      "entity_type": "archaeological_site",
+      "region_id": "JX",
+      "city_id": "nanchang",
+      "base_city_id": "nanchang",
+      "parent_id": null,
+      "summary": "A tumba da dinastia Han Ocidental mais bem preservada já escavada na China — pertencente a Liu He, imperador deposto após 27 dias — reunindo 10 toneladas de moedas de bronze, centenas de peças de ouro maciço e lâminas de bambu confucionistas.",
+      "description": "Nos arredores de Nanchang, o parque combina o sítio escavado do complexo funerário de Liu He com um grande museu arqueológico que exibe o tesouro extraordinário recuperado entre 2011 e 2016: mais de 10.000 artefatos, incluindo ~10 toneladas de moedas wuzhu (cerca de 2 milhões de peças), 478 objetos de ouro (discos de ouro, cascos de cavalo e placas), sinos bianzhong, um biombo laqueado com o mais antigo retrato conhecido de Confúcio e mais de 5.000 lâminas de bambu com textos perdidos dos Analectos.",
+      "historical_context": "Liu He (92–59 a.C.) governou como imperador da dinastia Han Ocidental por apenas 27 dias antes de ser deposto por Huo Guang e rebaixado a Marquês de Haihun. Sua tumba escapou de saques por mais de dois milênios graças à elevação do lençol freático e desabamento da câmara, tornando-se uma das maiores descobertas arqueológicas do século XXI na China.",
+      "why_visit": "Reúne história política dramática da dinastia Han, metalurgia do ouro, numismática em escala industrial e filologia confucionista — aberto inclusive às segundas-feiras.",
+      "personal_relevance": null,
+      "highlights": [
+        "10 toneladas de moedas Han wuzhu e 478 artefatos de ouro maciço",
+        "Mais antigo retrato conhecido de Confúcio em biombo laqueado e 5.000 lâminas de bambu",
+        "Complexo funerário escavado in situ e aberto inclusive às segundas-feiras"
+      ],
+      "categories": [
+        "archaeology",
+        "ancient_history",
+        "imperial",
+        "confucianism",
+        "art",
+        "politics"
+      ],
+      "tags": [
+        "archaeological_site",
+        "海昏侯",
+        "Liu He",
+        "Nanchang",
+        "Han"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 4,
+        "deep_dive": 5.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 75,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Diariamente (inclusive segundas-feiras), 9h às 17h (última entrada 16h).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Museu interno aquecido com trajeto de veículo elétrico até o sítio da tumba; aberto inclusive às segundas-feiras (útil quando outros museus fecham)."
+        ],
+        "best_time": "Segunda-feira pela manhã (aproveitando que outros museus nacionais fecham às segundas).",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marquis_of_Haihun",
+          "title": "Marquis of Haihun - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "description",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifa: 60 CNY (ingresso) ou 75 CNY (ingresso + ônibus interno recomendado pela extensão do parque). Reserva via WeChat 海昏侯国遗址公园 ou plataformas como Trip.com/Klook.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-58",
+      "origin": "CQ-811",
+      "target": "SH-814",
+      "kind": "same_historical_period",
+      "note": "Compara duas respostas arquitetônicas opostas de 1954–1955: a 'forma nacional' chinesa em Chongqing e o neoclassicismo stalinista em Xangai."
+    },
+    {
+      "id": "rel-gem02-59",
+      "origin": "CQ-812",
+      "target": "CQ-002",
+      "kind": "same_theme",
+      "note": "Os dois ícones do urbanismo vertical tridimensional de Chongqing: a encosta de 11 andares de Hongyadong e o monotrilho atravessando o edifício de Liziba."
+    },
+    {
+      "id": "rel-gem02-60",
+      "origin": "HA-811",
+      "target": "HA-008",
+      "kind": "complements",
+      "note": "Em Henan, contrapõe a tradição marcial interna do Taijiquan em Chenjiagou à tradição externa budista de Shaolin."
+    },
+    {
+      "id": "rel-gem02-61",
+      "origin": "BJ-822",
+      "target": "JS-007",
+      "kind": "same_theme",
+      "note": "Conecta os palcos históricos vivos de Kunqu e Ópera de Pequim em Xicheng ao Museu Chinês da Ópera Kunqu em Suzhou."
+    },
+    {
+      "id": "rel-gem02-62",
+      "origin": "GS-811",
+      "target": "GS-001",
+      "kind": "same_theme",
+      "note": "Articula as grutas de argila em penhasco de Maijishan (Tianshui) às grutas pintadas de Mogao (Dunhuang) no corredor de Gansu."
+    },
+    {
+      "id": "rel-gem02-63",
+      "origin": "JX-810",
+      "target": "HN-001",
+      "kind": "same_historical_period",
+      "note": "Os dois grandes tesouros funerários preservados da dinastia Han Ocidental no vale do Yangtzé: Haihunhou (Nanchang) e Mawangdui (Changsha)."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-socialist-monuments",
+      "name": "Modernismo socialista e arquitetura política dos anos 1950",
+      "kind": "historical",
+      "members": [
+        "BJ-810",
+        "CQ-811",
+        "SH-814",
+        "HB-810"
+      ]
+    },
+    {
+      "id": "group-gem02-martial-arts-lineages",
+      "name": "Linhagens das artes marciais chinesas: Shaolin, Wudang, Taijiquan e Wing Chun",
+      "kind": "thematic",
+      "members": [
+        "HA-811",
+        "HA-008",
+        "HB-005",
+        "GD-006",
+        "LN-009"
+      ]
+    }
+  ]
+}

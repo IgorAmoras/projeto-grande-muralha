@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "HI-811",
+  "name": {
+    "pt": "Centro de Ciência Espacial de Wenchang (Espaçoporto Orbital de Hainan)",
+    "en": "Wenchang Space Science Center (Hainan)",
+    "zh": "文昌航天科普中心",
+    "pinyin": "Wénchāng Hángtiān Kēpǔ Zhōngxīn"
+  },
+  "entity_type": "museum",
+  "region_id": "HI",
+  "city_id": "wenchang",
+  "base_city_id": "haikou",
+  "parent_id": null,
+  "summary": "Centro público de divulgação aeroespacial a 200 m do portão do Espaçoporto Orbital de Wenchang (Hainan) — a alternativa aeroespacial mais acessível para portadores de passaporte estrangeiro na China, com modelos em escala 1:1 da estação espacial Tiangong e foguetes Longa Marcha.",
+  "description": "Localizado na cidade de Longlou (Wenchang, Hainan), o centro reúne pavilhões temáticos (Sky Pavilion, Tiangong Pavilion), módulos visitáveis em escala real da estação espacial chinesa, trajes espaciais e simuladores, permitindo a visitantes estrangeiros registrados com passaporte conhecer de perto o programa espacial chinês (diferente das bases militares fechadas do interior, como Xichang SC-819).",
+  "historical_context": "O Espaçoporto de Wenchang (inaugurado em 2014–2016) é a base costeira de baixa latitude da China para foguetes pesados Longa Marcha 5, missões lunares Chang'e, sonda marciana Tianwen-1 e módulos da estação espacial Tiangong.",
+  "why_visit": "Melhor ponto oficial acessível a estrangeiros para mergulhar na engenharia aeroespacial chinesa contemporânea (e eventualmente assistir a lançamentos das praias públicas vizinhas de Longlou), reforçando a cobertura de Hainan (`HI`).",
+  "personal_relevance": null,
+  "highlights": [
+    "Acesso permitido a visitantes estrangeiros com passaporte real-name (diferente de Xichang SC-819)",
+    "Modelos visitáveis em escala 1:1 dos módulos da estação espacial Tiangong e foguetes Longa Marcha",
+    "Atenção: pode sofrer fechamentos/controles de trânsito temporários em dias de lançamento orbital"
+  ],
+  "categories": [
+    "engineering",
+    "technology",
+    "science"
+  ],
+  "tags": [
+    "aeroespacial",
+    "tiangong",
+    "longa-marcha",
+    "hainan",
+    "wenchang"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 60,
+    "maximum": 100,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Diariamente, ~09:00/09:30–17:30 (última entrada 17:00); sujeito a alterações em janelas de lançamento.",
+    "closed_days": [
+      "possíveis fechamentos operacionais em dias de lançamento de foguetes"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Ano inteiro; clima tropical ameno em Hainan durante o inverno (fev–mar)."
+    ],
+    "best_time": "Checar calendário de lançamentos de Wenchang com antecedência (se houver lançamento, reservar hospedagem em Longlou cedo).",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.trip.com/",
+      "title": "Wenchang Space Science Center — Foreigner Access, Hours & Tickets",
+      "publisher": "Trip.com / Hainan Aerospace Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Alternativa aeroespacial aberta a estrangeiros em contraste com Xichang (SC-819); áreas internas das torres de lançamento seguem restritas."
+  ],
+  "active": true
+}

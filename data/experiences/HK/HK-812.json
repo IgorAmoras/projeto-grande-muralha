@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-812",
+  "name": {
+    "pt": "Museu Ferroviário de Hong Kong",
+    "en": "Hong Kong Railway Museum",
+    "zh": "香港鐵路博物館",
+    "pinyin": "Xiānggǎng Tiělù Bówùguǎn"
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Museu ferroviário ao ar livre instalado na antiga Estação de Tai Po Market (1913) da ferrovia Kowloon–Canton (KCR), com locomotiva diesel nº 51, carruagens históricas de madeira e sinalização mecânica.",
+  "description": "Ocupa o edifício original de 1913 em estilo tradicional chinês de telhado curvo e um pátio ferroviário de 6.500 m² com seis carruagens históricas (de 1911 a 1974), locomotiva diesel-elétrica de 1955, cabine de sinalização e exposição sobre a ligação férrea colonial e pós-1997 entre Hong Kong e Guangdong.",
+  "historical_context": "A Estação de Tai Po Market funcionou de 1913 a 1983 com a eletrificação da linha KCR, sendo tombada como monumento declarado e reaberta como museu público em 1985.",
+  "why_visit": "Mostra a evolução material da tração, sinalização e carros de passageiros na fronteira ferroviária entre Hong Kong e a China continental, com acesso gratuito e descomplicado.",
+  "personal_relevance": null,
+  "highlights": [
+    "Edifício original de 1913 da estação Tai Po Market com arquitetura tradicional chinesa",
+    "Locomotiva diesel nº 51 (Sir Alexander) e seis carros históricos acessíveis internamente",
+    "Cabine de sinalização mecânica e acervo histórico da Kowloon–Canton Railway"
+  ],
+  "categories": [
+    "transport",
+    "engineering",
+    "industry",
+    "architecture"
+  ],
+  "tags": [
+    "museum",
+    "香港鐵路博物館",
+    "Tai-Po",
+    "ferrovia",
+    "KCR"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 1.5,
+    "deep_dive": 2.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": "Segunda e quarta a domingo, 10h às 18h (véspera de Ano-Novo Lunar até 17h).",
+    "closed_days": [
+      "terça-feira, exceto feriados públicos",
+      "dois primeiros dias do Ano-Novo Lunar (06–07/02/2027)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Clima ameno e seco de fevereiro em Hong Kong é ideal para museu a céu aberto; fecha em 06–07/02/2027."
+    ],
+    "best_time": "Manhã de dia útil; combinável na mesma linha East Rail com a CUHK.",
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "url": "https://www.heritagemuseum.gov.hk/",
+      "title": "Hong Kong Railway Museum — Opening Hours and Free Admission (LCSD)",
+      "publisher": "Leisure and Cultural Services Department, HKSAR",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Endereço: 13 Shung Tak Street, Tai Po Market, New Territories (~10 min a pé da estação MTR Tai Po Market saída A2 ou Tai Wo saída B).",
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+  ],
+  "active": true
+}

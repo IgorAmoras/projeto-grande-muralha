@@ -11,5 +11,6 @@ generated: true
 - [[JS-005|Jardim do Mestre das Redes]]
 - [[JS-006|Museu da Seda de Suzhou]]
 - [[JS-007|Museu Chinês da Ópera Kunqu]]
+- [[JS-813|Museu de Suzhou · Sede Projetada por I. M. Pei]]
 
 [[Portal|Voltar ao início]]

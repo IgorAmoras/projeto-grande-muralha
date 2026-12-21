@@ -13,5 +13,7 @@ Do sopé das montanhas Helan ao deserto de Tengger, a arqueologia dos tangutes e
 - [[NX-003|Garganta de Qingtongxia e as 108 estupas]]
 - [[NX-004|Shapotou e a engenharia de fixação das dunas]]
 - [[NX-005|Festival dos Picos de Gelo de Helan]]
+- [[NX-810|Museu de Ningxia (Rota da Seda, Reino Tangute Xia Ocidental e Cultura Hui)]]
+- [[NX-811|Estúdio de Cinema Ocidental de Zhenbeibu (Cenário de 'Sorgo Vermelho' em Fortalezas Ming-Qing)]]
 
 [[Portal|Voltar ao início]]

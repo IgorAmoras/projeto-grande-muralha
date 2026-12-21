@@ -1,0 +1,827 @@
+{
+  "cities": [
+    {
+      "id": "changbaishan",
+      "name": "Changbaishan (Erdaobaihe)",
+      "zh": "长白山（二道白河）",
+      "region_id": "JL"
+    },
+    {
+      "id": "wudalianchi",
+      "name": "Wudalianchi",
+      "zh": "五大连池",
+      "region_id": "HL"
+    }
+  ],
+  "experiences": [
+    {
+      "schema_version": "1.0",
+      "id": "GD-813",
+      "name": {
+        "pt": "Museu da Gastronomia de Shunde e Jardim Clássico Qinghui",
+        "en": "Shunde Gastronomy Museum and Qinghui Garden",
+        "zh": "顺德美食博物馆与清晖园",
+        "pinyin": "Shùndé Měishí Bówùguǎn yǔ Qīnghuīyuán"
+      },
+      "entity_type": "cultural_complex",
+      "region_id": "GD",
+      "city_id": "foshan",
+      "base_city_id": "foshan",
+      "parent_id": null,
+      "summary": "Em Shunde (Foshan), Cidade Criativa da Gastronomia pela UNESCO e berço técnico da alta cozinha cantonesa, o museu gratuito da gastronomia articula-se ao Jardim Qinghui da dinastia Ming.",
+      "description": "Em Daliang (acesso pela Linha 3 do metrô de Foshan), combine o Museu da Gastronomia de Shunde (gratuito, terça a domingo 10h–18h) — que documenta a antropologia alimentar do delta do Rio das Pérolas, técnicas de corte de peixe de água doce (yusheng), laticínios de búfala (leite de pele dupla / 双皮奶) e fogões de wok — com o vizinho Jardim Qinghui (清晖园, um dos Quatro Grandes Jardins de Guangdong, 15 CNY) e os restaurantes tradicionais da rua Huagai.",
+      "historical_context": "O sistema ecológico tradicional de tanques de peixes e amoreiras (桑基鱼塘) do delta em Shunde gerou uma das tradições culinárias mais técnicas da China, reconhecida pela UNESCO em 2014.",
+      "why_visit": "Aprofunda a antropologia alimentar e a ecologia agrícola por trás da culinária cantonesa, longe dos roteiros turísticos genéricos.",
+      "personal_relevance": null,
+      "highlights": [
+        "Museu da Gastronomia de Shunde (gratuito): técnicas cantonesas e ecologia do delta",
+        "Jardim Qinghui (dinastia Ming/Qing, um dos Quatro Grandes Jardins de Guangdong)",
+        "Cozinha tradicional de Shunde (leite de búfala duplo, peixes de rio e dim sum)"
+      ],
+      "categories": [
+        "food",
+        "daily",
+        "architecture",
+        "society",
+        "markets"
+      ],
+      "tags": [
+        "cultural_complex",
+        "顺德美食博物馆",
+        "清晖园",
+        "Shunde",
+        "UNESCO"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4,
+        "deep_dive": 6
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 15,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Museu da Gastronomia: terça a domingo 10h–18h (fechado segundas); Jardim Qinghui: 9h–17h30 (entrada até 16h30).",
+        "closed_days": [
+          "segunda-feira (apenas Museu da Gastronomia)"
+        ],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno ameno em Guangdong em fevereiro; excelente destino gastronômico fora de picos extremos."
+        ],
+        "best_time": "Terça a sexta, combinando Jardim Qinghui pela manhã, almoço tradicional em Daliang e museu à tarde.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Qinghui_Garden",
+          "title": "Qinghui Garden - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Metrô de Foshan Linha 3: estação Shunde OCT Harbour Plus (Museu da Gastronomia, gratuito) e estação Daliang Zhonglou (Jardim Qinghui, 15 CNY).",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-823",
+      "name": {
+        "pt": "Mercado de Antiguidades e Mercado Noturno de Panjiayuan",
+        "en": "Panjiayuan Antique and Flea Market (Night & Early-Morning Ghost Market)",
+        "zh": "北京潘家园旧货市场",
+        "pinyin": "Běijīng Pānjiāyuán Jiùhuò Shìchǎng"
+      },
+      "entity_type": "market",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "O maior mercado popular de antiguidades, livros usados, objetos da era Mao, câmeras analógicas e artesanato da China, aberto 365 dias com mercados noturnos (qua/sex/sáb até 23h) e feira matinal de fim de semana às 6h.",
+      "description": "Em Chaoyang (saída B/C1 da estação Panjiayuan, Linha 10), percorra os pavilhões cobertos e as barracas de chão onde circulam livros raros e usados, relógios mecânicos, insígnias e cartazes da era socialista, porcelanas, caligrafia, câmeras CCD/analógicas e peças de colecionismo (misturando originais de época e reproduções modernas — exige olhar crítico e negociação). Experimente dois horários distintos: o mercado noturno iluminado às quartas, sextas e sábados (até 23h) ou o alvorecer de sábado e domingo (a partir das 6h), herdeiro do tradicional 'Mercado Fantasma' (鬼市).",
+      "historical_context": "Surgido espontaneamente em 1992 como feira de rua de objetos usados e antiguidades em Pequim, Panjiayuan consolidou-se como o mais importante mercado de cultura material popular e colecionismo da China.",
+      "why_visit": "Arquivo vivo e desordenado da cultura material chinesa do século XX — excelente para garimpar efêmera gráfica, livros antigos e observar a economia informal do colecionismo.",
+      "personal_relevance": null,
+      "highlights": [
+        "Mercado noturno cultural às quartas, sextas e sábados até 23h",
+        "Feira matinal de sábado e domingo a partir das 6h (tradição do Mercado Fantasma / 鬼市)",
+        "Livros usados, objetos da era Mao, câmeras antigas, selos e artesanato popular"
+      ],
+      "categories": [
+        "markets",
+        "shopping",
+        "daily",
+        "popular",
+        "night",
+        "society"
+      ],
+      "tags": [
+        "market",
+        "潘家园",
+        "鬼市",
+        "antiguidades",
+        "Pequim"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Aberto 365 dias: lojas internas 8h30–18h; mercados noturnos qua/sex (10h–23h) e sáb (14h–23h); barracas matinais sáb/dom a partir das 6h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Em fevereiro o mercado matinal às 6h é congelante em Pequim; agasalho pesado indispensável. Confirmar fluxo de vendedores durante o Festival da Primavera (5–13/02/2027)."
+        ],
+        "best_time": "Sexta ou sábado à noite (18h–22h) ou sábado cedo (6h30–9h30).",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Panjiayuan_Market",
+          "title": "Panjiayuan Market - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita sem reserva. Metrô Linha 10 até Panjiayuan (saídas B ou C1). Tratar antiguidades com ceticismo técnico (muitas réplicas); negociação faz parte do protocolo local.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HA-812",
+      "name": {
+        "pt": "Mercado Noturno da Torre do Tambor de Kaifeng",
+        "en": "Kaifeng Drum Tower Night Market",
+        "zh": "开封鼓楼夜市",
+        "pinyin": "Kāifēng Gǔlóu Yèshì"
+      },
+      "entity_type": "market",
+      "region_id": "HA",
+      "city_id": "kaifeng",
+      "base_city_id": "kaifeng",
+      "parent_id": null,
+      "summary": "Herdeiro da tradição urbana dos mercados noturnos da capital Song do Norte (Bianjing, século XI), reúne dezenas de barracas uniformizadas de gastronomia regional de Henan sob a Torre do Tambor iluminada.",
+      "description": "A partir das 18h, a praça ao redor da Torre do Tambor de Kaifeng transforma-se em um grande mercado gastronômico ao ar livre com pratos emblemáticos de Henan: guantangbao (bolinhos cozidos no vapor cheios de caldo quente), sopa apimentada hulatang, geleia de amendoim frita (炒凉粉), cordeiro assado e chá de amêndoas. Complementa diretamente os vestígios arqueológicos do Canal Bian e da Ponte Zhou (HA-009).",
+      "historical_context": "Kaifeng (antiga Bianjing, capital da dinastia Song do Norte entre 960 e 1127) foi a primeira grande metrópole chinesa a abolir o toque de recolher noturno dos bairros murados, dando origem à cultura dos mercados noturnos descrita no 'Sonho de Esplendor da Capital Oriental' (东京梦华录).",
+      "why_visit": "Conecta história urbana milenar (a invenção do mercado noturno na dinastia Song) à antropologia alimentar viva de Henan.",
+      "personal_relevance": null,
+      "highlights": [
+        "Tradição urbana de mercado noturno remontando à dinastia Song do Norte (século XI)",
+        "Gastronomia de rua de Henan: guantangbao, chao liangfen, hulatang e doces tradicionais",
+        "Praça aberta gratuita sob a Torre do Tambor iluminada"
+      ],
+      "categories": [
+        "food",
+        "markets",
+        "night",
+        "daily",
+        "popular"
+      ],
+      "tags": [
+        "market",
+        "开封鼓楼夜市",
+        "Kaifeng",
+        "Song"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Barracas gastronômicas diariamente das 18h às 23h–24h (praça pública aberta 24h).",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Operação diária o ano inteiro; no inverno de fevereiro, pratos quentes e sopas são especialmente procurados."
+        ],
+        "best_time": "Entre 18h30 e 21h30.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kaifeng",
+          "title": "Kaifeng - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Entrada gratuita; pagamento apenas pelo consumo nas barracas.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JL-811",
+      "name": {
+        "pt": "Monte Changbai e Lago Vulcânico Tianchi no Inverno (Vertente Norte)",
+        "en": "Changbaishan Volcano and Heaven Lake (Tianchi) North Slope in Winter",
+        "zh": "长白山天池（冬季北坡）",
+        "pinyin": "Chángbáishān Tiānchí (Dōngjì Běipō)"
+      },
+      "entity_type": "natural_landmark",
+      "region_id": "JL",
+      "city_id": "changbaishan",
+      "base_city_id": "changbaishan",
+      "parent_id": null,
+      "summary": "Caldeira vulcânica ativa na fronteira China–Coreia do Norte cujo lago de cratera (Tianchi, 2.189 m) congela sob neve profunda no inverno, cercado por fontes termais geotérmicas a 82 °C e cachoeiras congeladas.",
+      "description": "Em fevereiro, a Vertente Norte (北坡, base em Erdaobaihe / estação de trem-bala Changbaishan) é a via mais segura e completa: após o ônibus ecológico do parque, veículos 4x4 especiais sobem a estrada sinuosa de neve até o mirante do Pico Principal sobre o Lago Tianchi congelado. O circuito inclui ainda a Cachoeira Changbai, as fontes termais geotérmicas de Julong (onde ovos são cozidos a 82 °C em meio à neve de -20 °C) e o Vale da Floresta Subterrânea. Nota meteorológica crítica: a abertura do cume depende diariamente do vento e nevasca (probabilidade média de visibilidade ~40% no inverno; boletim oficial divulgado às 6h30–7h).",
+      "historical_context": "Formado pela erupção milenar de 946 d.C. (uma das maiores erupções vulcânicas do Holoceno), o Monte Changbai é considerado montanha sagrada pelos povos manchu e coreano e integra a Rede Mundial de Reservas da Biosfera da UNESCO.",
+      "why_visit": "Paisagem geológica e climática extrema de vulcão ativo congelado + geotermia a céu aberto em fevereiro, acessível por trem de alta velocidade a partir de Changchun ou Jilin.",
+      "personal_relevance": null,
+      "highlights": [
+        "Caldeira vulcânica congelada do Lago Tianchi (2.189 m) na fronteira China–Coreia do Norte",
+        "Fontes termais geotérmicas de Julong (82 °C) em contraste com neve de -20 °C",
+        "Subida em veículos 4x4 pela Vertente Norte (evitando os 1.442 degraus nevados da Vertente Oeste)"
+      ],
+      "categories": [
+        "geology",
+        "mountains",
+        "snow",
+        "nature",
+        "photography",
+        "contemplation"
+      ],
+      "tags": [
+        "natural_landmark",
+        "长白山",
+        "天池",
+        "vulcão",
+        "inverno"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 4,
+        "recommended": 6,
+        "deep_dive": 8
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 190,
+        "maximum": 270,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1º nov a 30 abr): entrada tipicamente 8h30 às 14h (abertura do cume de Tianchi anunciada diariamente às 6h30–7h conforme clima).",
+        "closed_days": [],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Fevereiro tem temperaturas abaixo de -20 °C no cume com vento extremo; levar aquecedores químicos para baterias de celular/câmera e planejar 1 dia reserva caso o cume feche por nevasca."
+        ],
+        "best_time": "Manhã cedo em dia de céu limpo; reservar Vertente Norte com 7 dias de antecedência (liberação às 18h no miniprograma 长白山).",
+        "availability": "seasonal",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heaven_Lake",
+          "title": "Heaven Lake - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Custos Vertente Norte: ingresso 105 CNY + ônibus ecológico 85 CNY + van 4x4 até o cume de Tianchi 80 CNY = 270 CNY (se o cume fechar por clima, o trecho de 80 CNY não é cobrado/é reembolsado). Vertente Sul fecha no inverno.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "HL-812",
+      "name": {
+        "pt": "Geoparque Vulcânico Mundial de Wudalianchi no Inverno",
+        "en": "Wudalianchi UNESCO Global Geopark (Volcanic Field)",
+        "zh": "五大连池世界地质公园",
+        "pinyin": "Wǔdàliánchí Shìjiè Dìzhì Gōngyuán"
+      },
+      "entity_type": "natural_landmark",
+      "region_id": "HL",
+      "city_id": "wudalianchi",
+      "base_city_id": "wudalianchi",
+      "parent_id": null,
+      "summary": "Campo vulcânico de 14 cones e cinco lagos represados por lava em Heilongjiang — incluindo erupções históricas de 1719–1721 — onde lagoas geotérmicas (Wenbo) permanecem descongeladas sob -25 °C no inverno.",
+      "description": "Em Heilongjiang, o Geoparque Mundial da UNESCO protege campos de lava basáltica (mar de pedras Longmen), cones vulcânicos jovens (Laoheishan e Huoshaoshan, formados em 1719–1721), cavernas de gelo vulcânicas e as nascentes minerais naturalmente gaseificadas. Em fevereiro, o grande destaque visual é Wenbo (温泊), conjunto de lagoas alimentadas por anomalias geotérmicas que não congelam mesmo sob frio subártico, produzindo neblina constante e cristais de gelo (rime) sobre a lava negra.",
+      "historical_context": "As erupções de 1719–1721 (dinastia Qing) bloquearam o rio Baihe e formaram os cinco lagos interligados que dão nome ao local ('Cinco Grandes Lagos Conectados'), tornando-se um laboratório natural de vulcanologia jovem no nordeste asiático.",
+      "why_visit": "Geologia vulcânica jovem raramente visitada por estrangeiros, com contraste térmico dramático em fevereiro entre lava basáltica, neve e lagoas geotérmicas fumegantes.",
+      "personal_relevance": null,
+      "highlights": [
+        "14 cones vulcânicos e campos de lava histórica das erupções de 1719–1721",
+        "Lagoas geotérmicas Wenbo (温泊) que não congelam mesmo sob -25 °C",
+        "Museu do Geoparque Mundial da UNESCO e fontes de água mineral naturalmente gaseificada"
+      ],
+      "categories": [
+        "geology",
+        "nature",
+        "snow",
+        "science",
+        "photography"
+      ],
+      "tags": [
+        "natural_landmark",
+        "五大连池",
+        "vulcão",
+        "UNESCO",
+        "Heilongjiang"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 3,
+        "recommended": 5,
+        "deep_dive": 7
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "outdoor",
+        "opening_hours": "Inverno (1º nov a 3 mai): áreas externas 8h às 17h; Museu do Geoparque 8h30–11h e 14h–16h30.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno subártico em fevereiro; em anos anteriores houve campanhas sazonais de redução/isenção de ingresso base — reconfirmar no canal oficial 五大连池风景区."
+        ],
+        "best_time": "Manhã cedo em Wenbo para ver o vapor geotérmico e o gelo nos galhos.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wudalianchi_Volcanic_Field",
+          "title": "Wudalianchi Volcanic Field - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Tarifas variam por atração interna (Laoheishan, Wenbo, Longmen Stone Village) ou bilhete combinado; verificar descontos de inverno de 2027.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "JS-810",
+      "name": {
+        "pt": "Livraria Librairie Avant-Garde (Xianfeng) · Antigo Abrigo Subterrâneo de Wutaishan",
+        "en": "Librairie Avant-Garde (Wutaishan Flagship Bookstore)",
+        "zh": "南京先锋书店（五台山总店）",
+        "pinyin": "Nánjīng Xiānfēng Shūdiàn (Wǔtáishān Zǒngdiàn)"
+      },
+      "entity_type": "cultural_space",
+      "region_id": "JS",
+      "city_id": "nanjing",
+      "base_city_id": "nanjing",
+      "parent_id": null,
+      "summary": "A mais célebre livraria independente da China ocupa um antigo abrigo antiaéreo e garagem subterrânea sob o estádio Wutaishan em Nanquim, combinando concreto bruto, rampa central inclinada e curadoria humanística.",
+      "description": "Na Guangzhou Road nº 173 (Gulou), desça a longa rampa de concreto marcada por faixas viárias amarelas originais da antiga garagem/abrigo subterrâneo até o grande salão de 4.000 m² com pilares brutos, estantes densas de filosofia, história, cinema e literatura, além de sala de palestras. Atualização importante de 2025–2026: para defender o silêncio de leitura contra o turismo de fotos comerciais, a livraria removeu voluntariamente em meados de 2025 seu famoso letreiro externo ('Estrangeiros sobre a Terra') e proibiu tripés, fotos comerciais e poses com Polaroid.",
+      "historical_context": "Fundada em 1996 por Qian Xiaohua e instalada no antigo abrigo subterrâneo/estacionamento de Wutaishan em 2004, tornou-se símbolo nacional do movimento de livrarias independentes e reconversão de infraestrutura urbana em Nanquim.",
+      "why_visit": "Reconversão exemplar de abrigo subterrâneo em livraria intelectual de concreto bruto — com postura recente (2025) de resistência ativa à gentrificação de redes sociais.",
+      "personal_relevance": null,
+      "highlights": [
+        "Livraria independente de 4.000 m² instalada em antigo abrigo antiaéreo/garagem subterrânea",
+        "Rampa de acesso de concreto bruto, curadoria de filosofia, história e cinema",
+        "Atualização 2025: proibição de fotografia comercial e tripés para preservar a leitura"
+      ],
+      "categories": [
+        "literature",
+        "architecture",
+        "philosophy",
+        "daily",
+        "society"
+      ],
+      "tags": [
+        "cultural_space",
+        "先锋书店",
+        "Wutaishan",
+        "Nanjing",
+        "livraria"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 1,
+        "recommended": 2,
+        "deep_dive": 3.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "indoor",
+        "opening_hours": "Diariamente, referência 10h às 21h.",
+        "closed_days": [],
+        "reservation_required": false,
+        "reservation_url": null,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Espaço subterrâneo climatizado, aberto o ano inteiro."
+        ],
+        "best_time": "Manhã ou noite de dia útil.",
+        "availability": "confirmed",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Librairie_Avant-Garde",
+          "title": "Librairie Avant-Garde - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context",
+            "description"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 173 Guangzhou Road, Gulou, Nanquim (鼓楼区广州路173号五台山体育馆地下车库). Metrô Linha 1 até Hanzhongmen.",
+        "Respeitar a regra vigente desde 2025: proibidos tripés e fotografia comercial no interior.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    },
+    {
+      "schema_version": "1.0",
+      "id": "BJ-824",
+      "name": {
+        "pt": "Museu dos Jardins da China em Pequim",
+        "en": "Museum of Chinese Gardens and Landscape Architecture",
+        "zh": "中国园林博物馆",
+        "pinyin": "Zhōngguó Yuánlín Bówùguǎn"
+      },
+      "entity_type": "museum",
+      "region_id": "BJ",
+      "city_id": "beijing",
+      "base_city_id": "beijing",
+      "parent_id": null,
+      "summary": "Primeiro museu nacional dedicado à teoria, hidráulica, filosofia espacial e engenharia dos jardins clássicos chineses, com reconstituições em escala real de jardins de Suzhou, Yangzhou e Lingnan no interior climatizado.",
+      "description": "Em Fengtai (15 Shejichang Road, ao pé da colina Ying), o museu permite estudar o jardim chinês como sistema espacial e filosófico — plantas, cortes, maquetes de rochas taihu, gestão de água, perspectiva emprestada (借景) e carpintaria — além de caminhar por reconstituições internas em escala 1:1 de jardins clássicos de Suzhou (Changyuan), Yangzhou (Pianshi Shanfang) e Lingnan (Yuyin Shanfang), protegidos do frio de fevereiro.",
+      "historical_context": "Inaugurado em 2013 como Museu Nacional de Primeira Classe, sintetiza três milênios de paisagismo imperial, erudito e monástico na China.",
+      "why_visit": "Oferece a gramática arquitetônica e filosófica completa dos jardins clássicos em ambiente interno aquecido no inverno, preparando o olhar para Suzhou (JS-005) e o Jardim Qinghui (GD-813).",
+      "personal_relevance": null,
+      "highlights": [
+        "Reconstituições internas em escala 1:1 de jardins clássicos de Suzhou, Yangzhou e Lingnan",
+        "Maquetes técnicas, hidráulica de jardins, estética das rochas e teoria espacial",
+        "Entrada gratuita em Museu Nacional de Primeira Classe"
+      ],
+      "categories": [
+        "architecture",
+        "philosophy",
+        "art",
+        "nature",
+        "contemplation"
+      ],
+      "tags": [
+        "museum",
+        "中国园林博物馆",
+        "Fengtai",
+        "jardins"
+      ],
+      "coordinates": {
+        "latitude": null,
+        "longitude": null,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2,
+        "recommended": 3,
+        "deep_dive": 4.5
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": null
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "environment": "mixed",
+        "opening_hours": "Terça a domingo, 9h às 17h (última entrada 15h30; áreas internas fecham 16h30).",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "reservation_url": null,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Os jardins reconstituídos internos são ideais para fevereiro em Pequim; atenção ao horário cedo de última entrada (15h30)."
+        ],
+        "best_time": "Terça a sexta pela manhã.",
+        "availability": "unverified",
+        "event_date": null
+      },
+      "effort": {
+        "physical": null,
+        "cognitive": null,
+        "emotional": null
+      },
+      "ratings": {
+        "cultural_depth": null,
+        "uniqueness": null,
+        "personal_affinity": null,
+        "seasonal_value": null
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Museum_of_Chinese_Gardens_and_Landscape_Architecture",
+          "title": "Museum of Chinese Gardens and Landscape Architecture - Wikipedia",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "summary",
+            "historical_context"
+          ]
+        }
+      ],
+      "research_status": "partial",
+      "last_verified": "2026-12-21",
+      "notes": [
+        "Endereço: 15 Shejichang Road, Fengtai (丰台区射击场路15号). Entrada gratuita mediante reserva real-name no WeChat 中国园林博物馆; confirmar registro com passaporte estrangeiro.",
+        "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+      ],
+      "active": true
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel-gem02-64",
+      "origin": "GD-813",
+      "target": "BJ-824",
+      "kind": "complements",
+      "note": "Conecta o jardim clássico Lingnan real em Shunde (Qinghui) à análise teórica e reconstituições do Museu dos Jardins da China em Pequim."
+    },
+    {
+      "id": "rel-gem02-65",
+      "origin": "HA-812",
+      "target": "HA-009",
+      "kind": "nearby",
+      "note": "Ambos em Kaifeng: o mercado noturno vivo sob a Torre do Tambor e os vestígios arqueológicos do Canal Bian da mesma era Song."
+    },
+    {
+      "id": "rel-gem02-66",
+      "origin": "JL-811",
+      "target": "HL-812",
+      "kind": "same_theme",
+      "note": "Os dois grandes campos vulcânicos geotérmicos do nordeste chinês no inverno: a caldeira de Changbaishan e as lagoas descongeladas de Wudalianchi."
+    },
+    {
+      "id": "rel-gem02-67",
+      "origin": "JS-810",
+      "target": "SC-810",
+      "kind": "same_theme",
+      "note": "Duas das livrarias independentes mais emblemáticas da China em concreto subterrâneo: Librairie Avant-Garde (abrigo em Nanquim) e Fangsuo (subsolo de Taikoo Li em Chengdu)."
+    },
+    {
+      "id": "rel-gem02-68",
+      "origin": "BJ-823",
+      "target": "BJ-814",
+      "kind": "complements",
+      "note": "Duas faces dos mercados populares de Pequim: o colecionismo contínuo de Panjiayuan e a feira sazonal de Ano-Novo Lunar de Ditan."
+    }
+  ],
+  "clusters": [
+    {
+      "id": "group-gem02-independent-bookstores",
+      "name": "Livrarias independentes monumentais e espaços de leitura subterrâneos",
+      "kind": "thematic",
+      "members": [
+        "JS-810",
+        "SC-810",
+        "BJ-812",
+        "TJ-810"
+      ]
+    },
+    {
+      "id": "group-gem02-volcanoes-winter",
+      "name": "Vulcões, geotermia e paisagens extremas do nordeste no inverno",
+      "kind": "seasonal",
+      "members": [
+        "JL-811",
+        "HL-812",
+        "JL-005",
+        "HL-001"
+      ]
+    }
+  ]
+}

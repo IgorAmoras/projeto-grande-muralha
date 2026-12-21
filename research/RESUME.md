@@ -1,0 +1,13 @@
+# Retomar o Censo da China
+
+Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schemas, taxonomia, os sete arquivos de controle em research e os commits mais recentes. Compare o HEAD com o histórico. O campo last_commit registra o último commit confirmado **antes** de gravar o checkpoint. O próprio SHA é obtido da branch, nunca inserido recursivamente. A fonte autoritativa está em data, inclusive para descartes. Nunca publique perfis, recomendações pessoais ou votos.
+
+1. Rode python scripts/validate.py e python scripts/census.py. Confira o lote final e procure por nomes, traduções, cidade e escopo. As áreas usam códigos internos. HN é Hunan, HA é Henan, SN é Shaanxi, SX é Shanxi, HL é Heilongjiang e HI é Hainan.
+2. Siga next_task. Itens in_progress sem evidência de integração devem ser confrontados com pacotes em andamento e histórico antes de repetir buscas. Reserve novos IDs livres na fila. Preserve candidatos com fonte em DISCOVERIES. Distinguir descoberta, ficha parcial, integridade estrutural e confirmação operacional. Pesquise em chinês e inglês, priorize fontes institucionais, registre URL, título, instituição, escopo, data e limites. Procure fotografias licenciadas e pontos com sistema identificado. Nunca extrapole datas de outras edições para 2027.
+3. Alterne novas regiões, aprofundamento de coleções e infraestrutura, temas nacionais e descobertas inesperadas. As tarefas temáticas pedem comparação nacional mesmo quando há exemplos regionais. Use scripts/import_package.py primeiro em simulação e depois com --apply. Grave dossiês em research/sources com referências às fichas. Preserve o histórico de lotes. Uma região com fichas continua parcial enquanto houver lacunas.
+4. A cada lote, atualize QUEUE, DISCOVERIES, STATE, BLOCKERS, RESEARCH_LOG e esta retomada. Execute python scripts/census.py --refresh e depois sem flags. counts.main inclui eventos raiz. children inclui eventos vinculados. events cruza ambos. sources conta citações por ficha, incluindo o inventário inicial. source_urls deduplica apenas endereços externos no campo sources. Imagens e candidatos têm contagens separadas.
+5. Rode python scripts/build.py, python scripts/validate.py --published, python scripts/validate_images.py, python -m unittest discover -s tests, node tests/client.js e, onde possível, python tests/browser.py. Não edite dist nem vault à mão. Faça commit com o identificador do checkpoint e envie somente para a branch dedicada, sem force ou merge. Confirme a referência. Se houver divergência de HEAD, reconcilie antes de publicar.
+
+## Próxima ação
+
+C000 · G01-HN. Iniciar por Changsha e conferir as reservas G01–G04. A revisão de Hong Kong e Sichuan permanece em G14.

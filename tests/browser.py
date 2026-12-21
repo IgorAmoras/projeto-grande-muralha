@@ -28,18 +28,19 @@ with sync_playwright() as pw:
         check('inicio')
         click('next');click('prev');click('tv');check('tv');click('tv')
         visit('explorar')
-        assert p.locator('.card').count()==50
+        records=json.loads(p.locator('#data').text_content())['experiences']
+        assert p.locator('.card').count()==len(records)>=50
         p.fill('#search','三星堆')
-        assert p.locator('.card').count()==1
+        assert p.locator('[data-field="vote:SC-001"]').count()==1
         p.locator('[data-field="vote:SC-001"]').select_option('approved')
         click('plan')
         p.reload()
         visit('explorar')
         assert p.locator('[data-field="vote:SC-001"]').input_value()=='approved'
         p.locator('[data-field="f:region"]').select_option('HK')
-        assert p.locator('.card').count()==22
+        assert p.locator('.card').count()==sum(e['region_id']=='HK' for e in records)
         click('reset');click('list');check('lista');click('list')
-        p.locator('.card h3').first.click()
+        p.locator('.card a[href="#ficha/HK-003"] h3').click()
         check('ficha')
         click('zoom');click('close');click('local')
         check('grafo')

@@ -6,10 +6,21 @@
     "theme": "Changsha, tumbas Han, escrita, Shaoshan, relevo e aldeias",
     "research_type": "regional",
     "priority": 1,
-    "status": "in_progress",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Reservar 001–010 para a primeira coleta.",
-    "evidence": []
+    "notes": "Primeiro lote C002. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HN-001",
+      "HN-002",
+      "HN-003",
+      "HN-004",
+      "HN-005",
+      "HN-006",
+      "HN-007",
+      "HN-008",
+      "HN-009",
+      "HN-010"
+    ]
   },
   {
     "id": "G02-SN",
@@ -683,6 +694,29 @@
       "SN-008",
       "SN-009",
       "SN-010"
+    ]
+  },
+  {
+    "id": "C002-HN",
+    "region": "HN",
+    "city": null,
+    "theme": "Changsha, tumbas Han, escrita, Shaoshan, relevo e aldeias",
+    "research_type": "batch",
+    "priority": 1,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C002.json",
+    "evidence": [
+      "HN-001",
+      "HN-002",
+      "HN-003",
+      "HN-004",
+      "HN-005",
+      "HN-006",
+      "HN-007",
+      "HN-008",
+      "HN-009",
+      "HN-010"
     ]
   }
 ]

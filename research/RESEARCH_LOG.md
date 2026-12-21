@@ -9,3 +9,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C001 · 21/12/2026 · Shaanxi
 
 [10 fichas](batches/C001.json), 36 URLs distintas neste lote, 7 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/sn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C002 · 21/12/2026 · Hunan
+
+[10 fichas](batches/C002.json), 45 URLs distintas neste lote, 6 relações, 4 conjuntos e 8 pistas. [Leitura aprofundada](sources/hn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C001 integrado (Shaanxi). Consultar o manifesto em batches/C001.json. Continuar com G01-HN · Changsha, tumbas Han, escrita, Shaoshan, relevo e aldeias. Conferir também DISCOVERIES por região.
+C002 integrado (Hunan). Consultar o manifesto em batches/C002.json. Continuar com G02-HA · Qin, Tang, Shang, Longmen, Shaolin e revolução. Conferir também DISCOVERIES por região.

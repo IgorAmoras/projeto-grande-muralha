@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "id": "HN-003",
+  "name": {
+    "pt": "Museu Jiandu de Changsha",
+    "zh": "长沙简牍博物馆",
+    "en": "Changsha Jiandu Museum",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "HN",
+  "city_id": "changsha",
+  "base_city_id": "changsha",
+  "parent_id": null,
+  "summary": "Um antigo poço preservou mais de cem mil registros de Wu. Entre os documentos há uma prestação de contas do arroz organizada em três colunas.",
+  "description": "Procure a tabuleta 州中仓出运米文书木牍 e tente distinguir categorias fiscais pela disposição das colunas. Compare o suporte de madeira com as tiras de bambu. O laboratório precisa estabilizar fibras encharcadas e juntar fragmentos antes que se possa ler a escrita.",
+  "historical_context": "A descoberta de 1996 em Zoumalou documentou a administração local durante os Três Reinos. Há também coleções Han de outras escavações na cidade.",
+  "why_visit": "A burocracia ganha dimensão física. Quais erros de leitura ou de associação podem alterar uma série histórica de impostos?",
+  "personal_relevance": null,
+  "highlights": [
+    "Zoumalou",
+    "Documentos fiscais",
+    "Conservação de fibras"
+  ],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "society",
+    "technology"
+  ],
+  "tags": [
+    "museum",
+    "长沙简牍博物馆"
+  ],
+  "coordinates": {
+    "latitude": 28.190291,
+    "longitude": 112.989131,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "09h–17h, última entrada às 16h30.",
+    "closed_days": [
+      "Terça, salvo feriados legais"
+    ],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "A proposta de exposição dos 30 anos passou por avaliação em 2026. Confirmar montagem, datas e exceções de fevereiro de 2027."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HN-003-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Export_of_the_Changsha_Jiandu_Museum.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Export_of_the_Changsha_Jiandu_Museum.jpg",
+      "author": "Huangdan2060",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Saída do Museu Jiandu de Changsha",
+      "caption_pt": "Saída do Museu Jiandu de Changsha · 06/02/2017 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Changsha Jiandu Museum",
+      "url": "https://enghunan.gov.cn/hneng/Services/Live/Community/LMEH/201506/t20150608_1712713.html",
+      "publisher": "Governo de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "notes"
+      ]
+    },
+    {
+      "title": "A Guide to Escape Summer Heat in Changsha",
+      "url": "https://enghunan.gov.cn/hneng/Tourism/GoldenTravelRoutes/202508/t20250819_33972697.html",
+      "publisher": "Governo de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "notes"
+      ]
+    },
+    {
+      "title": "走马楼三国吴简成果展通过专家论证，三十载研究成果将集中亮相",
+      "url": "https://wwj.hunan.gov.cn/wwj/c100310/c100311/202612/t20261202_34117308.html",
+      "publisher": "Administração do Patrimônio Cultural de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "visit.seasonality"
+      ]
+    },
+    {
+      "title": "Ancient Bamboo Slips Emerge from Silence Through Restoration",
+      "url": "https://www.enghunan.gov.cn/hneng/News/Localnews/202601/t20260111_33889149.html",
+      "publisher": "Governo de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description"
+      ]
+    },
+    {
+      "title": "长沙简牍博物馆 - 每日环球展览",
+      "url": "https://art.idai.ly/m/imm/mwsgxud",
+      "publisher": "iMuseum",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "highlights",
+        "description"
+      ]
+    },
+    {
+      "title": "Changsha Bamboo Slips Museum",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Changsha_Bamboo_Slips_Museum",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "Baisha Road, 92. Guia de 2025 indica reserva por WeChat com janela de três dias incluindo a visita. Acesso ao laboratório e presença da tabuleta específica em sala não confirmados.",
+    "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+  ],
+  "active": true
+}

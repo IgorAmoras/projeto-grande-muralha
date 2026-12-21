@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "HN-008",
+  "name": {
+    "pt": "Monte Tianmen · circulação vertical",
+    "zh": "天门山",
+    "en": "Tianmen Mountain",
+    "pinyin": null
+  },
+  "entity_type": "landscape",
+  "region_id": "HN",
+  "city_id": "zhangjiajie",
+  "base_city_id": "zhangjiajie",
+  "parent_id": null,
+  "summary": "Na mesma encosta, uma estrada de 99 curvas, teleféricos e escadas rolantes atravessando a montanha resolvem o problema do desnível.",
+  "description": "Observe a estrada do alto e localize a abertura natural de Tianmen. No mapa do dia, identifique a estação intermediária, a conexão por ônibus e o ponto onde o percurso segue por escada rolante até o topo.",
+  "historical_context": "Na manutenção de março de 2026, a suspensão do teleférico expresso da caverna deixou em operação um percurso adaptado de ida e volta. O aviso documenta como uma indisponibilidade muda a rede inteira.",
+  "why_visit": "Experimente desenhar o percurso como grafo. Qual componente retirado do sistema obrigaria a maior transferência de passageiros?",
+  "personal_relevance": null,
+  "highlights": [
+    "Teleférico",
+    "Estrada sinuosa",
+    "Escadas rolantes",
+    "Abertura de Tianmen"
+  ],
+  "categories": [
+    "engineering",
+    "transport",
+    "mountains",
+    "nature"
+  ],
+  "tags": [
+    "landscape",
+    "天门山"
+  ],
+  "coordinates": {
+    "latitude": 29.0498806,
+    "longitude": 110.4788889,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3,
+    "recommended": 5,
+    "deep_dive": 7
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Revalidar gelo, vento, acessos à abertura e manutenção em fevereiro de 2027. Nenhum circuito presumido."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HN-008-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianmen_38313-Zhangjiajie_%2849046808983%29.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tianmen_38313-Zhangjiajie_%2849046808983%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Monte Tianmen em Zhangjiajie",
+      "caption_pt": "Monte Tianmen em Zhangjiajie · 01/09/2019 · registro de época",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Explore Stunning Autumn Scenery in Zhangjiajie",
+      "url": "https://enghunan.gov.cn/hneng/News/Localnews/202610/t20261014_34080764.html",
+      "publisher": "Governo de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Tianmen Mountain to Adjust Cableway Operation from March 9",
+      "url": "https://enghunan.gov.cn/hneng/Tourism/WhatGoingon/202603/t20260307_33928100.html",
+      "publisher": "Governo de Hunan",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "historical_context",
+        "notes"
+      ]
+    },
+    {
+      "title": "Tianmen Mountain",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tianmen_Mountain",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [
+    "A rota de manutenção explica a infraestrutura. Consultar o desenho vigente, sentido de cada linha, opções de descida e retorno à cidade.",
+    "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte.",
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+  ],
+  "active": true
+}

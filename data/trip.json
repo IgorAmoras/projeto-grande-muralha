@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "country": "China",
+  "start": null,
+  "end": null,
+  "departure": null,
+  "flights": [],
+  "carrier": null,
+  "connection": null,
+  "budget": {
+    "minimum": null,
+    "maximum": null,
+    "currency": "BRL"
+  },
+  "rates": [],
+  "events": [
+    {
+      "name": "Ano-Novo Lunar",
+      "date": "2027-02-06",
+      "status": "Revalidar antes da viagem",
+      "source": "Conselho · levantamento inicial"
+    },
+    {
+      "name": "Fogos em Hong Kong",
+      "date": "2027-02-07",
+      "status": "Revalidar antes da viagem",
+      "source": "Conselho · levantamento inicial"
+    },
+    {
+      "name": "Festival das Lanternas",
+      "date": "2027-02-20",
+      "status": "Revalidar antes da viagem",
+      "source": "Conselho · levantamento inicial"
+    },
+    {
+      "name": "Chunyun · movimento intenso e restrições de inverno",
+      "date": null,
+      "status": "Revalidar antes da viagem",
+      "source": "Conselho · levantamento inicial"
+    }
+  ],
+  "proposed_weights": {
+    "interest": 25,
+    "depth": 25,
+    "brazil": 15,
+    "trip": 15,
+    "memory": 10,
+    "season": 10
+  }
+}

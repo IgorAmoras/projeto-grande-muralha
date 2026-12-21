@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-016",
+  "name": {
+    "pt": "Monte Emei",
+    "en": "Mount Emei",
+    "zh": "峨眉山",
+    "pinyin": null
+  },
+  "entity_type": "mountain",
+  "region_id": "SC",
+  "city_id": "emeishan",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Suba em direção aos mosteiros e ao cume dourado, com margem para o inverno.",
+  "description": "Montanha sagrada budista. Golden Summit, Samantabhadra, mosteiros, teleféricos, neve, altitude e possível mar de nuvens.",
+  "historical_context": null,
+  "why_visit": "Suba em direção aos mosteiros e ao cume dourado, com margem para o inverno.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "mountains",
+    "snow",
+    "buddhism"
+  ],
+  "tags": [
+    "mountain"
+  ],
+  "coordinates": {
+    "latitude": 29.51972,
+    "longitude": 103.3325,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Verificar acesso, clima e funcionamento de inverno."
+    ],
+    "best_time": null,
+    "availability": "seasonal",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-016-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/2014-12-29_Golden_Summit%2C_Mount_Emei.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014-12-29_Golden_Summit%2C_Mount_Emei.jpg",
+      "author": "Jan Bockaert",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt_pt": "Monte Emei",
+      "caption_pt": "Monte Emei",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-016",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Mount Emei",
+      "url": "https://en.wikipedia.org/wiki/Mount_Emei",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

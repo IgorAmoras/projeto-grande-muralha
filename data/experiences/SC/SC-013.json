@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-013",
+  "name": {
+    "pt": "Museu dos Dinossauros de Zigong",
+    "en": "Zigong Dinosaur Museum",
+    "zh": "自贡恐龙博物馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "zigong",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Veja como o sítio de Dashanpu transforma uma escavação em exposição.",
+  "description": "Jurássico, fósseis, paleontologia e sítio de Dashanpu.",
+  "historical_context": null,
+  "why_visit": "Veja como o sítio de Dashanpu transforma uma escavação em exposição.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "paleontology",
+    "geology",
+    "science"
+  ],
+  "tags": [
+    "museum"
+  ],
+  "coordinates": {
+    "latitude": 29.39889,
+    "longitude": 104.82611,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-013-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/ZigongDinoMuseum1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZigongDinoMuseum1.jpg",
+      "author": "WhisperToMe",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Museu dos Dinossauros de Zigong",
+      "caption_pt": "Museu dos Dinossauros de Zigong",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-013",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Zigong Dinosaur Museum",
+      "url": "https://en.wikipedia.org/wiki/Zigong_Dinosaur_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

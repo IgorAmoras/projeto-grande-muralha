@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-012",
+  "name": {
+    "pt": "Indústria histórica do sal de Zigong",
+    "en": "Zigong salt industry",
+    "zh": "自贡盐业",
+    "pinyin": null
+  },
+  "entity_type": "complex",
+  "region_id": "SC",
+  "city_id": "zigong",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Investigue a ligação entre perfuração, salmoura e gás natural.",
+  "description": "Museu da História do Sal, poço Shenhai, perfuração profunda, salmoura, gás natural e indústria.",
+  "historical_context": null,
+  "why_visit": "Investigue a ligação entre perfuração, salmoura e gás natural.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "engineering",
+    "industry"
+  ],
+  "tags": [
+    "complex"
+  ],
+  "coordinates": {
+    "latitude": 29.35167,
+    "longitude": 104.76861,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-012-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Image-Zigong_Salt.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Image-Zigong_Salt.jpg",
+      "author": "Phreakster 1998 (Art Yang)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Produção de sal em Zigong",
+      "caption_pt": "Produção de sal em Zigong",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-012",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Zigong Salt History Museum",
+      "url": "https://en.wikipedia.org/wiki/Zigong_Salt_History_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

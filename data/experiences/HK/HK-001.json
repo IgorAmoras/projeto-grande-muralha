@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-001",
+  "name": {
+    "pt": "Victoria Peak",
+    "en": "Victoria Peak",
+    "zh": "太平山頂",
+    "pinyin": null
+  },
+  "entity_type": "viewpoint",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Suba com luz e fique até as janelas dos prédios substituírem o desenho das encostas.",
+  "description": "Peak Tram, Sky Terrace 428 e Lugard Road. Vista do entardecer.",
+  "historical_context": null,
+  "why_visit": "Suba com luz e fique até as janelas dos prédios substituírem o desenho das encostas.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "urbanism",
+    "night",
+    "photography",
+    "transport"
+  ],
+  "tags": [
+    "viewpoint"
+  ],
+  "coordinates": {
+    "latitude": 22.27556,
+    "longitude": 114.14389,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-001-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_viewed_from_Victoria_Peak.jpg",
+      "author": "Haydn Hsin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Victoria Peak",
+      "caption_pt": "Victoria Peak",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-001-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Hong_Kong_Harbour_Lugard_Road%2C_Sunset.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Harbour_Lugard_Road%2C_Sunset.jpg",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt_pt": "Pôr do sol em Lugard Road",
+      "caption_pt": "Pôr do sol em Lugard Road",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-001",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Victoria Peak",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Peak",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

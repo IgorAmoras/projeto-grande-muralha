@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-003",
+  "name": {
+    "pt": "Museu de Chengdu",
+    "en": "Chengdu Museum",
+    "zh": "成都博物馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Percorra a história urbana até chegar ao teatro de sombras e às marionetes.",
+  "description": "História urbana, civilizações antigas, vida cotidiana, teatro de sombras, marionetes e artes tradicionais.",
+  "historical_context": null,
+  "why_visit": "Percorra a história urbana até chegar ao teatro de sombras e às marionetes.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "ancient_history",
+    "daily",
+    "theater"
+  ],
+  "tags": [
+    "museum"
+  ],
+  "coordinates": {
+    "latitude": 30.65973,
+    "longitude": 104.0612,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-003-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chengdu_Museum_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Museum_1.jpg",
+      "author": "EditQ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Museu de Chengdu",
+      "caption_pt": "Museu de Chengdu",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-003",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Chengdu Museum",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

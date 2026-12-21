@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-025",
+  "name": {
+    "pt": "Jiuzhaigou",
+    "en": "Jiuzhaigou",
+    "zh": "九寨沟",
+    "pinyin": null
+  },
+  "entity_type": "reserve",
+  "region_id": "SC",
+  "city_id": "jiuzhaigou",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Investigue como o inverno altera as cores dos lagos e o acesso às cascatas.",
+  "description": "Lagos coloridos, cascatas congeladas, geologia, paisagens de inverno e cultura tibetana.",
+  "historical_context": null,
+  "why_visit": "Investigue como o inverno altera as cores dos lagos e o acesso às cascatas.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "nature",
+    "geology",
+    "snow"
+  ],
+  "tags": [
+    "reserve"
+  ],
+  "coordinates": {
+    "latitude": 33.2,
+    "longitude": 103.9,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Verificar acesso, clima e funcionamento de inverno."
+    ],
+    "best_time": null,
+    "availability": "seasonal",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-025-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Lake_in_Jiuzhaigou.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lake_in_Jiuzhaigou.jpg",
+      "author": "MSK",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Jiuzhaigou",
+      "caption_pt": "Jiuzhaigou",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-025",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Jiuzhaigou",
+      "url": "https://en.wikipedia.org/wiki/Jiuzhaigou",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

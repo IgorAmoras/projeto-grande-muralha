@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "kind": {
+      "enum": [
+        "located_in",
+        "belongs_to",
+        "related_to",
+        "complements",
+        "overlaps_with",
+        "alternative_to",
+        "nearby",
+        "accessible_from",
+        "same_historical_period",
+        "same_theme",
+        "part_of",
+        "depends_on",
+        "available_during"
+      ]
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "origin",
+    "target",
+    "kind",
+    "note"
+  ],
+  "additionalProperties": false
+}

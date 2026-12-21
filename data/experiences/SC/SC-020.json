@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-020",
+  "name": {
+    "pt": "People's Park e Casa de Chá Heming",
+    "en": "People’s Park and Heming Teahouse",
+    "zh": "人民公园与鹤鸣茶社",
+    "pinyin": null
+  },
+  "entity_type": "park",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Peça chá e deixe a tarde correr entre conversas e partidas de mahjong.",
+  "description": "Chá, mahjong, cultura popular, contemplação, vida cotidiana e práticas sociais.",
+  "historical_context": null,
+  "why_visit": "Peça chá e deixe a tarde correr entre conversas e partidas de mahjong.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "daily",
+    "popular",
+    "contemplation"
+  ],
+  "tags": [
+    "park"
+  ],
+  "coordinates": {
+    "latitude": 30.6595,
+    "longitude": 104.0549,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-020-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Teahouse_in_Peoples_Park_-_Chengdu%2C_China_-_DSC05353.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teahouse_in_Peoples_Park_-_Chengdu%2C_China_-_DSC05353.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "People's Park e Casa de Chá Heming",
+      "caption_pt": "People's Park e Casa de Chá Heming",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-020",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "People's Park (Chengdu)",
+      "url": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

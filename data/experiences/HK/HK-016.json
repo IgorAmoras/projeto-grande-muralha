@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-016",
+  "name": {
+    "pt": "Hong Kong Palace Museum",
+    "en": "Hong Kong Palace Museum",
+    "zh": "香港故宮文化博物館",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Leia a história imperial através de roupas, objetos e cerâmicas.",
+  "description": "Arte imperial, objetos históricos, vestimentas e cerâmica.",
+  "historical_context": null,
+  "why_visit": "Leia a história imperial através de roupas, objetos e cerâmicas.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "imperial",
+    "art"
+  ],
+  "tags": [
+    "museum"
+  ],
+  "coordinates": {
+    "latitude": 22.3021,
+    "longitude": 114.1556,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-016-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Hong_Kong_Palace_Museum_2022.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Hong Kong Palace Museum",
+      "caption_pt": "Hong Kong Palace Museum",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-016",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Hong Kong Palace Museum",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Palace_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

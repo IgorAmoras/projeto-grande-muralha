@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-002",
+  "name": {
+    "pt": "Museu de Jinsha",
+    "en": "Jinsha Site Museum",
+    "zh": "金沙遗址博物馆",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Compare ouro e jade de Jinsha com os bronzes de Sanxingdui. A reforma coincide com a viagem.",
+  "description": "Status operacional: fechamento temporário anunciado. Reforma prevista entre 05/12/2025 e 30/04/2027. Preservar no catálogo como indisponível para a viagem, sujeito a atualização oficial. Temas: arqueologia, ouro, jade, cultura Shu.",
+  "historical_context": null,
+  "why_visit": "Compare ouro e jade de Jinsha com os bronzes de Sanxingdui. A reforma coincide com a viagem.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "archaeology",
+    "ancient_history"
+  ],
+  "tags": [
+    "museum"
+  ],
+  "coordinates": {
+    "latitude": 30.681183,
+    "longitude": 104.012602,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unavailable",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-002-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/2014_Jinsha_Site_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_Jinsha_Site_Museum.jpg",
+      "author": "Gary Todd",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Museu de Jinsha",
+      "caption_pt": "Museu de Jinsha",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-002",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Jinsha site",
+      "url": "https://en.wikipedia.org/wiki/Jinsha_site",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Aviso de fechamento temporário",
+      "url": "https://www.jinshasitemuseum.com/site-75/info/4720",
+      "publisher": "Jinsha Site Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "availability"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-20",
+  "notes": [
+    "Revalidar a reabertura em fonte oficial."
+  ],
+  "active": true
+}

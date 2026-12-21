@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "end": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "departure": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "flights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "place": {
+            "type": "string",
+            "minLength": 1
+          },
+          "time": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "place",
+          "time"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "carrier": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "connection": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "budget": {
+      "type": "object",
+      "properties": {
+        "minimum": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "const": "BRL"
+        }
+      },
+      "required": [
+        "minimum",
+        "maximum",
+        "currency"
+      ],
+      "additionalProperties": false
+    },
+    "rates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "currency": {
+            "enum": [
+              "CNY",
+              "HKD",
+              "MOP"
+            ]
+          },
+          "brl": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "date": {
+            "type": "string",
+            "minLength": 1,
+            "format": "date"
+          }
+        },
+        "required": [
+          "currency",
+          "brl",
+          "date"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "status": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "name",
+          "date",
+          "status",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "proposed_weights": {
+      "type": "object",
+      "properties": {
+        "interest": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "depth": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "brazil": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "trip": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "memory": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "season": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "interest",
+        "depth",
+        "brazil",
+        "trip",
+        "memory",
+        "season"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "country",
+    "start",
+    "end",
+    "departure",
+    "flights",
+    "carrier",
+    "connection",
+    "budget",
+    "rates",
+    "events",
+    "proposed_weights"
+  ],
+  "additionalProperties": false
+}

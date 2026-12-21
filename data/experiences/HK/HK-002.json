@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-002",
+  "name": {
+    "pt": "Victoria Park",
+    "en": "Victoria Park",
+    "zh": "維多利亞公園",
+    "pinyin": null
+  },
+  "entity_type": "park",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Uma pausa para observar como a cidade ocupa seus espaços livres.",
+  "description": "Tai chi e usos cotidianos do parque.",
+  "historical_context": null,
+  "why_visit": "Uma pausa para observar como a cidade ocupa seus espaços livres.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "daily",
+    "society"
+  ],
+  "tags": [
+    "park"
+  ],
+  "coordinates": {
+    "latitude": 22.28194,
+    "longitude": 114.18806,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-002-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Victoria_Park.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Park.JPG",
+      "author": "Simon Shek",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Victoria Park",
+      "caption_pt": "Victoria Park",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-002",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Victoria Park (Hong Kong)",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Park_%28Hong_Kong%29",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

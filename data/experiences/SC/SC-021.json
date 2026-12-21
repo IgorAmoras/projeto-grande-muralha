@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-021",
+  "name": {
+    "pt": "Rua Jinli",
+    "en": "Jinli Street",
+    "zh": "锦里",
+    "pinyin": null
+  },
+  "entity_type": "district",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Depois de Wuhou, explore as lanternas e as bancas de comida.",
+  "description": "Experiência noturna, lanternas, arquitetura temática, comida de rua e proximidade com Wuhou.",
+  "historical_context": null,
+  "why_visit": "Depois de Wuhou, explore as lanternas e as bancas de comida.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "food",
+    "night",
+    "architecture"
+  ],
+  "tags": [
+    "district"
+  ],
+  "coordinates": {
+    "latitude": 30.6484759,
+    "longitude": 104.04738,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-021-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/ChengduJinli.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ChengduJinli.jpg",
+      "author": "Fanghong",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Rua Jinli",
+      "caption_pt": "Rua Jinli",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-021",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Jinli",
+      "url": "https://en.wikipedia.org/wiki/Jinli",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

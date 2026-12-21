@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-019",
+  "name": {
+    "pt": "Hong Kong Disneyland",
+    "en": "Hong Kong Disneyland",
+    "zh": "香港迪士尼樂園",
+    "pinyin": null
+  },
+  "entity_type": "park",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Parque temático da ilha de Lantau.",
+  "description": null,
+  "historical_context": null,
+  "why_visit": "Parque temático da ilha de Lantau.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "popular"
+  ],
+  "tags": [
+    "park"
+  ],
+  "coordinates": {
+    "latitude": 22.31333,
+    "longitude": 114.04333,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-019-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Hong_Kong_DisneyLand.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_DisneyLand.jpg",
+      "author": "NNNH",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Hong Kong Disneyland",
+      "caption_pt": "Hong Kong Disneyland",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-019",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Hong Kong Disneyland",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_Disneyland",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

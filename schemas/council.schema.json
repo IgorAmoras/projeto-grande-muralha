@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "members": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minProperties": 1
+    },
+    "scale": {
+      "type": "object",
+      "properties": {
+        "essential": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approved": {
+          "type": "string",
+          "minLength": 1
+        },
+        "priority_1": {
+          "type": "string",
+          "minLength": 1
+        },
+        "priority_2": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditional": {
+          "type": "string",
+          "minLength": 1
+        },
+        "investigate": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rejected": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pending": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "essential",
+        "approved",
+        "priority_1",
+        "priority_2",
+        "conditional",
+        "investigate",
+        "rejected",
+        "pending"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "members",
+    "scale"
+  ],
+  "additionalProperties": false
+}

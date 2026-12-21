@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "experience_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Z]{2,4}-[0-9]{3,}$"
+    },
+    "participant_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"
+    },
+    "vote": {
+      "enum": [
+        "essential",
+        "approved",
+        "priority_1",
+        "priority_2",
+        "conditional",
+        "investigate",
+        "rejected",
+        "pending"
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated_at": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "experience_id",
+    "participant_id",
+    "vote",
+    "reason",
+    "comment",
+    "source",
+    "updated_at"
+  ],
+  "additionalProperties": false
+}

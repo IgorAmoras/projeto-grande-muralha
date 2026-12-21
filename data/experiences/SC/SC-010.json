@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-010",
+  "name": {
+    "pt": "Base de Pesquisa de Pandas de Chengdu",
+    "en": "Chengdu Research Base of Giant Panda Breeding",
+    "zh": "成都大熊猫繁育研究基地",
+    "pinyin": null
+  },
+  "entity_type": "reserve",
+  "region_id": "SC",
+  "city_id": "chengdu",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Observe pandas gigantes e pandas-vermelhos sob a perspectiva da conservação.",
+  "description": "Pandas gigantes, pandas-vermelhos, conservação, pesquisa científica, genética e ecologia. Horário de inverno anunciado para fevereiro de 2027: entrada matutina das 08:00 às 12:00; entrada vespertina das 12:00 às 16:30; início da retirada às 17:30. Revalidar antes da viagem.",
+  "historical_context": null,
+  "why_visit": "Observe pandas gigantes e pandas-vermelhos sob a perspectiva da conservação.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "wildlife",
+    "science"
+  ],
+  "tags": [
+    "reserve"
+  ],
+  "coordinates": {
+    "latitude": 30.73861,
+    "longitude": 104.14194,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": "Nov–fev · entradas 08:00–12:00 e 12:00–16:30. Saída a partir de 17:30.",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.panda.org.cn/en/service/ticket/",
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-010-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chengdu_Panda_Base_%28China%29_%2828640284343%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Panda_Base_%28China%29_%2828640284343%29.jpg",
+      "author": "Sasha India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "alt_pt": "Base de Pesquisa de Pandas de Chengdu",
+      "caption_pt": "Base de Pesquisa de Pandas de Chengdu",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-010-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Panda_minore_%28o_Panda_rosso%29_al_Giant_Panda_Breeding_Research_Base_Chengdu.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panda_minore_%28o_Panda_rosso%29_al_Giant_Panda_Breeding_Research_Base_Chengdu.jpg",
+      "author": "Enricoroberto5",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Panda-vermelho em Chengdu",
+      "caption_pt": "Panda-vermelho em Chengdu",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-010",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Chengdu Research Base of Giant Panda Breeding",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Reservas e horários de inverno",
+      "url": "https://www.panda.org.cn/en/service/ticket/",
+      "publisher": "Chengdu Panda Base",
+      "source_type": "official",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "opening_hours",
+        "reservation_required"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-20",
+  "notes": [
+    "Revalidar horário e reserva nominal antes da viagem."
+  ],
+  "active": true
+}

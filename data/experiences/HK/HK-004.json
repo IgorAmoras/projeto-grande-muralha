@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-004",
+  "name": {
+    "pt": "Star Ferry",
+    "en": "Star Ferry",
+    "zh": "天星小輪",
+    "pinyin": null
+  },
+  "entity_type": "transport",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Atravesse o porto no ritmo de uma linha histórica de passageiros.",
+  "description": "Travessia histórica entre Kowloon e a ilha de Hong Kong.",
+  "historical_context": null,
+  "why_visit": "Atravesse o porto no ritmo de uma linha histórica de passageiros.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "transport",
+    "daily",
+    "photography"
+  ],
+  "tags": [
+    "transport"
+  ],
+  "coordinates": {
+    "latitude": 22.294,
+    "longitude": 114.16857,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": 4,
+    "maximum": 6.5,
+    "verified_at": "2026-12-20"
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-004-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Star_Ferry.Hong_Kong._%288112191897%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Star_Ferry.Hong_Kong._%288112191897%29.jpg",
+      "author": "Bernard Spragg. NZ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Star Ferry",
+      "caption_pt": "Star Ferry",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-004",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Star Ferry Pier, Tsim Sha Tsui",
+      "url": "https://en.wikipedia.org/wiki/Star_Ferry_Pier%2C_Tsim_Sha_Tsui",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Tarifas Central ↔ Tsim Sha Tsui",
+      "url": "https://www.starferry.com.hk/en/service?fr=62306C1101M07&q=tc%2Fservice",
+      "publisher": "Star Ferry",
+      "source_type": "official",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "cost"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-20",
+  "notes": [
+    "Uma travessia adulta Central ↔ Tsim Sha Tsui. Varia por dia e convés. Revalidar tarifa em 2027."
+  ],
+  "active": true
+}

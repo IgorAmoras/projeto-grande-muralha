@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-012",
+  "name": {
+    "pt": "Ilha de Lantau",
+    "en": "Lantau Island",
+    "zh": "大嶼山",
+    "pinyin": null
+  },
+  "entity_type": "island",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Compare a paisagem religiosa de Ngong Ping com a vida pesqueira de Tai O.",
+  "description": "Inclui Ngong Ping 360, Tian Tan Buddha, Mosteiro de Po Lin e vila de pescadores Tai O. Priorizar singularidade cultural e geográfica.",
+  "historical_context": null,
+  "why_visit": "Compare a paisagem religiosa de Ngong Ping com a vida pesqueira de Tai O.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "buddhism",
+    "nature",
+    "transport",
+    "daily"
+  ],
+  "tags": [
+    "island"
+  ],
+  "coordinates": {
+    "latitude": 22.254106,
+    "longitude": 113.905144,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-012-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/LantauBuddha.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LantauBuddha.jpg",
+      "author": "Paul Mannix",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "alt_pt": "Buda de Tian Tan",
+      "caption_pt": "Buda de Tian Tan",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-012",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "The Big Buddha (Hong Kong)",
+      "url": "https://en.wikipedia.org/wiki/The_Big_Buddha_%28Hong_Kong%29",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

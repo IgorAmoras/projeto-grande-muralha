@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "id": "SC-001",
+  "name": {
+    "pt": "Museu de Sanxingdui",
+    "en": "Sanxingdui Museum",
+    "zh": "三星堆博物馆",
+    "pinyin": "Sanxingdui Bowuguan"
+  },
+  "entity_type": "museum",
+  "region_id": "SC",
+  "city_id": "guanghan",
+  "base_city_id": "chengdu",
+  "parent_id": null,
+  "summary": "Investigue como os artesãos de Shu transformavam metal em rostos, árvores e símbolos rituais.",
+  "description": "Cidade: Guanghan. Arqueologia do antigo reino de Shu. Máscaras de bronze, máscaras de ouro, árvore sagrada de bronze, metalurgia, religião, escavações e história antiga. Duração aprofundada potencial de até um dia.",
+  "historical_context": "Antigo reino de Shu.",
+  "why_visit": "Investigue como os artesãos de Shu transformavam metal em rostos, árvores e símbolos rituais.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "engineering",
+    "art"
+  ],
+  "tags": [
+    "museum"
+  ],
+  "coordinates": {
+    "latitude": 31.00308,
+    "longitude": 104.21814,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 3,
+    "recommended": 6,
+    "deep_dive": 8
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SC-001-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sanxingdui_Bronze_Mask_%289950711505%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanxingdui_Bronze_Mask_%289950711505%29.jpg",
+      "author": "Gary Todd",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Máscara de bronze de Sanxingdui",
+      "caption_pt": "Máscara de bronze de Sanxingdui",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-001-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Sanxingdui_Bronze_Tree_%289951320283%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanxingdui_Bronze_Tree_%289951320283%29.jpg",
+      "author": "Gary Todd",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Árvore de bronze de Sanxingdui",
+      "caption_pt": "Árvore de bronze de Sanxingdui",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · SC-001",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description",
+        "duration_hours"
+      ]
+    },
+    {
+      "title": "Sanxingdui Museum",
+      "url": "https://en.wikipedia.org/wiki/Sanxingdui_Museum",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

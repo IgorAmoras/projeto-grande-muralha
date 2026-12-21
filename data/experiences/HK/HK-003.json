@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "id": "HK-003",
+  "name": {
+    "pt": "Victoria Harbour",
+    "en": "Victoria Harbour",
+    "zh": "維多利亞港",
+    "pinyin": null
+  },
+  "entity_type": "waterfront",
+  "region_id": "HK",
+  "city_id": "hong-kong",
+  "base_city_id": "hong-kong",
+  "parent_id": null,
+  "summary": "Na orla de Tsim Sha Tsui, acompanhe o movimento dos barcos contra as luzes de Central.",
+  "description": "Inclui orla de Tsim Sha Tsui, skyline, embarcações, Symphony of Lights e fogos do Ano-Novo Lunar. Registrar o evento de 07/02/2027 separadamente como oportunidade dependente do horário de chegada e das condições de acesso.",
+  "historical_context": null,
+  "why_visit": "Na orla de Tsim Sha Tsui, acompanhe o movimento dos barcos contra as luzes de Central.",
+  "personal_relevance": null,
+  "highlights": [],
+  "categories": [
+    "night",
+    "contemplation",
+    "photography",
+    "festivals"
+  ],
+  "tags": [
+    "waterfront"
+  ],
+  "coordinates": {
+    "latitude": 22.29,
+    "longitude": 114.17,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "HKD",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "HK-003-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Night_view_of_Hong_Kong_from_Tsim_Sha_Tsui.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_view_of_Hong_Kong_from_Tsim_Sha_Tsui.jpg",
+      "author": "PrzemekJaczewski",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "alt_pt": "Vista noturna do porto a partir de Tsim Sha Tsui",
+      "caption_pt": "Vista noturna do porto a partir de Tsim Sha Tsui",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "url": null,
+      "title": "Inventário inicial · HK-003",
+      "publisher": "Conselho",
+      "source_type": "user",
+      "accessed_at": null,
+      "supports": [
+        "summary",
+        "description"
+      ]
+    },
+    {
+      "title": "Victoria Harbour",
+      "url": "https://en.wikipedia.org/wiki/Victoria_Harbour",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-20",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": null,
+  "notes": [],
+  "active": true
+}

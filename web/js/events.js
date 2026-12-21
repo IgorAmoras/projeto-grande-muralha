@@ -91,7 +91,7 @@ document.addEventListener('click',ev=>{
   case 'toggleRight':
    if(window.innerWidth<1160&&!state.ui.rightOpen)state.ui.leftOpen=false
    state.ui.rightOpen=!state.ui.rightOpen;save();render()
-   if(state.ui.rightOpen&&window.innerWidth<=860)$('#right-pane')?.scrollIntoView({block:'nearest'})
+   if(state.ui.rightOpen&&window.innerWidth<=860)$('#right-pane')?.scrollIntoView({block:'start'})
    return
   case 'perspective':
    state.ui.perspective=id;save()
@@ -160,7 +160,10 @@ document.addEventListener('click',ev=>{
    if(page!=='grafo'){filters={};hideRejected=false;state.ui.hideRejected=false}
    save();return go('grafo')
   case 'global':
-   globalGraph=!globalGraph;state.ui.globalGraph=globalGraph;globe.page=0;break
+   globalGraph=!globalGraph;state.ui.globalGraph=globalGraph;globe.page=0
+   save();render()
+   if(globalGraph)aimAt(graphId)
+   return
   case 'hide':
    hideRejected=!hideRejected;state.ui.hideRejected=hideRejected;break
   case 'graphBack':case 'graphForward':{
@@ -168,6 +171,7 @@ document.addEventListener('click',ev=>{
    if(dest)focusAtlas(dest)
    return
   }
+  case 'tours':case 'tourPrev':case 'tourNext':case 'tourClose':
   case 'openIndex':case 'randomPlace':case 'linkPrev':case 'linkNext':
   case 'plus':case 'minus':case 'center':case 'fit':
    return graphControl?.(action)

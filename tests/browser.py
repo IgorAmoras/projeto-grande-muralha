@@ -35,9 +35,24 @@ with sync_playwright() as pw:
         tags=p.locator('.atlas-tag')
         assert 1<=tags.count()<=6
         assert p.evaluate("globeCode([104.21814,31.00308])==='SC'")
+        # Reset and rotation work offline and never uncover a dense layer.
+        p.locator('#graph-canvas').press('ArrowRight')
+        assert p.evaluate('globe.lon!==105')
+        click('fit');settled()
         click('plus');settled()
         assert p.evaluate('globe.zoom>1')
         click('fit');settled()
+        if w==1366:
+            click('tours')
+            assert p.locator('[data-tour]').count()==5
+            p.locator('[data-tour="0"]').click();settled()
+            assert p.evaluate('graphId')=='HA-007'
+            click('tourNext');settled()
+            assert p.evaluate('graphId')=='BJ-003'
+            p.screenshot(path=f'{gettempdir()}/gw-{w}-voo.png')
+            click('tourPrev');settled()
+            click('tourClose');settled()
+            assert p.locator('.tour-stop').count()==0
         tags.first.click();settled()
         assert p.locator('#info h2').count()
         p.screenshot(path=f'{gettempdir()}/gw-{w}-regiao3d.png')
@@ -53,6 +68,10 @@ with sync_playwright() as pw:
         p.screenshot(path=f'{gettempdir()}/gw-{w}-rede.png')
         click('global')
         click('fit');settled()
+        click('randomPlace');settled()
+        assert p.evaluate("!!X[graphId] && graphId!=='SC-001'")
+        click('graphBack');settled()
+        assert p.evaluate('graphId')=='SC-001'
         # Alternar para perspectivas sincronizadas (Mapa e Logística)
         p.locator('[data-do="perspective"][data-id="mapa"]').click()
         p.wait_for_timeout(400)

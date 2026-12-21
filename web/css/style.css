@@ -304,6 +304,7 @@ dialog::backdrop{background:#000d}
 .orbit-head,.orbit-bottom{position:absolute;left:3.5%;right:3.5%;display:flex;justify-content:space-between;align-items:start;pointer-events:none;z-index:2}
 .orbit-head{top:4%}
 #orbit-title{min-width:0;max-width:61%}
+#orbit-title h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #orbit-title small{color:#ddbd85;font-size:10px;letter-spacing:.24em}
 #orbit-title h2{margin:.1em 0 0;color:#fff7e6;font:normal clamp(30px,min(5.2cqw,9cqh),70px)/1.02 var(--serif);letter-spacing:-.02em;text-shadow:0 3px 16px #00161e}
 #orbit-title h2 i{font-size:.43em;vertical-align:middle;color:#d3b17c}
@@ -377,6 +378,7 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
  .ws-bar,.ws-group{gap:.35rem}
  .ws-bar{padding:.45rem .55rem}
  .ws-stage{height:clamp(410px,60dvh,670px)}
+ .ws-body:has(.right.collapsed):has(.left.collapsed) .ws-stage{height:max(410px,calc(100dvh - 174px))}
  .ws-group .small-btn,.ws-group .seg button{font-size:12px;min-height:32px;padding:.32rem .45rem}
  .ws-pane input,.ws-pane select{min-width:0}
  .ws-bar #graph-stats{display:none}
@@ -396,4 +398,40 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
 @container (max-height:540px){
  #orbit-title h2{font-size:26px}
  .orbit-foot{display:none}
+}
+#orbit .tours{color:#f6d9a5;border-color:#bf995e;background:#292c27}
+#orbit .tour-stop{position:absolute;bottom:22%;left:50%;transform:translateX(-50%);width:max-content;max-width:78%;border-color:#cda565;background:#091c22ee;padding:.75rem 1.25rem;box-shadow:0 10px 35px #0005}
+#orbit .tour-stop strong,.tour-menu strong{display:block;font-size:clamp(18px,2cqw,28px);margin:.24rem auto 0}
+#orbit .tour-stop span{font-size:11px;color:#ffda96;letter-spacing:.11em;text-transform:uppercase}
+.tour-controls{display:flex;gap:.3rem}
+.tour-menu{max-height:76dvh;overflow:auto}
+.tour-menu>button{width:100%;display:block;text-align:left;background:#14282d;border:1px solid #385159;padding:.85rem 1.15rem;margin:.4rem 0}
+.tour-menu>button:hover{background:#25433f;border-color:#e9c88c}
+.tour-menu strong{font-size:1.4rem}
+.tour-menu span{display:block;color:#b8cfcd;margin-top:.3rem}
+@container(max-width:580px){
+ #orbit .flight-deck{gap:4px}
+ #orbit .tours,#orbit .shuffle{font-size:11px;padding:5px 6px}
+ #orbit .orbit-zoom button{width:27px;min-height:33px;height:33px}
+ #orbit .orbit-zoom{gap:2px}
+ #orbit .orbit-bottom{max-width:calc(96% - 128px)}
+ #orbit .tour-stop{bottom:17%}
+}
+@container(max-width:345px){
+ #orbit .orbit-zoom{bottom:16%;flex-direction:column}
+ #orbit .orbit-bottom{max-width:93%}
+}
+
+#orbit .tours{white-space:nowrap}
+#orbit .orbit-actions button{white-space:nowrap}
+#orbit .orbit-actions{flex-shrink:0}
+.ctx-panel .thumb-btn .photo span{display:none}
+@container (max-width:480px){
+ #orbit .orbit-zoom button{width:30px}
+ #orbit .flight-deck{gap:4px}
+ #orbit .shuffle,#orbit .tours{font-size:11px;padding-inline:7px}
+}
+@media(max-width:860px){
+ .ws-pane.right{scroll-margin-top:88px}
+ .ws-pane.left{scroll-margin-top:88px}
 }

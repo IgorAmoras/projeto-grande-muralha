@@ -96,6 +96,12 @@ function regionIndex(rows){
  return regions
 }
 function graphPage(){return exploreWorkspace('grafo')}
+function deckMarkup(){
+ return `${globalGraph?btn('tours','Sobrevoos','','tours'):''}
+    ${btn('randomPlace','✧ &nbsp;Surpreenda-me','','shuffle')}
+    <span id="orbit-caption"></span>
+    <span id="orbit-pages"></span>`
+}
 function graphStage(){
  return `<div id="orbit" class="${globalGraph?'':'local-orbit'}">
   <canvas id="graph-canvas" tabindex="0" aria-label="Globo terrestre. Arraste ou use setas para girar, + e − para zoom e 0 para voltar à China."></canvas>
@@ -114,11 +120,7 @@ function graphStage(){
     <button data-do="fit" aria-label="Enquadrar a China" title="Enquadrar a China">⤢</button>
   </div>
   <div class="orbit-bottom">
-   <div class="flight-deck">
-    ${btn('randomPlace','✧ &nbsp;Surpreenda-me','','shuffle')}
-    <span id="orbit-caption"></span>
-    <span id="orbit-pages"></span>
-   </div>
+   <div class="flight-deck"></div>
    <div class="orbit-foot"><span id="orbit-hint"></span><span>Natural Earth · 1:10m</span></div>
   </div>
  </div>`
@@ -169,10 +171,14 @@ function focusAtlas(id,show=true){
  save()
  if(!$('#stage')){state.ui.perspective='grafo';return go('grafo')}
  render()
- if(state.ui.perspective==='grafo'&&globalGraph)aimAt(id)
- if(show&&$('#right-pane')&&window.innerWidth<=860)$('#right-pane').scrollIntoView({block:'nearest'})
+ if(state.ui.perspective==='grafo'&&globalGraph){
+  if(flightTour&&hasGeo(X[id]))moveGlobe(X[id].coordinates.longitude,X[id].coordinates.latitude,2.35)
+  else aimAt(id)
+ }
+ if(!flightTour&&show&&$('#right-pane')&&window.innerWidth<=860)
+  $('#right-pane').scrollIntoView({block:'start'})
 }
-function globeLabels(w,h,regions,chosen,current){
+function globeLabels(w,h,regions,current){
  const {cx,cy,r}=globeGeometry(w,h)
  const project=sphere(globe.lon,globe.lat).project
  const compact=w<620, lanes=h<544||compact?2:3
@@ -230,8 +236,8 @@ function networkLabels(w,h,links,nodes){
  const pages=Math.max(1,Math.ceil(links.length/limit))
  globe.page=clampGlobe(globe.page,0,pages-1)
  $('#orbit-pages').innerHTML=pages===1?'':btn('linkPrev','‹')+` ${globe.page+1} / ${pages} `+btn('linkNext','›')
- const width=Math.min(222,w*(compact?.445:.282))
- const center=[w*.5,h*.49],offset=compact?.26:.325
+ const width=Math.min(222,w*(compact ? .445 : .282))
+ const center=[w*.5,h*.49],offset=compact ? .26 : .325
  let paths='',labels=''
  function card(id,x,y,sub,color,tip='',primary=false){
   const n=nodes[id]
@@ -256,21 +262,34 @@ function drawGraph(){
  haltGlobe()
  const model=buildGraphModel(),{nodes,chosen,edges}=model
  const regions=regionIndex(chosen),count=chosen.length
+ const deck=$('.flight-deck')
+ deck.innerHTML=deckMarkup()
+ if(flightTour&&(!globalGraph||flightTour.ids[flightTour.at]!==graphId||!flightTour.ids.every(id=>model.allowed.has(id))))flightTour=null
  if(!nodes[graphId]||(X[graphId]&&!model.allowed.has(graphId))||(R[graphId]&&!regions.has(graphId)))graphId='CN'
- if(count===1&&graphId==="CN")graphId=chosen[0].id
+ if(count===1&&graphId==='CN')graphId=chosen[0].id
  const current=X[graphId]?.region_id||C[graphId]?.region_id||(R[graphId]?graphId:filters.region)
  const links=neighborhood(edges,graphId,depth)
+ // Show the name of the connected theme only once.
+ for(const link of links)if(T[link.id]&&link.edge.kindLabel.startsWith('Tema:'))
+  link.edge={...link.edge,kindLabel:'Tema'}
  graphDetails(graphId,nodes,chosen,links)
  const n=nodes[graphId],mapped=chosen.filter(hasGeo)
  $('#graph-stats').textContent=count+' fichas · '+regions.size+' regiões'
- $('#orbit-title').innerHTML=`<small>${globalGraph?'Atlas geográfico':'Grafo de conhecimento'}</small>
+ $('#orbit-title').innerHTML=`<small>${globalGraph?(X[graphId]&&!hasGeo(X[graphId])?'Localização regional':'Atlas geográfico'):'Grafo de conhecimento'}</small>
  <h2>${esc(globalGraph?R[current]?.name||'China':n.label)} <i lang="zh">${esc(globalGraph?R[current]?.zh||'中国':n.zh)}</i></h2>`
  $('#orbit-caption').textContent=globalGraph?
    (X[graphId]?(hasGeo(X[graphId])?'WGS84 · ':'Só região · ')+n.label:
    graphId!=='CN'&&!R[graphId]?n.label:current?(regions.get(current)||[]).length+' fichas em '+R[current].name:
-   mapped.length+' com coordenadas · '+(count-mapped.length)+' só com região'):
+   mapped.length+' com coordenadas · '+(count-mapped.length)+' sem coordenadas'):
    links.length+' conexões · '+depth+(depth===1?' nível':' níveis')
  $('#orbit-hint').textContent=globalGraph?'Arraste para girar · Role para aproximar':'Escolha uma conexão para avançar'
+ if(flightTour){
+  deck.innerHTML=tourControls(flightTour)
+  $('#orbit-hint').textContent='Conexão temática · sem indicação de trajeto'
+ }else{
+  const pick=deck.querySelector('.shuffle')
+  pick.disabled=!count
+ }
  const labels=$('#orbit-labels'),ctx=canvas.getContext('2d')
  const w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(2,window.devicePixelRatio||1)
  if(!w||!h)return
@@ -283,12 +302,22 @@ function drawGraph(){
   if(moving){labels.style.visibility='hidden';return}
   labels.style.visibility=''
   if(!count){labels.innerHTML='<div class="no-orbit">Sem resultados. '+btn('reset','Limpar filtros')+'</div>';return}
-  labels.innerHTML=globalGraph?globeLabels(w,h,regions,chosen,current):networkLabels(w,h,links,nodes)
+  labels.innerHTML=flightTour?tourStage(w,h,flightTour):globalGraph?globeLabels(w,h,regions,current):networkLabels(w,h,links,nodes)
  }
  graphRenderNow=paint
  loadGlobe()
  if(globalGraph)globeGestures(canvas,paint,focusAtlas,regions)
  graphControl=action=>{
+  if(action==='tours')return chooseTour(chosen)
+  if(action==='tourNext'||action==='tourPrev'||action==='tourClose'){
+   if(!flightTour)return
+   const step=flightTour.at+(action==='tourNext'?1:-1)
+   if(action==='tourClose'||step>=flightTour.ids.length){
+    flightTour=null;return focusAtlas('CN',false)
+   }
+   flightTour.at=Math.max(0,step)
+   return focusAtlas(flightTour.ids[flightTour.at])
+  }
   if(action==='openIndex')return openAtlasIndex(chosen)
   if(action==='randomPlace'&&count){
    const options=chosen.filter(e=>e.id!==graphId)
@@ -299,9 +328,70 @@ function drawGraph(){
    globe.page=(globe.page+(action==='linkNext'?1:pages-1))%pages
    labels.innerHTML=networkLabels(w,h,links,nodes)
   }
-  if(action==="fit")return aimAt("CN")
+  if(action==='fit')return aimAt('CN')
   if(action==='center')return aimAt(graphId)
   if(action==='plus'||action==='minus')moveGlobe(globe.lon,globe.lat,clampGlobe(globe.zoom*(action==='plus'?1.4:1/1.4),.73,10))
  }
  paint()
+ if(globalGraph&&count===1&&globe.key!==graphId)aimAt(graphId)
+ globe.key=graphId
+}
+
+// Editorial walks through existing records, independent of routes and ratings.
+const flyovers=[
+ {name:'Da sombra ao sinal',prompt:'Como medir o céu sem tocar nele?',ids:['HA-007','BJ-003','JS-003','GZ-001']},
+ {name:'Depois da fábrica',prompt:'O que uma galeria de arte guarda do chão de fábrica?',ids:['LN-001','BJ-801','BJ-802','SH-802','JX-002']},
+ {name:'A água e a máquina',prompt:'Quem controla a vazão de um rio?',ids:['YN-003','SC-011','CQ-001','HB-001']},
+ {name:'Cidades em movimento',prompt:'Como se atravessa uma cidade que cresceu para cima?',ids:['HK-004','CQ-002','SH-001','LN-002']},
+ {name:'Paisagens de outro mundo',prompt:'Como a rocha ganha cor, altura e forma?',ids:['GS-003','AH-001','HN-007','GZ-004','YN-008']}
+]
+let flightTour=null
+function tourOptions(chosen){
+ const allowed=new Set(chosen.filter(hasGeo).map(e=>e.id))
+ return flyovers.map(t=>({...t,ids:t.ids.filter(id=>allowed.has(id))})).filter(t=>t.ids.length>1)
+}
+function chooseTour(chosen){
+ const tours=tourOptions(chosen)
+ modal.innerHTML=`<div class="atlas-index tour-menu"><div class="heading"><h2>Sobrevoos</h2>${btn('close','Fechar ×')}</div>
+ <p>Uma pergunta, vários lugares. As linhas indicam conexões culturais, sem estimar trajetos.</p>
+ ${tours.map((t,i)=>`<button type="button" data-tour="${i}"><small>0${i+1}　/　${t.ids.length} paradas</small>
+ <strong>${esc(t.name)}</strong><span>${esc(t.prompt)}</span></button>`).join('')||'<p>Amplie os filtros para encontrar pelo menos duas paradas do mesmo tema.</p>'}</div>`
+ modal.querySelectorAll('[data-tour]').forEach(el=>{
+  el.onclick=()=>{
+   flightTour={...tours[el.dataset.tour],at:0}
+   focusAtlas(flightTour.ids[0])
+  }
+ })
+ modal.showModal()
+}
+function tourStage(w,h,t){
+ const {cx,cy,r}=globeGeometry(w,h)
+ const project=sphere(globe.lon,globe.lat).project
+ const points=t.ids.map(id=>{
+  const e=X[id],{latitude,longitude}=e.coordinates
+  const [x,y,z]=project(longitude,latitude)
+  return {x:cx+r*x,y:cy+r*y,z,id}
+ })
+ let lines='',markers=''
+ const sel=points[t.at]
+ // Draw only the current span. Extremely close stops share one visual anchor.
+ const other=points[t.at-1]||points[t.at+1]
+ const dist=Math.hypot(sel.x-other.x,sel.y-other.y)
+ if(sel.z>0&&other.z>0&&dist>40){
+  const mid=(sel.x+other.x)/2,high=(sel.y+other.y)/2-Math.min(h*.29,dist*.56)
+  lines=`<path d="M${other.x} ${other.y} Q${mid} ${high} ${sel.x} ${sel.y}" fill="none" stroke="#ffda93" stroke-width="2" stroke-dasharray="10 6" />`
+  markers+=`<path fill="#d5f5ee" d="M${other.x},${other.y-6}l5,6 -5,6 -5,-6Z"/>`
+ }
+ if(sel.z>0&&sel.x>0&&sel.x<w&&sel.y>0&&sel.y<h){
+  markers+=`<path fill="#ffda93" stroke="#34261b" stroke-width="2" d="M${sel.x},${sel.y-10}l8,10 -8,10 -8,-10Z"/>`
+ }
+ return `<svg width="${w}" height="${h}" aria-hidden="true">${lines+markers}</svg>
+ <button class="tour-stop" data-do="toggleRight"><span>${esc(t.name)} · ${t.at+1} / ${t.ids.length}</span>
+ <strong>${esc(X[sel.id].name.pt)}</strong></button>`
+}
+function tourControls(t){
+ return `<div class="tour-controls">
+ <button data-do="tourPrev" aria-label="Parada anterior" ${t.at===0?'disabled':''}>←</button>
+ <button data-do="tourNext">${t.at+1<t.ids.length?'Próxima →':'Concluir'}</button>
+ <button data-do="tourClose" aria-label="Sair do sobrevoo">×</button></div>`
 }

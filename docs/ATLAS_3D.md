@@ -7,6 +7,7 @@ Abra `dist/portable.html` e escolha **Exploração**. A projeção ortográfica 
 - Arraste ou use as setas no globo para girar. Aproxime com a roda do mouse, pinça ou os botões + e −. A tecla 0 recupera o enquadramento da China.
 - Escolha uma região pelo território, por uma etiqueta ou pelo **Índice**. O painel reúne as fichas encontradas com os filtros atuais. A impressão de proximidade no grafo não representa uma distância de viagem.
 - Abra **Conexões** para percorrer vizinhos de uma seleção. Cada página destaca até seis ligações. Aumente a profundidade em **Filtros** para explorar outras camadas. “Via” indica uma ligação indireta.
+- Em **Sobrevoos**, siga uma pergunta por várias regiões. Avance, volte ou encerre quando quiser. O arco dourado é uma ligação temática. Só aparecem sequências com duas ou mais paradas localizadas nos filtros atuais.
 - Use **Surpreenda-me** para abrir outra ficha do conjunto filtrado. Essa ação não atribui votos nem altera o cenário.
 - O índice procura regiões, cidades, temas e fichas, inclusive aquelas que ainda não têm coordenadas. A opção de movimento reduzido do sistema desativa o voo da câmera.
 

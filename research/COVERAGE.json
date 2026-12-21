@@ -244,31 +244,111 @@
       }
     },
     "GX": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "guilin",
+        "liuzhou",
+        "longsheng",
+        "nanning"
+      ],
+      "main": 4,
+      "records": 4,
+      "themes": [
+        "archaeology",
+        "art",
+        "contemplation",
+        "daily",
+        "engineering",
+        "geology",
+        "industry",
+        "music",
+        "nature",
+        "photography",
+        "society",
+        "technology",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "GX-003",
+          "GX-004"
+        ],
+        "coordinates": [
+          "GX-001",
+          "GX-002",
+          "GX-003",
+          "GX-004"
+        ],
+        "visitor_access": [
+          "GX-002",
+          "GX-003",
+          "GX-004"
+        ],
+        "hours": [
+          "GX-001",
+          "GX-002",
+          "GX-003"
+        ],
+        "cost": [
+          "GX-001",
+          "GX-002",
+          "GX-003"
+        ]
       }
     },
     "GZ": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "anshun",
+        "guiyang",
+        "pingtang",
+        "zhenfeng",
+        "zhijin"
+      ],
+      "main": 5,
+      "records": 5,
+      "themes": [
+        "astronomy",
+        "automation",
+        "contemplation",
+        "engineering",
+        "geology",
+        "industry",
+        "mountains",
+        "nature",
+        "paleontology",
+        "photography",
+        "science",
+        "technology",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "GZ-002",
+          "GZ-005"
+        ],
+        "coordinates": [
+          "GZ-005"
+        ],
+        "visitor_access": [
+          "GZ-001",
+          "GZ-002",
+          "GZ-003",
+          "GZ-004",
+          "GZ-005"
+        ],
+        "hours": [
+          "GZ-001",
+          "GZ-003",
+          "GZ-004",
+          "GZ-005"
+        ],
+        "cost": [
+          "GZ-001",
+          "GZ-003",
+          "GZ-004",
+          "GZ-005"
+        ]
       }
     },
     "HA": {
@@ -457,17 +537,41 @@
       }
     },
     "HI": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "qionghai",
+        "wenchang"
+      ],
+      "main": 2,
+      "records": 2,
+      "themes": [
+        "archaeology",
+        "art",
+        "astronomy",
+        "engineering",
+        "imperial",
+        "society",
+        "technology",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "HI-002"
+        ],
+        "coordinates": [
+          "HI-001",
+          "HI-002"
+        ],
+        "visitor_access": [
+          "HI-001",
+          "HI-002"
+        ],
+        "hours": [
+          "HI-002"
+        ],
+        "cost": [
+          "HI-002"
+        ]
       }
     },
     "HK": {
@@ -1703,49 +1807,49 @@
     }
   },
   "themes": {
-    "archaeology": 31,
+    "archaeology": 33,
     "ancient_history": 21,
-    "imperial": 32,
+    "imperial": 33,
     "politics": 30,
     "military": 22,
     "cold_war": 1,
     "communism": 7,
-    "engineering": 76,
-    "industry": 36,
-    "automation": 15,
+    "engineering": 81,
+    "industry": 38,
+    "automation": 16,
     "ai": 7,
-    "technology": 37,
-    "science": 26,
-    "astronomy": 5,
-    "paleontology": 4,
+    "technology": 42,
+    "science": 29,
+    "astronomy": 7,
+    "paleontology": 5,
     "philosophy": 14,
     "taoism": 5,
     "buddhism": 18,
     "confucianism": 6,
     "literature": 16,
     "theater": 16,
-    "music": 7,
-    "art": 51,
+    "music": 8,
+    "art": 53,
     "cinema": 3,
     "martial_arts": 3,
     "architecture": 70,
     "brutalism": 0,
     "urbanism": 17,
-    "nature": 16,
-    "geology": 13,
-    "mountains": 12,
+    "nature": 19,
+    "geology": 17,
+    "mountains": 14,
     "snow": 5,
     "wildlife": 2,
     "food": 10,
     "markets": 7,
     "popular": 13,
-    "society": 34,
-    "daily": 24,
+    "society": 38,
+    "daily": 26,
     "festivals": 7,
-    "transport": 33,
+    "transport": 37,
     "shopping": 2,
     "night": 18,
-    "contemplation": 14,
-    "photography": 19
+    "contemplation": 16,
+    "photography": 22
   }
 }

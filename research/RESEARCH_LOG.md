@@ -73,3 +73,7 @@ Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localida
 ## C017 · 21/12/2026 · Yunnan
 
 [9 fichas](batches/C017.json), 40 URLs distintas neste lote, 6 relações, 4 conjuntos e 6 pistas. [Leitura aprofundada](sources/yn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.
+
+## C018 · 21/12/2026 · Guizhou, Guangxi, Hainan
+
+[11 fichas](batches/C018.json), 36 URLs distintas neste lote, 9 relações, 3 conjuntos e 6 pistas. [Leitura aprofundada](sources/gz.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

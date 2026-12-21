@@ -407,10 +407,16 @@
     "theme": "FAST, pontes, carste e ilhas",
     "research_type": "regional",
     "priority": 10,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C018. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "GZ-001",
+      "GZ-002",
+      "GZ-003",
+      "GZ-004",
+      "GZ-005"
+    ]
   },
   {
     "id": "G10-GX",
@@ -419,10 +425,15 @@
     "theme": "FAST, pontes, carste e ilhas",
     "research_type": "regional",
     "priority": 10,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C018. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "GX-001",
+      "GX-002",
+      "GX-003",
+      "GX-004"
+    ]
   },
   {
     "id": "G10-HI",
@@ -431,10 +442,13 @@
     "theme": "FAST, pontes, carste e ilhas",
     "research_type": "regional",
     "priority": 10,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Último lote C018. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HI-001",
+      "HI-002"
+    ]
   },
   {
     "id": "G11-FJ",
@@ -1259,6 +1273,56 @@
       "YN-007",
       "YN-008",
       "YN-009"
+    ]
+  },
+  {
+    "id": "C018-GZ",
+    "region": "GZ",
+    "city": null,
+    "theme": "FAST, pontes, carste e ilhas",
+    "research_type": "batch",
+    "priority": 10,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C018.json",
+    "evidence": [
+      "GZ-001",
+      "GZ-002",
+      "GZ-003",
+      "GZ-004",
+      "GZ-005"
+    ]
+  },
+  {
+    "id": "C018-GX",
+    "region": "GX",
+    "city": null,
+    "theme": "FAST, pontes, carste e ilhas",
+    "research_type": "batch",
+    "priority": 10,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C018.json",
+    "evidence": [
+      "GX-001",
+      "GX-002",
+      "GX-003",
+      "GX-004"
+    ]
+  },
+  {
+    "id": "C018-HI",
+    "region": "HI",
+    "city": null,
+    "theme": "FAST, pontes, carste e ilhas",
+    "research_type": "batch",
+    "priority": 10,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C018.json",
+    "evidence": [
+      "HI-001",
+      "HI-002"
     ]
   }
 ]

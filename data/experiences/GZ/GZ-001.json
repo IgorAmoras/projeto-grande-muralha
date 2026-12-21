@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "id": "GZ-001",
+  "name": {
+    "pt": "Mirante do radiotelescópio FAST em Pingtang",
+    "en": "FAST public viewing platform",
+    "zh": "中国天眼观景台",
+    "pinyin": null
+  },
+  "entity_type": "viewpoint",
+  "region_id": "GZ",
+  "city_id": "pingtang",
+  "base_city_id": "pingtang",
+  "parent_id": null,
+  "summary": "Do mirante público, observe um radiotelescópio que muda a forma da própria superfície para acompanhar o céu.",
+  "description": "Uma depressão cárstica acolhe o refletor esférico de 500 metros. Seus 4.450 painéis ajustáveis permitem formar uma abertura parabólica de 300 metros. Acima, seis cabos sustentam a cabine receptora. Servomotores em malha fechada posicionam o conjunto com precisão milimétrica, segundo os observatórios da Academia Chinesa de Ciências.",
+  "historical_context": "O FAST iniciou operações em setembro de 2016 e obteve aceitação formal em janeiro de 2020. Em junho de 2026, foram substituídos os seis cabos de suspensão da cabine de 30 toneladas.",
+  "why_visit": "Procure a diferença entre a forma macroscópica da bacia e a parcela efetivamente usada para focalizar o sinal. A própria montanha ajuda a proteger a recepção de interferências.",
+  "personal_relevance": null,
+  "highlights": [
+    "Superfície ativa",
+    "Cabine suspensa",
+    "Depressão cárstica"
+  ],
+  "categories": [
+    "astronomy",
+    "engineering",
+    "automation",
+    "science",
+    "geology"
+  ],
+  "tags": [
+    "viewpoint",
+    "pingtang"
+  ],
+  "coordinates": {
+    "latitude": 25.6531,
+    "longitude": 106.8567,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 3,
+    "deep_dive": 5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202508_FAST_%28Five-hundred-meter_Aperture_Spherical_radio_Telescope%29.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/202508_FAST_%28Five-hundred-meter_Aperture_Spherical_radio_Telescope%29.jpg",
+      "author": "SCJiang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "alt_pt": "Radiotelescópio FAST na depressão de Pingtang",
+      "caption_pt": "Registro de 10/08/2025. A imagem não implica autorização para portar câmera no mirante.",
+      "season": "Verão",
+      "verified": true,
+      "id": "GZ-001-01"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAST (Five-hundred-meter Aperture Spherical radio Telescope)",
+      "url": "https://english.nao.cas.cn/research/facilities/202612/t20261207_1233508.html",
+      "publisher": "Observatórios Astronômicos Nacionais · Academia Chinesa de Ciências",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context",
+        "why_visit"
+      ]
+    },
+    {
+      "title": "China's 'Sky Eye' Completes Overhaul with Domestic Giant Cables",
+      "url": "https://english.cas.cn/research/platforms/large-research-infrastructures/space-and-astronomy/fast/202606/t20260618_1174241.shtml",
+      "publisher": "Academia Chinesa de Ciências",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "中国天眼景区总体规划（2024-2035 年）说明书",
+      "url": "https://www.gzpt.gov.cn/IGI/upload/file/2025/06/11/U020250611624916265022.pdf#page=73",
+      "publisher": "Governo de Pingtang",
+      "accessed_at": "2026-12-21",
+      "source_type": "official",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Five-hundred-meter Aperture Spherical Telescope",
+      "url": "https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope",
+      "publisher": "Wikipedia",
+      "accessed_at": "2026-12-21",
+      "source_type": "reference",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "聚焦高质量发展丨贵州平塘：“中国天眼”助力 研学旅游兴城",
+      "url": "https://www.gz.news.cn/20250630/8f365e43fcd94687a06fa007d031b140/c.html",
+      "publisher": "Xinhua · Guizhou",
+      "accessed_at": "2026-12-21",
+      "source_type": "reference",
+      "supports": [
+        "description"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "WGS84 do instrumento, sem uso como entrada. O plano local proíbe eletrônicos no setor protegido, inclusive celular, câmera digital e pulseira inteligente. Guardá-los no centro de visitantes conforme orientação local. Confirmar passaporte, reservas, transporte interno e abertura do mirante. A visita não inclui as instalações de pesquisa.",
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+  ],
+  "active": true
+}

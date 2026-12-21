@@ -193,10 +193,16 @@
     "theme": "Pequim imperial e científica, muralhas e portos",
     "research_type": "regional",
     "priority": 5,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Primeiro lote C008. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "HE-001",
+      "HE-002",
+      "HE-003",
+      "HE-004",
+      "HE-005"
+    ]
   },
   {
     "id": "G05-TJ",
@@ -205,10 +211,15 @@
     "theme": "Pequim imperial e científica, muralhas e portos",
     "research_type": "regional",
     "priority": 5,
-    "status": "pending",
+    "status": "partially_researched",
     "dependencies": [],
-    "notes": "Conferir IDs antes de iniciar.",
-    "evidence": []
+    "notes": "Primeiro lote C008. Aprofundar lacunas em COVERAGE e pistas em DISCOVERIES.",
+    "evidence": [
+      "TJ-001",
+      "TJ-002",
+      "TJ-003",
+      "TJ-004"
+    ]
   },
   {
     "id": "G06-GD",
@@ -915,6 +926,41 @@
       "BJ-006",
       "BJ-007",
       "BJ-008"
+    ]
+  },
+  {
+    "id": "C008-HE",
+    "region": "HE",
+    "city": null,
+    "theme": "Pequim imperial e científica, muralhas e portos",
+    "research_type": "batch",
+    "priority": 5,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C008.json",
+    "evidence": [
+      "HE-001",
+      "HE-002",
+      "HE-003",
+      "HE-004",
+      "HE-005"
+    ]
+  },
+  {
+    "id": "C008-TJ",
+    "region": "TJ",
+    "city": null,
+    "theme": "Pequim imperial e científica, muralhas e portos",
+    "research_type": "batch",
+    "priority": 5,
+    "status": "integrated",
+    "dependencies": [],
+    "notes": "Ver research/batches/C008.json",
+    "evidence": [
+      "TJ-001",
+      "TJ-002",
+      "TJ-003",
+      "TJ-004"
     ]
   }
 ]

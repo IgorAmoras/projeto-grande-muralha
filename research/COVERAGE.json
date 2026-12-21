@@ -334,17 +334,61 @@
       }
     },
     "HE": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "chengde",
+        "luanping",
+        "qinhuangdao",
+        "tangshan"
+      ],
+      "main": 5,
+      "records": 5,
+      "themes": [
+        "architecture",
+        "contemplation",
+        "engineering",
+        "geology",
+        "imperial",
+        "industry",
+        "military",
+        "mountains",
+        "photography",
+        "politics",
+        "science",
+        "society",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "HE-004",
+          "HE-005"
+        ],
+        "coordinates": [
+          "HE-002",
+          "HE-004",
+          "HE-005"
+        ],
+        "visitor_access": [
+          "HE-001",
+          "HE-002",
+          "HE-003",
+          "HE-004",
+          "HE-005"
+        ],
+        "hours": [
+          "HE-001",
+          "HE-002",
+          "HE-003",
+          "HE-004",
+          "HE-005"
+        ],
+        "cost": [
+          "HE-001",
+          "HE-002",
+          "HE-003",
+          "HE-004",
+          "HE-005"
+        ]
       }
     },
     "HI": {
@@ -1120,17 +1164,54 @@
       }
     },
     "TJ": {
-      "cities": [],
-      "main": 0,
-      "records": 0,
-      "themes": [],
+      "cities": [
+        "tianjin"
+      ],
+      "main": 4,
+      "records": 4,
+      "themes": [
+        "architecture",
+        "art",
+        "engineering",
+        "festivals",
+        "imperial",
+        "industry",
+        "military",
+        "nature",
+        "paleontology",
+        "politics",
+        "popular",
+        "science",
+        "technology",
+        "theater",
+        "transport"
+      ],
       "missing": {
         "sources": [],
-        "image": [],
-        "coordinates": [],
-        "visitor_access": [],
-        "hours": [],
-        "cost": []
+        "image": [
+          "TJ-001",
+          "TJ-003",
+          "TJ-004"
+        ],
+        "coordinates": [
+          "TJ-001",
+          "TJ-003",
+          "TJ-004"
+        ],
+        "visitor_access": [
+          "TJ-001",
+          "TJ-002",
+          "TJ-003",
+          "TJ-004"
+        ],
+        "hours": [
+          "TJ-001",
+          "TJ-004"
+        ],
+        "cost": [
+          "TJ-001",
+          "TJ-004"
+        ]
       }
     },
     "XJ": {
@@ -1193,47 +1274,47 @@
   "themes": {
     "archaeology": 19,
     "ancient_history": 14,
-    "imperial": 17,
-    "politics": 21,
-    "military": 13,
+    "imperial": 21,
+    "politics": 23,
+    "military": 16,
     "cold_war": 1,
     "communism": 6,
-    "engineering": 41,
-    "industry": 19,
+    "engineering": 45,
+    "industry": 22,
     "automation": 8,
     "ai": 0,
-    "technology": 14,
-    "science": 12,
+    "technology": 17,
+    "science": 14,
     "astronomy": 3,
-    "paleontology": 1,
+    "paleontology": 2,
     "philosophy": 7,
     "taoism": 3,
     "buddhism": 12,
     "confucianism": 2,
     "literature": 7,
-    "theater": 5,
+    "theater": 7,
     "music": 3,
-    "art": 28,
+    "art": 29,
     "cinema": 3,
     "martial_arts": 2,
-    "architecture": 33,
+    "architecture": 38,
     "brutalism": 0,
     "urbanism": 13,
-    "nature": 10,
-    "geology": 6,
-    "mountains": 9,
+    "nature": 11,
+    "geology": 8,
+    "mountains": 10,
     "snow": 5,
     "wildlife": 2,
     "food": 5,
     "markets": 3,
-    "popular": 7,
-    "society": 17,
+    "popular": 8,
+    "society": 19,
     "daily": 14,
-    "festivals": 5,
-    "transport": 16,
+    "festivals": 6,
+    "transport": 18,
     "shopping": 1,
     "night": 15,
-    "contemplation": 5,
-    "photography": 12
+    "contemplation": 6,
+    "photography": 14
   }
 }

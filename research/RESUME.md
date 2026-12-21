@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C007 integrado (Pequim). Consultar o manifesto em batches/C007.json. Continuar com G05-HE · Pequim imperial e científica, muralhas e portos. Conferir também DISCOVERIES por região.
+C008 integrado (Hebei, Tianjin). Consultar o manifesto em batches/C008.json. Continuar com G06-GD · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.

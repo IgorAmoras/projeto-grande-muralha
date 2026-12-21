@@ -305,7 +305,7 @@ dialog::backdrop{background:#000d}
 .orbit-head{top:4%}
 #orbit-title{min-width:0;max-width:61%}
 #orbit-title small{color:#ddbd85;font-size:10px;letter-spacing:.24em}
-#orbit-title h2{margin:.1em 0 0;color:#fff7e6;font:normal clamp(30px,5.2cqw,70px)/1.02 var(--serif);letter-spacing:-.038em;text-shadow:0 3px 16px #00161e}
+#orbit-title h2{margin:.1em 0 0;color:#fff7e6;font:normal clamp(30px,min(5.2cqw,9cqh),70px)/1.02 var(--serif);letter-spacing:-.02em;text-shadow:0 3px 16px #00161e}
 #orbit-title h2 i{font-size:.43em;vertical-align:middle;color:#d3b17c}
 #orbit button{pointer-events:auto;background:#0d2028ee;border:1px solid #4d696a;border-radius:7px;color:#e5efea;font-size:13px}
 #orbit button:hover,#orbit button:focus-visible{background:#254549;border-color:#f5cf8d;color:#fff3d6;box-shadow:0 6px 26px #00131970}
@@ -387,4 +387,13 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
 }
 @media(prefers-reduced-motion:reduce){
  .workspace *{transition:none!important;animation:none!important}
+}
+
+.ws-pane.right .ctx-panel>.photo{height:165px;border-radius:6px}
+.ws-pane.right .ctx-panel>p{margin:.25em 0}
+.ws-pane.right .ctx-panel>.row{flex-wrap:wrap}
+#orbit #orbit-labels .link-card:hover{background:#254549;border-color:var(--ink)}
+@container (max-height:540px){
+ #orbit-title h2{font-size:26px}
+ .orbit-foot{display:none}
 }

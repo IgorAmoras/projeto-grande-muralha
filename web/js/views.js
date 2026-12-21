@@ -142,11 +142,10 @@ function workspaceFiltersHtml(view){
    ${btn('reset','Limpar filtros')}
   </div>
  </div>
- ${view==='grafo'?`<div class="side-section">
+ ${view==='grafo'&&!globalGraph?`<div class="side-section">
   <small>Estrutura do grafo</small>
   <div class="row compact-row">
-   ${btn('global',globalGraph?'Abrir conexões':'Voltar ao globo')}
-   ${!globalGraph?sel('depth',{1:'1 nível',2:'2 níveis',3:'3 níveis'},depth,'Profundidade'):btn('openIndex','Índice do atlas')}
+   ${sel('depth',{1:'1 nível',2:'2 níveis',3:'3 níveis'},depth,'Profundidade')}
   </div>
   <details><summary>Camadas de nós</summary><div class="layer-checks">
    ${[['regions','Regiões'],['cities','Cidades'],['experiences','Experiências'],['events','Eventos'],['themes','Temas (aux.)'],['clusters','Conjuntos (aux.)'],['scenario','Cenário ativo']].map(([k,lbl])=>`<label class="chk"><input type="checkbox" data-layer="${k}" ${state.ui.layers[k]?'checked':''}> ${lbl}</label>`).join('')}

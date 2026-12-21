@@ -53,15 +53,22 @@ function globeGeometry(w,h){
 // Sample only the visible hemisphere. Reduce fill rate during gestures.
 function paintEarth(ctx,w,h,selected,moving){
  const {cx,cy,r}=globeGeometry(w,h)
- const disk=document.createElement('canvas')
+ const disk=globe.surface??=document.createElement('canvas')
  const density=Math.min(window.devicePixelRatio||1,1.6,Math.sqrt((moving?126000:1520000)/(w*h)))
- const W=disk.width=Math.ceil(w*density),H=disk.height=Math.ceil(h*density)
+ const W=Math.ceil(w*density),H=Math.ceil(h*density)
+ if(disk.width!==W||disk.height!==H){disk.width=W;disk.height=H}
  const buf=disk.getContext('2d'),im=buf.createImageData(W,H),data=im.data
  const mask=globe.mask, sin=Math.sin(globe.lat*rad),cos=Math.cos(globe.lat*rad)
  const scale=8192/(2*Math.PI),offset=4096+globe.lon*8192/360
  const selectedIndex=regionCodes.indexOf(selected||'—'),hover=regionCodes.indexOf(globe.hover||'—')
  const palette=[[7,29,45],[32,71,77],[73,124,122],[249,192,111],
                 [45,139,122],[109,190,152],[255,218,146],[195,132,61],[255,209,126],[85,175,136]]
+ // Resolve colors before averaging subpixels along the coast.
+ const inks=Array.from({length:256},(_,cell)=>{
+  const idx=cell>>2
+  return palette[idx===0?cell:cell%4===2?6:idx===selectedIndex?7+cell%4:idx===hover?9:4+cell%4]
+ })
+ const step=moving?0:Math.min(3,Math.round(900/(r*density)))
  for(let j=0;j<H;j++){
   const y=(j/density-cy)/r, s=1-y*y
   if(s<=0)continue
@@ -71,15 +78,22 @@ function paintEarth(ctx,w,h,selected,moving){
    const x=(i/density-cx)/r,z=Math.sqrt(Math.max(0,s-x*x))
    const u=Math.floor(offset+Math.atan2(x,z*cos+y*sin)*scale)&8191
    const v=Math.min(4095,Math.max(0,Math.floor(2048-Math.asin(z*sin-y*cos)*scale)))
-   const cell=mask?.[v*8192+u]||0,idx=cell>>2
-   const ink=palette[idx===0?cell:cell%4===2?6:idx===selectedIndex?7+cell%4:idx===hover?9:4+cell%4]
-   const shade=.48+.63*z-.32*y-.26*x
+   const address=v*8192+u,cell=mask?.[address]||0,ink=inks[cell]
+   let red=ink[0],green=ink[1],blue=ink[2]
+   if(step&&mask&&v>step&&v<4095-step){
+    const n=inks[mask[address-step*8192]],s=inks[mask[address+step*8192]]
+    const e=inks[mask[address+step]],west=inks[mask[address-step]]
+    red=(red+n[0]+s[0]+e[0]+west[0])*.2
+    green=(green+n[1]+s[1]+e[1]+west[1])*.2
+    blue=(blue+n[2]+s[2]+e[2]+west[2])*.2
+   }
+   const shade=.36+.73*z-.37*y-.29*x
    const rim=1-z,sky=rim*rim*rim
-   const glint=idx?1+.085*Math.sin(u*.05+Math.sin(v*.07))+.055*Math.sin(v*.032-u*.027):1
+   const glint=cell>=4?1+.1*Math.cos(u*.012-v*.01)+.033*Math.sin(v*.021+u*.016):1
    const k=(j*W+i)*4,b=shade*glint
-   data[k]=ink[0]*b+sky*49
-   data[k+1]=ink[1]*b+sky*130
-   data[k+2]=ink[2]*b+sky*154
+   data[k]=red*b+sky*49
+   data[k+1]=green*b+sky*130
+   data[k+2]=blue*b+sky*154
    data[k+3]=255
   }
  }

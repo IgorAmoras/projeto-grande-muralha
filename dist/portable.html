@@ -315,7 +315,7 @@ dialog::backdrop{background:#000d}
 .orbit-head{top:4%}
 #orbit-title{min-width:0;max-width:61%}
 #orbit-title small{color:#ddbd85;font-size:10px;letter-spacing:.24em}
-#orbit-title h2{margin:.1em 0 0;color:#fff7e6;font:normal clamp(30px,5.2cqw,70px)/1.02 var(--serif);letter-spacing:-.038em;text-shadow:0 3px 16px #00161e}
+#orbit-title h2{margin:.1em 0 0;color:#fff7e6;font:normal clamp(30px,min(5.2cqw,9cqh),70px)/1.02 var(--serif);letter-spacing:-.02em;text-shadow:0 3px 16px #00161e}
 #orbit-title h2 i{font-size:.43em;vertical-align:middle;color:#d3b17c}
 #orbit button{pointer-events:auto;background:#0d2028ee;border:1px solid #4d696a;border-radius:7px;color:#e5efea;font-size:13px}
 #orbit button:hover,#orbit button:focus-visible{background:#254549;border-color:#f5cf8d;color:#fff3d6;box-shadow:0 6px 26px #00131970}
@@ -397,6 +397,15 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
 }
 @media(prefers-reduced-motion:reduce){
  .workspace *{transition:none!important;animation:none!important}
+}
+
+.ws-pane.right .ctx-panel>.photo{height:165px;border-radius:6px}
+.ws-pane.right .ctx-panel>p{margin:.25em 0}
+.ws-pane.right .ctx-panel>.row{flex-wrap:wrap}
+#orbit #orbit-labels .link-card:hover{background:#254549;border-color:var(--ink)}
+@container (max-height:540px){
+ #orbit-title h2{font-size:26px}
+ .orbit-foot{display:none}
 }
 </style>
 <body>
@@ -1225,15 +1234,22 @@ function globeGeometry(w,h){
 // Sample only the visible hemisphere. Reduce fill rate during gestures.
 function paintEarth(ctx,w,h,selected,moving){
  const {cx,cy,r}=globeGeometry(w,h)
- const disk=document.createElement('canvas')
+ const disk=globe.surface??=document.createElement('canvas')
  const density=Math.min(window.devicePixelRatio||1,1.6,Math.sqrt((moving?126000:1520000)/(w*h)))
- const W=disk.width=Math.ceil(w*density),H=disk.height=Math.ceil(h*density)
+ const W=Math.ceil(w*density),H=Math.ceil(h*density)
+ if(disk.width!==W||disk.height!==H){disk.width=W;disk.height=H}
  const buf=disk.getContext('2d'),im=buf.createImageData(W,H),data=im.data
  const mask=globe.mask, sin=Math.sin(globe.lat*rad),cos=Math.cos(globe.lat*rad)
  const scale=8192/(2*Math.PI),offset=4096+globe.lon*8192/360
  const selectedIndex=regionCodes.indexOf(selected||'—'),hover=regionCodes.indexOf(globe.hover||'—')
  const palette=[[7,29,45],[32,71,77],[73,124,122],[249,192,111],
                 [45,139,122],[109,190,152],[255,218,146],[195,132,61],[255,209,126],[85,175,136]]
+ // Resolve colors before averaging subpixels along the coast.
+ const inks=Array.from({length:256},(_,cell)=>{
+  const idx=cell>>2
+  return palette[idx===0?cell:cell%4===2?6:idx===selectedIndex?7+cell%4:idx===hover?9:4+cell%4]
+ })
+ const step=moving?0:Math.min(3,Math.round(900/(r*density)))
  for(let j=0;j<H;j++){
   const y=(j/density-cy)/r, s=1-y*y
   if(s<=0)continue
@@ -1243,15 +1259,22 @@ function paintEarth(ctx,w,h,selected,moving){
    const x=(i/density-cx)/r,z=Math.sqrt(Math.max(0,s-x*x))
    const u=Math.floor(offset+Math.atan2(x,z*cos+y*sin)*scale)&8191
    const v=Math.min(4095,Math.max(0,Math.floor(2048-Math.asin(z*sin-y*cos)*scale)))
-   const cell=mask?.[v*8192+u]||0,idx=cell>>2
-   const ink=palette[idx===0?cell:cell%4===2?6:idx===selectedIndex?7+cell%4:idx===hover?9:4+cell%4]
-   const shade=.48+.63*z-.32*y-.26*x
+   const address=v*8192+u,cell=mask?.[address]||0,ink=inks[cell]
+   let red=ink[0],green=ink[1],blue=ink[2]
+   if(step&&mask&&v>step&&v<4095-step){
+    const n=inks[mask[address-step*8192]],s=inks[mask[address+step*8192]]
+    const e=inks[mask[address+step]],west=inks[mask[address-step]]
+    red=(red+n[0]+s[0]+e[0]+west[0])*.2
+    green=(green+n[1]+s[1]+e[1]+west[1])*.2
+    blue=(blue+n[2]+s[2]+e[2]+west[2])*.2
+   }
+   const shade=.36+.73*z-.37*y-.29*x
    const rim=1-z,sky=rim*rim*rim
-   const glint=idx?1+.085*Math.sin(u*.05+Math.sin(v*.07))+.055*Math.sin(v*.032-u*.027):1
+   const glint=cell>=4?1+.1*Math.cos(u*.012-v*.01)+.033*Math.sin(v*.021+u*.016):1
    const k=(j*W+i)*4,b=shade*glint
-   data[k]=ink[0]*b+sky*49
-   data[k+1]=ink[1]*b+sky*130
-   data[k+2]=ink[2]*b+sky*154
+   data[k]=red*b+sky*49
+   data[k+1]=green*b+sky*130
+   data[k+2]=blue*b+sky*154
    data[k+3]=255
   }
  }
@@ -1490,8 +1513,8 @@ function graphStage(){
   <div class="orbit-head">
    <div id="orbit-title"></div>
    <div class="orbit-actions">
-    ${btn('openIndex','⌕ &nbsp;Índice','','index-btn')}
-    ${btn('global',globalGraph?'⌘ &nbsp;Conexões':'◎ &nbsp;Globo 3D','','mode-btn')}
+    ${btn('openIndex','Índice','','index-btn')}
+    ${btn('global',globalGraph?'Conexões ↗':'Globo 3D ↗','','mode-btn')}
    </div>
   </div>
   <div id="orbit-labels"></div>
@@ -1563,9 +1586,9 @@ function focusAtlas(id,show=true){
 function globeLabels(w,h,regions,chosen,current){
  const {cx,cy,r}=globeGeometry(w,h)
  const project=sphere(globe.lon,globe.lat).project
- const compact=w<620, lanes=h<510||compact?2:3
+ const compact=w<620, lanes=h<544||compact?2:3
  const width=compact?Math.min(112,w*.32):Math.min(170,w*.218)
- const pad=compact?10:Math.max(24,w*.044)
+ const pad=compact?10:Math.max(24,w*.035)
  const candidates=[]
  const selected=X[graphId]
  // Opening a region reveals real points. Unlocated fichas keep a region label only.
@@ -1587,7 +1610,7 @@ function globeLabels(w,h,regions,chosen,current){
   return {...p,x:cx+r*u,y:cy+r*v,z}
  }).filter(p=>p.z>.12&&p.x>12&&p.x<w-12&&p.y>68&&p.y<h-75)
  points.sort((a,b)=>b.weight-a.weight||b.z-a.z)
- const chosenPins=[],gap=compact?32:42
+ const chosenPins=[],gap=compact?34:44
  for(const p of points){
   if(chosenPins.some(q=>Math.hypot(q.x-p.x,q.y-p.y)<gap))continue
   chosenPins.push(p)
@@ -1600,7 +1623,7 @@ function globeLabels(w,h,regions,chosen,current){
   const column=(side?chosenPins.slice(split):chosenPins.slice(0,split)).sort((a,b)=>a.y-b.y)
   column.forEach((p,i)=>{
    const left=side?w-width-pad:pad
-   const top=compact?94:Math.max(113,h*.22),bottom=h-(compact?110:115)
+   const top=compact?104:Math.max(162,h*.275),bottom=h-(compact?92:146)
    const y=column.length===1?clampGlobe(p.y,top,bottom):top+(bottom-top)*i/(column.length-1)
    const start=side?left:left+width,mid=(p.x+start)/2
    const active=p.id===graphId||p.id===current&&!hasGeo(selected)
@@ -1614,7 +1637,7 @@ function globeLabels(w,h,regions,chosen,current){
  return `<svg width="${w}" height="${h}" aria-hidden="true">${paths}</svg>${labels}`
 }
 function networkLabels(w,h,links,nodes){
- const compact=w<660||h<490,limit=compact?4:6
+ const compact=w<660||h<540,limit=compact?4:6
  const pages=Math.max(1,Math.ceil(links.length/limit))
  globe.page=clampGlobe(globe.page,0,pages-1)
  $('#orbit-pages').innerHTML=pages===1?'':btn('linkPrev','‹')+` ${globe.page+1} / ${pages} `+btn('linkNext','›')
@@ -1645,7 +1668,7 @@ function drawGraph(){
  const model=buildGraphModel(),{nodes,chosen,edges}=model
  const regions=regionIndex(chosen),count=chosen.length
  if(!nodes[graphId]||(X[graphId]&&!model.allowed.has(graphId))||(R[graphId]&&!regions.has(graphId)))graphId='CN'
- if(count===1)graphId=chosen[0].id
+ if(count===1&&graphId==="CN")graphId=chosen[0].id
  const current=X[graphId]?.region_id||C[graphId]?.region_id||(R[graphId]?graphId:filters.region)
  const links=neighborhood(edges,graphId,depth)
  graphDetails(graphId,nodes,chosen,links)
@@ -1683,11 +1706,11 @@ function drawGraph(){
    return focusAtlas((options[Math.floor(Math.random()*options.length)]||chosen[0]).id)
   }
   if(action==='linkNext'||action==='linkPrev'){
-   const pages=Math.ceil(links.length/(w<660||h<490?4:6))
+   const pages=Math.ceil(links.length/(w<660||h<540?4:6))
    globe.page=(globe.page+(action==='linkNext'?1:pages-1))%pages
    labels.innerHTML=networkLabels(w,h,links,nodes)
   }
-  if(action==='fit')return focusAtlas('CN',false)
+  if(action==="fit")return aimAt("CN")
   if(action==='center')return aimAt(graphId)
   if(action==='plus'||action==='minus')moveGlobe(globe.lon,globe.lat,clampGlobe(globe.zoom*(action==='plus'?1.4:1/1.4),.73,10))
  }
@@ -1838,11 +1861,10 @@ function workspaceFiltersHtml(view){
    ${btn('reset','Limpar filtros')}
   </div>
  </div>
- ${view==='grafo'?`<div class="side-section">
+ ${view==='grafo'&&!globalGraph?`<div class="side-section">
   <small>Estrutura do grafo</small>
   <div class="row compact-row">
-   ${btn('global',globalGraph?'Abrir conexões':'Voltar ao globo')}
-   ${!globalGraph?sel('depth',{1:'1 nível',2:'2 níveis',3:'3 níveis'},depth,'Profundidade'):btn('openIndex','Índice do atlas')}
+   ${sel('depth',{1:'1 nível',2:'2 níveis',3:'3 níveis'},depth,'Profundidade')}
   </div>
   <details><summary>Camadas de nós</summary><div class="layer-checks">
    ${[['regions','Regiões'],['cities','Cidades'],['experiences','Experiências'],['events','Eventos'],['themes','Temas (aux.)'],['clusters','Conjuntos (aux.)'],['scenario','Cenário ativo']].map(([k,lbl])=>`<label class="chk"><input type="checkbox" data-layer="${k}" ${state.ui.layers[k]?'checked':''}> ${lbl}</label>`).join('')}

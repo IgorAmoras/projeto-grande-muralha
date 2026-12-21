@@ -102,8 +102,8 @@ function graphStage(){
   <div class="orbit-head">
    <div id="orbit-title"></div>
    <div class="orbit-actions">
-    ${btn('openIndex','⌕ &nbsp;Índice','','index-btn')}
-    ${btn('global',globalGraph?'⌘ &nbsp;Conexões':'◎ &nbsp;Globo 3D','','mode-btn')}
+    ${btn('openIndex','Índice','','index-btn')}
+    ${btn('global',globalGraph?'Conexões ↗':'Globo 3D ↗','','mode-btn')}
    </div>
   </div>
   <div id="orbit-labels"></div>
@@ -175,9 +175,9 @@ function focusAtlas(id,show=true){
 function globeLabels(w,h,regions,chosen,current){
  const {cx,cy,r}=globeGeometry(w,h)
  const project=sphere(globe.lon,globe.lat).project
- const compact=w<620, lanes=h<510||compact?2:3
+ const compact=w<620, lanes=h<544||compact?2:3
  const width=compact?Math.min(112,w*.32):Math.min(170,w*.218)
- const pad=compact?10:Math.max(24,w*.044)
+ const pad=compact?10:Math.max(24,w*.035)
  const candidates=[]
  const selected=X[graphId]
  // Opening a region reveals real points. Unlocated fichas keep a region label only.
@@ -199,7 +199,7 @@ function globeLabels(w,h,regions,chosen,current){
   return {...p,x:cx+r*u,y:cy+r*v,z}
  }).filter(p=>p.z>.12&&p.x>12&&p.x<w-12&&p.y>68&&p.y<h-75)
  points.sort((a,b)=>b.weight-a.weight||b.z-a.z)
- const chosenPins=[],gap=compact?32:42
+ const chosenPins=[],gap=compact?34:44
  for(const p of points){
   if(chosenPins.some(q=>Math.hypot(q.x-p.x,q.y-p.y)<gap))continue
   chosenPins.push(p)
@@ -212,7 +212,7 @@ function globeLabels(w,h,regions,chosen,current){
   const column=(side?chosenPins.slice(split):chosenPins.slice(0,split)).sort((a,b)=>a.y-b.y)
   column.forEach((p,i)=>{
    const left=side?w-width-pad:pad
-   const top=compact?94:Math.max(113,h*.22),bottom=h-(compact?110:115)
+   const top=compact?104:Math.max(162,h*.275),bottom=h-(compact?92:146)
    const y=column.length===1?clampGlobe(p.y,top,bottom):top+(bottom-top)*i/(column.length-1)
    const start=side?left:left+width,mid=(p.x+start)/2
    const active=p.id===graphId||p.id===current&&!hasGeo(selected)
@@ -226,7 +226,7 @@ function globeLabels(w,h,regions,chosen,current){
  return `<svg width="${w}" height="${h}" aria-hidden="true">${paths}</svg>${labels}`
 }
 function networkLabels(w,h,links,nodes){
- const compact=w<660||h<490,limit=compact?4:6
+ const compact=w<660||h<540,limit=compact?4:6
  const pages=Math.max(1,Math.ceil(links.length/limit))
  globe.page=clampGlobe(globe.page,0,pages-1)
  $('#orbit-pages').innerHTML=pages===1?'':btn('linkPrev','‹')+` ${globe.page+1} / ${pages} `+btn('linkNext','›')
@@ -257,7 +257,7 @@ function drawGraph(){
  const model=buildGraphModel(),{nodes,chosen,edges}=model
  const regions=regionIndex(chosen),count=chosen.length
  if(!nodes[graphId]||(X[graphId]&&!model.allowed.has(graphId))||(R[graphId]&&!regions.has(graphId)))graphId='CN'
- if(count===1)graphId=chosen[0].id
+ if(count===1&&graphId==="CN")graphId=chosen[0].id
  const current=X[graphId]?.region_id||C[graphId]?.region_id||(R[graphId]?graphId:filters.region)
  const links=neighborhood(edges,graphId,depth)
  graphDetails(graphId,nodes,chosen,links)
@@ -295,11 +295,11 @@ function drawGraph(){
    return focusAtlas((options[Math.floor(Math.random()*options.length)]||chosen[0]).id)
   }
   if(action==='linkNext'||action==='linkPrev'){
-   const pages=Math.ceil(links.length/(w<660||h<490?4:6))
+   const pages=Math.ceil(links.length/(w<660||h<540?4:6))
    globe.page=(globe.page+(action==='linkNext'?1:pages-1))%pages
    labels.innerHTML=networkLabels(w,h,links,nodes)
   }
-  if(action==='fit')return focusAtlas('CN',false)
+  if(action==="fit")return aimAt("CN")
   if(action==='center')return aimAt(graphId)
   if(action==='plus'||action==='minus')moveGlobe(globe.lon,globe.lat,clampGlobe(globe.zoom*(action==='plus'?1.4:1/1.4),.73,10))
  }

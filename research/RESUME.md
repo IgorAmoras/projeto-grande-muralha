@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C000 · G01-HN. Iniciar por Changsha e conferir as reservas G01–G04. A revisão de Hong Kong e Sichuan permanece em G14.
+C001 integrado (Shaanxi). Consultar o manifesto em batches/C001.json. Continuar com G01-HN · Changsha, tumbas Han, escrita, Shaoshan, relevo e aldeias. Conferir também DISCOVERIES por região.

@@ -1,0 +1,29 @@
+# O que sobrevive de uma fábrica quando só restam as peças?
+
+Shaanxi · Dossiê de arqueologia e engenharia · Consulta em 21/12/2026
+
+## Uma cidade de dois núcleos · SN-001
+
+Imagine tentar deduzir a organização de uma fábrica a partir de uma caixa de peças e de um desenho do almoxarifado. Em Lintong, a posição de cada achado acrescenta uma variável que a fotografia de um guerreiro isolado elimina. A [UNESCO](https://whc.unesco.org/en/list/441) interpreta o plano funerário como uma referência à capital imperial. No [mapa de inscrição](https://whc.unesco.org/en/list/0441/maps/), o túmulo e as fossas do exército têm códigos distintos, 441-001 e 441-002. As coordenadas dos bens apontam para conjuntos arqueológicos. Para encontrar as entradas, use o [guia do museu](https://www.bmy.com.cn/guide/).
+
+O [bilhete conjunto](https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html?pubDate=20260324) cobre as duas áreas no mesmo dia. Na conta de duração e custo, use a ficha principal uma vez. O operador propõe cerca de 90 minutos por núcleo. Uma leitura com pausas para desenhar posições e comparar objetos pode ocupar cinco a sete horas, estimativa editorial que exclui filas e trajeto. No inverno o quadro indica 16h30 como fim da faixa de entrada, mas há também uma indicação geral de 17h para o controle. Antecipe a segunda entrada e confirme o aviso específico do dia. A [orientação de transporte](https://www.bmy.com.cn/guide/368.html?_isa=1) conecta o metrô em 华清池 aos ônibus locais. A ligação gratuita dentro do complexo é outro serviço.
+
+## Um teste de organização industrial · SN-002
+
+No primeiro pavilhão, faça duas leituras. Na primeira, repare no que se repete. Na segunda, desenhe os corredores e imagine quais regiões ficariam parecidas se os itens fossem distribuídos na ordem em que saíam de um pequeno número de oficinas.
+
+[Li e colegas, em *Antiquity* (2014)](https://discovery.ucl.ac.uk/id/eprint/1412513/), combinaram a posição de achados na primeira fossa com medidas dos mecanismos de bronze das bestas. A concentração de grupos de medidas em setores específicos sustenta a interpretação de lotes de produção. Um arsenal intermediário é uma explicação possível para a trajetória desses lotes. As medidas e o mapa, por si sós, deixam perguntas sobre a quantidade de oficinas e os caminhos de distribuição. Para entender o argumento, leve o artigo. A vista do pavilhão não permite reproduzir as medições.
+
+**Uma hipótese que perdeu força.** Vestígios de cromo no bronze foram interpretados como tratamento anticorrosão. A [equipe da UCL e do museu](https://www.ucl.ac.uk/social-historical-sciences/news/2019/apr/preservation-mystery-terracotta-army-weapons-solved) encontrou peças muito bem conservadas sem cromo superficial. Concentrações maiores apareciam onde havia contato com elementos orgânicos envernizados. A laca é uma fonte plausível de contaminação. Em um ensaio de envelhecimento acelerado, réplicas enterradas em solo de Xi’an sofreram menos corrosão que as enterradas no solo britânico de comparação. O teste apoia uma contribuição das condições do solo. Quatro meses de ensaio deixam em aberto os efeitos de dois milênios de história ambiental.
+
+## Dois sistemas articulados separados por séculos · SN-003 e SN-004
+
+O [guia de Lishan](https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html?pubDate=20250217) descreve dois carros de bronze encontrados em 1980. Faça uma lista mental de uniões rígidas e móveis. Onde o artesão precisava permitir rotação? Onde precisava evitá-la? O [pavilhão inaugurado em 2021](https://bmy.com.cn/news/news/980.html) aproveita o desnível do terreno para ficar sob uma cobertura de terra. Perto dali, os corpos em movimento da [fossa dos artistas](https://bmy.com.cn/pitdrama.html) introduzem outra fonte de informação sobre a corte. As poses são observáveis. A função de cada gesto permanece interpretativa.
+
+Na sede do Museu de História de Shaanxi, o equivalente de bolso dessa pergunta é o **葡萄花鸟纹银香囊**, identificado pelo [museu](https://www.sxhm.com/info/news/detail/16055.html) como peça do tesouro de Hejiacun. Os [arquivos provinciais](https://daj.shaanxi.gov.cn/Article/View?id=4738) registram 4,6 cm de diâmetro externo e 2,8 cm para a pequena cuba de ouro. A [descrição mecânica de Jing’an](https://www.jingan.gov.cn/rmtzx/003008/003008002/20180618/7f138a64-1fce-43ac-a8c8-0de32a4c8d9d.html) identifica dois anéis articulados. Uma leitura física simples é a suspensão cardânica com restauração gravitacional. Faça o desenho em corte. Se o centro de massa do conjunto interno fica abaixo do ponto de suspensão, uma pequena inclinação produz um torque restaurador. Para testar quantitativamente esse modelo seriam necessários massa, momento de inércia, atrito e folgas. O registro consultado não fornece esses parâmetros.
+
+A [programação de inverno da sede](https://www.sxhm.com/guide/visit/detail/3018590.html) inclui a sala de Hejiacun e as mostras de murais. A peça específica pode estar em reserva técnica ou emprestada. Confirmar rotação e possíveis exceções do feriado. Como controle documental, a seção paga de murais oferece um segundo caso em que o método de remoção e conservação importa tanto quanto o objeto.
+
+## Dois contrapontos · SN-005 e SN-010
+
+Na [galeria subterrânea de Han Yangling](https://www.xixianxinqu.gov.cn/xwzx/ztzl/yjhj/wh/1962342237965197314.html), roupas de tecido e braços de madeira lembram que o registro sobrevivente depende da conservação de materiais diferentes. Em [Shaanxi, no museu dedicado à arqueologia](https://www.tongren.gov.cn/2022/0528/275846.shtml), procure uma fotografia de campo ao lado de uma reconstituição. Liste em separado o que a foto comprova, o que outras medições acrescentam e o que o projetista precisou imaginar. A [bilheteria](https://pcticket.shxkgy.cn/museum/) detalha o uso de identidade chinesa. Confirmar o procedimento para passaporte antes do deslocamento.

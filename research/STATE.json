@@ -3,10 +3,10 @@
   "branch": "research/censo-china-20261221",
   "started_at": "2026-12-21",
   "updated_at": "2026-12-21",
-  "checkpoint": "C000",
-  "last_commit": "21aab8f956063e0ac5371ca0ac15c9ba9ec6dcfe",
+  "checkpoint": "C001",
+  "last_commit": "c03329cd1f5a5db41ade5270c634ef3c8211e4b2",
   "current_region": "HN",
-  "current_city": "changsha",
+  "current_city": null,
   "current_theme": "Changsha, tumbas Han, escrita, Shaoshan, relevo e aldeias",
   "next_task": "G01-HN",
   "completed_regions": [],
@@ -19,28 +19,29 @@
     "Ver BLOCKERS.md para testes de navegador"
   ],
   "counts": {
-    "regions": 2,
-    "cities": 12,
-    "experiences": 50,
-    "relations": 9,
-    "clusters": 18,
-    "main": 49,
-    "children": 1,
+    "regions": 3,
+    "cities": 15,
+    "experiences": 60,
+    "relations": 16,
+    "clusters": 21,
+    "main": 57,
+    "children": 3,
     "events": 2,
     "goals": 0,
-    "sources": 92,
-    "source_urls": 42,
-    "images": 54,
+    "sources": 131,
+    "source_urls": 78,
+    "images": 61,
     "local_images": 0,
     "wgs84": 37,
-    "structurally_valid": 50,
+    "structurally_valid": 60,
     "research_status": {
-      "partial": 50
+      "partial": 60
     },
-    "open_candidates": 0
+    "open_candidates": 5
   },
   "partial_regions": [
     "HK",
-    "SC"
+    "SC",
+    "SN"
   ]
 }

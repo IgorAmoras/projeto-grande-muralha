@@ -4,3 +4,4 @@
 - Playwright instalado sem executável funcional de Chromium. O lançador do sistema aponta para um binário ausente e o download não foi concluído. Conferir execução no GitHub Actions.
 - validate_images confere metadados e arquivos locais. A disponibilidade HTTP de fotos remotas não é coberta por esse teste.
 - Em COVERAGE, ausência de campo é lacuna. Dados existentes também podem exigir revisão. Sem preço documentado, não inferir gratuidade. Conferir feriados, passaporte e última entrada diretamente com operadores.
+- Em C000 o Chromium do Actions registrou erro interno de posição do Leaflet após sair rapidamente do mapa. Testar após estabilização de fitBounds. A transição rápida continua pendente de revisão de interface em tarefa própria.

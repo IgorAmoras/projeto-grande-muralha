@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-002",
+  "name": {
+    "pt": "Exército de Terracota e oficinas Qin",
+    "zh": "秦始皇兵马俑博物馆",
+    "en": "Museum of the Terracotta Army",
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "SN",
+  "city_id": "xian",
+  "base_city_id": "xian",
+  "parent_id": "SN-001",
+  "summary": "Uma pergunta para a primeira fossa. Se as oficinas trabalhavam em lotes, onde foram parar as peças de cada lote?",
+  "description": "Li e colegas compararam medidas dos mecanismos de bronze das bestas e sua posição na fossa 1. As peças formam lotes associados a setores. A passagem por um arsenal é hipótese dos autores. A conservação do metal oferece outro problema de inferência. Pesquisa da UCL aponta para o papel do solo.",
+  "historical_context": "A descoberta em 1974 revelou parte do programa funerário Qin. As três grandes fossas reúnem milhares de figuras em escala humana.",
+  "why_visit": "Tente distinguir o que a vista panorâmica revela daquilo que só um mapa de escavação com medições permite concluir.",
+  "personal_relevance": null,
+  "highlights": [
+    "Fossa 1",
+    "Variações entre figuras",
+    "Distribuição dos achados de bronze"
+  ],
+  "categories": [
+    "archaeology",
+    "military",
+    "engineering",
+    "industry"
+  ],
+  "tags": [
+    "museum",
+    "秦始皇兵马俑博物馆"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "16/11 a 15/03, 8h30–16h30 no quadro de acesso e fechamento às 18h. Outra nota cita controle até 17h. Adotar o limite mais cedo e conferir a faixa do ingresso.",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.bmy.com.cn/guide/",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "SN-002-01",
+      "type": "cover",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Terracotta_Army_-_Pit_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATerracotta_Army_-_Pit_1.jpg",
+      "local_path": null,
+      "author": "H2v5o68z",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "alt_pt": "Fossa 1 do Exército de Terracota em 17 de novembro de 2025.",
+      "caption_pt": "Fossa 1 do Exército de Terracota em 17 de novembro de 2025.",
+      "season": null,
+      "verified": true
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mausoleum of the First Qin Emperor - UNESCO World Heritage Centre",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/441",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Preservation mystery of Terracotta Army weapons solved? | UCL Faculty of Social & Historical Sciences",
+      "publisher": "UCL",
+      "url": "https://www.ucl.ac.uk/social-historical-sciences/news/2019/apr/preservation-mystery-terracotta-army-weapons-solved",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Crossbows and imperial craft organisation: the bronze triggers of China’s Terracotta Army",
+      "publisher": "Li et al. · Antiquity / UCL Discovery",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1412513/",
+      "source_type": "historical",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "导览",
+      "publisher": "秦始皇帝陵博物院",
+      "url": "https://www.bmy.com.cn/guide/",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Parte de SN-001. Não somar ingresso. As peças estudadas podem estar fora de exibição.",
+    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida."
+  ],
+  "active": true
+}

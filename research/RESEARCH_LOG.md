@@ -5,3 +5,7 @@
 Histórico inspecionado em ordem de criação, 66b2216 (arquitetura), 25aa276 (dados e contratos), 56fd84e (aplicação e testes), 21aab8f (entrega pública). A árvore reproduzida localmente, com 285 caminhos, foi reconhecida pelo GitHub com o SHA 208dc92ee75a542a3609d63f8314e63517e3abd4. O portable.html recompilado coincide com o blob publicado.
 
 Base de 49 fichas raiz e uma vinculada, 2 eventos incluindo um raiz, 12 localidades, 2 regiões, 44 temas, 9 relações, 18 conjuntos, 92 citações, 42 URLs externas distintas, 54 imagens remotas e 37 pares WGS84. Todas as fichas têm pesquisa parcial. Validação, build, publicação, imagens, cinco testes Python e cliente Node passaram. Testes de interface agora conferem o catálogo carregado, preservando o mínimo da base e testando a galeria em uma ficha conhecida. A fila separa expansão regional e comparação nacional.
+
+## C001 · 21/12/2026 · Shaanxi
+
+[10 fichas](batches/C001.json), 36 URLs distintas neste lote, 7 relações, 3 conjuntos e 5 pistas. [Leitura aprofundada](sources/sn.md). Conferência de IDs, nomes chineses, fontes, schema e referências. Cobertura parcial.

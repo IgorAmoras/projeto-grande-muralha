@@ -49,6 +49,9 @@ with sync_playwright() as pw:
         assert p.locator('[data-node]').count()>70
         visit('regioes');p.locator('.regions a').first.click();check('regiao')
         visit('mapa')
+        p.wait_for_timeout(400)
+        # Aguarde a transição de fitBounds antes de desmontar o mapa.
+        p.wait_for_function("!document.querySelector('#map .leaflet-zoom-anim') && !mapInstance._animatingZoom && !mapInstance._panAnim?._inProgress")
         assert p.locator('.pin').count()>0
         visit('conselho')
         with p.expect_download() as result: click('export')

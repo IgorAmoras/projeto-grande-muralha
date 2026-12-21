@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-002",
+  "name": {
+    "pt": "Entrega por drone no Parque Central de Shenzhen",
+    "zh": "深圳中心公园无人机配送",
+    "en": null,
+    "pinyin": null
+  },
+  "entity_type": "service",
+  "region_id": "GD",
+  "city_id": "shenzhen",
+  "base_city_id": "shenzhen",
+  "parent_id": null,
+  "summary": "A entrega aérea termina em um armário de coleta. O trecho final do percurso ainda cabe ao cliente.",
+  "description": "A aplicação pública começou com uma rota entre o complexo comercial 深业上城 e o parque. A estação de retirada, 空投柜, concentra as entregas que de outra forma dependeriam de um encontro entre entregador e visitante numa área verde extensa. Compare o tempo de voo anunciado com todo o ciclo de atendimento, da preparação à retirada.",
+  "historical_context": "A prefeitura descreveu esta como a primeira rota nos parques sob gestão municipal. Em setembro de 2024, o órgão de gestão urbana já listava dez rotas em oito parques. O Parque Central voltou a aparecer no guia de experiências tecnológicas de 2026.",
+  "why_visit": "Ao observar de uma área pública, identifique o que se ganha em velocidade e o que se perde ao fixar o ponto de entrega. O desenho do serviço é tão importante quanto a aeronave.",
+  "personal_relevance": null,
+  "highlights": [
+    "深业上城 · origem histórica",
+    "空投柜 · retirada",
+    "Último trecho a pé"
+  ],
+  "categories": [
+    "automation",
+    "technology",
+    "transport",
+    "food",
+    "daily"
+  ],
+  "tags": [
+    "深业上城 · origem histórica",
+    "空投柜 · retirada",
+    "Último trecho a pé"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 0.25,
+    "recommended": 0.75,
+    "deep_dive": 1.5
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "outdoor",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [],
+  "sources": [
+    {
+      "title": "“无人机配送”为消费者带来更高品质的游玩服务体验--公园动态",
+      "url": "https://www.sz.gov.cn/szzt2010/gysz/gydt/content/post_11288791.html",
+      "publisher": "Prefeitura de Shenzhen",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context",
+        "highlights"
+      ]
+    },
+    {
+      "title": "深圳公园无人机配送又上新 - 公园动态 - 深圳市城市管理和综合执法局网站",
+      "url": "https://cgj.sz.gov.cn/xsmh/gysz/gydt/content/post_11582922.html",
+      "publisher": "Administração Urbana de Shenzhen",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "High-tech travel experiences in Guangdong_What's happening-Shenzhen Government Online",
+      "url": "https://www.sz.gov.cn/en_szgov/news/infocus/SZCitywalk/Events/Whatshappening/content/post_12953812.html",
+      "publisher": "Prefeitura de Shenzhen",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "口岸点外卖可享无人机“空投”-深圳政府在线_深圳市人民政府门户网站",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tpxw/content/post_11659215.html",
+      "publisher": "Prefeitura de Shenzhen",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Consultar funcionamento no local, incluindo clima e feriados. A aceitação de números de Hong Kong divulgada para a rota do posto de Futian não confirma o uso de outros números internacionais no Parque Central. Cadastro e pagamento permanecem em aberto.",
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+  ],
+  "active": true
+}

@@ -10,4 +10,4 @@ Use a branch indicada em STATE.json. Leia AGENTS, README, CHANGELOG, docs, schem
 
 ## Próxima ação
 
-C008 integrado (Hebei, Tianjin). Consultar o manifesto em batches/C008.json. Continuar com G06-GD · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.
+C009 integrado (Guangdong). Consultar o manifesto em batches/C009.json. Continuar com G06-MO · Delta do Rio das Pérolas, tecnologia, artes marciais e Macau. Conferir também DISCOVERIES por região.

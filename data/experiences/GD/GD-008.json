@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-008",
+  "name": {
+    "pt": "Palácio e jardim hidráulico de Nanyue",
+    "zh": "南越王博物院（王宫展区）",
+    "en": null,
+    "pinyin": null
+  },
+  "entity_type": "museum",
+  "region_id": "GD",
+  "city_id": "guangzhou",
+  "base_city_id": "guangzhou",
+  "parent_id": null,
+  "summary": "Um canal sinuoso de pedra permite seguir o desenho de um jardim real sob a cidade moderna.",
+  "description": "Acompanhe o traçado do 曲流石渠 e procure o trecho em curva acentuada. Repare na relação entre o canal e a bacia de pedra. Pergunte quais partes do desenho podem ser inferidas das pedras e o que exigiria dados de vazão ou declividade. A noroeste do canal, uma escavação em poço recuperou mais de cem tiras de madeira com inscrições.",
+  "historical_context": "A bacia foi descoberta em 1995, o canal em 1997 e as tiras em 2004. Parte dos documentos foi apresentada em uma exposição temporária na unidade da tumba. A localização de uma descoberta é diferente da sala em que ela pode estar exposta.",
+  "why_visit": "É possível comparar a organização da água com o registro escrito das atividades palacianas e perguntar o que cada vestígio conserva da rotina.",
+  "personal_relevance": null,
+  "highlights": [
+    "曲流石渠 · canal curvo",
+    "石构水池 · bacia em pedra",
+    "Local de achado das tiras de madeira"
+  ],
+  "categories": [
+    "archaeology",
+    "ancient_history",
+    "engineering",
+    "architecture"
+  ],
+  "tags": [
+    "曲流石渠 · canal curvo",
+    "石构水池 · bacia em pedra",
+    "Local de achado das tiras de madeira"
+  ],
+  "coordinates": {
+    "latitude": 23.129019,
+    "longitude": 113.264758,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": 1,
+    "recommended": 2.5,
+    "deep_dive": 4
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
+  },
+  "visit": {
+    "environment": "indoor",
+    "opening_hours": "Terça a domingo, 9h–17h30. Entrada até 17h.",
+    "closed_days": [
+      "Segunda-feira, salvo feriados oficiais."
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "GD-008-01",
+      "type": "cover",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Nanyue_King_Museum_Site_of_Palace_and_Garden_02.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Inside_Nanyue_King_Museum_Site_of_Palace_and_Garden_02.jpg",
+      "author": "Shujianyang",
+      "alt_pt": "Curva acentuada do canal de pedra do jardim de Nanyue",
+      "caption_pt": "Curva acentuada do canal de pedra do jardim de Nanyue · 17/02/2024",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "GD-008-02",
+      "type": "gallery",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Nanyue_King_Museum_Site_of_Palace_and_Garden_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Inside_Nanyue_King_Museum_Site_of_Palace_and_Garden_01.jpg",
+      "author": "Shujianyang",
+      "alt_pt": "Galeria do jardim e palácio de Nanyue",
+      "caption_pt": "Galeria do jardim e palácio de Nanyue · 17/02/2024",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "南越王博物院（王宫展区）",
+      "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/ycty/content/post_8658324.html",
+      "publisher": "Distrito de Yuexiu, Guangzhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "historical_context",
+        "highlights"
+      ]
+    },
+    {
+      "title": "从南越木简看两千年前“日记”",
+      "url": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_8757112.html",
+      "publisher": "Guangzhou Daily via distrito de Yuexiu",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "南越王博物院-参观",
+      "url": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit",
+      "publisher": "Museu do Rei de Nanyue",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
+    },
+    {
+      "title": "the Museum of Nanyue King’s Mausoleum-Visit",
+      "url": "https://www.nywmuseum.org.cn/En/News/Visit",
+      "publisher": "Museu do Rei de Nanyue",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
+    },
+    {
+      "title": "Site of Nanyue Kingdom Palace - Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15907872",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Reserva gratuita pelo WeChat 南越王博物院, menu 王宫展区. O museu prevê QR para visitantes de fora da China continental. Metrô Gongyuanqian, saída F. Entrada leste em 中山四路316号 e saída oeste em 北京路374号. Confirmar programação das 9h30 e acesso às galerias. Sede distinta da tumba.",
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+  ],
+  "active": true
+}

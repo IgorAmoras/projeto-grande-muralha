@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "id": "GD-003",
+  "name": {
+    "pt": "Robotáxi da Pony.ai em Nanshan",
+    "zh": "南山区小马智行无人驾驶出租车",
+    "en": null,
+    "pinyin": null
+  },
+  "entity_type": "transport",
+  "region_id": "GD",
+  "city_id": "shenzhen",
+  "base_city_id": "shenzhen",
+  "parent_id": null,
+  "summary": "Em Nanshan, a Pony.ai anuncia viagens comerciais sem motorista a bordo. Os pontos disponíveis dependem da plataforma.",
+  "description": "O operador indica o aplicativo PonyPilot, miniprograma e plataformas parceiras. Antes de planejar um percurso, verifique se os dois pontos de parada aparecem para a mesma corrida. O preço e a espera dependem da consulta. Se houver uma viagem elegível, observe como o aplicativo apresenta o ponto de encontro e comunica as transições entre embarque, deslocamento e desembarque.",
+  "historical_context": "Em 27 de março de 2025, a empresa anunciou autorização para o serviço comercial sem motorista em Nanshan após a abertura paga em Bao’an. A relação de áreas publicada pela empresa inclui também Qianhai.",
+  "why_visit": "A experiência começa antes da partida. A diferença entre a posição desejada e os pontos aceitos pelo sistema revela parte dos limites operacionais da automação.",
+  "personal_relevance": null,
+  "highlights": [
+    "PonyPilot",
+    "Seleção de pontos",
+    "Interface do passageiro"
+  ],
+  "categories": [
+    "ai",
+    "automation",
+    "transport",
+    "technology",
+    "urbanism"
+  ],
+  "tags": [
+    "PonyPilot",
+    "Seleção de pontos",
+    "Interface do passageiro"
+  ],
+  "coordinates": {
+    "latitude": null,
+    "longitude": null,
+    "system": "WGS84"
+  },
+  "duration_hours": {
+    "minimum": null,
+    "recommended": null,
+    "deep_dive": null
+  },
+  "time_hours": {
+    "travel": null,
+    "waiting": null,
+    "total": null
+  },
+  "cost": {
+    "currency": "CNY",
+    "minimum": null,
+    "maximum": null,
+    "verified_at": null
+  },
+  "visit": {
+    "environment": "mixed",
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "seasonality": [
+      "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
+    ],
+    "best_time": null,
+    "availability": "unverified",
+    "event_date": null
+  },
+  "effort": {
+    "physical": null,
+    "cognitive": null,
+    "emotional": null
+  },
+  "ratings": {
+    "cultural_depth": null,
+    "uniqueness": null,
+    "personal_affinity": null,
+    "seasonal_value": null
+  },
+  "images": [
+    {
+      "id": "GD-003-01",
+      "type": "cover",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%28CHN-Guangdong%29_Pony.ai_Aion_V_Temporary-%E7%B2%A4B15Z0%E8%AF%95_2026-12-11.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%28CHN-Guangdong%29_Pony.ai_Aion_V_Temporary-%E7%B2%A4B15Z0%E8%AF%95_2026-12-11.jpg",
+      "author": "S5A-0043",
+      "alt_pt": "Aion V da Pony.ai com placa de teste em Houhai, Shenzhen",
+      "caption_pt": "Aion V da Pony.ai com placa de teste em Houhai, Shenzhen · 11/12/2026, imagem de contexto sem garantia de modelo em serviço",
+      "verified": true,
+      "local_path": null,
+      "season": null,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Pony AI Inc. Expands Fully Driverless Commercial Robotaxi Services in Shenzhen Nanshan District, Accelerating the Commercialization of Autonomous Mobility for Everyday Travel",
+      "url": "https://ir.pony.ai/node/6906/pdf#page=1",
+      "publisher": "Pony.ai · relações com investidores",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Pony.ai Robotaxi | Fully Driverless Rides Made Easy",
+      "url": "https://pony.ai/business/robotaxi?device=mobile&lang=en",
+      "publisher": "Pony.ai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "summary",
+        "description",
+        "highlights"
+      ]
+    },
+    {
+      "title": "Pony.ai | Autonomous Mobility Everywhere",
+      "url": "https://pony.ai/?lang=en",
+      "publisher": "Pony.ai",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Riding a Driverless Robotaxi in Shenzhen (2026) — How to Book, Ride and What It Costs | 4G's China Life",
+      "url": "https://4gchina.com/en/blog/china-robotaxi-shenzhen-guide",
+      "publisher": "4G’s China Life",
+      "source_type": "traveler",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Pony.ai Robotaxi Shenzhen 2026: Complete Guide for Foreign Tourists | La Roja Travel",
+      "url": "https://larojatravel.com/blog/pony-ai-shenzhen-complete-guide-2026",
+      "publisher": "La Roja Travel · empresa de turismo",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    }
+  ],
+  "research_status": "partial",
+  "last_verified": "2026-12-21",
+  "notes": [
+    "Permissão de operação e acesso por conta estrangeira são questões distintas. Guias de 2026 apontam incerteza em número internacional, validação de identidade e pagamento. Confirmar modalidade do carro, idioma e limites vigentes. Não contar com esse serviço para uma conexão com horário rígido.",
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+  ],
+  "active": true
+}

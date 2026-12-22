@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 140,
+    "maximum": 140,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Alta temporada ~08:00–17:00; inverno (dez–fev) ~08:30–16:30 (última entrada e último ônibus de transferência por volta de 16:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
+      "Inverno (dez–fev): horário reduzido (~08:30–16:30) e menor vazão nos vertedouros; possível neblina densa sobre o rio em Yichang reduzindo a visibilidade a distância."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã entre 08:30 e 10:30 chegando diretamente ao Centro de Transferência Turística (游客换乘中心) com passaporte em mãos.",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,20 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Barragem das Três Gargantas vista em junho",
       "caption_pt": "Barragem das Três Gargantas vista em junho · 19/06/2021",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-001-02",
+      "type": "gallery",
+      "author": "gugganij",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ADrei-Schluchten-Damm_%28Jangtse%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Drei-Schluchten-Damm_%28Jangtse%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Vista panorâmica do paredão de concreto da Barragem das Três Gargantas sobre o Yangtzé",
+      "caption_pt": "Paredão principal da Barragem das Três Gargantas no Yangtzé (junho de 2006) · foto: gugganij",
       "season": null,
       "verified": true
     }
@@ -155,6 +169,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "三峡大坝旅游区门票政策及游客换乘指南（含外籍游客105元门票+35元换乘车）",
+      "url": "https://www.ctg.com.cn/",
+      "publisher": "China Three Gorges Corporation / Guias locais de Yichang",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -164,7 +190,10 @@
     "O operador registrou grande movimento no feriado de 2026. A programação de 2027 segue pendente.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente.",
+    "Tarifa diferenciada confirmada: cidadãos chineses têm entrada gratuita e pagam apenas 35 CNY pelo ônibus obrigatório do Centro de Transferência; portadores de passaporte estrangeiro pagam 105 CNY de ingresso + 35 CNY de transporte interno obrigatório = 140 CNY.",
+    "Reserva/passaporte: estrangeiros não conseguem concluir o agendamento online chinês por ID e devem comparecer presencialmente com passaporte físico ao guichê do Centro de Transferência Turística de Três Gargantas (游客换乘中心).",
+    "Rejeições na curadoria fotográfica GEM-04: descartadas 4 imagens de 2002–2005 sem campo Artist preenchido nos metadados do Commons."
   ],
   "active": true
 }

@@ -51,9 +51,9 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
@@ -67,14 +67,14 @@
     "seasonality": [
       "Horários ampliados de Qingming de 2026 eram específicos daquele feriado. Verificar agenda de fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta pela manhã (reservar com até 7 dias de antecedência às 19:00 com passaporte no canal oficial).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,34 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Museu do Grande Canal em Yangzhou",
       "caption_pt": "Museu do Grande Canal em Yangzhou · 21/01/2022 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-008-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dayun_Tower.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dayun_Tower.jpg",
+      "author": "FoolPiasar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre panorâmica Tang Dayun ao lado dos pavilhões do Museu do Grande Canal em Yangzhou",
+      "caption_pt": "Conjunto cultural de Sanwan com a Torre Dayun e o Museu do Grande Canal da China em Yangzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-008-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E8%BF%90%E6%B2%B3%E5%8D%9A%E7%89%A9%E9%A6%86%E9%9A%8B%E7%82%80%E5%B8%9D%E4%B8%8E%E5%A4%A7%E8%BF%90%E6%B2%B3.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:中国大运河博物馆隋炀帝与大运河.jpeg",
+      "author": "章彦博",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria histórica dedicada ao Imperador Sui Yang e à interligação imperial do Grande Canal",
+      "caption_pt": "Exposição museográfica sobre as origens e engenharia hidráulica do Grande Canal em Yangzhou (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -162,6 +190,27 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access",
         "notes"
+      ]
+    },
+    {
+      "title": "China Grand Canal Museum — Free Galleries & Passport Booking",
+      "url": "https://www.chinagrandcanalmuseum.com",
+      "publisher": "Grand Canal Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

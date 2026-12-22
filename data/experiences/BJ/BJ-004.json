@@ -35,8 +35,8 @@
     "Selos e cédulas"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.7419,
+    "longitude": 116.325,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,34 +45,36 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.2,
+    "total": 4.0
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo, 09h00–17h00 (última entrada 16h00).",
+    "closed_days": [
+      "Segunda-feira, salvo feriados nacionais"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta pela manhã para percorrer com calma o salão subterrâneo de máquinas gráficas.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +95,34 @@
       "alt_pt": "Ferramentas tradicionais de impressão em 28/04/2015",
       "caption_pt": "Ferramentas tradicionais de impressão em 28/04/2015",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "BJ-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/China_Printing_Museum_%2820230224105034%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Printing_Museum_(20230224105034).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada externa do Museu Chinês da Impressão em Daxing em fevereiro de 2023",
+      "caption_pt": "Fachada principal do Museu Chinês da Impressão no inverno (24/02/2023)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Beijing_printing_museum.wooden_movable_types.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_printing_museum.wooden_movable_types.jpg",
+      "author": "Popolon",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tipos móveis tradicionais de madeira expostos no Museu Chinês da Impressão",
+      "caption_pt": "Conjunto de tipos móveis de madeira no acervo permanente (28/04/2015)",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -119,13 +149,25 @@
         "description",
         "highlights"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q9384146",
+      "title": "China Printing Museum (Q9384146) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Huangcun, Xinghua Norte 25. Consultar disponibilidade do subsolo e demonstrações pelo telefone municipal publicado, 010-81282813.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Entrada gratuita; reserva recomendada via miniprograma WeChat 中国印刷博物馆 ou registro presencial com passaporte físico na recepção (Linha 4 do metrô até Qingyuan Road / 清源路站, saída A, 100–200 m).",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta pela Linha 4 a partir do centro de Pequim até Qingyuan Road, Daxing); waiting=0.2h (registro de passaporte e segurança); total=4.0h sobre recommended=2.5h."
   ],
   "active": true
 }

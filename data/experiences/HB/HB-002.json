@@ -33,14 +33,14 @@
     "三峡升船机"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.8302893,
+    "longitude": 111.0129136,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
   },
   "time_hours": {
     "travel": null,
@@ -49,28 +49,29 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 200,
+    "maximum": 300,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Operação vinculada às janelas de navegação e embarques turísticos programados (geralmente manhã/tarde); sujeito a despacho hidroviário.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
+      "Manutenção anual programada (35 a 42 dias de parada seca) ocorre tipicamente em agosto–setembro (ex.: 2025 a partir de 25/08; 2026 entre 18/08 e 29/09), mantendo fevereiro fora da janela de revisão anual.",
+      "Em fevereiro ainda há risco pontual de suspensão temporária por neblina densa ou vendaval no desfiladeiro; confirmar boletim hidroviário 24–48h antes."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Roteiro dedicado de meio dia ('升船机体验') reservado com antecedência por agência/operadora autorizada com número do passaporte.",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +79,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-002-01",
+      "type": "cover",
+      "author": "risastla",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20260518-Scheepslift_van_de_Drieklovendam_%2855309807268%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/20260518-Scheepslift_van_de_Drieklovendam_%2855309807268%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre monumental e cuba vertical do elevador de navios da Barragem das Três Gargantas",
+      "caption_pt": "Estrutura da torre de aço/concreto e câmara móvel do elevador de navios de Três Gargantas (maio de 2026) · foto: risastla",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-002-02",
+      "type": "gallery",
+      "author": "risastla",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20260518-In_de_scheepslift_van_de_Drieklovendam_in_de_Yantzerivier.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/20260518-In_de_scheepslift_van_de_Drieklovendam_in_de_Yantzerivier.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Embarcação vista de dentro da câmara móvel durante a elevação vertical no Yangtzé",
+      "caption_pt": "Interior da câmara de elevação com embarcação em trânsito entre os níveis do Yangtzé (maio de 2026) · foto: risastla",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "三峡升船机安全运行超4万厢次",
@@ -131,6 +161,29 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 三峡升船机 (way/820099709)",
+      "url": "https://www.openstreetmap.org/way/820099709",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "三峡升船机计划性停航检修公告及两坝一峡半日体验票价参考",
+      "url": "https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/1497153/index.html",
+      "publisher": "China Three Gorges Corporation / Imprensa chinesa",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "duration_hours",
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -138,7 +191,10 @@
   "notes": [
     "Experiência independente dos mirantes. Pedir confirmação expressa de 三峡升船机, porto, direção, documentação e alternativa se houver parada. O anúncio de 2026 previa 42 dias de manutenção. A duração depende do cruzeiro contratado.",
     "Há registro de visitantes estrangeiros, sem garantia de disponibilidade individual no inverno de 2027.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Coordenadas WGS84 ancoradas na própria estrutura hidroviária 三峡升船机 (OSM way/820099709: 30.8302893, 111.0129136).",
+    "Custo 200–300 CNY refere-se a passagens/excursões avulsas ou de meio dia ('升船机专项/两坝一峡'); cruzeiros pluridias no Yangtzé custam entre 1.000 e 7.000+ CNY e apenas embarcações de até ~3.000t elegíveis passam pelo elevador (navios maiores utilizam a eclusa de 5 degraus).",
+    "Duração recomendada de 3h considera pré-embarque/triagem, trânsito fluvial de aproximação, ciclo de transposição vertical (~40 min) e ônibus de retorno à barragem/Yichang."
   ],
   "active": true
 }

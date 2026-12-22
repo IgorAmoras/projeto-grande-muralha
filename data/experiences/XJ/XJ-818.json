@@ -36,8 +36,8 @@
     "chá"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.4704963,
+    "longitude": 75.9829892,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno seco e frio de fevereiro em Kashgar torna a varanda de madeira aquecida com bule de chá quente especialmente acolhedora."
     ],
     "best_time": "Final da tarde (~16:30–19:30 horário de Pequim) após caminhar pelas oficinas de cobre e madeira da Cidade Antiga",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 百年老茶馆 喀什",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%99%BE%E5%B9%B4%E8%80%81%E8%8C%B6%E9%A6%86%20%E5%96%80%E4%BB%80&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial & Sabores Desconhecidos (G3-B031). Lembrar do fuso social local (~2h depois do horário de Pequim) nas refeições em Xinjiang."
+    "Campanha A China Sensorial & Sabores Desconhecidos (G3-B031). Lembrar do fuso social local (~2h depois do horário de Pequim) nas refeições em Xinjiang.",
+    "Coordenada WGS84: Casa de Chá Centenária na Cidade Antiga de Kashgar no OSM node/5733063562 (39.4704963, 75.9829892). Nenhuma fotografia verificável no Wikimedia Commons."
   ],
   "active": true
 }

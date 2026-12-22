@@ -35,8 +35,8 @@
     "monocromático"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.811791,
+    "longitude": 93.3984972,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -53,26 +53,26 @@
     "currency": "CNY",
     "minimum": 60,
     "maximum": 70,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Diurno no inverno (sujeito a ventos/nevasca nas estradas de acesso)",
+    "opening_hours": "Diurno recomendado ~09:00–17:30; veículos particulares proibidos no interior (ônibus oficial obrigatório a 60 CNY)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): frio intenso (-15 °C a -25 °C) e ventos fortes; neve fina transforma as cristas pretas em estudo contrastante em preto e branco."
     ],
     "best_time": "Manhã tardia ou fim de tarde sem neblina de poeira",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "QH-816-01",
+      "type": "cover",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E7%9A%84%E5%B0%8F%E9%97%A8%E5%85%A5%E5%8F%A3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E7%9A%84%E5%B0%8F%E9%97%A8%E5%85%A5%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão de controle e entrada da área cênica da Montanha Negra de Heidushan em Mangya (ago. 2024)",
+      "caption_pt": "Ponto de embarque obrigatório no transporte turístico após proibição de veículos particulares",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-816-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Encostas de cascalho basáltico escuro de Heidushan formando paisagem monocromática lunar (ago. 2024)",
+      "caption_pt": "Contraste mineral negro sobre o deserto de altitude no corredor Lenghu–Dunhuang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-816-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cristas escuras e depósitos eólicos claros nos flancos da Montanha Negra (ago. 2024)",
+      "caption_pt": "Geomorfologia desértica extrema da borda noroeste da Bacia de Qaidam",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-816-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/%E8%8C%AB%E5%B4%96_%E9%BB%91%E7%8B%AC%E5%B1%B1%E4%BB%A5%E5%8F%8A%E5%91%A8%E5%9B%B4%E7%BE%A4%E5%B1%B1%E9%A3%8E%E5%85%89_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Horizonte árido aberto e cristas erodidas no setor cênico de Heidushan (ago. 2024)",
+      "caption_pt": "Paisagem austera em torno da divisa Qinghai–Gansu",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.people.com.cn/",
@@ -93,12 +150,34 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 黑独山 茫崖",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%BB%91%E7%8B%AC%E5%B1%B1%20%E8%8C%AB%E5%B4%96&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Heidushan Mangya — ingresso gratuito, ônibus obrigatório 60 CNY e veto off-road",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Haixi",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). Entrada principal gratuita; ônibus ecológico obrigatório na portaria (~60–70 CNY)."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). Entrada principal gratuita; ônibus ecológico obrigatório na portaria (~60–70 CNY).",
+    "Coordenada WGS84: entrada cênica de Heidushan/Yanzhishan no OSM way/1425308072 (38.811791, 93.3984972); mirante interno OSM node/13100700723 (38.8018416, 93.5823583)."
   ],
   "active": true
 }

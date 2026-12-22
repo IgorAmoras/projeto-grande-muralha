@@ -36,8 +36,8 @@
     "canyon"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 27.23593611,
+    "longitude": 100.13248056,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Estação seca (nov–abr) é a melhor época para visibilidade dos picos nevados e segurança nas trilhas; forte amplitude térmica e vento no cânion."
     ],
     "best_time": "Manhã ensolarada partindo de Lijiang (ou trilha alta de 1–2 dias para caminhantes experientes).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "YN-813-01",
+      "type": "cover",
+      "author": "Caihm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:-_panoramio_-_Caihm_(5).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/-_panoramio_-_Caihm_%285%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Corredeiras do Rio Jinsha na Garganta do Salto do Tigre em meados de fevereiro",
+      "caption_pt": "Seção estreita do cânion entre os maciços de Yulong e Haba fotografada em 13 de fevereiro (águas turquesas de estiagem)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-813-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:56774-Tiger-Leaping-Gorge_(27942332583).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/56774-Tiger-Leaping-Gorge_%2827942332583%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Paredões verticais e rocha central na Garganta do Salto do Tigre",
+      "caption_pt": "Desfiladeiro profundo escavado pelo alto Yangtzé entre encostas nevadas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-813-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:56752-Tiger-Leaping-Gorge_(28557825345).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/56752-Tiger-Leaping-Gorge_%2828557825345%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarelas e escadarias de observação do setor Shangri-La no desfiladeiro",
+      "caption_pt": "Acesso público sobre o estrangulamento fluvial em Shangri-La",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-813-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:56786-Tiger-Leaping-Gorge_(28525629526).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/56786-Tiger-Leaping-Gorge_%2828525629526%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Turbulência do Rio Jinsha contra os afloramentos de calcário e granito",
+      "caption_pt": "Energia hidrodinâmica do cânion com quase 3.800 m de desnível relativo até os picos adjacentes",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-813-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:56776-Tiger-Leaping-Gorge_(28525623906).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/56776-Tiger-Leaping-Gorge_%2828525623906%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Escala humana nas passarelas diante da rocha do Salto do Tigre",
+      "caption_pt": "Ponto de observação do setor superior em Shangri-La",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xgllhtx.cn/",
@@ -94,13 +165,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Garganta do Salto do Tigre — Wikipedia",
+      "url": "https://zh.wikipedia.org/wiki/%E8%99%8E%E8%B7%B3%E5%B3%A1",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso básico 45 CNY (escada rolante panorâmica opcional ~70–80 CNY ida e volta). Acesso rodoviário de 1h30–2h desde Lijiang (YN-007).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata da Garganta do Salto do Tigre (Wikipedia / Wikidata Q1460797)."
   ],
   "active": true
 }

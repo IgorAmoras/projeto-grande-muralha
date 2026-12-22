@@ -27,19 +27,19 @@
     "shrine"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.64830556,
+    "longitude": 104.04702778,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.3,
+    "total": 2.8
   },
   "cost": {
     "currency": "CNY",
@@ -55,14 +55,14 @@
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Chegar na abertura (09:00) para estudar os salões e estelas de Três Reinos sem multidões, ou fim de tarde se houver abertura noturna da Feira do Templo em fevereiro.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,62 @@
       "alt_pt": "Santuário de Wuhou",
       "caption_pt": "Santuário de Wuhou",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:35217-Chengdu_(49060136061).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/35217-Chengdu_%2849060136061%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pavilhão cerimonial e pátio ajardinado no Santuário de Wuhou",
+      "caption_pt": "Santuário dedicado conjuntamente a Liu Bei e Zhuge Liang (Reino de Shu-Han), caso singular na arquitetura memorial imperial.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:35910-Chengdu_(49068217391).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/35910-Chengdu_%2849068217391%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Corredores de paredes vermelhas e bambuzal no Santuário de Wuhou",
+      "caption_pt": "Eixo paisagístico entre o complexo memorial e o túmulo Huiling de Liu Bei.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:35915-Chengdu_(49068426227).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/35915-Chengdu_%2849068426227%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Esculturas históricas dos oficiais civis e militares de Shu-Han em Wuhou",
+      "caption_pt": "Estátuas de argila pintada preservadas nos salões laterais do complexo dos Três Reinos.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-005-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:35957-Chengdu_(49067707623).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/35957-Chengdu_%2849067707623%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Estelas caligráficas e arquitetura Qing reconstruída em Wuhou",
+      "caption_pt": "Acervo epigráfico incluindo a celebrada estela dos Três Méritos (Tang, Pei Du / Liu Gongquan).",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -109,12 +165,35 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata Q1069942 — Temple of Marquis Wu (Wuhou Shrine, Chengdu)",
+      "url": "https://www.wikidata.org/wiki/Q1069942",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Temple of Marquis Wu, Chengdu",
+      "url": "https://commons.wikimedia.org/wiki/Category:Temple_of_Marquis_Wu,_Chengdu",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Dimensão B5 (2026-12-21): Ingresso integral 50 CNY (estudante estrangeiro elegível a meia 25 CNY com passaporte + comprovante escolar no guichê manual); fevereiro costuma sediar a grande Feira do Templo de Wuhou à noite."
+    "Dimensão B5 (2026-12-21): Ingresso integral 50 CNY (estudante estrangeiro elegível a meia 25 CNY com passaporte + comprovante escolar no guichê manual); fevereiro costuma sediar a grande Feira do Templo de Wuhou à noite.",
+    "Geolocalização (WGS84, Wikidata Q1069942): Santuário de Wuhou (成都武侯祠, Distrito de Wuhou, junto à Rua Jinli SC-021).",
+    "Tempo estimado a partir do centro de Chengdu: travel 0.5h ida e volta (Metrô Linha 3 Gaoshengqiao + caminhada) + waiting 0.3h bilheteria/guichê passaporte + dur. min 2.0h = 2.8h."
   ],
   "active": true
 }

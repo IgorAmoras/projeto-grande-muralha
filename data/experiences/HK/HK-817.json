@@ -35,8 +35,8 @@
     "tsim-sha-tsui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.30116,
+    "longitude": 114.17742,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,10 @@
   "visit": {
     "environment": "indoor",
     "opening_hours": "Seg/Ter/Qua/Sex 10:00–19:00; Sáb/Dom/Feriados 10:00–21:00; fechado às quintas e nos 2 primeiros dias do Ano-Novo Lunar (06–07/02/2027)",
-    "closed_days": [],
+    "closed_days": [
+      "quinta-feira (exceto feriados públicos)",
+      "1º e 2º dias do Ano-Novo Lunar (06–07/02/2027)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
@@ -66,13 +69,13 @@
       "Ano inteiro (fechado nos dois primeiros dias do Ano-Novo Lunar)"
     ],
     "best_time": null,
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-817-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/HKScienceMuseumview.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKScienceMuseumview.jpg",
+      "author": "WiNG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fachada e praça externa do Museu de Ciência de Hong Kong em Tsim Sha Tsui East",
+      "caption_pt": "Edifício geométrico do Museu de Ciência de Hong Kong na Science Museum Road (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-817-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dromaeosauridae.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dromaeosauridae.JPG",
+      "author": "Laikayiu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Fóssil de dinossauro dromeossaurídeo exposto nas galerias científicas",
+      "caption_pt": "Espécime paleontológico da galeria de ciências da Terra no Museu de Ciência de Hong Kong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-817-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Hong_Kong_Museum_of_History_and_Hong_Kong_Science_Museum.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Museum_of_History_and_Hong_Kong_Science_Museum.JPG",
+      "author": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista panorâmica conectando os vizinhos Museu de Ciência e Museu de História",
+      "caption_pt": "Praça compartilhada entre o Museu de Ciência e o Museu de História de Hong Kong em Tsim Sha Tsui East (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-817-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E9%A6%99%E6%B8%AF%E7%A7%91%E5%AD%A6%E9%A6%86_HONG_KONG_SCIENCE_MUSEUM_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:香港科学馆_HONG_KONG_SCIENCE_MUSEUM_-_panoramio.jpg",
+      "author": "wanghongliu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Volume principal envidraçado e entrada pública do Museu de Ciência de Hong Kong",
+      "caption_pt": "Entrada frontal do Museu de Ciência de Hong Kong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://hk.science.museum/",
@@ -93,6 +153,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q836319 — Hong Kong Science Museum",
+      "url": "https://www.wikidata.org/wiki/Q836319",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

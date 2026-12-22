@@ -36,8 +36,8 @@
     "Manchuria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.7926,
+    "longitude": 123.45187,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 2.65
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-813-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C.jpg",
+      "author": "阴阳权政",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada principal da Mansão do Marechal Zhang (Zhang Xueliang) em Shenyang",
+      "caption_pt": "Quartel-general e residência da camarilha de Fengtian (Zhang Zuolin e Zhang Xueliang) ao sul do Palácio Imperial.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-813-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E6%AD%A3%E5%8E%852019.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E6%AD%A3%E5%8E%852019.jpg",
+      "author": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio tradicional em tijolo e salão formal chinês da Mansão Zhang",
+      "caption_pt": "Ala tradicional de três pátios de onde foram conduzidas decisões políticas centrais da Manchúria entre 1916 e 1931.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-813-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2019.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2019.jpg",
+      "author": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício Grande Azul (Daqinglou) em estilo eclético na Mansão Zhang",
+      "caption_pt": "Prédio administrativo central onde ocorreu o episódio histórico envolvendo Yang Yuting e Chang Yinhuai (acervo mantido distinto de LN-826).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-813-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Frontier_Bank.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_Frontier_Bank.jpg",
+      "author": "阴阳权政",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo Banco da Fronteira (Frontier Bank), sede do Museu Financeiro de Shenyang",
+      "caption_pt": "Banco privado dos Zhang em 1930 preservado com cofres, balcões e exposição numismática incluído no bilhete combinado de 48 CNY.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -97,13 +154,46 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Wikidata Q11138922 — Marshal Zhang's Mansion",
+      "url": "https://www.wikidata.org/wiki/Q11138922",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 张氏帅府 (way/89705199)",
+      "url": "https://www.openstreetmap.org/way/89705199",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Marshal Zhang's Mansion",
+      "url": "https://commons.wikimedia.org/wiki/Category:Marshal_Zhang%27s_Mansion",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso combinado 48 CNY (inclui Mansão Zhang + Museu Financeiro); compra via WeChat 沈阳张氏帅府 ou Trip.com/Ctrip (apresentar passaporte na entrada).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização (WGS84, Wikidata Q11138922 / OSM way/89705199): Mansão do Marechal Zhang (张学良旧居 / 大帅府) em Shenhe, Shenyang. Ficha pareada com LN-826 (mantendo galerias fotográficas 100% separadas).",
+    "Tempo estimado via Metrô Linha 1 Estação Huaiyuanmen/Zhongjie: travel 0.4h ida e volta + waiting 0.25h + dur. min 2.0h = 2.65h."
   ],
   "active": true
 }

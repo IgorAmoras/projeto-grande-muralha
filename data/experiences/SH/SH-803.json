@@ -47,9 +47,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.15,
+    "total": 3.95
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -112,6 +112,20 @@
       "caption_pt": "Complexo do Shanghai Film Group sob neve · 26/01/2018 (inverno)",
       "season": "inverno",
       "verified": true
+    },
+    {
+      "id": "SH-803-img-03",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do Museu do Cinema de Xangai na Avenida Caoxi Norte",
+      "caption_pt": "Sede do Museu do Cinema de Xangai construída sobre os antigos estúdios em Xujiahui.",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -139,6 +153,16 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "上海电影博物馆.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -146,7 +170,9 @@
   "notes": [
     "Desenvolve a pista D-SH-002 de research/DISCOVERIES.json. Endereço: Tower A, 595 North Caoxi Road, Xuhui (徐汇区漕溪北路595号A栋). Metrô Linhas 1 ou 4 até Shanghai Indoor Stadium (saída 4), caminhada de cerca de 5 minutos.",
     "Ingresso adulto oficial publicado em dezembro de 2026: 60 CNY, comprável na bilheteria presencial ou pelo miniprograma WeChat 上海电影博物馆. Levar passaporte para bilheteria e verificar disponibilidade de audioguia em inglês.",
-    "Coordenadas WGS84 correspondem ao ponto de câmera da fotografia externa do museu no Wikimedia Commons (31.187490, 121.432420)."
+    "Coordenadas WGS84 correspondem ao ponto de câmera da fotografia externa do museu no Wikimedia Commons (31.187490, 121.432420).",
+    "Passaporte exigido no balcão para compra do ingresso (60 CNY) ou retirada de voucher; Metrô Linha 1/4 Shanghai Indoor Stadium. Fecha às segundas.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 1/4); waiting=0.15h; total=3.95h sobre recommended=3h."
   ],
   "active": true
 }

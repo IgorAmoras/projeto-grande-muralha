@@ -36,8 +36,8 @@
     "Kris Yao"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.3233675,
+    "longitude": 120.7056021,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro; combinável no mesmo dia após fechar o Museu de Estelas de Suzhou às 16:30."
     ],
     "best_time": "Noite entre 18:30 e 21:45 após explorar o centro antigo de dia",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-824-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Eslite_Bookstore_Suzhou_Store_Interior.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eslite_Bookstore_Suzhou_Store_Interior.jpg",
+      "author": "Shwangtianyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal do 3º piso da livraria Eslite Spectrum junto ao Lago Jinji em Suzhou",
+      "caption_pt": "Ambiente arquitetônico contemporâneo de leitura da primeira filial continental da rede Eslite em Suzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Eslite_Bookstore_Suzhou_Store.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eslite_Bookstore_Suzhou_Store.jpg",
+      "author": "Shwangtianyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria de grandes dimensões e acervo literário no complexo Eslite de Suzhou",
+      "caption_pt": "Circulação em degraus monumentais que conecta os pisos comerciais e a livraria (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Eslite_Suzhou_Store-20160316.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eslite_Suzhou_Store-20160316.jpg",
+      "author": "Shwangtianyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior noturno iluminado e galerias do edifício Eslite Spectrum Suzhou",
+      "caption_pt": "Projeto de interiores com linguagem de madeira e luz indireta no Suzhou Industrial Park (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-824-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Eslite_Bookstore_Suzhou_2016-02-02_143909.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eslite_Bookstore_Suzhou_2016-02-02_143909.jpg",
+      "author": "E8xE8",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredores superiores e estantes bilíngues na Eslite em fevereiro",
+      "caption_pt": "Seção de literatura e design fotografada em fevereiro na filial do Lago Jinji (CC BY-SA 4.0).",
+      "season": "Fevereiro",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,6 +150,26 @@
         "cost",
         "visit.opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 诚品生活 Eslite Suzhou (way/510640670)",
+      "url": "https://www.openstreetmap.org/way/510640670",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

@@ -36,6 +36,33 @@ function impactPreview(e){
  if(imp.newlyIsolated)parts.push('Ficaria geograficamente isolada')
  return `<div class="impact-box"><small>Impacto incremental em ${esc(activeScenario().name)}</small><p>${parts.join(' · ')}</p>${imp.conflicts.length?`<p class="warn-text">${imp.conflicts.map(x=>esc(x.text)).join(' · ')}</p>`:''}</div>`
 }
+function atlasMetrics(rows){
+ return {total:rows.length,regions:new Set(rows.map(e=>e.region_id)).size,
+  mapped:rows.filter(hasGeo).length,photos:rows.reduce((n,e)=>n+e.images.length,0),
+  photographed:rows.filter(e=>e.images.length).length}
+}
+function atlasCoverage(rows){
+ const m=atlasMetrics(rows)
+ return `<div><strong>${m.total}</strong><span>fichas</span></div><div><strong>${m.regions}</strong><span>regiões</span></div>
+ <div><strong>${m.mapped}</strong><span>WGS84</span></div><div><strong>${m.photos.toLocaleString('pt-BR')}</strong><span>fotografias</span></div>`
+}
+function atlasOverview(rows){
+ const m=atlasMetrics(rows)
+ return `<div class="ctx-panel"><small>Catálogo cultural · 中国</small><h2>Explore a China</h2>
+ <p>${m.total} fichas em ${m.regions} regiões. Selecione o território no globo ou busque qualquer experiência pelo índice.</p>
+ <div class="ctx-facts"><div><small>Com coordenadas</small><b>${m.mapped} / ${m.total}</b></div>
+ <div><small>Com fotografias</small><b>${m.photographed} / ${m.total}</b></div></div>
+ <p class="meta">As ${m.total-m.mapped} fichas sem ponto WGS84 permanecem disponíveis no índice e no catálogo.</p>
+ <div class="row">${btn('openIndex','Abrir índice','','primary')}${btn('tours','Sobrevoos')}</div>
+ <div class="mini-list">${[...regionIndex(rows)].map(([id,items])=>btn('selectNode',esc(R[id].name)+' · '+items.length+' fichas',id,'chip')).join('')}</div></div>`
+}
+function effortDisplay(e){
+ const fields=[['physical','Físico'],['cognitive','Cognitivo'],['emotional','Emocional']]
+ return `<div class="effort-panel"><small>Esforço estimado · 1–5</small>${fields.map(([key,label])=>{
+  const n=e.effort[key]
+  return `<div class="effort-row"><span>${label}</span><div class="effort-track" aria-hidden="true"><i style="width:${n==null?0:20*n}%"></i></div><b>${n??'—'}</b></div>`
+ }).join('')}<p class="meta">Estimativas editoriais, independentes da sua nota pessoal.</p></div>`
+}
 function contextualExperiencePanel(e,neighbors=[],nodes={}){
  const id=e.id, v=e.visit, c=e.cost, h=e.duration_hours, coords=e.coordinates
  const rel=D.relations.filter(r=>[r.origin,r.target].includes(id))
@@ -60,8 +87,10 @@ function contextualExperiencePanel(e,neighbors=[],nodes={}){
    <div><small>Disponibilidade</small><b>${avail[v.availability]}${v.event_date?' · '+date(v.event_date):''}</b></div>
    <div><small>Estrangeiros</small><b>${foreignAccess[v.foreign_visitor_access]}</b></div>
    <div><small>Horários</small><b>${esc(v.opening_hours||'A verificar')}</b></div>
+   <div><small>Reserva</small><b>${v.reservation_required==null?'A confirmar':v.reservation_required?'Necessária':'Não indicada como necessária'}</b>${v.reservation_url?'<a target="_blank" rel="noopener" href="'+esc(v.reservation_url)+'">Informações ↗</a>':''}</div>
    <div><small>Localização</small><b>${hasGeo(e)?`${coords.latitude.toFixed(4)}, ${coords.longitude.toFixed(4)}`:'Coordenadas ausentes'}</b></div>
   </div>
+  ${effortDisplay(e)}
   ${e.description?`<details open><summary>O que observar</summary><p>${esc(e.description)}</p></details>`:''}
   ${e.historical_context?`<details><summary>Contexto histórico</summary><p>${esc(e.historical_context)}</p></details>`:''}
   ${e.why_visit&&e.why_visit!==e.summary?`<details><summary>Por que conhecer</summary><p>${esc(e.why_visit)}</p></details>`:''}

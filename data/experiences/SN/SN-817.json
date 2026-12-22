@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.34758,
+    "longitude": 107.19388,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-817-01",
+      "type": "cover",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWestern_Zhou_Bronze_Zun_%28National_Treasure%29_%289925663654%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Western_Zhou_Bronze_Zun_%28National_Treasure%29_%289925663654%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vaso ritual de bronze He Zun da dinastia Zhou Ocidental exibido no Museu dos Bronzes de Baoji",
+      "caption_pt": "He Zun (何尊), vaso bronze Zhou Ocidental cuja inscrição interna contém o registro mais antigo conhecido do termo 'Zhongguo' (中国), no Museu de Baoji · foto: Gary Todd",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-817-02",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWestern_Zhou_Bronze_Zun_%28National_Treasure%29_%289925659954%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Western_Zhou_Bronze_Zun_%28National_Treasure%29_%289925659954%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Detalhe em alto relevo da máscara taotie e flanges laterais no He Zun de Baoji",
+      "caption_pt": "Detalhe escultórico de relevo taotie e alças do He Zun no Museu dos Bronzes de Baoji · foto: Gary Todd",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-817-03",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABaoji_Bronze_Museum_%289925214753%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Baoji_Bronze_Museum_%289925214753%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vitrines das galerias de bronzes Zhou no Museu de Baoji",
+      "caption_pt": "Conjunto de vasos rituais de bronze Zhou Ocidental em exposição permanente em Baoji · foto: Gary Todd",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-817-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABaoji_Bronze_Museum_%289925042155%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Baoji_Bronze_Museum_%289925042155%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Coleção de sinos e recipientes cerimoniais no Museu dos Bronzes de Baoji",
+      "caption_pt": "Acervo metalúrgico de Baoji (considerada 'berço dos bronzes' da bacia de Weihe) · foto: Gary Todd",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-817-05",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABaoji_Bronze_Museum_%289925110256%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Baoji_Bronze_Museum_%289925110256%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Arquitetura interna em patamares expositivos do Museu dos Bronzes de Baoji",
+      "caption_pt": "Salas principais e circulação interna do Museu dos Bronzes de Baoji · foto: Gary Todd",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.bjqtm.com/",
@@ -95,13 +166,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata: Baoji Bronze Ware Museum (Q48162947)",
+      "url": "https://www.wikidata.org/wiki/Q48162947",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita com reserva obrigatória via WeChat oficial (宝鸡青铜器博物院) usando passaporte.",
-    "Candidato D-G2-131 promovido em G2-B36."
+    "Candidato D-G2-131 promovido em G2-B36.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q48162947 (34.34758, 107.19388)."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "Sichuan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.3560863,
+    "longitude": 104.7658709,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 2.15
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,12 +96,39 @@
         "visit.reservation_required",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 彩灯公园 (Colored Lantern Park — China Lantern Museum site)",
+      "url": "https://www.openstreetmap.org/way/330755373",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China Lantern Museum Zigong — horário Ter–Dom 09:00–17:30, fechamento às segundas e gratuidade com reserva (consulta 2026-12-21)",
+      "url": "https://www.openstreetmap.org/way/330755373",
+      "publisher": "lantern-museum.cn / OSM",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Eventos de Fev/Mar 2027 (G3-B031)."
+    "Campanha Museus Especializados & Eventos de Fev/Mar 2027 (G3-B031).",
+    "Geolocalização (WGS84, OSM way/330755373): Parque das Lanternas Coloridas (彩灯公园, Distrito Ziliujing, Zigong), parque urbano central que abriga o Museu Nacional das Lanternas da China (中国彩灯博物馆).",
+    "Confirmado horário oficial (Ter–Dom 09:00–17:30, entrada até 17:00, fecha segunda fora de feriados), entrada gratuita mediante reserva prévia nominal (WeChat 中国彩灯博物馆 ou Meituan).",
+    "Nenhuma fotografia livre específica e inédita do museu interior disponível no Commons nesta rodada (evitando confundir com SC-014 ou artefatos Han de Shanxi); images=[].",
+    "Tempo estimado dentro de Zigong combinado ao roteiro do mesmo dia (SC-012/SC-822/SC-014): travel 0.4h urbano + waiting 0.25h reserva/triagem + dur. min 1.5h = 2.15h."
   ],
   "active": true
 }

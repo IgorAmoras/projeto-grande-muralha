@@ -36,8 +36,8 @@
     "Sanlitun"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.92952778,
+    "longitude": 116.44113889,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.05,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Esplanada externa aberta diariamente; interior acessível mediante jogos ou eventos programados",
+    "opening_hours": "Praças Norte e Leste abertas diariamente ~10:00–22:00 (dias sem evento); arquibancadas apenas com ingresso de jogo/show",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-869-img-01",
+      "type": "cover",
+      "author": "HMGiovanniV",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Workers_Stadium,_Sep_2023.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Beijing_Workers_Stadium%2C_Sep_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Exterior do Estádio dos Trabalhadores reconstruído em 2023",
+      "caption_pt": "Nova arena reconstruída de Gongti mantendo os princípios clássicos de simetria do complexo original de 1959.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-869-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_Beijing_Workers%27_Stadium_from_west_footbridge_(20230415125332).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/New_Beijing_Workers%27_Stadium_from_west_footbridge_%2820230415125332%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista aérea da passarela oeste em dia de jogo inaugural no Estádio dos Trabalhadores",
+      "caption_pt": "Dia de estreia da Superliga Chinesa no reconstruído Workers' Stadium em Chaoyang.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-869-img-03",
+      "type": "gallery",
+      "author": "Edwardguo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Outside_the_Northern_Gate_of_the_Workers%27_Stadium_at_Night.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Outside_the_Northern_Gate_of_the_Workers%27_Stadium_at_Night.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão norte iluminado do Estádio dos Trabalhadores à noite",
+      "caption_pt": "Esplanada norte iluminada ao anoitecer (acesso direto pelo Metrô Linhas 3 e 17).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-869-img-04",
+      "type": "gallery",
+      "author": "IDontHaveSkype",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Guoan_light_show_2025-04-25_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Beijing_Guoan_light_show_2025-04-25_%281%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Arquibancada lotada e espetáculo de luzes antes de partida do Beijing Guoan",
+      "caption_pt": "Interior do caldeirão em partida noturna do Beijing Guoan (abril de 2025).",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B7%A5%E4%BA%BA%E4%BD%93%E8%82%B2%E5%9C%BA",
@@ -94,12 +151,24 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Beijing Workers' Stadium (Q120434845) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q120434845",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Socialista (G3-B011). Esplanada pública ao redor gratuita; interior fechado fora de agenda de eventos/partidas."
+    "Campanha Arquitetura Socialista (G3-B011). Esplanada pública ao redor gratuita; interior fechado fora de agenda de eventos/partidas.",
+    "Para passeio pela esplanada externa (acesso livre pelo Metrô Linhas 3 e 17 até Workers' Stadium 工人体育场站), o custo é 0 CNY; partidas da CSL costumam abrir apenas a partir de fim de fev/março (cost.maximum mantido null pela ampla variação entre jogos/shows).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 3/17); waiting=0.05h; total=1.75h sobre recommended=1h."
   ],
   "active": true
 }

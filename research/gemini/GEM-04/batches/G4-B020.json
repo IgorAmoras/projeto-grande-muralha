@@ -1,0 +1,1356 @@
+{
+  "batch_id": "G4-B020",
+  "region": "HB",
+  "updates": [
+    {
+      "id": "HB-001",
+      "cost": {
+        "currency": "CNY",
+        "minimum": 140,
+        "maximum": 140,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Alta temporada ~08:00–17:00; inverno (dez–fev) ~08:30–16:30 (última entrada e último ônibus de transferência por volta de 16:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Inverno (dez–fev): horário reduzido (~08:30–16:30) e menor vazão nos vertedouros; possível neblina densa sobre o rio em Yichang reduzindo a visibilidade a distância."
+        ],
+        "best_time": "Manhã entre 08:30 e 10:30 chegando diretamente ao Centro de Transferência Turística (游客换乘中心) com passaporte em mãos.",
+        "availability": "seasonal"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-001-02",
+          "type": "gallery",
+          "author": "gugganij",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3ADrei-Schluchten-Damm_%28Jangtse%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Drei-Schluchten-Damm_%28Jangtse%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "alt_pt": "Vista panorâmica do paredão de concreto da Barragem das Três Gargantas sobre o Yangtzé",
+          "caption_pt": "Paredão principal da Barragem das Três Gargantas no Yangtzé (junho de 2006) · foto: gugganij",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "三峡大坝旅游区门票政策及游客换乘指南（含外籍游客105元门票+35元换乘车）",
+          "url": "https://www.ctg.com.cn/",
+          "publisher": "China Three Gorges Corporation / Guias locais de Yichang",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "Tarifa diferenciada confirmada: cidadãos chineses têm entrada gratuita e pagam apenas 35 CNY pelo ônibus obrigatório do Centro de Transferência; portadores de passaporte estrangeiro pagam 105 CNY de ingresso + 35 CNY de transporte interno obrigatório = 140 CNY.",
+        "Reserva/passaporte: estrangeiros não conseguem concluir o agendamento online chinês por ID e devem comparecer presencialmente com passaporte físico ao guichê do Centro de Transferência Turística de Três Gargantas (游客换乘中心).",
+        "Rejeições na curadoria fotográfica GEM-04: descartadas 4 imagens de 2002–2005 sem campo Artist preenchido nos metadados do Commons."
+      ]
+    },
+    {
+      "id": "HB-002",
+      "coordinates": {
+        "latitude": 30.8302893,
+        "longitude": 111.0129136,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.0,
+        "deep_dive": 4.5
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 200,
+        "maximum": 300,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Operação vinculada às janelas de navegação e embarques turísticos programados (geralmente manhã/tarde); sujeito a despacho hidroviário.",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Manutenção anual programada (35 a 42 dias de parada seca) ocorre tipicamente em agosto–setembro (ex.: 2025 a partir de 25/08; 2026 entre 18/08 e 29/09), mantendo fevereiro fora da janela de revisão anual.",
+          "Em fevereiro ainda há risco pontual de suspensão temporária por neblina densa ou vendaval no desfiladeiro; confirmar boletim hidroviário 24–48h antes."
+        ],
+        "best_time": "Roteiro dedicado de meio dia ('升船机体验') reservado com antecedência por agência/operadora autorizada com número do passaporte.",
+        "availability": "seasonal"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-002-01",
+          "type": "cover",
+          "author": "risastla",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A20260518-Scheepslift_van_de_Drieklovendam_%2855309807268%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/20260518-Scheepslift_van_de_Drieklovendam_%2855309807268%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Torre monumental e cuba vertical do elevador de navios da Barragem das Três Gargantas",
+          "caption_pt": "Estrutura da torre de aço/concreto e câmara móvel do elevador de navios de Três Gargantas (maio de 2026) · foto: risastla",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-002-02",
+          "type": "gallery",
+          "author": "risastla",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A20260518-In_de_scheepslift_van_de_Drieklovendam_in_de_Yantzerivier.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/20260518-In_de_scheepslift_van_de_Drieklovendam_in_de_Yantzerivier.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Embarcação vista de dentro da câmara móvel durante a elevação vertical no Yangtzé",
+          "caption_pt": "Interior da câmara de elevação com embarcação em trânsito entre os níveis do Yangtzé (maio de 2026) · foto: risastla",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 三峡升船机 (way/820099709)",
+          "url": "https://www.openstreetmap.org/way/820099709",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "三峡升船机计划性停航检修公告及两坝一峡半日体验票价参考",
+          "url": "https://www.ctg.com.cn/sxjt/xwzx55/zhxw23/1497153/index.html",
+          "publisher": "China Three Gorges Corporation / Imprensa chinesa",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "duration_hours",
+            "cost",
+            "visit",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 ancoradas na própria estrutura hidroviária 三峡升船机 (OSM way/820099709: 30.8302893, 111.0129136).",
+        "Custo 200–300 CNY refere-se a passagens/excursões avulsas ou de meio dia ('升船机专项/两坝一峡'); cruzeiros pluridias no Yangtzé custam entre 1.000 e 7.000+ CNY e apenas embarcações de até ~3.000t elegíveis passam pelo elevador (navios maiores utilizam a eclusa de 5 degraus).",
+        "Duração recomendada de 3h considera pré-embarque/triagem, trânsito fluvial de aproximação, ciclo de transposição vertical (~40 min) e ônibus de retorno à barragem/Yichang."
+      ]
+    },
+    {
+      "id": "HB-003",
+      "coordinates": {
+        "latitude": 30.56388889,
+        "longitude": 114.35888889,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Ter–Sex 09:00–17:00 (última entrada 16:00); Sáb–Dom e feriados 09:00–20:30 (última entrada 19:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)",
+          "Véspera do Ano-Novo Chinês (05/02/2027, dia anterior à viagem)"
+        ],
+        "best_time": "Terça a quinta logo às 09:00 ou sessão estendida noturna de sábado/domingo (até 20:30); ingressos gratuitos são liberados com 5 dias de antecedência às 17:18."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-003-02",
+          "type": "gallery",
+          "author": "风之清扬 (Wikimedia Commons)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hubei_Provincial_Museum.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada monumental do complexo arquitetônico do Museu Provincial de Hubei em estilo Chu",
+          "caption_pt": "Fachada principal do Museu Provincial de Hubei em Wuhan · foto: 风之清扬",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-003-03",
+          "type": "gallery",
+          "author": "风之清扬 (Wikimedia Commons)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_1.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hubei_Provincial_Museum_1.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Pátio frontal e escadaria de acesso ao pavilhão expositivo do Museu Provincial de Hubei",
+          "caption_pt": "Pátio de acesso e cobertura escalonada de inspiração Chu no Museu Provincial de Hubei · foto: 风之清扬",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-003-04",
+          "type": "gallery",
+          "author": "风之清扬 (Wikimedia Commons)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_2.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hubei_Provincial_Museum_2.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Pavilhão da Cultura de Chu no complexo do Museu Provincial de Hubei",
+          "caption_pt": "Edifício principal da galeria de Cultura de Chu no Museu Provincial de Hubei · foto: 风之清扬",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-003-05",
+          "type": "gallery",
+          "author": "风之清扬 (Wikimedia Commons)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_3.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hubei_Provincial_Museum_3.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada do pavilhão principal de exposições do Museu Provincial de Hubei",
+          "caption_pt": "Pavilhão central de exposições do Museu Provincial de Hubei · foto: 风之清扬",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-003-06",
+          "type": "gallery",
+          "author": "风之清扬 (Wikimedia Commons)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_4.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Hubei_Provincial_Museum_4.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Vista interna das galerias arqueológicas da exposição de Chu",
+          "caption_pt": "Interior de galeria expositiva dedicada à história do Estado de Chu · foto: 风之清扬",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikidata: Hubei Provincial Museum (Q4391403)",
+          "url": "https://www.wikidata.org/wiki/Q4391403",
+          "publisher": "Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 adicionadas via Wikidata Q4391403 (30.56388889, 114.35888889).",
+        "Horário noturno de fim de semana/feriado até 20:30 é particularmente útil em fevereiro de 2027 para distribuir as 5h–8h necessárias entre Zeng Hou Yi, a Espada de Goujian e as apresentações musicais pagas (~50 CNY)."
+      ]
+    },
+    {
+      "id": "HB-004",
+      "coordinates": {
+        "latitude": 30.5293522,
+        "longitude": 114.1984884,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 09:00–12:00 (última entrada 11:30) e 14:00–17:00 (intervalo de almoço fechado 12:00–14:00)",
+        "closed_days": [
+          "Segunda-feira (confirmar feriados)"
+        ],
+        "reservation_required": true,
+        "foreign_visitor_access": "unknown",
+        "seasonality": [
+          "Museu coberto no térreo do Edifício de Tecnologia de Pontes em Hanyang; adequado para dias frios ou chuvosos de fevereiro."
+        ],
+        "best_time": "Chegar entre 09:00–10:30 ou logo após a reabertura das 14:00 para não perder o turno antes do fechamento do almoço.",
+        "availability": "unverified"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 四新大道 Sixin Avenue (way/879986022, referência de rua para 四新大道6号)",
+          "url": "https://www.openstreetmap.org/way/879986022",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "中国桥梁博物馆 开放时间与免费预约规则",
+          "url": "https://www.hanyang.gov.cn/zwgk_38/xxgkml/gysyjs/lyly/202407/t20240725_2433548.shtml",
+          "publisher": "Governo de Hanyang / Guias oficiais",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "PRECISÃO GEOGRÁFICA (nível de via): sem POI próprio cadastrado no OSM/Wikidata, a coordenada WGS84 (30.5293522, 114.1984884) ancora-se no segmento da 四新大道 (Sixin Avenue, way/879986022) onde se localiza o endereço oficial 四新大道6号 (térreo do 中铁大桥局桥梁科技大厦).",
+        "Atenção ao intervalo de almoço: o museu fecha entre 12:00 e 14:00, com último acesso matutino às 11:30. Entrada gratuita, mas o agendamento via conta oficial no WeChat ('中国桥梁博物馆') exige confirmar previamente aceitação de passaporte ou verificação manual por telefone.",
+        "Rejeição fotográfica GEM-04: imagens retornadas sob busca '詹天佑纪念馆' pertencem ao museu de Badaling (Pequim), não ao China Bridge Museum de Wuhan; 0 fotos no Wikimedia Commons."
+      ]
+    },
+    {
+      "id": "HB-005",
+      "coordinates": {
+        "latitude": 32.44479,
+        "longitude": 111.05827,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 240,
+        "maximum": 414,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno ~07:30–17:30 (bilheteria encerra antes no meio da tarde; último ônibus interno ~17:00; teleférico Qiongtai–Jinding ~08:00–16:30 sujeito a vento/gelo)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Revisão anual de manutenção do teleférico costuma ocorrer em dezembro (normalmente já reaberto em fevereiro), mas vento forte e gelo nos degraus de Nanyan/Jinding podem provocar suspensões pontuais.",
+          "Ingresso único geralmente inclui entrada, ônibus turístico interno obrigatório, Zixiao e Pico Dourado (~259–264 CNY; com pequeno desconto de baixa temporada de cerca de 30 CNY em alguns períodos de inverno); teleférico opcional (~85–150 CNY ida e volta)."
+        ],
+        "best_time": "Entrar antes das 08:30 pelo guichê manual de passaportes do Centro de Visitantes; para o roteiro 'deep dive' arquitetônico/taoista (12h), pernoitar no topo ou na base.",
+        "availability": "seasonal"
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "images": [
+        {
+          "id": "HB-005-02",
+          "type": "gallery",
+          "author": "Gisling",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E5%BD%93%E5%B1%B1.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E6%AD%A6%E5%BD%93%E5%B1%B1.JPG",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Panorama das escarpas e templos taoistas do conjunto histórico das Montanhas Wudang",
+          "caption_pt": "Vista geral do conjunto arquitetônico das Montanhas Wudang (novembro de 2009) · foto: Gisling",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-005-03",
+          "type": "gallery",
+          "author": "Gisling",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E5%BD%93%E5%B1%B1%E5%A4%AA%E5%AD%90%E5%9D%A1.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/%E6%AD%A6%E5%BD%93%E5%B1%B1%E5%A4%AA%E5%AD%90%E5%9D%A1.JPG",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Muralhas avermelhadas em curva e pátios escalonados de Taizipo em Wudangshan",
+          "caption_pt": "Encosta do Príncipe (太子坡 / Palácio Fuzhen), arquitetura em curva adaptada ao relevo (novembro de 2009) · foto: Gisling",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-005-04",
+          "type": "gallery",
+          "author": "Gisling",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E5%BD%93%E5%B1%B1%E7%8E%84%E6%AD%A6%E9%97%A8.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E6%AD%A6%E5%BD%93%E5%B1%B1%E7%8E%84%E6%AD%A6%E9%97%A8.JPG",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Portal monumental Xuanyue/Xuanwu em pedra esculpida do conjunto de Wudang",
+          "caption_pt": "Portal cerimonial de pedra da rota imperial de peregrinação em Wudang (novembro de 2009) · foto: Gisling",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-005-05",
+          "type": "gallery",
+          "author": "Gisling",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%AD%A6%E5%BD%93%E5%B1%B1%E5%A4%8D%E7%9C%9F%E8%A7%82.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E6%AD%A6%E5%BD%93%E5%B1%B1%E5%A4%8D%E7%9C%9F%E8%A7%82.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Telhados e pátio superior do Templo Fuzhen nas Montanhas Wudang",
+          "caption_pt": "Pátio histórico do Templo Fuzhen (复真观), conjunto UNESCO de Wudang (novembro de 2009) · foto: Gisling",
+          "season": "outono",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikidata: Ancient Building Complex in the Wudang Mountains (Q11124244)",
+          "url": "https://www.wikidata.org/wiki/Q11124244",
+          "publisher": "Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "武当山景区门票通票、冬季索道检修及外籍护照购票规定",
+          "url": "https://whc.unesco.org/en/list/705",
+          "publisher": "Guia turístico de Wudangshan / Shiyan",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 ancoradas em Q11124244 (32.44479, 111.05827 — conjunto de edifícios antigos; pico Q4034 situa-se em 32.400833, 111.003889).",
+        "Sobreposição institucional preservada com HB-827 (Nanyan, Zixiao e Pico Dourado no mesmo parque): HB-005 e HB-827 mantêm conjuntos fotográficos estritamente disjuntos.",
+        "Faixa 240–414 CNY cobre o bilhete integrado com ônibus (~240–264 CNY conforme temporada) até inclusão de teleférico ida e volta (~150 CNY)."
+      ]
+    },
+    {
+      "id": "HB-810",
+      "coordinates": {
+        "latitude": 30.55220108,
+        "longitude": 114.28278652,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Tabuleiro pedonal superior da ponte aberto 24h gratuitamente; torre/elevador panorâmico da cabeceira de Wuchang com operação diurna (tipicamente 08:00–18:00, ingresso avulso local)."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-810-01",
+          "type": "cover",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A0286-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/0286-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Treliça de aço da Primeira Ponte do Rio Yangtzé em Wuhan iluminada ao entardecer",
+          "caption_pt": "Travessia pedonal da Ponte do Yangtzé de Wuhan rumo a Wuchang ao entardecer (setembro de 2008) · foto: Vmenkov",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-810-02",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A0279-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/0279-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Cabeceira de Hanyang e torre monumental da Ponte do Yangtzé em Wuhan",
+          "caption_pt": "Entrada pela cabeceira de Hanyang na Ponte do Yangtzé de Wuhan com perfil de Wuchang ao fundo (2008) · foto: Vmenkov",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-810-03",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A0280-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/0280-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Tabuleiro rodoviário superior e pilares da Primeira Ponte do Yangtzé vistos do lado de Hanyang",
+          "caption_pt": "Tabuleiro superior e torres históricas da extremidade Hanyang da Ponte do Yangtzé (2008) · foto: Vmenkov",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-810-04",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A0287-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/0287-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Perspectiva estrutural das vigas metálicas e iluminação da ponte de Wuhan sobre o rio",
+          "caption_pt": "Geometria da treliça contínua e perspectiva ao longo da travessia para Wuchang (2008) · foto: Vmenkov",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-810-05",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A0290-Wuhan-First-Bridge-in-the-evening-Wuchang-end.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/0290-Wuhan-First-Bridge-in-the-evening-Wuchang-end.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Acesso pedonal na extremidade de Wuchang da Primeira Ponte do Rio Yangtzé",
+          "caption_pt": "Escadaria e entrada da passarela pedonal na cabeceira de Wuchang (2008) · foto: Vmenkov",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikidata: First Wuhan Yangtze Bridge (Q8039097)",
+          "url": "https://www.wikidata.org/wiki/Q8039097",
+          "publisher": "Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 adicionadas via Wikidata Q8039097 (30.55220108, 114.28278652).",
+        "Passarela pública gratuita 24h; em outubro de 2026 foi noticiada a reabertura/operação do terraço panorâmico da torre de cabeceira de Wuchang em horário diurno (~08:00–18:00)."
+      ]
+    },
+    {
+      "id": "HB-811",
+      "coordinates": {
+        "latitude": 30.5619208,
+        "longitude": 114.2374383,
+        "system": "WGS84"
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "seasonality": [
+          "Museu interno adequado ao inverno; estrangeiros sem ID chinesa no miniprograma 湖北文旅码 utilizam o guichê/acesso manual com apresentação do passaporte original."
+        ]
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-811-01",
+          "type": "cover",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada do museu histórico dedicado a Zhang Zhidong e à Siderúrgica de Hanyang no inverno",
+          "caption_pt": "Complexo da antiga Siderúrgica de Hanyang e Museu de Zhang Zhidong em Qintai Avenue (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-811-02",
+          "type": "gallery",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Relíquia industrial e edifício do Museu Zhang Zhidong na avenida Qintai",
+          "caption_pt": "Equipamentos e área externa do sítio siderúrgico histórico de Hanyang no inverno (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-811-03",
+          "type": "gallery",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%281%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%281%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Acervo ferroviário e peças metálicas em exibição junto ao museu de Hanyang",
+          "caption_pt": "Acervo industrial histórico do complexo da Siderúrgica de Hanyang em fevereiro (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-811-04",
+          "type": "gallery",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%282%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%282%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Memorial e pátio de patrimônio siderúrgico de Zhang Zhidong",
+          "caption_pt": "Espaço museológico e vestígios da industrialização Qing tardia em Hanyang (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-811-05",
+          "type": "gallery",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%283%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%283%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Perspectiva do sítio histórico da Siderúrgica de Hanyang em Wuhan",
+          "caption_pt": "Conjunto externo do museu em Hanyang no mês de fevereiro (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 张之洞与武汉博物馆 (way/1218438142)",
+          "url": "https://www.openstreetmap.org/way/1218438142",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 ancoradas diretamente no edifício atual do 张之洞与武汉博物馆 (OSM way/1218438142: 30.5619208, 114.2374383).",
+        "Acesso de estrangeiros atualizado para allowed mediante registro presencial com passaporte original no guichê de visitantes caso o miniprograma 湖北文旅码 recuse documentos não chineses."
+      ]
+    },
+    {
+      "id": "HB-812",
+      "coordinates": {
+        "latitude": 30.559234,
+        "longitude": 114.2627746,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-812-01",
+          "type": "cover",
+          "author": "Towerman",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%80%A01.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%E6%B1%89%E9%98%B3%E9%80%A01.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Escultura monumental alusiva ao histórico fuzil 'Hanyangzao' no parque industrial de Hanyang",
+          "caption_pt": "Escultura 'Primeiro Fuzil da China' no Parque Criativo Hanyangzao em pleno fevereiro (10/02/2013) · foto: Towerman",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-812-02",
+          "type": "gallery",
+          "author": "Towerman",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%80%A02.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%B1%89%E9%98%B3%E9%80%A02.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Detalhe da instalação memorial do Arsenal de Hanyang em Wuhan no inverno",
+          "caption_pt": "Monumento de patrimônio industrial militar em Hanyangzao no dia 10 de fevereiro (2013) · foto: Towerman",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-812-03",
+          "type": "gallery",
+          "author": "Amarespeco",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHangyangzao_WUM.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hangyangzao_WUM.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fuzis históricos produzidos pelo Arsenal de Hanyang ('Hanyangzao') expostos em museu de Wuhan",
+          "caption_pt": "Exemplares originais do fuzil Tipo 88 'Hanyangzao' fabricado pelo Arsenal de Hanyang · foto: Amarespeco",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-812-04",
+          "type": "gallery",
+          "author": "fllee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E6%B1%89%E9%98%B3%E5%85%B5%E5%B7%A5%E5%8E%82%E5%88%B6%E9%80%A0%E7%9A%84%E5%90%8E%E8%86%9B%E7%81%AB%E7%82%AE_-_panoramio.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E6%B1%89%E9%98%B3%E5%85%B5%E5%B7%A5%E5%8E%82%E5%88%B6%E9%80%A0%E7%9A%84%E5%90%8E%E8%86%9B%E7%81%AB%E7%82%AE_-_panoramio.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Canhão de retrocarga histórico fabricado pelo Arsenal de Hanyang exposto em Wuhan",
+          "caption_pt": "Peça de artilharia de retrocarga fabricada no Arsenal de Hanyang (08/02/2009) · foto: fllee",
+          "season": "inverno",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 汉阳造广告创意园 (way/967195310)",
+          "url": "https://www.openstreetmap.org/way/967195310",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 ancoradas no 汉阳造广告创意园 (OSM way/967195310: 30.5592340, 114.2627746, setor cultural preservado ao pé da Colina da Tartaruga; o antigo endereço histórico completo Q5651453 consta a 30.5397, 114.2119).",
+        "Rejeições fotográficas GEM-04: excluídas fotos de armas no Museu Militar de Pequim (Rifles_9885...). Selecionadas 4 imagens de Wuhan, incluindo 3 tiradas em fevereiro."
+      ]
+    },
+    {
+      "id": "HB-813",
+      "coordinates": {
+        "latitude": 30.53694,
+        "longitude": 114.35638,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-813-01",
+          "type": "cover",
+          "author": "Howchou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AOld_law_school_building_of_whu.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Old_law_school_building_of_whu.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Edifício histórico da antiga Faculdade de Direito da Universidade de Wuhan com telhado verde",
+          "caption_pt": "Antiga Faculdade de Direito do conjunto histórico republicano da Universidade de Wuhan (04/01/2012) · foto: Howchou",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-813-02",
+          "type": "gallery",
+          "author": "Howchou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AStudent_club_of_whu.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Student_club_of_whu.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Antigo clube estudantil histórico da década de 1930 na Colina Luojia, Wuhan",
+          "caption_pt": "Clube Estudantil histórico do campus da Universidade de Wuhan no inverno (04/01/2012) · foto: Howchou",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-813-03",
+          "type": "gallery",
+          "author": "Howchou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWhu_student_government.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Whu_student_government.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Sede histórica do centro acadêmico e sociedade de debates no campus da Universidade de Wuhan",
+          "caption_pt": "Edifício republicano da antiga liga estudantil e debate da Universidade de Wuhan (04/01/2012) · foto: Howchou",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-813-04",
+          "type": "gallery",
+          "author": "me (w:User:pfctdayelise)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_University_-_arch.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Wuhan_University_-_arch.JPG",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "alt_pt": "Arco de pedra entre edifícios históricos dos alojamentos na Universidade de Wuhan",
+          "caption_pt": "Arco de ligação entre antigos alojamentos estudantis da década de 1930 (fevereiro de 2005) · foto: pfctdayelise",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-813-05",
+          "type": "gallery",
+          "author": "me (w:User:pfctdayelise)",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_University_-_roof_tiles.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wuhan_University_-_roof_tiles.JPG",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "alt_pt": "Detalhe das telhas vidradas azul-esverdeadas e beirais chineses em edifício moderno da Universidade de Wuhan",
+          "caption_pt": "Telhado esmaltado e híbrido sino-ocidental dos pavilhões republicanos de Luojia (fevereiro de 2005) · foto: pfctdayelise",
+          "season": "inverno",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikidata: Early architecture of Wuhan University (Q11124590)",
+          "url": "https://www.wikidata.org/wiki/Q11124590",
+          "publisher": "Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 adicionadas via Wikidata Q11124590 (30.53694, 114.35638).",
+        "Atenção prática ao controle de entrada no campus fora da floração: verificar na semana da viagem se a universidade exige cadastro QR prévio para visitantes externos mesmo em fevereiro/início de março (portões aceitam passaporte com registro).",
+        "Conjunto completo de 5 fotos obtidas no inverno (janeiro e fevereiro)."
+      ]
+    },
+    {
+      "id": "HB-814",
+      "effort": {
+        "physical": 2,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "notes": [
+        "ALERTA DE ENDEREÇO: a antiga sede histórica da Lumo Road (鲁磨路118号) fechou. O endereço ativo é: B1, Edifício 5, Italian Style Street, Optics Valley Pedestrian Street, Luoxiong Road, Hongshan (洪山区珞雄路光谷步行街意大利风情街5号楼负一层; Metrô Linha 2, Luoxiong Road).",
+        "Coordenadas WGS84 intencionalmente preservadas como null: buscas OSM retornaram apenas a antiga 鲁磨路 fechada e a estação geral 武汉东站, sem pino validado para o Edifício 5 da Luoxiong Road. Pendência específica aberta na fila de geolocalização.",
+        "Sem fotografias da sede atual da VOX no Wikimedia Commons até a data da auditoria."
+      ]
+    },
+    {
+      "id": "HB-815",
+      "coordinates": {
+        "latitude": 30.5498188,
+        "longitude": 114.3051442,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 2,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "HB-815-01",
+          "type": "cover",
+          "author": "ZhengZhou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHot_Dry_Noodles.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hot_Dry_Noodles.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Tigela de Re Gan Mian, macarrão seco quente com pasta de gergelim típico de Wuhan",
+          "caption_pt": "Re Gan Mian (热干面), prato símbolo do 'guozao' (café da manhã de rua) em Wuhan · foto: ZhengZhou",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-815-02",
+          "type": "gallery",
+          "author": "Azload",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A3_wuhan_local_food.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/3_wuhan_local_food.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Trio clássico do café da manhã de Wuhan com reganmian, mianwo e nuomiji",
+          "caption_pt": "Trio matinal clássico de Wuhan: reganmian, rosquinha frita mianwo e nuomiji · foto: Azload",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-815-03",
+          "type": "gallery",
+          "author": "Auongkinghe",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%B2%9C%E9%B1%BC%E7%B3%8A%E6%B1%A4%E7%B2%89%E8%B1%86%E7%9A%AE%E5%A5%97%E9%A4%90_20251018.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E9%B2%9C%E9%B1%BC%E7%B3%8A%E6%B1%A4%E7%B2%89%E8%B1%86%E7%9A%AE%E5%A5%97%E9%A4%90_20251018.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Caldo espesso de peixe xianyu hutangfen servido com sanxian doupi em Wuhan",
+          "caption_pt": "Combinado tradicional de hutangfen (caldo espesso de peixe com pimenta) e doupi recheado em Wuhan (2025) · foto: Auongkinghe",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-815-04",
+          "type": "gallery",
+          "author": "Auongkinghe",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%86%8A%E5%A4%AA%E5%A9%86%E7%B2%AE%E9%81%93%E8%A1%97%E5%BA%97_20251004_072615.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E7%86%8A%E5%A4%AA%E5%A9%86%E7%B2%AE%E9%81%93%E8%A1%97%E5%BA%97_20251004_072615.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada de casa tradicional de café da manhã matinal na rua Liangdao Street em Wuchang",
+          "caption_pt": "Casa de 'guozao' aberta às 07h26 na rua gastronômica Liangdao Street, Wuchang (2025) · foto: Auongkinghe",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-815-05",
+          "type": "gallery",
+          "author": "Auongkinghe",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%86%8A%E5%A4%AA%E5%A9%86%E5%BA%97%E5%86%85_20251011_1214.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E7%86%8A%E5%A4%AA%E5%A9%86%E5%BA%97%E5%86%85_20251011_1214.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ambiente interno popular de casa matinal de dumplings e macarrão na Liangdao Street",
+          "caption_pt": "Interior de loja tradicional de massa e caldo matinal na Liangdao Street em Wuhan (2025) · foto: Auongkinghe",
+          "season": "outono",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 粮道街 Liangdao Street (way/740776416) e 山海关路 (way/177794593)",
+          "url": "https://www.openstreetmap.org/way/740776416",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenada principal ancorada no eixo gastronômico da Liangdao Street em Wuchang (粮道街, OSM way/740776416: 30.5498188, 114.3051442); o segundo polo complementar em Hankou, Shanhaiguan Road (山海关路, OSM way/177794593), localiza-se em 30.6052793, 114.3038101.",
+        "Rejeições fotográficas GEM-04: excluídas fotos de reganmian de Shashi e Xinyang (Henan) em favor das 5 imagens autênticas de Wuhan e da própria Liangdao Street."
+      ]
+    },
+    {
+      "id": "HB-816",
+      "coordinates": {
+        "latitude": 30.424202,
+        "longitude": 109.1746676,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 5,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-816-01",
+          "type": "cover",
+          "author": "HoweyYuan",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AEnshi_Grand_Canyon_20240725.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Enshi_Grand_Canyon_20240725.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Paredões verticais de calcário e passarelas suspensas no Grande Cânion de Enshi",
+          "caption_pt": "Formações cársticas monumentais no Grande Cânion de Enshi em Hubei (julho de 2024) · foto: HoweyYuan",
+          "season": "verao",
+          "verified": true
+        },
+        {
+          "id": "HB-816-02",
+          "type": "gallery",
+          "author": "HoweyYuan",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AEnshi_Grand_Canyon_20240725_130732.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Enshi_Grand_Canyon_20240725_130732.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Escarpas cársticas profundas e pilares verticais no setor Qixingzhai do cânion de Enshi",
+          "caption_pt": "Penhascos verticais e vales encaixados em Enshi Grand Canyon (julho de 2024) · foto: HoweyYuan",
+          "season": "verao",
+          "verified": true
+        },
+        {
+          "id": "HB-816-03",
+          "type": "gallery",
+          "author": "chp13579753",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A-_panoramio_%28691%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/-_panoramio_%28691%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Vista panorâmica das fendas cársticas do Grande Cânion de Enshi",
+          "caption_pt": "Trilha elevada entre muralhas cársticas no Grande Cânion de Enshi (outubro de 2010) · foto: chp13579753",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-816-04",
+          "type": "gallery",
+          "author": "chp13579753",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A-_panoramio_%28693%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/-_panoramio_%28693%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Mirante para os picos isolados e vale nebuloso em Enshi",
+          "caption_pt": "Escarpas e neblina entre os pináculos de calcário de Enshi (outubro de 2010) · foto: chp13579753",
+          "season": "outono",
+          "verified": true
+        },
+        {
+          "id": "HB-816-05",
+          "type": "gallery",
+          "author": "chp13579753",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A-_panoramio_%28723%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/-_panoramio_%28723%29.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Perspectiva do vale cárstico e passarelas em Enshi Grand Canyon",
+          "caption_pt": "Formação de pilares calcários ao longo da trilha de Qixingzhai em Enshi (outubro de 2010) · foto: chp13579753",
+          "season": "outono",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 恩施大峡谷 (way/1026443273)",
+          "url": "https://www.openstreetmap.org/way/1026443273",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 adicionadas via OSM way/1026443273 (30.4242020, 109.1746676; ponto centroide Wikidata Q11073016 em 30.4071, 109.191).",
+        "Esforço físico 5 reflete os longos lances de escadarias em penhasco entre Qixingzhai e a Fenda Yunlong (~5–7h), agravados por possível geada nas passarelas de fevereiro."
+      ]
+    },
+    {
+      "id": "HB-817",
+      "coordinates": {
+        "latitude": 30.5786927,
+        "longitude": 114.2920764,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-817-01",
+          "type": "cover",
+          "author": "Howchou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AHankou_Custom_House_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hankou_Custom_House_1.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada neoclássica e torre do relógio do Museu da Alfândega de Jianghan em Wuhan",
+          "caption_pt": "Edifício neoclássico da antiga Alfândega de Hankou (atual Museu de Jianghan) · foto: Howchou",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-817-02",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_Customs_House_-_P1050121.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wuhan_Customs_House_-_P1050121.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Torre do relógio e pórtico histórico da Alfândega de Hankou no inverno",
+          "caption_pt": "Fachada e torre do relógio da Alfândega de Jianghan em pleno janeiro (20/01/2011) · foto: Vmenkov",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-817-03",
+          "type": "gallery",
+          "author": "User:Vmenkov",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_-_Hankou_Waterfront_-_seen_from_a_ferry_-_P1050120.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wuhan_-_Hankou_Waterfront_-_seen_from_a_ferry_-_P1050120.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Orla de Hankou vista da balsa sobre o Yangtzé com a torre da Alfândega em destaque",
+          "caption_pt": "Orla histórica de Hankou e edifício da Alfândega vistos da balsa do Yangtzé no inverno (20/01/2011) · foto: Vmenkov",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-817-04",
+          "type": "gallery",
+          "author": "The Fool's Age of Wandering",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_Custom_House.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Wuhan_Custom_House.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Vista noturna da fachada iluminada da Alfândega de Hankou em fevereiro",
+          "caption_pt": "Alfândega de Jianghan iluminada à noite no início de fevereiro (05/02/2011) · foto: The Fool's Age of Wandering",
+          "season": "inverno",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 江汉关博物馆 (node/6799539485; cf. Wikidata Q11134638)",
+          "url": "https://www.openstreetmap.org/node/6799539485",
+          "publisher": "OpenStreetMap contributors / Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "江汉关博物馆官方微信公众号实名预约及外籍护照核验指引",
+          "url": "https://www.wuhan.gov.cn/",
+          "publisher": "Governo de Wuhan / Museu de Jianghan",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit",
+            "notes"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 verificadas com diferença inferior a 5 metros entre OSM node/6799539485 (30.5786927, 114.2920764) e Wikidata Q11134638 (30.578736, 114.292079).",
+        "Reserva via conta oficial no WeChat ('江汉关博物馆') ou 武汉文旅码 continua ativa; portadores de passaporte estrangeiro usam passagem manual com o documento original caso a catraca não leia chip de passaporte.",
+        "Rejeição fotográfica GEM-04: excluída China_Wuhan_Jianghanguan.jpg por campo Artist vazio nos metadados."
+      ]
+    },
+    {
+      "id": "HB-818",
+      "coordinates": {
+        "latitude": 30.54694444,
+        "longitude": 114.29694444,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "HB-818-01",
+          "type": "cover",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A61467-Wuhan_%2849149975313%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/61467-Wuhan_%2849149975313%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Vista monumental da Torre do Grou Amarelo (Huanghelou) sobre a Colina da Serpente em Wuhan",
+          "caption_pt": "Torre do Grou Amarelo sobre a Colina da Serpente (cenário principal do espetáculo noturno 'Ye Shang Huanghelou') · foto: xiquinhosilva",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-818-02",
+          "type": "gallery",
+          "author": "lienyuan lee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower_%E9%BB%83%E9%B6%B4%E6%A8%93_-_panoramio.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yellow_Crane_Tower_%E9%BB%83%E9%B6%B4%E6%A8%93_-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Telhados sobrepostos e beirais dourados da Torre do Grou Amarelo em Wuchang",
+          "caption_pt": "Arquitetura em cinco pavimentos da Torre do Grou Amarelo de Wuhan · foto: lienyuan lee",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-818-03",
+          "type": "gallery",
+          "author": "lienyuan lee",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower_Park_%E9%BB%84%E9%B9%A4%E6%A5%BC%E5%85%AC%E5%9B%AD_-_panoramio.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Yellow_Crane_Tower_Park_%E9%BB%84%E9%B9%A4%E6%A5%BC%E5%85%AC%E5%9B%AD_-_panoramio.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Complexo e jardim de entrada do Parque da Torre do Grou Amarelo em Wuchang",
+          "caption_pt": "Jardins e terraços de circulação do Parque da Torre do Grou Amarelo · foto: lienyuan lee",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-818-04",
+          "type": "gallery",
+          "author": "Wuchernchau",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower%28Tang_Dynasty%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Yellow_Crane_Tower%28Tang_Dynasty%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Perspectiva vertical da estrutura da Torre do Grou Amarelo",
+          "caption_pt": "Detalhe vertical dos beirais da Torre do Grou Amarelo reconstruída em 1985 · foto: Wuchernchau",
+          "season": null,
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Wikidata: Yellow Crane Tower (Q462372)",
+          "url": "https://www.wikidata.org/wiki/Q462372",
+          "publisher": "Wikidata",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 adicionadas via Wikidata Q462372 (30.54694444, 114.29694444).",
+        "Nota de mídia: Wikimedia Commons não possui até o momento fotografias estáticas licenciadas do show de projeção noturna em andamento (apenas vídeos .webm rejeitados pelo contrato de fotografia); selecionadas 4 vistas diurnas da arquitetura e dos terraços onde ocorre a encenação."
+      ]
+    },
+    {
+      "id": "HB-819",
+      "coordinates": {
+        "latitude": 30.5033571,
+        "longitude": 114.483551,
+        "system": "WGS84"
+      },
+      "visit": {
+        "best_time": "Manhã ou meio da tarde em dia claro de inverno para boa visibilidade através das janelas panorâmicas suspensas (evitando pico de fins de semana)."
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "HB-819-01",
+          "type": "cover",
+          "author": "Howchou",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Sky_Rail.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Optics_Valley_Sky_Rail.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Composição suspensa do monotrilho 光谷空轨 (Optics Valley Sky Rail) sobre o corredor verde de Wuhan",
+          "caption_pt": "Trem suspenso do Optics Valley Sky Rail circulando sobre a via aérea em Wuhan (2023) · foto: Howchou",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "HB-819-02",
+          "type": "gallery",
+          "author": "Painjet",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%281%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Optics_Valley_Suspended_Monorail_%281%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Viga caixão elevada e carroceria suspensa do monotrilho Guanggu no inverno de fevereiro",
+          "caption_pt": "Passagem do monotrilho suspenso de Optics Valley em 18 de fevereiro de 2024 · foto: Painjet",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-819-03",
+          "type": "gallery",
+          "author": "Painjet",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%282%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Optics_Valley_Suspended_Monorail_%282%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Truque ferroviário encapsulado e vista lateral do monotrilho de Wuhan no inverno",
+          "caption_pt": "Detalhe estrutural da via suspensa e carroceria do 光谷空轨 em fevereiro (18/02/2024) · foto: Painjet",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-819-04",
+          "type": "gallery",
+          "author": "Painjet",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%286%29.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Optics_Valley_Suspended_Monorail_%286%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Trem suspenso em movimento e estação aérea de Guanggu em fevereiro",
+          "caption_pt": "Circulação do monotrilho turístico de Optics Valley em pleno fevereiro (18/02/2024) · foto: Painjet",
+          "season": "inverno",
+          "verified": true
+        },
+        {
+          "id": "HB-819-05",
+          "type": "gallery",
+          "author": "章彦博",
+          "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%85%89%E8%B0%B7%E7%A9%BA%E8%BD%A8%E9%AB%98%E6%96%B0%E5%A4%A7%E9%81%93%E7%AB%99.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E5%85%89%E8%B0%B7%E7%A9%BA%E8%BD%A8%E9%AB%98%E6%96%B0%E5%A4%A7%E9%81%93%E7%AB%99.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Estação elevada Gaoxin Avenue do monotrilho Optics Valley Sky Rail",
+          "caption_pt": "Estação elevada Gaoxin Avenue (高新大道站) com integração ferroviária e arquitetura aérea (2023) · foto: 章彦博",
+          "season": "outono",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nominatim / OpenStreetMap: 光谷空轨旅游线 (way/1492236778)",
+          "url": "https://www.openstreetmap.org/way/1492236778",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 ancoradas diretamente na via aérea 光谷空轨旅游线 (OSM way/1492236778: 30.5033571, 114.4835510).",
+        "Destaque documental: 3 fotografias (Painjet) capturadas exatamente em 18 de fevereiro (2024), reproduzindo a atmosfera real da janela de viagem em Wuhan."
+      ]
+    }
+  ]
+}

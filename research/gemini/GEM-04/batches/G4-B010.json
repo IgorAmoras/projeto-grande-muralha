@@ -1,0 +1,963 @@
+{
+  "batch_id": "G4-B010",
+  "region": "GD",
+  "description": "Guangdong Batch 1 (GD-001..GD-005, GD-009, GD-810..GD-813): WGS84 coords, verified Wikimedia Commons photos, effort, time_hours, foreign access and CNY 2027 caveats.",
+  "updates": [
+    {
+      "id": "GD-001",
+      "coordinates": {
+        "latitude": 22.6633483,
+        "longitude": 114.0630515,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.0,
+        "waiting": 0.1,
+        "total": 2.1
+      },
+      "cost": {
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Área pública aberta diariamente; lojas 6S e teatro de robôs operam tipicamente seg–sex ~09:00/10:00–18:00 (horários de fins de semana/feriados variam por loja)",
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Dia útil entre 10:00 e 17:00 após a semana do Festival da Primavera (quando demonstrações, lojas e cafés robotizados operam em ritmo normal)"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-001-01",
+          "type": "cover",
+          "author": "TIADMEAEYPM",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_01.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Torres tecnológicas e eixo comercial da Cidade Tecnológica de Bantian em Longgang, Shenzhen.",
+          "caption_pt": "Corredor tecnológico de Bantian (Longgang), área onde se concentra o circuito de robótica aplicada.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-001-02",
+          "type": "gallery",
+          "author": "TIADMEAEYPM",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_02.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Paisagem urbana da Rua Zhonghai nº 1 na Cidade Tecnológica de Bantian, Longgang.",
+          "caption_pt": "Tecido urbano contemporâneo do distrito tecnológico de Bantian (contexto geográfico do eixo Banxuegang).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-001-03",
+          "type": "gallery",
+          "author": "李汉宗（Lhzss8）",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zone_J_of_Huawei_Shenzhen_Base.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Zone_J_of_Huawei_Shenzhen_Base.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifícios do campus tecnológico em Bantian, distrito de Longgang, Shenzhen.",
+          "caption_pt": "Complexo corporativo de alta tecnologia no entorno de Bantian (Longgang).",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto representativo de polo em Tian'an Cloud Park (Cidade Tecnológica de Bantian, Longgang · Xinghe WORLD / Metrô Linha 10 Yabao fica ao sul em ~22.633) via OpenStreetMap way/1068798210 (nível de distrito/polo tecnológico, WGS84).",
+        "[Acesso & Custos] Acesso de rua e entrada nas lojas de demonstração são gratuitos; consumação em cafés robotizados ou demonstrações B2B agendamento à parte.",
+        "[Tempo] Metrô Linha 10 até Yabao (saída B, junto ao Xinghe WORLD / Teatro de Robôs) ~1,0h ida e volta desde Futian; circulação direta (~0,1h). Total = 1,0 + 0,1 + 1,0 (mínimo) = 2,1h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Tian'an Cloud Park, Bantian Technology City (way/1068798210)",
+          "url": "https://www.openstreetmap.org/way/1068798210",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Shenzhen Municipal Government · Longgang Robotics Street / Robot 6S Store",
+          "url": "https://www.sz.gov.cn/",
+          "publisher": "Shenzhen Municipal People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "GD-002",
+      "coordinates": {
+        "latitude": 22.5494440,
+        "longitude": 114.0719426,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.25,
+        "total": 0.9
+      },
+      "cost": {
+        "minimum": 15,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Parque aberto 24h; voos de entrega por drone Meituan operam tipicamente ~10:00–17:25 (ou até ~20:00 em rotas piloto), sujeitos a vento, chuva ou restrição de espaço aéreo",
+        "reservation_required": true,
+        "foreign_visitor_access": "restricted",
+        "best_time": "Entre 11:00 e 16:30 em dia seco de pouco vento (evitar rajadas ou chuva, quando as decolagens são suspensas)"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-002-01",
+          "type": "cover",
+          "author": "biny86755",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Central_Park.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Shenzhen_Central_Park.JPG",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Portão principal de acesso ao Parque Central de Shenzhen no distrito de Futian.",
+          "caption_pt": "Parque Central de Shenzhen (Futian), área onde ficam instalados os armários de coleta de entregas por drone.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-002-02",
+          "type": "gallery",
+          "author": "Husyewl Lmsiuyu RAUOM",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Central_Park_red_house_%E7%AD%8D%E5%B4%97%E8%A5%BF%E8%B7%AF_Sungang_West_Road_November_2023_R12S.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Central_Park_red_house_%E7%AD%8D%E5%B4%97%E8%A5%BF%E8%B7%AF_Sungang_West_Road_November_2023_R12S.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Pavilhão e áreas arborizadas no Parque Central de Shenzhen perto da Sungang West Road.",
+          "caption_pt": "Área ajardinada do Parque Central de Shenzhen usada por visitantes para receber pedidos.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GD-002-03",
+          "type": "gallery",
+          "author": "biny86755",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Futian_River_Shenzhen_Central_Park_C_Area.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Futian_River_Shenzhen_Central_Park_C_Area.JPG",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Passarela de pedestres sobre o rio Futian dentro do Parque Central de Shenzhen.",
+          "caption_pt": "Corredor fluvial na Área C do Parque Central em Futian.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-002-04",
+          "type": "gallery",
+          "author": "biny86755",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Central_Park_Pedestrian_Path.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Shenzhen_Central_Park_Pedestrian_Path.JPG",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Alameda arborizada no Parque Central com o perfil dos arranha-céus de Futian ao fundo.",
+          "caption_pt": "Conexão direta entre o parque e o eixo comercial de Huaqiangbei/Futian.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Centro geométrico da área oficial do Parque Central de Shenzhen em Futian via OpenStreetMap relation/17354200 (WGS84).",
+        "[Custo & Estrangeiros] Entrada no parque é gratuita; custo indicado (~15–60 CNY) refere-se à compra mínima típica de bebida/lanche elegível no Meituan Waimai (a taxa de entrega por drone acompanha entregas comuns). Classificado 'restricted' porque realizar pedido no app/mini-programa Meituan e abrir o armário inteligente geralmente requer conta ativa com telefone chinês +86 e localização definida no ponto exato de pouso; observação do pouso de terceiros é aberta a qualquer visitante.",
+        "[Tempo] Deslocamento de ~0,4h ida e volta desde o eixo de Futian/Huaqiangbei; janela de voo e coleta no armário ~0,25h. Total = 0,4 + 0,25 + 0,25 (mínimo) = 0,9h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Shenzhen Central Park (relation/17354200)",
+          "url": "https://www.openstreetmap.org/relation/17354200",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Futian District Government · Meituan Drone Delivery Locker Operations",
+          "url": "https://www.szft.gov.cn/",
+          "publisher": "Futian District People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required"]
+        }
+      ]
+    },
+    {
+      "id": "GD-003",
+      "coordinates": {
+        "latitude": 22.52083333,
+        "longitude": 113.94583333,
+        "system": "WGS84"
+      },
+      "duration_hours": {
+        "minimum": 0.5,
+        "recommended": 1.0,
+        "deep_dive": 2.0
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.2,
+        "total": 1.3
+      },
+      "cost": {
+        "minimum": 15,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Operação comercial típica diária (~07:00–22:30 dentro dos perímetros autorizados de Nanshan, Qianhai e Bao'an)",
+        "reservation_required": true,
+        "foreign_visitor_access": "restricted",
+        "best_time": "Fora do horário de pico de trânsito (10:00–16:00 ou início da noite) em vias amplas entre Houhai, Shenzhen Bay e Qianhai"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-003-02",
+          "type": "gallery",
+          "author": "S5A-0043",
+          "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Pony.ai_Arcfox_%CE%B1T5_Temporary-%E7%B2%A4B06Z9%E8%AF%95_2026-12-11.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%28CHN-Guangdong%29_Pony.ai_Arcfox_%CE%B1T5_Temporary-%E7%B2%A4B06Z9%E8%AF%95_2026-12-11.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Veículo autônomo Arcfox αT5 da Pony.ai operando próximo à Baía de Shenzhen em Nanshan.",
+          "caption_pt": "Frota de teste Arcfox αT5 da Pony.ai equipada com conjunto sensorial na Baía de Shenzhen.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GD-003-03",
+          "type": "gallery",
+          "author": "LAUDM Hausdb RIWAMo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_26.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_26.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Robotáxi da Pony.ai circulando na Avenida Qianhai em Nanshan, Shenzhen.",
+          "caption_pt": "Veículo autônomo da Pony.ai em tráfego urbano regular na Avenida Qianhai (Nanshan).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-003-04",
+          "type": "gallery",
+          "author": "S5A-0043",
+          "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%28CHN-Guangdong%29_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Lexus RX450h autônomo da Pony.ai com módulo de sensores LiDAR e câmeras no teto.",
+          "caption_pt": "Detalhe do conjunto multi-sensor (LiDAR, radares e câmeras) montado no teto de geração anterior da Pony.ai.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto representativo do Shenzhen Bay Sports Center em Houhai/Nanshan via Wikidata Q3271638 (polo embarque/operação de robotáxis L4 em Nanshan, pois embarques usam pontos virtuais espalhados pelo distrito, WGS84).",
+        "[Duração] Estimativa revisada: 0,5h (chamada e uma viagem urbana L4 típica ~20–30 min observando interface de percepção); 1,0h (duas viagens em trechos de trânsito distinto); 2,0h (comparação entre áreas de Houhai, Qianhai e pontos de embarque).",
+        "[Estrangeiros] Classificado 'restricted': embora o serviço cubra Nanshan/Qianhai/Bao'an via app '小马智行' ou mini-programa WeChat/Alipay, o cadastro e verificação por SMS tipicamente exigem número chinês +86 (além de autenticação documental). Viajantes sem chip chinês devem verificar previamente se o mini-programa aceita passaporte/cartão internacional.",
+        "[Tempo] Deslocamento de ~0,6h ida e volta de metrô até Houhai/Qianhai (Linha 2/11/9) desde Futian; espera do carro no ponto designado ~0,2h. Total = 0,6 + 0,2 + 0,5 (mínimo) = 1,3h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shenzhen Bay Sports Center (Q3271638)",
+          "url": "https://www.wikidata.org/wiki/Q3271638",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Shenzhen Municipal Government · Fully Driverless Robotaxi Pilot in Nanshan & Pony.ai",
+          "url": "https://www.sz.gov.cn/",
+          "publisher": "Shenzhen Municipal People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "GD-004",
+      "coordinates": {
+        "latitude": 22.5439704,
+        "longitude": 114.0823445,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.1,
+        "total": 2.0
+      },
+      "cost": {
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Calçadão público aberto 24h; edifícios comerciais e galerias de eletrônica operam tipicamente 09:30/10:00–18:30 (algumas lojas varejo até ~21:30). ATENÇÃO FEV/2027: bancas de componentes costumam fechar da tarde de 05/02 até ~11/02/2027 (Festival da Primavera)",
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Tarde de dia útil após 13/02/2027 (reabertura gradual pós-Ano-Novo Chinês), evitando a primeira semana do feriado quando as galerias técnicas fecham"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-004-02",
+          "type": "gallery",
+          "author": "Lyg 2001",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Huaqiangbei_July_2024_(1).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Huaqiangbei_July_2024_%281%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Movimento intenso de pedestres ao longo da avenida comercial de Huaqiangbei em julho de 2024.",
+          "caption_pt": "Calçadão de Huaqiangbei onde se concentram edifícios de componentes, módulos e varejo eletrônico.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-004-03",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Huaqiang_North_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Huaqiang_North_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista de rua dos grandes edifícios comerciais e vitrines eletrônicas de Huaqiang Norte.",
+          "caption_pt": "Eixo comercial da Avenida Huaqiang Norte em Futian, Shenzhen.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GD-004-04",
+          "type": "gallery",
+          "author": "MISZIE BEI WANGUIM",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Metro_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E6%8C%AF%E8%8F%AF%E8%B7%AF_Zhenhua_Road_%E6%9C%89%E8%B0%B7%E9%9B%BB%E5%AD%90%E5%B8%82%E5%A0%B4_Electronics_Market_night_February_2024_R12S.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Metro_%E7%A6%8F%E7%94%B0_Futian_%E8%8F%AF%E5%BC%B7%E5%8C%97_Huaqiang_North_%E6%8C%AF%E8%8F%AF%E8%B7%AF_Zhenhua_Road_%E6%9C%89%E8%B0%B7%E9%9B%BB%E5%AD%90%E5%B8%82%E5%A0%B4_Electronics_Market_night_February_2024_R12S.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada iluminada noturna do mercado eletrônico na Zhenhua Road, Huaqiangbei, em fevereiro.",
+          "caption_pt": "Atmosfera noturna de fevereiro em galeria de eletrônicos na Zhenhua Road (Huaqiangbei).",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto âncora no edifício SEG Plaza (赛格广场, 1002 Huaqiang North Rd, centro nevrálgico das bancas de componentes) via OpenStreetMap way/64896107 (WGS84).",
+        "[Fev/2027 · Ano-Novo Chinês] Impacto crítico no calendário: como o Ano-Novo Lunar de 2027 cai em 06/02/2027, quase todas as bancas atacadistas e de componentes de Huaqiangbei fecham na tarde da véspera e do 1º ao 3º/5º dia (~06/02–11/02), retomando parcialmente por volta do 6º dia (~12/02) e voltando a 100% perto do Festival das Lanternas (20/02). Planeje esta visita a partir da segunda metade de fevereiro.",
+        "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 1/2/3/7 (Estação Huaqiang Rd ou Huaqiang North) desde Futian; circulação direta sem filas (~0,1h). Total = 0,4 + 0,1 + 1,5 (mínimo) = 2,0h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · SEG Plaza, Huaqiangbei (way/64896107)",
+          "url": "https://www.openstreetmap.org/way/64896107",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "GD-005",
+      "coordinates": {
+        "latitude": 23.3944452,
+        "longitude": 113.4892430,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.5,
+        "waiting": 0.3,
+        "total": 3.3
+      },
+      "visit": {
+        "opening_hours": "Programa de turismo industrial seg–sex 09:00–18:00 (janelas fixas por agendamento; pausas possíveis em feriados e manutenção de linha)",
+        "foreign_visitor_access": "restricted",
+        "best_time": "Manhã ou início de tarde em dia útil após o feriado de Ano-Novo Chinês, confirmando vaga com passaporte pelo canal oficial ou Klook/Trip.com com >=24h de antecedência"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-005-01",
+          "type": "cover",
+          "author": "Ogidya",
+          "source_url": "https://commons.wikimedia.org/wiki/File:XPENG_P7_(Fully_Charged_2022).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/XPENG_P7_%28Fully_Charged_2022%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Sedã elétrico XPENG P7 em exposição demonstrando a linha automotiva fabricada pela montadora.",
+          "caption_pt": "Modelo XPENG P7 representativo da engenharia automotiva elétrica produzida pela marca em Guangzhou (imagem de veículo, sem fotos da fábrica na Commons).",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "GD-005-02",
+          "type": "gallery",
+          "author": "Ogidya",
+          "source_url": "https://commons.wikimedia.org/wiki/File:XPENG_P5_(Fully_Charged_2022).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/XPENG_P5_%28Fully_Charged_2022%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista frontal do veículo elétrico XPENG P5.",
+          "caption_pt": "Arquitetura de sensores ADAS em veículo elétrico da XPENG.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "GD-005-03",
+          "type": "gallery",
+          "author": "Mintzeqlaz 0519",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_Rainbow_Shopping_Mall_shop_%E5%B0%8F%E9%B5%AC_car_showroom_May_2023_Px3_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_Rainbow_Shopping_Mall_shop_%E5%B0%8F%E9%B5%AC_car_showroom_May_2023_Px3_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Showroom da XPENG em Guangdong apresentando modelos elétricos da marca.",
+          "caption_pt": "Showroom da XPENG em Guangdong (material visual complementar enquanto não há fotos públicas internas da planta de Huangpu na Commons).",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto de referência distrital em Sino-Singapore Guangzhou Knowledge City (中新广州知识城, distrito de Huangpu — área industrial onde fica o Portão A1 / Rua Pengxinghuan nº 1, sem polígono específico da fábrica no OSM) via OpenStreetMap node/9775135105 (WGS84).",
+        "[Estrangeiros & Reserva] Tour industrial oficial 'AI科技智造之旅' disponível mediante agendamento prévio mínimo de 1 dia pelo app/WeChat da XPENG ou via Klook/Trip.com com identificação nominal por passaporte e aprovação de acesso à portaria fabril ('restricted' por ser planta produtiva com controle industrial).",
+        "[Tempo] Knowledge City em Huangpu fica na periferia nordeste de Guangzhou (~1,5h ida e volta via Metrô Linha 14/21 ou carro desde o centro); credenciamento na portaria da fábrica ~0,3h. Total = 1,5 + 0,3 + 1,5 (mínimo) = 3,3h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Sino-Singapore Guangzhou Knowledge City (node/9775135105)",
+          "url": "https://www.openstreetmap.org/node/9775135105",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Huangpu District Government · XPENG Guangzhou Manufacturing Base Industrial Tourism",
+          "url": "https://www.hp.gov.cn/",
+          "publisher": "Huangpu District People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "GD-009",
+      "coordinates": {
+        "latitude": 23.11162412,
+        "longitude": 113.24564874,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.2,
+        "total": 1.7
+      },
+      "cost": {
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta entre 09:30 e 15:30 antes de caminhar pela vizinha Ilha Shamian"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-009-01",
+          "type": "cover",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Wenhua_Gongyuan_2024-01-15_16.03.57.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Guangzhou_Liwan_Wenhua_Gongyuan_2024-01-15_16.03.57.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Portão histórico do Parque Cultural de Guangzhou na Rua Xidi nº 37, sede do Museu das Treze Casas Comerciais.",
+          "caption_pt": "Acesso histórico ao Parque Cultural de Guangzhou (Liwan), no sítio original das Treze Feitorias de Cantão.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GD-009-02",
+          "type": "gallery",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_eighth_exhibition_hall.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Guangzhou_Cultural_Park_eighth_exhibition_hall.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhão histórico de exposições dentro do Parque Cultural de Guangzhou em Liwan.",
+          "caption_pt": "Pavilhões expositivos dos anos 1950 no Parque Cultural de Guangzhou, ao lado do edifício que abriga o museu.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-009-03",
+          "type": "gallery",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_seventh_exhibition_hall.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Guangzhou_Cultural_Park_seventh_exhibition_hall.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Sétimo pavilhão expositivo do complexo histórico do Parque Cultural de Guangzhou.",
+          "caption_pt": "Arquitetura modernista inicial do complexo cultural construído sobre a antiga zona portuária das Treze Casas.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-009-04",
+          "type": "gallery",
+          "author": "Wpcpey",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_Fountain_Plaza_2019.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Guangzhou_Cultural_Park_Fountain_Plaza_2019.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Praça da fonte no Parque Cultural de Guangzhou em fevereiro.",
+          "caption_pt": "Praça interna do complexo em fevereiro (sem fotos internas dedicadas do museu disponíveis na Commons).",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Museu das Treze Casas Comerciais de Cantão dentro do Parque Cultural de Guangzhou (37 Xidi 2nd Rd, Liwan) via Wikidata Q137396615 (WGS84).",
+        "[Operação & Estrangeiros] Entrada gratuita com reserva prévia nominal (WeChat do museu ou registro presencial com passaporte original no balcão/Trip.com); horário regular 09:00–17:00 (última entrada 16:30), fechado às segundas.",
+        "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 6/8 (Estação Cultural Park) desde o centro de Guangzhou; triagem/passaporte ~0,2h. Total = 0,5 + 0,2 + 1,0 (mínimo) = 1,7h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Guangzhou Thirteen Hongs Museum (Q137396615)",
+          "url": "https://www.wikidata.org/wiki/Q137396615",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Trip.com · Thirteen Hongs Museum Hours & Foreign Passport Entry",
+          "url": "https://www.trip.com/",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "GD-810",
+      "coordinates": {
+        "latitude": 22.775,
+        "longitude": 113.93908333,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.4,
+        "waiting": 0.4,
+        "total": 4.3
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-810-01",
+          "type": "cover",
+          "author": "I am smiling",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Science_%26_Technology_Museum.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Shenzhen_Science_%26_Technology_Museum.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Exterior metálico curvo projetado por Zaha Hadid Architects do novo Museu de Ciência e Tecnologia de Shenzhen em Guangming.",
+          "caption_pt": "Volume futurista da nova sede em Guangming — um dos principais museus de ciência inaugurados na década.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GD-810-02",
+          "type": "gallery",
+          "author": "GuoaMeni KammueDu",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E5%8D%80_Guangming_%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%B8%E6%8A%80%E8%A1%93%E9%A4%A8_Shenzhen_Science_%26_Technology_Museum_name_sign_n_gray_facade_May_2025_R12S.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E5%8D%80_Guangming_%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%B8%E6%8A%80%E8%A1%93%E9%A4%A8_Shenzhen_Science_%26_Technology_Museum_name_sign_n_gray_facade_May_2025_R12S.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada metálica cinza e totem de identificação do Museu de Ciência e Tecnologia de Shenzhen em Guangming.",
+          "caption_pt": "Revestimento em aço inoxidável e acessos públicos em Guangming.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-810-03",
+          "type": "gallery",
+          "author": "Lhzss8",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E4%B8%9C%E4%BE%A7.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E4%B8%9C%E4%BE%A7.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Elevação leste e passarela de acesso ao Museu de Ciência e Tecnologia de Shenzhen.",
+          "caption_pt": "Conexão elevada com a estação de metrô Guangming (Linha 6) no lado leste do edifício.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-810-04",
+          "type": "gallery",
+          "author": "Lhzss8",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E5%A4%A7%E5%8E%85.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E5%A4%A7%E5%8E%85.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Átrio monumental multipiso no interior do novo Museu de Ciência e Tecnologia de Shenzhen.",
+          "caption_pt": "Grande átrio central distribuindo galerias permanentes de computação, robótica e cosmos.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato da nova sede em Guangming (Zaha Hadid Architects) via Wikidata Q134578940 (WGS84).",
+        "[Tempo] Localizado no extremo noroeste de Shenzhen (~1,4h ida e volta via Metrô Linha 6 até Guangming, saídas C/D ligadas por passarela); fila de segurança e validação de ingresso/passaporte ~0,4h. Total = 1,4 + 0,4 + 2,5 (mínimo) = 4,3h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shenzhen Science & Technology Museum (Q134578940)",
+          "url": "https://www.wikidata.org/wiki/Q134578940",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "GD-811",
+      "coordinates": {
+        "latitude": 22.54837,
+        "longitude": 114.05702,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.25,
+        "total": 2.15
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-811-01",
+          "type": "cover",
+          "author": "Pathfinbird",
+          "source_url": "https://commons.wikimedia.org/wiki/File:MOCAUP,_Futian,_Shenzhen_-_20260702_-_Front.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MOCAUP%2C_Futian%2C_Shenzhen_-_20260702_-_Front.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Fachada envidraçada e exoesqueleto em treliça de aço do MOCAUP no Centro Cívico de Futian.",
+          "caption_pt": "Edifício unido de Arte Contemporânea e Planejamento Urbano projetado pela Coop Himmelb(l)au em Futian.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-811-02",
+          "type": "gallery",
+          "author": "Pathfinbird",
+          "source_url": "https://commons.wikimedia.org/wiki/File:MOCAUP,_Futian,_Shenzhen_-_20260702_-_Stairs.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MOCAUP%2C_Futian%2C_Shenzhen_-_20260702_-_Stairs.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Átrio interno com escadaria escultural e a 'Nuvem' metálica suspensa dentro do MOCAUP.",
+          "caption_pt": "Estrutura interna da 'Nuvem' metálica e circulações verticais de grande vão livre.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-811-03",
+          "type": "gallery",
+          "author": "Timeahfurm002",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Futian_Fuzhong_Road_MOCAPE_Museum_of_Contemporary_Art_%26_Planning_Exhibition_facade_Sept_2017_IX1_03.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Futian_Fuzhong_Road_MOCAPE_Museum_of_Contemporary_Art_%26_Planning_Exhibition_facade_Sept_2017_IX1_03.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Perspectiva de rua a partir da Fuzhong 1st Road mostrando a extensão da fachada do MOCAPE.",
+          "caption_pt": "Fachada desconstrutivista no eixo cultural do Centro Cívico de Shenzhen.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GD-811-04",
+          "type": "gallery",
+          "author": "Renek78",
+          "source_url": "https://commons.wikimedia.org/wiki/File:01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Praça frontal e acesso público ao Museu de Arte Contemporânea e Planejamento Urbano em 2025.",
+          "caption_pt": "Entorno da praça cívica em Futian ao lado da Estação Children's Palace.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do MOCAUP / MOCAPE no Centro Cívico de Futian via Wikidata Q17498976 (WGS84).",
+        "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 3/4 (Estação Children's Palace / Civic Center); controle nominal por reserva/passaporte e segurança ~0,25h. Total = 0,4 + 0,25 + 1,5 (mínimo) = 2,15h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Museum of Contemporary Art and Planning Exhibition (Q17498976)",
+          "url": "https://www.wikidata.org/wiki/Q17498976",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "GD-812",
+      "coordinates": {
+        "latitude": 23.10341,
+        "longitude": 113.23524,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.25,
+        "total": 3.35
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GD-812-01",
+          "type": "cover",
+          "author": "YikyuenG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center,_Liwan_District,_Guangzhou.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center%2C_Liwan_District%2C_Guangzhou.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista noturna iluminada do Centro de Arte da Grande Baía de Bai'etan às margens do Rio das Pérolas em Liwan.",
+          "caption_pt": "Complexo em cantiléver de Bai'etan reunindo os museus de Arte, Patrimônio Imaterial e Literatura de Guangdong.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GD-812-02",
+          "type": "gallery",
+          "author": "YikyuenG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bai%27e_Tan_Road_S._and_The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center,_Liwan_District,_Guangzhou-0.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bai%27e_Tan_Road_S._and_The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center%2C_Liwan_District%2C_Guangzhou-0.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Avenida Bai'etan Sul e fachada frontal do Centro de Arte da Grande Baía em Liwan, Guangzhou.",
+          "caption_pt": "Escala urbana do complexo cultural à beira do Rio das Pérolas (janeiro de 2026).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GD-812-03",
+          "type": "gallery",
+          "author": "中少",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bai%27etan_Greater_Bay_Area_Art_Center_Interior_20240815-01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bai%27etan_Greater_Bay_Area_Art_Center_Interior_20240815-01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão interno de pé-direito amplo e forro escultórico no Centro de Arte de Bai'etan.",
+          "caption_pt": "Circulação interna integrando as alas de arte contemporânea e exposições regionais.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GD-812-04",
+          "type": "gallery",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Sheng_Feiwuzhi_Wenhuayichan_Guan_2024-06-16_16.04.00.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Guangdong_Sheng_Feiwuzhi_Wenhuayichan_Guan_2024-06-16_16.04.00.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada da ala do Museu do Patrimônio Cultural Imaterial de Guangdong dentro do complexo de Bai'etan.",
+          "caption_pt": "Ala dedicada ao patrimônio cultural imaterial cantones e chaoshan no conjunto de Bai'etan.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Centro de Arte da Grande Baía de Bai'etan em Liwan, Guangzhou via Wikidata Q122801045 (WGS84).",
+        "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 1/11 (Estação Fangcun) desde o centro de Guangzhou; segurança e validação de ingresso/passaporte nos três museus ~0,25h. Total = 0,6 + 0,25 + 2,5 (mínimo) = 3,35h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Bai'etan Greater Bay Area Art Center (Q122801045)",
+          "url": "https://www.wikidata.org/wiki/Q122801045",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "GD-813",
+      "coordinates": {
+        "latitude": 22.837909,
+        "longitude": 113.250126,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.6,
+        "waiting": 0.2,
+        "total": 4.3
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GD-813-01",
+          "type": "cover",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.03.07.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.03.07.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhões clássicos de estilo Lingnan refletidos no espelho d'água do Jardim Qinghui em Shunde.",
+          "caption_pt": "Jardim Qinghui (Shunde, Foshan), um dos quatro grandes jardins clássicos históricos de Guangdong.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-813-02",
+          "type": "gallery",
+          "author": "古海岸遗址",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.12.39.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.12.39.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vitrais coloridos 'Manzhou' tradicionais e corredor coberto do Jardim Qinghui em Shunde.",
+          "caption_pt": "Janelas de vidro colorido importado de estilo Lingnan (满洲窗) preservadas no Jardim Qinghui.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-813-03",
+          "type": "gallery",
+          "author": "EditQ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qinghui_Garden_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Qinghui_Garden_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pórtico histórico de acesso e arquitetura Lingnan do Jardim Qinghui em março.",
+          "caption_pt": "Entrada do conjunto residencial e paisagístico Qinghui em Daliang, Shunde (março de 2023).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GD-813-04",
+          "type": "gallery",
+          "author": "Lau Hau Yatyue Tiger",
+          "source_url": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E8%8F%AF%E8%93%8B%E8%B7%AF_Huagai_Road_Pedestrian_Street_%E9%A3%9F%E5%93%81_snack_nut_food_shop_January_2024_R12S_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E8%8F%AF%E8%93%8B%E8%B7%AF_Huagai_Road_Pedestrian_Street_%E9%A3%9F%E5%93%81_snack_nut_food_shop_January_2024_R12S_01.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Comércio tradicional de doces e especialidades de Shunde no calçadão da Rua Huagai no inverno.",
+          "caption_pt": "Rua de pedestres Huagai colada ao Jardim Qinghui, centro histórico da gastronomia de Shunde.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Jardim Qinghui (23 Qinghui Rd, Daliang, Shunde, Foshan) via Wikidata Q13649239 (WGS84; o Museu da Gastronomia de Shunde fica na área central de Daliang próximo ao Parque Shunfengshan, sem entrada própria no Wikidata/OSM).",
+        "[Tempo] Deslocamento de ~1,6h ida e volta via Metrô Foshan Linha 3 (Estação Daliang Zhonglou) a partir de Guangzhou Sul/centro; fila de bilheteria (~15 CNY) e passaporte ~0,2h. Total = 1,6 + 0,2 + 2,5 (mínimo) = 4,3h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Qinghui Garden (Q13649239)",
+          "url": "https://www.wikidata.org/wiki/Q13649239",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    }
+  ]
+}

@@ -35,8 +35,8 @@
     "jilin-city"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.8354023,
+    "longitude": 126.5442269,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,17 +51,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Orla pública aberta 24h diariamente; formação e persistência de geada wusong ocorre tipicamente entre o amanhecer e ~10:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "O município aponta a segunda metade de dezembro e janeiro como período preferencial. Em fevereiro, só considerar com previsão local favorável."
     ],
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-005-01",
+      "type": "cover",
+      "author": "阳之下光",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Geada cristalizada (wusong) nos salgueiros às margens do Rio Songhua em Jilin",
+      "caption_pt": "Fenômeno invernal de escarcha (rime) sobre árvores marginais do Rio Songhua em janeiro na cidade de Jilin",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-005-02",
+      "type": "gallery",
+      "author": "Jacky Lee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87_Frosty_Pines_in_Jilin_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/%E5%90%89%E6%9E%97%E9%9B%BE%E5%87%87_Frosty_Pines_in_Jilin_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pinheiros cobertos por espessa camada de gelo e geada na orla de Jilin",
+      "caption_pt": "Cristais de geada sobre coníferas ao amanhecer de janeiro junto ao Rio Songhua",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-005-03",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E6%9E%97%E5%B8%82%E6%9D%BE%E6%B1%9F%E8%B7%AF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%E5%90%89%E6%9E%97%E5%B8%82%E6%9D%BE%E6%B1%9F%E8%B7%AF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Avenida Songjiang (Songjiang Road) acompanhando o Rio Songhua em Jilin City",
+      "caption_pt": "Orla urbana da Rua Songjiang usada para observar a geada matinal de inverno (vista fora da temporada de neve)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "请问雾凇几月份看最好啊？",
@@ -114,13 +157,24 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Songjiang Middle Road, Jilin City",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%9D%BE%E6%B1%9F%E4%B8%AD%E8%B7%AF%20%E5%90%89%E6%9E%97%E5%B8%82&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Trata-se da margem urbana de Jilin, distinta da excursão à ilha Wusong. Conferir previsão local e trechos públicos desimpedidos. Permanecer nas vias de pedestres.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 representativa do calçadão urbano de Songjiang Middle Road (OSM way/718633132), gratuito e sem restrição de acesso. Conjunto fotográfico 100% disjunto de JL-822."
   ],
   "active": true
 }

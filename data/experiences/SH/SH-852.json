@@ -35,8 +35,8 @@
     "Xangai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.24621,
+    "longitude": 121.48654,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.15,
+    "total": 1.65
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-852-01",
+      "type": "cover",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/China_Securities_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada neoclássica do Museu de Valores Mobiliários da China no antigo Astor House Hotel em Hongkou.",
+      "caption_pt": "Antigo Hotel Pujiang / Astor House (1846), hoje sede do Museu de Valores Mobiliários junto à Ponte Waibaidu.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-852-02",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/China_Securities_Museum_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico histórico e detalhe de fachada do Museu de Valores Mobiliários na Rua Huangpu.",
+      "caption_pt": "Entrada monumental na esquina da Rua Huangpu com a orla do Suzhou Creek.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-852-03",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/China_Securities_Museum_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão interno de exposições do Museu de Valores Mobiliários da China no antigo Peacock Hall.",
+      "caption_pt": "Salão histórico restaurado ligado à reabertura da Bolsa de Valores de Xangai em 1990.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-852-04",
+      "type": "gallery",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astor_House_Hotel_(Shanghai)_20250501-1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Astor_House_Hotel_%28Shanghai%29_20250501-1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista de esquina do antigo Astor House Hotel restaurado em 2025.",
+      "caption_pt": "Volume neobarroco de esquina preservado no início do Bund Norte.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sse.com.cn/",
@@ -95,12 +152,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · China Securities Museum (Q97346932)",
+      "url": "https://www.wikidata.org/wiki/Q97346932",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Arqueologia Institucional (G3-B021). O prédio anexo em Pudong recebe apenas grupos; o edifício histórico da Huangpu Rd nº 15 é aberto a individuais."
+    "Campanha Museus Especializados & Arqueologia Institucional (G3-B021). O prédio anexo em Pudong recebe apenas grupos; o edifício histórico da Huangpu Rd nº 15 é aberto a individuais.",
+    "[Geolocalização] Ponto exato do Museu de Valores Mobiliários / antigo Astor House Hotel (15 Huangpu Rd) via Wikidata Q97346932, confirmado contra a Wikipedia em chinês (31.24623, 121.48656); nota de auditoria: o item Q877527 no Wikidata traz coordenada errônea ~900m ao sul.",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 10/12 (Estação Tiantong Rd ou International Cruise Terminal); entrada sem reserva prévia e registro rápido (~0,15h). Total = 0,5 + 0,15 + 1,0 (mínimo) = 1,65h."
   ],
   "active": true
 }

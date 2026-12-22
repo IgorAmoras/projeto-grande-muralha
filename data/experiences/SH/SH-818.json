@@ -36,8 +36,8 @@
     "Changning"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2109995,
+    "longitude": 121.4121438,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.15,
+    "total": 3.95
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,13 +94,36 @@
         "description",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "YuYinTang Livehouse (851 Kaixuan Rd) — OpenStreetMap Node 4476495995",
+      "url": "https://www.openstreetmap.org/node/4476495995",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Yuyintang Livehouse — schedule & venue",
+      "url": "https://www.yuyintanglivehouse.com/",
+      "publisher": "Yuyintang",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Conferir no ingresso qual das duas sedes em Changning recebe o show: Kaixuan Rd 851 (Linha 3/4 West Yan'an Rd saída 2) ou Yuyintang Park, 1398 Yuyuan Rd B1-02 (Linha 2/3/4 Zhongshan Park saída 5).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 verificadas via OSM: casa clássica Yuyintang na Kaixuan Rd 851 (node/4476495995: 31.2109995, 121.4121438; unidade YuYinTang Park próxima ao Zhongshan Park em node/11245410915: 31.2210974, 121.4175216). Conferir em qual das duas casas ocorre o show (site em inglês yuyintanglivehouse.com e Resident Advisor ra.co). Sem fotos verificadas no Wikimedia Commons até 2026-12-21.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 3/4/10 Hongqiao Rd ou Linha 2 Zhongshan Park); waiting=0.15h; total=3.95h sobre recommended=3h."
   ],
   "active": true
 }

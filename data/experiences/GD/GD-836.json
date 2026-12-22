@@ -35,8 +35,8 @@
     "artesanato"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.12984,
+    "longitude": 113.240107,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.5,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
@@ -68,13 +68,13 @@
       "Fevereiro ameno em Guangzhou; altíssima procura durante o Ano Novo Chinês pede reserva 1–3 dias antes."
     ],
     "best_time": "Manhã logo às 09:00 entre quarta e sexta-feira diretamente da estação Chenjiaci (Linhas 1 e 8)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-836-01",
+      "type": "cover",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Ancestral_Hall_2025.06_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Chen_Clan_Ancestral_Hall_2025.06_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio principal e telhados ornamentados com cerâmica Shiwan no Salão Ancestral Chen",
+      "caption_pt": "Arquitetura Lingnan do Salão Ancestral Chen (1894) com cumeeiras policromadas em cerâmica.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-836-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251227_Guangdong_Minjian_Gongyi_Bowuguan_(164052).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/20251227_Guangdong_Minjian_Gongyi_Bowuguan_%28164052%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada cerimonial de entrada do Museu de Arte Popular de Guangdong em dezembro",
+      "caption_pt": "Frontispício do Salão Ancestral Chen e fachadas em tijolo azul cinzelado vistas em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-836-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251227_Guangdong_Minjian_Gongyi_Bowuguan_(165206).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/20251227_Guangdong_Minjian_Gongyi_Bowuguan_%28165206%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões internos e pátios integrados às galerias de artesanato cantonês",
+      "caption_pt": "Pátios internos e galerias abrigando o Museu de Arte Popular de Guangdong.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-836-04",
+      "type": "gallery",
+      "author": "Chinatravelsavvy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Academy_Wall_Carving.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Chen_Clan_Academy_Wall_Carving.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe de alto-relevo esculpido em alvenaria histórica nas paredes do Salão Ancestral Chen",
+      "caption_pt": "Minúcia de escultura tradicional Lingnan em alvenaria e estuque.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.lyriktrip.com/",
@@ -106,12 +163,35 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata — Chen Clan Academy (Q5090739)",
+      "url": "https://www.wikidata.org/wiki/Q5090739",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Chen Clan Ancestral Hall category",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chen_Clan_Ancestral_Hall",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Artesanato & Arquitetura Lingnan (G3-B031)."
+    "Campanha Artesanato & Arquitetura Lingnan (G3-B031).",
+    "Coordenadas WGS84 (23.12984, 113.240107 · Wikidata Q5090739) apontam diretamente para o complexo do Salão Ancestral Chen / Museu de Arte Popular de Guangdong (陈家祠), em Liwan, Guangzhou.",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Guangzhou diretamente até a estação Chenjiaci (Linhas 1 e 8) + ~0.5h para inspeção de segurança, validação de reserva/passaporte e fluxo de visitantes (maior em fevereiro durante o Ano Novo Chinês) + 1.5h mínimo (total >= 2.5h)."
   ],
   "active": true
 }

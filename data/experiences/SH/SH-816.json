@@ -36,8 +36,8 @@
     "Xuhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.173274,
+    "longitude": 121.458473,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.15,
+    "total": 5.05
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "West Bund Museum: terça a domingo, 11h às 18h (última entrada 17h); TANK Shanghai: terça a sexta 12h às 18h, sáb–dom 10h às 18h (última entrada 17h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": "https://www.wbmshanghai.com/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-816-img-01",
+      "type": "cover",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:West_Bund_Museum,_Shanghai,_Jun_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/West_Bund_Museum%2C_Shanghai%2C_Jun_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal do Museu West Bund projetado por David Chipperfield",
+      "caption_pt": "Museu West Bund (parceria Centre Pompidou), obra de David Chipperfield na Avenida Longteng.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-816-img-02",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Appearance_of_west_bund_museum_shanghai,_June_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em vidro fosco e esplanada ribeirinha do Museu West Bund",
+      "caption_pt": "Volumes rotacionados ao longo do calçadão de West Bund em Xuhui.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-816-img-03",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai,Jul_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Tank_Shanghai%2CJul_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tanque de combustível de aviação convertido no complexo TANK Shanghai",
+      "caption_pt": "Antigo tanque cilíndrico nº 3 de combustível aeronáutico integrado ao TANK Shanghai.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-816-img-04",
+      "type": "gallery",
+      "author": "Tigerzeng",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tank_Shanghai_20210209_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões brancos dos tanques industriais no parque de West Bund em fevereiro",
+      "caption_pt": "Conjunto de tanques industriais reconvertidos em galerias no mês de fevereiro (09/02/2021).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.wbmshanghai.com/",
@@ -110,13 +167,37 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "West Bund Museum (Q85852944) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q85852944",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "West Bund Museum — visitor info",
+      "url": "https://www.wbmshanghai.com/",
+      "publisher": "West Bund Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereços: West Bund Museum (2600 Longteng Ave) e TANK Shanghai (2380 Longteng Ave), Xuhui. Parque externo gratuito; exposições internas pagas conforme programação (~70–120 CNY por instituição).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada principal no West Bund Museum (Q85852944; TANK Shanghai Q97395464 fica ~720 m ao sul na mesma orla: 31.16682, 121.45966). Ambos fecham às segundas; compra de ingressos presencial no balcão aceita passaporte físico e cartões/Alipay/WeChat. Metrô Linha 11 Yunjin Rd.",
+    "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 11 Yunjin Rd + caminhada entre prédios); waiting=0.15h; total=5.05h sobre recommended=4h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Xicheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.93939,
+    "longitude": 116.33794,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.15,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-828-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beijing_Exhibition_Center_%2820180130133602%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Exhibition_Center_(20180130133602).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada e praça do Centro de Exposições de Pequim em janeiro de 2018",
+      "caption_pt": "Conjunto arquitetônico soviético de 1954 no inverno (30/01/2018)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-828-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Central_dome_of_Beijing_Exhibition_Center_%2820171015144830%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Central_dome_of_Beijing_Exhibition_Center_(20171015144830).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pináculo e cúpula central em estilo classicista stalinista com estrela vermelha",
+      "caption_pt": "Cúpula central e pináculo com estrela vermelha (15/10/2017)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-828-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Entrance_of_Moscow_Restaurant_%2820240419144551%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Moscow_Restaurant_(20240419144551).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada monumental do Restaurante Moscou ('Lao Mo') na ala oeste do complexo",
+      "caption_pt": "Entrada do histórico Restaurante Moscou / Lao Mo (19/04/2024)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-828-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Moscow_Restaurant_%2820100627170041%29.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_Restaurant_(20100627170041).JPG",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Restaurante Moscou na ala oeste do Centro de Exposições",
+      "caption_pt": "Fachada da ala do Restaurante Moscou (27/06/2010)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -97,13 +154,25 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q990603",
+      "title": "Beijing Exhibition Center (Q990603) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acesso às áreas públicas e fachada gratuito; exposições comerciais/especiais têm bilheteria própria via miniprograma 乐享北展; refeição no Restaurante Moscou tipicamente 150–250 CNY/pessoa.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84 no edifício principal (Q990603); ala do Restaurante Moscou em 39.9391, 116.336775 (Q10902409). Metrô Linha 4 Beijing Zoo (10 min a pé) ou Linhas 2/4/13 Xizhimen (10–15 min a pé).",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô a partir do centro); waiting=0.15h (eventual fila no Restaurante Moscou); total=2.75h sobre recommended=2h."
   ],
   "active": true
 }

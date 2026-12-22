@@ -36,8 +36,8 @@
     "daoli"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7684,
+    "longitude": 126.6171,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 1.65
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-821-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:27123-Harbin_(45478797662).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/27123-Harbin_%2845478797662%29.jpg",
+      "author": "xiquinhosilva from Cacau",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Fachada da Nova Sinagoga de Harbin (Museu de História e Cultura Judaica)",
+      "caption_pt": "Edifício de 1918–1921 na nº 162 da Jingwei Street (Daoli), sede do Museu de História e Cultura Judaica de Harbin.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:27024-Harbin_(44803960584).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/27024-Harbin_%2844803960584%29.jpg",
+      "author": "xiquinhosilva from Cacau",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista externa da Nova Sinagoga de Harbin em Daoli",
+      "caption_pt": "Conjunto arquitetônico preservado da comunidade judaica russo-manchuriana no centro histórico de Harbin.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:27034-Harbin_(39995547773).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/27034-Harbin_%2839995547773%29.jpg",
+      "author": "xiquinhosilva from Cacau",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Coroamento e cúpula da Nova Sinagoga de Harbin",
+      "caption_pt": "Detalhe da cúpula com estrela de Davi do prédio projetado por Joseph Yuryevich Levikin.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:27075-Harbin_(44615569375).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/27075-Harbin_%2844615569375%29.jpg",
+      "author": "xiquinhosilva from Cacau",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Interior e salão expositivo do Museu de História Judaica de Harbin",
+      "caption_pt": "Galeria interna documentando a presença e a organização comunitária judaica em Harbin entre 1900 e 1945.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/New_Synagogue_(Harbin)",
@@ -96,12 +153,36 @@
         "historical_context",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q65063324 — Harbin New Synagogue / Jewish Museum",
+      "url": "https://www.wikidata.org/wiki/Q65063324",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Harbin New Synagogue",
+      "url": "https://commons.wikimedia.org/wiki/Category:Harbin_New_Synagogue",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir eventual taxa simbólica (~0–20 CNY) e portar passaporte."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir eventual taxa simbólica (~0–20 CNY) e portar passaporte.",
+    "Geolocalização (WGS84, Wikidata Q65063324): Nova Sinagoga de Harbin / Museu de História e Cultura Judaica na Jingwei St nº 162, Daoli.",
+    "Histórico de fechamentos temporários para manutenção/reforma no edifício: manter availability='unverified' e reconfirmar reabertura na semana da visita em fev/2027.",
+    "Tempo estimado a partir do eixo central de Daoli (travel 0.4h ida e volta a pé/táxi curto + waiting 0.25h + dur. min 1.0h = 1.65h)."
   ],
   "active": true
 }

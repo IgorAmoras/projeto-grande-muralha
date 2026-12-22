@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.84162,
+    "longitude": 125.33702,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Inverno: árvores sem folhas revelam toda a geometria de tijolo vermelho e tubulações."
     ],
     "best_time": "Manhã ou início da tarde (para alcançar o museu interno antes das 15:30).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-813-01",
+      "type": "cover",
+      "author": "JacobLyu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:First_Workshop_of_Nanling_Water_Purification_Plant_20250306.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/First_Workshop_of_Nanling_Water_Purification_Plant_20250306.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Primeira oficina de purificação hidráulica da antiga Estação de Nanling (março)",
+      "caption_pt": "Edifício histórico da planta de tratamento de água preservado no Parque Ecológico Cultural da Água de Changchun (6 de março)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-813-02",
+      "type": "gallery",
+      "author": "JacobLyu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_Gate_of_Changchun_Culture_of_Water_Ecology_Park_20260306.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/South_Gate_of_Changchun_Culture_of_Water_Ecology_Park_20260306.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão sul do Parque Ecológico Cultural da Água em Changchun",
+      "caption_pt": "Acesso principal ao parque industrial reconvertido da antiga Estação de Tratamento de Nanling",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-813-03",
+      "type": "gallery",
+      "author": "JacobLyu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_Sedimentation_Tank_of_Nanling_Water_Purification_Plant_20260306.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/South_Sedimentation_Tank_of_Nanling_Water_Purification_Plant_20260306.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tanque de decantação a céu aberto da Estação de Água de Nanling",
+      "caption_pt": "Tanques de sedimentação integrados à paisagem do parque patrimonial em início de março",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,12 +138,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nanling Water Purification Plant — Wikidata Q142371903",
+      "url": "https://www.wikidata.org/wiki/Q142371903",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Acesso pelo Metrô Linha 4 Estação Gongping Road."
+    "Campanha I Manchúria Industrial (G3-B002). Acesso pelo Metrô Linha 4 Estação Gongping Road.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata da antiga Estação de Água de Nanling (Wikidata Q142371903). Fotografias registradas em 6 de março documentam fielmente a paisagem de transição inverno–primavera."
   ],
   "active": true
 }

@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (01/11–31/03): 08:00–16:00 (última entrada 16:00); verão (01/04–31/10): 08:00–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
+      "Horário reduzido de inverno até 16:00 durante toda a janela fevereiro–março de 2027; reserva nominal obrigatória abre 5 dias antes com suporte explícito a Passaporte."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã às 08:30–10:30 após agendar online com número de passaporte (evitando o corte precoce das 16:00 no inverno).",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Memorial da Revolução de Yan’an, fotografado em outubro de 2023.",
       "caption_pt": "Memorial da Revolução de Yan’an, fotografado em outubro de 2023.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-008-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esplanada frontal monumental do Memorial Revolucionário de Yan'an",
+      "caption_pt": "Praça cerimonial e arquitetura central do Memorial Revolucionário de Yan'an (2019) · foto: Liuxingy",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-008-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%8F%8A%E5%85%B6%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%9B%95%E5%83%8F_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%8F%8A%E5%85%B6%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%9B%95%E5%83%8F_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estátua monumental na entrada do Memorial Revolucionário de Yan'an no distrito Baota",
+      "caption_pt": "Fachada do Memorial Revolucionário de Yan'an em Baota · foto: Liuxingy",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-008-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico de acesso às galerias principais do Memorial de Yan'an",
+      "caption_pt": "Acessos colunados e fachadas laterais do Memorial de Yan'an · foto: Liuxingy",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-008-05",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%8F%8A%E5%85%B6%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%9B%95%E5%83%8F_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E5%AE%9D%E5%A1%94_%E5%BB%B6%E5%AE%89%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%8F%8A%E5%85%B6%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E9%9B%95%E5%83%8F_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Enquadramento geral da esplanada com o edifício principal em Yan'an",
+      "caption_pt": "Eixo cívico completo do Memorial Revolucionário de Yan'an · foto: Liuxingy",
+      "season": "outono",
       "verified": true
     }
   ],
@@ -146,6 +202,18 @@
         "coordinates"
       ],
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "延安革命纪念馆实名预约须知（免费开放、冬季08:00-16:00、明确支持护照线上预约）",
+      "url": "https://www.yagmjng.com/",
+      "publisher": "Memorial Revolucionário de Yan'an",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -153,7 +221,8 @@
   "notes": [
     "A mostra sobre Edgar Snow mencionada em julho de 2026 era uma previsão. Confirmar a sede, a rotação das peças, horário e protocolo para passaporte. As fontes descrevem a memória institucional chinesa.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado."
+    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado.",
+    "Regras oficiais confirmam entrada gratuita com agendamento nominal prévio (até 5 dias de antecedência) aceitando expressamente Passaporte Estrangeiro ou Cartão de Residência Permanente de Estrangeiro; portar passaporte físico para verificação na catraca/equipe."
   ],
   "active": true
 }

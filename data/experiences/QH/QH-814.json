@@ -36,8 +36,8 @@
     "gelo desértico"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.6188035,
+    "longitude": 93.7506952,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,28 +52,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 0,
+    "minimum": 40,
     "maximum": 90,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Aberto no inverno (diurno; dependente de avisos de nevasca na G315)",
+    "opening_hours": "Diurno ~08:30–17:30/19:30 conforme luminosidade de inverno; lagoas superficiais parcialmente congeladas em fevereiro",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): baixíssima temporada com tarifas reduzidas (~30 CNY ou campanhas sazonais de isenção); frio extremo e risco de fechamento súbito da G315 por nevasca."
     ],
     "best_time": "Manhã clara em Dachaidan seguida de luz tardia em Wusute (requer carro com motorista experiente em inverno)",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "QH-814-01",
+      "type": "cover",
+      "author": "Daniel Eriksson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dachaidamu_Lake_2018-08-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dachaidamu_Lake_2018-08-01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Lago salino e cristalizações minerais em Dachaidan (Haixi), próximo ao corredor da G315",
+      "caption_pt": "Bacia evaporítica de alta salinidade na borda norte do Planalto Qinghai–Tibete",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-814-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%9F%B4%E6%97%A6_%E6%B0%B4%E4%B8%8A%E9%9B%85%E4%B8%B9%E9%99%84%E8%BF%91315%E5%9B%BD%E9%81%93%E4%B8%8A%E7%9A%84%E6%B2%99%E5%B0%98%E6%9A%B4_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%A4%A7%E6%9F%B4%E6%97%A6_%E6%B0%B4%E4%B8%8A%E9%9B%85%E4%B8%B9%E9%99%84%E8%BF%91315%E5%9B%BD%E9%81%93%E4%B8%8A%E7%9A%84%E6%B2%99%E5%B0%98%E6%9A%B4_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tempestade de poeira sobre a rodovia G315 próxima aos Yardangs Aquáticos de Wusute (ago. 2024)",
+      "caption_pt": "Evidência direta da instabilidade eólica severa no deserto de Qaidam ao planejar trajetos",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-814-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%9F%B4%E6%97%A6_%E6%B0%B4%E4%B8%8A%E9%9B%85%E4%B8%B9%E9%99%84%E8%BF%91315%E5%9B%BD%E9%81%93%E4%B8%8A%E7%9A%84%E6%B2%99%E5%B0%98%E6%9A%B4_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E5%A4%A7%E6%9F%B4%E6%97%A6_%E6%B0%B4%E4%B8%8A%E9%9B%85%E4%B8%B9%E9%99%84%E8%BF%91315%E5%9B%BD%E9%81%93%E4%B8%8A%E7%9A%84%E6%B2%99%E5%B0%98%E6%9A%B4_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Horizonte árido varrido por vento de areia ao longo da rota desértica de Dachaidan (ago. 2024)",
+      "caption_pt": "Atenção às condições meteorológicas entre Golmud, Dachaidan e Wusute",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.wusuteyadan.com/",
@@ -94,12 +137,34 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 水上雅丹 海西",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B0%B4%E4%B8%8A%E9%9B%85%E4%B8%B9%20%E6%B5%B7%E8%A5%BF&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wusute Water Yardang & Dachaidan — operação de inverno e ônibus interno (~40 CNY)",
+      "url": "https://www.wusuteyadan.com/",
+      "publisher": "Wusute Park / Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). AVISO DE SEGURANÇA: a superfície congelada sobre salmoura rasas é enganosa e NÃO suporta peso humano; proibido caminhar sobre o gelo dos lagos."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). AVISO DE SEGURANÇA: a superfície congelada sobre salmoura rasas é enganosa e NÃO suporta peso humano; proibido caminhar sobre o gelo dos lagos.",
+    "Coordenada WGS84: parque dos Yardangs Aquáticos de Wusute no OSM way/1425045603 (37.6188035, 93.7506952); Lago Esmeralda de Dachaidan OSM node/8900384618 (37.8670181, 95.2641445)."
   ],
   "active": true
 }

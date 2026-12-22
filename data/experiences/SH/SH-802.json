@@ -48,9 +48,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.15,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
@@ -60,9 +60,9 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Horário de inverno (1º nov a 31 mar): terça a domingo, 10h às 17h30 (última entrada às 17h). Fechado às segundas, exceto feriados nacionais.",
+    "opening_hours": "Inverno (01/11–31/03): ter–qui 10:00–17:30 (entra até 16:30); sex–dom 10:00–20:00 (entra até 19:00); fecha às segundas",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": null,
     "reservation_url": null,
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -112,6 +112,48 @@
       "alt_pt": "Vista externa do Long Museum West Bund junto às estruturas de concreto",
       "caption_pt": "Estrutura em concreto do Long Museum West Bund · 01/05/2016",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-802-img-03",
+      "type": "gallery",
+      "author": "Supanut Arunoprayote",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_(II).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/20251129_Long_Museum_West_Bund_%28II%29.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Praça ribeirinha e volume brutalista de concreto do Long Museum West Bund",
+      "caption_pt": "Inserção urbana à beira do Huangpu em Xuhui Riverside (novembro de 2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-802-img-04",
+      "type": "gallery",
+      "author": "Fayhoo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_Meishuguan.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Long_Meishuguan.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada voltada para a Avenida Longteng do Long Museum West Bund",
+      "caption_pt": "Estruturas em abóbada guarda-chuva de concreto aparente projetadas por Liu Yichun (Atelier Deshaus).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-802-img-05",
+      "type": "gallery",
+      "author": "Shane Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Art_Museum_In_The_Setting_Sun_(120753261).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Art_Museum_In_The_Setting_Sun_%28120753261%29.jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Entardecer sobre a orla de West Bund diante do Long Museum",
+      "caption_pt": "Orla de Xuhui ao pôr do sol em frente ao antigo cais de carvão de Beipiao.",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -148,6 +190,17 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Long Museum — visiting hours & free first Tuesday",
+      "url": "https://www.thelongmuseum.org/",
+      "publisher": "Long Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -156,7 +209,9 @@
     "Endereço: 3398 Longteng Avenue, distrito de Xuhui (徐汇区龙腾大道3398号). Acesso por metrô Linhas 7 ou 12 até Longhua Middle Road (龙华中路站).",
     "Qualificação arquitetônica: embora seja obra contemporânea de 2014 (e não brutalismo histórico dos anos 1950–1970), o uso estrutural de concreto aparente moldado in loco em abóbadas autoportantes e a integração direta da infraestrutura de carvão de 1950 justificam a leitura neo-brutalista qualificada junto à categoria brutalism.",
     "Ingressos variam conforme as exposições temporárias em cartaz (faixa de referência 100 a 200 CNY; revalidar programação de fevereiro de 2027). Nota: o domínio oficial thelongmuseum.org recusou conexão direta durante a verificação de 21/12/2026; os horários de inverno foram cruzados via resumo oficial indexado e exigem reconfirmação antes da viagem.",
-    "Coordenadas WGS84 via Wikidata Q111896175, corroboradas pelo ponto GPS da foto de 29/11/2025 no Commons (31.186275, 121.459145)."
+    "Coordenadas WGS84 via Wikidata Q111896175, corroboradas pelo ponto GPS da foto de 29/11/2025 no Commons (31.186275, 121.459145).",
+    "Horário de inverno oficial (01/11–31/03) reduzido durante a semana até 17:30 (sextas a domingos estende até 20:00); primeira terça-feira do mês gratuita nas exposições regulares. Levar passaporte na recepção. Sem fotos isoladas no Commons especificamente do funil de carvão de Beipiao.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 7/12 Middle Longhua Rd); waiting=0.15h; total=3.45h sobre recommended=2.5h."
   ],
   "active": true
 }

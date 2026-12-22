@@ -32,39 +32,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 5.0,
+    "recommended": 8.0,
+    "deep_dive": 14.0
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.4,
+    "total": 5.4
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 120,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (01/dez–31/mar): bilheteria/entrada 08:30–15:00; últimos ônibus ecológicos saem às ~17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso, clima e funcionamento de inverno."
     ],
-    "best_time": null,
+    "best_time": "Chegar às 08:30 no Vale Shuangqiaogou (único com ônibus turístico integral até ~3.840 m) antes do fechamento da bilheteria às 15:00.",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,48 @@
       "alt_pt": "Siguniangshan",
       "caption_pt": "Siguniangshan",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-028-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Siguniang_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mount_Siguniang_2.jpg",
+      "author": "Johannes Böckh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cadeia nevada do Monte Siguniang no final de março em Xiaojin",
+      "caption_pt": "Registro de 29/03/2019 mostrando paredes graníticas cobertas de neve na divisa de Aba.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-028-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yaomei_Feng_Northface.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Yaomei_Feng_Northface.JPG",
+      "author": "Kogo",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "alt_pt": "Face norte nevada do pico Yaomei Feng (6.250 m) no maciço Siguniang",
+      "caption_pt": "Cume principal das Quatro Irmãs em região alpina de escalada técnica.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-028-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_Chengdu_skyline_with_a_view_of_Mount_Siguniang.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_Chengdu_skyline_with_a_view_of_Mount_Siguniang.jpg",
+      "author": "书剑飘零",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Silhueta do Monte Siguniang visível a mais de 170 km desde o horizonte de Chengdu",
+      "caption_pt": "Alinhamento atmosférico raro revelando o maciço alpino a partir da planície de Chengdu.",
+      "season": "Verão",
       "verified": true
     }
   ],
@@ -109,10 +151,36 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Parque Nacional Siguniangshan — tarifa inverno dez–mar (120 CNY Shuangqiaogou), portões 08:30–15:00 e reserva com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q1016455",
+      "publisher": "Abatourism / gosctour / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Mount Siguniang",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mount_Siguniang",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Tarifas de baixa temporada invernal (01/dez–31/mar): Vale Shuangqiaogou = 50 CNY entrada + 70 CNY ônibus = 120 CNY; Changpinggou = 50 + 20 CNY; Haizigou = 40 CNY (a pé). Reserva antecipada pelo Abatourism com passaporte.",
+    "Em fevereiro faz frio intenso (estrada pelo túnel Balangshan acima de 3.800 m pode exigir correntes em dias de nevada); travel=null pois envolve traslado regional desde Chengdu (~3,5–4,5h por trecho)."
+  ],
   "active": true
 }

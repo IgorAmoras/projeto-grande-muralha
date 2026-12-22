@@ -34,8 +34,8 @@
     "arte-contemporanea"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.16991,
+    "longitude": 121.45838,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -44,9 +44,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.0,
+    "total": 2.4
   },
   "cost": {
     "currency": "CNY",
@@ -64,14 +64,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Indisponível (pavilhão em West Bund encerrado); substituir pelo Fotografiska Shanghai (127 Guangfu Rd, aberto diariamente 10:30–23:00).",
+    "availability": "unavailable",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -79,7 +79,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-833-img-01",
+      "type": "cover",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_center_of_photography,main_entrance,June_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Shanghai_center_of_photography%2Cmain_entrance%2CJune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada histórica do antigo pavilhão SCoP em Longteng Avenue antes do fechamento",
+      "caption_pt": "Registro histórico do antigo Shanghai Center of Photography (SCoP) em West Bund (2020, encerrado).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-833-img-02",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Appearance_of_Shanghai_center_of_photography%EF%BC%8CJune_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Appearance_of_Shanghai_center_of_photography%EF%BC%8CJune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Volume curvo em concreto branco do antigo pavilhão do SCoP",
+      "caption_pt": "Arquitetura em concreto de Liu Yichun que abrigou o SCoP até a reurbanização de West Bund.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-833-img-03",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_the_Shanghai_center_of_photography%EF%BC%8CJune_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Inside_the_Shanghai_center_of_photography%EF%BC%8CJune_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria interna fotográfica durante operação histórica do SCoP",
+      "caption_pt": "Espaço expositivo interno (registro histórico de 2020).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-833-img-04",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_center_of_photography,_back_door%EF%BC%8CJune_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Shanghai_center_of_photography%2C_back_door%2C_June_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Jardim posterior e acesso pelos fundos do antigo pavilhão SCoP",
+      "caption_pt": "Relação com o parque linear de Xuhui West Bund em junho de 2020.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.westbund.com/",
@@ -93,13 +150,36 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Shanghai Center of Photography (Q97278261) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q97278261",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "SCoP closure in West Bund — The Art Newspaper / Observer",
+      "url": "https://www.theartnewspaper.com/",
+      "publisher": "The Art Newspaper",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "seasonality"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa típica ~40 CNY (varia conforme exposição em cartaz).",
-    "Candidato D-G2-026 promovido em G2-B35."
+    "Candidato D-G2-026 promovido em G2-B35.",
+    "ENCERRAMENTO CONFIRMADO (availability='unavailable'): o Shanghai Center of Photography (SCoP) fechou definitivamente sua sede no 2555-1 Longteng Ave em meio às desapropriações e reordenamento do West Bund (ArtAsiaPacific / Observer / The Art Newspaper). Para fotografia contemporânea em Xangai, ir ao Fotografiska Shanghai (127 Guangfu Rd, Riacho Suzhou, aberto diariamente 10:30–23:00).",
+    "Tempo estimado histórico (time_hours): travel=0.9h (ida e volta West Bund); waiting=0.0h; total=2.4h sobre recommended=1.5h."
   ],
   "active": true
 }

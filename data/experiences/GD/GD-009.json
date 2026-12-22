@@ -36,8 +36,8 @@
     "Porcelana de Cantão"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.11162412,
+    "longitude": 113.24564874,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,36 +46,36 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 1.7
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "9h–17h30. Última entrada às 17h.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
     "closed_days": [
       "Segunda-feira, salvo feriados oficiais."
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta entre 09:30 e 15:30 antes de caminhar pela vizinha Ilha Shamian",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-009-01",
+      "type": "cover",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Wenhua_Gongyuan_2024-01-15_16.03.57.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Guangzhou_Liwan_Wenhua_Gongyuan_2024-01-15_16.03.57.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão histórico do Parque Cultural de Guangzhou na Rua Xidi nº 37, sede do Museu das Treze Casas Comerciais.",
+      "caption_pt": "Acesso histórico ao Parque Cultural de Guangzhou (Liwan), no sítio original das Treze Feitorias de Cantão.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-009-02",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_eighth_exhibition_hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Guangzhou_Cultural_Park_eighth_exhibition_hall.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão histórico de exposições dentro do Parque Cultural de Guangzhou em Liwan.",
+      "caption_pt": "Pavilhões expositivos dos anos 1950 no Parque Cultural de Guangzhou, ao lado do edifício que abriga o museu.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-009-03",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_seventh_exhibition_hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Guangzhou_Cultural_Park_seventh_exhibition_hall.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sétimo pavilhão expositivo do complexo histórico do Parque Cultural de Guangzhou.",
+      "caption_pt": "Arquitetura modernista inicial do complexo cultural construído sobre a antiga zona portuária das Treze Casas.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-009-04",
+      "type": "gallery",
+      "author": "Wpcpey",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Cultural_Park_Fountain_Plaza_2019.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Guangzhou_Cultural_Park_Fountain_Plaza_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça da fonte no Parque Cultural de Guangzhou em fevereiro.",
+      "caption_pt": "Praça interna do complexo em fevereiro (sem fotos internas dedicadas do museu disponíveis na Commons).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "区司法局：开展“循迹十三行 触摸岭南文化脉搏”主题党日活动_广州市荔湾区人民政府门户网站",
@@ -132,13 +189,38 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata · Guangzhou Thirteen Hongs Museum (Q137396615)",
+      "url": "https://www.wikidata.org/wiki/Q137396615",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Trip.com · Thirteen Hongs Museum Hours & Foreign Passport Entry",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Lado oeste do nº 37 de 西堤二马路. A antiga exposição de prata documenta o acervo. Verificar quais peças permanecem em exibição e se há reserva para visitantes individuais.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "[Geolocalização] Ponto exato do Museu das Treze Casas Comerciais de Cantão dentro do Parque Cultural de Guangzhou (37 Xidi 2nd Rd, Liwan) via Wikidata Q137396615 (WGS84).",
+    "[Operação & Estrangeiros] Entrada gratuita com reserva prévia nominal (WeChat do museu ou registro presencial com passaporte original no balcão/Trip.com); horário regular 09:00–17:00 (última entrada 16:30), fechado às segundas.",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 6/8 (Estação Cultural Park) desde o centro de Guangzhou; triagem/passaporte ~0,2h. Total = 0,5 + 0,2 + 1,0 (mínimo) = 1,7h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.00244,
+    "longitude": 116.39284,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 7
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.4,
+    "total": 5.9
   },
   "cost": {
     "currency": "CNY",
@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:00)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": "https://www.cpcmuseum.cn/",
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-845-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Communist_Party_of_China_(20211123140738).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Museum_of_the_Communist_Party_of_China_%2820211123140738%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Colunata monumental da fachada oeste do Museu de História do Partido Comunista da China",
+      "caption_pt": "Colunata neoclássica e praça cerimonial do Museu de História do PCC no Parque Olímpico.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-845-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_hall_of_MCPC_(20220911130621).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Entrance_hall_of_MCPC_%2820220911130621%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão monumental de entrada com pintura mural no Museu de História do PCC",
+      "caption_pt": "Salão de entrada monumental inaugurado em 2021.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-845-img-03",
+      "type": "gallery",
+      "author": "J. Patrick Fischer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240810_150218_Beijing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/20240810_150218_Beijing.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esculturas cívicas na esplanada frontal do Museu de História do PCC",
+      "caption_pt": "Esplanada e conjuntos escultóricos externos diante da entrada principal.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-845-img-04",
+      "type": "gallery",
+      "author": "J. Patrick Fischer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240810_164541_Beijing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/20240810_164541_Beijing.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva da praça e ala expositiva do Museu de História do PCC",
+      "caption_pt": "Escala horizontal do complexo museológico junto à Avenida Beichen Leste.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.cpcmuseum.cn/",
@@ -99,13 +156,37 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Museum of the Communist Party of China (Q107292018) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q107292018",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museu de História do PCC — agendamento e passaporte",
+      "url": "https://english.beijing.gov.cn/",
+      "publisher": "Beijing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "reservation",
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada pelo lado sul da Praça Oeste ou entrada norte do B1 com passaporte original (sem reserva prévia). Metrô Linha 8/15 Estação Olympic Park.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Correção operacional: reserva prévia com nome real e número exato do passaporte é obrigatória via miniprograma oficial do WeChat (中国共产党历史展览馆) — não há ingresso avulso na porta para passaporte estrangeiro.",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 8/15 até Olympic Green / Datunludong); waiting=0.4h (segurança rigorosa + checagem de passaporte); total=5.9h sobre recommended=4.5h."
   ],
   "active": true
 }

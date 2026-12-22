@@ -32,39 +32,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 6.0,
+    "recommended": 10.0,
+    "deep_dive": 20.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 3.0,
+    "waiting": 1.0,
+    "total": 10.0
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 160,
+    "maximum": 370,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Portões e ônibus ecológicos de inverno ~07:00–16:00/17:00; Teleférico Jinding nº 2 ~07:00–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso, clima e funcionamento de inverno."
     ],
-    "best_time": null,
+    "best_time": "Subir com pernoite no topo (Leidongping ou Jinding) entre terça e quinta fora da semana do CNY, conferindo operação dos teleféricos e gelo na trilha.",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,48 @@
       "alt_pt": "Monte Emei",
       "caption_pt": "Monte Emei",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-016-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jinding.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jinding.jpg",
+      "author": "Zhou Yuji1028",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Santuário dourado no cume Jinding do Monte Emei coberto de neve em fevereiro",
+      "caption_pt": "Registro de 13/02/2022 ilustrando neve, gelo e nuvens esperados em meados de fevereiro no topo (3.077 m).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-016-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E4%B9%8B%E9%87%91%E9%A1%B6%E5%A4%A7%E6%AE%BF_03.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E4%B9%8B%E9%87%91%E9%A1%B6%E5%A4%A7%E6%AE%BF_03.jpg",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal do Cume Dourado (Jinding) no Monte Emei",
+      "caption_pt": "Complexo monástico de alta montanha na borda do precipício em dias de visibilidade limpa.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-016-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_scenery_of_the_Golden_Summit_of_Mount_Emei(Sichuan,_PRC).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_scenery_of_the_Golden_Summit_of_Mount_Emei%28Sichuan%2C_PRC%29.jpg",
+      "author": "ArcticFox Leaves",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama sobre o mar de nuvens visto do Cume Dourado do Monte Emei",
+      "caption_pt": "Paisagem subalpina e templos no cume acima da bacia de Sichuan.",
+      "season": "Outono",
       "verified": true
     }
   ],
@@ -109,10 +151,38 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Monte Emei — retomada de 160 CNY após 15/jan, transporte interno e reforma do Teleférico Jinding nº 1 (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q792635",
+      "publisher": "Sina / Leshan Gov / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Golden Summit of Mount Emei",
+      "url": "https://commons.wikimedia.org/wiki/Category:Golden_Summit_of_Mount_Emei",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "ATENÇÃO SAZONAL DE FEVEREIRO: A tarifa reduzida de inverno (110 CNY) vale apenas de 15/dez a 15/jan — em fevereiro retoma a tarifa integral de 160 CNY! Somar ônibus ecológico obrigatório (90 CNY ida e volta) e teleférico Jinding opcional (~65 subida / 55 descida).",
+    "Teleférico Jinding nº 1 (cabo grande) em reforma de longo prazo (previsão até 2027); circulação assegurada pelo Teleférico nº 2. Trilha e escadarias congeladas em fevereiro exigem crampons/grampos simples (bingzhua).",
+    "Tempo estimado a partir de Chengdu até o setor do parque (trem rápido ~1,5h por trecho + transporte interno até Leidongping): travel 3.0h ida e volta + waiting 1.0h filas de ônibus/teleférico + dur. min 6.0h = 10.0h (recomendável pernoitar na montanha para visita aprofundada)."
+  ],
   "active": true
 }

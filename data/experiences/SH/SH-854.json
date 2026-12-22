@@ -36,8 +36,8 @@
     "imprensa"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.279383,
+    "longitude": 121.5335177,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.2,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,12 +97,37 @@
         "cost",
         "seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Zhoujiazui Rd / Shuangyang Rd, Yangpu (node/9807862279)",
+      "url": "https://www.openstreetmap.org/node/9807862279",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Portal Oficial · China Modern Journalism and Publishing Museum — regras de reserva",
+      "url": "https://www.publishingmuseum.net/",
+      "publisher": "China Modern Journalism and Publishing Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Ideias & Museus Especializados (G3-B029)."
+    "Campanha Ideias & Museus Especializados (G3-B029).",
+    "[Geolocalização] Cruzamento de Zhoujiazui Rd / Shuangyang Rd em Yangpu (junto ao nº 3678 Zhoujiazui Rd) via OpenStreetMap node/9807862279 (nível de interseção; item Q109351897 sem P625).",
+    "[Reserva/Estrangeiros] Reserva gratuita nominal recomendada via site oficial (publishingmuseum.net) ou WeChat; segundo regra do museu, visitantes com passaporte que encontrarem restrição no preenchimento online podem comparecer com o documento físico original e solicitar auxílio da equipe na recepção caso haja vagas remanescentes no dia.",
+    "[Fotografia] Sem fotografias dedicadas do Museu de Imprensa e Publicação Moderna na Wikimedia Commons até dez/2026.",
+    "[Tempo] Deslocamento de ~0,9h ida e volta via Metrô Linha 12 (Estação Longchang Rd) desde o centro; conferência na recepção ~0,2h. Total = 0,9 + 0,2 + 2,0 (mínimo) = 3,1h."
   ],
   "active": true
 }

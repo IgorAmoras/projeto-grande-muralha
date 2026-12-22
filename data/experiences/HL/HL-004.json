@@ -33,8 +33,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.727506,
+    "longitude": 126.625768,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -43,9 +43,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -56,8 +56,10 @@
   "visit": {
     "environment": "indoor",
     "opening_hours": "8h30–17h, entrada até 16h30. Segundas abertas nas férias universitárias, salvo exceções de feriado.",
-    "closed_days": [],
-    "reservation_required": null,
+    "closed_days": [
+      "Véspera e dias 1–2 do Ano Novo Chinês (aprox. 05–07/02/2027); segundas fora do período de férias"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
@@ -66,9 +68,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -76,7 +78,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-004-01",
+      "type": "cover",
+      "author": "Camelliora",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Institute_of_Technology_Aviation_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Harbin_Institute_of_Technology_Aviation_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Museu Aeroespacial da HIT com aeronaves históricas em exposição ao ar livre",
+      "caption_pt": "Pavilhão aeroespacial da Harbin Institute of Technology com acervo aeronáutico externo.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "HL-004-02",
+      "type": "gallery",
+      "author": "TowerCard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B7%A5%E5%A4%A7%E8%88%AA%E5%A4%A9%E9%A6%86_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E5%93%88%E5%B7%A5%E5%A4%A7%E8%88%AA%E5%A4%A9%E9%A6%86_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício do Museu Espacial da HIT e pátio frontal de foguetes em Harbin",
+      "caption_pt": "Entrada do Museu Espacial no Parque Científico da HIT com modelos externos de lançadores.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-004-03",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201907_Harbin_Institute_of_Technology_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/201907_Harbin_Institute_of_Technology_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício monumental da Harbin Institute of Technology",
+      "caption_pt": "Arquitetura institucional da Harbin Institute of Technology, berço da engenharia espacial chinesa.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "哈工大博物馆、航天馆常见问题解答",
@@ -123,13 +168,27 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "Wikimedia Commons — 哈工大航天馆 geotagged photograph & HIT Aviation Museum",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B7%A5%E5%A4%A7%E8%88%AA%E5%A4%A9%E9%A6%86_-_panoramio.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Nas férias de inverno, reservar o acesso ao campus pelo WeChat oficial 哈尔滨工业大学, opção 校园参观预约, que aceita passaporte. O museu dispensa reserva individual adicional. Regra habitual de fechamento na véspera e nos dois primeiros dias do ano lunar. Confirmar calendário acadêmico.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenadas WGS84 (45.727506, 126.625768) extraídas diretamente do geotag verificável do arquivo Commons do Museu Espacial da HIT no Parque Científico (Hexing Rd), distinto do campus central histórico (Q632558).",
+    "Diferenciação de acervos: este registro é o Museu Aeroespacial (航天馆, campus Parque Científico); o Museu Histórico da HIT fica fora do campus em 59 Gongsi St (HL-823 / HL-833).",
+    "time_hours: estimativa editorial considerando ~0.5h de deslocamento urbano em Harbin até Parque Científico HIT/Hexing Rd + ~0.25h de validação de passaporte e reserva de campus no portão + 1.0h mínimo nas galerias espaciais (total >= 1.75h)."
   ],
   "active": true
 }

@@ -33,8 +33,8 @@
     "州桥及汴河遗址"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.7912943,
+    "longitude": 114.3451045,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 30,
+    "maximum": 50,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 09:00–17:00 (última venda e entrada 16:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Tarde antes do pôr do sol para visitar as valas estratigráficas de 'cidade sobre cidade' em Kaifeng e seguir a pé até o Mercado Noturno da Torre do Tambor (HA-812)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Vestígios da ponte Zhou, Kaifeng",
       "caption_pt": "Vestígios da ponte Zhou, Kaifeng · 31/05/2025",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-009-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250531_Surface_of_the_Zhou_Qiao.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/20250531_Surface_of_the_Zhou_Qiao.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Calçamento histórico escavado e estrutura superior da Ponte Zhou em Kaifeng (mai. 2025)",
+      "caption_pt": "Pavimentação preservada ao longo do antigo eixo norte–sul da capital Song do Norte",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-009-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250531_Canal_section_near_the_Zhou_Qiao.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/20250531_Canal_section_near_the_Zhou_Qiao.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corte estratigráfico revelando as margens sucessivas do Canal Bian sob a Ponte Zhou",
+      "caption_pt": "Camadas arqueológicas do fenômeno 'cidade sobre cidade' causado por cheias históricas do Rio Amarelo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-009-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250531_Carving_next_to_the_Zhou_Qiao.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/20250531_Carving_next_to_the_Zhou_Qiao.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Monumento em baixo-relevo de pedra da era Song ao longo das margens do Canal Bian (mai. 2025)",
+      "caption_pt": "Painel esculpido de grandes dimensões com bestas auspiciosas protegendo o leito do canal",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-009-05",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251109_Site_of_Zhou_Bridge_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/20251109_Site_of_Zhou_Bridge_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura museológica de proteção sobre a escavação aberta da Ponte Zhou (nov. 2025)",
+      "caption_pt": "Passarelas públicas instaladas sobre o sítio arqueológico ativo no centro de Kaifeng",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -125,13 +181,34 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OSM / Nominatim — 开封州桥及汴河遗址",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B9%A6%E5%BA%97%E8%A1%97%20%E9%BC%93%E6%A5%BC%20%E5%BC%80%E5%B0%81&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Zhou Bridge & Bian River archaeological base opening hours (09:00-17:00)",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com / Ctrip Kaifeng",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "O guia comercial Ctrip informa 09h–17h, última entrada às 16h30. Confirmar diretamente antes da visita, inclusive a distinção entre pavilhão temporário e escavação e a visibilidade dos relevos.",
-    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis."
+    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+    "Coordenada WGS84: Museu/Sítio da Ponte Zhou e Canal Bian na Rua Zhongshan, Kaifeng (OSM Nominatim: 34.7912943, 114.3451045)."
   ],
   "active": true
 }

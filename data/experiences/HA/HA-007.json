@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 20,
+    "maximum": 20,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~08:30–17:30 (aberto o ano inteiro)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar próximo do meio-dia solar (~12:00–12:40) para observar na régua horizontal 'escala do céu' (liangtian chi) o funcionamento geométrico real do gnômon de Guo Shoujing (1276)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Observatório de Gaocheng, em Dengfeng",
       "caption_pt": "Observatório de Gaocheng, em Dengfeng · 11/06/2010",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-007-02",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory,_Dengfeng,_China_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory%2C_Dengfeng%2C_China_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Torre de tijolos e régua horizontal em pedra do Observatório de Gaocheng (1276 d.C.)",
+      "caption_pt": "Gnômon monumental de Guo Shoujing com parede em tronco de pirâmide e trilho horizontal graduado",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-007-03",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory,_Dengfeng,_China_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory%2C_Dengfeng%2C_China_02.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Detalhe da escala horizontal em pedra (liangtian chi) e canaletas de nivelamento por água",
+      "caption_pt": "Sistema de precisão para medição da sombra do solstício que determinou o ano tropical em 365,2425 dias",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-007-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250608_Gaocheng_Observatory_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20250608_Gaocheng_Observatory_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Observatório Astronômico de Gaocheng visto em ângulo lateral (jun. 2025)",
+      "caption_pt": "Conservação do monumento Yuan do século XIII no vilarejo de Gaocheng, Dengfeng",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-007-05",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Observatory,_Dengfeng,_2015-09-24_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Observatory%2C_Dengfeng%2C_2015-09-24_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Frente da barra horizontal e fenda óptica de projeção solar em Gaocheng",
+      "caption_pt": "Princípio da câmera escura de barra elevada concebido por Guo Shoujing",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -138,6 +194,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Dengfeng Gaocheng Observatory hours & 20 CNY ticket",
+      "url": "https://www.ctrip.com/",
+      "publisher": "Ctrip / Songshan World Heritage",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",

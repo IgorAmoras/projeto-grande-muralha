@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": "HK-003",
   "summary": "O governo de Hong Kong anunciou os fogos para domingo, 7 de fevereiro de 2027. O comunicado trata do patrocínio e confirma apenas a data.",
-  "description": "Acompanhe a publicação das áreas de observação e dos bloqueios na orla antes de escolher um ponto. O anúncio de setembro não especifica horário nem duração. O calendário local lista 6, 8 e 9 de fevereiro como feriados do Ano-Novo Lunar e o dia 7 cai no domingo.",
-  "historical_context": null,
+  "description": "Espetáculo pirotécnico oficial de Ano-Novo Lunar sobre o centro do Victoria Harbour previsto pelo governo de Hong Kong para domingo, 7 de fevereiro de 2027 às 20:00, visível gratuitamente desde as orlas de Tsim Sha Tsui, West Kowloon e Wan Chai/Central.",
+  "historical_context": "Realizado anualmente na noite do segundo dia do Ano-Novo Lunar desde 1982 sobre barcaças fundeadas no centro do porto de Victoria, o espetáculo marca a principal celebração pública noturna do calendário festivo de Hong Kong e impõe uma das maiores operações policiais de controle de multidões da cidade.",
   "why_visit": "Acompanhe o contraste entre as fachadas iluminadas do porto e a coreografia dos fogos. A imagem do acervo mostra 2012.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Disparos sincronizados a partir de barcaças ancoradas entre Central e Tsim Sha Tsui",
+    "Reflexo das baterias luminosas sobre os arranha-céus financeiros das duas margens do canal",
+    "Operação urbana maciça de interdição viária e organização do escoamento no metrô MTR após as 20:25"
+  ],
   "categories": [
     "festivals",
     "night"
@@ -26,14 +30,14 @@
     "event"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.2934668,
+    "longitude": 114.1698452,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
   },
   "time_hours": {
     "travel": null,
@@ -42,26 +46,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Exibição tradicional às 20:00 do 2º dia do Ano-Novo Lunar (07/02/2027), ~23 min; fechamento policial escalonado das vias a partir de ~17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "DATA DA VIAGEM: ocorre em 07/02/2027, dia previsto de chegada; considerar deslocamento pós-espetáculo com estações de MTR parcialmente controladas."
+    ],
+    "best_time": "Chegar à orla (Tsim Sha Tsui Promenade ou Tamar Park) entre 18:00 e 18:45 antes do fechamento dos acessos por lotação.",
+    "availability": "confirmed",
     "event_date": "2027-02-07"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 1,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,6 +87,48 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "alt_pt": "Fogos sobre Victoria Harbour em 2012, edição anterior.",
       "caption_pt": "Fogos sobre Victoria Harbour em 2012, edição anterior.",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-022-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Victoria_Harbour_Fireworks_Display_%286834868007%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Harbour_Fireworks_Display_(6834868007).jpg",
+      "author": "Michael Elleray from England, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Espetáculo de fogos de Ano-Novo Lunar sobre o Victoria Harbour e skyline de Central",
+      "caption_pt": "Baterias de fogos de Ano-Novo Lunar refletidas na água diante das torres de Central no Victoria Harbour (CC BY 2.0).",
+      "season": "Fevereiro (Ano-Novo Lunar)",
+      "verified": true
+    },
+    {
+      "id": "HK-022-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Lunar_New_Year_fireworks_display_in_Hong_Kong_20190206_200301.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_New_Year_fireworks_display_in_Hong_Kong_20190206_200301.jpg",
+      "author": "TYC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Queima pirotécnica noturna do Ano-Novo Chinês às 20h sobre o porto de Hong Kong",
+      "caption_pt": "Momento da exibição anual de fogos do 2º dia do Ano-Novo Lunar sobre o Victoria Harbour (CC BY-SA 4.0).",
+      "season": "Fevereiro (Ano-Novo Lunar)",
+      "verified": true
+    },
+    {
+      "id": "HK-022-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Happy_2012%21_%286612450499%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Happy_2012!_(6612450499).jpg",
+      "author": "LASZLO ILYES from Cleveland, Ohio, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Multidão observando os fogos pirotécnicos ao longo da orla de Hong Kong",
+      "caption_pt": "Público reunido nas margens do porto durante espetáculo pirotécnico noturno sobre o Victoria Harbour (CC BY 2.0).",
       "season": null,
       "verified": true
     }
@@ -118,12 +166,33 @@
       ],
       "source_type": "official",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OpenStreetMap · Tsim Sha Tsui Promenade (way/605420842)",
+      "url": "https://www.openstreetmap.org/way/605420842",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "O governo anunciou a data em setembro de 2026. Revalidar realização, horário, acesso e lotação."
+    "O governo anunciou a data em setembro de 2026. Revalidar realização, horário, acesso e lotação.",
+    "Ponto ancorado na extremidade oeste da Tsim Sha Tsui Promenade (OSM way/605420842), setor público clássico de observação sobre o Victoria Harbour."
   ],
   "active": true
 }

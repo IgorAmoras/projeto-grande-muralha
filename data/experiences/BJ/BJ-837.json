@@ -36,8 +36,8 @@
     "Chaoyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9972,
+    "longitude": 116.497,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,22 +46,21 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.4,
+    "waiting": 0.1,
+    "total": 4.0
   },
   "cost": {
     "currency": "CNY",
     "minimum": 30,
-    "maximum": 30,
+    "maximum": 60,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Inverno (15 nov – 15 mar): quarta a domingo, 10h às 17h; Verão (16 mar – 14 nov): 10h às 18h.",
+    "opening_hours": "09:30-17:30 (terça a domingo; última entrada ~17:00)",
     "closed_days": [
-      "segunda-feira",
-      "terça-feira"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": "https://www.threeshadows.cn/",
@@ -74,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +83,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-837-img-01",
+      "type": "cover",
+      "author": "Benjaminjaminja",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3shadowsct.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/3shadowsct.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pátio e fachada de tijolos cinzas do Centro de Arte Fotográfica Three Shadows em Caochangdi",
+      "caption_pt": "Pátio sul em tijolo aparente projetado por Ai Weiwei / FAKE Design para o Three Shadows em Caochangdi.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.threeshadows.cn/",
@@ -98,13 +112,37 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Three Shadows Photography Art Centre (Q7797786) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7797786",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Three Shadows Photography Art Centre — visitante",
+      "url": "https://www.threeshadows.cn/",
+      "publisher": "Three Shadows",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 155A Caochangdi, Chaoyang (朝阳区草场地155号A). Ingresso integral 30 CNY; meia 20 CNY.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Tarifa costuma variar entre 30 e 60 CNY conforme a exposição temporária vigente; recepção presta atendimento presencial para estrangeiros com passaporte caso o miniprograma exija ID local.",
+    "Tempo estimado (time_hours): travel=1.4h (ida e volta Metrô Linha 15 até Cuigezhuang + ônibus/táxi em Caochangdi); waiting=0.1h; total=4.0h sobre recommended=2.5h."
   ],
   "active": true
 }

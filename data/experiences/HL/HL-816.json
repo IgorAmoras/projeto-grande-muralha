@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 47.1609046,
+    "longitude": 123.8103135,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.25,
+    "waiting": 0.0,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -68,13 +68,13 @@
       "Inverno rigoroso na planície de Songnen — excelente luz baixa e arquitetura sob neve."
     ],
     "best_time": "Combinar em roteiro de Qiqihar com a Reserva de Zhalong (HL-813).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-816-01",
+      "type": "cover",
+      "author": "Huanokinhejo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E5%BB%BA%E7%AD%91%E7%BE%A4_%E6%98%82%E6%98%82%E6%BA%AA%E7%AB%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E5%BB%BA%E7%AD%91%E7%BE%A4_%E6%98%82%E6%98%82%E6%BA%AA%E7%AB%99.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo edifício de tijolo amarelo e estilo russo da Estação Ang'angxi em Qiqihar",
+      "caption_pt": "Estação ferroviária histórica da Ferrovia Oriental Chinesa em Ang'angxi (1903).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-816-02",
+      "type": "gallery",
+      "author": "funcn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E5%BB%BA%E7%AD%91_QQ696847_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E8%80%81%E5%BB%BA%E7%AD%91_QQ696847_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Edifício residencial russo da época da Ferrovia Oriental Chinesa na Rua Rosia em 11 de fevereiro",
+      "caption_pt": "Residência histórica ferroviária na Rua Rosia em Ang'angxi fotografada em 11 de fevereiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-816-03",
+      "type": "gallery",
+      "author": "funcn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BF%B1%E4%B9%90%E9%83%A8_QQ_696847_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E4%BF%B1%E4%B9%90%E9%83%A8_QQ_696847_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Antigo clube ferroviário russo da Rua Rosia na neve em fevereiro",
+      "caption_pt": "Clube dos funcionários da Ferrovia Oriental Chinesa em Ang'angxi em fevereiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-816-04",
+      "type": "gallery",
+      "author": "funcn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E4%BA%8E1903%E5%B9%B4%E7%9A%84%E7%81%AB%E8%BD%A6%E7%AB%99%E4%BF%84%E5%BC%8F%E8%80%81%E6%A1%A5_QQ696847_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E5%BB%BA%E4%BA%8E1903%E5%B9%B4%E7%9A%84%E7%81%AB%E8%BD%A6%E7%AB%99%E4%BF%84%E5%BC%8F%E8%80%81%E6%A1%A5_QQ696847_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Passarela e ponte russa de ferro de 1903 sobre os trilhos em Ang'angxi no inverno",
+      "caption_pt": "Antiga passarela metálica de 1903 cruzando o pátio ferroviário de Ang'angxi em fevereiro.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.mct.gov.cn/",
@@ -95,12 +152,46 @@
         "historical_context",
         "highlights"
       ]
+    },
+    {
+      "title": "OpenStreetMap — Rosia Street, Ang'angxi (way/442406479)",
+      "url": "https://www.openstreetmap.org/way/442406479",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata — Ang'angxi Railway Station (Q11087313)",
+      "url": "https://www.wikidata.org/wiki/Q11087313",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Ang'angxi CER Architectural Complex files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ang%27angxi_Railway_Station",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002)."
+    "Campanha I Manchúria Industrial (G3-B002).",
+    "Coordenadas WGS84 (47.1609046, 123.8103135 · OSM way/442406479) marcam a Rua Rosia (罗西亚大街) em Ang'angxi, Qiqihar; a adjacente Estação histórica de Ang'angxi fica em 47.159865, 123.807858 (Wikidata Q11087313).",
+    "Inclui fotos reais de meados de fevereiro (11/02) retratando exatamente as condições invernais esperadas em 07/02–05/03.",
+    "time_hours: estimativa editorial considerando ~1.25h ida e volta de táxi ou trem suburbano desde o centro de Qiqihar + 0.0h de fila em vias abertas + 1.5h mínimo de caminhada (total >= 2.75h)."
   ],
   "active": true
 }

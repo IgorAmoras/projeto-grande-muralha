@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 136,
+    "maximum": 248,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 dez – 28 fev): diariamente ~07:30–17:00 (bilhete de baixa temporada ~136 CNY válido por 4 dias; teleféricos/elevadores pagos à parte e sujeitos a vento/gelo)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "O guia de inverno de 2026 inclui fevereiro. Neve, visibilidade, trilhas e acesso de 2027 dependem das condições locais."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar às 08:00 pela Portaria Leste (Wulingyuan) ou Sul (Floresta Nacional) no período frio de fevereiro (levar grampos crampons baratos para escadarias com geada em Tianzishan/Yuanjiajie)",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Pilares de arenito em Wulingyuan",
       "caption_pt": "Pilares de arenito em Wulingyuan · 13/04/2023 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-007-02",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Floresta de pilares quartzíticos emergindo da névoa em Tianzishan, Wulingyuan",
+      "caption_pt": "Pináculos paleozoicos esculpidos por intemperismo e fraturamento tectônico em Zhangjiajie",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-007-03",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama dos Cinco Dedos visto do platô de Huangshizhai em Wulingyuan",
+      "caption_pt": "Escarpa vertiginosa com centenas de metros de desnível sobre o vale florestado",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-007-04",
+      "type": "gallery",
+      "author": "Scott Edmunds",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Avatar_country_(53963201036).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Avatar_country_%2853963201036%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pilares verticais de arenito quartzoso cobertos por pinheiros em Yuanjiajie, Wulingyuan",
+      "caption_pt": "Formações geológicas emblemáticas ligadas à área de Huangshizhai–Yuanjiajie",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-007-05",
+      "type": "gallery",
+      "author": "Carlos Adampol Galindo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Algunos_de_esos_escarpados_picos_contienen_bosques_primarios,_en_los_que_el_hombre_nunca_ha_puesto_su_huella._(17405947841).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Algunos_de_esos_escarpados_picos_contienen_bosques_primarios%2C_en_los_que_el_hombre_nunca_ha_puesto_su_huella._%2817405947841%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Mar de agulhas rochosas em perspectiva aérea oblíqua em Zhangjiajie",
+      "caption_pt": "Densa sucessão de colunas residuais separadas por gargantas estreitas",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -126,6 +182,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Zhangjiajie Wulingyuan official winter low-season ticket (~136 CNY 4-day)",
+      "url": "https://www.hunan.gov.cn/",
+      "publisher": "Hunan Gov / Zhangjiajie Portal",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

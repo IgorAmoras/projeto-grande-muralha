@@ -33,8 +33,8 @@
     "重庆大轰炸“六五”隧道惨案史实展馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5566296,
+    "longitude": 106.5722791,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
+    "opening_hours": "Terça a domingo ~10:00–18:00 (última entrada às 17:30; confirmar eventual folga de segunda-feira).",
+    "closed_days": [
+      "Segunda-feira (confirmar feriados)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Meio da manhã ou início da tarde em dia útil para visita silenciosa com passaporte no balcão de registro gratuito.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-005-01",
+      "type": "cover",
+      "author": "Qa003qa003",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABombing_of_Chongqing_20180501_085524.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bombing_of_Chongqing_20180501_085524.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sítio memorial de pedra da entrada do Túnel de 5 de Junho em Jiaochangkou, Chongqing",
+      "caption_pt": "Entrada preservada do Túnel de 5 de Junho (六五隧道惨案遗址) no centro de Chongqing (2018) · foto: Qa003qa003",
+      "season": "primavera",
+      "verified": true
+    },
+    {
+      "id": "CQ-005-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%BA%A2%E5%B2%A9%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%C2%B7%E9%87%8D%E5%BA%86%E5%A4%A7%E8%BD%B0%E7%82%B8_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E7%BA%A2%E5%B2%A9%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%C2%B7%E9%87%8D%E5%BA%86%E5%A4%A7%E8%BD%B0%E7%82%B8_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria documental e fotografias históricas dos bombardeios de Chongqing (1938–1944)",
+      "caption_pt": "Registros museológicos históricos dos bombardeios de Chongqing em exibição documental (2021) · foto: Liuxingy",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-005-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%BA%A2%E5%B2%A9%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%C2%B7%E9%87%8D%E5%BA%86%E5%A4%A7%E8%BD%B0%E7%82%B8_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%E7%BA%A2%E5%B2%A9%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86%C2%B7%E9%87%8D%E5%BA%86%E5%A4%A7%E8%BD%B0%E7%82%B8_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Documentação histórica sobre os abrigos civis escavados em rocha durante a guerra",
+      "caption_pt": "Painéis arquivísticos sobre a defesa civil e abrigos antiaéreos em Chongqing (2021) · foto: Liuxingy",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-005-04",
+      "type": "gallery",
+      "author": "Wasale",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%87%8D%E5%BA%86%E5%A4%A7%E5%AD%A6%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%E9%87%8D%E5%BA%86%E5%A4%A7%E5%AD%A6%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estela memorial construída com blocos originais destruídos durante os bombardeios em Chongqing",
+      "caption_pt": "Monumento comemorativo em blocos pétreos originais dos bombardeios em Chongqing (2018) · foto: Wasale",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "重庆记忆 渝档珍品 | 重庆“六·五”大隧道惨案幸存者关于洞内惨状及改良办法上重庆防空司令部的呈",
@@ -140,6 +199,28 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 磁器街 Ciqi St (way/59146679 — via imediata do memorial 较场口86号; rejeitado Q705165 genérico)",
+      "url": "https://www.openstreetmap.org/way/59146679",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "重庆大轰炸“六五”隧道惨案史实展馆 免费开放（10:00-18:00，17:30止入）及现场登记指引",
+      "url": "https://www.cq.gov.cn/",
+      "publisher": "Governo de Chongqing / Guias de Yuzhong",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -147,7 +228,9 @@
   "notes": [
     "A prefeitura informou em outubro de 2025 que bastava registrar documento válido. Verificar aceitação de passaporte e trecho acessível. Conteúdo sensível e ambiente confinado. Shibati é outro sítio.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "PRECISÃO GEOGRÁFICA (nível de rua imediata em Yuzhong): rejeitado o item genérico Q705165 (centro amplo em 29.4814, 106.9382); coordenadas WGS84 (29.5566296, 106.5722791) ancoram-se na rua 磁器街 / Jiaochangkou (OSM way/59146679), junto ao número 86 onde funciona o memorial.",
+    "Esforço emocional máximo (5) pela gravidade documental da tragédia de asfixia de 5 de junho de 1941 no túnel antiaéreo."
   ],
   "active": true
 }

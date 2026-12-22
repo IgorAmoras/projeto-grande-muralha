@@ -50,28 +50,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 40,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): Ter–Dom 08:30–17:00 (última venda e entrada 16:30); segundas FECHADO no inverno (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (1 nov – 31 mar, exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Tarde ensolarada (~13:30–15:30): o Salão Leste volta-se para oeste, e o sol baixo de inverno ilumina diretamente as vigas Tang de 857 d.C. e as esculturas policromadas",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +94,48 @@
       "alt_pt": "Fachada do Grande Salão Leste em junho de 2008.",
       "caption_pt": "Fachada do Grande Salão Leste em junho de 2008.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-007-02",
+      "type": "gallery",
+      "author": "Angus Cepka",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Foguang_Temple_1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Escadaria de pedra sob o terraço superior do Salão Leste (857 d.C.) no Templo Foguang",
+      "caption_pt": "Acesso ao nível mais alto do mosteiro onde se preserva uma das mais antigas estruturas de madeira da dinastia Tang",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-007-03",
+      "type": "gallery",
+      "author": "Angus Cepka",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_10.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Foguang_Temple_10.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Beiral e consolas monumentais dougong de sete ordens no Salão Leste",
+      "caption_pt": "Carpintaria estrutural Tang (857 d.C.) sem igual em escala fora de Wutai",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-007-04",
+      "type": "gallery",
+      "author": "Angus Cepka",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foguang_Temple_Plaque1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Foguang_Temple_Plaque1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Inscrição histórica preservada sobre viga do Salão Leste em Foguang",
+      "caption_pt": "Epigrafia e inscrições de doadores Tang redescobertas por Liang Sicheng e Lin Huiyin em 1937",
+      "season": "unspecified",
       "verified": true
     }
   ],
@@ -147,6 +191,18 @@
       "supports": [
         "coordinates.system"
       ]
+    },
+    {
+      "title": "Foguang Temple winter Monday closure & 40 CNY ticket",
+      "url": "https://www.dzwww.com/",
+      "publisher": "Shandong/Shanxi cultural tourism news",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -154,7 +210,8 @@
   "notes": [
     "Fica na vila de Foguang, condado de Wutai. Confirmar transporte rural de ida e volta, condições das vias e limites de entrada no salão. A inscrição no conjunto de Wutai não estabelece uma conexão de ônibus.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "ATENÇÃO INVERNO: Foguang fecha às segundas-feiras entre 1 de novembro e 31 de março e encerra a entrada às 16:30 (limite de capacidade de ~1.000 visitantes/dia). Atenção a estradas geladas na subida de Doucun, Wutai."
   ],
   "active": true
 }

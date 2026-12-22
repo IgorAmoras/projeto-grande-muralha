@@ -35,8 +35,8 @@
     "湖北省博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.56388889,
+    "longitude": 114.35888889,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,9 +57,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00; possíveis extensões em fins de semana/feriados)",
+    "opening_hours": "Ter–Sex 09:00–17:00 (última entrada 16:00); Sáb–Dom e feriados 09:00–20:30 (última entrada 19:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)",
+      "Véspera do Ano-Novo Chinês (05/02/2027, dia anterior à viagem)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -67,14 +68,14 @@
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Terça a quinta logo às 09:00 ou sessão estendida noturna de sábado/domingo (até 20:30); ingressos gratuitos são liberados com 5 dias de antecedência às 17:18.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +95,76 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt_pt": "Sinos do marquês Yi em montagem anterior do museu",
       "caption_pt": "Sinos do marquês Yi em montagem anterior do museu · dezembro de 2004",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-003-02",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hubei_Provincial_Museum.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada monumental do complexo arquitetônico do Museu Provincial de Hubei em estilo Chu",
+      "caption_pt": "Fachada principal do Museu Provincial de Hubei em Wuhan · foto: 风之清扬",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-003-03",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hubei_Provincial_Museum_1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio frontal e escadaria de acesso ao pavilhão expositivo do Museu Provincial de Hubei",
+      "caption_pt": "Pátio de acesso e cobertura escalonada de inspiração Chu no Museu Provincial de Hubei · foto: 风之清扬",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-003-04",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_2.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hubei_Provincial_Museum_2.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pavilhão da Cultura de Chu no complexo do Museu Provincial de Hubei",
+      "caption_pt": "Edifício principal da galeria de Cultura de Chu no Museu Provincial de Hubei · foto: 风之清扬",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-003-05",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_3.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hubei_Provincial_Museum_3.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada do pavilhão principal de exposições do Museu Provincial de Hubei",
+      "caption_pt": "Pavilhão central de exposições do Museu Provincial de Hubei · foto: 风之清扬",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-003-06",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHubei_Provincial_Museum_4.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Hubei_Provincial_Museum_4.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista interna das galerias arqueológicas da exposição de Chu",
+      "caption_pt": "Interior de galeria expositiva dedicada à história do Estado de Chu · foto: 风之清扬",
       "season": null,
       "verified": true
     }
@@ -176,6 +247,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata: Hubei Provincial Museum (Q4391403)",
+      "url": "https://www.wikidata.org/wiki/Q4391403",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -185,7 +266,9 @@
     "A visita de oito horas pressupõe um dia com extensão de horário.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ingresso gratuito libera 1–5 dias antes às 17:18 aceitando passaporte. CONCERTO DOS SINOS DE ZENG HOU YI (Subsolo B1 Oeste, ~30 min, 50 CNY / 30 meia): Ter–Sex às 10:30, 14:00, 15:00; Sáb–Dom 4–5 sessões; bilhete comprado SÓ lá dentro após entrar no museu!"
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ingresso gratuito libera 1–5 dias antes às 17:18 aceitando passaporte. CONCERTO DOS SINOS DE ZENG HOU YI (Subsolo B1 Oeste, ~30 min, 50 CNY / 30 meia): Ter–Sex às 10:30, 14:00, 15:00; Sáb–Dom 4–5 sessões; bilhete comprado SÓ lá dentro após entrar no museu!",
+    "Coordenadas WGS84 adicionadas via Wikidata Q4391403 (30.56388889, 114.35888889).",
+    "Horário noturno de fim de semana/feriado até 20:30 é particularmente útil em fevereiro de 2027 para distribuir as 5h–8h necessárias entre Zeng Hou Yi, a Espada de Goujian e as apresentações musicais pagas (~50 CNY)."
   ],
   "active": true
 }

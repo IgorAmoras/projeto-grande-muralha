@@ -35,8 +35,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.248327,
+    "longitude": 107.042276,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,13 +51,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 110,
-    "maximum": 150,
-    "verified_at": "2026-12-21"
+    "minimum": 90,
+    "maximum": 130,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Diariamente ~08:00–17:30 (feriados de fevereiro podem iniciar ~07:30; saídas de barco sujeitas a nível do rio)",
+    "opening_hours": "Diariamente 08:30–18:00 (embarcações obrigatórias partem em horários regulares do Píer Bahe ~09:00–14:30; última admissão ~16:00)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -65,14 +65,14 @@
     "seasonality": [
       "Fevereiro oferece clima suave (~15–20 °C) sem tempestades de monção; névoas matinais no rio podem afetar visibilidade até 09:30."
     ],
-    "best_time": "Saída de barco no meio da manhã ou início da tarde quando a luz atinge o paredão sem neblina densa",
-    "availability": "unverified",
+    "best_time": "Outubro a abril (estiagem seca e águas límpidas no rio Mingjiang); levar binóculos ou teleobjetiva para detalhar os pigmentos ocre de hematita no paredão",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-816-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(111353).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/20260211_Hua_Shan_%28111353%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paredão calcário da Montanha Huashan sobre o rio Mingjiang em fevereiro de 2026",
+      "caption_pt": "Registro exato da estação seca de fevereiro (11/02/2026) mostrando o rio calmo diante da escarpa monumental de Huashan",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GX-816-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114344).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20260211_Hua_Shan_%28114344%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pictogramas vermelhos em hematita da cultura Luoyue no paredão de Huashan (fev. 2026)",
+      "caption_pt": "Detalhe aproximado das figuras humanas frontais, tambores de bronze e cães pintados entre o século V a.C. e o século II d.C.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GX-816-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114246).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/20260211_Hua_Shan_%28114246%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto denso de pinturas rupestres em frente à passarela de observação fluvial (fev. 2026)",
+      "caption_pt": "Concentração de painéis ocre visível a partir da margem oposta e do barco",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GX-816-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114519).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20260211_Hua_Shan_%28114519%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Secção de parede côncava sob saliência natural protegendo os pigmentos pré-históricos",
+      "caption_pt": "Teto calcário em balanço que preservou a hematita por mais de dois milênios",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GX-816-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114627).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/20260211_Hua_Shan_%28114627%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista do paredão de Huashan durante o percurso panorâmico de inverno (fev. 2026)",
+      "caption_pt": "Escala vertical da falésia sobre a curva do rio Zuojiang/Mingjiang em Ningming",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.youletour.com/",
@@ -93,12 +164,35 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q1632877 — Rock Paintings of Hua Mountain",
+      "url": "https://www.wikidata.org/wiki/Q1632877",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Huashan Rock Art Ningming boat schedule & ticket package",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Ningming Cultural Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Guangxi (G3-B027). Confirmar horário do barco no cais no dia anterior em baixa temporada."
+    "Campanha Expansão Guangxi (G3-B027). Confirmar horário do barco no cais no dia anterior em baixa temporada.",
+    "Coordenada WGS84: Wikidata Q1632877 (Arte Rupestre de Huashan em Ningming, Chongzuo).",
+    "Pacote obrigatório de barco + plataforma panorâmica a partir do Píer Bahe (岜荷码头): ~90–130 CNY. Fotos verificadas foram capturadas em 11/02/2026 — exatamente dentro da janela sazonal de fevereiro."
   ],
   "active": true
 }

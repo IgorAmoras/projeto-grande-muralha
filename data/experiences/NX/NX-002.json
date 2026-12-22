@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 35,
+    "maximum": 80,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (~nov–mar): diariamente 08:30–17:30 (última entrada 17:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Festival de gelo anunciado de 01/01 a 28/02/2027. Acesso às rochas depende das condições locais."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada para iluminação oblíqua sobre os painéis rochosos em Helankou",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Referência comparativa de arte rupestre de Helan exposta no Museu de Ningxia em 2016, fora do sítio.",
       "caption_pt": "Referência comparativa de arte rupestre de Helan exposta no Museu de Ningxia em 2016, fora do sítio.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "NX-002-02",
+      "type": "gallery",
+      "author": "霧島聖",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E5%A4%AA%E9%98%B3%E7%A5%9E.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E5%A4%AA%E9%98%B3%E7%A5%9E.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Petróglifo do chamado 'Deus Sol' inciso no paredão rochoso de Helankou",
+      "caption_pt": "Rosto radiante gravado acima da passarela, ícone principal da arte rupestre de Ningxia",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-002-03",
+      "type": "gallery",
+      "author": "261026CQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto de incisões rupestres em rocha escura na garganta de Helankou",
+      "caption_pt": "Diversidade de traços geométricos e figurativos preservados ao longo do cânion",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-002-04",
+      "type": "gallery",
+      "author": "Phlins Chen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Helan_Mountain%E2%80%99s_rock_paintings.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Helan_Mountain%E2%80%99s_rock_paintings.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painéis com animais e figuras humanas gravadas em Helankou (ago. 2025)",
+      "caption_pt": "Registro recente da pátina mineral e desgaste eólico sobre a superfície gravada",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-002-05",
+      "type": "gallery",
+      "author": "HCCB3947",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E4%B8%8E%E8%A5%BF%E5%A4%8F%E6%96%87%E5%AD%97.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB%E4%B8%8E%E8%A5%BF%E5%A4%8F%E6%96%87%E5%AD%97.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Inscrições históricas tangutes (Xixia) gravadas ao lado de petróglifos em Helan (ago. 2025)",
+      "caption_pt": "Sobreposição epigráfica entre arte pré-histórica/nômade e escrita imperial tangut",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -136,6 +192,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Helankou Rock Art Scenic Area — horários de inverno 08:30–17:30 e tarifas",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Yinchuan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

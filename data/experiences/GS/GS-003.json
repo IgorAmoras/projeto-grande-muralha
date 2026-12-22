@@ -48,28 +48,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 35,
-    "maximum": 108,
-    "verified_at": "2026-12-21"
+    "minimum": 70,
+    "maximum": 93,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Inverno/primavera 08:30–17:00 (última venda/entrada 17:00)",
+    "opening_hours": "Inverno (1 nov – 28 fev): diariamente 08:30–17:00 (última entrada 17:00; bilhete combinado inclui ônibus interno; fechamento pontual só em nevascas extremas)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "CRÍTICO INVERNO (nov–fev): ingresso básico cai à metade (35 CNY + 38 CNY ônibus interno), neve sobre camadas vermelhas; PORTÃO NORTE FECHADO PARA REFORMA — entrar exclusivamente pelos Portões Oeste ou Leste!"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Final da tarde (~15:30–17:00) com sol baixo acentuando o contraste cromático nos estratos cretáceos (ou manhã após neve fina)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,62 @@
       "alt_pt": "Colinas de Zhangye em abril de 2026. A paisagem de inverno pode diferir.",
       "caption_pt": "Colinas de Zhangye em abril de 2026. A paisagem de inverno pode diferir.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "GS-003-02",
+      "type": "gallery",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%8E%96%E4%B8%83%E5%BD%A9%E4%B8%B9%E9%9C%9E2024.10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E5%BC%A0%E6%8E%96%E4%B8%83%E5%BD%A9%E4%B8%B9%E9%9C%9E2024.10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Camadas sedimentares multicoloridas nos morros do Geoparque Danxia de Zhangye (out. 2024)",
+      "caption_pt": "Estratigrafia cretácea basculada rica em óxidos de ferro e minerais em Linze",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-003-03",
+      "type": "gallery",
+      "author": "Beestoevsky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%8E%96%E4%B8%B9%E9%9C%9E%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E5%BC%A0%E6%8E%96%E4%B8%B9%E9%9C%9E%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cristas erodidas com faixas vermelhas, ocre e cinzentas no Geoparque de Zhangye",
+      "caption_pt": "Paisagem árida modelada ao longo das encostas norte da cordilheira Qilian",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-003-04",
+      "type": "gallery",
+      "author": "guan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E8%82%83%E7%9C%81%E5%BC%A0%E6%8E%96%E5%B8%82%E4%B8%B9%E9%9C%9E%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E7%94%98%E8%82%83%E7%9C%81%E5%BC%A0%E6%8E%96%E5%B8%82%E4%B8%B9%E9%9C%9E%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ondulações contínuas nos mirantes principais do Danxia Colorido de Zhangye",
+      "caption_pt": "Sequência de mirantes atendida por sistema obrigatório de ônibus circular",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-003-05",
+      "type": "gallery",
+      "author": "Nyx Ning",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E8%82%83_%E5%BC%A0%E6%8E%96%E4%B8%B9%E9%9C%9E%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E7%94%98%E8%82%83_%E5%BC%A0%E6%8E%96%E4%B8%B9%E9%9C%9E%E6%99%AF%E5%8C%BA%E5%A4%A7%E9%97%A8_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portaria oeste/norte de acesso ao Parque Geológico Danxia de Zhangye",
+      "caption_pt": "Centro de entrada e controle de acesso dos visitantes em Linze, Gansu",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -146,6 +202,17 @@
         "cost",
         "visit.opening_hours",
         "notes"
+      ]
+    },
+    {
+      "title": "Zhangye Danxia National Geopark official winter schedule (08:30-17:00)",
+      "url": "https://www.zydanxia.com/",
+      "publisher": "Zhangye Danxia Geopark",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

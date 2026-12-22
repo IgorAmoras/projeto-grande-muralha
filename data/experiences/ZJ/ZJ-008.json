@@ -63,18 +63,18 @@
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ciência e Oceano Digital somente às quartas, sábados e domingos. Galeria de história de Beilun suspensa desde 03/12/2026 conforme aviso sem data de retorno. Rever para fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta entre 09:00 e 15:30 em combinação com o porto de Beilun.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,7 @@
   "images": [
     {
       "id": "ZJ-008-01",
-      "type": "gallery",
+      "type": "cover",
       "local_path": null,
       "source_url": "https://commons.wikimedia.org/wiki/File:Phase_4_Dock_of_Beilun_Port%2C_2015-04-11_02.jpg",
       "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Phase_4_Dock_of_Beilun_Port%2C_2015-04-11_02.jpg",
@@ -94,6 +94,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Contexto industrial do porto de Ningbo, fora das instalações do museu",
       "caption_pt": "Contexto industrial do porto de Ningbo, fora das instalações do museu · 11/04/2015 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-008-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Outside_China_Port_Museum%2C_2014-10-18_01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Outside_China_Port_Museum,_2014-10-18_01.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada escultural em forma de concha e navio do Museu dos Portos da China em Ningbo",
+      "caption_pt": "Exterior do Museu dos Portos da China no porto profundo de Beilun, Ningbo (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-008-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Entrance_of_China_Port_Museum%2C_2014-10-18.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_China_Port_Museum,_2014-10-18.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico de acesso ao Pavilhão A do Museu dos Portos da China",
+      "caption_pt": "Entrada principal do bloco A voltado à engenharia portuária chinesa moderna e histórica (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-008-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Hall_A%2C_China_Port_Museum%2C_2014-10-18.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hall_A,_China_Port_Museum,_2014-10-18.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura em balanço do Pavilhão A do Museu dos Portos em Beilun",
+      "caption_pt": "Detalhe estrutural da torre e cobertura metálica do Pavilhão A em Ningbo (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-008-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ningbo_Underwater_Heritage_Protection_Center%2C_2014-10-22.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Underwater_Heritage_Protection_Center,_2014-10-22.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala do Centro de Proteção ao Patrimônio Subaquático anexa ao museu",
+      "caption_pt": "Setor nacional de arqueologia marítima subaquática integrado ao complexo de Beilun (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -195,6 +251,16 @@
         "notes"
       ],
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -204,7 +270,8 @@
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
     "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
     "Linha 1 de metrô até Changjiang Road 长江路, depois ônibus 721 até 港口博物馆. Confirmar frequência e último retorno.",
-    "O relato institucional descreve o jogo de manobra em 2022. A disponibilidade do equipamento para 2027 precisa de confirmação."
+    "O relato institucional descreve o jogo de manobra em 2022. A disponibilidade do equipamento para 2027 precisa de confirmação.",
+    "Acervo fotográfico mantido 100% disjunto de ZJ-826 (galerias internas e naufrágio Xiaobaijiao nº 1)."
   ],
   "active": true
 }

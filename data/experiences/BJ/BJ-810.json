@@ -37,8 +37,8 @@
     "Guerra Fria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.907669,
+    "longitude": 116.317722,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.4,
+    "total": 4.9
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-810-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Military_Museum_of_the_Chinese_People%27s_Revolution_201709.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Military_Museum_of_the_Chinese_People%27s_Revolution_201709.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental renovada do Museu Militar da Revolução Popular Chinesa",
+      "caption_pt": "Fachada monumental de 1959 após a reforma (19/09/2017)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-810-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/2019_Chinese_People%27s_Revolutionary_Military_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chinese_People%27s_Revolutionary_Military_Museum.jpg",
+      "author": "Wcr1993",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista ampla da esplanada do Museu Militar no inverno de dezembro de 2019",
+      "caption_pt": "Esplanada e fachada do Museu Militar no inverno (30/12/2019)",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jb.mil.cn/",
@@ -101,6 +130,16 @@
         "visit.foreign_visitor_access",
         "notes"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1789184",
+      "title": "Military Museum of the Chinese People's Revolution (Q1789184) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -108,7 +147,9 @@
   "notes": [
     "Reserva gratuita obrigatória com até 8 dias de antecedência via conta oficial WeChat (中国人民革命军事博物馆) ou miniprograma (军事博物馆票务预约); lotes de vagas liberados tipicamente às 8h, 17h e 20h.",
     "O sistema aceita passaporte estrangeiro; levar o passaporte original no dia e entrar pelo Portão Sul dentro da faixa horária agendada. Bagagens grandes precisam de guarda-volumes.",
-    "Pendência de mídia e coordenadas WGS84: consulta direta à API do Wikimedia Commons indisponível na sessão local sob VPN corporativa; incluir foto licenciada e ponto WGS84 na revisão seguinte."
+    "Pendência de mídia e coordenadas WGS84: consulta direta à API do Wikimedia Commons indisponível na sessão local sob VPN corporativa; incluir foto licenciada e ponto WGS84 na revisão seguinte.",
+    "Acesso direto pela Estação Military Museum (军事博物馆站, Linhas 1 e 9, saída B). Sem venda/emissão no dia no portão.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 1 a partir do centro); waiting=0.4h (fila de segurança e conferência do passaporte no Portão Sul); total=4.9h sobre recommended=4h."
   ],
   "active": true
 }

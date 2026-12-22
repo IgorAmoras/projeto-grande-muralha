@@ -36,8 +36,8 @@
     "Shenmu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.561539,
+    "longitude": 110.307439,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:30); fecha segundas (exceto feriados).",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-820-01",
+      "type": "cover",
+      "author": "Bilaterian",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAmerican_Archeologist_Karl_Taube_and_Chinese_Archeologist_Li_Xinwei_at_Shimao_Neolithic_Site_in_Shaanxi_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/American_Archeologist_Karl_Taube_and_Chinese_Archeologist_Li_Xinwei_at_Shimao_Neolithic_Site_in_Shaanxi_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muralha de pedra escalonada da plataforma piramidal central de Huangchengtai no Sítio de Shimao",
+      "caption_pt": "Terraços de alvenaria neolítica de Huangchengtai (~2300–1800 a.C.) no Sítio de Shimao em Shenmu · foto: Bilaterian",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-820-02",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%9F%B3%E5%B3%81%E5%87%BA%E5%9C%9F%E7%89%99%E7%92%8B.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/%E7%9F%B3%E8%8C%86%E5%87%BA%E5%9C%9F%E7%89%99%E7%92%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lâmina cerimonial de jade yazhang escavada no Sítio Neolítico de Shimao",
+      "caption_pt": "Placa cerimonial de jade yazhang procedente das escavações de Shimao em Shaanxi · foto: Siyuwj",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-820-03",
+      "type": "gallery",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMan_shooting_with_a_bow%2C_Shimao.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Man_shooting_with_a_bow%2C_Shimao.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relevo escultórico de arqueiro gravado em bloco de pedra no sítio pré-histórico de Shimao",
+      "caption_pt": "Escultura lítica de figura humana com arco da Cultura Longshan Tardia em Shimao (2025) · foto: Kcx36",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-820-04",
+      "type": "gallery",
+      "author": "Bilaterian",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFigure_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Figure_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura de rosto antropomórfico encravada na alvenaria de pedra de Shimao",
+      "caption_pt": "Rosto em pedra incrustado na estrutura defensiva neolítica de Huangchengtai, Shimao (2023) · foto: Bilaterian",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-820-05",
+      "type": "gallery",
+      "author": "Bilaterian",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFriezes_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Friezes_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Frisos escultóricos geométricos e zoomórficos em blocos de revestimento em Shimao",
+      "caption_pt": "Frisos em pedra lavrada preservados in situ no muro escalonado de Shimao (2023) · foto: Bilaterian",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sxggwhy.com/",
@@ -96,12 +167,35 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Shimao archaeological site (Q24036336)",
+      "url": "https://www.wikidata.org/wiki/Q24036336",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "石峁遗址博物馆（陕西神木高家堡镇）免费开放、周二至周日09:00-17:00及外宾人工登记须知",
+      "url": "https://www.shmbwg.com/",
+      "publisher": "Museu do Sítio de Shimao",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Museu gratuito; setor arqueológico externo ~48–60 CNY. Transporte público precário."
+    "Campanha Arqueologia (G3-B009). Museu gratuito; setor arqueológico externo ~48–60 CNY. Transporte público precário.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q24036336 (38.561539, 110.307439).",
+    "Museu do Sítio de Shimao é gratuito (Ter–Dom 09:00–17:00, corte 16:30); portadores de passaporte que não consigam reservar no miniprograma chinês utilizam o guichê manual presencial com o passaporte original (mantemos fva=unknown no agendamento online prévio)."
   ],
   "active": true
 }

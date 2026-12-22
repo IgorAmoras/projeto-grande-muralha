@@ -37,8 +37,8 @@
     "muralha-xian"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.25339,
+    "longitude": 108.92768,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-816-01",
+      "type": "cover",
+      "author": "Acstar",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHanguang_Gate_Relics_Mesuem.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hanguang_Gate_Relics_Mesuem.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corte estratigráfico de terra socada Tang preservado dentro do Museu do Portão Hanguang em Xi'an",
+      "caption_pt": "Núcleo original de terra batida da muralha Tang exposto em corte dentro do Museu do Portão Hanguang (jan/2014) · foto: Acstar",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-816-02",
+      "type": "gallery",
+      "author": "Hugh Llewelyn from Keynsham, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_City_Walls_%2850623513478%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Xi%27an_City_Walls_%2850623513478%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Fundações dos arcos viários originais de passagem do Portão Hanguang na dinastia Tang",
+      "caption_pt": "Vãos escavados da passagem antiga do Portão Hanguang (Muralha Imperial de Chang'an Tang) · foto: Hugh Llewelyn",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-816-03",
+      "type": "gallery",
+      "author": "Hugh Llewelyn from Keynsham, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_City_Walls_%2850624253801%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Xi%27an_City_Walls_%2850624253801%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Seção escavada de alvenaria e sulco de drenagem imperial Tang no Museu de Hanguang",
+      "caption_pt": "Galeria arqueológica subterrânea exibindo drenagem e superposição Tang–Ming no Portão Hanguang · foto: Hugh Llewelyn",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-816-04",
+      "type": "gallery",
+      "author": "Hugh Llewelyn from Keynsham, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_City_Walls_%2850623513383%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Xi%27an_City_Walls_%2850623513383%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vestígios arqueológicos do eixo viário antigo sob a muralha Ming de Xi'an",
+      "caption_pt": "Camadas estratigráficas sob o Portão Hanguang em Xi'an · foto: Hugh Llewelyn",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.travelchinaguide.com/",
@@ -96,13 +153,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata: Hanguangmen Hanguang Gate (Q10918514)",
+      "url": "https://www.wikidata.org/wiki/Q10918514",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Incluído no ingresso padrão da Muralha de Xi'an (54 CNY adulto; 27 CNY estudantes).",
-    "Candidato D-G2-127 promovido em G2-B36."
+    "Candidato D-G2-127 promovido em G2-B36.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q10918514 (34.25339, 108.92768)."
   ],
   "active": true
 }

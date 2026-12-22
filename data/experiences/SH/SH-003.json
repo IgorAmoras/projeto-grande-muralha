@@ -34,8 +34,8 @@
     "上海天文馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.915094,
+    "longitude": 121.92267,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -44,9 +44,9 @@
     "deep_dive": 7
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.8,
+    "waiting": 0.3,
+    "total": 7.6
   },
   "cost": {
     "currency": "CNY",
@@ -66,14 +66,14 @@
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã de dia útil (terça a sexta, chegar às 09:30), garantindo vaga e tempo integral para exposições e deslocamento a Lingang; evitar segundas.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,48 @@
       "alt_pt": "Museu de Astronomia de Xangai",
       "caption_pt": "Museu de Astronomia de Xangai · 22/09/2022",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-003-img-02",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Astronomy_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Shanghai_Astronomy_Museum_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Envoltória arquitetônica curva em aço e concreto do Museu de Astronomia de Xangai",
+      "caption_pt": "Geometria orbital sem ângulos retos na fachada do maior planetário museográfico do mundo em Lingang.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-003-img-03",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Earth,_Moon_and_Sun_Models_in_Shanghai_Astronomy_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Earth%2C_Moon_and_Sun_Models_in_Shanghai_Astronomy_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Modelos suspensos da Terra, Lua e Sol na galeria principal do Museu de Astronomia",
+      "caption_pt": "Maquetes monumentais de mecânica orbital no salão Home / Odyssey do museu.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-003-img-04",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%A9%E6%96%87%E9%A6%86%E5%86%85%E7%9A%84%E5%82%85%E7%A7%91%E6%91%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E6%96%87%E9%A6%86%E5%86%85%E7%9A%84%E5%82%85%E7%A7%91%E6%91%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pêndulo de Foucault em oscilação no átrio vertical do Museu de Astronomia de Xangai",
+      "caption_pt": "Pêndulo de Foucault demonstrando a rotação terrestre no átrio principal do planetário.",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -154,6 +196,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Shanghai Astronomy Museum (Q30595198) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30595198",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -162,7 +214,9 @@
     "Lingang Avenue 380. O guia de Pudong indica compra pelo miniprograma 上海天文馆购票. Verificar passaporte, sessões do cinema e atividades extras. O registro de bilhete adulto cobre somente a visita geral.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Gem-03 Dimensão B: reserva real nominal 3 dias antes às 09:30 (passaporte aceito para registro e entrada obrigatória com passaporte original); não há venda física na porta."
+    "Gem-03 Dimensão B: reserva real nominal 3 dias antes às 09:30 (passaporte aceito para registro e entrada obrigatória com passaporte original); não há venda física na porta.",
+    "Ingresso geral 30 CNY (cinema Dome/IMAX custa 40 CNY extras); reserva nominal obrigatória liberada com 7 dias de antecedência usando passaporte (miniprograma oficial às vezes exige SMS +86, caso em que Trip.com/concierge resolve; portar passaporte original na entrada).",
+    "Tempo estimado (time_hours): travel=2.8h (ida e volta Metrô Linha 16 até Dishui Lake a partir do centro); waiting=0.3h; total=7.6h sobre recommended=4.5h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "bronze"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.7475745,
+    "longitude": 113.6806525,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Museu interno confortável no inverno de Henan, combinável com o Museu de Henan (HA-010) em Zhengzhou."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-813-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240817_Zhengzhou_Shang_City_Site_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/20240817_Zhengzhou_Shang_City_Site_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Museu das Ruínas da Capital Shang no Parque Arqueológico de Zhengzhou (ago. 2024)",
+      "caption_pt": "Arquitetura contemporânea construída junto às muralhas de terra batida de ~3.600 anos no centro de Zhengzhou",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-813-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250527_East_wall_of_the_Zhengzhou_Shang_city.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20250527_East_wall_of_the_Zhengzhou_Shang_city.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muralha leste de terra batida (hangtu) da antiga capital Shang em Zhengzhou (mai. 2025)",
+      "caption_pt": "Aterro defensivo monumental erguido por volta do século XVI a.C., atravessando a cidade moderna",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-813-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250527_Gate_in_the_east_wall_of_the_Zhengzhou_Shang_city.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/20250527_Gate_in_the_east_wall_of_the_Zhengzhou_Shang_city.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Abertura preservada de passagem urbana na muralha Shang de Zhengzhou (mai. 2025)",
+      "caption_pt": "Relação direta entre as camadas urbanas modernas e o traçado arqueológico da dinastia Shang inicial",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-813-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240920_Remains_of_Zhengzhou_City_Wall_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/20240920_Remains_of_Zhengzhou_City_Wall_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trecho sudoeste das muralhas históricas integradas ao parque arqueológico de Zhengzhou (set. 2024)",
+      "caption_pt": "Superposição contínua de muralhas Shang, Ming e Qing no núcleo urbano",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -98,13 +155,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 郑州商都遗址博物院",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%83%91%E5%B7%9E%E5%95%86%E9%83%BD%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%99%A2&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 366 East Street, Guancheng, Zhengzhou (管城回族区东大街366号). Reserva gratuita via WeChat 郑州商都遗址博物院 (ou registro no balcão com passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (郑州商都遗址博物院: 34.7475745, 113.6806525)."
   ],
   "active": true
 }

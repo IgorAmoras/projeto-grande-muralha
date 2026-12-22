@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.8205994,
+    "longitude": 123.4744919,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 1.6
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,12 +98,25 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 北海街 (Beihai Street, Dadong, Shenyang — Dongmaoku corridor)",
+      "url": "https://www.openstreetmap.org/way/545070807",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Próximo também ao Museu do Campo de Prisioneiros de Mukden em Dadong."
+    "Campanha I Manchúria Industrial (G3-B002). Próximo também ao Museu do Campo de Prisioneiros de Mukden em Dadong.",
+    "Geolocalização representativa do quarteirão (WGS84, OSM way/545070807): eixo da Beihai Street (北海街, Beihai subdistrict, Dadong, Shenyang), que margeia os antigos armazéns Dongmaoku (anos 1950) / Biblioteca Times Archives — sem POI exato do prédio no OSM/Wikidata.",
+    "Nenhuma fotografia livre verificada no Wikimedia Commons nesta rodada; images=[].",
+    "Tempo estimado em Shenyang (setor leste de Dadong, próximo a LN-820): travel 0.5h ida e volta + waiting 0.1h + dur. min 1.0h = 1.6h."
   ],
   "active": true
 }

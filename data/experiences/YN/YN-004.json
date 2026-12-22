@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo: 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil dedicando tempo à leitura dos afloramentos originais no salão de sítio",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Museu do Sítio Fossilífero de Chengjiang",
       "caption_pt": "Museu do Sítio Fossilífero de Chengjiang · 16/08/2022",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-004-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengjiang_Fossil_Site_(53696396404).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Chengjiang_Fossil_Site_%2853696396404%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Complexo do Museu do Patrimônio Mundial dos Fósseis de Chengjiang",
+      "caption_pt": "Edifício expositivo erguido sobre o sítio de xistos cambrianos de Maotianshan (~518 milhões de anos)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "YN-004-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%8D%97%E4%BA%AC%E5%9C%B0%E8%B4%A8%E5%8F%A4%E7%94%9F%E7%89%A9%E7%A0%94%E7%A9%B6%E6%89%80%E6%BE%84%E6%B1%9F%E5%8F%A4%E7%94%9F%E7%89%A9%E7%A0%94%E7%A9%B6%E7%AB%99_(53696261053).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E5%8D%97%E4%BA%AC%E5%9C%B0%E8%B4%A8%E5%8F%A4%E7%94%9F%E7%89%A9%E7%A0%94%E7%A9%B6%E6%89%80%E6%BE%84%E6%B1%9F%E5%8F%A4%E7%94%9F%E7%89%A9%E7%A0%94%E7%A9%B6%E7%AB%99_%2853696261053%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Estação de pesquisa paleontológica do Instituto de Nanquim (CAS) em Chengjiang",
+      "caption_pt": "Unidade científica dedicada à preservação e estudo dos fósseis moles da Explosão Cambriana",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "YN-004-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengjiang_Fossil_Site_(53696054031).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Chengjiang_Fossil_Site_%2853696054031%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Paisagem estratigráfica e encosta protegida do sítio fossilífero em Chengjiang",
+      "caption_pt": "Colina de Maotianshan onde ocorre a fauna excepcionalmente preservada da biota de Chengjiang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "YN-004-05",
+      "type": "gallery",
+      "author": "Woudloper",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mafangscolex_sinensis,_Chengjiang_biota.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mafangscolex_sinensis%2C_Chengjiang_biota.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espécime fóssil Mafangscolex sinensis da biota cambriana de Chengjiang",
+      "caption_pt": "Preservação detalhada de tecidos moles do Cambriano Inferior típica dos xistos de Maotianshan",
+      "season": "unspecified",
       "verified": true
     }
   ],

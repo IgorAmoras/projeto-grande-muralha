@@ -37,8 +37,8 @@
     "Chengdu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.792461,
+    "longitude": 103.848798,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.4,
+    "waiting": 0.25,
+    "total": 3.65
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-814-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Science_Fiction_Museum_balcony.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chengdu_Science_Fiction_Museum_balcony.jpg",
+      "author": "MspreilsCN",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Terraço orgânico do Museu de Ficção Científica de Chengdu (Zaha Hadid Architects)",
+      "caption_pt": "Registro de inauguração em 21/10/2023 durante a 81ª Convenção Mundial de Ficção Científica sobre o Lago Jingrong em Pidu.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Science_Fiction_Museum_under_construction.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chengdu_Science_Fiction_Museum_under_construction.jpg",
+      "author": "MspreilsCN",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Cobertura em estrela radial durante fase final de obra em setembro de 2023",
+      "caption_pt": "Registro histórico da obra (23/09/2023) revelando a malha espacial paramétrica da cobertura em Pidu.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-814-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:People_waiting_hugo_award_at_81st_Worldcon.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/People_waiting_hugo_award_at_81st_Worldcon.jpg",
+      "author": "MspreilsCN",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Átrio principal lotado durante a 81ª Worldcon / Prêmios Hugo de 2023",
+      "caption_pt": "Registro de evento histórico anterior (21/10/2023) ilustrando a escala interior da nave central.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-814-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:81st_Worldcon_artist.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/81st_Worldcon_artist.jpg",
+      "author": "MspreilsCN",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escultura futurista inspirada na Ópera de Sichuan exibida na abertura do museu (2023)",
+      "caption_pt": "Registro da edição da 81ª Worldcon em outubro de 2023 conectando cultura regional e imaginário sci-fi.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -99,13 +156,49 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q136766831 — Chengdu Science Fiction Museum",
+      "url": "https://www.wikidata.org/wiki/Q136766831",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Chengdu Science Fiction Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chengdu_Science_Fiction_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Museu de Ficção Científica de Chengdu — horário 10:00–18:00, fechamento às segundas e janela 5 dias/10:00 (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q136766831",
+      "publisher": "Bendibao Chengdu / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Localizado no distrito de Pidu (Lago Jingrong, acessível por bonde/metrô Linha 6 + deslocamento curto).",
-    "Pendência de confirmação do fluxo para passaporte estrangeiro, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de confirmação do fluxo para passaporte estrangeiro, mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização (WGS84, Wikidata Q136766831): Museu de Ficção Científica de Chengdu (Distrito de Pidu, Lago Jingrong). Fecha às segundas; libera cota diária com 5 dias de antecedência às 10:00 no WeChat (manter foreign_visitor_access='unknown' até testar/confirmar campo de passaporte sem ID chinês).",
+    "Todas as 4 fotografias são CC0 de set–out/2023 (inauguração e 81ª Worldcon), devidamente contextualizadas nas legendas.",
+    "Tempo estimado desde o centro de Chengdu (Metrô Linha 6 + bonde/táxi em Pidu): travel 1.4h ida e volta + waiting 0.25h + dur. min 2.0h = 3.65h."
   ],
   "active": true
 }

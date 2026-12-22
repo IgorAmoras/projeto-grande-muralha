@@ -47,28 +47,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": "https://yuyues.hnmuseum.com/w/home?stack-key=18330477",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Confirmar em fevereiro de 2027 a abertura da cava e o regime de reserva independente."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Combinar com o Museu de Hunan (HN-001) para compreender primeiro os artefatos transferidos e depois visitar a cava original preservada da Tumba 3 em Mawangdui",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -89,6 +91,62 @@
       "alt_pt": "Referência às tumbas 1 e 3 de Mawangdui, anterior à reabertura",
       "caption_pt": "Referência às tumbas 1 e 3 de Mawangdui, anterior à reabertura · 20/08/2010 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-002-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auspicious_eating_oval_lacquer_food_case,_Mawangdui,_Changsha,_Hunan,_Hunan_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Auspicious_eating_oval_lacquer_food_case%2C_Mawangdui%2C_Changsha%2C_Hunan%2C_Hunan_Museum.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Caixa oval em madeira laqueada Han Ocidental escavada nas tumbas de Mawangdui",
+      "caption_pt": "Laqueamento de precisão em vermelho e preto exibido no acervo principal de Changsha",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-002-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_lacquer_soup_spoon,_Mawangdui,_Changsha,_Hunan,_Hunan_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/A_lacquer_soup_spoon%2C_Mawangdui%2C_Changsha%2C_Hunan%2C_Hunan_Museum.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Colher cerimonial laqueada proveniente do enxoval funerário de Xin Zhui em Mawangdui",
+      "caption_pt": "Utensílio leve e intacto após dois milênios graças à vedação com argila branca e carvão",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-002-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Mirror_(10112785314).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bronze_Mirror_%2810112785314%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Espelho de bronze polido e ornamentado escavado no complexo Han de Mawangdui",
+      "caption_pt": "Metalurgia de bronze com iconografia cosmológica Han Ocidental",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-002-05",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_Weapons_from_Tomb_-3_(10112860776).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bronze_Weapons_from_Tomb_-3_%2810112860776%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Armamento de bronze e peças rituais provenientes diretamente da Tumba 3 de Mawangdui",
+      "caption_pt": "Contexto militar e administrativo do filho do Marquês de Dai sepultado na Tumba 3",
+      "season": "summer",
       "verified": true
     }
   ],

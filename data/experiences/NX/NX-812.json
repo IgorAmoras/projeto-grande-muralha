@@ -36,8 +36,8 @@
     "Ningxia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.283457,
+    "longitude": 106.5186611,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,20 +60,20 @@
     "environment": "mixed",
     "opening_hours": "Inverno 09:00–17:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): baixíssima temporada, frequentemente com isenção sazonal do ingresso básico (transporte interno e túneis podem cobrar à parte; passeios de barco pausados no frio)."
     ],
     "best_time": "Manhã ensolarada de inverno a partir de Yinchuan",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NX-812-01",
+      "type": "cover",
+      "author": "霧島聖",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B4%9E%E6%B2%9F%E9%81%97%E5%9D%80.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E6%B0%B4%E6%B4%9E%E6%B2%9F%E9%81%97%E5%9D%80.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paisagem estratigráfica e passarela arqueológica do sítio paleolítico de Shuidonggou",
+      "caption_pt": "Sequência de loesse datada de ~30.000 anos onde foram encontradas indústrias líticas de lâminas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-812-02",
+      "type": "gallery",
+      "author": "ping lin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B4%9E%E6%B2%9F_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E6%B0%B4%E6%B4%9E%E6%B2%9F_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Barrancos de loesse erodidos e acesso às galerias defensivas Ming de Cangbingdong",
+      "caption_pt": "Complexo de trincheiras e esconderijos subterrâneos escavados sob a borda fronteiriça",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-812-03",
+      "type": "gallery",
+      "author": "ping lin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B4%9E%E6%B2%9F_-_panoramio_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E6%B0%B4%E6%B4%9E%E6%B2%9F_-_panoramio_%281%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Trecho preservado da Grande Muralha de terra socada junto ao cânion de Shuidonggou",
+      "caption_pt": "Articulação defensiva da dinastia Ming ao sul da curva do Rio Amarelo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-812-04",
+      "type": "gallery",
+      "author": "danmairen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shuidonggou_Great_Wall_(%E6%B0%B4%E6%B4%9E%E6%B2%9F)_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Shuidonggou_Great_Wall_%28%E6%B0%B4%E6%B4%9E%E6%B2%9F%29_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perfil longo da muralha fronteiriça Ming cruzando a estepe semiárida de Lingwu",
+      "caption_pt": "Continuidade visual das fortificações fronteiriças entre Yinchuan e Shaanxi",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +151,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 水洞沟 灵武",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B0%B4%E6%B4%9E%E6%B2%9F%20%E7%81%B5%E6%AD%A6&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Em temporadas recentes de inverno, Ningxia adota isenção no ingresso principal mantendo tarifas para transporte interno e Cangbingdong."
+    "Campanha Arqueologia (G3-B009). Em temporadas recentes de inverno, Ningxia adota isenção no ingresso principal mantendo tarifas para transporte interno e Cangbingdong.",
+    "Coordenada WGS84: área do parque arqueológico de Shuidonggou no OSM way/1242824043 (38.283457, 106.5186611)."
   ],
   "active": true
 }

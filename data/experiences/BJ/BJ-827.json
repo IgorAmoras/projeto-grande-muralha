@@ -37,8 +37,8 @@
     "bronze"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.903611,
+    "longitude": 116.395,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 8
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.75,
+    "total": 6.15
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-827-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/20200110_National_Museum_of_China-1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20200110_National_Museum_of_China-1.jpg",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada oeste monumental do Museu Nacional da China na Praça Tiananmen em janeiro de 2020",
+      "caption_pt": "Fachada oeste do Museu Nacional da China no inverno (10/01/2020)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-827-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Front_of_National_Museum_of_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_of_National_Museum_of_China.jpg",
+      "author": "Shujianyang",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista frontal da colunata do Museu Nacional da China",
+      "caption_pt": "Colunata frontal na Praça Tiananmen (27/03/2016)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-827-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Beijing_%28November_2016%29_-_241.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_241.jpg",
+      "author": "Another Believer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio monumental interno do Museu Nacional da China",
+      "caption_pt": "Grande átrio interno do Museu Nacional da China (21/11/2016)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-827-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/20251026_National_Museum_of_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251026_National_Museum_of_China.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Iluminação noturna da fachada do Museu Nacional da China em outubro de 2025",
+      "caption_pt": "Fachada iluminada à noite na Praça Tiananmen (26/10/2025)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chnmuseum.cn/",
@@ -112,6 +169,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1074318",
+      "title": "National Museum of China (Q1074318) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -119,7 +186,9 @@
   "notes": [
     "Reserva nominal online obrigatória 7 dias antes às 17h00 (sem bilheteria presencial). Aceita passaporte estrangeiro; entrada pelo Portão Norte com passaporte físico original (Metrô Linha 1, Tiananmen East).",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva gratuita libera 7 dias antes às 17:00; aceita passaporte estrangeiro com registro exatamente igual ao passaporte e entrada física pelo PORTÃO NORTE. Em frente ao Grande Salão do Povo (1959 'Dez Grandes Edifícios'); fácil 6–8 horas entre 'China Antiga' (B1) e 'Estrada do Rejuvenescimento'."
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva gratuita libera 7 dias antes às 17:00; aceita passaporte estrangeiro com registro exatamente igual ao passaporte e entrada física pelo PORTÃO NORTE. Em frente ao Grande Salão do Povo (1959 'Dez Grandes Edifícios'); fácil 6–8 horas entre 'China Antiga' (B1) e 'Estrada do Rejuvenescimento'.",
+    "ALERTA INÍCIO DE MARÇO 2027 (Duas Sessões / 两会): nos primeiros dias de março (tipicamente 04–05/03 em diante), o perímetro da Praça Tiananmen sofre bloqueios severos e possíveis suspensões/cortes de cotas no Museu Nacional; priorizar a visita em meados/fim de fevereiro.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 1 Tiananmen East saída C/D); waiting=0.75h (triagem aeroportuária de segurança do perímetro + controle de passaporte no Portão Norte); total=6.15h sobre recommended=5h."
   ],
   "active": true
 }

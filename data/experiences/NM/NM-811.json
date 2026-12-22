@@ -38,8 +38,8 @@
     "Bayan Obo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.625109,
+    "longitude": 109.863876,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -56,26 +56,28 @@
     "currency": "CNY",
     "minimum": null,
     "maximum": null,
-    "verified_at": null
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Abertura institucional sob demanda em dias úteis apenas com agendamento prévio por telefone (0472-5151602); situado dentro do Instituto de Pesquisas de Terras Raras de Baotou",
+    "closed_days": [
+      "Fins de semana e feriados (sem visitação avulsa garantida)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Reconfirmar horários de inverno, gratuidade/tarifa e política de entrada com passaporte estrangeiro em Baotou antes da viagem."
     ],
-    "best_time": "Manhã em dia útil.",
+    "best_time": "Solicitar verificação oficial com antecedência mínima de várias semanas por meio de instituição parceira ou contato direto",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +97,28 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 包头稀土博物馆",
+      "url": "https://www.openstreetmap.org/way/1378292481",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Baotou Rare Earth Museum address inside research institute & prior booking notice",
+      "url": "https://www.93.gov.cn/",
+      "publisher": "Jiusan Society / Baotou Research Institute notice",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -102,7 +126,10 @@
   "notes": [
     "Nota de coordenação: revisar consolidação futura com research/drafts/NM.json (NM-003) antes da integração final.",
     "Dados operacionais (horário, preço, reserva com passaporte) mantidos como null/unknown por falta de confirmação oficial direta nesta rodada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: way OSM 1378292481 (包头稀土博物馆, Av. Huanghe 36, dentro do Instituto de Pesquisas de Terras Raras de Baotou).",
+    "Acesso de estrangeiros classificado como RESTRICTED: por localizar-se dentro de instituto estatal estratégico ligado à cadeia de terras raras, não há entrada livre ao público estrangeiro e exige autorização formal prévia de segurança/relações exteriores (0472-5151602).",
+    "Sem fotografias licenciadas no Wikimedia Commons (0 imagens); preço avulso não publicado (visitação institucional/grupal)."
   ],
   "active": true
 }

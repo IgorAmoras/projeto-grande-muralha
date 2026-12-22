@@ -37,8 +37,8 @@
     "Shantou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.3578525,
+    "longitude": 116.6694518,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 8
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 3.55
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-816-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250930_Zhongshan_Jinianting.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/20250930_Zhongshan_Jinianting.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão Memorial Zhongshan no centro radial da rotatória histórica de Xiaogongyuan em Shantou.",
+      "caption_pt": "Marco geométrico de Xiaogongyuan em Jinping (Shantou), ponto focal das vias qilou em estrela.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-816-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250930_Xiao_Gongyuan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/20250930_Xiao_Gongyuan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto de edifícios qilou com arcadas contínuas voltadas para a praça de Xiaogongyuan em Shantou.",
+      "caption_pt": "Bairro comercial republicano com arcadas qilou portuárias dos anos 1920–30 em Shantou.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-816-03",
+      "type": "gallery",
+      "author": "张彬",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jinping,_Shantou,_Guangdong,_China_-_panoramio_(32).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jinping%2C_Shantou%2C_Guangdong%2C_China_-_panoramio_%2832%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachadas históricas deterioradas em estuque e arcos de galeria qilou no bairro antigo de Jinping.",
+      "caption_pt": "Arquitetura mercantil pré-reforma revelando a textura construtiva original do porto de Shantou.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-816-04",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2002%E5%B9%B4%E6%B1%95%E5%A4%B4%E5%AE%89%E5%B9%B3%E8%B7%AF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/2002%E5%B9%B4%E6%B1%95%E5%A4%B4%E5%AE%89%E5%B9%B3%E8%B7%AF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corredor histórico da Rua Anping em Shantou fotografado em julho de 2002.",
+      "caption_pt": "Eixo da Rua Anping ligado ao conjunto Xiaogongyuan (registro histórico de 2002).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-816-05",
+      "type": "gallery",
+      "author": "Lhzss8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shantou_Qiaopi_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Shantou_Qiaopi_Museum.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada histórica do Museu Qiaopi de Shantou na Waima Rd em fevereiro.",
+      "caption_pt": "Museu Qiaopi (nº 18 Waima Rd, arquivo Memória do Mundo UNESCO sobre cartas-remessa ultramarinas, foto de fev/2024).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gd.gov.cn/",
@@ -95,13 +166,36 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Xiaogongyuan Zhongshan Memorial Pavilion (way/532956287)",
+      "url": "https://www.openstreetmap.org/way/532956287",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata · Shantou Qiaopi Museum (Q142227985)",
+      "url": "https://www.wikidata.org/wiki/Q142227985",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Conexão ferroviária direta de alta velocidade a partir de Shenzhen/Guangzhou ou Xiamen (Estação Shantou).",
-    "Pendência de horários exatos do Museu Qiaopi, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de horários exatos do Museu Qiaopi, mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto âncora central no Pavilhão Zhongshan de Xiaogongyuan (distrito de Jinping, Shantou) via OpenStreetMap way/532956287 (WGS84); Museu Qiaopi de Shantou (18 Waima Rd, a ~300 m a sul) verificado em 23.35557, 116.67005 via Wikidata Q142227985.",
+    "[Operação Museu Qiaopi] Museu Qiaopi funciona ter–dom 09:00–17:00 (última entrada 16:30), gratuito com registro presencial/documento (atenção a eventual fila ou controle online em dias de Ano-Novo Chinês).",
+    "[Tempo] Deslocamento local de ~0,4h ida e volta desde hospedagem central em Shantou (não inclui viagem interurbana Guangzhou/Shenzhen ↔ Shantou via trem-bala); entrada/registro no museu ~0,15h. Total = 0,4 + 0,15 + 3,0 (mínimo) = 3,55h."
   ],
   "active": true
 }

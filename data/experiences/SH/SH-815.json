@@ -36,8 +36,8 @@
     "arquitetura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.23354,
+    "longitude": 121.48278,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 4.75
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "tuesday"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.snhm.org.cn/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-815-img-01",
+      "type": "cover",
+      "author": "SSYoung",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(New)_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Shanghai_Natural_History_Museum_%28New%29_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em concha náutilo de Perkins+Will para o Museu de História Natural de Xangai",
+      "caption_pt": "Nova sede do Museu de História Natural no Parque de Esculturas de Jing'an.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-815-img-02",
+      "type": "gallery",
+      "author": "Another Believer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(2015)_-_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Shanghai_Natural_History_Museum_%282015%29_-_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pele celular e rampa ajardinada do Museu de História Natural no inverno",
+      "caption_pt": "Paredes bio-celulares e parque externo em dezembro (dezembro de 2015).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-815-img-03",
+      "type": "gallery",
+      "author": "Another Believer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(2015)_-_05.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Shanghai_Natural_History_Museum_%282015%29_-_05.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio envidraçado helicoidal no Museu de História Natural de Xangai",
+      "caption_pt": "Estrutura em fachada celular de vidro iluminando as galerias descendentes.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-815-img-04",
+      "type": "gallery",
+      "author": "xiquinhosilva from Cacau",
+      "source_url": "https://commons.wikimedia.org/wiki/File:23006-Shanghai_(32943184781).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/23006-Shanghai_%2832943184781%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Átrio central em múltiplos níveis com modelos de baleias e fósseis suspensos",
+      "caption_pt": "Grande vazio central do museu articulando as galerias evolutivas.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.snhm.org.cn/",
@@ -99,6 +156,16 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Shanghai Natural History Museum (Q1312291) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1312291",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -106,7 +173,9 @@
   "notes": [
     "Endereço: 510 West Beijing Road, Jing'an (静安区北京西路510号). Metrô Linha 13, Estação Natural History Museum (自然博物馆站).",
     "Compra nominal online com até 7 dias de antecedência (suporta passaporte; não há bilheteria presencial comum). Cinemas 4D pagos à parte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "ATENÇÃO AO DIA DE FECHAMENTO: fecha às TERÇAS-FEIRAS (não segundas!), exceto feriados nacionais. Ingresso 30 CNY com reserva online prévia informando passaporte; na chegada, validar o passaporte físico no balcão do Service Center no saguão. Metrô Linha 13 Shanghai Natural History Museum.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 13); waiting=0.25h; total=4.75h sobre recommended=4h."
   ],
   "active": true
 }

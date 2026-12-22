@@ -38,8 +38,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.8811623,
+    "longitude": 123.9004094,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 4.25
   },
   "cost": {
     "currency": "CNY",
@@ -65,7 +65,7 @@
       "segunda-feira, exceto feriados",
       "véspera e 2 primeiros dias do Ano-Novo Lunar (05–07/02/2027)"
     ],
-    "reservation_required": true,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -76,9 +76,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -86,7 +86,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-819-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fushun_War_Criminals_Mgmt_Center_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Fushun_War_Criminals_Mgmt_Center_1.jpg",
+      "author": "Yoshi Canopus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão principal do antigo Centro de Gestão de Criminosos de Guerra de Fushun",
+      "caption_pt": "Entrada da prisão construída em 1936 onde ficaram detidos Puyi e prisioneiros japoneses após 1950.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-819-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fushun_War_Criminals_Mgmt_Center_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Fushun_War_Criminals_Mgmt_Center_2.jpg",
+      "author": "Yoshi Canopus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício principal administrativo e museológico no complexo de Fushun",
+      "caption_pt": "Ala histórica aberta diariamente como memorial (exceto segundas-feiras e primeiros 3 dias do Ano Novo Lunar).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-819-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_1.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Bloco de celas preservado no sítio histórico de Fushun",
+      "caption_pt": "Instalações originais de reclusão e estudos documentando o processo de julgamento e anistia (1950–1964).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-819-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_2.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pátios e corredores de circulação do complexo prisional de Fushun",
+      "caption_pt": "Organização espacial preservada no distrito de Shuncheng.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-819-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_3.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E6%8A%9A%E9%A1%BA%E6%88%98%E7%8A%AF%E7%AE%A1%E7%90%86%E6%89%80%E9%81%97%E5%9D%80_3.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Jardins e dependências anexas do Centro Memorial de Fushun",
+      "caption_pt": "Áreas onde Puyi cumpriu detenção antes da anistia especial de 1959.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.fushun.gov.cn/",
@@ -101,12 +172,58 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 撫順戰犯管理所 (way/991723620)",
+      "url": "https://www.openstreetmap.org/way/991723620",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q826694 — Fushun War Criminals Management Centre",
+      "url": "https://www.wikidata.org/wiki/Q826694",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Governo de Fushun — isenção de reserva online e registro presencial com passaporte, 09:00–16:00 corte 15:00 (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q826694",
+      "publisher": "fushun.gov.cn / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Fushun War Criminals Management Centre",
+      "url": "https://commons.wikimedia.org/wiki/Category:Fushun_War_Criminals_Management_Centre",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros podem usar passaporte físico no balcão caso o WeChat exija ID chinês."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros podem usar passaporte físico no balcão caso o WeChat exija ID chinês.",
+    "Geolocalização (WGS84, OSM way/991723620 / Wikidata Q826694): 抚顺战犯管理所 (Shuncheng, Fushun).",
+    "Confirmado regime oficial de entrada para estrangeiros: portadores de passaporte, HK/Macau/TW e residência permanente NÃO precisam de reserva online prévia — entrada por registro manual presencial com passaporte original na portaria (09:00–16:00, corte às 15:00; fechado segundas, Véspera e Dias 1–2 do CNY = 05–07/02/2027).",
+    "Tempo estimado a partir de Shenyang (~50 min por trecho até Fushun): travel 2.0h ida e volta + waiting 0.25h + dur. min 2.0h = 4.25h."
   ],
   "active": true
 }

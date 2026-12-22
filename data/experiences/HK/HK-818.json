@@ -37,8 +37,8 @@
     "retro-tech"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.32871645,
+    "longitude": 114.16392714,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,14 +67,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Tarde entre 14:00 e 18:00 quando todas as barracas e lojas de componentes eletrônicos estão em plena atividade.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-818-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ap_Liu_St_%2812051292744%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ap_Liu_St_(12051292744).jpg",
+      "author": "Karen Clarke Ng",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Bancas iluminadas ao longo do mercado de eletrônica da Rua Apliu",
+      "caption_pt": "Movimento vespertino entre as tendas de eletrônica, áudio e ferramentas da Rua Apliu em Sham Shui Po (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-818-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Apliu_near_Nam_Cheong_St.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apliu_near_Nam_Cheong_St.JPG",
+      "author": "Pathogenhk",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trecho da Rua Apliu junto à Nam Cheong Street com lojas de áudio e componentes",
+      "caption_pt": "Comércio especializado em peças eletrônicas, antenas e áudio vintage na Rua Apliu (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-818-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Apliu_Street_2011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apliu_Street_2011.jpg",
+      "author": "Qwer132477",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corredor de barracas sob fachadas residenciais perto da Pei Ho Street em Sham Shui Po",
+      "caption_pt": "Fileira contínua de barracas de hardware e acessórios na Rua Apliu (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://apliu-street.hk/",
@@ -95,6 +138,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q4779988 — Apliu Street",
+      "url": "https://www.wikidata.org/wiki/Q4779988",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

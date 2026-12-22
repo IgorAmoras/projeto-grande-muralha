@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.72881,
+    "longitude": 113.3492,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,7 +59,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:00).",
+    "opening_hours": "Terça a domingo, 09:00–16:00/17:00 (confirmar horário estacional vigente; apresentações de bianzhong às 10:30 e 15:30 pagas à parte).",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-821-01",
+      "type": "cover",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B9%96%E5%8C%97%E7%9C%81%E9%9A%8F%E5%B7%9E%E5%B8%82%E5%8F%B6%E5%AE%B6%E5%B1%B1111%E5%8F%B7%E5%A2%93%E5%87%BA%E5%9C%9F-%E8%9F%A0%E9%BE%99%E7%BA%B9%E7%9B%96%E9%9D%92%E9%93%9C%E7%BD%8D-%E8%A5%BF%E5%91%A8%EF%BC%88%E5%89%8D1046-%E5%89%8D771%EF%BC%89-%E9%9A%8F%E5%B7%9E%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F_2024-10-31.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%E6%B9%96%E5%8C%97%E7%9C%81%E9%9A%8F%E5%B7%9E%E5%B8%82%E5%8F%B6%E5%AE%B6%E5%B1%B1111%E5%8F%B7%E5%A2%93%E5%87%BA%E5%9C%9F-%E8%9F%A0%E9%BE%99%E7%BA%B9%E7%9B%96%E9%9D%92%E9%93%9C%E7%BD%8D-%E8%A5%BF%E5%91%A8%EF%BC%88%E5%89%8D1046-%E5%89%8D771%EF%BC%89-%E9%9A%8F%E5%B7%9E%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F_2024-10-31.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vaso ritual lei de bronze Zhou Ocidental escavado em Yejiashan e conservado no Museu de Suizhou",
+      "caption_pt": "Bronze Zhou Ocidental escavado na Tumba 111 de Yejiashan (Suizhou), no acervo do Museu de Suizhou (2024) · foto: Kcx36",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-821-02",
+      "type": "gallery",
+      "author": "风之清扬 (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Marquis_Yi_of_Zeng_in_Hubei_Provincial_Museum.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tomb_of_Marquis_Yi_of_Zeng_in_Hubei_Provincial_Museum.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Reconstituição da câmara funerária do Marquês Yi de Zeng originalmente escavada em Leigudun, Suizhou",
+      "caption_pt": "Galeria da tumba do Marquês Yi de Zeng (sítio escavado em Leigudun, Suizhou) · foto: 风之清扬",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-821-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGolden_Cup%2C_Warring_States%2C_Hubei_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Golden_Cup%2C_Warring_States%2C_Hubei_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Taça de ouro dos Estados Combatentes oriunda da tumba do Marquês Yi de Zeng em Suizhou",
+      "caption_pt": "Taça de ouro com tampa escavada na tumba do Marquês Yi de Zeng em Suizhou · foto: Huangdan2060",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-821-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABronze_Weight%2C_Tomb_of_Marquis_Yi_of_Zeng_%2810166489455%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Bronze_Weight%2C_Tomb_of_Marquis_Yi_of_Zeng_%2810166489455%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Peso de bronze escavado na tumba do Marquês Yi de Zeng em Suizhou",
+      "caption_pt": "Artefato metrológico de bronze procedente de Leigudun (Suizhou) · foto: Gary Todd",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.szbwg.net/",
@@ -99,12 +156,35 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata: Suizhou Museum (Q130744509) & Tomb of Marquis Yi of Zeng (Q1196070)",
+      "url": "https://www.wikidata.org/wiki/Q130744509",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "随州市博物馆参观须知及编钟乐舞演出时间",
+      "url": "https://www.szbwg.net/",
+      "publisher": "Museu de Suizhou",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-116 promovido em G2-B37. Apresentações musicais de bianzhong têm horários/bilheteria próprios no local."
+    "Candidato D-G2-116 promovido em G2-B37. Apresentações musicais de bianzhong têm horários/bilheteria próprios no local.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q130744509 (31.72881, 113.3492 — Museu de Suizhou; o sítio original da Tumba do Marquês Yi em Leigudun Q1196070 fica contíguo em 31.7309, 113.3449).",
+    "Sobreposição temático-museológica com HB-003 (Wuhan guarda os originais principais de Zeng Hou Yi, enquanto Suizhou preserva o sítio de Leigudun e bronzes de Yejiashan); conjuntos de fotos mantidos 100% disjuntos entre HB-003 e HB-821."
   ],
   "active": true
 }

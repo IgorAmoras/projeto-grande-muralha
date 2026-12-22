@@ -43,9 +43,9 @@
     "deep_dive": 0.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.2,
+    "total": 1.25
   },
   "cost": {
     "currency": "CNY",
@@ -55,22 +55,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~06:45-21:40 (Longyang Rd ↔ Aeroporto Pudong; picos de 430 km/h em horários específicos reduzidos para 300 km/h)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã ou tarde em horários com velocidade máxima comercial vigente (evitar apenas espera longa na plataforma); combinável com SH-002 na mesma estação.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Trem de levitação magnética em Longyang Road",
       "caption_pt": "Trem de levitação magnética em Longyang Road · 15/11/2014",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-001-img-02",
+      "type": "gallery",
+      "author": "Chainwit.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/China-Shanghai_%282024%29_Maglev_train_-_img_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Nariz aerodinâmico do trem Maglev Transrapid estacionado na plataforma de Xangai",
+      "caption_pt": "Composição Transrapid do Maglev de Xangai em operação na plataforma (abril de 2024).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-001-img-03",
+      "type": "gallery",
+      "author": "Txo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maglev_de_Shangh%C3%A1i_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Maglev_de_Shangh%C3%A1i_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Trem Maglev percorrendo o viaduto de levitação magnética em Xangai",
+      "caption_pt": "Via elevada em viga de concreto dedicada ao sistema de estator síncrono linear.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-001-img-04",
+      "type": "gallery",
+      "author": "J. Patrick Fischer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2009_Shanghai_Maglev_interior.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2009_Shanghai_Maglev_interior.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Interior da cabine de passageiros do trem Maglev de Xangai",
+      "caption_pt": "Cabine interna de passageiros do sistema Transrapid em operação comercial.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-001-img-05",
+      "type": "gallery",
+      "author": "kallerna",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Maglev_4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shanghai_Maglev_4.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painel digital interno exibindo velocidade instantânea em km/h no Maglev",
+      "caption_pt": "Indicador digital de velocidade a bordo no inverno (janeiro de 2020).",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -148,6 +204,16 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "China-Shanghai (2024) Maglev train - img 01.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -157,7 +223,9 @@
     "Conexão com a linha 2 em Longyang. A duração exclui espera e acesso ao metrô.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente.",
+    "Bilhete de 50 CNY (40 CNY apresentando cartão de embarque aéreo no mesmo dia); compra presencial sem reserva prévia aceitando passaporte/dinheiro/Alipay.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 2/7/16/18 até Longyang Rd a partir do centro); waiting=0.2h (intervalo de 15–20 min); total=1.25h para 1 perna de viagem (recommended=0.25h)."
   ],
   "active": true
 }

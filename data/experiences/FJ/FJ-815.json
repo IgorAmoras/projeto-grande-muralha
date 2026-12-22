@@ -35,8 +35,8 @@
     "linhagens marciais"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.9224664,
+    "longitude": 118.6098168,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Inverno (fev): clima suave e agradável em Quanzhou."
     ],
     "best_time": "Manhã combinada com outros templos multirreligiosos do centro antigo de Quanzhou",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-815-01",
+      "type": "cover",
+      "author": "SCJiang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202501_Southern_Shaolin_Monastery_in_Quanzhou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/202501_Southern_Shaolin_Monastery_in_Quanzhou.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão de entrada do Mosteiro Shaolin do Sul no Monte Qingyuan, Quanzhou (janeiro de 2025)",
+      "caption_pt": "Fachada e complexo reconstruído do templo marcial histórico em Quanzhou registrado no inverno de 2025",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://fz.bendibao.com/",
@@ -93,12 +108,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Quanzhou Southern Shaolin Temple",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B3%89%E5%B7%9E%E5%B0%91%E6%9E%97%E5%AF%BA&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Marcial (G3-B015). IMPORTANTE: diferenciar a lenda popular de 'Nan Shaolin' das reconstruções arquitetônicas modernas dos anos 1990 e da história documentada do Wuzuquan de Fujian."
+    "Campanha A China Marcial (G3-B015). IMPORTANTE: diferenciar a lenda popular de 'Nan Shaolin' das reconstruções arquitetônicas modernas dos anos 1990 e da história documentada do Wuzuquan de Fujian.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do complexo Shaolin do Sul em Quanzhou (OSM way/294951082). Foto atual de janeiro de 2025."
   ],
   "active": true
 }

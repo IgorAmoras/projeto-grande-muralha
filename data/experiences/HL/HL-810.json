@@ -37,8 +37,8 @@
     "tigre siberiano"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.81333,
+    "longitude": 126.59639,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,14 +47,14 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.5,
+    "total": 3.5
   },
   "cost": {
     "currency": "CNY",
     "minimum": 90,
-    "maximum": 110,
+    "maximum": 120,
     "verified_at": "2026-12-21"
   },
   "visit": {
@@ -68,13 +68,13 @@
       "Fevereiro é pico de inverno e neve em Harbin (temperaturas frequentemente entre -10 °C e -25 °C); roupas térmicas pesadas e proteção para baterias de câmera são indispensáveis."
     ],
     "best_time": "Manhã cedo (8h30–11h), quando os tigres estão mais ativos na neve.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-810-01",
+      "type": "cover",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201907_Siberian_Tiger_Park_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/201907_Siberian_Tiger_Park_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tigre-siberiano adulto em campo aberto no Parque dos Tigres Siberianos de Harbin",
+      "caption_pt": "Tigre-siberiano em área aberta do parque em Songbei (registro de julho).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-810-02",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201907_Siberian_Tiger_Park_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/201907_Siberian_Tiger_Park_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão e área de acesso dos visitantes do Parque dos Tigres Siberianos",
+      "caption_pt": "Área de entrada e acesso do parque em Songbei.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-810-03",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201907_Siberian_Tiger_Park_06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/201907_Siberian_Tiger_Park_06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grupo de tigres-siberianos no interior da reserva de Harbin",
+      "caption_pt": "Grupo de tigres em semicativeiro observados a partir dos veículos internos.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-810-04",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201907_Siberian_Tiger_Park_100.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/201907_Siberian_Tiger_Park_100.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarela elevada de observação sobre os recintos do Parque dos Tigres Siberianos",
+      "caption_pt": "Passarela elevada percorrida a pé após o circuito de ônibus.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Siberian_Tiger_Park",
@@ -94,6 +151,26 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata — Siberian Tiger Park (Q3959995)",
+      "url": "https://www.wikidata.org/wiki/Q3959995",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Siberian tiger Park",
+      "url": "https://commons.wikimedia.org/wiki/Category:Siberian_tiger_Park",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -101,7 +178,11 @@
   "notes": [
     "Endereço: 88 Songbei Street, distrito de Songbei (松北区松北街88号), próximo à Ilha do Sol; sem metrô direto (táxi/carro de aplicativo ~20–30 min do centro de Harbin).",
     "Faixa de preço de referência (2025–2026): 90 a 110 CNY para ingresso básico com ônibus de observação; itens extras de alimentação são opcionais e dispensáveis.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenadas WGS84 (45.81333, 126.59639 · Wikidata Q3959995) referem-se diretamente ao Parque dos Tigres Siberianos de Heilongjiang em Songbei.",
+    "Composição de custo confirmada: ~90 CNY ingresso básico + ~30 CNY ônibus de observação (~120 CNY total padrão; veículos com grade/alimentação custam ~100 CNY extras opcionais).",
+    "Fotos verificadas disponíveis na Commons são de verão (julho/2019); em fevereiro de 2027 o parque opera normalmente em inverno sobre neve.",
+    "time_hours: estimativa editorial considerando ~1.0h de táxi/aplicativo ida e volta desde Daoli/centro + ~0.5h de bilheteria e embarque no ônibus interno + 2.0h mínimo (total >= 3.5h)."
   ],
   "active": true
 }

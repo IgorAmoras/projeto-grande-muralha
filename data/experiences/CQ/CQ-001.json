@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 50,
+    "maximum": 50,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo, 09:00–17:00 (bilheteria e última entrada às 16:30).",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta pela manhã mediante reserva prévia (1 a 7 dias antes via WeChat 重庆中国三峡博物馆 com número de passaporte).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -104,6 +106,76 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Estruturas das escadas rolantes do museu no Yangtzé",
       "caption_pt": "Estruturas das escadas rolantes do museu no Yangtzé · 14/09/2014",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-001-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250522_Baiheliang_%28153905%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/20250522_Baiheliang_%28153905%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Inscrição hidrológica histórica de Baiheliang gravada no arenito submerso sob o Yangtzé",
+      "caption_pt": "Inscrição de Huang Tingjian ('元符庚辰涪翁来') conservada na câmara subaquática de Baiheliang (2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-001-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250522_Baiheliang_%28154033%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/20250522_Baiheliang_%28154033%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Registro histórico submerso de águas baixas gravado na crista de Baiheliang em Fuling",
+      "caption_pt": "Inscrição hidrológica de Xiao Xinggong observável pelas janelas submersas a 40m de profundidade (2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-001-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250522_Baiheliang_%28153639%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/20250522_Baiheliang_%28153639%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painéis líticos históricos preservados in situ no leito inundado pelo reservatório das Três Gargantas",
+      "caption_pt": "Conjunto epigráfico submerso preservado pelo princípio de pressão equilibrada em Baiheliang (2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-001-06",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250522_Baiheliang_%28155643%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/20250522_Baiheliang_%28155643%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Inscrição em escrita mongol preservada na crista submersa de Baiheliang",
+      "caption_pt": "Rara inscrição em mongol preservada no acervo epigráfico subaquático de Baiheliang (2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-001-07",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250522_Baiheliang_%28160956%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/20250522_Baiheliang_%28160956%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Visão geral da crista hidrológica White Crane Ridge iluminada dentro do tanque de preservação",
+      "caption_pt": "Sítio hidrológico milenar White Crane Ridge a 40m sob o nível do Yangtzé (2025) · foto: Yumeto",
       "season": null,
       "verified": true
     }
@@ -170,6 +242,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "重庆白鹤梁水下博物馆 票价（50元）、预约规则及周一闭馆公告",
+      "url": "https://www.bhlbwg.com/",
+      "publisher": "Museu Subaquático de Baiheliang / Museu das Três Gargantas",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -179,7 +263,8 @@
     "Os inventários municipais divergem entre 163 e 165 inscrições, mas concordam quanto aos 72 anos representados.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente.",
+    "Ingresso adulto regular 50 CNY (cobre museu terrestre + túnel submerso a 40m). Reserva antecipada de 1–7 dias recomendada por capacidade diária limitada; aceita passaporte online e na retirada/conferência presencial."
   ],
   "active": true
 }

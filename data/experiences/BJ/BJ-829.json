@@ -36,8 +36,8 @@
     "1957"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9362,
+    "longitude": 116.3304,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.25,
+    "total": 3.85
   },
   "cost": {
     "currency": "CNY",
@@ -64,7 +64,7 @@
     ],
     "reservation_required": true,
     "reservation_url": "https://www.bjp.org.cn/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "ATENÇÃO: fecha às terças-feiras (diferente da maioria dos museus de Pequim, que fecham às segundas), sendo ótima opção para segundas-feiras."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-829-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Beijing_Planetarium_%2820221112164636%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Planetarium_(20221112164636).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista externa dos pavilhões histórico e contemporâneo do Planetário de Pequim",
+      "caption_pt": "Pavilhões A (1957) e B do Planetário de Pequim (12/11/2022)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-829-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Old_wing_of_Beijing_Planetarium_%2820221011161550%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_wing_of_Beijing_Planetarium_(20221011161550).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cúpula e fachada original de 1957 do Pavilhão A do Planetário de Pequim",
+      "caption_pt": "Pavilhão A histórico de 1957 (11/10/2022)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-829-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Beijing_Planetarium_%2820240419145339%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Planetarium_(20240419145339).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada envidraçada contemporânea do Pavilhão B do Planetário de Pequim",
+      "caption_pt": "Pavilhão B contemporâneo (19/04/2024)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-829-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nandan_Meteorite.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nandan_Meteorite.jpg",
+      "author": "Shizhao",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Meteorito férreo de Nandan (680 kg) exposto no Planetário de Pequim",
+      "caption_pt": "Meteorito de ferro de Nandan (680 kg) em exposição (09/10/2006)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bjp.org.cn/",
@@ -97,13 +154,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q4348118",
+      "title": "Beijing Planetarium (Q4348118) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada pelo Portão Leste (Metrô Linha 4, Estação Beijing Zoo / 动物园站, saída D). Reserva 3 a 5 dias antes pelo WeChat oficial 北京天文馆.",
-    "Pendência de confirmação do valor exato atualizado de bilheteria para estrangeiros com passaporte, mídia licenciada e coordenadas WGS84."
+    "Pendência de confirmação do valor exato atualizado de bilheteria para estrangeiros com passaporte, mídia licenciada e coordenadas WGS84.",
+    "Estrangeiros podem comprar ingressos de exposições (10 CNY) e cúpulas (até 45 CNY) via Trip.com ou canais oficiais com passaporte; levar o passaporte físico original para leitura na entrada manual.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linha 4 até Beijing Zoo saída D); waiting=0.25h (verificação manual de passaporte e fila de sessão na cúpula); total=3.85h sobre recommended=3h."
   ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5033571,
+    "longitude": 114.483551,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,14 +67,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
+    "best_time": "Manhã ou meio da tarde em dia claro de inverno para boa visibilidade através das janelas panorâmicas suspensas (evitando pico de fins de semana).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-819-01",
+      "type": "cover",
+      "author": "Howchou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Sky_Rail.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Optics_Valley_Sky_Rail.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Composição suspensa do monotrilho 光谷空轨 (Optics Valley Sky Rail) sobre o corredor verde de Wuhan",
+      "caption_pt": "Trem suspenso do Optics Valley Sky Rail circulando sobre a via aérea em Wuhan (2023) · foto: Howchou",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-819-02",
+      "type": "gallery",
+      "author": "Painjet",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%281%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Optics_Valley_Suspended_Monorail_%281%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Viga caixão elevada e carroceria suspensa do monotrilho Guanggu no inverno de fevereiro",
+      "caption_pt": "Passagem do monotrilho suspenso de Optics Valley em 18 de fevereiro de 2024 · foto: Painjet",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-819-03",
+      "type": "gallery",
+      "author": "Painjet",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%282%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Optics_Valley_Suspended_Monorail_%282%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Truque ferroviário encapsulado e vista lateral do monotrilho de Wuhan no inverno",
+      "caption_pt": "Detalhe estrutural da via suspensa e carroceria do 光谷空轨 em fevereiro (18/02/2024) · foto: Painjet",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-819-04",
+      "type": "gallery",
+      "author": "Painjet",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOptics_Valley_Suspended_Monorail_%286%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Optics_Valley_Suspended_Monorail_%286%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem suspenso em movimento e estação aérea de Guanggu em fevereiro",
+      "caption_pt": "Circulação do monotrilho turístico de Optics Valley em pleno fevereiro (18/02/2024) · foto: Painjet",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-819-05",
+      "type": "gallery",
+      "author": "章彦博",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%85%89%E8%B0%B7%E7%A9%BA%E8%BD%A8%E9%AB%98%E6%96%B0%E5%A4%A7%E9%81%93%E7%AB%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E5%85%89%E8%B0%B7%E7%A9%BA%E8%BD%A8%E9%AB%98%E6%96%B0%E5%A4%A7%E9%81%93%E7%AB%99.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estação elevada Gaoxin Avenue do monotrilho Optics Valley Sky Rail",
+      "caption_pt": "Estação elevada Gaoxin Avenue (高新大道站) com integração ferroviária e arquitetura aérea (2023) · foto: 章彦博",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.wuhan.gov.cn/",
@@ -96,13 +167,25 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 光谷空轨旅游线 (way/1492236778)",
+      "url": "https://www.openstreetmap.org/way/1492236778",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Bilhete simples ~30 CNY; passe diário ilimitado ~40 CNY (recomendado para descer e fotografar estações).",
-    "Candidato D-G2-110 promovido em G2-B34. Próximo à cena independente de Optics Valley (VOX Livehouse)."
+    "Candidato D-G2-110 promovido em G2-B34. Próximo à cena independente de Optics Valley (VOX Livehouse).",
+    "Coordenadas WGS84 ancoradas diretamente na via aérea 光谷空轨旅游线 (OSM way/1492236778: 30.5033571, 114.4835510).",
+    "Destaque documental: 3 fotografias (Painjet) capturadas exatamente em 18 de fevereiro (2024), reproduzindo a atmosfera real da janela de viagem em Wuhan."
   ],
   "active": true
 }

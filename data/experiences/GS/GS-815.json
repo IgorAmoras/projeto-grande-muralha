@@ -37,8 +37,8 @@
     "corredor-de-hexi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.0675,
+    "longitude": 103.7491667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Inverno (fev–mar): picos dos Montes Qilian cobertos de neve e visibilidade límpida do deserto de Gobi com baixíssimo fluxo turístico."
     ],
     "best_time": "Quebrar em trechos diurnos (Xining → Zhangye Oeste → Jiayuguan Sul → Turpan Norte → Urumqi).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-815-01",
+      "type": "cover",
+      "author": "Baycrest",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanzhou_West_Railway_Station_2015.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Lanzhou_West_Railway_Station_2015.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Terminal ferroviário monumental da Estação Oeste de Lanzhou, ponto de partida da linha Lanxin",
+      "caption_pt": "Portal ferroviário de alta velocidade que cruza Qilian, o Corredor de Hexi e o deserto de Gobi rumo a Urumqi",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GS-815-02",
+      "type": "gallery",
+      "author": "Baycrest",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanzhou_West_Railway_Station_Concourse.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Lanzhou_West_Railway_Station_Concourse.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Saguão de embarque de grande vão na Estação Oeste de Lanzhou",
+      "caption_pt": "Controle de passagens nominais e portões de embarque para composições CRH",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GS-815-03",
+      "type": "gallery",
+      "author": "Baycrest",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanzhou_West_Railway_Station_CRH5A.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lanzhou_West_Railway_Station_CRH5A.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Trem-unidade de alta velocidade CRH5A adaptado ao clima frio nas plataformas de Lanzhou Oeste",
+      "caption_pt": "Material rodante desenhado para suportar baixas temperaturas, vento forte e areia no noroeste",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GS-815-04",
+      "type": "gallery",
+      "author": "Renzhetegong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railway_Train_7506_in_Lanzhouxi_Station,_Jan_2021.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/China_Railway_Train_7506_in_Lanzhouxi_Station%2C_Jan_2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Movimentação ferroviária de inverno em janeiro na Estação Oeste de Lanzhou (jan. 2021)",
+      "caption_pt": "Operação regular no inverno seco de Gansu com registro exato de janeiro",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.travelchinaguide.com/",
@@ -95,12 +152,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q6487722 — Lanzhou West Railway Station",
+      "url": "https://www.wikidata.org/wiki/Q6487722",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005). Custo varia de ~150 CNY (trecho médio em 2ª classe) a ~550–600 CNY ponta a ponta."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Custo varia de ~150 CNY (trecho médio em 2ª classe) a ~550–600 CNY ponta a ponta.",
+    "Coordenada WGS84 registrada no ponto inicial de embarque: Estação Oeste de Lanzhou (Wikidata Q6487722: 36.0675, 103.7491667). Compra nominal 12306 com passaporte."
   ],
   "active": true
 }

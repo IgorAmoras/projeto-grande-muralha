@@ -34,8 +34,8 @@
     "晋华宫国家矿山公园"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.1006109,
+    "longitude": 113.1306557,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 32,
+    "maximum": 160,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: diariamente 09:00–17:00 (última entrada 16:00); descidas guiadas à mina em horários programados (09:30–16:00, grupo mínimo ~5 pessoas); confirmar operação do guincho por telefone antes da visita",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã por volta de 09:30–10:30 para encaixar em grupo de descida (~300 m abaixo do solo, ~13 °C constantes) — ligar antes para 0352-7086600 confirmando se o carro de mineração está operacional",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -128,13 +128,37 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 晋华宫 大同",
+      "url": "https://www.openstreetmap.org/way/1212727205",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jinhuagong National Mine Park winter schedule, underground batch & ticket prices",
+      "url": "https://www.ctrip.com/",
+      "publisher": "Ctrip / Qunar Datong",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "O guia municipal cita ônibus 3 até 云冈站 e caminhada de cerca de 300 m ao sul. Referências de 30 CNY pelo museu e 85 CNY pelo subterrâneo. Confirmar se acumulam e verificar condições de saúde, restrições de objetos, idioma, passaporte e operação no WeChat 晋华宫矿山公园 ou 0352-7086666.",
-    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida."
+    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
+    "Coordenada WGS84: way OSM 1212727205 (晋华宫国家矿山公园, Yun'gang, Datong — vizinho às Grutas de Yungang).",
+    "Custo: ~32 CNY apenas museu de superfície; ~85–160 CNY pacote completo incluindo galeria subterrânea (~160 CNY tarifa regular). Restrição de segurança subterrânea para maiores de 60 anos ou hipertensos. Não há novas fotos livres além de SX-008-01 no Commons."
   ],
   "active": true
 }

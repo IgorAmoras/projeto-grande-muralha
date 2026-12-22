@@ -45,9 +45,9 @@
     "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.15,
+    "total": 4.95
   },
   "cost": {
     "currency": "CNY",
@@ -58,21 +58,23 @@
   "visit": {
     "environment": "indoor",
     "opening_hours": "Terça a domingo 10:00–17:00 (última entrada ~16:00–16:30); fechado às segundas",
-    "closed_days": [],
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
+    "best_time": "Manhã ou início da tarde de dia útil (terça a sexta, 10:00–14:00) para evitar famílias escolares no labirinto de vidro e oficinas; fechar às segundas.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-831-img-01",
+      "type": "cover",
+      "author": "Lakerain Snake rainbylake",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_of_Glass_(Unsplash).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Shanghai_Museum_of_Glass_%28Unsplash%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada em vidro escuro com letras luminosas do Museu do Vidro de Xangai",
+      "caption_pt": "Pele de vidro preto translúcido do Museu do Vidro em antiga fábrica de Baoshan.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-831-img-02",
+      "type": "gallery",
+      "author": "来斤小仓鼠吧",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%8E%BB%E7%92%83%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%9D%A2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/%E4%B8%8A%E6%B5%B7%E7%8E%BB%E7%92%83%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%9D%A2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista frontal ampla do edifício principal do Museu do Vidro de Xangai",
+      "caption_pt": "Pavilhão principal do complexo em Changjiang West Road 685 (Baoshan).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-831-img-03",
+      "type": "gallery",
+      "author": "Augustokremo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%BB%E9%A6%86%E5%A4%A7%E5%8E%85071854.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E4%B8%BB%E9%A6%86%E5%A4%A7%E5%8E%85071854.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior escuro com iluminação cênica destacando obras em vidro no salão principal",
+      "caption_pt": "Ambiente expositivo interno com vitrines iluminadas em Baoshan.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-831-img-04",
+      "type": "gallery",
+      "author": "(Let's have a little hamster.) 来斤小仓鼠吧",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%8E%BB%E7%92%83%E5%8D%9A%E7%89%A9%E9%A6%86%E5%B1%95%E5%93%81%E3%80%8A%E6%8A%98%E3%80%8B.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E4%B8%8A%E6%B5%B7%E7%8E%BB%E7%92%83%E5%8D%9A%E7%89%A9%E9%A6%86%E5%B1%95%E5%93%81%E3%80%8A%E6%8A%98%E3%80%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Instalação artística contemporânea em vidro suspenso dentro do museu",
+      "caption_pt": "Escultura de arte em vidro exibida na galeria contemporânea.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shmog.org/",
@@ -109,13 +168,25 @@
         "visit.reservation_required",
         "coordinates"
       ]
+    },
+    {
+      "title": "Shanghai Museum of Glass (Unsplash).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_of_Glass_(Unsplash).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "60 CNY por pavilhão principal; teatro de sopro de vidro ao vivo 80 CNY separado (pacotes combinados disponíveis).",
-    "Candidato D-G2-027 promovido em G2-B34."
+    "Candidato D-G2-027 promovido em G2-B34.",
+    "Pavilhão principal tipicamente ~60–80 CNY e passe combinado (Design Wing / Labirinto) ~120–150 CNY (oficinas e teatro à parte); Metrô Linha 3/18 Changjiang South Rd + caminhada/táxi.",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta Baoshan via Metrô Linha 3); waiting=0.15h; total=4.95h sobre recommended=3.5h."
   ],
   "active": true
 }

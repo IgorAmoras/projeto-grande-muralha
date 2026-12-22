@@ -33,8 +33,8 @@
     "Dimitri de Perrot: Theatre of Sound"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.23892,
+    "longitude": 121.49593,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -43,9 +43,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 1.2
   },
   "cost": {
     "currency": "CNY",
@@ -57,20 +57,20 @@
     "environment": "indoor",
     "opening_hours": "10h às 21h, entrada até 20h.",
     "closed_days": [],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Calendário municipal de 18/12/2026 a 14/02/2027."
     ],
-    "best_time": null,
+    "best_time": "ATENÇÃO: em cartaz 18/12/2026–14/02/2027 (apenas primeira semana da viagem!); preferir noite útil após 17h (tarifa mais baixa e menos fila)",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -116,6 +116,28 @@
       ],
       "source_type": "official",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Wikidata · Museum of Art Pudong (Q109260108)",
+      "url": "https://www.wikidata.org/wiki/Q109260108",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museum of Art Pudong Official · Daily Opening 10:00–21:00 & Ticketing",
+      "url": "https://www.museumofartpd.org.cn/",
+      "publisher": "Museum of Art Pudong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -123,7 +145,11 @@
   "notes": [
     "浦东美术馆, Binjiang Avenue 2777, metrô 2 até Lujiazui, saída 2. Bilhete datado do museu inclui as exposições e dispensa nova reserva. Inteira diurna de 100 CNY em dia útil ou 150 em fim de semana e feriado. Após 17h, 80 ou 120 respectivamente.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "[Geolocalização] Ponto exato do Museu de Arte de Pudong (MAP · 2777 Binjiang Ave) via Wikidata Q109260108 (WGS84).",
+    "[Janela 2027 & Bilhete] Exposição temporária de Dimitri de Perrot ativa de 18/12/2026 até 14/02/2027 — exige visita na primeira semana da viagem em Xangai. O MAP dispensou reserva gratuita antecipada, bastando comprar o bilhete pago do dia (online via WeChat/Trip/GetYourGuide ou bilheteria) portando passaporte.",
+    "[Fotografia] Sem imagens exclusivas na Commons (nenhuma foto de Dimitri de Perrot disponível e as 4 fotos arquitetônicas do MAP já estão associadas à ficha sede SH-846).",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 2/14 até Lujiazui; controle de ingresso e passaporte ~0,2h. Total = 0,5 + 0,2 + 0,5 (mínimo) = 1,2h."
   ],
   "active": true
 }

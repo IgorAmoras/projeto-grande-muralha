@@ -35,8 +35,8 @@
     "engenharia estrutural"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.2223479,
+    "longitude": 119.3629,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -61,21 +61,21 @@
     "closed_days": [
       "Segunda-feira"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
-    "best_time": "Meio período a partir de Nanquim ou Zhenjiang",
-    "availability": "unverified",
+    "best_time": "Manhã em dia de semana na Ilha Shiyezhou entre Zhenjiang e Yangzhou (combinável com a rodovia da Ponte Runyang).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -86,7 +86,64 @@
   "notes": [
     "Site oficial informa gratuidade para as exposições permanentes mediante documento de identidade válido."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "JS-818-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mao_Yisheng_Memorial_Hall.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Yisheng_Memorial_Hall.jpg",
+      "author": "Huangchenhai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Memorial Mao Yisheng e Museu Tecnológico de Pontes e Túneis em Shiyezhou",
+      "caption_pt": "Pavilhão dedicado ao pioneiro da engenharia estrutural de pontes na China na Ilha Shiye, Zhenjiang (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-818-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Mao_Yisheng_studyroom.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Yisheng_studyroom.jpg",
+      "author": "Huangchenhai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Reconstituição do escritório pessoal e mesa de trabalho do engenheiro Mao Yisheng",
+      "caption_pt": "Mobiliário e instrumental de cálculo exibidos na sala biográfica do Memorial Mao Yisheng (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-818-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mao_Yisheng_TS_diploma.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Yisheng_TS_diploma.jpg",
+      "author": "Huangchenhai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Diploma e histórico escolar originais de Mao Yisheng na Escola Industrial de Tangshan",
+      "caption_pt": "Documentação acadêmica original preservada sobre a formação inicial do engenheiro das pontes de Qiantang e Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-818-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mao_Yisheng_certificates.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Yisheng_certificates.jpg",
+      "author": "Huangchenhai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Certificados oficiais e documentos históricos de atuação pública de Mao Yisheng",
+      "caption_pt": "Acervo documental de arquivo em exibição permanente em Zhenjiang (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.mysjng.cn/",
@@ -98,6 +155,37 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 茅以升纪念馆 (way/1420704717)",
+      "url": "https://www.openstreetmap.org/way/1420704717",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Mao Yisheng Memorial Hall — Free Visit & ID Check",
+      "url": "https://www.mysjng.cn",
+      "publisher": "Mao Yisheng Memorial",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

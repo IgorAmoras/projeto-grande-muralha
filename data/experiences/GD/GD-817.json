@@ -37,8 +37,8 @@
     "Longgang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.6126,
+    "longitude": 114.1335,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.1,
+    "total": 3.0
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-817-01",
+      "type": "cover",
+      "author": "Junipercypress",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dafen_art_museum,_Shenzhen,_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dafen_art_museum%2C_Shenzhen%2C_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea e praça de entrada do Museu de Arte de Dafen em Longgang, Shenzhen.",
+      "caption_pt": "Museu de Arte de Dafen (entrada gratuita, fechado às segundas), âncora institucional da vila de pintura.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-817-02",
+      "type": "gallery",
+      "author": "MUKSWO msrdoow",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Da_Fen_Oil_Painting_Village_Cun_%E8%97%9D%E8%A1%93%E9%A4%A8_Art_Museum_February_2025_R12S_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E5%B4%97_Longgang_%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%95%AB%E6%9D%91_Da_Fen_Oil_Painting_Village_Cun_%E8%97%9D%E8%A1%93%E9%A4%A8_Art_Museum_February_2025_R12S_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Volume moderno em concreto e acesso ao Museu de Arte de Dafen em fevereiro.",
+      "caption_pt": "Aparência da praça cultural de Dafen no inverno de fevereiro (2025).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-817-03",
+      "type": "gallery",
+      "author": "寿司猫",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dafen_Oil_Painting_Village_(Day).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Dafen_Oil_Painting_Village_%28Day%29.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vielas repletas de galerias comerciais de telas a óleo na Vila de Dafen.",
+      "caption_pt": "Corredor comercial de reprodução e arte original nas vielas de Dafen.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-817-04",
+      "type": "gallery",
+      "author": "Mx. Granger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artists_at_work_in_Dafen_Oil_Painting_Village.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Artists_at_work_in_Dafen_Oil_Painting_Village.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pintores trabalhando ao vivo em cavaletes ao ar livre nas vielas de Dafen em dezembro.",
+      "caption_pt": "Oficinas abertas onde centenas de pintores produzem telas em escala artesanal-industrial.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-817-05",
+      "type": "gallery",
+      "author": "Huangchinhsu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91_20260717_155232.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91_20260717_155232.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico de entrada e rua de acesso à Vila de Pintura a Óleo de Dafen em 2026.",
+      "caption_pt": "Chegada de pedestres a Dafen a partir da Estação Dafen (Linha 3).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.lg.gov.cn/",
@@ -99,13 +170,26 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Dafen Art Museum (Q107334306)",
+      "url": "https://www.wikidata.org/wiki/Q107334306",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 3, Estação Dafen (大芬站 saída A1), caminhada de ~5–7 min. Museu gratuito sem reserva.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Museu de Arte de Dafen via Wikidata Q107334306 (WGS84); núcleo comercial da Vila de Pintura a Óleo de Dafen imediatamente contíguo em 22.6125012, 114.1319082 (OSM way/248181066).",
+    "[Fev/2027] Durante os primeiros dias do Ano-Novo Lunar (a partir de 06/02/2027), ateliês familiares individuais podem fechar temporariamente enquanto o museu público mantém agenda festiva própria.",
+    "[Tempo] Deslocamento de ~0,9h ida e volta via Metrô Linha 3 (Estação Dafen Saída A1) desde Futian; circulação livre (~0,1h). Total = 0,9 + 0,1 + 2,0 (mínimo) = 3,0h."
   ],
   "active": true
 }

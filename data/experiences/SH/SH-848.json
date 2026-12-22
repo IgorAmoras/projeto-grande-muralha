@@ -35,8 +35,8 @@
     "acesso restrito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.190603,
+    "longitude": 121.583269,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.2,
+    "waiting": 0.1,
+    "total": 1.8
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-848-01",
+      "type": "cover",
+      "author": "Galaxyharrylion",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Synchrotron_Radiation_Facility.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Shanghai_Synchrotron_Radiation_Facility.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista externa do complexo em formato de concha Nautilus do Síncrotron Shanghai Light Source (SSRF) em Zhangjiang.",
+      "caption_pt": "Anel experimental de terceira geração do SSRF em Zhangjiang (Pudong): referência científica de alta energia com acesso público restrito.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-848-02",
+      "type": "gallery",
+      "author": "庄乐遥",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SSRF-JZM.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/SSRF-JZM.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estela monumental com inscrição caligráfica na entrada do campus científico do SSRF em Zhangjiang.",
+      "caption_pt": "Marco institucional no campus de ciência aplicada da Academia Chinesa de Ciências em Pudong.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sari.ac.cn/",
@@ -93,12 +122,25 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata · Shanghai Synchrotron Radiation Facility (Q30240)",
+      "url": "https://www.wikidata.org/wiki/Q30240",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha História da Ciência (G3-B017). Não contar com visita interna no inverno de fev/mar de 2027."
+    "Campanha História da Ciência (G3-B017). Não contar com visita interna no inverno de fev/mar de 2027.",
+    "[Geolocalização] Ponto exato do complexo principal do Shanghai Synchrotron Radiation Facility (SSRF) em Zhangjiang, Pudong via Wikidata Q30240 (WGS84).",
+    "[Restrição Fev/2027] Infraestrutura nacional de grande porte da Academia Chinesa de Ciências (CAS/SARI): NÃO oferece visitas turísticas diárias em fevereiro; dias abertos ao público ocorrem tipicamente apenas na Semana da Ciência em maio. Para viajante sem convite acadêmico ou autorização prévia, o interesse resume-se à observação externa em Zhangjiang.",
+    "[Tempo] Deslocamento de ~1,2h ida e volta via Metrô Linha 2/13 até o Parque Tecnológico de Zhangjiang desde o centro de Puxi; espera mínima externa ~0,1h. Total = 1,2 + 0,1 + 0,5 (mínimo) = 1,8h."
   ],
   "active": true
 }

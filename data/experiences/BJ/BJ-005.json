@@ -35,8 +35,8 @@
     "Tração diesel e elétrica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9963,
+    "longitude": 116.5103,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.1,
+    "waiting": 0.2,
+    "total": 4.3
   },
   "cost": {
     "currency": "CNY",
@@ -63,18 +63,18 @@
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta pela manhã para fotografar as oito vias de locomotivas sem aglomeração.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +95,48 @@
       "alt_pt": "Locomotiva a vapor GJ1019 em 18/05/2014",
       "caption_pt": "Locomotiva a vapor GJ1019 em 18/05/2014",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "BJ-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ChinaRailwayMuseum-The_locomotive_exhibition_hall.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ChinaRailwayMuseum-The_locomotive_exhibition_hall.JPG",
+      "author": "我爱波音哈",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista panorâmica interna do galpão de locomotivas do Museu Ferroviário Dongjiao em fevereiro de 2013",
+      "caption_pt": "Nave central das oito linhas de exposição em Dongjiao (08/02/2013)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railway_Museum_October_7%2C_2011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railway_Museum_October_7,_2011.jpg",
+      "author": "颐园新居",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Locomotivas a vapor históricas alinhadas nos trilhos internos do Museu Ferroviário Dongjiao",
+      "caption_pt": "Fileira de locomotivas a vapor preservadas no galpão de Dongjiao (07/10/2011)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/China_Star_EMU_in_China_Railway_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Star_EMU_in_China_Railway_Museum.jpg",
+      "author": "Wuchernchau",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem de alta velocidade experimental China Star (DJJ2) preservado no Museu Ferroviário Dongjiao",
+      "caption_pt": "Composição experimental de alta velocidade China Star (DJJ2) em Dongjiao (15/07/2018)",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -122,13 +164,25 @@
         "highlights",
         "description"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1074280",
+      "title": "China Railway Museum (Q1074280) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Nanchun Road 4, Chaoyang. A ficha municipal de 2024 aceita compra local por turno. Revalidar extensão de fim de semana, regras de passaporte e acesso aos interiores.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Compra presencial na bilheteria aceita passaporte estrangeiro físico (20 CNY; sem necessidade estrita de reserva prévia em dias úteis).",
+    "Tempo estimado (time_hours): travel=1.1h (ida e volta de metrô Linha 14 até Jiangtai + táxi/ônibus até Nanchun Rd a partir do centro); waiting=0.2h (bilheteria e segurança); total=4.3h sobre recommended=3h. Próximo a BJ-811 (Museu do Cinema)."
   ],
   "active": true
 }

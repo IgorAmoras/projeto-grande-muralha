@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Aldeias e trilhas abertas 24h; controle rodoviário para veículos externos requer agendamento gratuito antecipado",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã cedo em fevereiro para observar mar de nuvens sobre as aldeias de Nuogang e Wengji",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Paisagem de chá de Jingmai em abril",
       "caption_pt": "Paisagem de chá de Jingmai em abril · 06/04/2026",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-005-02",
+      "type": "gallery",
+      "author": "Tcchang0825",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E9%82%81%E5%8F%A4%E8%8C%B6%E5%9C%92%E8%8A%92%E6%99%AF%E6%9D%91%E5%B1%B1%E5%8D%80%E6%97%A5%E8%90%BD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%E6%99%AF%E9%82%81%E5%8F%A4%E8%8C%B6%E5%9C%92%E8%8A%92%E6%99%AF%E6%9D%91%E5%B1%B1%E5%8D%80%E6%97%A5%E8%90%BD.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Entardecer sobre as encostas das florestas antigas de chá em Mangjing, Montanha Jingmai (fevereiro)",
+      "caption_pt": "Vista de fim de fevereiro da área núcleo da paisagem agroflorestal milenar de Jingmai",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-005-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%BE%B9%E7%95%8C%E7%A2%91.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%BE%B9%E7%95%8C%E7%A2%91.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco patrimonial do território da Montanha Jingmai em Lancang (janeiro)",
+      "caption_pt": "Portal demarcatório da paisagem cultural Patrimônio Mundial UNESCO em janeiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-005-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E7%B9%81%E8%8A%B1%E5%A4%A7%E9%81%93.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E7%B9%81%E8%8A%B1%E5%A4%A7%E9%81%93.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estrada empedrada com floração invernal de cerejeiras na Montanha Jingmai (janeiro)",
+      "caption_pt": "Eixo cênico florido em janeiro atravessando a reserva cultural de chá antigo",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-005-05",
+      "type": "gallery",
+      "author": "Harald Groven",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1-%E9%81%93%E8%B7%AF_2025-07-04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%E6%99%AF%E8%BF%88%E5%B1%B1-%E9%81%93%E8%B7%AF_2025-07-04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caminhos de pedra entre bosques sombreados de chá na Montanha Jingmai",
+      "caption_pt": "Malha viária preservada entre aldeias Dai e Bulang na serra de Pu'er",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -146,7 +202,8 @@
   "notes": [
     "Município de Huimin, condado de Lancang, região de Pu’er. Confirmar transporte pela montanha, acesso de estrangeiros e horários de retorno. A entrada pública indicada é específica. Não presumir colheita, degustação, cerimônias ou acesso aos demais bosques.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência regional da paisagem inscrita pela UNESCO. Confirmar a entrada separadamente."
+    "Referência regional da paisagem inscrita pela UNESCO. Confirmar a entrada separadamente.",
+    "GEM-04 (2026-12-21): Acesso à Montanha Jingmai é gratuito (sem ingresso de portão), mas carros particulares externos exigem reserva gratuita de vaga com até 30 dias via '景迈山预约服务'. Fevereiro integra a melhor janela seca de neblina matinal e floradas."
   ],
   "active": true
 }

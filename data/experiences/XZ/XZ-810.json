@@ -38,8 +38,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.65777778,
+    "longitude": 91.11694444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,16 +68,17 @@
     "reservation_url": null,
     "foreign_visitor_access": "restricted",
     "seasonality": [
-      "CRÍTICO INVERNO ('Winter in Tibet' até ~15/mar): ingresso ao Potala fica GRATUITO (0 CNY), mas NÃO há venda presencial e estrangeiros exigem reserva via agência local autorizada com Tibet Travel Permit (7–10 dias de antecedência)."
+      "CRÍTICO INVERNO ('Winter Tour Tibet' 15/10/2026–15/03/2027): ingresso ao Potala fica GRATUITO (0 CNY), com reserva prévia obrigatória 7 dias antes via agência + Tibet Travel Permit (入藏函原件).",
+      "ALERTA 2027: Losar (Ano-Novo Tibetano) cai em 07/02/2027 e coincide historicamente com restrições sazonais/fechamentos de permissões para estrangeiros entre fim de fev e mar."
     ],
     "best_time": "Apenas após 1–2 dias de aclimatação em Lhasa; chegar 1 hora antes do horário agendado.",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +86,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-810-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20140505_Potala_Palace.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/20140505_Potala_Palace.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental do Palácio Branco e Palácio Vermelho do Potala sobre o Monte Marpo Ri em Lhasa",
+      "caption_pt": "Complexo palaciano de 13 níveis a 3.700 m de altitude (UNESCO)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-810-02",
+      "type": "gallery",
+      "author": "曾宇峤",
+      "source_url": "https://commons.wikimedia.org/wiki/File:075A4542.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/075A4542.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Silhueta iluminada do Palácio de Potala refletida ao entardecer sobre a praça de Lhasa",
+      "caption_pt": "Vista noturna permitindo dimensionar a massa de alvenaria e madeira em terraços escalonados",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-810-03",
+      "type": "gallery",
+      "author": "Chen Zhi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengguan,_Lhasa,_Tibet,_China_-_panoramio_(33).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chengguan%2C_Lhasa%2C_Tibet%2C_China_-_panoramio_%2833%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Rampas diagonais de subida da encosta frontal que conduzem ao núcleo do Potala",
+      "caption_pt": "Percurso físico exigente de mais de 300 degraus em ar rarefeito (exige aclimatação prévia)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "XZ-810-04",
+      "type": "gallery",
+      "author": "Chen Zhi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengguan,_Lhasa,_Tibet,_China_-_panoramio_(34).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chengguan%2C_Lhasa%2C_Tibet%2C_China_-_panoramio_%2834%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Base maciça de alvenaria inclinada e bastiões defensivos do sopé do Potala",
+      "caption_pt": "Solução de engenharia sísmica de montanha sobre o maciço rochoso",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "XZ-810-05",
+      "type": "gallery",
+      "author": "christiali",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengguan,_Lhasa,_Tibet,_China_-_panoramio_(24).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chengguan%2C_Lhasa%2C_Tibet%2C_China_-_panoramio_%2824%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Conjunto de alas residenciais e administrativas históricas vistas da base",
+      "caption_pt": "Proporção arquitetônica do eixo teocrático-estatal tibetano do século XVII",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Potala_Palace",
@@ -110,6 +182,26 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata — Potala Palace Q71229",
+      "url": "https://www.wikidata.org/wiki/Q71229",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Calendário Losar 2027 (07/02/2027) e regras de Tibet Travel Permit",
+      "url": "https://www.qppstudio.net/",
+      "publisher": "Q++ Studio / Tibet Travel Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
@@ -118,7 +210,8 @@
     "REQUISITO LEGAL CRÍTICO PARA ESTRANGEIROS: viagens independentes ao Tibete não são permitidas. É obrigatório contratar agência tibetana licenciada com pelo menos 15–20 dias úteis de antecedência para emissão do Tibet Travel Permit (入藏函), que também coordena a reserva do Potala. Levar passaporte original e permissão original.",
     "Historicamente o Tibete costuma fechar temporariamente para emissão de novas permissões a estrangeiros entre o final de fevereiro e março (período do Losar/março); confirmar viabilidade para fevereiro de 2027 antes de emitir passagens.",
     "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
-    "Gem-03 Dimensão B2: durante o programa 'Winter in Tibet' em fevereiro o ingresso cai a 0 CNY, porém exige ainda reserva via agência autorizada em Lhasa."
+    "Gem-03 Dimensão B2: durante o programa 'Winter in Tibet' em fevereiro o ingresso cai a 0 CNY, porém exige ainda reserva via agência autorizada em Lhasa.",
+    "Coordenada WGS84: palácio no Wikidata Q71229 (29.65777778, 91.11694444)."
   ],
   "active": true
 }

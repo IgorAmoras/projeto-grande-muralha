@@ -32,14 +32,14 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.6,
+    "waiting": 0.3,
+    "total": 4.9
   },
   "cost": {
     "currency": "CNY",
@@ -50,19 +50,21 @@
   "visit": {
     "environment": "indoor",
     "opening_hours": "Diariamente 08:30–17:30 (bilheteria encerra 16:45, última entrada 17:00)",
-    "closed_days": [],
+    "closed_days": [
+      "1ª segunda-feira de cada mês (exceto feriados nacionais)"
+    ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Terça a domingo (evitar rigorosamente a 1ª segunda-feira de fevereiro/março se coincidir com manutenção mensal!) combinado com roteiro em Zigong.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +85,34 @@
       "alt_pt": "Museu dos Dinossauros de Zigong",
       "caption_pt": "Museu dos Dinossauros de Zigong",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-013-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_2014.04.24_09-57-38.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Zigong_Dinosaur_Museum_2014.04.24_09-57-38.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão sobre leito fóssil do Jurássico Médio no Museu dos Dinossauros de Zigong",
+      "caption_pt": "Museu construído diretamente sobre a jazida fóssil de Dashanpu, preservando esqueletos articulados in situ.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-013-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_Omeisaurus_tianfuensis_(cropped_twice).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Zigong_Dinosaur_Museum_Omeisaurus_tianfuensis_%28cropped_twice%29.jpg",
+      "author": "User:Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esqueleto montado de saurópode Omeisaurus tianfuensis em Zigong",
+      "caption_pt": "Espécime completo de saurópode endêmico do Jurássico da Bacia de Sichuan em exposição.",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -119,12 +149,35 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Museu dos Dinossauros de Zigong — regra de fechamento na 1ª segunda-feira do mês e suporte a passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q7927637",
+      "publisher": "GMW / Zigong Dinosaur Museum / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Zigong Dinosaur Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Zigong_Dinosaur_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Dimensão B4 (2026-12-21): Ingresso adulto ~42 CNY; reserva nominal por janela horária recomendada especialmente perto do feriado de fevereiro."
+    "Dimensão B4 (2026-12-21): Ingresso adulto ~42 CNY; reserva nominal por janela horária recomendada especialmente perto do feriado de fevereiro.",
+    "Regra crítica de fechamento: fecha na PRIMEIRA segunda-feira de cada mês (não toda segunda, exceto feriados nacionais). Atendimento presencial/suporte por telefone (+86 0813-5801235) para portadores de passaporte.",
+    "Tempo estimado desde Chengdu (trem rápido até Zigong + deslocamento até Dashanpu a NE): travel 2.6h ida e volta + waiting 0.3h + dur. min 2.0h = 4.9h."
   ],
   "active": true
 }

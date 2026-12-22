@@ -2,7 +2,7 @@
 
 **Personal Travel Knowledge Graph · Operação Grande Muralha**
 
-Atlas cultural em fase de descoberta. A edição de pesquisa C021 reúne **237 fichas em 110 localidades de 29 regiões**, com 145 relações, 77 conjuntos e 214 fotografias externas. A base inclui 221 experiências principais sem eventos, três subexperiências e 13 eventos. A pesquisa operacional permanece parcial.
+Atlas cultural em fase de descoberta. A edição GEM-04 reúne **726 fichas em 212 localidades de 33 regiões**, 637 relações, 156 conjuntos, 713 referências WGS84 e 2.687 referências fotográficas. A pesquisa operacional permanece aberta.
 
 [Relatório e dossiês do censo](research/README.md) · [Missão do Gemini](research/GEMINI.md) · [Retomar a pesquisa](research/RESUME.md) · [Cobertura por tema](research/COVERAGE.json)
 
@@ -51,7 +51,7 @@ Cada mudança carrega before e after. Uma remoção tem after nulo. Uma versão 
 | private/ | Perfil e saídas locais opcionais, ignorados pelo Git |
 | tests/ | Testes de catálogo, interface e navegador |
 
-Leia [arquitetura](docs/ARCHITECTURE.md), [modelo](docs/DATA_MODEL.md), [guia de pesquisa](docs/RESEARCH_GUIDE.md), [contribuição e pacotes](docs/CONTRIBUTING.md), [prompt para outras IAs](docs/AI_INGESTION_PROMPT.md) e [próximas etapas](docs/ROADMAP.md). O grafo usa SVG nativo com zoom, arraste, níveis e distinção de conexões editoriais. A lista não estima deslocamentos ou esperas. O agrupamento não garante que os locais caibam em um dia.
+Leia [arquitetura](docs/ARCHITECTURE.md), [modelo](docs/DATA_MODEL.md), [guia de pesquisa](docs/RESEARCH_GUIDE.md), [contribuição e pacotes](docs/CONTRIBUTING.md), [prompt para outras IAs](docs/AI_INGESTION_PROMPT.md) e [próximas etapas](docs/ROADMAP.md). O atlas usa um globo ortográfico com rotação, zoom e até seis etiquetas simultâneas. A rede de conexões é paginada e preserva a distinção de relações editoriais. Consulte [Atlas 3D](docs/ATLAS_3D.md). A lista não estima deslocamentos ou esperas. O agrupamento não garante que os locais caibam em um dia.
 
 ## Verificar
 

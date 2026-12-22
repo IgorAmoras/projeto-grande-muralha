@@ -36,8 +36,8 @@
     "Haidian"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.96783,
+    "longitude": 116.33196,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,13 +46,13 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.15,
+    "total": 3.65
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 0,
+    "minimum": 30,
     "maximum": 30,
     "verified_at": "2026-12-21"
   },
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-853-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Grand_Bell_Temple_(20240125142211).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Entrance_of_Grand_Bell_Temple_%2820240125142211%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada externa do Museu dos Sinos Antigos no Templo do Grande Sino em janeiro",
+      "caption_pt": "Portão de acesso ao Museu dos Sinos Antigos (Dazhongsi) no inverno de Pequim (janeiro de 2024).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-853-img-02",
+      "type": "gallery",
+      "author": "User:Clithering",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Bell_Temple_Entrance.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Big_Bell_Temple_Entrance.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Pórtico tradicional vermelho do Templo Dazhongsi",
+      "caption_pt": "Fachada histórica do antigo templo da dinastia Qing que abriga o acervo campanário.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-853-img-03",
+      "type": "gallery",
+      "author": "Waltraud Maierhofer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bell_Museum_Interior.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bell_Museum_Interior.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão interno de exposição de sinos históricos no Templo Dazhongsi",
+      "caption_pt": "Galeria expositiva com séries cronológicas de sinos antigos de bronze e ferro.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-853-img-04",
+      "type": "gallery",
+      "author": "User:Clithering",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bell_made_in_Ming_Dynasty.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Bell_made_in_Ming_Dynasty.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Detalhe de inscrição fundida em sino de bronze da dinastia Ming de 1492",
+      "caption_pt": "Detalhe metalúrgico e epigráfico de sino Ming preservado no Museu dos Sinos Antigos.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.beijing.gov.cn/",
@@ -98,13 +155,35 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Big Bell Temple (Q1242684) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1242684",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Entrance of Grand Bell Temple (20240125142211).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Grand_Bell_Temple_(20240125142211).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Localizado em Beisanhuan West Road nº 31A, Haidian. Ingresso adulto 30 CNY (meia 15 CNY; gratuito às quartas-feiras para os primeiros 200 visitantes).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Bilheteria presencial na entrada com passaporte físico (30 CNY adulto; fecha às segundas). Acesso via Metrô Linha 13 Dazhongsi (Saída A, ~700 m).",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 13); waiting=0.15h; total=3.65h sobre recommended=2.5h."
   ],
   "active": true
 }

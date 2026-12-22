@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.3567,
+    "longitude": 116.00362,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.6,
+    "waiting": 0.25,
+    "total": 5.35
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-858-img-01",
+      "type": "cover",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Great_Wall_of_China_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício revestido de tijolos do Museu da Grande Muralha da China em Badaling no inverno",
+      "caption_pt": "Complexo em tijolo de estilo defensivo do Museu da Grande Muralha em Badaling (dezembro de 2013).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-858-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_Museum_(20220109150330).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Great_Wall_of_China_Museum_%2820220109150330%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada invernal com inscrição caligráfica do Museu da Grande Muralha",
+      "caption_pt": "Fachada principal em janeiro sob atmosfera seca de montanha em Yanqing.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-858-img-03",
+      "type": "gallery",
+      "author": "Sprt98",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E9%95%BF%E5%9F%8E%E5%8D%9A%E7%89%A9%E9%A6%86%E5%85%A5%E5%8F%A3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E4%B8%AD%E5%9B%BD%E9%95%BF%E5%9F%8E%E5%8D%9A%E7%89%A9%E9%A6%86%E5%85%A5%E5%8F%A3.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portal de acesso ao Museu da Grande Muralha da China em Badaling",
+      "caption_pt": "Entrada de visitantes antes da reforma concluída em outubro de 2026.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-858-img-04",
+      "type": "gallery",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ming_exploding_caltrops_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ming_exploding_caltrops_%281%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Abrolhos explosivos de cerâmica da dinastia Ming exibidos no museu",
+      "caption_pt": "Armamentos defensivos Ming (estrepes explosivos em cerâmica) documentados na coleção da Muralha.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.beijing.gov.cn/",
@@ -98,12 +155,37 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "China Great Wall Museum (Q19851728) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q19851728",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China Great Wall Museum reopens October 24, 2026",
+      "url": "https://english.beijing.gov.cn/",
+      "publisher": "Beijing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "reservation",
+        "foreign_access",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-007 promovido em G2-B38. Portar passaporte original para triagem na catraca."
+    "Candidato D-G2-007 promovido em G2-B38. Portar passaporte original para triagem na catraca.",
+    "Reaberto oficialmente em 24 de outubro de 2026 após reforma integral: na fase de operação em curso, entrada gratuita sem reserva prévia (limite de 4.000/dia por ordem de chegada), fechado às TERÇAS-FEIRAS (não segundas!). Estrangeiros com passaporte físico fazem cadastro manual na portaria.",
+    "Tempo estimado (time_hours): travel=2.6h (ida e volta trem de alta velocidade Beijingbei/Qinghe → Badaling Changcheng + caminhada); waiting=0.25h; total=5.35h sobre recommended=2.5h."
   ],
   "active": true
 }

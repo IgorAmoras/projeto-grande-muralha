@@ -36,8 +36,8 @@
     "Beihang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.98082,
+    "longitude": 116.3445,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.25,
+    "total": 3.75
   },
   "cost": {
     "currency": "CNY",
@@ -60,12 +60,11 @@
     "environment": "indoor",
     "opening_hours": "Seg–Sáb 09:00–16:30 (fecha AOS DOMINGOS, diferente dos demais museus!)",
     "closed_days": [
-      "Domingo",
-      "Verificar férias escolares universitárias em fev"
+      "sunday"
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "ATENÇÃO: funciona às SEGUNDAS-FEIRAS (ótimo para segunda quando quase tudo fecha!) e fecha aos DOMINGOS; checar regras de portaria universitária durante férias de fevereiro."
     ],
@@ -74,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-873-img-01",
+      "type": "cover",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Air_and_Space_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Beijing_Air_and_Space_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Museu Aeroespacial da Universidade Beihang em Xueyuan Road",
+      "caption_pt": "Fachada externa do Museu Aeroespacial de Pequim no campus da Universidade Beihang.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-873-img-02",
+      "type": "gallery",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aircraft_engines_in_Beijing_Air_and_Space_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Aircraft_engines_in_Beijing_Air_and_Space_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria de motores aeronáuticos em corte e propulsão na Universidade Beihang",
+      "caption_pt": "Coleção técnica de motores turbojatos, radiais e componentes propulsivos em exposição.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-873-img-03",
+      "type": "gallery",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harrier_in_Beijing_Air_and_Space_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Harrier_in_Beijing_Air_and_Space_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caça VTOL Hawker Siddeley Harrier GR.3 exposto no hangar principal da Beihang",
+      "caption_pt": "Raro Hawker Siddeley Harrier GR.3 preservado ao lado de caças e foguetes didáticos.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-873-img-04",
+      "type": "gallery",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feitian_space_suit_at_BASM.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Feitian_space_suit_at_BASM.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Traje espacial extraveicular Feitian de primeira geração em vitrine da Beihang",
+      "caption_pt": "Traje espacial EVA Feitian exibido na galeria aeroespacial da Universidade Beihang.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bjhd.gov.cn/",
@@ -98,12 +154,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Beijing Air and Space Museum (Q10902402) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10902402",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China das Máquinas & História da Ciência (G3-B017). Excelente trunfo de programação para SEGUNDA-FEIRA, mas confirmar na guarita do Portão Xindong aceitação de passaporte fora de período letivo."
+    "Campanha A China das Máquinas & História da Ciência (G3-B017). Excelente trunfo de programação para SEGUNDA-FEIRA, mas confirmar na guarita do Portão Xindong aceitação de passaporte fora de período letivo.",
+    "Gratuito para estrangeiros com apresentação do passaporte físico no Portão Novo Leste (New East Gate) da Beihang (perto do Metrô Linha 10 Xitucheng Saída A); atenção: funciona de segunda a sábado e FECHA AOS DOMINGOS, podendo sofrer ajustes nas férias universitárias de fevereiro.",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 10 Xitucheng); waiting=0.25h (cadastro na portaria do campus); total=3.75h sobre recommended=2.5h."
   ],
   "active": true
 }

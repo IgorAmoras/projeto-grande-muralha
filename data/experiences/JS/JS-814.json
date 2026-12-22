@@ -36,8 +36,8 @@
     "Republica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.06441667,
+    "longitude": 118.84826944,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Fevereiro e início de março coincidem com a floração das ameixeiras (Meihuashan) na vizinha Montanha Púrpura — grande fluxo em fins de semana; preferir terça a sexta."
     ],
     "best_time": "Terça a sexta pela manhã (para entrar também na câmara funerária interna).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-814-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/China-Nanjing_%282024%29_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_中山陵_-_img_01.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Escadaria monumental axial de granito ascendendo ao Mausoléu de Sun Yat-sen",
+      "caption_pt": "392 degraus monumentais projetados por Lü Yanzhi na encosta sul da Montanha Púrpura em Nanquim (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/China-Nanjing_%282024%29_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_中山陵_-_img_02.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Pórtico cerimonial Bo'ai e eixo paisagístico do Mausoléu de Sun Yat-sen",
+      "caption_pt": "Entrada solene com inscrição 'Bo'ai' abrindo a perspectiva axial para a colina em Nanquim (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-814-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/China-Nanjing_%282024%29_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_中山陵_-_img_03.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Pavilhão Memorial superior com telhado azul republicano e fachadas em granito branco",
+      "caption_pt": "Arquitetura neoclássica nacionalista chinesa dos anos 1926–1929 no topo do conjunto memorial (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-814-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/China-Nanjing_%282024%29_Mausoleum_of_Sun_Yat_Sen_%E4%B8%AD%E5%B1%B1%E9%99%B5_-_img_05.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China-Nanjing_(2024)_Mausoleum_of_Sun_Yat_Sen_中山陵_-_img_05.jpg",
+      "author": "Chainwit.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Vista do topo da plataforma descendo sobre a floresta da Montanha Púrpura",
+      "caption_pt": "Ilusão ótica arquitetônica desenhada por Lü Yanzhi na descida visual a partir do santuário (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.people.com.cn/",
@@ -98,6 +155,26 @@
         "visit.closed_days",
         "visit.reservation_required",
         "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikidata Q1338405 — Sun Yat-sen Mausoleum",
+      "url": "https://www.wikidata.org/wiki/Q1338405",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

@@ -32,39 +32,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 6.0,
+    "recommended": 8.0,
+    "deep_dive": 14.0
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.5,
+    "total": 6.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 160,
+    "maximum": 160,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Temporada de inverno (16/nov–31/mar): portão aberto 08:30–18:00 (última entrada ~14:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso, clima e funcionamento de inverno."
     ],
-    "best_time": null,
+    "best_time": "Chegar na abertura às 08:30 para subir direto de ônibus até o Lago Longo (Changhai, 3.100 m) e descer as passarelas geladas dos três vales sob céu claro de fevereiro.",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,48 @@
       "alt_pt": "Jiuzhaigou",
       "caption_pt": "Jiuzhaigou",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-025-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%86%AC%E5%A4%A9%E7%9A%84%E4%B9%9D%E5%AF%A8%E6%B2%9F%E9%95%BF%E6%B5%B7.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E5%86%AC%E5%A4%A9%E7%9A%84%E4%B9%9D%E5%AF%A8%E6%B2%9F%E9%95%BF%E6%B5%B7.jpg",
+      "author": "陈博洋",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lago Longo (Changhai) parcialmente congelado no inverno em Jiuzhaigou",
+      "caption_pt": "Registro exato de fevereiro (23/02/2015) no lago glacial mais elevado de Jiuzhaigou (~3.100 m).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-025-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_First_Snow_in_Jiuzhaigou_%E4%B9%9D%E5%AF%A8%E6%BA%9D%E5%88%9D%E9%9B%AA_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_First_Snow_in_Jiuzhaigou_%E4%B9%9D%E5%AF%A8%E6%BA%9D%E5%88%9D%E9%9B%AA_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Neve cobrindo floresta e espelho d'água em Jiuzhaigou",
+      "caption_pt": "Contraste invernal entre neve nas margens e águas cársticas não totalmente congeladas pelas nascentes calcárias.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-025-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Turquoise_Pond.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Turquoise_Pond.jpg",
+      "author": "ChiralJon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Lagoa cárstica turquesa com depósitos de travertino submersos em Jiuzhaigou",
+      "caption_pt": "Transparência hídrica causada por baixa turbidez e alta saturação de carbonato de cálcio.",
+      "season": "Outono",
       "verified": true
     }
   ],
@@ -109,10 +151,36 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Parque Nacional de Jiuzhaigou — tarifa de inverno 80+80 CNY (16/nov–31/mar), horário 08:30–18:00 e reserva com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q41225",
+      "publisher": "jiuzhai.com / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Jiuzhaigou Valley",
+      "url": "https://commons.wikimedia.org/wiki/Category:Jiuzhaigou_Valley",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Tarifa de baixa temporada invernal (16/nov–31/mar) confirmada: entrada 80 CNY + ônibus interno obrigatório 80 CNY = 160 CNY total. Compra online nominal com passaporte.",
+    "Nova linha ferroviária de alta velocidade (Chengdu Leste <-> Huanglongjiuzhai em ~1h40–2h) reduziu muito a estrada; ainda assim mantido travel=null por depender da hospedagem em Zhangzha vs transferência de estação (~1,5–2h). Aclimatação recomendada (vales entre ~2.000 e 3.100 m)."
+  ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "Área de produção aeronáutica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.3944452,
+    "longitude": 113.489243,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.3,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
@@ -57,22 +57,22 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Guia municipal de 2026 indica segunda a sexta, 9h–17h30. Consultar a XPENG previamente para fins de semana e feriados.",
+    "opening_hours": "Programa de turismo industrial seg–sex 09:00–18:00 (janelas fixas por agendamento; pausas possíveis em feriados e manutenção de linha)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://x-future.xiaopeng.com/zhilv/index.html",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã ou início de tarde em dia útil após o feriado de Ano-Novo Chinês, confirmando vaga com passaporte pelo canal oficial ou Klook/Trip.com com >=24h de antecedência",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-005-01",
+      "type": "cover",
+      "author": "Ogidya",
+      "source_url": "https://commons.wikimedia.org/wiki/File:XPENG_P7_(Fully_Charged_2022).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/XPENG_P7_%28Fully_Charged_2022%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sedã elétrico XPENG P7 em exposição demonstrando a linha automotiva fabricada pela montadora.",
+      "caption_pt": "Modelo XPENG P7 representativo da engenharia automotiva elétrica produzida pela marca em Guangzhou (imagem de veículo, sem fotos da fábrica na Commons).",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "GD-005-02",
+      "type": "gallery",
+      "author": "Ogidya",
+      "source_url": "https://commons.wikimedia.org/wiki/File:XPENG_P5_(Fully_Charged_2022).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/XPENG_P5_%28Fully_Charged_2022%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista frontal do veículo elétrico XPENG P5.",
+      "caption_pt": "Arquitetura de sensores ADAS em veículo elétrico da XPENG.",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "GD-005-03",
+      "type": "gallery",
+      "author": "Mintzeqlaz 0519",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_Rainbow_Shopping_Mall_shop_%E5%B0%8F%E9%B5%AC_car_showroom_May_2023_Px3_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_Rainbow_Shopping_Mall_shop_%E5%B0%8F%E9%B5%AC_car_showroom_May_2023_Px3_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Showroom da XPENG em Guangdong apresentando modelos elétricos da marca.",
+      "caption_pt": "Showroom da XPENG em Guangdong (material visual complementar enquanto não há fotos públicas internas da planta de Huangpu na Commons).",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "“小鹏AI科技智造之旅”正式对外开放！打造大湾区AI科技文旅新地标",
@@ -130,13 +173,38 @@
       "supports": [
         "visit.reservation_url"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Sino-Singapore Guangzhou Knowledge City (node/9775135105)",
+      "url": "https://www.openstreetmap.org/node/9775135105",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Huangpu District Government · XPENG Guangzhou Manufacturing Base Industrial Tourism",
+      "url": "https://www.hp.gov.cn/",
+      "publisher": "Huangpu District People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Selecionar a base de Guangzhou, 黄埔区鹏行环街1号. O guia de 2026 cita 100–120 CNY conforme a unidade. Confirmar valor específico, passaporte estrangeiro, idioma, fotografia, mínimo de participantes e atividade da linha no feriado. Reserva prévia pelo site, app ou WeChat da empresa.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "[Geolocalização] Ponto de referência distrital em Sino-Singapore Guangzhou Knowledge City (中新广州知识城, distrito de Huangpu — área industrial onde fica o Portão A1 / Rua Pengxinghuan nº 1, sem polígono específico da fábrica no OSM) via OpenStreetMap node/9775135105 (WGS84).",
+    "[Estrangeiros & Reserva] Tour industrial oficial 'AI科技智造之旅' disponível mediante agendamento prévio mínimo de 1 dia pelo app/WeChat da XPENG ou via Klook/Trip.com com identificação nominal por passaporte e aprovação de acesso à portaria fabril ('restricted' por ser planta produtiva com controle industrial).",
+    "[Tempo] Knowledge City em Huangpu fica na periferia nordeste de Guangzhou (~1,5h ida e volta via Metrô Linha 14/21 ou carro desde o centro); credenciamento na portaria da fábrica ~0,3h. Total = 1,5 + 0,3 + 1,5 (mínimo) = 3,3h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Xi'an"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.223642,
+    "longitude": 108.9677909,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 09:00–21:00 (última entrada 20:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-823-01",
+      "type": "cover",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_Film_Studio_Film_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Xi%27an_Film_Studio_Film_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Museu do Cinema dos Estúdios Xiying em fevereiro de 2024",
+      "caption_pt": "Museu do Cinema dos Estúdios de Xi'an (Xiying) fotografado exatamente em 21/02/2024 · foto: Nishino Asuka",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-823-02",
+      "type": "gallery",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AA_corner_of_Xi%27an_Film_Studio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/A_corner_of_Xi%27an_Film_Studio.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto histórico de tijolos vermelhos preservado no parque dos Estúdios Xi'an em fevereiro",
+      "caption_pt": "Complexo industrial cinematográfico restaurado de Xiying no inverno (21/02/2024) · foto: Nishino Asuka",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-823-03",
+      "type": "gallery",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWu_Tianming_statue.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Wu_Tianming_statue.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estátua em homenagem ao diretor Wu Tianming nos Estúdios Xi'an",
+      "caption_pt": "Memorial a Wu Tianming, diretor fundamental da Quinta Geração do cinema chinês em Xiying (21/02/2024) · foto: Nishino Asuka",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-823-04",
+      "type": "gallery",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_Film_Studio_Cine_film_Printing_Workshop.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Xi%27an_Film_Studio_Cine_film_Printing_Workshop.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo laboratório e oficina de revelação de película 35mm preservado como museu em Xiying",
+      "caption_pt": "Antiga oficina fotoquímica de revelação e cópia de filmes de Xi'an (21/02/2024) · foto: Nishino Asuka",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-823-05",
+      "type": "gallery",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AXi%27an_Film_Studio_The_film_industry_pavilion.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Xi%27an_Film_Studio_The_film_industry_pavilion.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão técnico de câmeras, projetores e equipamentos de som no Museu Xiying",
+      "caption_pt": "Pavilhão da indústria cinematográfica exibindo projetores, câmeras e mesas de montagem em fevereiro (21/02/2024) · foto: Nishino Asuka",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +165,24 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 西影电影博物馆 (way/1417089248)",
+      "url": "https://www.openstreetmap.org/way/1417089248",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Cinema Experimental & Cultura Audiovisual (G3-B013). Tarifa integral ~99 CNY (promoções ou meia entrada ~49–60 CNY)."
+    "Campanha Cinema Experimental & Cultura Audiovisual (G3-B013). Tarifa integral ~99 CNY (promoções ou meia entrada ~49–60 CNY).",
+    "Coordenadas WGS84 ancoradas diretamente no prédio do Museu de Cinema Xiying (OSM way/1417089248: 34.2236420, 108.9677909).",
+    "Todas as 5 imagens foram capturadas em 21 de fevereiro de 2024, exatamente na mesma época do ano da viagem."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "século XIX"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.9925844,
+    "longitude": 119.4416508,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Fevereiro ameno e úmido às margens do Rio Min em Fuzhou (~12–19 °C)."
     ],
     "best_time": "Manhã entre terça e sexta antes de retornar ao centro histórico de Fuzhou (`FJ-814`)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-819-01",
+      "type": "cover",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%88%B9%E6%94%BF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86,_2019-09-28_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E4%B8%AD%E5%9B%BD%E8%88%B9%E6%94%BF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86%2C_2019-09-28_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Museu da Cultura Chuanzheng da China em Mawei, Fuzhou",
+      "caption_pt": "Edifício expositivo moderno voltado à história da construção naval moderna e da Academia Naval de Fujian",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-819-02",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%88%B9%E6%94%BF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E4%B8%AD%E5%9B%BD%E8%88%B9%E6%94%BF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sede e praça de acesso do Museu Chuanzheng em Mawei",
+      "caption_pt": "Complexo museológico reunindo projetos de engenharia naval e formação de oficiais desde 1866",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-819-03",
+      "type": "gallery",
+      "author": "krishuang08",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%B0%BE%E8%88%B9%E6%94%BF%E5%AD%A6%E5%A0%82%E5%8E%9F%E5%9D%80%E7%8E%B0%E4%BB%8A%E7%85%A7%E7%89%87.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E9%A9%AC%E5%B0%BE%E8%88%B9%E6%94%BF%E5%AD%A6%E5%A0%82%E5%8E%9F%E5%9D%80%E7%8E%B0%E4%BB%8A%E7%85%A7%E7%89%87.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sítio original histórico da Academia Naval de Mawei",
+      "caption_pt": "Vestígio arquitetônico da antiga Escola Naval de Fuzhou onde se formaram Yan Fu e oficiais de Beiyang",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.czwh.org.cn/",
@@ -97,12 +140,23 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Museu da Cultura Chuanzheng (Mawei)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD%E8%88%B9%E6%94%BF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha China das Máquinas & Arqueologia do Poder (G3-B032)."
+    "Campanha China das Máquinas & Arqueologia do Poder (G3-B032).",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Museu da Cultura Chuanzheng (OSM way/1148505930); conjunto fotográfico 100% disjunto de FJ-004."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "gongfucha"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.66519444,
+    "longitude": 116.6515,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 6.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.5,
+    "total": 5.0
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Fevereiro ameno e verde no leste de Guangdong (~14–21 °C); excelente opção combinada de trem rápido de Shenzhen/Guangzhou."
     ],
     "best_time": "Entrar na Ponte Guangji às 15:45, acompanhar o desacoplamento das barcaças por volta das 17:30 na margem e seguir para o chá na Paifang Jie à noite",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-837-01",
+      "type": "cover",
+      "author": "Akira CA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chaozhou_Guangji_Bridge_20191211_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Chaozhou_Guangji_Bridge_20191211_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica da Ponte Guangji atravessando o Rio Han com pavilhões de madeira e barcaças centrais",
+      "caption_pt": "Ponte Guangji em dezembro: pilares de pedra ligados ao vão móvel central de dezoito barcaças.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-837-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20230206_Guangji_Gate_and_Guangji_Bridge.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/20230206_Guangji_Gate_and_Guangji_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão histórico Guangji na muralha de Chaozhou alinhado com a cabeceira da ponte em fevereiro",
+      "caption_pt": "Conjunto muralha-portão Guangji e cabeceira oeste da ponte fotografados em 6 de fevereiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-837-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20230206_Guangji_Bridge_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/20230206_Guangji_Bridge_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões sobre pilares de alvenaria e seção flutuante da Ponte Guangji",
+      "caption_pt": "Trecho central das barcaças removíveis observado em meados de fevereiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-837-04",
+      "type": "gallery",
+      "author": "Polar1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arch_street_of_Chaozhou1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Arch_street_of_Chaozhou1.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Arcos memoriais de pedra (paifang) ao longo da Rua Taiping no centro histórico de Chaozhou",
+      "caption_pt": "Eixo histórico da Paifang Street em fevereiro, onde ficam as casas de chá gongfucha.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-837-05",
+      "type": "gallery",
+      "author": "Polar1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arch_Street_of_Chaozhou3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Arch_Street_of_Chaozhou3.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Arco memorial Lixue Ruzong Fang cercado por casas comerciais históricas em Chaozhou",
+      "caption_pt": "Arquitetura tradicional de lojas com arcadas em Chaozhou na Paifang Street.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -105,12 +176,46 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "Wikidata — Guangji Bridge (Chaozhou) (Q826705)",
+      "url": "https://www.wikidata.org/wiki/Q826705",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — Paifang Street, Chaozhou (way/1136057978)",
+      "url": "https://www.openstreetmap.org/way/1136057978",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Guangji Bridge (Chaozhou) category",
+      "url": "https://commons.wikimedia.org/wiki/Category:Guangji_Bridge_(Chaozhou)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Engenharia Pré-Elétrica & Cultura do Chá (G3-B031)."
+    "Campanha Engenharia Pré-Elétrica & Cultura do Chá (G3-B031).",
+    "Coordenadas WGS84 principais (23.66519444, 116.6515 · Wikidata Q826705) apontam para a Ponte Guangji (广济桥) sobre o Rio Han em Chaozhou. Ponto complementar da experiência: Rua dos Arcos / Paifang Jie (23.6644542, 116.6452608 · OSM way/1136057978), onde fica a Casa de Chá Zaiyang (载阳茶馆).",
+    "Há 5 fotos verificadas cobrindo a Ponte Guangji, o Portão Guangji e a Rua dos Arcos (incluindo registros de fevereiro); 0 fotos específicas da Casa de Chá Zaiyang na Wikimedia Commons.",
+    "time_hours: estimativa editorial considerando ~1.5h de ônibus expresso/táxi ida e volta a partir da estação Chaoshan HSR até o centro antigo de Chaozhou + ~0.5h de bilheteria e fluxo na ponte/casa de chá + 3.0h mínimo (total >= 5.0h)."
   ],
   "active": true
 }

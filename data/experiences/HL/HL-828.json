@@ -37,8 +37,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7703661,
+    "longitude": 126.608558,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.3,
+    "waiting": 0.2,
+    "total": 1.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,12 +96,25 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 红专街 (Hongzhuan Street, Daoli, Harbin)",
+      "url": "https://www.openstreetmap.org/way/300845869",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Entrada livre na rua; gasto típico de café da manhã 15–40 CNY."
+    "Campanha I Manchúria de Inverno (G3-B004). Entrada livre na rua; gasto típico de café da manhã 15–40 CNY.",
+    "Geolocalização (WGS84, OSM way/300845869): eixo da Rua Hongzhuan (红专街, subdistrito Tongjiang, distrito de Daoli, Harbin), onde funciona diariamente de madrugada (~05:00–09:30) o mercado matinal de inverno.",
+    "Nenhuma fotografia livre verificada com correspondência inequívoca ao mercado matinal da Rua Hongzhuan no Wikimedia Commons nesta rodada; imagens permanecem em lista vazia.",
+    "Tempo estimado dentro do distrito de Daoli (travel 0.3h ida e volta a pé/táxi + waiting 0.2h filas nas barracas de café da manhã + dur. min 1.0h = 1.5h)."
   ],
   "active": true
 }

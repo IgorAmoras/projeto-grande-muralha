@@ -36,8 +36,8 @@
     "lâminas de bambu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.8019203,
+    "longitude": 109.3029405,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Ano inteiro; combinável em roteiro ferroviário no oeste de Hunan (Longshan Norte HSR)."
     ],
     "best_time": "Combinação com deslocamento desde Zhangjiajie / Fenghuang via trem regional",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-816-01",
+      "type": "cover",
+      "author": "Ddayzzz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_gate_of_Liye_Qin_Slips_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/The_gate_of_Liye_Qin_Slips_Museum.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Portal monumental do Museu das Lâminas Qin de Liye em Longshan, Xiangxi (mai. 2025)",
+      "caption_pt": "Arquitetura em madeira e cobertura escalonada erguida junto ao antigo poço arqueológico da vila de Liye",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-816-02",
+      "type": "gallery",
+      "author": "Ddayzzz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liye_Qing_Slips,_containing_%22A_set_of_envelopes_were_delivered_from_Dongting_Commandery_to_Qianling_county%22.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Liye_Qing_Slips%2C_containing_%22A_set_of_envelopes_were_delivered_from_Dongting_Commandery_to_Qianling_county%22.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Lâmina de madeira Qin de Liye registrando despacho postal oficial da Comanda de Dongting (mai. 2025)",
+      "caption_pt": "Registro administrativo direto de época Qin (~222–207 a.C.) comprovando divisões territoriais antes desconhecidas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-816-03",
+      "type": "gallery",
+      "author": "Urga",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E9%87%8C%E8%80%B6%E7%A7%A6%E7%B0%A1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tabuletas de madeira e tábuas de tabuada de multiplicação da dinastia Qin de Liye",
+      "caption_pt": "Mais de 37.000 documentos administrativos originais do condado fronteiriço de Qianling",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-816-04",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%8C%E8%80%B6%E7%94%B0%E7%A7%9F%E7%A7%A6%E7%AE%80.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E9%87%8C%E8%80%B6%E7%94%B0%E7%A7%9F%E7%A7%A6%E7%AE%80.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lâmina Qin de Liye detalhando arrecadação agrícola e contabilidade fiscal",
+      "caption_pt": "Arquivo primário sobre cobrança tributária, mobilização de trabalho e controle burocrático imperial",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.lfwljt.com/",
@@ -96,12 +153,33 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 里耶秦简博物馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%87%8C%E8%80%B6%E7%A7%A6%E7%AE%80%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Liye Qin Bamboo Slips Museum hours (Tue-Sun 09:00-17:00, free)",
+      "url": "https://www.lybwg.com.cn/",
+      "publisher": "Museu de Liye / LF Tourism",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Troca de ingresso gratuita na bilheteria com documento ou agendamento prévio."
+    "Campanha Arqueologia (G3-B009). Troca de ingresso gratuita na bilheteria com documento ou agendamento prévio.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (里耶秦简博物馆, Longshan, Xiangxi: 28.8019203, 109.3029405)."
   ],
   "active": true
 }

@@ -33,8 +33,8 @@
     "贺兰山岩画冰峰节"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.74372,
+    "longitude": 106.02172,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 35,
+    "maximum": 80,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Temporada de inverno (divulgada 01/01–28/02/2027) acompanhando o parque ~08:30–17:30, sujeito a degelo",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Período divulgado em 10/12 para 01/01 a 28/02/2027. Reconfirmar dias e sessões, sujeitos a condições climáticas."
     ],
-    "best_time": null,
+    "best_time": "Manhãs frias de início de fevereiro antes do degelo diurno de final de estação",
     "availability": "seasonal",
     "event_date": "2027-01-01"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -111,6 +111,16 @@
         "visit",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata — Helan Mountain Rock Art (sede do festival) Q20064097",
+      "url": "https://www.wikidata.org/wiki/Q20064097",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -118,7 +128,8 @@
   "notes": [
     "Parte sazonal de NX-002. Confirmar bilhetes separados e estado do gelo. Não somar novamente se já incluído na exploração do vale.",
     "Durações são estimativas editoriais de visita. Conferir orientações locais, idiomas e audioguia antes da ida.",
-    "A data estruturada indica o início do período anunciado. Ver sazonalidade para o intervalo."
+    "A data estruturada indica o início do período anunciado. Ver sazonalidade para o intervalo.",
+    "Coordenada WGS84 vinculada à Área Cênica da Arte Rupestre de Helankou (Wikidata Q20064097: 38.74372, 106.02172), sede oficial do Festival dos Picos de Gelo. Candidatas fotográficas de Baisikou Twin Pagodas rejeitadas por corresponderem a outro cânion 10 km ao sul."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Daye"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.0843643,
+    "longitude": 114.940016,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00; confirmar eventuais folgas às segundas)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-824-01",
+      "type": "cover",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3APartial_Restoration_of_Spring_and_Autumn_Period_mining_sites_in_Tongl%C3%BC_Mountain.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Partial_Restoration_of_Spring_and_Autumn_Period_mining_sites_in_Tongl%C3%BC_Mountain.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escavação e escoramento de madeira preservados de galeria de mineração do período Primaveras e Outonos em Tonglushan",
+      "caption_pt": "Galeria subterrânea n.º 7 do período Primaveras e Outonos preservada in situ no sítio de Tonglushan · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-824-02",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABlister_copper%2C_Tongl%C3%BCshan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Blister_copper%2C_Tongl%C3%BCshan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lingotes antigos de cobre bruto (~94% de pureza) fundidos no sítio de Tonglushan",
+      "caption_pt": "Cobre bruto antigo (~94% de pureza metalúrgica) recuperado das fundições pré-imperiais de Tonglushan · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-824-03",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABalance_Stone_Hammer.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Balance_Stone_Hammer.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Martelo de pedra perfurado usado para britagem manual de minério em Tonglushan nos Estados Combatentes",
+      "caption_pt": "Martelo lítico de contrapeso utilizado na extração e moagem do minério em Tonglushan · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-824-04",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ACopper_Chisel%2C_Tongl%C3%BCshan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Copper_Chisel%2C_Tongl%C3%BCshan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Talhadeira de cobre da dinastia Shang recuperada do filão 11 em Tonglushan",
+      "caption_pt": "Cinzel de cobre da dinastia Shang encontrado no corpo de minério 11 de Tonglushan · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-824-05",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABamboo_Lamp%2C_Tongl%C3%BCshan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bamboo_Lamp%2C_Tongl%C3%BCshan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lanterna de bambu para iluminação subterrânea em galerias de mineração dos Primaveras e Outonos",
+      "caption_pt": "Lanterna arqueológica de bambu recuperada das galerias do período Primaveras e Outonos em Tonglushan · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hbdaye.gov.cn/",
@@ -95,12 +166,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 铜绿山古铜矿遗址 (way/1034363535; cf. Q576097)",
+      "url": "https://www.openstreetmap.org/way/1034363535",
+      "publisher": "OpenStreetMap contributors / Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Conecta diretamente o acervo de bronzes de Panlongcheng (HB-823) e Suizhou (HB-821) à extração primária do minério."
+    "Campanha Arqueologia (G3-B009). Conecta diretamente o acervo de bronzes de Panlongcheng (HB-823) e Suizhou (HB-821) à extração primária do minério.",
+    "Coordenadas WGS84 ancoradas no Parque Arqueológico de Tonglushan (OSM way/1034363535: 30.0843643, 114.9400160; Wikidata Q576097: 30.083998, 114.938396).",
+    "Venda de ingresso disponível presencialmente na bilheteria com passaporte ou em plataformas online como Ctrip/Trip.com (espetáculos opcionais têm taxa adicional)."
   ],
   "active": true
 }

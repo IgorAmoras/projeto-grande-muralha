@@ -38,8 +38,8 @@
     "Dongcheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.951389,
+    "longitude": 116.409722,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.45,
+    "waiting": 0.4,
+    "total": 3.85
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-814-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Temple_of_Earth_temple_fair_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Earth_temple_fair_1.jpg",
+      "author": "storyvillegirl",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Lanternas vermelhas de inverno durante a Feira do Templo de Ano-Novo Chinês em Ditan",
+      "caption_pt": "Lanternas festivas de inverno na Feira do Templo de Ditan (31/01/2009)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%8C%97%E4%BA%AC2006%E6%98%A5%E8%8A%82%E5%9C%B0%E5%9D%9B%E5%BA%99%E4%BC%9A_-_%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC2006%E6%98%A5%E8%8A%82%E5%9C%B0%E5%9D%9B%E5%BA%99%E4%BC%9A_-_%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+      "author": "Tiger@西北",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Multidão entrando no Parque Ditan durante a feira de Festival da Primavera de 2006",
+      "caption_pt": "Entrada e fluxo de visitantes na feira de Ano-Novo Lunar de Ditan (29/01/2006)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-814-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Erdaltar_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erdaltar_01.jpg",
+      "author": "Leeluv",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Altar quadrado de mármore Fangzetan no centro do Parque Ditan",
+      "caption_pt": "Altar da Terra (Fangzetan, dinastia Ming) no interior do parque (14/06/2011)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bjdch.gov.cn/",
@@ -97,6 +140,16 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q615178",
+      "title": "Temple of Earth / Ditan Park (Q615178) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +157,9 @@
   "notes": [
     "Dados de horário (8h30–17h) e tarifa (30 CNY) referem-se à edição confirmada de 2026 (17–23/02/2026); confirmar oficialmente datas, bilheteria e programação da edição 2027.",
     "Parque Ditan situa-se imediatamente ao norte da estação Yonghegong (Linhas 2 e 5), próximo a BJ-813.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Fora dos dias da feira de Ano-Novo Lunar, o Parque Ditan abre diariamente (nov–abr 06h00–20h30) por 2 CNY (+5 CNY para o altar interno Fangze).",
+    "Tempo estimado (time_hours): travel=0.45h (ida e volta metrô Linhas 2/5 até Yonghegong saída A); waiting=0.4h (fila de acesso e controle na feira de Ano-Novo Lunar); total=3.85h sobre recommended=3h."
   ],
   "active": true
 }

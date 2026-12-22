@@ -43,34 +43,36 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.15,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 20,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "09:00-17:00 (terça a domingo; última venda e entrada às 16:00)",
+    "closed_days": [
+      "monday"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã de dia útil (terça a sexta, 09:00–11:30) para percorrer a Sinagoga Ohel Moishe e os painéis biográficos sem excursões.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Museu dos Refugiados Judeus em Hongkou",
       "caption_pt": "Museu dos Refugiados Judeus em Hongkou · 17/09/2022",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-007-img-02",
+      "type": "gallery",
+      "author": "SSYoung",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Jewish_Refugees_Museum,_Refurbished_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Shanghai_Jewish_Refugees_Museum%2C_Refurbished_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala renovada e parede memorial do Museu dos Refugiados Judeus de Xangai",
+      "caption_pt": "Complexo ampliado após a reforma de 2020 no antigo gueto de Hongkou.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-007-img-03",
+      "type": "gallery",
+      "author": "源義信",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-10-03_Shanghai_Jewish_Refugees_Museum_%E4%B8%8A%E6%B5%B7%E7%8A%B9%E5%A4%AA%E9%9A%BE%E6%B0%91%E7%BA%AA%E5%BF%B5%E9%A6%86_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2026-10-03_Shanghai_Jewish_Refugees_Museum_%E4%B8%8A%E6%B5%B7%E7%8A%B9%E5%A4%AA%E9%9A%BE%E6%B0%91%E7%BA%AA%E5%BF%B5%E9%A6%86_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Entrada de rua com edifícios de tijolos em Hongkou no Museu dos Refugiados Judeus",
+      "caption_pt": "Portaria de rua do Museu dos Refugiados Judeus em Tilanqiao (outubro de 2026).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-007-img-04",
+      "type": "gallery",
+      "author": "HBarrison",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ohel_Moishe_Synagogue_Shanghai.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ohel_Moishe_Synagogue_Shanghai.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Interior restaurado da Sinagoga Ohel Moishe no pátio do museu",
+      "caption_pt": "Sinagoga histórica Ohel Moishe preservada como núcleo original do complexo em Hongkou.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "SH-007-img-05",
+      "type": "gallery",
+      "author": "HBarrison",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ho_Feng_Shan_plaque_(Shanghai_Jewish_Refugees_Museum).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ho_Feng_Shan_plaque_%28Shanghai_Jewish_Refugees_Museum%29.jpg",
+      "license": "CC BY-SA 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "alt_pt": "Placa comemorativa em homenagem ao diplomata chinês Ho Feng-Shan",
+      "caption_pt": "Memorial dedicado ao cônsul-geral Ho Feng-Shan, responsável por emitir milhares de vistos em Viena.",
+      "season": "year_round",
       "verified": true
     }
   ],
@@ -156,6 +214,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Shanghai Jewish Refugees Museum — tarifas e horários oficiais",
+      "url": "https://www.shhkjrm.com/",
+      "publisher": "Shanghai Jewish Refugees Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -164,7 +234,9 @@
     "Changyang Road 62, Tilanqiao. Há registro de acolhimento de visitantes internacionais. Verificar funcionamento de cada edifício, ingresso individual e visitas mediadas.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente.",
+    "Tarifa padrão adulto confirmada em 20 CNY na bilheteria presencial (idosos 60+ 15 CNY, estudantes 10 CNY); apresentação do passaporte físico original é obrigatória para comprar ingresso. Metrô Linha 12 Tilanqiao.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 12 Tilanqiao); waiting=0.15h; total=3.45h sobre recommended=2.5h."
   ],
   "active": true
 }

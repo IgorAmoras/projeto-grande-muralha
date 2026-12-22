@@ -37,8 +37,8 @@
     "livraria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.05285556,
+    "longitude": 118.76830833,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-810-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Librairie_avant-garde.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Librairie_avant-garde.jpg",
+      "author": "Wcam",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Rampa de acesso inclinada e cruz luminosa na livraria subterrânea Librairie Avant-Garde em Wutaishan",
+      "caption_pt": "Antigo abrigo antiaéreo e garagem subterrânea convertidos na matriz da Livraria Xianfeng em Nanquim (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-810-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bookstore_Avant-Garde_%28f9441391399%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bookstore_Avant-Garde_(f9441391399).jpg",
+      "author": "Shih-Chi Chiang",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Salão principal de leitura com estantes contínuas sob a laje do abrigo subterrâneo",
+      "caption_pt": "Interior da livraria independente Xianfeng em Wutaishan, Nanquim (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-810-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Librairie_Avant-garde_Inside_2012-06.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Librairie_Avant-garde_Inside_2012-06.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estantes e colunas brutas originais de concreto na Librairie Avant-Garde",
+      "caption_pt": "Reuso adaptativo das colunas e rampas originais de concreto em Wutaishan (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-810-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Nanjing_-_Librairie_Avant-Garde.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanjing_-_Librairie_Avant-Garde.jpg",
+      "author": "Ecelan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica longitudinal da livraria subterrânea Xianfeng em Nanquim",
+      "caption_pt": "Perspectiva ampla da nave central da matriz da Librairie Avant-Garde (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Librairie_Avant-Garde",
@@ -95,6 +152,26 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q10889989 — Librairie Avant-Garde",
+      "url": "https://www.wikidata.org/wiki/Q10889989",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -102,7 +179,8 @@
   "notes": [
     "Endereço: 173 Guangzhou Road, Gulou, Nanquim (鼓楼区广州路173号五台山体育馆地下车库). Metrô Linha 1 até Hanzhongmen.",
     "Respeitar a regra vigente desde 2025: proibidos tripés e fotografia comercial no interior.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Descartada foto da filial de Wuxi (Huishan) durante validação para manter correspondência exata com a sede de Wutaishan em Nanquim."
   ],
   "active": true
 }

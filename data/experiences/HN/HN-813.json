@@ -35,8 +35,8 @@
     "changsha"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.1213233,
+    "longitude": 112.9415864,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,8 +57,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo 10:00–18:00 (última entrada 17:30); fechado às segundas",
-    "closed_days": [],
+    "opening_hours": "Ter–Dom 10:00–18:00 (última entrada 17:30); segundas fechado (exceto feriados)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
@@ -66,13 +68,13 @@
       "Ano inteiro"
     ],
     "best_time": null,
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-813-01",
+      "type": "cover",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xie_Zilong_Photography_Museum_2023040102.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Xie_Zilong_Photography_Museum_2023040102.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Geometria minimalista em concreto branco do Museu de Arte Fotográfica Xie Zilong sobre o espelho d'água (abr. 2023)",
+      "caption_pt": "Edifício monolítico em Yanghu Wetland, Changsha, projetado para luz indireta difusa sobre galerias fotográficas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-813-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xie_Zilong_Photography_Museum_2023040108.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Xie_Zilong_Photography_Museum_2023040108.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pórtico exterior em concreto aparente e reflexo calmo no lago de Yanghu",
+      "caption_pt": "Tensão entre planos retos e recortes triangulares de sombra sobre a água",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-813-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xie_Zilong_Photography_Museum_2023040110.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Xie_Zilong_Photography_Museum_2023040110.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Passarela externa e enquadramento zenital do Museu Xie Zilong",
+      "caption_pt": "Acesso público gratuito ao primeiro pavimento antes das exposições temporárias pagas nos pisos superiores (~30–80 CNY)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-813-04",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xie_Zilong_Image_Art_Museum_2023040101.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Xie_Zilong_Image_Art_Museum_2023040101.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Volumetria branca seccionada do Museu Xie Zilong vista de ângulo amplo (abr. 2023)",
+      "caption_pt": "Conjunto arquitetônico vizinho ao Museu de Arte Li Zijian no distrito de Yuelu",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Xie_Zilong_Photography_Museum",
@@ -94,13 +153,34 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 谢子龙影像艺术馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%B0%A2%E5%AD%90%E9%BE%99%E5%BD%B1%E5%83%8F%E8%89%BA%E6%9C%AF%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Xie Zilong Photography Museum hours (Tue-Sun 10:00-18:00, free 1F / paid upper exhibitions)",
+      "url": "https://www.bendibao.com/",
+      "publisher": "Bendibao Changsha",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita para galerias permanentes/regulares; exposições temporárias especiais ~40–80 CNY.",
-    "Candidato D-G2-119 promovido em G2-B35."
+    "Candidato D-G2-119 promovido em G2-B35.",
+    "Coordenada WGS84: polígono exato do edifício no OpenStreetMap (28.1213233, 112.9415864). Piso térreo com entrada livre; exposições fotográficas temporárias superiores pagas."
   ],
   "active": true
 }

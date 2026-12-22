@@ -46,9 +46,9 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.15,
+    "total": 1.65
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-854-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Station_from_East_Footbridge_(20210521183213).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Beijing_Railway_Station_from_East_Footbridge_%2820210521183213%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal da Estação Ferroviária de Pequim com torres sineiras gêmeas vista da passarela leste",
+      "caption_pt": "Um dos Dez Grandes Edifícios de 1959: fachada monumental da Estação de Pequim.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-854-img-02",
+      "type": "gallery",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201606_Central_Waiting_Room_interior_at_Beijing_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/201606_Central_Waiting_Room_interior_at_Beijing_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão central de espera da Estação Ferroviária de Pequim",
+      "caption_pt": "Arquitetura monumental do saguão central de passageiros na estação histórica.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-854-img-03",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Station_at_night_2018-07-06_202335.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Beijing_Railway_Station_at_night_2018-07-06_202335.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torres do relógio da Estação Ferroviária de Pequim iluminadas à noite",
+      "caption_pt": "Iluminação noturna da fachada de 1959 na Avenida Dongchang'an.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-854-img-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Station_from_Dongbianmen_(20141228152534).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Beijing_Railway_Station_from_Dongbianmen_%2820141228152534%29.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista de inverno das plataformas da Estação de Pequim a partir de Dongbianmen",
+      "caption_pt": "Luz baixa de dezembro sobre os pátios ferroviários da Estação de Pequim.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Beijing_railway_station",
@@ -96,13 +153,35 @@
         "visit.reservation_required",
         "coordinates"
       ]
+    },
+    {
+      "title": "Beijing Railway Station (Q285141) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q285141",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Beijing Railway Station from East Footbridge (20210521183213).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Station_from_East_Footbridge_(20210521183213).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acesso gratuito à praça frontal e saguão de bilheteria; áreas de embarque exigem passagem ferroviária válida.",
-    "Candidato D-G2-002 promovido em G2-B34. Imagens pendentes do lote de mídia G2-B07."
+    "Candidato D-G2-002 promovido em G2-B34. Imagens pendentes do lote de mídia G2-B07.",
+    "Para fotografar o exterior e a praça não é necessário bilhete de trem; acesso às áreas internas de embarque exige passagem ferroviária válida e leitura do passaporte nos portões automáticos/manuais.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 2 Beijingzhan); waiting=0.15h; total=1.65h sobre recommended=1.0h."
   ],
   "active": true
 }

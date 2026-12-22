@@ -37,8 +37,8 @@
     "Yangtze"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.54694444,
+    "longitude": 114.29694444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-818-01",
+      "type": "cover",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A61467-Wuhan_%2849149975313%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/61467-Wuhan_%2849149975313%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista monumental da Torre do Grou Amarelo (Huanghelou) sobre a Colina da Serpente em Wuhan",
+      "caption_pt": "Torre do Grou Amarelo sobre a Colina da Serpente (cenário principal do espetáculo noturno 'Ye Shang Huanghelou') · foto: xiquinhosilva",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-818-02",
+      "type": "gallery",
+      "author": "lienyuan lee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower_%E9%BB%83%E9%B6%B4%E6%A8%93_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Yellow_Crane_Tower_%E9%BB%83%E9%B6%B4%E6%A8%93_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Telhados sobrepostos e beirais dourados da Torre do Grou Amarelo em Wuchang",
+      "caption_pt": "Arquitetura em cinco pavimentos da Torre do Grou Amarelo de Wuhan · foto: lienyuan lee",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-818-03",
+      "type": "gallery",
+      "author": "lienyuan lee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower_Park_%E9%BB%84%E9%B9%A4%E6%A5%BC%E5%85%AC%E5%9B%AD_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Yellow_Crane_Tower_Park_%E9%BB%84%E9%B9%A4%E6%A5%BC%E5%85%AC%E5%9B%AD_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Complexo e jardim de entrada do Parque da Torre do Grou Amarelo em Wuchang",
+      "caption_pt": "Jardins e terraços de circulação do Parque da Torre do Grou Amarelo · foto: lienyuan lee",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-818-04",
+      "type": "gallery",
+      "author": "Wuchernchau",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AYellow_Crane_Tower%28Tang_Dynasty%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Yellow_Crane_Tower%28Tang_Dynasty%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva vertical da estrutura da Torre do Grou Amarelo",
+      "caption_pt": "Detalhe vertical dos beirais da Torre do Grou Amarelo reconstruída em 1985 · foto: Wuchernchau",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -96,13 +153,25 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "Wikidata: Yellow Crane Tower (Q462372)",
+      "url": "https://www.wikidata.org/wiki/Q462372",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 5 Estação Yellow Crane Tower (司门口黄鹤楼站). Ingresso diurno (70 CNY) NÃO dá acesso à sessão noturna.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q462372 (30.54694444, 114.29694444).",
+    "Nota de mídia: Wikimedia Commons não possui até o momento fotografias estáticas licenciadas do show de projeção noturna em andamento (apenas vídeos .webm rejeitados pelo contrato de fotografia); selecionadas 4 vistas diurnas da arquitetura e dos terraços onde ocorre a encenação."
   ],
   "active": true
 }

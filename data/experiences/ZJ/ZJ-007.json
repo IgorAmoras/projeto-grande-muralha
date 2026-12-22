@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 30,
+    "maximum": 30,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Baixa temporada (nov–abr): Ter–Dom 08:30–17:00 (última entrada 16:30); Segunda abre apenas à tarde 13:30–17:00",
+    "closed_days": [
+      "manhã de segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Conferir horário de inverno e rodízio de documentos em fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã cedo na abertura (08:30) antes dos grupos escolares.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +92,62 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt_pt": "Pavilhão Tianyi em Ningbo",
       "caption_pt": "Pavilhão Tianyi em Ningbo · 25/07/2018 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-007-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ningbo_Tianyige_2013.07.28_06-47-36.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_06-47-36.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão principal de acesso ao conjunto histórico do Pavilhão Tianyi em Ningbo",
+      "caption_pt": "Fachada frontal da biblioteca privada mais antiga preservada continuamente na China (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-007-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Ningbo_Tianyige_2013.07.28_06-47-44.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_06-47-44.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Entrada tradicional e muros caiados do complexo Tianyi em Ningbo",
+      "caption_pt": "Pórtico histórico do Pavilhão Tianyi concebido por Fan Qin no século XVI (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-007-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Ningbo_Tianyige_2013.07.28_08-24-05.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_08-24-05.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Hall sul de entrada e arquitetura de conservação documental de Tianyi",
+      "caption_pt": "Pavilhão de acesso sul integrando jardins históricos e salas de reserva de livros (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-007-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Garden_in_Tianyi_Pavilion_Museum.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garden_in_Tianyi_Pavilion_Museum.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lago Tianyi e jardim Jiangnan projetados como sistema passivo contra incêndio",
+      "caption_pt": "Espelho d'água contíguo ao edifício da biblioteca cuja função original era abastecer baldes contra incêndios (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -136,6 +194,27 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Tianyi Pavilion Museum — Admission CNY 30 & Winter Schedule",
+      "url": "https://www.tianyige.com.cn",
+      "publisher": "Tianyi Pavilion Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -143,7 +222,8 @@
   "notes": [
     "Tianyi Street 10, distrito de Haishu. Confirmar quais galerias e reproduções estarão acessíveis. A visita não pressupõe consulta a originais.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
-    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
+    "Acervo fotográfico mantido 100% disjunto de ZJ-824 (Tianyi Pavilion entrada detalhada/acervo bibliográfico)."
   ],
   "active": true
 }

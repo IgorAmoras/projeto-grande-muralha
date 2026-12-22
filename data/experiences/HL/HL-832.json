@@ -36,8 +36,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 47.2,
+    "longitude": 124.25,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.5,
+    "total": 4.5
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-832-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crane_Lake,_Zhalong.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Crane_Lake%2C_Zhalong.jpg",
+      "author": "Huanokinhejo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lago dos Grous na Reserva Natural de Zhalong em Qiqihar",
+      "caption_pt": "Pântano de juncos e áreas abertas da Reserva Nacional de Zhalong, a ~26 km de Qiqihar.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-832-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E4%B8%AD%E4%B8%B9%E9%A1%B6%E9%B9%A41-%E6%89%8E%E9%BE%992017.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/%E6%B0%B4%E4%B8%AD%E4%B8%B9%E9%A1%B6%E9%B9%A41-%E6%89%8E%E9%BE%992017.jpg",
+      "author": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grous-de-coroa-vermelha na água rasa em Zhalong",
+      "caption_pt": "Espécime de Grus japonensis em área alagada da reserva (imagens estritamente separadas de HL-813).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-832-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%B9%E9%A1%B6%E9%B9%A42-2017.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E4%B8%B9%E9%A1%B6%E9%B9%A42-2017.jpg",
+      "author": "Amarespeco",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grupo de grous-de-coroa-vermelha em Zhalong",
+      "caption_pt": "Aves residentes manejadas que no inverno realizam voos programados às 10:00, 12:30 e 15:00 sobre o junco nevado.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-832-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZhaLong_Grus_japonensis.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/ZhaLong_Grus_japonensis.jpg",
+      "author": "名字长的让人受不了",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grous-de-coroa-vermelha caminhando junto ao junco em Zhalong",
+      "caption_pt": "Comportamento em solo nas áreas de alimentação próxima à plataforma de observação.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hlj.gov.cn/",
@@ -95,12 +152,35 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q197132 — Zhalong Nature Reserve",
+      "url": "https://www.wikidata.org/wiki/Q197132",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Zhalong Nature Reserve",
+      "url": "https://commons.wikimedia.org/wiki/Category:Zhalong_Nature_Reserve",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Fauna Selvagem de Inverno (G3-B025). Os voos são atividades manejadas de conservação em semicativeiro para aves residentes da estação, distintas de migração totalmente selvagem sem manejo."
+    "Campanha Fauna Selvagem de Inverno (G3-B025). Os voos são atividades manejadas de conservação em semicativeiro para aves residentes da estação, distintas de migração totalmente selvagem sem manejo.",
+    "Geolocalização (WGS84, Wikidata Q197132): Reserva Natural Nacional de Zhalong (47.2, 124.25), ~26 km a sudeste de Qiqihar — ficha pareada com HL-813 por campanha anterior, mantendo galeria fotográfica 100% distinta.",
+    "Tempo estimado a partir de Qiqihar (~26 km por trecho): travel 1.5h ida e volta (ônibus 306/táxi) + waiting 0.5h bilheteria/carrinho e espera na plataforma antes da soltura + dur. min 2.5h = 4.5h."
   ],
   "active": true
 }

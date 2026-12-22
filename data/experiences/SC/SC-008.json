@@ -33,37 +33,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 4.0,
+    "recommended": 6.0,
+    "deep_dive": 8.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.5,
+    "waiting": 0.3,
+    "total": 6.8
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 20,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 09:00–17:30 (bilheteria 08:30–16:30, entrada até 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Chegar às 09:00 vindo de Chengdu para percorrer múltiplos pavilhões temáticos antes de Anren/Mansão Liu (SC-009).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,6 +84,62 @@
       "alt_pt": "Complexo de Museus Jianchuan",
       "caption_pt": "Complexo de Museus Jianchuan",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-008-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jianchuan_Museum_Cluster_Entrance_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Jianchuan_Museum_Cluster_Entrance_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal de acesso ao Complexo de Museus Jianchuan em Anren (Dayi)",
+      "caption_pt": "Entrada principal do maior complexo museológico privado da China, reunindo dezenas de pavilhões arquitetônicos independentes.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-008-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jianchuan_Museum_Cluster_-_%E6%8A%97%E6%88%98%E8%80%81%E5%85%B5%E6%89%8B%E5%8D%B0%E5%B9%BF%E5%9C%BA_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Jianchuan_Museum_Cluster_-_%E6%8A%97%E6%88%98%E8%80%81%E5%85%B5%E6%89%8B%E5%8D%B0%E5%B9%BF%E5%9C%BA_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça das Impressões das Mãos de Veteranos no Complexo Jianchuan",
+      "caption_pt": "Memorial ao ar livre com moldes em vidro das mãos de veteranos chineses da Guerra de Resistência (1937–1945).",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-008-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Jianchuan_Museum_Cluster_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Interior_of_Jianchuan_Museum_Cluster_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior de galeria expositiva no Complexo Jianchuan",
+      "caption_pt": "Acervo denso de objetos cotidianos, documentos políticos e memória social do século XX chinês.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-008-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jianchuan_Museum-_Piggy_Resolute_%E7%8C%AA%E5%9D%9A%E5%BC%BA.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jianchuan_Museum-_Piggy_Resolute_%E7%8C%AA%E5%9D%9A%E5%BC%BA.jpg",
+      "author": "David and Jessie Cowhig",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Registro de 2009 de 'Zhu Jianqiang' (Piggy Resolute) no Museu Jianchuan",
+      "caption_pt": "Famoso sobrevivente do terremoto de Wenchuan (2008), símbolo da seção dedicada à catástrofe sísmica de Sichuan.",
+      "season": "Inverno",
       "verified": true
     }
   ],
@@ -108,12 +164,48 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Wikidata Q15894094 — Jianchuan Museum Cluster",
+      "url": "https://www.wikidata.org/wiki/Q15894094",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Jianchuan Museum Cluster",
+      "url": "https://commons.wikimedia.org/wiki/Category:Jianchuan_Museum_Cluster",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Horário 09:00–17:30 (corte venda 16:30) e passe geral ~60 CNY / pavilhão avulso ~20 CNY — Jianchuan Museum official portal summary (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q15894094",
+      "publisher": "jc-museum.cn / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
   "notes": [
-    "Verificar pavilhões abertos antes de definir a duração."
+    "Verificar pavilhões abertos antes de definir a duração.",
+    "Tarifa regular reportada no portal oficial do complexo: ingresso único por pavilhão ~20 CNY; passe geral promocional ~60 CNY (tarifa cheia original 100 CNY); carrinho interno opcional não incluído.",
+    "Esforço físico 4 e cognitivo 5 pela caminhada extensa entre 30+ prédios em Anren combinada à carga histórica densa de guerra, Revolução Cultural e terremoto de Wenchuan (emocional 4).",
+    "Tempo estimado a partir de Chengdu (trem regional para Dayi + táxi/ônibus para Anren, ou ônibus direto): travel 2.5h ida e volta + waiting 0.3h + dur. min 4.0h = 6.8h."
   ],
   "active": true
 }

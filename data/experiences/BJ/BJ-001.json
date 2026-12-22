@@ -35,8 +35,8 @@
     "Eixo cerimonial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9125,
+    "longitude": 116.391111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 7
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.75,
+    "total": 6.25
   },
   "cost": {
     "currency": "CNY",
@@ -67,14 +67,14 @@
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a quinta às 08h30 na abertura pela Porta Meridional (午门), evitando o pico do Ano-Novo Lunar (07–13/02/2027) e feriados.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +95,62 @@
       "alt_pt": "Salão da Harmonia Suprema em 22/04/2011",
       "caption_pt": "Salão da Harmonia Suprema em 22/04/2011",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "BJ-001-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/20200110_Meridian_Gate-1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20200110_Meridian_Gate-1.jpg",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada da Porta Meridional (Wumen), entrada principal da Cidade Proibida em janeiro de 2020",
+      "caption_pt": "Porta Meridional (午门), única entrada de visitantes da Cidade Proibida (10/01/2020)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-001-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hall_of_Supreme_Harmony_%2820241127120000%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20241127120000).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão da Harmonia Suprema e pátio cerimonial da Cidade Proibida em novembro de 2024",
+      "caption_pt": "Salão da Harmonia Suprema (太和殿) no eixo cerimonial imperial (27/11/2024)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-001-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E9%9B%AA%E4%B8%AD%E7%B4%AB%E7%A6%81%E5%9F%8E_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B8%AD%E7%B4%AB%E7%A6%81%E5%9F%8E_01.jpg",
+      "author": "shizhao",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Telhados e pátios da Cidade Proibida cobertos de neve em janeiro de 2010",
+      "caption_pt": "Atmosfera de inverno sob neve nos pátios da Cidade Proibida (03/01/2010)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-001-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Forbidden_City_Beijing_Shenwumen_Gate.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_Shenwumen_Gate.JPG",
+      "author": "user:kallgan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Porta da Bravura Divina (Shenwumen), saída norte da Cidade Proibida",
+      "caption_pt": "Porta da Bravura Divina (神武门), saída norte do complexo",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -143,13 +199,25 @@
         "visit.foreign_visitor_access",
         "visit.reservation_url"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1140102",
+      "title": "Meridian Gate (Q1140102) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa de inverno do recinto. Tesouros e relógios custam mais 10 CNY cada. Portal oficial em inglês aceita passaporte. Sem venda no dia segundo o museu. Confirmar controles de acesso no entorno e a exceção da véspera do Ano-Novo Lunar.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Coordenada WGS84 posicionada na Porta Meridional (午门, 39.9125, 116.391111), única entrada oficial de visitantes; centro do complexo em 39.915556, 116.390833 (Q2047427).",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta de metrô Linha 1 a partir do centro de Pequim até Tiananmen East/West + caminhada ao controle da Porta Meridional); waiting=0.75h (triagem de segurança, conferência de passaporte e fila na janela de 20h00 de liberação com 7 dias de antecedência); total=6.25h com base em duration_hours.recommended=5h."
   ],
   "active": true
 }

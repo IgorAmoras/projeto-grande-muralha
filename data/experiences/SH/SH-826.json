@@ -36,8 +36,8 @@
     "Shanghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.89834,
+    "longitude": 121.91591,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,21 +46,21 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.8,
+    "waiting": 0.2,
+    "total": 6.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 30,
-    "maximum": 30,
+    "minimum": 50,
+    "maximum": 50,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 9h30 às 16h00 (última entrada 15h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-826-img-01",
+      "type": "cover",
+      "author": "Brookqi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhongguohanghaibowuguan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Zhongguohanghaibowuguan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura em forma de duas velas navais brancas do Museu Marítimo da China em Lingang",
+      "caption_pt": "Velas monumentais de aço e membrana no Museu Marítimo da China em fevereiro (fevereiro de 2021).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-826-img-02",
+      "type": "gallery",
+      "author": "CalBearIA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Maritime_Museum_Entrance.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/China_Maritime_Museum_Entrance.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça frontal e acesso principal do Museu Marítimo em Lingang",
+      "caption_pt": "Praça externa de ingresso próxima à estação Dishui Lake (Linha 16).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-826-img-03",
+      "type": "gallery",
+      "author": "CalBearIA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Maritime_Museum_Outdoor_Exhibit.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/China_Maritime_Museum_Outdoor_Exhibit.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acervo externo de âncoras, boias e equipamentos navais no Museu Marítimo",
+      "caption_pt": "Peças navais em escala real expostas nos jardins do complexo em Lingang.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -98,13 +141,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "China Maritime Museum (Q10874083) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10874083",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto 30 CNY; compra antecipada via WeChat 中国航海博物馆 ou Trip.com/Ctrip (apresentar passaporte na entrada). Metrô Linha 16 Estação Dishui Lake.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Tarifa padrão adulto verificada em 50 CNY (China Daily / Trip.com / Klook); combinável no mesmo dia em Lingang com o Museu de Astronomia SH-003 (reduzindo deslocamento total). Fecha às segundas; portar passaporte físico.",
+    "Tempo estimado (time_hours): travel=2.8h (ida e volta Metrô Linha 16 Dishui Lake — zero extra se combinado com SH-003); waiting=0.2h; total=6.5h sobre recommended=3.5h."
   ],
   "active": true
 }

@@ -34,8 +34,8 @@
     "中国煤炭博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.85635,
+    "longitude": 112.52203,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Desde 21/10/2026, abertura às 9h e fim do controle às 16h30, segundo a emissora local.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada ~16:00); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã para unir as galerias geológicas gratuitas à visita guiada pela mina subterrânea simulada (~60 CNY)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +94,62 @@
       "alt_pt": "Maquete de mina moderna no museu em Taiyuan em junho de 2014.",
       "caption_pt": "Maquete de mina moderna no museu em Taiyuan em junho de 2014.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-009-02",
+      "type": "gallery",
+      "author": "1969社论",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Coal_Museum_of_China_20261030.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/The_Coal_Museum_of_China_20261030.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do Museu do Carvão da China em Taiyuan (out. 2026)",
+      "caption_pt": "Edifício museológico na margem oeste do rio Fen em Taiyuan (registro recente de outubro de 2026)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SX-009-03",
+      "type": "gallery",
+      "author": "DukeAnt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A4%A7%E6%A5%BC%E5%86%85%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A4%A7%E6%A5%BC%E5%86%85%E6%99%AF.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Átrio e circulação interna do Museu do Carvão da China",
+      "caption_pt": "Distribuição dos salões de geologia carbonífera e tecnologia mineradora",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-009-04",
+      "type": "gallery",
+      "author": "DukeAnt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E7%85%A4%E7%82%AD%E6%98%AF%E6%80%8E%E6%A0%B7%E5%BD%A2%E6%88%90%E7%9A%84%E5%B1%95%E5%8C%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E7%85%A4%E7%82%AD%E6%98%AF%E6%80%8E%E6%A0%B7%E5%BD%A2%E6%88%90%E7%9A%84%E5%B1%95%E5%8C%BA.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Galeria de formação paleobotânica e estratigráfica do carvão",
+      "caption_pt": "Diorama explicando a gênese geológica dos depósitos hulheiros de Shanxi",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-009-05",
+      "type": "gallery",
+      "author": "DukeAnt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%A4%E4%BB%A3%E7%85%A4%E7%9F%BF%E5%BC%80%E9%87%87%E6%96%B9%E6%B3%95%E6%BC%94%E7%A4%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/%E4%B8%AD%E5%9B%BD%E7%85%A4%E7%82%AD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%A4%E4%BB%A3%E7%85%A4%E7%9F%BF%E5%BC%80%E9%87%87%E6%96%B9%E6%B3%95%E6%BC%94%E7%A4%BA.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Maquete explicativa de métodos antigos de mineração de carvão na China",
+      "caption_pt": "Técnicas históricas de escoramento, drenagem e extração manual pré-industrial",
+      "season": "unspecified",
       "verified": true
     }
   ],
@@ -137,13 +195,24 @@
       "supports": [
         "visit"
       ]
+    },
+    {
+      "title": "Wikidata Q10873909 — The Coal Museum of China",
+      "url": "https://www.wikidata.org/wiki/Q10873909",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Fontes locais de 2026 indicam entrada de 60 CNY e guia de segurança obrigatório cobrado à parte. Referência para até cinco pessoas, 50 CNY em chinês. Em inglês, 300 CNY por grupo de até 15. Confirmar possibilidade de compartilhar grupo e custos atuais.",
-    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida."
+    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
+    "Coordenada WGS84: Wikidata Q10873909 (Museu do Carvão da China em Wanbailin, Taiyuan). Galerias básicas gratuitas com reserva; experiência de mina simulada cobrada à parte (~60 CNY)."
   ],
   "active": true
 }

@@ -49,9 +49,9 @@
     "deep_dive": 5.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.2,
+    "waiting": 0.1,
+    "total": 4.8
   },
   "cost": {
     "currency": "CNY",
@@ -76,9 +76,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -114,6 +114,48 @@
       "caption_pt": "Distrito de Arte 798 no inverno · 13/01/2009",
       "season": "inverno",
       "verified": true
+    },
+    {
+      "id": "BJ-802-img-03",
+      "type": "gallery",
+      "author": "Leeluv",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Space-gallery_798-art-district.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Space-gallery_798-art-district.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Galeria 798 Space dentro de oficina com cobertura dente-de-serra Bauhaus da década de 1950",
+      "caption_pt": "Estrutura em arcos e iluminação zenital norte da antiga Oficina Bauhaus 798 Space.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-802-img-04",
+      "type": "gallery",
+      "author": "Codas",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ex_railway_station_798_Art_District_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ex_railway_station_798_Art_District_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo ramal ferroviário industrial preservado no Distrito 798",
+      "caption_pt": "Trilhos de carga e estação da antiga Fábrica Eletrônica 718 integrados ao passeio.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-802-img-05",
+      "type": "gallery",
+      "author": "Khalid Albaih",
+      "source_url": "https://commons.wikimedia.org/wiki/File:798_Art_District_beijing_inside_of_a_gallery.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/798_Art_District_beijing_inside_of_a_gallery.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Interior amplo de galeria contemporânea no Distrito de Arte 798",
+      "caption_pt": "Ambiente expositivo interno reaproveitando o pé-direito dos antigos pavilhões industriais.",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -142,6 +184,16 @@
         "coordinates",
         "highlights"
       ]
+    },
+    {
+      "title": "Space-gallery 798-art-district.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Space-gallery_798-art-district.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -150,7 +202,8 @@
     "Endereço: Jiuxianqiao Road nº 2 ou 4, Chaoyang (朝阳区酒仙桥路2号/4号). Metrô Linha 14 até Wangjing South (望京南站) ou Jiangtai (将台站), seguido de caminhada de 12–15 minutos.",
     "Custos: acesso ao distrito gratuito (0 CNY); galerias comerciais costumam ser gratuitas, mas instituições como o UCCA cobram ingresso por exposição (faixa de referência até ~100 CNY; revalidar exposições de fevereiro de 2027).",
     "Coordenadas WGS84 obtidas da Wikipédia em inglês como ponto aproximado do distrito; área extensa com múltiplas portarias.",
-    "Leitura crítica: separar as estruturas industriais originais de 1957 (galpões em dente de serra da 718) das reformas cenográficas, lojas turísticas e fachadas reconstruídas nas últimas duas décadas."
+    "Leitura crítica: separar as estruturas industriais originais de 1957 (galpões em dente de serra da 718) das reformas cenográficas, lojas turísticas e fachadas reconstruídas nas últimas duas décadas.",
+    "Tempo estimado (time_hours): travel=1.2h (ida e volta Metrô Linha 14 Jiangtai/Wangjing Sul + caminhada/táxi); waiting=0.1h; total=4.8h sobre recommended=3.5h."
   ],
   "active": true
 }

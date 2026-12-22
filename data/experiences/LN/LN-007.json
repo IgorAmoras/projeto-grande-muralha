@@ -45,8 +45,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.15,
+    "total": 0.65
   },
   "cost": {
     "currency": "CNY",
@@ -56,22 +56,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
+    "opening_hours": "Terça a domingo ~08:30–16:00 (confirmar funcionamento atual do ateliê em Wanghua antes de deslocar)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
     "reservation_required": null,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Somente incluir se já estiver em Wanghua (Fushun) visitando o Museu do Carvão (LN-006).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -104,13 +106,28 @@
       "supports": [
         "historical_context"
       ]
+    },
+    {
+      "title": "Museu de Azeviche e Âmbar de Fushun — localização em Wanghua/Guchengzi Yaodi e horário ~08:30–16:00 (consulta 2026-12-21)",
+      "url": "https://www.openstreetmap.org/way/1005595926",
+      "publisher": "Trip / Ctrip",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.closed_days",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Em 2021 o distrito indicava 8h30–16h e ônibus 56, 82 ou 37 até 窑地. Confirmar endereço, linhas, atividade dos ateliês e visita individual antes de se deslocar.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Coordenadas preservadas como null: confirmou-se que o endereço fica na região de Yaodi / Guchengzi no distrito de Wanghua (Wanghua District, próximo a LN-006), NÃO em Xinfu (node/244079972 descartado) nem no jardim de infância homônimo em Shaanxi.",
+    "Nenhuma fotografia livre inequívoca do Museu de Azeviche e Âmbar de Fushun no Commons nesta rodada (excluídos artefatos de Shaanxi/Reino Unido); images=[].",
+    "Travel=null pela incerteza de abertura e dependência da visita ao polo de Wanghua (LN-006)."
   ],
   "active": true
 }

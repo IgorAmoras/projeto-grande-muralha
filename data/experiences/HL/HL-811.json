@@ -37,8 +37,8 @@
     "Daqing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 46.6028557,
+    "longitude": 125.015903,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 5.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.5,
+    "total": 4.0
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-811-01",
+      "type": "cover",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%BA%86%E9%93%81%E4%BA%BA%E7%8E%8B%E8%BF%9B%E5%96%9C%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%85%A5%E5%8F%A32017%E5%A4%8F.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E5%A4%A7%E5%BA%86%E9%93%81%E4%BA%BA%E7%8E%8B%E8%BF%9B%E5%96%9C%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%85%A5%E5%8F%A32017%E5%A4%8F.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada e praça monumental do Memorial Iron Man Wang Jinxi em Daqing",
+      "caption_pt": "Fachada cerimonial de entrada do Memorial de Wang Jinxi em Daqing.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-811-02",
+      "type": "gallery",
+      "author": "Huanokinhejo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drilling_machine_used_by_Wang_Jinxi_in_drilling_Sa-55_well.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Drilling_machine_used_by_Wang_Jinxi_in_drilling_Sa-55_well.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Equipamento original de perfuração usado na abertura do poço Sa-55 em Daqing",
+      "caption_pt": "Sonda histórica empregada por Wang Jinxi na perfuração do poço Sa-55 (relíquia nacional classe I).",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "HL-811-03",
+      "type": "gallery",
+      "author": "Huanokinhejo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Camp_bed_used_by_Wang_Jinxi_in_Yumen.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Camp_bed_used_by_Wang_Jinxi_in_Yumen.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cama de campanha preservada entre os objetos pessoais de Wang Jinxi em Daqing",
+      "caption_pt": "Objeto pessoal da época de campanha exploratória preservado no acervo de Daqing.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Daqing_Oil_Field",
@@ -96,13 +139,35 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "OpenStreetMap — Daqing Oil Field History Museum (node/10967539105)",
+      "url": "https://www.openstreetmap.org/node/10967539105",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Daqing Oilfield & Wang Jinxi Memorial files",
+      "url": "https://commons.wikimedia.org/wiki/File:Drilling_machine_used_by_Wang_Jinxi_in_drilling_Sa-55_well.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Os dois museus ficam em distritos separados de Daqing (Sartu e Ranghulu); considerar táxi entre eles. Confirmar entrada com passaporte na reserva via WeChat.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenadas WGS84 principais (46.6028557, 125.015903 · OSM node/10967539105) marcam o Museu Histórico do Campo Petrolífero de Daqing (大庆油田历史陈列馆, Sartu). O Memorial Iron Man Wang Jinxi fica em Ranghulu (ponto representativo na Zhongyuan Rd / Century Ave: 46.609540, 124.888596 · OSM way/263101362).",
+    "time_hours: estimativa editorial para deslocamento local/táxi em Daqing entre estação ferroviária, Sartu e Ranghulu (~1.0h) + validação de reserva/passaporte (~0.5h) + 2.5h mínimo nos dois museus (total >= 4.0h)."
   ],
   "active": true
 }

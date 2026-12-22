@@ -36,8 +36,8 @@
     "terra-socada"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.615496,
+    "longitude": 106.066496,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro; no inverno o frio seco do deserto reduz muito o fluxo de turistas."
     ],
     "best_time": "Manhã ensolarada de inverno com luz oblíqua sobre as muralhas de barro.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NX-811-01",
+      "type": "cover",
+      "author": "Yanxutong1215",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E5%8C%97%E5%A0%A1%E8%A5%BF%E9%83%A8%E5%BD%B1%E5%9F%8E.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E9%95%87%E5%8C%97%E5%A0%A1%E8%A5%BF%E9%83%A8%E5%BD%B1%E5%9F%8E.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fortaleza de taipa reconstruída e pórtico do Estúdio Ocidental de Zhenbeibu em Yinchuan",
+      "caption_pt": "Cenários de terra batida e cidades antigas usadas em clássicos do cinema chinês contemporâneo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-811-02",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E2%80%9C%E5%8D%81%E5%85%AB%E9%87%8C%E7%BA%A2%E2%80%9D-%E5%AE%81%E5%A4%8F%E9%93%B6%E5%B7%9D_%E9%95%87%E5%8C%97%E5%A0%A1%E5%BD%B1%E8%A7%86%E5%9F%BA%E5%9C%B0_zhen_bei_pu_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E2%80%9C%E5%8D%81%E5%85%AB%E9%87%8C%E7%BA%A2%E2%80%9D-%E5%AE%81%E5%A4%8F%E9%93%B6%E5%B7%9D_%E9%95%87%E5%8C%97%E5%A0%A1%E5%BD%B1%E8%A7%86%E5%9F%BA%E5%9C%B0_zhen_bei_pu_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portal da Lua e destilaria cenográfica de 'Sorgo Vermelho' em Zhenbeibu",
+      "caption_pt": "Pátio preservado para visitação dentro das antigas fortalezas fronteiriças Ming–Qing",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.travelchinaguide.com/",
@@ -94,12 +123,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata — Zhenbeipu Western Film Studio Q15897600",
+      "url": "https://www.wikidata.org/wiki/Q15897600",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-231 promovido em G2-B38. Ingresso adulto 80 CNY (meia 40 CNY estudantes; gratuito 60+)."
+    "Candidato D-G2-231 promovido em G2-B38. Ingresso adulto 80 CNY (meia 40 CNY estudantes; gratuito 60+).",
+    "Coordenada WGS84: complexo no Wikidata Q15897600 (38.615496, 106.066496)."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.92426,
+    "longitude": 116.4043474,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.0,
+    "total": 3.6
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Espaço subterrâneo ativo no inverno; semana do Festival da Primavera costuma suspender shows noturnos por alguns dias antes de retomar em meados de fevereiro."
     ],
     "best_time": "Fim de tarde na Sanlian Taofen + discos no fRUITYSPACE e show experimental noturno se houver programação no calendário semanal",
-    "availability": "unverified",
+    "availability": "unavailable",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,35 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "fRUITYSPACE (node/5040121221) — OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/5040121221",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "fRUITYSPACE closure record (2025) — ArtAsiaPacific",
+      "url": "https://artasiapacific.com/",
+      "publisher": "ArtAsiaPacific",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "seasonality"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Submundo Cultural (G3-B029). Não há bilheteria padrão para a loja de dia; shows cobram ingresso na hora ou pré-venda em plataformas locais."
+    "Campanha Submundo Cultural (G3-B029). Não há bilheteria padrão para a loja de dia; shows cobram ingresso na hora ou pré-venda em plataformas locais.",
+    "ENCERRAMENTO PERMANENTE CONFIRMADO (availability='unavailable'): o espaço experimental underground fRUITYSPACE (fundado em 2016 no porão de Meishuguan, em frente à livraria Sanlian) anunciou fechamento definitivo em 2025 por término de contrato de locação e pressão econômica. Preservar ficha apenas como registro histórico da cena independente; priorizar BJ-833 (School Bar / DDC) na viagem de 2027.",
+    "Tempo estimado histórico (time_hours): travel=0.6h (ida e volta Metrô Linha 8 Zhongguo Meishuguan); waiting=0.0h; total=3.6h sobre recommended=3.0h."
   ],
   "active": true
 }

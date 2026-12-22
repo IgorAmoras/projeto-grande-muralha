@@ -37,8 +37,8 @@
     "primeira-eletrificada"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.3742,
+    "longitude": 107.148,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -53,13 +53,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 8,
-    "maximum": 30,
+    "minimum": 4,
+    "maximum": 39.5,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Serviço ferroviário diário regular (buscar código V7001/V7002 no app 12306 para a saída matinal de Baoji até Estação Qinling e retorno).",
+    "opening_hours": "Trem diurno V7001 (sentido sul Baoji -> Guangyuan): partida de Baoji 09:30, chegada em Guangyuan 19:00 (9h30m de viagem); retorno V7002 (Guangyuan 08:30 -> Baoji 18:53).",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-819-01",
+      "type": "cover",
+      "author": "P. K. Koo",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AA_section_of_Baoji-Chengdu_Railway_near_Qinling_Railway_Station_%28Snowview%29%2C_Dec_26_2023.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/A_section_of_Baoji-Chengdu_Railway_near_Qinling_Railway_Station_%28Snowview%29%2C_Dec_26_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trecho nevado em curvas serranas da Ferrovia Baoji–Chengdu próximo à Estação Qinling no inverno",
+      "caption_pt": "Traçado alpino da Ferrovia Baoji–Chengdu sob neve junto à Estação Qinling no inverno (26/12/2023) · foto: P. K. Koo",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-819-02",
+      "type": "gallery",
+      "author": "Nihongarden",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%AE%9D%E6%88%90%E7%B7%9A.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E5%AE%9D%E6%88%90%E7%B7%9A.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Via férrea eletrificada da Linha Baoji–Chengdu cortando os desfiladeiros das Montanhas Qinling",
+      "caption_pt": "Engenharia de traçado e eletrificação histórica da Linha Baoji–Chengdu nas encostas de Qinling (jan/2017) · foto: Nihongarden",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-819-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AT8%E6%AC%A1%E5%88%97%E8%BD%A6%E9%A9%B6%E8%BF%87%E7%8E%8B%E5%AE%B6%E6%B2%B1%E7%AB%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/T8%E6%AC%A1%E5%88%97%E8%BD%A6%E9%A9%B6%E8%BF%87%E7%8E%8B%E5%AE%B6%E6%B2%B1%E7%AB%99.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista feita a bordo do antigo trem lento 6063 cruzando outro comboio na pequena estação serrana de Wangjiatuo",
+      "caption_pt": "Perspectiva a bordo do trem lento 6063 (atual V7001) cruzando a Estação Wangjiatuo nos Qinling (2023) · foto: Liuxingy",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-819-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%AC%AC%E4%B8%80%E7%AB%99%E5%8F%B0.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E7%A7%A6%E5%B2%AD%E7%AB%99%E7%AC%AC%E4%B8%80%E7%AB%99%E5%8F%B0.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Plataforma 1 da Estação Qinling no divisor de águas entre os rios Amarelo e Yangtzé",
+      "caption_pt": "Plataforma de embarque da Estação Qinling (topo da rampa nas montanhas homônimas) · foto: Liuxingy",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-819-05",
+      "type": "gallery",
+      "author": "Jucember",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABaocheng_Railway.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Baocheng_Railway.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Trem circulando em desfiladeiro montanhoso e túnel na Ferrovia Baoji–Chengdu",
+      "caption_pt": "Passagem ferroviária entre túneis e gargantas rochosas da Baoji–Chengdu · foto: Jucember",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.stdaily.com/",
@@ -96,12 +167,36 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "Wikidata: Baoji Railway Station (Q10949527 — estação inicial documentada de embarque do V7001)",
+      "url": "https://www.wikidata.org/wiki/Q10949527",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "宝成铁路公益慢火车 6063/6064次更名为 V7001/V7002次 时刻表与全程票价39.5元（最低4元）",
+      "url": "https://www.12306.cn/",
+      "publisher": "China Railway 12306 / Guias ferroviários chineses",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005). Combina no polo de Baoji com o Museu do Bronze (SN-817)."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Combina no polo de Baoji com o Museu do Bronze (SN-817).",
+    "Coordenadas WGS84 ancoradas no ponto documentado de embarque inicial da experiência linear: Estação Ferroviária de Baoji (Wikidata Q10949527: 34.3742, 107.148), de onde parte o trem V7001 às 09:30 rumo a Guangyuan (19:00).",
+    "Time_hours documentado sobre o trajeto completo ferroviário Baoji -> Guangyuan (~9h30m de viagem + 0h30m de pré-embarque/triagem com passaporte na estação de Baoji = 10h; trechos parciais até Fengxian/Qinling reduzem proporcionalmente tempo e tarifa a partir de 4 CNY até 39,5 CNY integral)."
   ],
   "active": true
 }

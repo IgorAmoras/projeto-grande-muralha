@@ -36,8 +36,8 @@
     "arquitetura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.22217,
+    "longitude": 121.54286,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.1,
+    "total": 3.5
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-817-img-01",
+      "type": "cover",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East-Exterior_East-20250430.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Shanghai_Library_East-Exterior_East-20250430.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada envidraçada leste da Biblioteca de Xangai Leste junto ao Parque do Século",
+      "caption_pt": "Sede Leste da Biblioteca de Xangai em Pudong projetada por Schmidt Hammer Lassen (2025).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-817-img-02",
+      "type": "gallery",
+      "author": "NMaia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Shanghai_Library_East_Hall.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em balanço revestida em vidro serigrafado da Biblioteca Leste",
+      "caption_pt": "Volumetria em balanço e pele de vidro inspirada em pedras eruditas Taihu.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-817-img-03",
+      "type": "gallery",
+      "author": "NMaia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall_Atrium.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Shanghai_Library_East_Hall_Atrium.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio central monumental com terraços de leitura em múltiplos pavimentos",
+      "caption_pt": "Átrio escalonado interno conectando os sete pavimentos públicos da biblioteca.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-817-img-04",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall_under_construction,_17_Jul_2019_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shanghai_Library_East_Hall_under_construction%2C_17_Jul_2019_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Canteiro estrutural da Biblioteca de Xangai Leste durante construção em 2019",
+      "caption_pt": "Estrutura metálica e núcleo central durante a fase de obra em julho de 2019.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.library.sh.cn/",
@@ -96,13 +153,25 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Shanghai Library East (Q48900562) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q48900562",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada geral gratuita e sem reserva; apenas assentos fixos do 3F (Reading Plaza) e palestras pedem reserva no miniprograma 上海图书馆. Metrô Linha 2, Estação Shanghai Science & Technology Museum.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Ter–dom 09:00–20:30; às segundas-feiras abre apenas à tarde (13:30–20:30) com pisos superiores 4F–7F fechados. Entrada gratuita: caso o miniprograma peça número local em dias de pico, o balcão do térreo realiza cadastro presencial com passaporte. Metrô Linha 2 Shanghai Science & Technology Museum / Linha 18 Yingchun Rd.",
+    "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 2/18); waiting=0.1h; total=3.5h sobre recommended=2.5h."
   ],
   "active": true
 }

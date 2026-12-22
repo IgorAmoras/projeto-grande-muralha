@@ -35,8 +35,8 @@
     "liuzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.32323,
+    "longitude": 109.4248,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,20 +57,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Terça a domingo, 9h–16h30 no diretório de engenharia mecânica. Confirmar calendário local.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã; se o miniprograma WeChat não aceitar passaporte, dirigir-se ao balcão de atendimento para registro manual",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-004-01",
+      "type": "cover",
+      "author": "Changzhensky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20140914_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railways_DF4B_1787_20140914_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva diesel China Railways DF4B 1787 preservada no Museu Industrial de Liuzhou",
+      "caption_pt": "Material ferroviário histórico em exposição externa na antiga área fabril têxtil nº 1 de Liuzhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GX-004-02",
+      "type": "gallery",
+      "author": "Changzhensky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20140914_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/China_Railways_DF4B_1787_20140914_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista lateral da cabine e engates da locomotiva DF4B 1787 em Liuzhou",
+      "caption_pt": "Tração pesada histórica exibida ao ar livre no parque industrial",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GX-004-03",
+      "type": "gallery",
+      "author": "Changzhensky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_SY_1504_20180114_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/China_Railways_SY_1504_20180114_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva a vapor China Railways SY 1504 em Liuzhou no mês de janeiro",
+      "caption_pt": "Locomotiva industrial de manobras fotografada em janeiro no Museu Industrial de Liuzhou",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "博物馆详情 - 中国机械工程数字博物馆",
@@ -115,13 +160,25 @@
         "highlights",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q98074402 — Liuzhou Industrial Museum",
+      "url": "https://www.wikidata.org/wiki/Q98074402",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Setor ao sul da extremidade leste da ponte Wenchang, em Yufeng. Gratuidade e horários segundo o diretório de engenharia mecânica. Verificar setores, cadastro com passaporte e última entrada.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: Wikidata Q98074402 (Museu Industrial de Liuzhou). Conjunto fotográfico 100% distinto da ficha GX-815.",
+    "Estrangeiros são admitidos gratuitamente mediante registro presencial por passaporte caso o QR WeChat local solicite documento chinês."
   ],
   "active": true
 }

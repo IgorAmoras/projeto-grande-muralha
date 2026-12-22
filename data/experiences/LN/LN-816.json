@@ -37,8 +37,8 @@
     "shenyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.80869,
+    "longitude": 123.344816,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.1,
+    "total": 2.3
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,12 +98,25 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 红梅文创园 (Hongmei Cultural Creative Park, Tiexi, Shenyang)",
+      "url": "https://www.openstreetmap.org/way/1310592466",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Parque externo gratuito; exposições temporárias e shows têm bilheteria própria."
+    "Campanha I Manchúria Industrial (G3-B002). Parque externo gratuito; exposições temporárias e shows têm bilheteria própria.",
+    "Geolocalização (WGS84, OSM way/1310592466): polígono oficial do Parque Cultural Hongmei (红梅文创园, Weigong North St, Tiexi, Shenyang — antiga Fábrica de Glutamato de 1939).",
+    "Nenhuma fotografia livre verificada no Wikimedia Commons nesta rodada; images=[].",
+    "Tempo estimado a partir do centro de Shenyang (combinável no setor de Tiexi com LN-001): travel 0.7h ida e volta + waiting 0.1h + dur. min 1.5h = 2.3h."
   ],
   "active": true
 }

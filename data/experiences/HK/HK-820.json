@@ -36,8 +36,8 @@
     "hong-kong"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.2765991,
+    "longitude": 114.158125,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro"
     ],
     "best_time": "Subir ao entardecer ou manhã cedo; na volta pode-se descer a pé ou de ônibus 15 para evitar filas.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-820-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Farewell_Hong_Kong_5th_gen_Peak_Tram_%2851282280992%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Farewell_Hong_Kong_5th_gen_Peak_Tram_(51282280992).jpg",
+      "author": "km30192002",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Composição histórica do funicular Peak Tram sobre o leito íngreme de aço",
+      "caption_pt": "Carro da 5ª geração (sistema Von Roll 1989) do Peak Tram antes da modernização para a 6ª geração (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Garden_Road_temporary_platform_08-06-2021%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garden_Road_temporary_platform_08-06-2021(1).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estação inferior da Garden Road em Central ao pé da rampa do funicular",
+      "caption_pt": "Plataforma de embarque em Garden Road no sopé da linha funicular para o Victoria Peak (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Commencing_the_climb.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Commencing_the_climb.jpg",
+      "author": "VirtualSteve",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Interior do bonde inclinado durante o início da subida de até 25,7 graus",
+      "caption_pt": "Perspectiva interna do Peak Tram inclinado enfrentando a rampa rumo ao Victoria Gap (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-820-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/2014-03-22_The_Peak_DSC_6277_%2813348546833%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014-03-22_The_Peak_DSC_6277_(13348546833).jpg",
+      "author": "Pacific Chillino from Hong Kong, Hong Kong",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Traçado ferroviário em encosta cercado por vegetação subtropical rumo ao Pico",
+      "caption_pt": "Subida do Peak Tram entre os viadutos e a mata secundária de Mid-Levels em março (CC BY-SA 2.0).",
+      "season": "Março",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.thepeak.com.hk/",
@@ -93,6 +150,26 @@
         "summary",
         "cost",
         "visit.opening_hours"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 山頂纜車 Peak Tram Lower Section (way/1046739316)",
+      "url": "https://www.openstreetmap.org/way/1046739316",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

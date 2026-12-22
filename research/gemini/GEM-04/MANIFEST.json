@@ -1,0 +1,52 @@
+{
+  "operation": "GEM-04",
+  "checkpoint": "G4-B038",
+  "scripts": [
+    "research/gemini/GEM-04/scripts/audit_catalog.py",
+    "research/gemini/GEM-04/scripts/patch_experiences.py",
+    "research/gemini/GEM-04/scripts/export_region_briefs.py",
+    "research/gemini/GEM-04/scripts/check_duplicates.py"
+  ],
+  "batches_applied": [
+    "G4-B003.json",
+    "G4-B004.json",
+    "G4-B005.json",
+    "G4-B006.json",
+    "G4-B007.json",
+    "G4-B008.json",
+    "G4-B009.json",
+    "G4-B010.json",
+    "G4-B011.json",
+    "G4-B012.json",
+    "G4-B013.json",
+    "G4-B014.json",
+    "G4-B015.json",
+    "G4-B016.json",
+    "G4-B017.json",
+    "G4-B018.json",
+    "G4-B019.json",
+    "G4-B020.json",
+    "G4-B021.json",
+    "G4-B022.json",
+    "G4-B023.json",
+    "G4-B024.json",
+    "G4-B025.json",
+    "G4-B026.json",
+    "G4-B027.json",
+    "G4-B028.json",
+    "G4-B029.json",
+    "G4-B030.json",
+    "G4-B031.json",
+    "G4-B032.json",
+    "G4-B033.json",
+    "G4-B034.json",
+    "G4-B035.json",
+    "G4-B036.json",
+    "G4-B037.json",
+    "G4-B038.json"
+  ],
+  "reports": [
+    "research/gemini/GEM-04/reports/BASELINE_AUDIT.md",
+    "research/gemini/GEM-04/reports/OVERLAPS_AUDIT.json"
+  ]
+}

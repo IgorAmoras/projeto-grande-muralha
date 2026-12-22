@@ -36,8 +36,8 @@
     "Republica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.04527778,
+    "longitude": 118.79222222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Atenção à virada de horário entre fevereiro (fecha 17h) e 1º de março (fecha 18h)."
     ],
     "best_time": "Terça a quinta logo na abertura às 8h30.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-811-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/20231123_Inside_of_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231123_Inside_of_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo interno e salões históricos preservados no Palácio Presidencial de Nanquim",
+      "caption_pt": "Complexo histórico que abrigou a residência de Hong Xiuquan (Taiping) e a sede do governo republicano em Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-811-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/20231123_Room_of_the_president_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231123_Room_of_the_president_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Gabinete presidencial histórico preservado no edifício Zi Chao em Nanquim",
+      "caption_pt": "Sala de despachos dos presidentes republicanos no Museu da História Moderna da China (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-811-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/20231123_Room_of_the_vice_president_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231123_Room_of_the_vice_president_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sala do vice-presidente preservada em ambientação de época em Nanquim",
+      "caption_pt": "Reconstituição institucional do edifício administrativo central republicano (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-811-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/20231123_Reception_room_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History_%28152024%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231123_Reception_room_in_the_Nanjing_Historical_Remains_Museum_of_Chinese_Modern_History_(152024).jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão de recepção diplomática do antigo Palácio Presidencial da República da China",
+      "caption_pt": "Dependência cerimonial republicana aberta ao público no complexo de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.njztf.cn/",
@@ -98,6 +155,26 @@
         "visit.closed_days",
         "visit.reservation_required",
         "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikidata Q1065016 — Nanjing Presidential Palace",
+      "url": "https://www.wikidata.org/wiki/Q1065016",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

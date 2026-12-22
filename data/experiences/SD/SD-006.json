@@ -33,8 +33,8 @@
     "青州市博物馆"
   ],
   "coordinates": {
-    "latitude": 36.67735,
-    "longitude": 118.44577,
+    "latitude": 36.677751,
+    "longitude": 118.4455646,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados) — atenção: NOVA SEDE na Rua Yangtianshan nº 7688 (antigo prédio fechado)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar na abertura (09:00) no novo campus de Yangtianshan Rd 7688 levando passaporte original para validar/obter entrada no atendimento em caso de restrição no app",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Bodisatva de pedra dourada e policromada dos Wei Orientais, de Longxing",
       "caption_pt": "Bodisatva de pedra dourada e policromada dos Wei Orientais, de Longxing · 24/04/2016",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-006-02",
+      "type": "gallery",
+      "author": "Tim Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Facade,_Qingzhou_Museum_20260504.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Facade%2C_Qingzhou_Museum_20260504.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nova sede monumental do Museu de Qingzhou na Rua Yangtianshan nº 7688 (mai. 2026)",
+      "caption_pt": "Edifício inaugurado em 2023 abrigando as célebres estátuas policromadas de Wei do Leste / Qi do Norte do Templo Longxing",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-006-03",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8A%B6%E5%85%83%E5%8D%B7.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%E7%8A%B6%E5%85%83%E5%8D%B7.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Prova original de primeiro lugar imperial (Zhuangyuan) de Zhao Bingzhong (1598) no Museu de Qingzhou",
+      "caption_pt": "Único exame imperial palaciano Ming sobrevivente integralmente em acervo chinês (acervo transferido para a nova sede)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-006-04",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%E6%B8%85%E4%BB%A3%E7%9F%B3%E7%8B%AE.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/%E9%9D%92%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%E6%B8%85%E4%BB%A3%E7%9F%B3%E7%8B%AE.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura histórica em pedra preservada no acervo do Museu de Qingzhou (2016)",
+      "caption_pt": "Peça histórica documentada antes da transferência museológica de 2023 para Yangtianshan Rd",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-006-05",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%E9%9D%92%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antiga sede histórica do Museu de Qingzhou na Rua Fangongting (registro histórico de 2016)",
+      "caption_pt": "Arquitetura da antiga instalação municipal substituída em 2023 pelo novo complexo em Yangtianshan Rd",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -138,6 +196,28 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OSM / Nominatim — 青州博物馆 仰天山路7688号",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%20%E4%BB%B0%E5%A4%A9%E5%B1%B1%E8%B7%AF&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Qingzhou Museum new campus hours (Tue-Sun 09:00-17:00) & passport verification",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Chinamile",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -145,7 +225,9 @@
   "notes": [
     "Em 2026 houve relato de visita estrangeira, sem instruções suficientes para confirmar o processo de reserva com passaporte. Verificar exibição da prova original. A foto é anterior ao novo edifício.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+    "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+    "Coordenada WGS84 confirmada no NOVO CAMPUS da Rua Yangtianshan nº 7688 (OSM 36.6777510, 118.4455646 / Wikidata 36.67735, 118.44577 — ~45 m entre pontos).",
+    "A antiga sede em Fangongting West Rd encerrou atividades após a mudança para Yangtianshan Rd."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "universidade"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.989722,
+    "longitude": 116.305278,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.25,
+    "total": 4.05
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-831-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/2017-05-05_Boya_Pagoda.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017-05-05_Boya_Pagoda.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pagode Boya às margens do Lago Weiming no campus da Universidade de Pequim",
+      "caption_pt": "Pagode Boya e Lago Weiming no campus de Yanyuan (05/05/2017)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-831-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E6%9C%AA%E5%90%8D%E6%B9%96%E6%BB%91%E5%86%B0.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AA%E5%90%8D%E6%B9%96%E6%BB%91%E5%86%B0.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Patinação no gelo sobre o Lago Weiming congelado no inverno na Universidade de Pequim",
+      "caption_pt": "Lago Weiming congelado com patinação no inverno (11/01/2022)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-831-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/PekingUniversityPic6.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PekingUniversityPic6.jpg",
+      "author": "galaygobi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Portão Oeste histórico da Universidade de Pequim",
+      "caption_pt": "Portão Oeste histórico da Universidade de Pequim (04/06/2008)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-831-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Arthur_M._Sackler_Museum%2C_Peking_University.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arthur_M._Sackler_Museum,_Peking_University.JPG",
+      "author": "如沐西风",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada externa do Museu de Arqueologia e Arte Arthur M. Sackler na Universidade de Pequim",
+      "caption_pt": "Museu Sackler de Arqueologia e Arte no campus (24/09/2013)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.pku.edu.cn/",
@@ -95,13 +152,25 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q16952",
+      "title": "Peking University (Q16952) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "REGRA CRÍTICA PARA ESTRANGEIROS: o miniprograma WeChat 参观北大 aceita apenas documento chinês. Portadores de passaporte devem enviar solicitação por e-mail para pkuvisit@pku.edu.cn (ou campus.visit@pku.edu.cn) com pelo menos 7 dias de antecedência (nome, nº passaporte, nacionalidade, data e horário) e entrar pelo Portão Lateral Leste (Metrô Linha 4, Estação Peking University East Gate saída A) com passaporte físico.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84 no campus da PKU / Pagode Boya (Q16952 / Q2105047); Museu Sackler em 39.995528, 116.305922 (Q18651841).",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta metrô Linha 4 até Peking University East Gate); waiting=0.25h (conferência de e-mail autorizado e passaporte no portão); total=4.05h sobre recommended=3h."
   ],
   "active": true
 }

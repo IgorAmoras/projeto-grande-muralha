@@ -36,8 +36,8 @@
     "sunmao"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.96259722,
+    "longitude": 121.345725,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-812-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bone_sickle_unearthed_at_Hemudu_Site.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bone_sickle_unearthed_at_Hemudu_Site.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Foice em osso de ~7.000 anos escavada na cultura agrícola neolítica de Hemudu",
+      "caption_pt": "Instrumento de colheita agrícola em osso pertencente ao estrato neolítico de Hemudu em Yuyao (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-812-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Bone_spade_with_rattans_unearthed_at_Hemudu_Site.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bone_spade_with_rattans_unearthed_at_Hemudu_Site.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pá agrícola gusi com encaixe de vime preservado no solo encharcado de Hemudu",
+      "caption_pt": "Ferramenta icônica em omoplata animal e amarração vegetal da cultura arrozeira de Hemudu (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-812-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Boot-shaped_horny_utensil_unearthed_at_Hemudu_Site.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boot-shaped_horny_utensil_unearthed_at_Hemudu_Site.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Utensílio em chifre em formato de bota da camada neolítica de Hemudu",
+      "caption_pt": "Peça entalhada em matéria orgânica preservada graças às condições anaeróbicas do sítio de Hemudu (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-812-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Hangzhou_2006_18-64.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hangzhou_2006_18-64.jpg",
+      "author": "G41rn8",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cerâmica neolítica com incisão de javali da cultura de Hemudu (~4000 a.C.)",
+      "caption_pt": "Motivo iconográfico animal em cerâmica preta porosa da cultura de Hemudu (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chnmus.net/",
@@ -96,6 +153,26 @@
         "cost",
         "visit.opening_hours",
         "visit.closed_days"
+      ]
+    },
+    {
+      "title": "Wikidata Q11142035 — Hemudu Site",
+      "url": "https://www.wikidata.org/wiki/Q11142035",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

@@ -36,8 +36,8 @@
     "Jinniu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.7230128,
+    "longitude": 104.0435347,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.15,
+    "total": 2.55
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,13 +96,36 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 成都当代影像馆 (Chengdu Contemporary Image Museum)",
+      "url": "https://www.openstreetmap.org/node/14183391274",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 府河摄影公园 (Fuhe Photography Park adjacent)",
+      "url": "https://www.openstreetmap.org/way/837186653",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Localização: lado leste do Parque de Fotografia de Fuhe, Jinfu Road, Jinniu, Chengdu. Exposições permanentes/regulares frequentemente gratuitas ou com ingresso moderado (~40–60 CNY para mostras especiais).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização (WGS84, OSM node/14183391274): Museu de Imagem Contemporânea de Chengdu (成都当代影像馆, borda leste do Parque de Fotografia de Fuhe OSM way/837186653, Distrito de Jinniu).",
+    "Nenhuma fotografia livre específica verificada no Wikimedia Commons nesta rodada; imagens permanecem vazias até disponibilidade futura.",
+    "Tempo estimado desde o centro de Chengdu (Metrô Linha 5/6 + táxi até Jinfu Rd): travel 0.9h ida e volta + waiting 0.15h + dur. min 1.5h = 2.55h."
   ],
   "active": true
 }

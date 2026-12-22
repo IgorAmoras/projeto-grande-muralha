@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.1291381,
+    "longitude": 121.1438752,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,8 +48,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-821-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liaoshen_Campaign_Memorial_Hall.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Liaoshen_Campaign_Memorial_Hall.jpg",
+      "author": "红烧腰果",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Edifício monumental do Memorial da Campanha de Liaoshen em Jinzhou",
+      "caption_pt": "Complexo museológico dedicado à campanha decisiva de setembro–novembro de 1948 no Nordeste chinês.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E6%B2%88%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/%E8%BE%BD%E6%B2%88%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86_1.jpg",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria cerimonial e fachada principal do Memorial em Jinzhou",
+      "caption_pt": "Abriga o célebre Salão da Pintura Panorâmica 360° da Batalha de Jinzhou.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E6%B2%88%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/%E8%BE%BD%E6%B2%88%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86_2.jpg",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esplanada externa do Memorial da Campanha de Liaoshen",
+      "caption_pt": "Parque memorial sobre a colina no setor norte da cidade de Jinzhou.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liaoshen_Campaign_Memorial_Hall08.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Liaoshen_Campaign_Memorial_Hall08.jpg",
+      "author": "红烧腰果",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Inscrição memorial no átrio interno do Museu em Jinzhou",
+      "caption_pt": "Galerias históricas e militares documentando a logística ferroviária e batalhas de cerco de 1948.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-821-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liaoshen_Campaign_Memorial_Hall09.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Liaoshen_Campaign_Memorial_Hall09.jpg",
+      "author": "红烧腰果",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Estandarte histórico preservado na coleção do Memorial de Jinzhou",
+      "caption_pt": "Relíquia militar original exibida na exposição permanente.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinadaily.com.cn/",
@@ -99,12 +170,44 @@
         "visit.closed_days",
         "highlights"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 辽沈战役纪念馆 (Liaoshen Campaign Memorial, Jinzhou)",
+      "url": "https://www.openstreetmap.org/way/516404384",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q114369676 — Liaoshen Campaign Memorial",
+      "url": "https://www.wikidata.org/wiki/Q114369676",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Liaoshen Campaign Memorial",
+      "url": "https://commons.wikimedia.org/wiki/Category:Liaoshen_Campaign_Memorial",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte original na triagem de entrada."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte original na triagem de entrada.",
+    "Geolocalização (WGS84, OSM way/516404384 / Wikidata Q114369676): 辽沈战役纪念馆 em Jinzhou.",
+    "Travel preservado como null por tratar-se de cidade intermediária na linha de alta velocidade Pequim–Shenyang (parada estratégica ou bate-volta de ~1h10 de Shenyang)."
   ],
   "active": true
 }

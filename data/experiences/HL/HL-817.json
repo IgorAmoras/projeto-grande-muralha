@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7760858,
+    "longitude": 126.6976671,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.75,
+    "waiting": 0.5,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-817-01",
+      "type": "cover",
+      "author": "Caliva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada neoclássica monumental com colunas e cúpulas da antiga Fábrica Farmacêutica nº 6 em Harbin",
+      "caption_pt": "Conjunto neoclássico da antiga Harbin Pharmaceutical nº 6 ('Louvre do Nordeste') na Av. Nanzhi.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-817-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Pharmaceutical_Group_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Harbin_Pharmaceutical_Group_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Ala frontal e frontão da Fábrica Farmacêutica nº 6 com neve no inverno em dezembro",
+      "caption_pt": "Fachada sob condições reais de inverno em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-817-03",
+      "type": "gallery",
+      "author": "Caliva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_02.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_02.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria cerimonial e pórtico de colunas coríntias da Farmacêutica nº 6",
+      "caption_pt": "Detalhe da colunata de entrada e ornamentação neoclássica do edifício.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-817-04",
+      "type": "gallery",
+      "author": "Caliva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_03.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Harbin_Pharmaceutical_Group_Sixth_Pharmaceutical_Factory_03.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala lateral com frontões e mansarda do complexo em Daowai, Harbin",
+      "caption_pt": "Perspectiva da fachada lateral voltada para a Av. Nanzhi.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -99,12 +156,34 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 南直路 (Nanzhi Rd, Daowai, way/101579896)",
+      "url": "https://www.openstreetmap.org/way/101579896",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Harbin Pharmaceutical Group",
+      "url": "https://commons.wikimedia.org/wiki/Category:Harbin_Pharmaceutical_Group",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Portar passaporte na entrada; confirmar sempre destino '哈药六版画博物馆' (Nanzhi Rd 326)."
+    "Campanha I Manchúria Industrial (G3-B002). Portar passaporte na entrada; confirmar sempre destino '哈药六版画博物馆' (Nanzhi Rd 326).",
+    "Coordenadas WGS84 (45.7760858, 126.6976671 · OSM way/101579896) são ponto representativo ao longo da Av. Nanzhi (南直路), em Daowai, eixo exato do nº 326 onde fica a Fábrica Farmacêutica nº 6 / Museu de Gravuras (sem polígono individual cadastrado ainda no OSM).",
+    "time_hours: estimativa editorial considerando ~0.75h ida e volta de metrô Linha 3 ou táxi desde Daoli + ~0.5h de possível fila externa e registro com passaporte + 1.5h mínimo (total >= 2.75h)."
   ],
   "active": true
 }

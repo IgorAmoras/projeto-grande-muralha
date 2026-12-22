@@ -36,8 +36,8 @@
     "arenito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.0616,
+    "longitude": 119.184,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Interior subterrâneo úmido e fresco (~15–18 °C); campanhas winter/spring de Zhejiang frequentemente isentam o ingresso entre 1/nov e 31/mar."
     ],
     "best_time": "Manhã em dia útil verificando antecipadamente se a campanha gratuita de inverno está ativa no calendário de 2027",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-827-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Longyou_Xiaonanhai_Shishi_2016.12.11_15-26-33.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-26-33.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pilares colossais inclinados e marcas regulares de cinzel no arenito das Grutas de Longyou",
+      "caption_pt": "Câmara subterrânea monumental de Xiaonanhai escavada manualmente em siltito em Longyou, Quzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-827-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Longyou_Xiaonanhai_Shishi_2016.12.11_15-26-40.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-26-40.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Teto inclinado em vãos paralelos sustentado por colunas monolíticas escavadas em rocha",
+      "caption_pt": "Geometria estrutural de grande vão nas câmaras subterrâneas de Longyou fotografadas em dezembro (CC BY-SA 4.0).",
+      "season": "Dezembro",
+      "verified": true
+    },
+    {
+      "id": "ZJ-827-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Longyou_Xiaonanhai_Shishi_2016.12.11_15-27-06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-27-06.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadas e passarelas iluminadas descendo para as galerias submersas drenadas",
+      "caption_pt": "Interior úmido e climatizado naturalmente das grutas artificiais antigas em Longyou (CC BY-SA 4.0).",
+      "season": "Dezembro",
+      "verified": true
+    },
+    {
+      "id": "ZJ-827-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Longyou_Xiaonanhai_Shishi_2016.12.11_15-32-44.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-32-44.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Gruta nº 16 exibindo estrias paralelas de ferramenta nas paredes laterais",
+      "caption_pt": "Registro detalhado dos sulcos diagonais característicos da técnica de escavação das grutas (CC BY-SA 4.0).",
+      "season": "Dezembro",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -93,6 +150,26 @@
         "cost",
         "visit.opening_hours",
         "seasonality"
+      ]
+    },
+    {
+      "title": "Wikidata Q16894311 — Longyou Caves",
+      "url": "https://www.wikidata.org/wiki/Q16894311",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

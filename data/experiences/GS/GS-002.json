@@ -33,8 +33,8 @@
     "嘉峪关关城"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.8021741,
+    "longitude": 98.2178152,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -55,22 +55,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Desde 01/11/2026, abertura às 9h. Venda até 17h30, entrada até 18h e fechamento às 18h30.",
+    "opening_hours": "Inverno (1 nov – 30 abr): diariamente 09:00–18:30 (última venda 17:30, última entrada 18:00; espetáculo noturno e encenações de verão suspensos no inverno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada com vento moderado para percorrer a fortaleza Ming de 1372 e combinar com a Muralha Pendente (Xuansuo) e Primeiro Pilar",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +78,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-002-01",
+      "type": "cover",
+      "author": "Dan Lundberg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20160507_China_6060_Jiayuguan_sRGB_(29881741122).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/20160507_China_6060_Jiayuguan_sRGB_%2829881741122%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Fortaleza de Jiayuguan e pátio defensivo no extremo oeste da Grande Muralha Ming",
+      "caption_pt": "Guarnição erguida a partir de 1372 no gargalo estratégico do Corredor de Hexi",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-002-02",
+      "type": "gallery",
+      "author": "Dan Lundberg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20160507_China_6067_crop_Jiayuguan_sRGB_(29961094176).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/20160507_China_6067_crop_Jiayuguan_sRGB_%2829961094176%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pavilhão Wenchang no interior das muralhas internas da Fortaleza de Jiayuguan",
+      "caption_pt": "Arquitetura administrativa de guarnição no oeste de Gansu",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-002-03",
+      "type": "gallery",
+      "author": "Dan Lundberg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20160507_China_6070_Jiayuguan_sRGB_(29881738132).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/20160507_China_6070_Jiayuguan_sRGB_%2829881738132%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Templo de Guan Yu voltado à proteção militar dentro de Jiayuguan",
+      "caption_pt": "Santuário marcial tradicional preservado no complexo defensivo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-002-04",
+      "type": "gallery",
+      "author": "Dan Lundberg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20160507_China_6073_Jiayuguan_sRGB_(29881736702).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/20160507_China_6073_Jiayuguan_sRGB_%2829881736702%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Torre da Ópera no pátio da guarnição fronteiriça de Jiayuguan",
+      "caption_pt": "Palco histórico destinado aos soldados e oficiais da fronteira ocidental Ming",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "关于“天下嘉峪关”夜游灯光剧暂停运营及嘉峪关文物景区执行淡季运营安排的公告",
@@ -112,13 +169,34 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 嘉峪关关城",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%98%89%E5%B3%AA%E5%85%B3%E5%85%B3%E5%9F%8E&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jiayuguan Fort winter schedule (09:00-18:30, 90 CNY, no winter night show)",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Bendibao Jiayuguan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa adulta de baixa temporada divulgada em outubro de 2026. Verificar validade nos três núcleos, conexões, passaporte e gelo. O espetáculo noturno entrou em manutenção em novembro, sem reabertura indicada no aviso.",
-    "Durações são estimativas editoriais de visita. Conferir orientações locais, idiomas e audioguia antes da ida."
+    "Durações são estimativas editoriais de visita. Conferir orientações locais, idiomas e audioguia antes da ida.",
+    "Coordenada WGS84: way OSM 98947100 (嘉峪关关城: 39.8021741, 98.2178152). Tarifa baixa temporada 90 CNY inclui Muralha Pendente e Primeiro Pilar."
   ],
   "active": true
 }

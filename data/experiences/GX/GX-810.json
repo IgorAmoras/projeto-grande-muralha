@@ -36,8 +36,8 @@
     "Guilin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.286138,
+    "longitude": 110.2949077,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno/baixa temporada: 8h às 18h (última entrada 18h).",
+    "opening_hours": "Inverno: diariamente 08:00–18:00 (trilha de subida ao Pico Duxiu encerra por volta de 17:00)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Clima ameno em Guilin em fevereiro, com possível garoa; escadaria de pedra do Pico Duxiu pode ficar escorregadia."
     ],
-    "best_time": "Manhã para subir o Pico Duxiu com menos névoa e fila.",
-    "availability": "unverified",
+    "best_time": "Manhã clara para subir os 306 degraus do Pico Duxiu com vista de 360° sobre o carste urbano de Guilin antes das excursões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-810-01",
+      "type": "cover",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guilin_Jingjiang_Wangfu_2012.09.28_12-10-50.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Guilin_Jingjiang_Wangfu_2012.09.28_12-10-50.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão Chengyun e escadaria imperial da Cidade dos Príncipes de Jingjiang em Guilin",
+      "caption_pt": "Complexo principesco Ming construído em 1372–1392 ao redor do pico isolado Duxiu",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GX-810-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guilin_Jingjiang_Wangfu_2012.09.28_12-11-14.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Guilin_Jingjiang_Wangfu_2012.09.28_12-11-14.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Eixo cerimonial interno do Palácio Jingjiang em direção ao Pico Duxiu",
+      "caption_pt": "Alinhamento arquitetônico palaciano na área central de Guilin",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GX-810-03",
+      "type": "gallery",
+      "author": "DMY",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C61-270.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/C61-270.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Afloramento calcário vertical do Pico Duxiu erguendo-se acima da muralha principesca",
+      "caption_pt": "Torre cárstica isolada de Duxiu integrada ao complexo real Ming",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-810-04",
+      "type": "gallery",
+      "author": "DMY",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C61-390.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/C61-390.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão superior e inscrições rupestres históricas na encosta de Duxiu",
+      "caption_pt": "Santuário de altura entre paredões calcários com estelas literárias históricas",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-810-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:89784-Guilin_(30620376737).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/89784-Guilin_%2830620376737%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Panorama urbano de Guilin e torres cársticas visto do alto do complexo",
+      "caption_pt": "Paisagem urbana cercada por cones calcários observável a partir de Duxiu",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Jingjiang_Princes%27_Palace",
@@ -94,13 +165,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM node 5981119758 — 独秀峰 & zhwiki 靖江王府",
+      "url": "https://www.openstreetmap.org/node/5981119758",
+      "publisher": "OpenStreetMap / zhwiki",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto de referência: 100 CNY (costuma incluir guia do complexo).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84 verificada no Pico Duxiu / Palácio Jingjiang no centro de Guilin: node OSM 5981119758 (25.2861380, 110.2949077), em acordo com a Wikipedia chinesa (25.283889, 110.294444). Descartadas coordenadas incorretas no Wikidata Q6202332 (25.1614, 110.1731) e falso positivo Nominatim em Yongfu."
   ],
   "active": true
 }

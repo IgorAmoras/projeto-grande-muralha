@@ -36,8 +36,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.5933181,
+    "longitude": 126.714216,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,13 +46,13 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.25,
+    "waiting": 0.25,
+    "total": 3.0
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 50,
+    "minimum": 45,
     "maximum": 68,
     "verified_at": "2026-12-21"
   },
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,12 +97,25 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 哈尔滨啤酒博物馆 (node/12882377901)",
+      "url": "https://www.openstreetmap.org/node/12882377901",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Endereço: nº 9 Hapi Road, Pingfang District (não confundir com o espaço turístico Modern Beer na Ilha do Sol)."
+    "Campanha I Manchúria Industrial (G3-B002). Endereço: nº 9 Hapi Road, Pingfang District (não confundir com o espaço turístico Modern Beer na Ilha do Sol).",
+    "Coordenadas WGS84 (45.5933181, 126.714216 · OSM node/12882377901) marcam exatamente o Museu da Cervejaria Harbin na Hapi Road, distrito de Pingfang (ideal combinar no mesmo dia com a Unidade 731).",
+    "Auditoria fotográfica na Wikimedia Commons encontrou 0 fotos verificáveis do prédio do museu em Pingfang (apenas esculturas temporárias promocionais no Festival de Gelo, descartadas para evitar confusão); mídia permanece pendente.",
+    "time_hours: estimativa editorial considerando ~1.25h ida e volta desde o centro de Harbin (ou transfer curto combinado com Pingfang) + ~0.25h de bilheteria + 1.5h mínimo (total >= 3.0h)."
   ],
   "active": true
 }

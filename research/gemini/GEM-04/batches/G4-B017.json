@@ -1,0 +1,385 @@
+{
+  "batch_id": "G4-B017",
+  "region": "SC",
+  "updates": [
+    {
+      "id": "SC-813",
+      "coordinates": {
+        "latitude": 30.4624002,
+        "longitude": 104.0692334,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.2,
+        "waiting": 0.15,
+        "total": 3.35
+      },
+      "notes": [
+        "Geolocalização representativa do corredor Luxelakes / Comunidade Luhu Park na Tianfu Ave South Sec. 1 (WGS84, OSM way/938755762: 30.4624002, 104.0692334; estação próxima Estação Luhu Q50803223 em 30.45728, 104.07077) — coordenadas exatas do edifício A4X ausentes no OSM/Wikidata e NÃO confundidas com Luhu Park de Guangzhou (Q11175209).",
+        "Nenhuma fotografia livre específica do Museu A4 / Centro Luxelakes A4X na Wikimedia Commons nesta rodada (excluídas fotos apenas da estação de metrô); manter images=[].",
+        "Tempo estimado a partir do centro de Chengdu via Metrô Linha 1 rumo a Tianfu New Area: travel 1.2h ida e volta + waiting 0.15h + dur. min 2.0h = 3.35h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 天府大道南一段 / 麓湖公园社区 (Tianfu New Area, Chengdu)",
+          "url": "https://www.openstreetmap.org/way/938755762",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikidata Q50803223 — Luhu Station (Chengdu Metro Line 1)",
+          "url": "https://www.wikidata.org/wiki/Q50803223",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "Museu de Arte A4 — horário 10:00–18:00 (última entrada 17:30) e fechamento às segundas (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/938755762",
+          "publisher": "a4residency / icity / OSM",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-815",
+      "coordinates": {
+        "latitude": 31.0916428,
+        "longitude": 103.3090379,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 4.0,
+        "waiting": 0.25,
+        "total": 6.75
+      },
+      "images": [
+        {
+          "id": "SC-815-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_1.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_1.jpg",
+          "author": "TarnishedPath",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Panda-gigante na Reserva Natural Nacional de Wolong (Sichuan)",
+          "caption_pt": "Exemplar na base montanhosa de Wolong/Gengda (~1.700 m de altitude), onde as temperaturas frias mantêm alta atividade diurna.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-815-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_2.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_2.jpg",
+          "author": "TarnishedPath",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Panda-gigante em recinto aberto naturalizado na reserva de Wolong",
+          "caption_pt": "Ambiente florestal serrano de Wolong Shenshuping, distinto da base urbana de Chengdu (SC-010).",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-815-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_10.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_10.jpg",
+          "author": "TarnishedPath",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Panda-gigante descansando em habitat de altitude em Wolong",
+          "caption_pt": "Vegetação e relevo encaixado do vale de Gengda na borda leste de Aba.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-815-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pandas!!_(GIANT_PANDA-WOLONG-SICHUAN-CHINA)_(2150600169).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Pandas%21%21_%28GIANT_PANDA-WOLONG-SICHUAN-CHINA%29_%282150600169%29.jpg",
+          "author": "Chi King",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Panda-gigante em dezembro na neve de Wolong (2007)",
+          "caption_pt": "Registro de 25 de dezembro em Wolong ilustrando comportamento ativo em terreno nevado de inverno.",
+          "season": "Inverno",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização em nível de vila/município (WGS84, OSM relation/2166914): 耿达镇 (Gengda Town, Wenchuan, onde fica a Base Shenshuping a ~1.700 m; reserva ampla Wolong Q1464658). Excluídas imagens de zoológico em Washington DC capturadas erroneamente em busca anterior.",
+        "Tempo estimado em bate-volta rodoviário desde Chengdu (via Dujiangyan/Yingxiu ~2h por trecho): travel 4.0h ida e volta + waiting 0.25h + dur. min 2.5h = 6.75h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 耿达镇 (Gengda Town, Wenchuan — Shenshuping Panda Base district)",
+          "url": "https://www.openstreetmap.org/relation/2166914",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikidata Q1464658 — Wolong National Nature Reserve",
+          "url": "https://www.wikidata.org/wiki/Q1464658",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Pandas at Wolong National Nature Reserve",
+          "url": "https://commons.wikimedia.org/wiki/Category:Wolong_National_Nature_Reserve",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-821",
+      "coordinates": {
+        "latitude": 29.26734,
+        "longitude": 103.81761,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.6,
+        "total": 3.1
+      },
+      "images": [
+        {
+          "id": "SC-821-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-03-01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Shibanxi-03-01.jpg",
+          "author": "MBxd1",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Locomotiva a vapor ZL 14-7 nº 03 na ferrovia de bitola estreita de Jiayang/Bashi",
+          "caption_pt": "Tração a vapor de 762 mm operando na linha histórica mineira em Qianwei (900x600 px — maior resolução livre in loco no Commons).",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-821-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-10-01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Shibanxi-10-01.jpg",
+          "author": "MBxd1",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Locomotiva a vapor C2 nº 10 na Ferrovia de Carvão de Jiayang (Bashi Railway)",
+          "caption_pt": "Registro histórico de operação na serra de Qianwei (descartadas fotos do pavilhão estático em Pequim).",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-821-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-07-01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shibanxi-07-01.jpg",
+          "author": "MBxd1",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Composição a vapor C2 nº 07 em movimento pela Ferrovia Bashi",
+          "caption_pt": "Bitola estreita construída originalmente para transporte carbonífero em região montanhosa sem rodovia.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-821-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-07-02.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Shibanxi-07-02.jpg",
+          "author": "MBxd1",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Detalhe da locomotiva C2 nº 07 e vagões de passageiros na linha Jiayang–Bagou",
+          "caption_pt": "Operação invernal produz intensa pluma branca de vapor sob ar frio de fevereiro.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q803209): Ferrovia de Carvão de Jiayang / Linha Bashi em Qianwei (29.26734, 103.81761).",
+        "Imagens in loco Shibanxi-* têm largura máxima 900 px no Commons e foram aprovadas por autenticidade na ferrovia real (rejeitadas fotos de maquete em Pequim e gráfico não relacionado).",
+        "Operação invernal de fevereiro confirmada (saída turística de Yuejin ~10:30, bilhete ida ~80 CNY / ida e volta ~160 CNY aceitando passaporte na bilheteria presencial ou plataformas); travel=null pois varia entre saída desde Leshan (~1h) ou Chengdu (~2,5h)."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q803209 — Jiayang Coal Railway",
+          "url": "https://www.wikidata.org/wiki/Q803209",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Jiayang Coal Railway",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jiayang_Coal_Railway",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Ferrovia Bashi / Jiayang — operação de inverno em fev, ~80–160 CNY e compra com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q803209",
+          "publisher": "Trip / smzdm / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-826",
+      "coordinates": {
+        "latitude": 31.6289502,
+        "longitude": 105.1360585,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.25,
+        "total": 2.25
+      },
+      "notes": [
+        "Geolocalização exata do campus do museu (WGS84, OSM way/1468055558): 四川两弹城博物馆 (Av. Jinniu, condado de Zitong, Mianyang) — corrigida em relação ao trevo rodoviário homônimo (node/13415962959 a ~6 km).",
+        "Nota de acesso: hoje opera como parque histórico 4A (sem pesquisa nuclear ativa local), porém mantém-se foreign_visitor_access='restricted' até confirmação telefônica direta de eventuais áreas expositivas ou regras de recepção a passaportes em Zitong.",
+        "Nenhuma fotografia livre específica verificada no Wikimedia Commons nesta rodada; imagens permanecem vazias. Travel=null pela logística variável desde Mianyang/Chengdu."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 四川两弹城博物馆 (Two-Bomb City Museum, Zitong)",
+          "url": "https://www.openstreetmap.org/way/1468055558",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Status de parque histórico 4A em Zitong — NDRC / zgldc / Scol summary (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/1468055558",
+          "publisher": "NDRC / scol.com.cn / OSM",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes",
+            "visit.opening_hours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-827",
+      "coordinates": {
+        "latitude": 29.3560863,
+        "longitude": 104.7658709,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.25,
+        "total": 2.15
+      },
+      "notes": [
+        "Geolocalização (WGS84, OSM way/330755373): Parque das Lanternas Coloridas (彩灯公园, Distrito Ziliujing, Zigong), parque urbano central que abriga o Museu Nacional das Lanternas da China (中国彩灯博物馆).",
+        "Confirmado horário oficial (Ter–Dom 09:00–17:30, entrada até 17:00, fecha segunda fora de feriados), entrada gratuita mediante reserva prévia nominal (WeChat 中国彩灯博物馆 ou Meituan).",
+        "Nenhuma fotografia livre específica e inédita do museu interior disponível no Commons nesta rodada (evitando confundir com SC-014 ou artefatos Han de Shanxi); images=[].",
+        "Tempo estimado dentro de Zigong combinado ao roteiro do mesmo dia (SC-012/SC-822/SC-014): travel 0.4h urbano + waiting 0.25h reserva/triagem + dur. min 1.5h = 2.15h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 彩灯公园 (Colored Lantern Park — China Lantern Museum site)",
+          "url": "https://www.openstreetmap.org/way/330755373",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "China Lantern Museum Zigong — horário Ter–Dom 09:00–17:30, fechamento às segundas e gratuidade com reserva (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/330755373",
+          "publisher": "lantern-museum.cn / OSM",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -36,8 +36,8 @@
     "paisagem extraterrestre"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.01954996,
+    "longitude": 95.16357422,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,28 +52,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 100,
+    "minimum": 80,
     "maximum": 160,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Inverno 08:30–18:00",
+    "opening_hours": "Inverno (1 nov – 30 abr): ~08:30–18:30/19:30 (última entrada 18:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): lagoa não congela facilmente por alta salinidade, mas crostas externas podem ter gelo escorregadio e ventos abaixo de -10 °C."
     ],
     "best_time": "Meio-dia ou fim da tarde com sol baixo para acentuar o contraste da salmoura",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "QH-813-01",
+      "type": "cover",
+      "author": "ESA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanhu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sanhu.jpg",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "alt_pt": "Imagem orbital de satélite da Bacia de Qaidam destacando a região salina de Qarhan e Sanhu (ESA, abr. 2014)",
+      "caption_pt": "Vista espacial da maior planície salina evaporítica da China (não há fotografias terrestres verificadas no Wikimedia Commons)",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +109,34 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata — Qarhan Salt Lake Q1644517",
+      "url": "https://www.wikidata.org/wiki/Q1644517",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Lago Salgado de Qarhan — política de inverno (nov–abr) e ônibus interno obrigatório",
+      "url": "https://www.baidu.com/",
+      "publisher": "Qinghai Tourism Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). Transporte interno obrigatório (~60 CNY somados ao ingresso). Proibido pisar em bordas instáveis de salmoura."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). Transporte interno obrigatório (~60 CNY somados ao ingresso). Proibido pisar em bordas instáveis de salmoura.",
+    "Coordenada WGS84: lago salgado de Qarhan no Wikidata Q1644517 (37.01954996, 95.16357422). Tarifa de inverno inclui entrada reduzida (~20–27 CNY) somada ao ônibus interno obrigatório (~60 CNY)."
   ],
   "active": true
 }

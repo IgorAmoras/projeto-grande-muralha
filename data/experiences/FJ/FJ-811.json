@@ -36,8 +36,8 @@
     "campus"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.44,
+    "longitude": 118.09,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -62,18 +62,18 @@
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.xmu.edu.cn/",
-    "foreign_visitor_access": "allowed",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Férias de inverno em fevereiro ampliam a cota diária para 8.000–15.000 visitantes; clima ameno no litoral de Fujian."
     ],
     "best_time": "Manhã em dia útil após sorteio confirmado.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-811-01",
+      "type": "cover",
+      "author": "螺钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xia_Men_University_Seen_from_the_Sea.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Xia_Men_University_Seen_from_the_Sea.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Campus Siming da Universidade de Xiamen visto a partir da costa marítima",
+      "caption_pt": "Edifícios do campus em arquitetura Tan Kah Kee integrados entre montanha e mar em Xiamen",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-811-02",
+      "type": "gallery",
+      "author": "Ratvirgin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panoramatic_view_of_xiamen_university_at_sunset.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Panoramatic_view_of_xiamen_university_at_sunset.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Panorama ao entardecer do campus histórico da Universidade de Xiamen",
+      "caption_pt": "Silhueta dos edifícios do eixo acadêmico voltados para o Estreito de Taiwan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "FJ-811-03",
+      "type": "gallery",
+      "author": "BreakdownDiode",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaw_Building,Xiamen_University.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Shaw_Building%2CXiamen_University.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício Shaw (Yifu Building) no campus Siming da Universidade de Xiamen",
+      "caption_pt": "Arquitetura em granito e telhados curvos característica do legado de Tan Kah Kee",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-811-04",
+      "type": "gallery",
+      "author": "David Chen Iamdavidtheking",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_statue_of_Chen_Jingrun.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/A_statue_of_Chen_Jingrun.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Estátua do matemático Chen Jingrun na Universidade de Xiamen",
+      "caption_pt": "Homenagem ao autor dos avanços históricos sobre a Conjectura de Goldbach no campus onde estudou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-811-05",
+      "type": "gallery",
+      "author": "Cangkai Wang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Swimming_pool_xmu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Swimming_pool_xmu.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Instalações esportivas históricas do campus da Universidade de Xiamen",
+      "caption_pt": "Infraestrutura acadêmica e esportiva junto às colinas internas do campus",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xmu.edu.cn/",
@@ -95,13 +166,24 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Xiamen University — Wikidata Q1153539",
+      "url": "https://www.wikidata.org/wiki/Q1153539",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Gratuito; inscrição 3 dias antes no WeChat 厦门大学访客预约系统 com sorteio aleatório (sem entrada sem reserva). Portadores de passaporte devem passar pela mesa de verificação manual no Centro de Visitantes (entrada exclusiva pelo Novo Portão Sul).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 do campus Siming (Wikidata Q1153539). IMPORTANTE para acesso estrangeiro: o solicitante principal no mini-programa WeChat ('厦门大学访客预约系统') exige ID de residente continental; portadores de passaporte estrangeiro dependem de acompanhante residente ou atendimento manual/acadêmico no Centro de Visitantes."
   ],
   "active": true
 }

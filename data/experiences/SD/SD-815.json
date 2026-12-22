@@ -36,8 +36,8 @@
     "Rongcheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.2938513,
+    "longitude": 122.5610637,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro é o auge final da presença densa de cisnes antes do degelo e retorno migratório; vento marítimo muito forte exige corta-vento e proteção térmica."
     ],
     "best_time": "Amanhecer ou fim de tarde (horários de maior atividade vocal e voo dos cisnes)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,12 +95,36 @@
         "seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 烟墩角 荣成",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%83%9F%E5%A2%A9%E8%A7%92%20%E8%8D%A3%E6%88%90&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Yandunjiao Whooper Swan overwintering peak (Dec-Feb) & mid-March departure",
+      "url": "https://www.qingdaonews.com/",
+      "publisher": "Qingdao News / Sina Shandong",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Fauna Selvagem de Inverno (G3-B025). Acesso prático saindo da estação HSR Rongcheng por carro ou aplicativo."
+    "Campanha Fauna Selvagem de Inverno (G3-B025). Acesso prático saindo da estação HSR Rongcheng por carro ou aplicativo.",
+    "Coordenada WGS84 na praça cívica central do vilarejo de Yandunjiao: OpenStreetMap Nominatim (37.2938513, 122.5610637).",
+    "JANELA FEVEREIRO/MARÇO 2027 IDEAL: os cisnes-bravos (Cygnus cygnus) invernam em número máximo até fevereiro e migram para norte entre meados e final de março — visitar em fevereiro ou primeira semana de março aproveita o auge.",
+    "Sem fotografias livres verificadas no Wikimedia Commons até esta auditoria (0 imagens)."
   ],
   "active": true
 }

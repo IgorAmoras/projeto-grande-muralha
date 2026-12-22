@@ -36,8 +36,8 @@
     "universidade"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.0982617,
+    "longitude": 113.2927413,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-819-01",
+      "type": "cover",
+      "author": "猫猫的日记本",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Swasey_Hall_of_Lingnan_University_03_2016-05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Swasey_Hall_of_Lingnan_University_03_2016-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Auditório histórico Swasey Hall (Huaishi Hall, 1915) em tijolos vermelhos e telhado Lingnan em Kangleyuan.",
+      "caption_pt": "Swasey Hall (怀士堂, 1915), edifício central do antigo campus da Universidade Lingnan na SYSU Sul.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-819-02",
+      "type": "gallery",
+      "author": "瑞丽江的河水",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E6%80%80%E5%A3%AB%E5%A0%82_-_2026-05-12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E6%80%80%E5%A3%AB%E5%A0%82_-_2026-05-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Gramado central e perspectiva frontal do Swasey Hall em maio de 2026.",
+      "caption_pt": "Eixo paisagístico histórico de Kangleyuan no distrito de Haizhu (2026).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-819-03",
+      "type": "gallery",
+      "author": "猫猫的日记本",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Martin_Hall_of_Lingnan_University_01_2016-05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Martin_Hall_of_Lingnan_University_01_2016-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Martin Hall (1906), primeiro edifício permanente de alvenaria da antiga Universidade Lingnan.",
+      "caption_pt": "Martin Hall (马丁堂, 1906), marco pioneiro da síntese construtiva sino-ocidental em Cantão.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-819-04",
+      "type": "gallery",
+      "author": "瑞丽江的河水",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E9%BB%91%E7%9F%B3%E5%B1%8B_-_2026-05-12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E9%BB%91%E7%9F%B3%E5%B1%8B_-_2026-05-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Residência histórica Black Stone House (Heishiwu) preservada no campus sul da Sun Yat-sen.",
+      "caption_pt": "Black Stone House (黑石屋, 1914) no conjunto tombado de Kangleyuan.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-819-05",
+      "type": "gallery",
+      "author": "瑞丽江的河水",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E9%99%88%E5%AF%85%E6%81%AA%E6%95%85%E5%B1%85_-_2026-05-12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%8D%97%E6%A0%A1%E5%9B%AD_-_%E9%99%88%E5%AF%85%E6%81%AA%E6%95%85%E5%B1%85_-_2026-05-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antiga residência do historiador Chen Yinke (Maling House) no campus Kangleyuan.",
+      "caption_pt": "Casa onde residiu o historiador Chen Yinke em Kangleyuan.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sysu.edu.cn/",
@@ -95,13 +166,26 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Swasey Hall, SYSU South Campus (way/301319540)",
+      "url": "https://www.openstreetmap.org/way/301319540",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Cadastrada explicitamente com foreign_visitor_access='restricted' para que o viajante saiba que não é possível entrar avulsamente sem convite interno ou contato acadêmico.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Swasey Hall (怀士堂) no eixo histórico de Kangleyuan via OpenStreetMap way/301319540 (Martin Hall em 23.0998302, 113.2936442 via way/300957332; Wikidata Q17498577 sem P625, WGS84).",
+    "[Regras de Acesso] Acesso turístico público restringe-se tipicamente a fins de semana e feriados nacionais (janelas 09:00–11:30 e 14:30–17:00) via reserva com até 7 dias no WeChat '中大逸码通行' (e conferência do Portão Sul na Xingang West Rd 135 — manter 'restricted' por limite de dias úteis sem convite e verificação do sistema de matrícula).",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 8 (Estação Sun Yat-sen University); credenciamento na portaria ~0,25h. Total = 0,5 + 0,25 + 2,0 (mínimo) = 2,75h."
   ],
   "active": true
 }

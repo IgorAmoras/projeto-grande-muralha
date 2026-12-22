@@ -36,8 +36,8 @@
     "Bund"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.241171,
+    "longitude": 121.484642,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,13 +46,13 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 300,
+    "minimum": 200,
     "maximum": 600,
     "verified_at": "2026-12-21"
   },
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-844-img-01",
+      "type": "cover",
+      "author": "Chinatravelsavvy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_Jazz_Band.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Peace_Hotel_Jazz_Band.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Old Jazz Band tocando ao vivo no salão do Jazz Bar do Fairmont Peace Hotel",
+      "caption_pt": "Apresentação ao vivo da histórica Old Jazz Band no Jazz Bar do Peace Hotel no Bund.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "SH-844-img-02",
+      "type": "gallery",
+      "author": "Chinatravelsavvy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PeaceHotelJazzBand.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/PeaceHotelJazzBand.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Músicos veteranos da Old Jazz Band em cena no Peace Hotel",
+      "caption_pt": "Instrumentistas da formação histórica durante set noturno de jazz.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-844-img-03",
+      "type": "gallery",
+      "author": "そらみみ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peace_Hotel_at_dusk_20180924.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Peace_Hotel_at_dusk_20180924.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada iluminada com pirâmide verde cobre da Casa Sassoon / Peace Hotel no Bund",
+      "caption_pt": "Edifício Art Déco da Casa Sassoon (1929) na esquina da Nanjing East Rd com o Bund.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-844-img-04",
+      "type": "gallery",
+      "author": "Boubloub",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_PeaceHotel_Rotunda.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Shanghai_PeaceHotel_Rotunda.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Rotunda octogonal com vitrais Art Déco no saguão do Fairmont Peace Hotel",
+      "caption_pt": "Rotunda central em estilo Art Déco restaurada no térreo do Peace Hotel.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.atlasobscura.com/",
@@ -94,12 +151,24 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "Fairmont Peace Hotel / Sassoon House (Q377875) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q377875",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Música & Submundo Cultural (G3-B013). Custo elevado (consumação mínima / couvert de hotel luxo no Bund ~300–600 CNY); valor é histórico-atmosférico."
+    "Campanha Música & Submundo Cultural (G3-B013). Custo elevado (consumação mínima / couvert de hotel luxo no Bund ~300–600 CNY); valor é histórico-atmosférico.",
+    "Portas abrem ~18:00 com música ao vivo ~19:30–22:30/23:00; consumação/couvert típico de 200–350 CNY+ (mais taxas/drinks até ~600 CNY); recomenda-se reserva antecipada por mesa.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta East Nanjing Rd); waiting=0.1h; total=2.5h sobre recommended=2h."
   ],
   "active": true
 }

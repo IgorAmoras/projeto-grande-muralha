@@ -36,8 +36,8 @@
     "livraria noturna"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2523967,
+    "longitude": 121.502541,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.1,
+    "total": 1.45
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-850-01",
+      "type": "cover",
+      "author": "Huangchinhsu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%88%B1%E7%83%82_20260824.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E9%87%91%E7%88%B1%E7%83%82_20260824.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Encontro literário de leitores no interior amadeirado da Livraria Jiantou no Bund Norte em Xangai.",
+      "caption_pt": "Ambiente de leitura e encontro literário dentro da Livraria de Biografias Jiantou (Beiwaitan).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jicbookstore.cn/",
@@ -94,12 +109,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Gongping Road, North Bund (way/39689392)",
+      "url": "https://www.openstreetmap.org/way/39689392",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Livrarias & Vida Intelectual (G3-B019). Área livre gratuita (apenas eventos/salões fechados ocasionais exigem inscrição)."
+    "Campanha Livrarias & Vida Intelectual (G3-B019). Área livre gratuita (apenas eventos/salões fechados ocasionais exigem inscrição).",
+    "[Geolocalização] Segmento da Rua Gongping junto à orla do Bund Norte (18 Gongping Rd, Hongkou) via OpenStreetMap way/39689392 (precisão em nível de segmento viário, WGS84).",
+    "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 12 (Estação Tilanqiao) desde a área central; entrada livre sem fila (~0,1h). Total = 0,6 + 0,1 + 0,75 (mínimo) = 1,45h."
   ],
   "active": true
 }

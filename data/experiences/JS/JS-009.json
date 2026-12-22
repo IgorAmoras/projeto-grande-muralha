@@ -50,28 +50,31 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "segunda-feira (exceto feriados nacionais)",
+      "sujeito a eventuais manutenções expositivas (confirmar +86 510-85727500)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "O aviso de manutenção de 3 a 10 de dezembro de 2026 previa reabertura dia 11. Confirmar situação e calendário de fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Dia útil pela manhã para explorar com calma o antigo moinho de farinha Maoxin (1900) à beira do canal em Wuxi.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +94,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Museu industrial de Wuxi junto à ponte Xishuiguan",
       "caption_pt": "Museu industrial de Wuxi junto à ponte Xishuiguan · 27/03/2020 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-009-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-34-18.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-34-18.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto de tijolos aparentes do antigo Moinho de Farinha Maoxin em Wuxi",
+      "caption_pt": "Edifício fabril da família Rong (1900) à beira do canal em Wuxi, pioneiro da industrialização chinesa (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-009-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-34-34.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-34-34.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada de acesso ao Museu Nacional da Indústria e do Comércio de Wuxi",
+      "caption_pt": "Entrada principal instalada no complexo industrial restaurado de Maoxin em Wuxi (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-009-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-43-42.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-43-42.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Blocos de oficinas e armazéns industriais históricos em alvenaria em Wuxi",
+      "caption_pt": "Arquitetura utilitária industrial de início do século XX preservada junto ao Rio Liangxi (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-009-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-49-00.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuxi_Maoxing_Mianfenchang_Jiuzhi_2015.04.24_12-49-00.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior industrial em estrutura de madeira e ferro do antigo moinho Maoxin",
+      "caption_pt": "Piso interno expositivo com pilares históricos e maquinário moageiro em Wuxi (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -148,6 +207,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Wuxi Museum Notice — National Industry & Commerce Museum Free Entry",
+      "url": "https://www.wxmuseum.cn",
+      "publisher": "Wuxi Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

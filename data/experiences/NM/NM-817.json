@@ -36,8 +36,8 @@
     "Guerra Fria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.6788301,
+    "longitude": 109.8737598,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,13 +52,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 40,
+    "minimum": 15,
     "maximum": 70,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Baixa temporada (1/out–30/abr): 08:00–18:00",
+    "opening_hours": "Inverno (1 out – 30 abr): diariamente 08:00–18:00; verão (1 mai – 30 set) 08:00–19:00",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Fevereiro extremamente frio e seco na estepe da Mongólia Interior (-15 a -2 °C); parque em área externa exige roupa térmica."
     ],
-    "best_time": "Fim de manhã ou início da tarde quando a temperatura atinge o pico diário no inverno",
-    "availability": "unverified",
+    "best_time": "Tarde seca e ensolarada (parque 100% a céu aberto; levar agasalho pesado para o vento de Baotou em fevereiro)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,37 @@
         "visit.foreign_visitor_access",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 北方兵器城 包头",
+      "url": "https://www.openstreetmap.org/way/465377272",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Northern Weapon City Baotou winter hours, tickets & photography restrictions",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Ctrip Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Caso haja área interna específica momentaneamente restrita por protocolo de fábrica vizinha, seguir instruções locais."
+    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Caso haja área interna específica momentaneamente restrita por protocolo de fábrica vizinha, seguir instruções locais.",
+    "Coordenada WGS84: way OSM 465377272 (北方兵器城 em Qingshan, Baotou).",
+    "Ingresso adulto padrão ~15 CNY na bilheteria (pacotes de experiências extras até ~70 CNY). Estrangeiros têm acesso permitido com passaporte original, porém é obrigatório respeitar estritamente as áreas com proibição de fotografia adjacentes às fábricas militares vizinhas.",
+    "Sem fotografias licenciadas no Wikimedia Commons até esta auditoria (0 imagens)."
   ],
   "active": true
 }

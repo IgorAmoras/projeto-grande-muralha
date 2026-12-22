@@ -1,0 +1,1140 @@
+{
+  "batch_id": "G4-B009",
+  "region": "SH",
+  "description": "Shanghai Batch 3 (SH-847..SH-855, SH-009..SH-014) completing 100% of Shanghai 64/64 experiences.",
+  "updates": [
+    {
+      "id": "SH-847",
+      "coordinates": {
+        "latitude": 31.2357249,
+        "longitude": 121.4673669,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.2,
+        "total": 1.6
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "reservation_url": null
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-847-01",
+          "type": "cover",
+          "author": "Suicasmo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_20250505-1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Former_Foreign_YMCA_Building_20250505-1.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada histórica do Edifício dos Esportes de Xangai (antiga YMCA Estrangeira de 1928) na Rua Nanjing Oeste.",
+          "caption_pt": "Antigo edifício da Foreign YMCA (1928), hoje sede do Museu do Esporte de Xangai em frente ao Parque do Povo.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-847-02",
+          "type": "gallery",
+          "author": "Suicasmo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_20250505-2.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Former_Foreign_YMCA_Building_20250505-2.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Vista externa ampla da fachada do Museu do Esporte de Xangai na Rua Nanjing Oeste, nº 150.",
+          "caption_pt": "Perspectiva de rua do conjunto histórico onde fica a exposição permanente do Museu do Esporte.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-847-03",
+          "type": "gallery",
+          "author": "Livelikerw",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Former_Foreign_YMCA_Building.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Elevação frontal histórica do Edifício dos Esportes de Xangai no inverno.",
+          "caption_pt": "Fachada neotradicional de tijolos e cantaria junto à Praça do Povo.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-847-04",
+          "type": "gallery",
+          "author": "Livelikerw",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_1.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Former_Foreign_YMCA_Building_1.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Detalhe arquitetônico da fachada de tijolo aparente e pedra do antigo edifício da YMCA.",
+          "caption_pt": "Detalhe estrutural da fachada histórica tombada em Huangpu.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Shanghai Sports Building (上海体育大厦 / antiga Foreign YMCA Building, 150 Nanjing West Rd) via OpenStreetMap way/369342565 (WGS84).",
+        "[Reserva/Estrangeiros] Consulta em dez/2026 aponta que o Museu do Esporte utiliza reserva nominal gratuita pelo serviço oficial no WeChat ('上海体育' -> '上海体育博物馆在线服务'); visitantes com passaporte que encontrarem bloqueio no mini-programa devem solicitar registro presencial no balcão de recepção portando passaporte físico original.",
+        "[Tempo] Deslocamento de ~0,4h ida e volta desde a Praça do Povo / Linha 1-2-8 (Estação People's Square a ~5 min a pé); espera estimada de ~0,2h (triagem/registro no hall). Total = 0,4 + 0,2 + 1,0 (mínimo) = 1,6h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Shanghai Sports Building / Former Foreign YMCA (way/369342565)",
+          "url": "https://www.openstreetmap.org/way/369342565",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Guia de reserva oficial e horários — Shanghai Sports Museum (Bendibao)",
+          "url": "https://sh.bendibao.com/",
+          "publisher": "Shanghai Bendibao",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "SH-848",
+      "coordinates": {
+        "latitude": 31.190603,
+        "longitude": 121.583269,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.2,
+        "waiting": 0.1,
+        "total": 1.8
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-848-01",
+          "type": "cover",
+          "author": "Galaxyharrylion",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Synchrotron_Radiation_Facility.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Shanghai_Synchrotron_Radiation_Facility.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Vista externa do complexo em formato de concha Nautilus do Síncrotron Shanghai Light Source (SSRF) em Zhangjiang.",
+          "caption_pt": "Anel experimental de terceira geração do SSRF em Zhangjiang (Pudong): referência científica de alta energia com acesso público restrito.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-848-02",
+          "type": "gallery",
+          "author": "庄乐遥",
+          "source_url": "https://commons.wikimedia.org/wiki/File:SSRF-JZM.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/SSRF-JZM.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Estela monumental com inscrição caligráfica na entrada do campus científico do SSRF em Zhangjiang.",
+          "caption_pt": "Marco institucional no campus de ciência aplicada da Academia Chinesa de Ciências em Pudong.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do complexo principal do Shanghai Synchrotron Radiation Facility (SSRF) em Zhangjiang, Pudong via Wikidata Q30240 (WGS84).",
+        "[Restrição Fev/2027] Infraestrutura nacional de grande porte da Academia Chinesa de Ciências (CAS/SARI): NÃO oferece visitas turísticas diárias em fevereiro; dias abertos ao público ocorrem tipicamente apenas na Semana da Ciência em maio. Para viajante sem convite acadêmico ou autorização prévia, o interesse resume-se à observação externa em Zhangjiang.",
+        "[Tempo] Deslocamento de ~1,2h ida e volta via Metrô Linha 2/13 até o Parque Tecnológico de Zhangjiang desde o centro de Puxi; espera mínima externa ~0,1h. Total = 1,2 + 0,1 + 0,5 (mínimo) = 1,8h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shanghai Synchrotron Radiation Facility (Q30240)",
+          "url": "https://www.wikidata.org/wiki/Q30240",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-849",
+      "coordinates": {
+        "latitude": 31.2355,
+        "longitude": 121.5014,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.4,
+        "total": 1.9
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "notes": [
+        "[Geolocalização] Torre Shanghai Tower (52º andar) em Lujiazui via Wikidata Q18547 (WGS84).",
+        "[Estrangeiros/Reserva] Confirmado 'allowed': o mini-programa oficial no WeChat ('世纪朵云' -> '我的朵云' -> '朵云门店' -> '门店预约' -> '朵云书院旗舰店') aceita seleção de passaporte (junto a número de 11 dígitos) com até 7 dias de antecedência. Chegar pela Porta 2 Sul da torre portando o passaporte físico original para validação e subida de elevador ao 52º andar.",
+        "[Fotografia] Sem fotos verificadas da unidade flagship do 52º andar na Wikimedia Commons (resultados para '朵云' referem-se à filial de Fudan).",
+        "[Tempo] Deslocamento de ~0,5h ida e volta em metrô até Lujiazui (Linha 2/14) desde o centro; fila de elevador dedicado, segurança e conferência de QR/passaporte somam ~0,4h. Total = 0,5 + 0,4 + 1,0 (mínimo) = 1,9h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shanghai Tower (Q18547)",
+          "url": "https://www.wikidata.org/wiki/Q18547",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Duoyun Books Shanghai Tower booking via WeChat Century Duoyun",
+          "url": "https://sh.bendibao.com/",
+          "publisher": "Shanghai Bendibao",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.foreign_visitor_access", "visit.reservation_required"]
+        }
+      ]
+    },
+    {
+      "id": "SH-850",
+      "coordinates": {
+        "latitude": 31.2523967,
+        "longitude": 121.5025410,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.1,
+        "total": 1.45
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-850-01",
+          "type": "cover",
+          "author": "Huangchinhsu",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%88%B1%E7%83%82_20260824.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E9%87%91%E7%88%B1%E7%83%82_20260824.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Encontro literário de leitores no interior amadeirado da Livraria Jiantou no Bund Norte em Xangai.",
+          "caption_pt": "Ambiente de leitura e encontro literário dentro da Livraria de Biografias Jiantou (Beiwaitan).",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Segmento da Rua Gongping junto à orla do Bund Norte (18 Gongping Rd, Hongkou) via OpenStreetMap way/39689392 (precisão em nível de segmento viário, WGS84).",
+        "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 12 (Estação Tilanqiao) desde a área central; entrada livre sem fila (~0,1h). Total = 0,6 + 0,1 + 0,75 (mínimo) = 1,45h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Gongping Road, North Bund (way/39689392)",
+          "url": "https://www.openstreetmap.org/way/39689392",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-851",
+      "coordinates": {
+        "latitude": 31.21182,
+        "longitude": 121.4225,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.1,
+        "total": 1.7
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-851-01",
+          "type": "cover",
+          "author": "WQL",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Colombia_Club_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Colombia_Club_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada histórica da Vila Sun Ke projetada por László Hudec no complexo Columbia Circle (Shangsheng Xinsuo).",
+          "caption_pt": "Conjunto arquitetônico histórico de László Hudec preservado no complexo Columbia Circle (Changning).",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-851-02",
+          "type": "gallery",
+          "author": "WQL",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Colombia_Club_04.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Colombia_Club_04.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifício histórico do antigo Clube de Campo Columbia em Columbia Circle, Xangai.",
+          "caption_pt": "Edifício principal do antigo Columbia Country Club restaurado no complexo.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-851-03",
+          "type": "gallery",
+          "author": "WQL",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Columbia_Circle_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Columbia_Circle_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Piscina histórica cercada por colunatas no pátio central do Columbia Circle.",
+          "caption_pt": "Piscina colonial restaurada que serve de eixo urbano e espaço de convivência no parque.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-851-04",
+          "type": "gallery",
+          "author": "WQL",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Columbia_Circle_10.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Columbia_Circle_10.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Alameda de pedestres e edifícios patrimoniais reabilitados em Shangsheng Xinsuo.",
+          "caption_pt": "Reconversão industrial e patrimonial das antigas instalações biológicas para centro cultural aberto.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Complexo histórico Columbia Country Club / Shangsheng Xinsuo (1262 Yan'an West Rd) via Wikidata Q16199916 (WGS84).",
+        "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 3/4 (Estação Yan'an West Rd) desde o centro; área externa e Livraria Tsutaya sem fila (~0,1h). Total = 0,6 + 0,1 + 1,0 (mínimo) = 1,7h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Columbia Country Club Shanghai (Q16199916)",
+          "url": "https://www.wikidata.org/wiki/Q16199916",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-852",
+      "coordinates": {
+        "latitude": 31.24621,
+        "longitude": 121.48654,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.15,
+        "total": 1.65
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-852-01",
+          "type": "cover",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/China_Securities_Museum.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada neoclássica do Museu de Valores Mobiliários da China no antigo Astor House Hotel em Hongkou.",
+          "caption_pt": "Antigo Hotel Pujiang / Astor House (1846), hoje sede do Museu de Valores Mobiliários junto à Ponte Waibaidu.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-852-02",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/China_Securities_Museum_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pórtico histórico e detalhe de fachada do Museu de Valores Mobiliários na Rua Huangpu.",
+          "caption_pt": "Entrada monumental na esquina da Rua Huangpu com a orla do Suzhou Creek.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-852-03",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Securities_Museum_2.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/China_Securities_Museum_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão interno de exposições do Museu de Valores Mobiliários da China no antigo Peacock Hall.",
+          "caption_pt": "Salão histórico restaurado ligado à reabertura da Bolsa de Valores de Xangai em 1990.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-852-04",
+          "type": "gallery",
+          "author": "Suicasmo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Astor_House_Hotel_(Shanghai)_20250501-1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Astor_House_Hotel_%28Shanghai%29_20250501-1.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Vista de esquina do antigo Astor House Hotel restaurado em 2025.",
+          "caption_pt": "Volume neobarroco de esquina preservado no início do Bund Norte.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Museu de Valores Mobiliários / antigo Astor House Hotel (15 Huangpu Rd) via Wikidata Q97346932, confirmado contra a Wikipedia em chinês (31.24623, 121.48656); nota de auditoria: o item Q877527 no Wikidata traz coordenada errônea ~900m ao sul.",
+        "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 10/12 (Estação Tiantong Rd ou International Cruise Terminal); entrada sem reserva prévia e registro rápido (~0,15h). Total = 0,5 + 0,15 + 1,0 (mínimo) = 1,65h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · China Securities Museum (Q97346932)",
+          "url": "https://www.wikidata.org/wiki/Q97346932",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-853",
+      "coordinates": {
+        "latitude": 31.20035,
+        "longitude": 121.46379,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.2,
+        "total": 2.2
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-853-01",
+          "type": "cover",
+          "author": "DukeAnt",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_of_Public_Security.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shanghai_Museum_of_Public_Security.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Entrada principal do Museu de Polícia de Xangai na Rua Ruijin Sul, 518.",
+          "caption_pt": "Sede do Museu de Segurança Pública (Polícia) de Xangai em Xuhui.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-853-02",
+          "type": "gallery",
+          "author": "DukeAnt",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%AE%89%E5%8D%9A%E7%89%A9%E9%A6%86%E9%A6%86%E8%97%8F%E2%80%94%E2%80%94%E5%8F%B0%E6%B9%BE%E5%9B%BD%E6%B0%91%E5%85%9A%E7%89%B9%E5%8A%A1%E6%8A%95%E6%94%BE%E7%9A%84%E5%8F%8D%E5%8A%A8%E5%AE%A3%E4%BC%A0%E5%93%81.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%AE%89%E5%8D%9A%E7%89%A9%E9%A6%86%E9%A6%86%E8%97%8F%E2%80%94%E2%80%94%E5%8F%B0%E6%B9%BE%E5%9B%BD%E6%B0%91%E5%85%9A%E7%89%B9%E5%8A%A1%E6%8A%95%E6%94%BE%E7%9A%84%E5%8F%8D%E5%8A%A8%E5%AE%A3%E4%BC%A0%E5%93%81.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Peças históricas de arquivos políticos em vitrine do Museu de Polícia de Xangai.",
+          "caption_pt": "Acervo documental sobre policiamento municipal, concessões e transição pós-1949.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Museu de Segurança Pública de Xangai (518 Ruijin South Rd) via Wikidata Q10867747 (WGS84).",
+        "[Estrangeiros] Passaporte físico original obrigatório na portaria/recepção para registro presencial gratuito.",
+        "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 4/9 (Estação Luban Rd ou Dapuqiao); registro de passaporte na portaria ~0,2h. Total = 0,5 + 0,2 + 1,5 (mínimo) = 2,2h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shanghai Museum of Public Security (Q10867747)",
+          "url": "https://www.wikidata.org/wiki/Q10867747",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-854",
+      "coordinates": {
+        "latitude": 31.2793830,
+        "longitude": 121.5335177,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.2,
+        "total": 3.1
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 1
+      },
+      "notes": [
+        "[Geolocalização] Cruzamento de Zhoujiazui Rd / Shuangyang Rd em Yangpu (junto ao nº 3678 Zhoujiazui Rd) via OpenStreetMap node/9807862279 (nível de interseção; item Q109351897 sem P625).",
+        "[Reserva/Estrangeiros] Reserva gratuita nominal recomendada via site oficial (publishingmuseum.net) ou WeChat; segundo regra do museu, visitantes com passaporte que encontrarem restrição no preenchimento online podem comparecer com o documento físico original e solicitar auxílio da equipe na recepção caso haja vagas remanescentes no dia.",
+        "[Fotografia] Sem fotografias dedicadas do Museu de Imprensa e Publicação Moderna na Wikimedia Commons até dez/2026.",
+        "[Tempo] Deslocamento de ~0,9h ida e volta via Metrô Linha 12 (Estação Longchang Rd) desde o centro; conferência na recepção ~0,2h. Total = 0,9 + 0,2 + 2,0 (mínimo) = 3,1h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Zhoujiazui Rd / Shuangyang Rd, Yangpu (node/9807862279)",
+          "url": "https://www.openstreetmap.org/node/9807862279",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Portal Oficial · China Modern Journalism and Publishing Museum — regras de reserva",
+          "url": "https://www.publishingmuseum.net/",
+          "publisher": "China Modern Journalism and Publishing Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "SH-855",
+      "coordinates": {
+        "latitude": 31.2083974,
+        "longitude": 121.4426709,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.2,
+        "total": 2.8
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 2,
+        "emotional": 1
+      },
+      "notes": [
+        "[Geolocalização] Endereço atual da sede na Rua Hengshan nº 8 (衡山路8号 / Water Tower Plaza, Xuhui) via OpenStreetMap way/1160136225 (WGS84). Nota: o ponto antigo em Julu Rd ainda aparece desatualizado em bases como OSM node/5136775021.",
+        "[Fotografia] Sem fotografias dedicadas do JZ Club ou da Praça da Torre d'Água (Hengshan Rd 8) na Wikimedia Commons até dez/2026.",
+        "[Tempo] Deslocamento de ~0,6h ida e volta (ida de metrô Linha 1/7 até Hengshan Rd / Changshu Rd; retorno de Didi/táxi à noite); entrada e acomodação em mesa ~0,2h. Total = 0,6 + 0,2 + 2,0 (mínimo) = 2,8h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · No. 8 Hengshan Road (way/1160136225)",
+          "url": "https://www.openstreetmap.org/way/1160136225",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-009",
+      "coordinates": {
+        "latitude": 31.1846,
+        "longitude": 121.4986,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.0,
+        "waiting": 0.15,
+        "total": 0.9
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 11:00–19:00 (última entrada 18:00)",
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta no período da tarde dentro do roteiro pela Power Station of Art (em cartaz 14/11/2026–28/02/2027)",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-009-01",
+          "type": "cover",
+          "author": "Huangchinhsu",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%9C%88%E6%9E%84%E6%83%B3_20260718.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E6%98%8E%E6%9C%88%E6%9E%84%E6%83%B3_20260718.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Painel de apresentação do projeto arquitetônico 'A Lua e o Poço' (明月构想) de Liu Jiakun.",
+          "caption_pt": "Registro visual de apresentação do projeto 'A Lua e o Poço' (明月构想) de Liu Jiakun.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-009-02",
+          "type": "gallery",
+          "author": "Huangchinhsu",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Jiakun_20260718.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Liu_Jiakun_20260718.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Retrato do arquiteto chinês Liu Jiakun em palestra pública de julho de 2026.",
+          "caption_pt": "O arquiteto de Chengdu Liu Jiakun, laureado Pritzker e autor da retrospectiva no 7º andar da PSA.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-009-03",
+          "type": "gallery",
+          "author": "Hihitytyty",
+          "source_url": "https://commons.wikimedia.org/wiki/File:15th_Shanghai_Biennale.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/15th_Shanghai_Biennale.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Salão expositivo amplo no interior da Power Station of Art em Xangai.",
+          "caption_pt": "Interior cavernoso da antiga usina termelétrica reconvertida (PSA), sede da retrospectiva.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-009-04",
+          "type": "gallery",
+          "author": "Kimon Berlin",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pavilion_of_the_Future,_river_view.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Pavilion_of_the_Future%2C_river_view.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Vista a partir do rio Huangpu da Power Station of Art e sua grande chaminé.",
+          "caption_pt": "Sede da Power Station of Art na margem oeste do Huangpu (distinta do conjunto usado em SH-008).",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Coordenadas herdadas do prédio sede da Power Station of Art (678 Miaojiang Rd) via Wikidata Q7236419 (WGS84).",
+        "[Janela 2027] Exposição aberta entre 14/11/2026 e 28/02/2027: cobre as três primeiras semanas da viagem, mas fecha no último domingo de fevereiro. Compra nominal de ingresso especial via serviço oficial da PSA no WeChat ou atendimento no local com passaporte físico original.",
+        "[Tempo] Subexperiência interna da Power Station of Art (SH-008): travel=0 (deslocamento já contabilizado na ficha mãe), waiting=~0,15h para bilhete/acesso ao 7º piso. Total = 0 + 0,15 + 0,75 (mínimo) = 0,9h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Power Station of Art (Q7236419)",
+          "url": "https://www.wikidata.org/wiki/Q7236419",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Power Station of Art · Visitor Information (11:00–19:00 & Passport Check)",
+          "url": "https://www.powerstationofart.com/",
+          "publisher": "Power Station of Art",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "SH-010",
+      "coordinates": {
+        "latitude": 31.0567717,
+        "longitude": 121.7620097,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.1,
+        "total": 2.6
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "best_time": "Fim de semana ou dia útil antes de 28/02/2027 (em cartaz 01/12/2026–28/02/2027; Huinan fica distante no sudeste de Pudong; checar passaporte físico na portaria)",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-010-01",
+          "type": "cover",
+          "author": "Lt2818",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%A6%E4%B8%9C%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E6%B5%A6%E4%B8%9C%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada externa do Museu de História de Pudong em Huinan, sede da exposição de espelhos Jin.",
+          "caption_pt": "Museu de História de Pudong (Rua Wenshi, 18), que abriga a mostra emprestada de Jin Shangjing.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-010-02",
+          "type": "gallery",
+          "author": "BabelStone",
+          "source_url": "https://commons.wikimedia.org/wiki/File:National_Museum_of_China_Bronze_double_fish_mirror.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/National_Museum_of_China_Bronze_double_fish_mirror.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Espelho de bronze da dinastia Jin com relevo de dois peixes escavado em Acheng (antiga Jin Shangjing).",
+          "caption_pt": "Exemplar comparativo de espelho de bronze de peixe duplo da dinastia Jin oriundo da região de Acheng (Jin Shangjing).",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-010-03",
+          "type": "gallery",
+          "author": "Windmemories",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20241025_Handled_Bronze_Mirror_with_Landscape_Patterns,_Jin_Dynasty.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/20241025_Handled_Bronze_Mirror_with_Landscape_Patterns%2C_Jin_Dynasty.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Espelho de bronze com cabo e motivos paisagísticos da dinastia Jin.",
+          "caption_pt": "Tipologia Jin com relevo narrativo em liga de bronze (acervo museológico comparativo).",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-010-04",
+          "type": "gallery",
+          "author": "Gary Todd",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Jin_Bronze_Mirror_(10129328835).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jin_Bronze_Mirror_%2810129328835%29.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Espelho de bronze gravado da dinastia Jin exposto em vitrine museológica.",
+          "caption_pt": "Detalhe de fundição e gravação de espelho Jin representativo da coleção.",
+          "season": "all",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Rua Wenshi (18 Wenshi St, Huinan Town, Pudong — endereço do Pudong History Museum Q10908262) via OpenStreetMap way/171251561 (precisão em nível de via, WGS84).",
+        "[Janela 2027 & Acesso] Em cartaz de 01/12/2026 até 28/02/2027; entrada gratuita sem reserva para público geral, mediante portaria com passaporte físico original para estrangeiros.",
+        "[Tempo] Huinan fica no sudeste de Pudong (~2,0h ida e volta via Metrô Linha 16 até Estação Huinan desde o centro de Xangai); fila mínima (~0,1h). Total = 2,0 + 0,1 + 0,5 (mínimo) = 2,6h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Wenshi Street, Huinan (Pudong History Museum, way/171251561)",
+          "url": "https://www.openstreetmap.org/way/171251561",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Shanghai Municipal Government · Pudong History Museum Huinan address & open admission",
+          "url": "https://www.shanghai.gov.cn/",
+          "publisher": "Shanghai Municipal People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.foreign_visitor_access", "visit.opening_hours"]
+        }
+      ]
+    },
+    {
+      "id": "SH-011",
+      "coordinates": {
+        "latitude": 31.22436,
+        "longitude": 121.54308,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.7,
+        "waiting": 0.2,
+        "total": 1.9
+      },
+      "visit": {
+        "closed_days": [
+          "terça-feira, exceto feriados nacionais"
+        ],
+        "best_time": "Manhã de dia útil (exceto terça-feira fechada), entrando pelo portão B1 Leste com passaporte original — exposição aberta 19/12/2026–22/03/2027",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-011-01",
+          "type": "cover",
+          "author": "Bada Shanren",
+          "source_url": "https://commons.wikimedia.org/wiki/File:MET_DP154493.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/MET_DP154493.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Folha de álbum a nanquim de Bada Shanren (Zhu Da) da coleção Open Access do Metropolitan Museum.",
+          "caption_pt": "Pintura em nanquim de Bada Shanren (1626–1705) com uso radical do espaço vazio (referência estilística da mostra).",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-011-02",
+          "type": "gallery",
+          "author": "Bada Shanren",
+          "source_url": "https://commons.wikimedia.org/wiki/File:MET_DP154494.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/MET_DP154494.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Folha de álbum a tinta chinesa de Bada Shanren sobre papel com pincelada minimalista.",
+          "caption_pt": "Composição minimalista atribuída à fase madura de Zhu Da (Bada Shanren).",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-011-03",
+          "type": "gallery",
+          "author": "MicKennei KAGMOIRZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:HK_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E8%98%87%E5%AF%8C%E6%AF%94_Sotheby%27s_Preview_%E6%8B%8D%E8%B3%A3_%E9%A0%90%E5%B1%95_%E4%B8%AD%E5%9C%8B%E6%B0%B4%E5%A2%A8%E7%95%AB%E6%9B%B8%E6%B3%95_Chinese_painting_n_calligraphy_art_October_2023_R12S_089.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HK_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E8%98%87%E5%AF%8C%E6%AF%94_Sotheby%27s_Preview_%E6%8B%8D%E8%B3%A3_%E9%A0%90%E5%B1%95_%E4%B8%AD%E5%9C%8B%E6%B0%B4%E5%A2%A8%E7%95%AB%E6%9B%B8%E6%B3%95_Chinese_painting_n_calligraphy_art_October_2023_R12S_089.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Rolo vertical de pintura a tinta chinesa de Zhu Da (Bada Shanren) em exposição.",
+          "caption_pt": "Rolo suspenso de Bada Shanren exibido em prévia museológica.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-011-04",
+          "type": "gallery",
+          "author": "MicKennei KAGMOIRZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:HK_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E8%98%87%E5%AF%8C%E6%AF%94_Sotheby%27s_Preview_%E6%8B%8D%E8%B3%A3_%E9%A0%90%E5%B1%95_%E4%B8%AD%E5%9C%8B%E6%B0%B4%E5%A2%A8%E7%95%AB%E6%9B%B8%E6%B3%95_Chinese_painting_n_calligraphy_art_October_2023_R12S_250.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/HK_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E8%98%87%E5%AF%8C%E6%AF%94_Sotheby%27s_Preview_%E6%8B%8D%E8%B3%A3_%E9%A0%90%E5%B1%95_%E4%B8%AD%E5%9C%8B%E6%B0%B4%E5%A2%A8%E7%95%AB%E6%9B%B8%E6%B3%95_Chinese_painting_n_calligraphy_art_October_2023_R12S_250.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Rolo vertical de caligrafia cursiva atribuída a Bada Shanren em exposição.",
+          "caption_pt": "Caligrafia expressiva de Bada Shanren ilustrando o diálogo poesia-pincel da mostra.",
+          "season": "all",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato da Sede Leste do Museu de Xangai (1952 Century Ave) via Wikidata Q124211936 (WGS84).",
+        "[Janela 2027 & Acesso] Aberta durante todo o roteiro (19/12/2026–22/03/2027); entrada gratuita sem agendamento prévio para visitas individuais, com passaporte físico obrigatório no portão B1 Leste; combinável com SH-817 na mesma visita.",
+        "[Tempo] Deslocamento de ~0,7h ida e volta via Metrô Linha 2 (Estação Shanghai Science & Technology Museum) desde o centro; triagem de passaporte ~0,2h. Total = 0,7 + 0,2 + 1,0 (mínimo) = 1,9h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Shanghai Museum East (Q124211936)",
+          "url": "https://www.wikidata.org/wiki/Q124211936",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ]
+    },
+    {
+      "id": "SH-012",
+      "coordinates": {
+        "latitude": 31.23892,
+        "longitude": 121.49593,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.2,
+        "total": 1.2
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "ATENÇÃO: em cartaz 18/12/2026–14/02/2027 (apenas primeira semana da viagem!); preferir noite útil após 17h (tarifa mais baixa e menos fila)",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "notes": [
+        "[Geolocalização] Ponto exato do Museu de Arte de Pudong (MAP · 2777 Binjiang Ave) via Wikidata Q109260108 (WGS84).",
+        "[Janela 2027 & Bilhete] Exposição temporária de Dimitri de Perrot ativa de 18/12/2026 até 14/02/2027 — exige visita na primeira semana da viagem em Xangai. O MAP dispensou reserva gratuita antecipada, bastando comprar o bilhete pago do dia (online via WeChat/Trip/GetYourGuide ou bilheteria) portando passaporte.",
+        "[Fotografia] Sem imagens exclusivas na Commons (nenhuma foto de Dimitri de Perrot disponível e as 4 fotos arquitetônicas do MAP já estão associadas à ficha sede SH-846).",
+        "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 2/14 até Lujiazui; controle de ingresso e passaporte ~0,2h. Total = 0,5 + 0,2 + 0,5 (mínimo) = 1,2h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata · Museum of Art Pudong (Q109260108)",
+          "url": "https://www.wikidata.org/wiki/Q109260108",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Museum of Art Pudong Official · Daily Opening 10:00–21:00 & Ticketing",
+          "url": "https://www.museumofartpd.org.cn/",
+          "publisher": "Museum of Art Pudong",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "SH-013",
+      "coordinates": {
+        "latitude": 31.2403350,
+        "longitude": 121.4850217,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.1,
+        "total": 1.0
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 10:00–18:00 (última entrada 17:30)",
+        "closed_days": [
+          "segunda-feira, exceto feriados nacionais"
+        ],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta entre 10:30 e 16:30 (em cartaz 07/11/2026–21/02/2027), combinando com passeio a pé pelo Bund",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-013-01",
+          "type": "cover",
+          "author": "Suicasmo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chartered_Bank_Building,_Shanghai_20250501.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Chartered_Bank_Building%2C_Shanghai_20250501.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada neoclássica do Bund 18 (antigo Chartered Bank Building) em Xangai.",
+          "caption_pt": "Edifício Bund 18 (Zhongshan Dong Yi Lu, 18), sede do espaço Jiushi Art Gallery no 2º andar.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-013-02",
+          "type": "gallery",
+          "author": "ScareCriterion12",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BA%A6%E5%8A%A0%E5%88%A9%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%802021.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BA%A6%E5%8A%A0%E5%88%A9%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%802021.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Entrada principal com colunas clássicas do Bund 18 em Xangai.",
+          "caption_pt": "Pórtico de acesso ao Bund 18, edifício tombado de 1923 que abriga a mostra.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-013-03",
+          "type": "gallery",
+          "author": "Livelikerw",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chartered_Bank_Building_The_Bund.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chartered_Bank_Building_The_Bund.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Elevação completa do Bund 18 voltada para o calçadão do Bund.",
+          "caption_pt": "Fachada histórica voltada para o rio Huangpu na altura da Avenida Nanjing Leste.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do edifício Bund 18 / antigo Chartered Bank Building (18 Zhongshan East 1st Rd) via OpenStreetMap way/1196704498 (WGS84).",
+        "[Janela 2027 & Acesso] Em cartaz de 07/11/2026 até 21/02/2027 (primeiras duas semanas da viagem); espaço Jiushi Bund 18 geralmente oferece entrada gratuita com registro nominal recomendado via WeChat ('上海久事美术馆') ou cadastro presencial na recepção portando passaporte original.",
+        "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 2/10 (Estação East Nanjing Rd); entrada rápida ~0,1h. Total = 0,4 + 0,1 + 0,5 (mínimo) = 1,0h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Bund 18 / Chartered Bank Building (way/1196704498)",
+          "url": "https://www.openstreetmap.org/way/1196704498",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Bund 18 Jiushi Art Space · Horários e Reserva com Passaporte",
+          "url": "https://www.trip.com/",
+          "publisher": "Trip.com",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.reservation_required", "visit.foreign_visitor_access"]
+        }
+      ]
+    },
+    {
+      "id": "SH-014",
+      "coordinates": {
+        "latitude": 31.1538002,
+        "longitude": 121.1303367,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.1,
+        "total": 2.6
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta até 21/02/2027; combinar com visita a Zhujiajiao em Qingpu devido à distância do centro",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-014-01",
+          "type": "cover",
+          "author": "氏子",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BC%B3%E5%B7%9E%E3%80%8A%E5%B0%81%E7%A5%9E%E6%A6%9C%E3%80%8B%E5%B8%83%E8%A2%8B%E6%88%B2%E5%81%B6%EF%BC%88%E5%A6%B2%E5%B7%B1%EF%BC%89.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%E6%BC%B3%E5%B7%9E%E3%80%8A%E5%B0%81%E7%A5%9E%E6%A6%9C%E3%80%8B%E5%B8%83%E8%A2%8B%E6%88%B2%E5%81%B6%EF%BC%88%E5%A6%B2%E5%B7%B1%EF%BC%89.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Boneco tradicional de teatro de luva budaixi de Zhangzhou (Fujian) representando a figura clássica Daji.",
+          "caption_pt": "Boneco de luva tradicional de Zhangzhou (Fujian) — a mesma linhagem escultórica enfocada na exposição de Qingpu.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-014-02",
+          "type": "gallery",
+          "author": "氏子",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BC%B3%E5%B7%9E%E3%80%8A%E5%B0%81%E7%A5%9E%E6%A6%9C%E3%80%8B%E5%B8%83%E8%A2%8B%E6%88%B2%E5%81%B6%EF%BC%88%E7%B4%82%E7%8E%8B%EF%BC%89.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E6%BC%B3%E5%B7%9E%E3%80%8A%E5%B0%81%E7%A5%9E%E6%A6%9C%E3%80%8B%E5%B8%83%E8%A2%8B%E6%88%B2%E5%81%B6%EF%BC%88%E7%B4%82%E7%8E%8B%EF%BC%89.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Boneco de luva de Zhangzhou representando o Rei Zhou com indumentária bordada.",
+          "caption_pt": "Escultura facial e figurino bordado de teatro de marionetes min-taiwanês.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-014-03",
+          "type": "gallery",
+          "author": "Gary Todd",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fujian_Puppet_Costumes_(33521793901).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Fujian_Puppet_Costumes_%2833521793901%29.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Figurinos bordados tradicionais para bonecos de teatro de Fujian em galeria de museu.",
+          "caption_pt": "Indumentária cênica tradicional de marionetes de Fujian.",
+          "season": "all",
+          "verified": true
+        },
+        {
+          "id": "SH-014-04",
+          "type": "gallery",
+          "author": "Solomon203",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Four_Heavenly_Kings_at_TAPO_Dadaocheng_Theater_20171014.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Four_Heavenly_Kings_at_TAPO_Dadaocheng_Theater_20171014.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Conjunto dos Quatro Reis Celestiais do teatro de luva budaixi de Taiwan.",
+          "caption_pt": "Tradição compartilhada de teatro de bonecos budaixi entre Fujian e Taiwan.",
+          "season": "all",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "[Geolocalização] Ponto exato do Museu de Qingpu (1000 Huaqing South Rd) via OpenStreetMap way/868325049 (WGS84).",
+        "[Janela 2027 & Acesso] Em cartaz até 21/02/2027; portal distrital de Qingpu confirma acesso gratuito e registro presencial para visitantes estrangeiros portando passaporte original (dúvidas: 021-69719900).",
+        "[Tempo] Qingpu fica no extremo oeste de Xangai (~2,0h ida e volta via Metrô Linha 17 desde Hongqiao / Linha 2-17 desde o centro); fila mínima (~0,1h). Total = 2,0 + 0,1 + 0,5 (mínimo) = 2,6h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap · Qingpu Museum (way/868325049)",
+          "url": "https://www.openstreetmap.org/way/868325049",
+          "publisher": "OpenStreetMap contributors",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Qingpu District Government · Qingpu Museum Free Admission & Passport Assistance",
+          "url": "https://www.shqp.gov.cn/",
+          "publisher": "Qingpu District People's Government",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["visit.opening_hours", "visit.foreign_visitor_access"]
+        }
+      ]
+    }
+  ]
+}

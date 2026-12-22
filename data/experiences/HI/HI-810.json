@@ -38,8 +38,8 @@
     "Nanyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.0414217,
+    "longitude": 110.3397013,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HI-810-01",
+      "type": "cover",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%8F%A3%E9%AA%91%E6%A5%BC%E8%80%81%E8%A1%97_-_Haikou_Arcaded_Streets_-_2016.01_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%E6%B5%B7%E5%8F%A3%E9%AA%91%E6%A5%BC%E8%80%81%E8%A1%97_-_Haikou_Arcaded_Streets_-_2016.01_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fachadas arcadas qilou e estuque Nanyang preservadas em janeiro na Rua Histórica de Haikou",
+      "caption_pt": "Registro em janeiro da arquitetura mercantil sino-sudeste-asiática de início do século XX",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-810-02",
+      "type": "gallery",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%8F%A3%E9%AA%91%E6%A5%BC%E8%80%81%E8%A1%97_-_Haikou_Arcaded_Streets_-_2016.01_-_panoramio_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E6%B5%B7%E5%8F%A3%E9%AA%91%E6%A5%BC%E8%80%81%E8%A1%97_-_Haikou_Arcaded_Streets_-_2016.01_-_panoramio_%281%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Galeria contínua sob os pórticos qilou protegendo pedestres do sol e da chuva tropical (jan. 2016)",
+      "caption_pt": "Eixo comercial histórico adaptado ao clima marítimo de Qiongzhou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-810-03",
+      "type": "gallery",
+      "author": "Anna Frodesiak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Sobrado histórico restaurado no setor Zhongshan–Bo'ai da Cidade Antiga de Haikou (dez. 2012)",
+      "caption_pt": "Detalhe vertical das janelas com venezianas, balaustradas e relevos decorativos",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-810-04",
+      "type": "gallery",
+      "author": "Anna Frodesiak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_02.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Conjunto contínuo de edifícios qilou ao longo das vias comerciais centrais (dez. 2012)",
+      "caption_pt": "Preservação do traçado urbano portuário ligado às redes chinesas no ultramar",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-810-05",
+      "type": "gallery",
+      "author": "Anna Frodesiak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Restoration_of_Zhongshan_Road_buildings_in_Bo%27ai_Road_area_-_06.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Interseção de ruas históricas na área Bo'ai em Haikou (dez. 2012)",
+      "caption_pt": "Escala humana das travessas adjacentes às casas de chá Laoba",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Haikou_Arcade_Streets",
@@ -96,13 +167,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 骑楼老街 海口",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%AA%91%E6%A5%BC%E8%80%81%E8%A1%97%20%E6%B5%B7%E5%8F%A3&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acesso livre gratuito; despesas apenas com consumo opcional nas casas de chá laoba e barracas gastronômicas.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: quarteirão histórico Qilou no OSM way/1594869124 (20.0414217, 110.3397013)."
   ],
   "active": true
 }

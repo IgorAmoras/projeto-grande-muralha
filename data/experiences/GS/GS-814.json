@@ -36,8 +36,8 @@
     "Majiayao"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.0669444,
+    "longitude": 103.7719444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Programa indoor excelente em Lanzhou no inverno seco, combinável com o Museu das Tábuas de Escrita de Gansu (GS-005)."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-814-01",
+      "type": "cover",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada moderna do Museu Provincial de Gansu em Qilihe, Lanzhou",
+      "caption_pt": "Principal museu da Rota da Seda chinesa e depositário do original do Cavalo Galopante de Bronze",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-814-02",
+      "type": "gallery",
+      "author": "Laika ac from UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gansu_Provincial_Museum_(23833773151).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gansu_Provincial_Museum_%2823833773151%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Esplanada frontal de acesso e vitrines externas do Museu Provincial de Gansu",
+      "caption_pt": "Sede ampla de três andares a leste da Estação Oeste de Lanzhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-814-03",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gansu_and_the_Silk_Road_(10094248576).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gansu_and_the_Silk_Road_%2810094248576%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Galeria temática da Rota da Seda no Museu Provincial de Gansu",
+      "caption_pt": "Exposição comparativa de trocas euroasiáticas, vidros romanos, moedas sassânidas e terracotas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-814-04",
+      "type": "gallery",
+      "author": "Pieceofmetalwork",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E7%9B%9B%E6%B0%8F%E5%BD%A4%E7%AC%99%E9%BE%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E7%9B%9B%E6%B0%8F%E5%BD%A4%E7%AC%99%E9%BE%99.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Esqueleto de saurópode Mamenchisaurus na ala paleontológica do Museu de Gansu",
+      "caption_pt": "Importante coleção de fósseis mesozoicos da bacia de Lanzhou–Minhe",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.thepaper.cn/",
@@ -99,13 +156,24 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata Q2114104 — Gansu Provincial Museum",
+      "url": "https://www.wikidata.org/wiki/Q2114104",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô de Lanzhou Linha 1 Estação Xizhan Shizi (西站什字 saída A, ~500 m). Reserva 3 dias antes às 9h via WeChat 甘肃省博物馆 selecionando Passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q2114104 (Museu Provincial de Gansu). Conjunto fotográfico 100% distinto da ficha GS-813."
   ],
   "active": true
 }

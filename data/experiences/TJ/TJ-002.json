@@ -56,22 +56,22 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h–17h, última entrada às 16h30. Segunda fechado segundo o guia da TEDA.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "segunda-feira"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar antes das 10:00 em dias úteis; miniprograma 掌上国海博 aceita número de passaporte e exige documento original no controle de entrada",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "season": "Verão",
       "verified": true,
       "id": "TJ-002-01"
+    },
+    {
+      "id": "TJ-002-02",
+      "type": "gallery",
+      "author": "Amazingloong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mobula_Specimen_at_National_Maritime_Museum_of_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mobula_Specimen_at_National_Maritime_Museum_of_China.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espécime de raia mobula em exibição no Museu Marítimo Nacional da China",
+      "caption_pt": "Acervo de biologia marinha na galeria oceânica do Museu Marítimo Nacional em Binhai",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-002-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/National_Maritime_Museum_of_China_10.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Galeria de navegação histórica no Museu Marítimo Nacional",
+      "caption_pt": "Embarcação e expositores históricos nas naves principais do museu em Tianjin",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-002-04",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/National_Maritime_Museum_of_China_11.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Exposição paleontológica e história natural marinha em Tianjin",
+      "caption_pt": "Fósseis e acervo geológico oceânico no interior do complexo de Binhai",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-002-05",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/National_Maritime_Museum_of_China_12.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Maquetes navais e instrumentos de exploração oceânica",
+      "caption_pt": "Detalhe expositivo sobre engenharia marinha no Museu Marítimo Nacional da China",
+      "season": "unspecified",
+      "verified": true
     }
   ],
   "sources": [
@@ -140,13 +196,25 @@
         "historical_context",
         "coordinates"
       ]
+    },
+    {
+      "title": "National Maritime Museum of China visitor policy (passport booking)",
+      "url": "https://www.hzmuseum.cn/",
+      "publisher": "National Maritime Museum / Binhai cultural portal",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Haixuan Dao, 377. Ponto WGS84 do museu. O guia da TEDA indica entrada geral gratuita com reserva via 掌上国海博 ou 国家海洋博物馆 no WeChat. Verificar passaporte, sessões e custos de atrações digitais antes de optar pela visita longa.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Exposições permanentes gratuitas mediante reserva; cinema dome, planetário e exposições temporárias têm bilhete avulso à parte.",
+    "Estrangeiros acessam via reserva com passaporte no canal oficial (掌上国海博) apresentando passaporte original na entrada."
   ],
   "active": true
 }

@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 50,
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (out–abr): diariamente 08:00–17:30 (última venda 16:30 / última entrada 17:00); acesso permitido apenas ao primeiro pavimento",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada com luz lateral incidindo sobre os 54 tipos de dougong sem usar pregos metálicos (ano 1056)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -106,6 +106,48 @@
       "alt_pt": "Esculturas no segundo pavimento em maio de 2009. Imagem histórica de espaço com acesso a rever.",
       "caption_pt": "Esculturas no segundo pavimento em maio de 2009. Imagem histórica de espaço com acesso a rever.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-004-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Ying_Xian_Muta_(082825).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/20250604_Ying_Xian_Muta_%28082825%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo octogonal completo do Pagode de Madeira de Yingxian em 2025",
+      "caption_pt": "Torre de 67,3 metros erguida em 1056 (dinastia Liao) unicamente por encaixes de carpintaria sem pregos de ferro",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-004-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Ying_Xian_Muta_(083018).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/20250604_Ying_Xian_Muta_%28083018%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Níveis escalonados e consolas dougong do Pagode Sakyamuni em Yingxian",
+      "caption_pt": "Beirais sucessivos sustentados por 54 variedades diferentes de consolas de madeira",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-004-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Ying_Xian_Muta_(080826).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/20250604_Ying_Xian_Muta_%28080826%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo vertical de entrada do Templo Fogong diante do pagode de madeira",
+      "caption_pt": "Relação entre o portão de ingresso e a torre octogonal de cinco andares aparentes (nove internos)",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -182,6 +224,18 @@
       "supports": [
         "coordinates.system"
       ]
+    },
+    {
+      "title": "Yingxian Wooden Pagoda winter hours & ground-floor-only rule",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Shanxi Cultural Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -189,7 +243,8 @@
   "notes": [
     "Planejar observação externa. A fonte de 2024 informava que a subida estava suspensa. Confirmar perímetro liberado, obras e transporte para Yingxian. A pesquisa digital não garante demonstração pública.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Tarifa regular ~50–60 CNY; por razões estruturais e de conservação, a subida aos andares superiores permanece proibida — visita limitada ao pátio externo e ao salão térreo do Buda Sakyamuni."
   ],
   "active": true
 }

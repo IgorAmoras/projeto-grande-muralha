@@ -37,8 +37,8 @@
     "casa-de-cha"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.4989842,
+    "longitude": 106.5329914,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-813-01",
+      "type": "cover",
+      "author": "Liming Huang",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASlow_Life_in_A_Tea_House_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Slow_Life_in_A_Tea_House_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ambiente histórico interno de madeira desgastada e claraboia da Casa de Chá Jiaotong em Huangjueping",
+      "caption_pt": "Interior histórico da Casa de Chá Jiaotong em Huangjueping, frequentada por moradores e estudantes de artes · foto: Liming Huang",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,13 +110,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 黄桷坪正街 Huangjueping Main St (node/11193733879 — referência na rua da Casa de Chá)",
+      "url": "https://www.openstreetmap.org/node/11193733879",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 4 Huangjueping Main Street, Jiulongpo (九龙坡区黄桷坪正街4号). Metrô Linha 18 até Sichuan Fine Arts Institute (四川美术学院站, saída 4).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "PRECISÃO GEOGRÁFICA (nível de rua): sem POI próprio da casa de chá no OSM/Wikidata, coordenadas WGS84 (29.4989842, 106.5329914) ancoram-se na rua 黄桷坪正街 (OSM node/11193733879), onde fica o nº 4/20 em Jiulongpo."
   ],
   "active": true
 }

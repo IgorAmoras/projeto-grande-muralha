@@ -36,8 +36,8 @@
     "arquitetura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.1999476,
+    "longitude": 112.9015164,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Luz de fim de tarde e crepúsculo sobre as curvas brancas e o lago é ideal para fotografia arquitetônica."
     ],
     "best_time": "Chegar às 15h30 (museu + arquitetura ao pôr do sol).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-812-01",
+      "type": "cover",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changsha_Meixihu_International_Culture_Art_Centre_202110102.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Changsha_Meixihu_International_Culture_Art_Centre_202110102.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Volumes fluidos em forma de hibisco do Centro Cultural Meixihu (Zaha Hadid Architects), Changsha",
+      "caption_pt": "Complexo monumental às margens do lago Meixihu reunindo grande teatro, teatro menor e museu de arte contemporânea",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-812-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changsha_Meixihu_International_Culture_Art_Centre_202110103.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Changsha_Meixihu_International_Culture_Art_Centre_202110103.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Praça ondulada e passarelas contínuas entre os pavilhões de Meixihu (out. 2021)",
+      "caption_pt": "Geometria paramétrica de revestimento metálico e pré-moldados curvos em Yuelu, Changsha",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-812-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changsha_Meixihu_International_Culture_Art_Centre_202110109.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Changsha_Meixihu_International_Culture_Art_Centre_202110109.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Alas expositivas e transição de praça externa no Centro de Artes Meixihu",
+      "caption_pt": "Relação escultórica do conjunto com o eixo lacustre urbano",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-812-04",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Theatre,_Culture_and_Arts_Center,_picture1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Grand_Theatre%2C_Culture_and_Arts_Center%2C_picture1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada principal curva do Grande Teatro no complexo Meixihu em Changsha (fev. 2017)",
+      "caption_pt": "Registro de fevereiro mostrando a textura dos painéis e beirais dinâmicos",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -96,13 +153,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 梅溪湖国际文化艺术中心 长沙",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%A2%85%E6%BA%AA%E6%B9%96%E5%9B%BD%E9%99%85%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Exteriores e praças 100% gratuitos; exposições internas do Museu de Arte variam de ~58 CNY (exposição avulsa) a ~128 CNY (passe completo).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (梅溪湖国际文化艺术中心: 28.1999476, 112.9015164)."
   ],
   "active": true
 }

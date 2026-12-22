@@ -435,3 +435,17 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
  .ws-pane.right{scroll-margin-top:88px}
  .ws-pane.left{scroll-margin-top:88px}
 }
+
+/* Compact coverage — no individual markers at national scale. */
+#atlas-coverage{position:absolute;top:17%;left:3.5%;display:flex;gap:1.3rem;padding:.6rem 1rem;background:#0a1c24d9;border:1px solid #496b695f;border-radius:7px;pointer-events:none;z-index:1}
+#atlas-coverage[hidden]{display:none}
+#atlas-coverage div{display:grid;gap:2px}
+#atlas-coverage strong{font-size:clamp(16px,2.15cqw,28px);font-weight:600;color:#ffda96;font-variant-numeric:tabular-nums;line-height:1.05}
+#atlas-coverage span{font-size:10px;color:#bdd1cc;white-space:nowrap}
+.effort-panel{display:grid;gap:.45rem;padding:.7rem;border:1px solid #344849;border-radius:7px;background:#14262b;max-width:480px}
+.effort-row{display:grid;grid-template-columns:5.3rem 1fr 1.3rem;gap:.55rem;align-items:center;font-size:.82rem}
+.effort-track{height:6px;background:#293f42;border-radius:8px;overflow:hidden}
+.effort-track i{display:block;height:100%;background:linear-gradient(90deg,#66bca3,#e8c48d);border-radius:8px}
+.effort-panel p{margin:0}
+@container(max-width:800px){#atlas-coverage{top:auto;bottom:13%;left:50%;transform:translateX(-50%);gap:.9rem;padding:.45rem .75rem}#atlas-coverage strong{font-size:19px}}
+@container(max-width:480px){#atlas-coverage{bottom:14%;gap:.55rem;padding:.4rem .55rem}#atlas-coverage strong{font-size:16px}#atlas-coverage span{font-size:9px}}

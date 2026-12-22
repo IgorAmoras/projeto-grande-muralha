@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.15,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -62,20 +62,20 @@
     "closed_days": [
       "Segunda-feira, salvo feriados oficiais."
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã ou tarde de terça a sexta no centro-sul de Dalian (nº 16 Zhongxia Rd, Xigang).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -122,13 +122,28 @@
         "visit.reservation_required",
         "notes"
       ]
+    },
+    {
+      "title": "Dalian Wushu Culture Museum — endereço nº 16 Zhongxia Rd (Xigang), gratuidade e reserva (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10912854",
+      "publisher": "dlwswhbwg.com / Baidu",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Aviso de setembro de 2026 indica gratuidade e dispensa de reserva individual. Grupos devem consultar o museu. Verificar programação independente do teatro. Não há aula experimental confirmada.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Coordenadas preservadas como null: confirmou-se endereço oficial no nº 16 da Zhongxia Road (仲夏路16号), Distrito de Xigang, Dalian — descartados falsos positivos do Nominatim (Museu de Jacarandá em Ganjingzi way/888866419 e ponto em Zhongshan node/12525717001).",
+    "Gratuito com opção de agendamento via WeChat oficial / Meituan ou consulta presencial com passaporte; 0 fotos específicas livres na Wikimedia Commons (excluído museu de Baguazhang de Pequim).",
+    "Tempo estimado no núcleo urbano de Dalian (Distrito Xigang): travel 0.6h ida e volta + waiting 0.15h + dur. min 1.0h = 1.75h."
   ],
   "active": true
 }

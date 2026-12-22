@@ -36,8 +36,8 @@
     "nanquim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.01468611,
+    "longitude": 118.77648611,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,7 +59,9 @@
   "visit": {
     "environment": "mixed",
     "opening_hours": "Museu: ter–dom 09:00–17:00 (última entrada 16:00, fecha segundas); Porta Zhonghua: 08:30–17:00 (noturno 17:00–21:00 nov–mar)",
-    "closed_days": [],
+    "closed_days": [
+      "segunda-feira (apenas Museu da Muralha; Porta Zhonghua aberta diariamente)"
+    ],
     "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
@@ -67,13 +69,13 @@
       "Ano inteiro (no inverno de 2027 coincide com o 41º Festival das Lanternas de Qinhuai)"
     ],
     "best_time": null,
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-817-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/20090613_Nanjing_Zhonghua_Gate_9584.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090613_Nanjing_Zhonghua_Gate_9584.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Barbacã fortificada de três pátios internos da Porta Zhonghua (1366) em Nanquim",
+      "caption_pt": "Conjunto defensivo Ming com quatro portões em série, abóbadas de quartel e rampas de cavalaria em Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-817-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/2004_0928_Nanjing_ZhongHuaGate_HorseRamp2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2004_0928_Nanjing_ZhongHuaGate_HorseRamp2.jpg",
+      "author": "Kanga35 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Rampa larga de pedra destinada à subida direta de cavalaria ao topo da muralha Ming",
+      "caption_pt": "Pista inclinada militar permitindo deslocamento rápido de tropas montadas nas laterais da Porta Zhonghua (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-817-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/20090613_Nanjing_Zhonghua_Gate_9590.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090613_Nanjing_Zhonghua_Gate_9590.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tijolos estampados originais com os nomes dos artesãos e supervisores da era Ming",
+      "caption_pt": "Alvenaria Ming conservando marcas epigráficas de rastreamento de responsabilidade de cada lote de tijolo (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-817-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/20090613_Nanjing_Zhonghua_Gate_9606.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090613_Nanjing_Zhonghua_Gate_9606.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Casamatas abobadadas em tijolo sob a barbacã destinadas à guarnição defensiva",
+      "caption_pt": "Sistema de dezenas de nichos abobadados capazes de abrigar centenas de soldados e armamentos na muralha (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinadaily.com.cn/",
@@ -94,6 +153,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q3274892 — Zhonghua Gate",
+      "url": "https://www.wikidata.org/wiki/Q3274892",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

@@ -36,8 +36,8 @@
     "grande-khingan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.758458,
+    "longitude": 126.623897,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 18.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.0,
+    "waiting": 1.0,
+    "total": 16.0
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-829-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E7%AB%99_2024%E5%B9%B412%E6%9C%884%E6%97%A5.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E5%93%88%E5%B0%94%E6%BB%A8%E7%AB%99_2024%E5%B9%B412%E6%9C%884%E6%97%A5.jpg",
+      "author": "Arplane",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada da Estação Ferroviária de Harbin em manhã de dezembro",
+      "caption_pt": "Ponto de embarque do trem noturno K7041 para Mohe; registro de inverno em 04/12/2024.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-829-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mohe_Railway_Station,_Aug_2019.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mohe_Railway_Station%2C_Aug_2019.jpg",
+      "author": "颜邯",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estação Ferroviária de Mohe na chegada pela cordilheira do Grande Khingan",
+      "caption_pt": "Destino final do trem noturno na cidade mais setentrional da China (Wikidata Q17032631).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-829-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_view_of_Mohe_Railway_Station,_Aug_2019.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Night_view_of_Mohe_Railway_Station%2C_Aug_2019.jpg",
+      "author": "颜邯",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista noturna da Estação Ferroviária de Mohe",
+      "caption_pt": "Terminal ferroviário de passageiros de Mohe em operação noturna.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-829-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:6245_22B_Train_at_Mohe_Railway_Station.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/6245_22B_Train_at_Mohe_Railway_Station.jpg",
+      "author": "Baycrest",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Composição convencional de vagões verdes na Estação de Mohe",
+      "caption_pt": "Material rodante clássico em serviço convencional ferroviário no norte de Heilongjiang.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.klook.com/",
@@ -95,12 +152,44 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q1059254 — Harbin Railway Station (boarding anchor)",
+      "url": "https://www.wikidata.org/wiki/Q1059254",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q17032631 — Mohe Railway Station (arrival terminus)",
+      "url": "https://www.wikidata.org/wiki/Q17032631",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Harbin Railway Station & Mohe Railway Station",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mohe_Railway_Station",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005).",
+    "Geolocalização do ponto de embarque documentado (WGS84, Wikidata Q1059254): Estação Ferroviária de Harbin (45.758458, 126.623897). Estação de desembarque no extremo norte: Mohe Railway Station (Wikidata Q17032631: 52.986944, 122.500833).",
+    "Convenção de tempo: por tratar-se de viagem ferroviária de 15–18 h (que compõe duration_hours), travel=0.0 evita dupla contagem da viagem em si; waiting=1.0h cobre segurança/check-in de passaporte e embarque na estação, resultando em total=16.0h."
   ],
   "active": true
 }

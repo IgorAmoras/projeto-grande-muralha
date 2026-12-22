@@ -35,8 +35,8 @@
     "Jiangnan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.995,
+    "longitude": 120.58111111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Inverno úmido em Shaoxing com excelente iluminação tranquila à noite após as 18:00."
     ],
     "best_time": "Fim de tarde avançando até 20:00 entre terça e domingo com reserva confirmada",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-829-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E9%B2%81%E8%BF%85%E6%95%85%E5%B1%85_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:鲁迅故居_-_panoramio.jpg",
+      "author": "lzcytao",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio residencial histórico da família Zhou (Casa Natal de Lu Xun) em Shaoxing",
+      "caption_pt": "Interior tradicional em pátios sucessivos onde cresceu o escritor Lu Xun no centro de Shaoxing (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-829-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E6%B0%B4%E4%B9%A1%E6%88%8F%E5%8F%B0_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:水乡戏台_-_panoramio.jpg",
+      "author": "stone wu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Palco comunitário sobre o canal no quarteirão histórico da Casa Natal de Lu Xun",
+      "caption_pt": "Teatro tradicional de vila aquática integrado ao conjunto histórico preservado em Yuecheng (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-829-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%E9%B2%81%E8%BF%85%E6%95%85%E9%87%8C_-_panoramio_%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:鲁迅故里_-_panoramio_(1).jpg",
+      "author": "stone wu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Rua em pedra com paredes brancas e telhados escuros no quarteirão Lu Xun Guli",
+      "caption_pt": "Via pedonal histórica preservando tabernas tradicionais e casas ancestrais de Shaoxing (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-829-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Yuecheng%2C_Shaoxing%2C_Zhejiang%2C_China_-_panoramio_%2818%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yuecheng,_Shaoxing,_Zhejiang,_China_-_panoramio_(18).jpg",
+      "author": "song songroov",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Canal e passadiços do entorno imediato de Lu Xun Guli em Shaoxing",
+      "caption_pt": "Ambiente urbano histórico típico das descrições juvenis de Lu Xun em Shaoxing (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -93,12 +150,33 @@
         "cost",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q11173165 — Lu Xun Guli",
+      "url": "https://www.wikidata.org/wiki/Q11173165",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Ideias & China Noturna (G3-B032)."
+    "Campanha Ideias & China Noturna (G3-B032).",
+    "Acervo fotográfico mantido 100% disjunto de ZJ-005 (Museu das Edições Literárias de Lu Xun)."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "rio subterrâneo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.2968673,
+    "longitude": 124.0714867,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.4,
+    "waiting": 0.3,
+    "total": 4.7
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-827-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9C%AC%E6%BA%AA%E6%B0%B4%E6%B4%9E%E6%B4%9E%E5%8F%A3.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E6%9C%AC%E6%BA%AA%E6%B0%B4%E6%B4%9E%E6%B4%9E%E5%8F%A3.jpg",
+      "author": "Unsonique",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Entrada da Caverna Aquática de Benxi em fevereiro cercada de gelo e neve",
+      "caption_pt": "Registro exato de fevereiro (24/02/2009) mostrando neve e névoa na boca cárstica do rio subterrâneo mantido a ~12 °C.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "LN-827-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Benxi_Water_Caves_-_Entrance.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Benxi_Water_Caves_-_Entrance.jpg",
+      "author": "Yoshi Canopus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal rochoso iluminado sobre as águas subterrâneas da Caverna de Benxi",
+      "caption_pt": "Acesso fluvial navegável em rio cárstico contínuo sob o maciço calcário.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-827-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Benxi_Water_Caves_-_By_boat.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Benxi_Water_Caves_-_By_boat.jpg",
+      "author": "Yoshi Canopus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Navegação turística de barco elétrico pelos espeleotemas da Caverna de Benxi",
+      "caption_pt": "Percurso de ~2,8 km em barco elétrico dentro da maior caverna aquática navegável da Ásia.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-827-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Benxi,_Liaoning,_China_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Benxi%2C_Liaoning%2C_China_-_panoramio.jpg",
+      "author": "Chen Zhi",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Estalactites e câmaras calcárias iluminadas na Caverna de Benxi",
+      "caption_pt": "Espeleotemas de dissolução cárstica visitáveis confortavelmente em fevereiro sem congelamento interno.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.lnbenxishuidong.com/",
@@ -94,12 +151,44 @@
         "seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 本溪水洞 (Benxi Water Caves entrance)",
+      "url": "https://www.openstreetmap.org/node/1817660728",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q384072 — Benxi Water Caves",
+      "url": "https://www.wikidata.org/wiki/Q384072",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Benxi Water Caves",
+      "url": "https://commons.wikimedia.org/wiki/Category:Benxi_Water_Caves",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria Geológica & Inverno (G3-B030)."
+    "Campanha Manchúria Geológica & Inverno (G3-B030).",
+    "Geolocalização (WGS84, OSM node/1817660728): entrada da Caverna Aquática de Benxi (本溪水洞; complexo amplo Wikidata Q384072: 41.298017, 124.099666).",
+    "Tempo estimado a partir de Shenyang em bate-volta (trem rápido até Benxi ~30 min + táxi/ônibus ~40 min por trecho até Xiaoshi/Shuishui): travel 2.4h ida e volta + waiting 0.3h embarque nos barcos/carrinho interno + dur. min 2.0h = 4.7h."
   ],
   "active": true
 }

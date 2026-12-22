@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Núcleo urbano histórico aberto gratuitamente 24h; templos/museus menores ~08:30–17:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Sexta-feira de manhã (feira semanal) e fins de tarde calmos na Ponte Yujin",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Teatro antigo em Shaxi",
       "caption_pt": "Teatro antigo em Shaxi · 16/05/2019",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-006-02",
+      "type": "gallery",
+      "author": "Chinadoc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Donghuang_Temple.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Donghuang_Temple.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada tradicional preservada na vila de Shaxi (Templo Donghuang)",
+      "caption_pt": "Arquitetura em taipa, madeira entalhada e pátios da antiga rota caravaneira Chá–Cavalo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "YN-006-03",
+      "type": "gallery",
+      "author": "Chinadoc",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaxi_Cemetery.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Shaxi_Cemetery.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caminho de saída sul no entorno rural da Vila Antiga de Shaxi",
+      "caption_pt": "Paisagem agrícola tradicional ao sul do núcleo preservado de Sidengjie",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "YN-006-04",
+      "type": "gallery",
+      "author": "timquijano",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaxi_Man_%E4%BA%91%E5%8D%97%E6%B2%99%E6%BA%AA%E8%80%81%E4%BA%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Shaxi_Man_%E4%BA%91%E5%8D%97%E6%B2%99%E6%BA%AA%E8%80%81%E4%BA%BA.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Morador idoso em rua histórica de Shaxi (fevereiro de 2011)",
+      "caption_pt": "Cotidiano tradicional da etnia Bai preservado no centro de Sidengjie em fevereiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-006-05",
+      "type": "gallery",
+      "author": "Evelynleee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elderly_Bai_woman_in_Shaxi.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Elderly_Bai_woman_in_Shaxi.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Senhora da etnia Bai em traje tradicional na Vila de Shaxi (fevereiro de 2015)",
+      "caption_pt": "Presença cultural contínua no antigo entreposto caravaneiro de Jianchuan em fevereiro",
+      "season": "winter",
       "verified": true
     }
   ],

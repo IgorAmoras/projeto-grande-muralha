@@ -37,8 +37,8 @@
     "Henan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.96,
+    "longitude": 113.13,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -54,12 +54,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 30,
-    "maximum": 40,
-    "verified_at": "2026-12-21"
+    "maximum": 75,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diariamente, referência 8h às 17h30 (última entrada 17h).",
+    "opening_hours": "Inverno (1 out – 30 abr): diariamente 08:00–17:30 (última entrada 17:00); verão 08:00–18:00",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -67,14 +67,14 @@
     "seasonality": [
       "Inverno frio e seco na planície do Rio Amarelo em fevereiro; verificar horários de demonstrações marciais ao ar livre."
     ],
-    "best_time": "Manhã para observar treinos matinais nas escolas e visitar o museu.",
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil para visitar o Templo Ancestral dos Chen e o Museu do Taijiquan sem ônibus de escolas de fim de semana (tel. 0391-6418677)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,13 +94,36 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q14043552 — Chenjiagou",
+      "url": "https://www.wikidata.org/wiki/Q14043552",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Chenjiagou & China Taijiquan Museum winter hours (08:00-17:30) & tickets",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Wenxian Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso de referência: 30 a 40 CNY (inclui Salão Ancestral e Museu do Taijiquan).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenada WGS84 representativa do vilarejo histórico de Chenjiagou (Wikidata Q14043552: 34.96, 113.13; subdistrito OSM Chengou: 34.9404600, 113.1416010) — sem POI isolado mapeado apenas para o edifício do museu.",
+    "Nenhuma fotografia verificada livre de Chenjiagou no Wikimedia Commons (resultados homônimos referiam-se a estação em Shanxi ou exibições fora de Wenxian). Tarifa adulto típica 30–75 CNY conforme conjunto/temporada."
   ],
   "active": true
 }

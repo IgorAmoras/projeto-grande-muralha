@@ -35,8 +35,8 @@
     "Xangai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2357249,
+    "longitude": 121.4673669,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 2.25
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.2,
+    "total": 1.6
   },
   "cost": {
     "currency": "CNY",
@@ -61,7 +61,7 @@
     "closed_days": [
       "Segunda-feira (exceto feriados)"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-847-01",
+      "type": "cover",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_20250505-1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Former_Foreign_YMCA_Building_20250505-1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada histórica do Edifício dos Esportes de Xangai (antiga YMCA Estrangeira de 1928) na Rua Nanjing Oeste.",
+      "caption_pt": "Antigo edifício da Foreign YMCA (1928), hoje sede do Museu do Esporte de Xangai em frente ao Parque do Povo.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-847-02",
+      "type": "gallery",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_20250505-2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Former_Foreign_YMCA_Building_20250505-2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista externa ampla da fachada do Museu do Esporte de Xangai na Rua Nanjing Oeste, nº 150.",
+      "caption_pt": "Perspectiva de rua do conjunto histórico onde fica a exposição permanente do Museu do Esporte.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-847-03",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Former_Foreign_YMCA_Building.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Elevação frontal histórica do Edifício dos Esportes de Xangai no inverno.",
+      "caption_pt": "Fachada neotradicional de tijolos e cantaria junto à Praça do Povo.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-847-04",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Foreign_YMCA_Building_1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Former_Foreign_YMCA_Building_1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe arquitetônico da fachada de tijolo aparente e pedra do antigo edifício da YMCA.",
+      "caption_pt": "Detalhe estrutural da fachada histórica tombada em Huangpu.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://sh.bendibao.com/",
@@ -95,12 +152,36 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Shanghai Sports Building / Former Foreign YMCA (way/369342565)",
+      "url": "https://www.openstreetmap.org/way/369342565",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Guia de reserva oficial e horários — Shanghai Sports Museum (Bendibao)",
+      "url": "https://sh.bendibao.com/",
+      "publisher": "Shanghai Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Marcial (G3-B015). Também documenta que a antiga sede da Jingwu na Sichuan North Rd 1702 em Hongkou atua como centro interno/patrimonial sujeito a manutenção variável."
+    "Campanha A China Marcial (G3-B015). Também documenta que a antiga sede da Jingwu na Sichuan North Rd 1702 em Hongkou atua como centro interno/patrimonial sujeito a manutenção variável.",
+    "[Geolocalização] Ponto exato do Shanghai Sports Building (上海体育大厦 / antiga Foreign YMCA Building, 150 Nanjing West Rd) via OpenStreetMap way/369342565 (WGS84).",
+    "[Reserva/Estrangeiros] Consulta em dez/2026 aponta que o Museu do Esporte utiliza reserva nominal gratuita pelo serviço oficial no WeChat ('上海体育' -> '上海体育博物馆在线服务'); visitantes com passaporte que encontrarem bloqueio no mini-programa devem solicitar registro presencial no balcão de recepção portando passaporte físico original.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta desde a Praça do Povo / Linha 1-2-8 (Estação People's Square a ~5 min a pé); espera estimada de ~0,2h (triagem/registro no hall). Total = 0,4 + 0,2 + 1,0 (mínimo) = 1,6h."
   ],
   "active": true
 }

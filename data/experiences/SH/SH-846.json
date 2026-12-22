@@ -36,8 +36,8 @@
     "Xangai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.240208,
+    "longitude": 121.491841,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.2,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-846-img-01",
+      "type": "cover",
+      "author": "Simon Wade",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Art_Pudong_from_the_Bund.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Museum_of_Art_Pudong_from_the_Bund.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Museu de Arte de Pudong (MAP) na margem leste do Huangpu visto do Bund",
+      "caption_pt": "Obra de Jean Nouvel na orla de Lujiazui com vista privilegiada para o Bund.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-846-img-02",
+      "type": "gallery",
+      "author": "中文維基百科20021024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Art_Pudong.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Museum_of_Art_Pudong.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em granito e grandes janelões do Salão dos Espelhos no Museu de Arte de Pudong",
+      "caption_pt": "Janelões espelhados que emolduram o horizonte noturno do Bund no MAP.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-846-img-03",
+      "type": "gallery",
+      "author": "Simon Wade",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rooftop_Museum_of_Art_Pudong.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rooftop_Museum_of_Art_Pudong.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Terraço panorâmico no topo do Museu de Arte de Pudong voltado ao Rio Huangpu",
+      "caption_pt": "Mirante da cobertura do MAP sobre o Bund e os arranha-céus de Lujiazui.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-846-img-04",
+      "type": "gallery",
+      "author": "Lt2818",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%A6%E4%B8%9C%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/%E6%B5%A6%E4%B8%9C%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista aérea do conjunto arquitetônico do MAP na extremidade da Av. Binjiang",
+      "caption_pt": "Implantação do Museu de Arte de Pudong diante do parque ribeirinho de Lujiazui.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.museumofartpd.org.cn/",
@@ -94,12 +151,36 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Museum of Art Pudong (Q109260108) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q109260108",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museum of Art Pudong — official hours & tickets",
+      "url": "https://www.museumofartpd.org.cn/",
+      "publisher": "Museum of Art Pudong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha China Noturna (G3-B014). Valores oscilam entre 80 e 280 CNY segundo a temporada de exposições especiais vigentes."
+    "Campanha China Noturna (G3-B014). Valores oscilam entre 80 e 280 CNY segundo a temporada de exposições especiais vigentes.",
+    "Aberto diariamente 10:00–21:00 (última entrada 20:00); ingresso noturno com desconto após 17:00 (~80 CNY dia útil / 120 CNY fim de semana; diurno 100–200 CNY) comprável via Trip.com com passaporte. Sem fotos internas do Salão dos Espelhos no Commons até 2026-12-21.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 2/14 Lujiazui); waiting=0.2h; total=3.3h sobre recommended=2.5h."
   ],
   "active": true
 }

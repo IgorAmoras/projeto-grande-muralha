@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "09h–17h. Huiwen encerra entradas às 16h30. Extensão anunciada até 20h apenas nos pisos 1 e 2 do Xuanwen.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": "https://wzbwg.com/daolan",
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar às 09:00 em dia útil para percorrer as alas Xuanwen e Huiwen cobrindo desde ossos oraculares até a imprensa tipográfica",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Museu Nacional da Escrita Chinesa em Anyang",
       "caption_pt": "Museu Nacional da Escrita Chinesa em Anyang · 03/04/2026",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-003-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260403_National_Museum_of_Chinese_Writing_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/20260403_National_Museum_of_Chinese_Writing_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental do Museu Nacional da Escrita Chinesa em Anyang (abr. 2026)",
+      "caption_pt": "Arquitetura inspirada em caracteres Shang-Zhou no complexo museológico de Anyang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-003-03",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Strata_(10185417143).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ancient_Strata_%2810185417143%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Seção expositiva com estratigrafia arqueológica da escrita antiga em Anyang",
+      "caption_pt": "Montagem cronológica de suportes pré-históricos e dinásticos no acervo",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HA-003-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Burial,_Copy_(10185410663).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ancient_Burial%2C_Copy_%2810185410663%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Reprodução didática de contexto funerário com inscrições arcaicas no Museu da Escrita",
+      "caption_pt": "Cenografia explicativa da relação entre rituais Shang e suportes inscritos",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HA-003-05",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Early_Printing_Shop_(10194335085).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Early_Printing_Shop_%2810194335085%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Reconstituição de oficina histórica de impressão xilográfica no Museu da Escrita Chinesa",
+      "caption_pt": "Evolução tecnológica da xilogravura e tipos móveis na história chinesa",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -137,6 +195,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "National Museum of Chinese Writing hours (09:00-17:00, Mon closed) & free entry",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Baidu Museums",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",

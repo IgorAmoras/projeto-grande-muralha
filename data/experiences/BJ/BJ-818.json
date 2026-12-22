@@ -35,8 +35,8 @@
     "Chaoyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.04141,
+    "longitude": 116.49363,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.2,
+    "waiting": 0.15,
+    "total": 4.35
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,13 +97,26 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q56272907",
+      "title": "Red Brick Art Museum (Q56272907) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: Hegezhuang, Cuigezhuang, Chaoyang (朝阳区崔各庄乡何各庄村顺白路). Tarifa de referência: 120 a 150 CNY conforme exposição em cartaz.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Metrô Linha 15 até Maquanying (马泉营站, saída B) + ~100 m a oeste na Shunbai Road (ou táxi curto). Sem exigência estrita de reserva prévia para estrangeiros (bilheteria local com passaporte físico).",
+    "Sem fotografias livres no Wikimedia Commons até a auditoria de 2026-12-21.",
+    "Tempo estimado (time_hours): travel=1.2h (ida e volta metrô Linha 15 a partir do centro); waiting=0.15h; total=4.35h sobre recommended=3h."
   ],
   "active": true
 }

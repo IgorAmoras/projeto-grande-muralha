@@ -36,8 +36,8 @@
     "termodinamica-antiga"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.00722222,
+    "longitude": 113.07222222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.8,
+    "waiting": 0.15,
+    "total": 3.95
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-827-01",
+      "type": "cover",
+      "author": "Pkkj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%A3%8E%E5%8F%A4%E7%81%B6%E3%80%81%E9%AB%98%E7%81%B6%E9%99%B6%E7%AA%91%E5%85%A8%E8%B2%8C.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%8D%97%E9%A3%8E%E5%8F%A4%E7%81%B6%E3%80%81%E9%AB%98%E7%81%B6%E9%99%B6%E7%AA%91%E5%85%A8%E8%B2%8C.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista completa em aclive dos fornos-dragão históricos Nanfeng e Gaozao cobertos em telha em Shiwan, Foshan.",
+      "caption_pt": "Forno-dragão Nanfeng (século XVI, dinastia Ming) acompanhando a encosta para tirar proveito da tiragem térmica natural.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-827-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251122_Nanfeng_Zao_(165917).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/20251122_Nanfeng_Zao_%28165917%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo em alvenaria refratária e bocas de alimentação laterais do forno-dragão de Shiwan.",
+      "caption_pt": "Câmara tubular e chaminé do forno cerâmico ainda aceso após quinhentos anos.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-827-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251122_Nanfeng_Zao_(172509).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/20251122_Nanfeng_Zao_%28172509%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Becos tradicionais revestidos com restos cerâmicos e ateliês de olarias na vila de Shiwan.",
+      "caption_pt": "Viela dos oleiros em Shiwan combinando reciclagem de refratários e oficinas ativas.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-827-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanfeng_Kiln_39106-Foshan_(49042365608).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Nanfeng_Kiln_39106-Foshan_%2849042365608%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pátio cultural e exposições cerâmicas internas na zona do Forno Antigo Nanfeng.",
+      "caption_pt": "Área de oficinas, vitrines históricas e estatuária esmaltada de Shiwan.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.fsnfgz.cn/",
@@ -94,12 +151,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata · Nanfeng Kiln (Q2279585)",
+      "url": "https://www.wikidata.org/wiki/Q2279585",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-083 promovido em G2-B37. Ingresso adulto 25 CNY (meia 12,5 CNY); oficinas DIY cobradas à parte."
+    "Candidato D-G2-083 promovido em G2-B37. Ingresso adulto 25 CNY (meia 12,5 CNY); oficinas DIY cobradas à parte.",
+    "[Geolocalização] Ponto exato do Antigo Forno Nanfeng em Shiwan, Chancheng, Foshan via Wikidata Q2279585 (WGS84).",
+    "[Tempo] Deslocamento de ~1,8h ida e volta via Metrô Foshan Linha 2 (Estação Shiwan Saída D) desde Guangzhou; bilheteria (~25 CNY) rápida (~0,15h). Total = 1,8 + 0,15 + 2,0 (mínimo) = 3,95h."
   ],
   "active": true
 }

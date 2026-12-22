@@ -1,0 +1,1185 @@
+{
+  "batch_id": "G4-B003",
+  "region_id": "BJ",
+  "description": "Enriquecimento Pequim Lote 1: BJ-001..BJ-008 e BJ-810..BJ-817 (WGS84, Wikimedia Commons, operacao fev/2027, custos, tempo total, esforco e sobreposicoes).",
+  "updates": [
+    {
+      "id": "BJ-001",
+      "coordinates": {
+        "latitude": 39.9125,
+        "longitude": 116.391111,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.75,
+        "total": 6.25
+      },
+      "visit": {
+        "best_time": "Terça a quinta às 08h30 na abertura pela Porta Meridional (午门), evitando o pico do Ano-Novo Lunar (07–13/02/2027) e feriados."
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-001-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/20200110_Meridian_Gate-1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20200110_Meridian_Gate-1.jpg",
+          "author": "Balon Greyjoy",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada da Porta Meridional (Wumen), entrada principal da Cidade Proibida em janeiro de 2020",
+          "caption_pt": "Porta Meridional (午门), única entrada de visitantes da Cidade Proibida (10/01/2020)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-001-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hall_of_Supreme_Harmony_%2820241127120000%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Supreme_Harmony_(20241127120000).jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão da Harmonia Suprema e pátio cerimonial da Cidade Proibida em novembro de 2024",
+          "caption_pt": "Salão da Harmonia Suprema (太和殿) no eixo cerimonial imperial (27/11/2024)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-001-04",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E9%9B%AA%E4%B8%AD%E7%B4%AB%E7%A6%81%E5%9F%8E_01.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B8%AD%E7%B4%AB%E7%A6%81%E5%9F%8E_01.jpg",
+          "author": "shizhao",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Telhados e pátios da Cidade Proibida cobertos de neve em janeiro de 2010",
+          "caption_pt": "Atmosfera de inverno sob neve nos pátios da Cidade Proibida (03/01/2010)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-001-05",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Forbidden_City_Beijing_Shenwumen_Gate.JPG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Forbidden_City_Beijing_Shenwumen_Gate.JPG",
+          "author": "user:kallgan",
+          "license": "CC BY-SA 3.0",
+          "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "alt_pt": "Porta da Bravura Divina (Shenwumen), saída norte da Cidade Proibida",
+          "caption_pt": "Porta da Bravura Divina (神武门), saída norte do complexo",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1140102",
+          "title": "Meridian Gate (Q1140102) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84 posicionada na Porta Meridional (午门, 39.9125, 116.391111), única entrada oficial de visitantes; centro do complexo em 39.915556, 116.390833 (Q2047427).",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta de metrô Linha 1 a partir do centro de Pequim até Tiananmen East/West + caminhada ao controle da Porta Meridional); waiting=0.75h (triagem de segurança, conferência de passaporte e fila na janela de 20h00 de liberação com 7 dias de antecedência); total=6.25h com base em duration_hours.recommended=5h."
+      ]
+    },
+    {
+      "id": "BJ-002",
+      "coordinates": {
+        "latitude": 39.91823,
+        "longitude": 116.39284,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0,
+        "waiting": 0.15,
+        "total": 1.15
+      },
+      "visit": {
+        "opening_hours": "Novembro a março: 08h30–16h30 (última entrada específica na Galeria dos Relógios às 15h40).",
+        "closed_days": ["Segunda-feira, salvo exceções do calendário"],
+        "reservation_required": true,
+        "reservation_url": "https://bookingticket.dpm.org.cn/",
+        "foreign_visitor_access": "allowed",
+        "best_time": "Logo após percorrer o eixo central (manhã), antes do encerramento de entrada às 15h40 no inverno."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-002-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E5%8C%97%E4%BA%AC%E6%95%85%E5%AE%AB8.JPG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E6%95%85%E5%AE%AB8.JPG",
+          "author": "蒋亦炯",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Interior do Salão Fengxiandian que abriga a Galeria dos Relógios na Cidade Proibida",
+          "caption_pt": "Interior de Fengxiandian (奉先殿), sede da Galeria dos Relógios",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "BJ-002-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/20090528_Beijing_Forbidden_City_water_clock_7939.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20090528_Beijing_Forbidden_City_water_clock_7939.jpg",
+          "author": "Jakub Hałun",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Clepsidra de bronze da dinastia Qing exposta na Galeria dos Relógios",
+          "caption_pt": "Relógio hidráulico (clepsidra) Qing exposto em Fengxiandian",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-002-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Antique_balloon_clock%2C_Forbidden_City%2C_Beijing%2C_China_%281386774402%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Antique_balloon_clock,_Forbidden_City,_Beijing,_China_(1386774402).jpg",
+          "author": "Cory Doctorow from London, UK",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Relógio mecânico em forma de balão do acervo da Galeria dos Relógios da Cidade Proibida",
+          "caption_pt": "Relógio-autômato ornamental da coleção imperial Qing",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q15905695",
+          "title": "Hall of Ancestral Worship (Fengxiandian, Q15905695) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84 em Fengxiandian (奉先殿, Q15905695), pavilhão que abriga a Galeria dos Relógios dentro de BJ-001.",
+        "Tempo estimado (time_hours): travel=0h (subexperiência interna a BJ-001, sem deslocamento externo adicional); waiting=0.15h (controle de ingresso adicional de 10 CNY na entrada de Fengxiandian); total=1.15h sobre recommended=1h."
+      ]
+    },
+    {
+      "id": "BJ-003",
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.2,
+        "total": 2.6
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "best_time": "Segunda-feira pela manhã (quando a maioria dos museus de Pequim fecha, já que o Observatório fecha às terças) ou dia útil claro para fotografar os instrumentos de bronze no terraço."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "notes": [
+        "Ingresso adulto regular confirmado em 20 CNY (meia 10 CNY); reserva via canal do Planetário de Pequim (bjp.org.cn).",
+        "Tempo estimado (time_hours): travel=0.4h (ida e volta de metrô Linha 1/2 até Jianguomen saída C a partir do centro); waiting=0.2h (verificação de passaporte/reserva na bilheteria); total=2.6h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "BJ-004",
+      "coordinates": {
+        "latitude": 39.7419,
+        "longitude": 116.325,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.3,
+        "waiting": 0.2,
+        "total": 4.0
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo, 09h00–17h00 (última entrada 16h00).",
+        "closed_days": ["Segunda-feira, salvo feriados nacionais"],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta pela manhã para percorrer com calma o salão subterrâneo de máquinas gráficas."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "BJ-004-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/China_Printing_Museum_%2820230224105034%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Printing_Museum_(20230224105034).jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada externa do Museu Chinês da Impressão em Daxing em fevereiro de 2023",
+          "caption_pt": "Fachada principal do Museu Chinês da Impressão no inverno (24/02/2023)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-004-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Beijing_printing_museum.wooden_movable_types.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_printing_museum.wooden_movable_types.jpg",
+          "author": "Popolon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Tipos móveis tradicionais de madeira expostos no Museu Chinês da Impressão",
+          "caption_pt": "Conjunto de tipos móveis de madeira no acervo permanente (28/04/2015)",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q9384146",
+          "title": "China Printing Museum (Q9384146) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Entrada gratuita; reserva recomendada via miniprograma WeChat 中国印刷博物馆 ou registro presencial com passaporte físico na recepção (Linha 4 do metrô até Qingyuan Road / 清源路站, saída A, 100–200 m).",
+        "Tempo estimado (time_hours): travel=1.3h (ida e volta pela Linha 4 a partir do centro de Pequim até Qingyuan Road, Daxing); waiting=0.2h (registro de passaporte e segurança); total=4.0h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "BJ-005",
+      "coordinates": {
+        "latitude": 39.9963,
+        "longitude": 116.5103,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.1,
+        "waiting": 0.2,
+        "total": 4.3
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta pela manhã para fotografar as oito vias de locomotivas sem aglomeração."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-005-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/ChinaRailwayMuseum-The_locomotive_exhibition_hall.JPG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:ChinaRailwayMuseum-The_locomotive_exhibition_hall.JPG",
+          "author": "我爱波音哈",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Vista panorâmica interna do galpão de locomotivas do Museu Ferroviário Dongjiao em fevereiro de 2013",
+          "caption_pt": "Nave central das oito linhas de exposição em Dongjiao (08/02/2013)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-005-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railway_Museum_October_7%2C_2011.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railway_Museum_October_7,_2011.jpg",
+          "author": "颐园新居",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Locomotivas a vapor históricas alinhadas nos trilhos internos do Museu Ferroviário Dongjiao",
+          "caption_pt": "Fileira de locomotivas a vapor preservadas no galpão de Dongjiao (07/10/2011)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-005-04",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/China_Star_EMU_in_China_Railway_Museum.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Star_EMU_in_China_Railway_Museum.jpg",
+          "author": "Wuchernchau",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Trem de alta velocidade experimental China Star (DJJ2) preservado no Museu Ferroviário Dongjiao",
+          "caption_pt": "Composição experimental de alta velocidade China Star (DJJ2) em Dongjiao (15/07/2018)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1074280",
+          "title": "China Railway Museum (Q1074280) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Compra presencial na bilheteria aceita passaporte estrangeiro físico (20 CNY; sem necessidade estrita de reserva prévia em dias úteis).",
+        "Tempo estimado (time_hours): travel=1.1h (ida e volta de metrô Linha 14 até Jiangtai + táxi/ônibus até Nanchun Rd a partir do centro); waiting=0.2h (bilheteria e segurança); total=4.3h sobre recommended=3h. Próximo a BJ-811 (Museu do Cinema)."
+      ]
+    },
+    {
+      "id": "BJ-006",
+      "coordinates": {
+        "latitude": 39.89841,
+        "longitude": 116.39414,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.3,
+        "total": 2.2
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta pela manhã, evitando picos de controle de segurança na Praça Tiananmen."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "BJ-006-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/China_Railway_Museum%2C_Zhengyangmen_%2820220415175928%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railway_Museum,_Zhengyangmen_(20220415175928).jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada histórica da antiga Estação Leste de Zhengyangmen, hoje Museu Ferroviário",
+          "caption_pt": "Edifício histórico da antiga Estação Leste de Zhengyangmen (15/04/2022)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-006-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/20251026_China_Railway_Museum%2C_Zhengyangmen.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20251026_China_Railway_Museum,_Zhengyangmen.jpg",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista de rua do Museu Ferroviário de Zhengyangmen em outubro de 2025",
+          "caption_pt": "Museu Ferroviário Zhengyangmen em Qianmen (26/10/2025)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-006-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Beijing_Railway_Museum_interior.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Museum_interior.jpg",
+          "author": "Reinhard Dietrich",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Salão expositivo interno com maquetes ferroviárias na unidade Zhengyangmen",
+          "caption_pt": "Galeria expositiva interna da unidade Zhengyangmen (07/2013)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q11123621",
+          "title": "China Railway Museum Zhengyangmen Hall (Q11123621) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Entrada geral gratuita; simuladores/atrações internas especiais podem cobrar taxa à parte (até ~20 CNY). Levar passaporte físico para registro manual caso o miniprograma WeChat apresente restrição e para os controles de segurança do eixo Qianmen/Tiananmen.",
+        "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 2/8 Qianmen a partir do centro); waiting=0.3h (controle de segurança no perímetro de Tiananmen/Qianmen + registro de passaporte); total=2.2h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "BJ-007",
+      "coordinates": {
+        "latitude": 39.890031,
+        "longitude": 116.379397,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.25,
+        "total": 2.65
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "restricted",
+        "best_time": "Somente mediante agendamento institucional/grupal prévio confirmado por telefone."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q10902453",
+          "title": "Beijing Telecommunications Museum (Q10902453) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%80%9A%E4%BF%A1%E7%94%B5%E4%BF%A1%E5%8D%9A%E7%89%A9%E9%A6%86",
+          "title": "北京通信电信博物馆 — Wikipedia (zh)",
+          "publisher": "Wikipedia",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates", "visit"]
+        }
+      ],
+      "notes": [
+        "ALERTA DE ACESSO (auditoria dez/2026): esta unidade em Luomashi Dajie 9 (Xicheng, China Unicom) NÃO opera com entrada avulsa para visitantes individuais (不面向社会散客自由开放); o acesso exige agendamento direcionado/grupal ou autorização prévia com a Sociedade de Comunicações de Pequim / operadora.",
+        "Não confundir com o Museu de Telecomunicações da China (中国电信博物馆, Xueyuan Road 42, Haidian), que funciona em regime aberto gratuito de terça a domingo (09h–17h) com documento original.",
+        "Sem fotografias livres no Wikimedia Commons até a auditoria de 2026-12-21.",
+        "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 4/7 Caishikou a partir do centro); waiting=0.25h (credenciamento em recepção corporativa caso aprovado); total=2.65h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "BJ-008",
+      "coordinates": {
+        "latitude": 39.876847,
+        "longitude": 116.386228,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.25,
+        "total": 3.25
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 15,
+        "maximum": 15,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo, 09h00–17h00 (última entrada 16h30).",
+        "closed_days": ["Segunda-feira, exceto feriados nacionais"],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta pela manhã para estudar os tetos em caixotão (zaojing) e os pátios de Xiannongtan."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-008-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E5%8C%97%E4%BA%AC%E5%85%88%E5%86%9C%E5%9D%9B%E5%A4%AA%E5%B2%81%E6%AE%BF2021.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%85%88%E5%86%9C%E5%9D%9B%E5%A4%AA%E5%B2%81%E6%AE%BF2021.jpg",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada do Salão Taisui em Xiannongtan, sede do Museu de Arquitetura Antiga de Pequim",
+          "caption_pt": "Salão Taisui (太岁殿) em Xiannongtan, galeria principal do museu (12/05/2021)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-008-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Xiannongtan_pic_1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Xiannongtan_pic_1.jpg",
+          "author": "Peiyu Liu",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Pátio e pavilhões de madeira tradicionais do complexo Xiannongtan",
+          "caption_pt": "Pátio ritual de Xiannongtan (13/03/2009)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-008-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Temple_of_Agriculture_-_54790695932.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Agriculture_-_54790695932.jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Detalhe arquitetônico e carpintaria tradicional no Altar da Agricultura",
+          "caption_pt": "Estrutura de madeira e pátio de Xiannongtan (17/09/2024)",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q341718",
+          "title": "Xiannongtan / Beijing Ancient Architecture Museum (Q341718) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Ingresso adulto regular: 15 CNY (meia 8 CNY). Reserva nominal via WeChat oficial ou plataformas internacionais (Trip.com/Klook) com passaporte físico obrigatório na entrada.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 8 até Tianqiao + caminhada); waiting=0.25h (conferência de reserva/passaporte); total=3.25h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "BJ-810",
+      "coordinates": {
+        "latitude": 39.907669,
+        "longitude": 116.317722,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.4,
+        "total": 4.9
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "images": [
+        {
+          "id": "BJ-810-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Military_Museum_of_the_Chinese_People%27s_Revolution_201709.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Military_Museum_of_the_Chinese_People%27s_Revolution_201709.jpg",
+          "author": "Tyg728",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada monumental renovada do Museu Militar da Revolução Popular Chinesa",
+          "caption_pt": "Fachada monumental de 1959 após a reforma (19/09/2017)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-810-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/2019_Chinese_People%27s_Revolutionary_Military_Museum.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chinese_People%27s_Revolutionary_Military_Museum.jpg",
+          "author": "Wcr1993",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista ampla da esplanada do Museu Militar no inverno de dezembro de 2019",
+          "caption_pt": "Esplanada e fachada do Museu Militar no inverno (30/12/2019)",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1789184",
+          "title": "Military Museum of the Chinese People's Revolution (Q1789184) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Acesso direto pela Estação Military Museum (军事博物馆站, Linhas 1 e 9, saída B). Sem venda/emissão no dia no portão.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 1 a partir do centro); waiting=0.4h (fila de segurança e conferência do passaporte no Portão Sul); total=4.9h sobre recommended=4h."
+      ]
+    },
+    {
+      "id": "BJ-811",
+      "coordinates": {
+        "latitude": 39.9951,
+        "longitude": 116.514931,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.1,
+        "waiting": 0.25,
+        "total": 4.85
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-811-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/China_National_Film_Museum_%2820240808162205%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_(20240808162205).jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Arquitetura contemporânea externa do Museu Nacional do Cinema da China em Chaoyang",
+          "caption_pt": "Fachada contemporânea do Museu Nacional do Cinema (08/08/2024)",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "BJ-811-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/China_National_Film_Museum_1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_1.jpg",
+          "author": "H2v5o68z",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Praça de acesso e fachada vermelha e preta do Museu Nacional do Cinema",
+          "caption_pt": "Acesso frontal do Museu Nacional do Cinema (28/06/2025)",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "BJ-811-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/China_National_Film_Museum_20230407_01.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_20230407_01.jpg",
+          "author": "Steven Sun",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista externa do edifício do Museu Nacional do Cinema na primavera de 2023",
+          "caption_pt": "Conjunto arquitetônico em Chaoyang (07/04/2023)",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q5099799",
+          "title": "China National Film Museum (Q5099799) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "ATENÇÃO DE CATÁLOGO: BJ-811 e BJ-876 referem-se à mesma instituição (中国电影博物馆); evitar dupla contagem de tempo/custo em itinerários.",
+        "Não há estação de metrô na porta: ir até Cuigezhuang (Linha 15) + ônibus 专116 ou Jiangtai/Wangjing South (Linha 14) + táxi/Didi (10–15 min). Fica próximo a BJ-005.",
+        "Tempo estimado (time_hours): travel=1.1h (ida e volta do centro via metrô + táxi/ônibus); waiting=0.25h (conferência de reserva/passaporte e raio-X); total=4.85h sobre recommended=3.5h."
+      ]
+    },
+    {
+      "id": "BJ-812",
+      "coordinates": {
+        "latitude": 39.94283,
+        "longitude": 116.31742,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.25,
+        "total": 3.85
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-812-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/North_wing_of_the_National_Library_of_China_%2820230318082607%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:North_wing_of_the_National_Library_of_China_(20230318082607).jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada contemporânea em vidro e aço da Sede Norte da Biblioteca Nacional da China",
+          "caption_pt": "Sede Norte da Biblioteca Nacional da China em Haidian (18/03/2023)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-812-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/National_Library_of_China_-_Beijing_-_2013_%2816359392581%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:National_Library_of_China_-_Beijing_-_2013_(16359392581).jpg",
+          "author": "IQRemix from Canada",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Complexo principal da Biblioteca Nacional da China em Pequim",
+          "caption_pt": "Vista externa do complexo principal em Haidian (12/05/2013)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-812-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/National_Library_Beijing_China.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:National_Library_Beijing_China.jpg",
+          "author": "Shanghai.Dennis",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Edifício histórico de 1931 da Biblioteca Nacional na Rua Wenjin",
+          "caption_pt": "Edifício histórico de 1931 (atual filial de Livros Antigos em Wenjin St, 15/10/2008)",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q732353",
+          "title": "National Library of China (Q732353) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linhas 4/9/16 até National Library a partir do centro); waiting=0.25h (registro de passaporte no canal manual e segurança); total=3.85h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "BJ-813",
+      "coordinates": {
+        "latitude": 39.945183,
+        "longitude": 116.408299,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.45,
+        "waiting": 0.15,
+        "total": 3.1
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-813-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/BeijingConfuciusTemple2.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:BeijingConfuciusTemple2.jpg",
+          "author": "LuxTonnerre",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Pátio principal e Salão Dachengdian do Templo de Confúcio de Pequim",
+          "caption_pt": "Salão Dachengdian no Templo de Confúcio de Pequim (29/06/2008)",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "BJ-813-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Guozijian_building_1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guozijian_building_1.jpg",
+          "author": "Peiyu Liu",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Pavilhão Biyong cercado por canal circular na Academia Imperial Guozijian",
+          "caption_pt": "Pavilhão Biyong (辟雍) no Guozijian (16/03/2009)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-813-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Beijing_Confucius_Temple_2009-07-03_16-18-40_DSC-H2_DSC06609_%2846306706965%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Confucius_Temple_2009-07-03_16-18-40_DSC-H2_DSC06609_(46306706965).jpg",
+          "author": "Miguel Discart & Kiri Karma",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Pátios e estelas históricas no conjunto Templo de Confúcio e Guozijian",
+          "caption_pt": "Arquitetura e estelas históricas no pátio do Templo de Confúcio (03/07/2009)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q1064580",
+          "title": "Beijing Temple of Confucius (Q1064580) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84 na entrada do Templo de Confúcio (Q1064580); pavilhão adjacente do Guozijian em 39.9455, 116.407 (Q718582).",
+        "Tempo estimado (time_hours): travel=0.45h (ida e volta metrô Linhas 2/5 até Yonghegong saída G + caminhada na Rua Guozijian); waiting=0.15h (bilheteria com passaporte); total=3.1h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "BJ-814",
+      "coordinates": {
+        "latitude": 39.951389,
+        "longitude": 116.409722,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.45,
+        "waiting": 0.4,
+        "total": 3.85
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-814-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Temple_of_Earth_temple_fair_1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Earth_temple_fair_1.jpg",
+          "author": "storyvillegirl",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Lanternas vermelhas de inverno durante a Feira do Templo de Ano-Novo Chinês em Ditan",
+          "caption_pt": "Lanternas festivas de inverno na Feira do Templo de Ditan (31/01/2009)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-814-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%8C%97%E4%BA%AC2006%E6%98%A5%E8%8A%82%E5%9C%B0%E5%9D%9B%E5%BA%99%E4%BC%9A_-_%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC2006%E6%98%A5%E8%8A%82%E5%9C%B0%E5%9D%9B%E5%BA%99%E4%BC%9A_-_%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+          "author": "Tiger@西北",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Multidão entrando no Parque Ditan durante a feira de Festival da Primavera de 2006",
+          "caption_pt": "Entrada e fluxo de visitantes na feira de Ano-Novo Lunar de Ditan (29/01/2006)",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "BJ-814-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Erdaltar_01.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Erdaltar_01.jpg",
+          "author": "Leeluv",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Altar quadrado de mármore Fangzetan no centro do Parque Ditan",
+          "caption_pt": "Altar da Terra (Fangzetan, dinastia Ming) no interior do parque (14/06/2011)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q615178",
+          "title": "Temple of Earth / Ditan Park (Q615178) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Fora dos dias da feira de Ano-Novo Lunar, o Parque Ditan abre diariamente (nov–abr 06h00–20h30) por 2 CNY (+5 CNY para o altar interno Fangze).",
+        "Tempo estimado (time_hours): travel=0.45h (ida e volta metrô Linhas 2/5 até Yonghegong saída A); waiting=0.4h (fila de acesso e controle na feira de Ano-Novo Lunar); total=3.85h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "BJ-815",
+      "coordinates": {
+        "latitude": 39.93625,
+        "longitude": 116.327778,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.2,
+        "total": 3.3
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "BJ-815-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Paleozoological_Museum_of_China.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Paleozoological_Museum_of_China.jpg",
+          "author": "Shizhao",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Fachada externa do Museu Paleozoológico da China em Xicheng",
+          "caption_pt": "Fachada do Museu Paleozoológico da China (IVPP / CAS, 2007)",
+          "season": null,
+          "verified": true
+        },
+        {
+          "id": "BJ-815-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/CenterGallery-FirstFloor-PaleozoologicalMuseumOfChina-May23-08.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:CenterGallery-FirstFloor-PaleozoologicalMuseumOfChina-May23-08.jpg",
+          "author": "User:Captmondo",
+          "license": "CC BY 2.5",
+          "license_url": "https://creativecommons.org/licenses/by/2.5",
+          "alt_pt": "Galeria central do primeiro andar com esqueletos de dinossauros montados no IVPP",
+          "caption_pt": "Galeria central do térreo com esqueletos montados (23/05/2008)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-815-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Archaeornithomimus_at_the_IVPP.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Archaeornithomimus_at_the_IVPP.jpg",
+          "author": "BleachedRice",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Esqueleto fóssil de Archaeornithomimus montado no Museu Paleozoológico",
+          "caption_pt": "Espécime fóssil de Archaeornithomimus no acervo do IVPP (11/07/2017)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q846592",
+          "title": "Paleozoological Museum of China (Q846592) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Passaporte estrangeiro aceito no sistema de reserva real-name (WeChat oficial ou plataformas internacionais como Trip.com/Klook); apresentar passaporte físico original na entrada.",
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linha 4 até Beijing Zoo saída D + 400 m a pé); waiting=0.2h (controle de reserva/passaporte); total=3.3h sobre recommended=2.5h. Fica ao lado de BJ-829 (Planetário)."
+      ]
+    },
+    {
+      "id": "BJ-816",
+      "coordinates": {
+        "latitude": 39.8989,
+        "longitude": 116.338,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.2,
+        "total": 2.2
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-816-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Baiyunguan.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Baiyunguan.jpg",
+          "author": "高晶",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Portão principal triplo em alvenaria do Templo da Nuvem Branca em Pequim",
+          "caption_pt": "Portão Shanmen do Templo da Nuvem Branca (30/08/2019)",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "BJ-816-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/WhiteCloudpic1.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:WhiteCloudpic1.jpg",
+          "author": "Gene Zhang",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Pórtico paifang de entrada do Templo da Nuvem Branca",
+          "caption_pt": "Pórtico paifang frontal em Xicheng (20/04/2006)",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "BJ-816-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Baiyun-guan_01.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Baiyun-guan_01.jpg",
+          "author": "Leeluv",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Pátio interno e pavilhão taoista no Templo da Nuvem Branca",
+          "caption_pt": "Pátio monástico e pavilhão de culto taoista Quanzhen (14/06/2011)",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q804054",
+          "title": "White Cloud Temple (Q804054) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "ATENÇÃO DE CATÁLOGO: BJ-816 e BJ-875 referem-se à mesma instituição (北京白云观); evitar dupla contagem de tempo/custo.",
+        "Durante o Festival da Primavera (em 2027, 06–24/02 corresponde do 1º ao 19º dia lunar), há grandes filas devocionais e possíveis ajustes dinâmicos de entrada/horário.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 1/7 até Muxidi ou Baiyunlu + caminhada); waiting=0.2h em dias comuns (maior nos picos do Ano-Novo Lunar); total=2.2h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "BJ-817",
+      "coordinates": {
+        "latitude": 39.899999,
+        "longitude": 116.467673,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.15,
+        "total": 2.65
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "BJ-817-01",
+          "type": "cover",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Korean_Artists_Exhibition_Beijing_02_%2815730976826%29.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Artists_Exhibition_Beijing_02_(15730976826).jpg",
+          "author": "Korea.net / Jeon Han",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Interior de galeria expositiva do Today Art Museum em Pequim",
+          "caption_pt": "Espaço expositivo interno do Today Art Museum (08/11/2014)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-817-02",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E8%BF%BD%E5%AF%BB%E2%85%A0_%E8%BF%BD%E5%AF%BB%E2%85%A1_%E6%97%A0%E5%B0%BD%E4%B9%8B%E6%97%8B%E2%85%A3%E5%8C%97%E4%BA%AC%E7%AB%99_%E4%BB%8A%E6%97%A5%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BF%BD%E5%AF%BB%E2%85%A0_%E8%BF%BD%E5%AF%BB%E2%85%A1_%E6%97%A0%E5%B0%BD%E4%B9%8B%E6%97%8B%E2%85%A3%E5%8C%97%E4%BA%AC%E7%AB%99_%E4%BB%8A%E6%97%A5%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+          "author": "进阶的无处",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Instalação escultórica contemporânea em cartaz no Today Art Museum em 2024",
+          "caption_pt": "Instalação escultórica exibida no Today Art Museum (17/09/2024)",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "BJ-817-03",
+          "type": "gallery",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Jang_Seo-hee_at_The_Exhibition_of_Three_Korean_Artists_at_Today_Art_Museum_in_Beijing%2C_China.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Jang_Seo-hee_at_The_Exhibition_of_Three_Korean_Artists_at_Today_Art_Museum_in_Beijing,_China.jpg",
+          "author": "Korea.net / Jeon Han",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Abertura de exposição no salão principal do Today Art Museum",
+          "caption_pt": "Ambiente de visitação em exposição no Today Art Museum (08/11/2014)",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q7812188",
+          "title": "Today Art Museum (Q7812188) — Wikidata",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Metrô Linha 7/10 até Shuangjing (双井站) ou Linha 7 até Baiziwan (百子湾站) + caminhada de 10–15 min. Levar passaporte físico.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô + caminhada a partir do centro); waiting=0.15h (bilheteria local/QR); total=2.65h sobre recommended=2h."
+      ]
+    }
+  ]
+}

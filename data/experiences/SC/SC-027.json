@@ -32,39 +32,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 4.0,
+    "recommended": 8.0,
+    "deep_dive": 16.0
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 4.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 20,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Pradarias e passos rodoviários livres 24h; Mosteiro de Tagong (Lhagang) no inverno ~08:00–17:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso, clima e funcionamento de inverno."
     ],
-    "best_time": null,
+    "best_time": "Manhã clara em Tagong (~3.730 m) diante do pico sagrado Yala Snow Mountain (5.820 m), monitorando condições da rodovia G318/Zheduoshan em fevereiro.",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,48 @@
       "alt_pt": "Mosteiro de Tagong",
       "caption_pt": "Mosteiro de Tagong",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-027-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lhagang_G%C3%B6nba.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lhagang_G%C3%B6nba.jpg",
+      "author": "Marym1718",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Mosteiro tibetano Lhagang Gönba (Tagong) em Garzê",
+      "caption_pt": "Complexo monástico Sakya fundado em estilo tibetano no planalto de Tagong (Kham/Ganzi).",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-027-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tagong14.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tagong14.jpg",
+      "author": "Antoine Taveneaux",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Telhados dourados do Mosteiro de Tagong sob céu de altitude",
+      "caption_pt": "Santuário ao norte de Kangding onde peregrinos giram rodas de oração mesmo sob temperaturas negativas de inverno.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-027-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A1%94%E5%85%AC%E5%AF%BA-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%A1%94%E5%85%AC%E5%AF%BA-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg",
+      "author": "爵士鼓手",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pátio externo do Mosteiro de Tagong com pradaria ao fundo",
+      "caption_pt": "Visão de conjunto na transição entre o planalto pastoral e o monte Yala (1024x635 px).",
+      "season": "Verão",
       "verified": true
     }
   ],
@@ -109,10 +151,33 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Wikidata — Tagong / Kangding cultural plateau notes",
+      "url": "https://www.wikidata.org/wiki/Q7675274",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Lhagang Monastery (Tagong)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Lhagang_Monastery",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Pradaria e circulação urbana de Tagong/Kangding são livres (0 CNY); entrada ao Mosteiro de Tagong (Lhagang) ~20 CNY presencial em dinheiro/WeChat. Garzê (Ganzi) NÃO exige permissão do Tibete para estrangeiros (passaporte + visto chinês bastam; checar hotéis registrados).",
+    "Atenção rodoviária em fev/2027: a travessia do passo Zheduo (4.298 m) entre Kangding e Xinduqiao/Tagong enfrenta neve e bloqueios noturnos no inverno; travel=null pela grande distância de Chengdu/Kangding."
+  ],
   "active": true
 }

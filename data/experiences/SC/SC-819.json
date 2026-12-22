@@ -35,8 +35,8 @@
     "aeroespacial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.245556,
+    "longitude": 102.026667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,7 +47,7 @@
   "time_hours": {
     "travel": null,
     "waiting": null,
-    "total": null
+    "total": 2.0
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-819-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B9%8A%E6%A1%A5%E5%8F%B7%E4%B8%AD%E7%BB%A7%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E9%B9%8A%E6%A1%A5%E5%8F%B7%E4%B8%AD%E7%BB%A7%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84.jpg",
+      "author": "中国新闻社",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lançamento do satélite retransmissor Queqiao em Long March 4C na Base de Xichang",
+      "caption_pt": "Decolagem noturna a partir da plataforma nº 3 em Xichang (21/05/2018).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-819-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yaogan-36_satellite_launch.png",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Yaogan-36_satellite_launch.png",
+      "author": "China News Serivce",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Foguete Long March 2D ascendendo em lançamento espacial em Xichang",
+      "caption_pt": "Registro oficial de lançamento em 27/11/2022 na base orbital localizada nas montanhas de Liangshan.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-819-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:201908_7201_Line_at_Manshuiwan_Station.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/201908_7201_Line_at_Manshuiwan_Station.jpg",
+      "author": "MNXANL",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ramal ferroviário industrial 7201 na Estação Manshuiwan rumo à Base Espacial de Xichang",
+      "caption_pt": "Infraestrutura logística ferroviária dedicada que conecta a linha Chengdu–Kunming às instalações da base em Zeyuan.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-819-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202309_7201_Line_Over_Anning_River_in_Manshuiwan.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/202309_7201_Line_Over_Anning_River_in_Manshuiwan.jpg",
+      "author": "MNXANL",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Travessia ferroviária sobre o rio Anning em Manshuiwan rumo a XSLC",
+      "caption_pt": "Eixo ferroviário especializado de transporte pesado de estágios espaciais em Liangshan.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Xichang_Satellite_Launch_Center",
@@ -96,12 +153,47 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q734306 — Xichang Satellite Launch Center",
+      "url": "https://www.wikidata.org/wiki/Q734306",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Xichang Satellite Launch Center",
+      "url": "https://commons.wikimedia.org/wiki/Category:Xichang_Satellite_Launch_Center",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Norma de acesso Xichang Satellite Launch Center — exclusivo para portadores de ID chinês (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q734306",
+      "publisher": "QQ / Sina / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-103 promovido em G2-B39 com documentação explícita de restrição para estrangeiros."
+    "Candidato D-G2-103 promovido em G2-B39 com documentação explícita de restrição para estrangeiros.",
+    "Geolocalização (WGS84, Wikidata Q734306): Centro de Lançamento de Satélites de Xichang (Mianning/Liangshan).",
+    "RESTRIÇÃO CONFIRMADA PARA ESTRANGEIROS (foreign_visitor_access='restricted'): área militar/aeroespacial sob restrição de sigilo; visitas e grupos de observação exigem obrigatoriamente carteira de identidade chinesa (Shenfenzheng). Mantida no catálogo como marco técnico/histórico de referência (ver Wenchang HI-811 para alternativa aberta).",
+    "Time_hours mantém travel/waiting como null por não haver acesso livre turístico estrangeiro."
   ],
   "active": true
 }

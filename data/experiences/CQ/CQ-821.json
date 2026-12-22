@@ -37,8 +37,8 @@
     "engenharia-estrutural"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.568222222222,
+    "longitude": 106.58375,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -54,7 +54,7 @@
   "cost": {
     "currency": "CNY",
     "minimum": 120,
-    "maximum": 220,
+    "maximum": 250,
     "verified_at": "2026-12-21"
   },
   "visit": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-821-01",
+      "type": "cover",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARaffles_City_Chongqing_20260507-1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Raffles_City_Chongqing_20260507-1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Torres curvas iluminadas do Raffles City Chongqing e a passarela horizontal 'The Crystal' à noite",
+      "caption_pt": "Conjunto de arranha-céus Raffles City e o tubo suspenso 'The Crystal' (250m) iluminados à noite em Chaotianmen (2026) · foto: Suicasmo",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-821-02",
+      "type": "gallery",
+      "author": "Junyi Lou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARaffles_City_Chongqing_2019-2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Raffles_City_Chongqing_2019-2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Confluência em bico entre os rios Jialing e Yangtzé em Chaotianmen com as torres Raffles City",
+      "caption_pt": "Vista de Chaotianmen (confluência Yangtzé–Jialing) em início de março de 2019 · foto: Junyi Lou",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "CQ-821-03",
+      "type": "gallery",
+      "author": "メイド理世",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing%2C_February_18%2C_2024_%283%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Chongqing%2C_February_18%2C_2024_%283%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perfil de Yuzhong dominado pelas velas do Raffles City visto exatamente em 18 de fevereiro de 2024",
+      "caption_pt": "Silhueta do Raffles City Chongqing sobre Chaotianmen fotografada exatamente em 18 de fevereiro de 2024 · foto: メイド理世",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "CQ-821-04",
+      "type": "gallery",
+      "author": "Prcmise",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2018%E5%B9%B47%E6%9C%88%E5%BB%BA%E8%AE%BE%E4%B8%AD%E7%9A%84%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%B9%BF%E5%9C%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/2018%E5%B9%B47%E6%9C%88%E5%BB%BA%E8%AE%BE%E4%B8%AD%E7%9A%84%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB%E5%B9%BF%E5%9C%BA.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte aérea horizontal conectando quatro torres em fase estrutural de montagem (2018)",
+      "caption_pt": "Engenharia de montagem da ponte horizontal de 300m ('Crystal') conectando o topo das quatro torres em Chaotianmen (2018) · foto: Prcmise",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-821-05",
+      "type": "gallery",
+      "author": "Fredlyfish4",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_September_2016_11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Chongqing_September_2016_11.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Frentes fluviais de Yuzhong durante as fundações de Chaotianmen (2016)",
+      "caption_pt": "Canteiro histórico das fundações do Raffles City na ponta de Chaotianmen (2016) · foto: Fredlyfish4",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.welcomecq.cn/",
@@ -95,12 +166,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata: Raffles City Chongqing (Q55908607)",
+      "url": "https://www.wikidata.org/wiki/Q55908607",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-086 promovido em G2-B39. Ingresso mirante ~120 CNY; combo Cloud Walk ~198 CNY."
+    "Candidato D-G2-086 promovido em G2-B39. Ingresso mirante ~120 CNY; combo Cloud Walk ~198 CNY.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q55908607 (29.56822222, 106.58375).",
+    "Faixa ajustada para 120–250 CNY cobrindo mirante simples (~120–149 CNY) até combos com atrações suspensas (Cloud Walk / Sky Swing até ~200–250 CNY)."
   ],
   "active": true
 }

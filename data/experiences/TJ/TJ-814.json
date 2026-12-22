@@ -36,8 +36,8 @@
     "Tianjin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.1437413,
+    "longitude": 117.1855952,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Sessões habituais às 14:00/14:30 e 19:30 (~90–120 min; algumas casas pausam segunda-feira)",
+    "opening_hours": "Rua cultural aberta diariamente; sessões de xiangsheng nas casas de chá ocorrem em horários vespertinos (~14:30) e noturnos (~19:30)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.mingliuchaguan.com/",
@@ -66,14 +66,14 @@
     "seasonality": [
       "Inverno (fev): excelente programa noturno coberto; grande procura em feriados do Ano Novo Chinês."
     ],
-    "best_time": "Sessão das 19:30 seguida de caminhada noturna até a Ponte da Libertação no Haihe",
-    "availability": "unverified",
+    "best_time": "Final da tarde em Guwenhuajie seguido de sessão noturna de xiangsheng (em fevereiro, lanternas de Ano-Novo Chinês iluminam a rua)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-814-01",
+      "type": "cover",
+      "author": "KangTyngrwey",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8F%A4%E6%96%87%E5%8C%96%E8%A1%97%E6%98%A5%E8%8A%82%E7%81%AF%E4%BC%9A.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E5%A4%A9%E6%B4%A5%E5%8F%A4%E6%96%87%E5%8C%96%E8%A1%97%E6%98%A5%E8%8A%82%E7%81%AF%E4%BC%9A.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Festival de lanternas de Ano-Novo Chinês na Rua da Cultura Antiga de Tianjin em fevereiro de 2025",
+      "caption_pt": "Guwenhuajie decorada com lanternas vermelhas em fevereiro de 2025 (registro exato de inverno festivo)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "TJ-814-02",
+      "type": "gallery",
+      "author": "Amazingloong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%90%8D%E6%B5%81%E8%8C%B6%E9%A6%86%E7%9A%84%E7%9B%B8%E5%A3%B0%E8%A1%A8%E6%BC%94.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%A4%A9%E6%B4%A5%E5%90%8D%E6%B5%81%E8%8C%B6%E9%A6%86%E7%9A%84%E7%9B%B8%E5%A3%B0%E8%A1%A8%E6%BC%94.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Dupla em apresentação de comédia tradicional xiangsheng na Casa de Chá Mingliu em Tianjin",
+      "caption_pt": "Palco do Mingliu Chaguan com apresentadores em traje tradicional (changpao)",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-814-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8F%A4%E6%96%87%E5%8C%96%E8%A1%97.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/%E5%A4%A9%E6%B4%A5%E5%8F%A4%E6%96%87%E5%8C%96%E8%A1%97.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pórtico tradicional e comércios históricos de Guwenhuajie",
+      "caption_pt": "Fachada comercial tradicional e circulação de pedestres em Nankai, Tianjin",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-814-04",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%96%87%E5%8C%96%E5%8F%A4%E8%A1%97_wen_hua_gu_jie_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%E5%A4%A9%E6%B4%A5%E6%96%87%E5%8C%96%E5%8F%A4%E8%A1%97_wen_hua_gu_jie_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva do eixo histórico de Guwenhuajie em dia movimentado",
+      "caption_pt": "Arquitetura tradicional de dois pavimentos ao longo da Rua da Cultura Antiga",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.mingliuchaguan.com/",
@@ -94,12 +151,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 古文化街 天津",
+      "url": "https://www.openstreetmap.org/way/470482448",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Teatro & Cultura Popular (G3-B013). Barreira linguística alta sem domínio de mandarim coloquial, mas alto valor de observação cultural."
+    "Campanha Teatro & Cultura Popular (G3-B013). Barreira linguística alta sem domínio de mandarim coloquial, mas alto valor de observação cultural.",
+    "Coordenada WGS84: way OSM 470482448 (古文化街 / Guwenhuajie, Nankai, Tianjin — polo da Mingliu Chaguan e feiras de Ano-Novo)."
   ],
   "active": true
 }

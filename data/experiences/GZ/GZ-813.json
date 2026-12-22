@@ -36,8 +36,8 @@
     "reconversão fabril"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.5676838,
+    "longitude": 106.7114003,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro; clima fresco-chuvoso em fevereiro compensado por corredores cobertos e caldos quentes."
     ],
     "best_time": "Chegar após as 19:00 e explorar até tarde",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-813-01",
+      "type": "cover",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%98%8E_%E9%9D%92%E4%BA%91%E5%B8%82%E9%9B%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%E5%8D%97%E6%98%8E_%E9%9D%92%E4%BA%91%E5%B8%82%E9%9B%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada noturna iluminada do Mercado Qingyun em Nanming, Guiyang (jul. 2026)",
+      "caption_pt": "Antiga malharia industrial reconvertida em corredor gastronômico e cultural noturno no centro de Guiyang",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +109,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 青云市集 贵阳",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E4%BA%91%E5%B8%82%E9%9B%86%20%E8%B4%B5%E9%98%B3&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Submundo Cultural, Noturno & Gastronomia (G3-B013). A erva local Houttuynia cordata ('Zheergen' / 折耳根) tem sabor extremamente polarizador (peixe/raiz aromática)."
+    "Campanha Submundo Cultural, Noturno & Gastronomia (G3-B013). A erva local Houttuynia cordata ('Zheergen' / 折耳根) tem sabor extremamente polarizador (peixe/raiz aromática).",
+    "Coordenada WGS84: complexo comercial Qingyun Market no OSM way/1063921939 (26.5676838, 106.7114003)."
   ],
   "active": true
 }

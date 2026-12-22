@@ -36,8 +36,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 44.115836,
+    "longitude": 126.430857,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Fevereiro marca o terço final da temporada (termina no fim de fevereiro); formação diária depende de noite calma, sem vento e frio intenso."
     ],
     "best_time": "Dormir na vila de Hantun ou sair de Jilin City às 05:30 para atravessar a balsa antes do nascer do sol",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-822-01",
+      "type": "cover",
+      "author": "闫恩铭 / Enming Yan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rime_Island_26.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Rime_Island_26.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paisagem invernal na Ilha da Geada (Wusong Island) ao amanhecer em janeiro",
+      "caption_pt": "Formação matinal de gelo e árvores geladas às margens do Rio Songhua em Wusong Dao (16 de janeiro)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-822-02",
+      "type": "gallery",
+      "author": "闫恩铭 / Enming Yan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rime_Island_27.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Rime_Island_27.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vegetação coberta de cristais de inverno na Ilha da Geada em Jilin",
+      "caption_pt": "Luz rasante do amanhecer sobre a paisagem fluvial congelada em Wusong Island (16 de janeiro)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-822-03",
+      "type": "gallery",
+      "author": "闫恩铭 / Enming Yan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rime_Island_28.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Rime_Island_28.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caminhos e silhuetas arbóreas sob neblina fria em Wusong Dao",
+      "caption_pt": "Microclima úmido produzido pelo Rio Songhua descongelado abaixo de -20 °C",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-822-04",
+      "type": "gallery",
+      "author": "闫恩铭 / Enming Yan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rime_Island_29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rime_Island_29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama invernal das margens da Ilha da Geada em Longtan",
+      "caption_pt": "Áreas ribeirinhas congeladas ao redor do vilarejo de Hantun no inverno",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-822-05",
+      "type": "gallery",
+      "author": "闫恩铭 / Enming Yan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rime_Island_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rime_Island_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte de acesso ligando a margem continental à Ilha da Geada no inverno",
+      "caption_pt": "Passagem de acesso sobre o braço fluvial do Rio Songhua (dia sem formação plena de escarcha — fenômeno depende do clima diário)",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -96,12 +167,23 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Wusong Island (Ilha da Geada), Jilin",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%9B%BE%E5%87%87%E5%B2%9B%20%E5%90%89%E6%9E%97&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria de Inverno (G3-B030). Sempre checar a previsão local de formação de 'wusong' na noite anterior."
+    "Campanha Manchúria de Inverno (G3-B030). Sempre checar a previsão local de formação de 'wusong' na noite anterior.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata da Ilha da Geada em Longtan, Jilin City (OSM node/4073225293). Conjunto 100% disjunto de JL-005 e fotografado em meados de janeiro."
   ],
   "active": true
 }

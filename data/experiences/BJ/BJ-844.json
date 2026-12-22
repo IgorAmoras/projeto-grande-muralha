@@ -36,8 +36,8 @@
     "maquete"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.898416,
+    "longitude": 116.39503,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.3,
+    "total": 3.4
   },
   "cost": {
     "currency": "CNY",
@@ -58,13 +58,13 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h.",
+    "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:30)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Programa indoor excelente em dias frios de Pequim."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-844-img-01",
+      "type": "cover",
+      "author": "자요",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_Beijing_Planning_Exhibition_Hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Interior_of_Beijing_Planning_Exhibition_Hall.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal do Pavilhão de Planejamento de Pequim com relevo e maquete urbana",
+      "caption_pt": "Galeria principal do Pavilhão de Exposições de Planejamento Urbano de Pequim em Qianmen.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-844-img-02",
+      "type": "gallery",
+      "author": "Jan Spacir",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Model_of_Beijing.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Model_of_Beijing.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista zenital da monumental maquete em escala da cidade de Pequim",
+      "caption_pt": "Grande maquete física da malha urbana e do eixo central de Pequim.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-844-img-03",
+      "type": "gallery",
+      "author": "Jan Spacir",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Augmented_reality_over_the_model_of_Beijing.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Augmented_reality_over_the_model_of_Beijing.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Sobreposição em realidade aumentada sobre a maquete de Pequim",
+      "caption_pt": "Sistema interativo de projeção e análise territorial sobre o modelo da capital.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-844-img-04",
+      "type": "gallery",
+      "author": "thierrytutin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4548417464).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/2010_CHINE_%284548417464%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Exterior arquitetônico do Pavilhão de Planejamento na extremidade leste de Qianmen",
+      "caption_pt": "Edifício envidraçado do Pavilhão de Planejamento na antiga estação ferroviária de Qianmen Leste.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.beijing.gov.cn/",
@@ -98,13 +155,36 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Beijing Planning Exhibition Hall (Q1126265) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1126265",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Model of Beijing.JPG — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Model_of_Beijing.JPG",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 20 Qianmen East Street, Dongcheng (Metrô Linha 2/8 Estação Qianmen). Reserva nominal via WeChat 北京市规划展览馆 (até 7 dias antes; confirmar triagem manual com passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Estrangeiros admitidos gratuitamente (ter–dom 09:00–17:00, fecha seg): aceita passaporte físico diretamente no balcão de cadastro ou reserva via WeChat. Metrô Linha 2 até Qianmen (Saída B, 5 min a pé).",
+    "Alerta março 2027 (Duas Sessões / 两会): localizado no perímetro imediato de Qianmen/Tiananmen, sujeito a barreiras de segurança e restrições de circulação por volta de 04–05/03/2027 — agendar em meados de fevereiro.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 2 até Qianmen); waiting=0.3h (controle de segurança de Qianmen + registro de passaporte); total=3.4h sobre recommended=2.5h."
   ],
   "active": true
 }

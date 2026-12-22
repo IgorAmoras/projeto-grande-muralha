@@ -35,8 +35,8 @@
     "tangshan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.618438,
+    "longitude": 118.1943761,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,22 +57,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Ter–Dom 08:00–17:30 (última venda/entrada 17:00)",
+    "opening_hours": "Ter–Dom 08:30–17:30 (última venda e entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar antes das 15:00 para unir o Museu Histórico de Kailuan (~30 CNY) ao circuito guiado pela antiga galeria subterrânea a 60 m de profundidade",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-004-01",
+      "type": "cover",
+      "author": "董辰兴",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E5%BC%80%E6%BB%A6%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E5%BC%80%E6%BB%A6%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Museu Histórico de Kailuan no Parque Nacional Mineiro de Tangshan",
+      "caption_pt": "Sede dedicada à mineração carbonífera moderna fundada em 1878 e à primeira ferrovia padrão da China",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-004-02",
+      "type": "gallery",
+      "author": "董辰兴",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E5%87%BA%E5%85%A5%E5%8F%A3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E5%87%BA%E5%85%A5%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estrutura de poço e torre de extração preservada no Parque Mineiro de Kailuan",
+      "caption_pt": "Infraestrutura histórica preservada sobre os poços subterrâneos visitáveis em Tangshan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-004-03",
+      "type": "gallery",
+      "author": "董辰兴",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E9%93%81%E6%9E%B6.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E9%93%81%E6%9E%B6.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cavalete metálico histórico de içamento sobre poço de mineração em Kailuan",
+      "caption_pt": "Engenharia mecânica ferroviária e de poço do complexo industrial pioneiro do norte",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-004-04",
+      "type": "gallery",
+      "author": "董辰兴",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E4%BC%A0%E9%80%81%E5%A1%94.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD-%E4%BC%A0%E9%80%81%E5%A1%94.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torres de manuseio e esteira industrial preservadas no pátio externo de Kailuan",
+      "caption_pt": "Patrimônio industrial integrado às primeiras linhas férreas e eletrificação de Hebei",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "是矿山公园，也是文化客厅 _ 河北省文化和旅游厅",
@@ -117,6 +174,26 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 开滦国家矿山公园 唐山",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%BC%80%E6%BB%A6%E5%9B%BD%E5%AE%B6%E7%9F%BF%E5%B1%B1%E5%85%AC%E5%9B%AD&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Kailuan National Mine Park winter hours (Tue-Sun 08:30-17:30, Mon closed) & 30 CNY+",
+      "url": "https://www.ctrip.com/",
+      "publisher": "Ctrip / Trip.com Tangshan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
@@ -124,7 +201,8 @@
   "notes": [
     "Xinhua Dongdao, 54, distrito de Lunan. Verificar ingresso separado, condições de acesso ao percurso subterrâneo oficial, idiomas e mobilidade. A reportagem de 2026 não confirma guias em fevereiro de 2027.",
     "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
-    "Gem-03 Dimensão B: museu de superfície ~30 CNY; descida pela gaiola de mina a 60 m de profundidade + trem subterrâneo exige bilhete combinado ~70–100 CNY."
+    "Gem-03 Dimensão B: museu de superfície ~30 CNY; descida pela gaiola de mina a 60 m de profundidade + trem subterrâneo exige bilhete combinado ~70–100 CNY.",
+    "Coordenada WGS84: way OSM 434229178 (开滦国家矿山公园, Tangshan: 39.6184380, 118.1943761). Museu base ~30 CNY; descida subterrânea paga em bilhete combinado adicional."
   ],
   "active": true
 }

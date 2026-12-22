@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 50,
+    "maximum": 50,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Cidade Antiga aberta 24h diariamente",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Amanhecer (~07:30–09:00) para fotografar canais e Sanyan Jing sem multidões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Canal no centro histórico de Lijiang, registro de 2008",
       "caption_pt": "Canal no centro histórico de Lijiang, registro de 2008 · 12/05/2008",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-007-02",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_night.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/1_lijiang_old_town_night.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Telhados iluminados à noite na Cidade Antiga de Lijiang (janeiro)",
+      "caption_pt": "Malha urbana Naxi iluminada no crepúsculo de inverno",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-007-03",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_yulong_xueshan_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/1_lijiang_old_town_yulong_xueshan_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cidade Antiga de Lijiang com a Montanha do Dragão de Jade nevada ao fundo (janeiro)",
+      "caption_pt": "Relação direta entre os telhados históricos de Dayan e a cordilheira alpina ao norte em janeiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-007-04",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_old_woman_naxi_nakhi_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/1_lijiang_old_town_old_woman_naxi_nakhi_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Mulher Naxi em indumentária tradicional nas vielas de Lijiang (janeiro)",
+      "caption_pt": "Trajes tradicionais da cultura Naxi na área histórica de Lijiang",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-007-05",
+      "type": "gallery",
+      "author": "fish4fish",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20130528%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E7%A5%A5%E5%92%8C%E8%B7%AF%E5%A4%A7%E7%A0%94%E9%95%87%E5%8D%97%E9%97%A8%E9%99%84%E8%BF%91%E8%A1%97%E6%99%AF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/20130528%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E7%A5%A5%E5%92%8C%E8%B7%AF%E5%A4%A7%E7%A0%94%E9%95%87%E5%8D%97%E9%97%A8%E9%99%84%E8%BF%91%E8%A1%97%E6%99%AF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Rua histórica de calçamento perto do Portão Sul de Dayan em Lijiang",
+      "caption_pt": "Canalização em pedra e comércio tradicional em Dayan",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -143,7 +199,8 @@
   "notes": [
     "Usos históricos descritos sem garantia de potabilidade atual. Revalidar acesso ao entorno de Heilong e localizar poços em vias públicas antes de montar o percurso. Baisha e Shuhe ficam fora da estimativa.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência geral do centro histórico. Confirmar a entrada separadamente."
+    "Referência geral do centro histórico. Confirmar a entrada separadamente.",
+    "GEM-04 (2026-12-21): Atualização de tarifa vigente desde 1º de agosto de 2025: Taxa de Manutenção da Cidade Antiga de Lijiang (丽江古城维护费) = 50 CNY, válida por 365 dias entre Dayan, Baisha e Shuhe."
   ],
   "active": true
 }

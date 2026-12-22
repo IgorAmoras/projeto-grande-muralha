@@ -27,42 +27,42 @@
     "complex"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5083,
+    "longitude": 103.6262,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.5,
+    "waiting": 0.25,
+    "total": 4.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 20,
+    "maximum": 40,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~08:30/09:00–17:00/17:30 (inverno costuma encerrar entrada ~16:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Combinar no mesmo bate-volta a Anren antes ou depois do Complexo Jianchuan (SC-008); estrangeiros compram/retiram ingresso presencialmente com passaporte no Centro de Visitantes.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,6 +84,62 @@
       "caption_pt": "Anren e propriedade da família Liu",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-009-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Wencai_manor_courtyard_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Liu_Wencai_manor_courtyard_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio residencial principal da Mansão da Família Liu em Anren (Dayi)",
+      "caption_pt": "Arquitetura residencial fortificada da elite fundiária e militar de Sichuan na era republicana.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-009-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu%27s_manor_-_%E6%94%B6%E7%A7%9F%E9%99%A2%E5%B1%95%E8%A7%88_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Liu%27s_manor_-_%E6%94%B6%E7%A7%9F%E9%99%A2%E5%B1%95%E8%A7%88_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto escultórico em argila 'Pátio da Cobrança de Renda' (Shouzuyuan)",
+      "caption_pt": "Obra propagandística monumental de 1965 (114 figuras em tamanho real) exposta no complexo como documento historiográfico e político.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-009-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu%27s_manor_Garden_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Liu%27s_manor_Garden_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Jardim interno tradicional da Mansão de Liu Wencai em Anren",
+      "caption_pt": "Organização espacial e jardins murados do conjunto arquitetônico preservado.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-009-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Wencai_residence_20161123.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Liu_Wencai_residence_20161123.jpg",
+      "author": "Tyg728",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio do estúdio e alas administrativas da Mansão Liu",
+      "caption_pt": "Contraste entre a arquitetura doméstica republicana e sua ressignificação museológica pós-1949.",
+      "season": "Outono",
+      "verified": true
     }
   ],
   "sources": [
@@ -97,10 +153,46 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q10938219 — Liu's manor in Dayi",
+      "url": "https://www.wikidata.org/wiki/Q10938219",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Liu's manor in Dayi",
+      "url": "https://commons.wikimedia.org/wiki/Category:Liu%27s_manor_in_Dayi",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Tarifa padrão 40 CNY e atendimento presencial com passaporte no Centro de Visitantes — Dayi Liu's Manor visitor summary (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10938219",
+      "publisher": "Qunar / Klook / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Geolocalização (WGS84, Wikidata Q10938219): Mansão da Família Liu (大邑刘氏庄园), cidade histórica de Anren, condado de Dayi (~1 km a NE de SC-008).",
+    "Atenção tarifária: tarifa regular adulta padrão = 40 CNY (meia 20 CNY); fontes turísticas pontuais mencionam isenções municipais temporárias/datas festivas, portanto confirmar cobrança na bilheteria presencial com passaporte.",
+    "Tempo estimado em bate-volta a partir de Chengdu: travel 2.5h ida e volta (reduzido a poucos minutos se conjugado a SC-008) + waiting 0.25h guichê manual + dur. min 1.5h = 4.25h."
+  ],
   "active": true
 }

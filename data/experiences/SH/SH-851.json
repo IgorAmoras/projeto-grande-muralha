@@ -36,8 +36,8 @@
     "reconversão patrimonial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.21182,
+    "longitude": 121.4225,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.1,
+    "total": 1.7
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-851-01",
+      "type": "cover",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colombia_Club_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Colombia_Club_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica da Vila Sun Ke projetada por László Hudec no complexo Columbia Circle (Shangsheng Xinsuo).",
+      "caption_pt": "Conjunto arquitetônico histórico de László Hudec preservado no complexo Columbia Circle (Changning).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-851-02",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colombia_Club_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Colombia_Club_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício histórico do antigo Clube de Campo Columbia em Columbia Circle, Xangai.",
+      "caption_pt": "Edifício principal do antigo Columbia Country Club restaurado no complexo.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-851-03",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbia_Circle_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Columbia_Circle_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Piscina histórica cercada por colunatas no pátio central do Columbia Circle.",
+      "caption_pt": "Piscina colonial restaurada que serve de eixo urbano e espaço de convivência no parque.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-851-04",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Columbia_Circle_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Columbia_Circle_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alameda de pedestres e edifícios patrimoniais reabilitados em Shangsheng Xinsuo.",
+      "caption_pt": "Reconversão industrial e patrimonial das antigas instalações biológicas para centro cultural aberto.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +151,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Columbia Country Club Shanghai (Q16199916)",
+      "url": "https://www.wikidata.org/wiki/Q16199916",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Livrarias & Reconversão Arquitetônica (G3-B019). Diferenciar acesso livre à livraria Tsutaya e pátios do acesso interno limitado (exposição temporária) à Vila Sun Ke e ao auditório histórico."
+    "Campanha Livrarias & Reconversão Arquitetônica (G3-B019). Diferenciar acesso livre à livraria Tsutaya e pátios do acesso interno limitado (exposição temporária) à Vila Sun Ke e ao auditório histórico.",
+    "[Geolocalização] Complexo histórico Columbia Country Club / Shangsheng Xinsuo (1262 Yan'an West Rd) via Wikidata Q16199916 (WGS84).",
+    "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 3/4 (Estação Yan'an West Rd) desde o centro; área externa e Livraria Tsutaya sem fila (~0,1h). Total = 0,6 + 0,1 + 1,0 (mínimo) = 1,7h."
   ],
   "active": true
 }

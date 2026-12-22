@@ -37,8 +37,8 @@
     "memoria-historica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.76818,
+    "longitude": 126.62128,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.4,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-822-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:West_facade_of_St._Sophia_Cathedral,_Harbin_(20230721150450).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/West_facade_of_St._Sophia_Cathedral%2C_Harbin_%2820230721150450%29.jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada oeste da Catedral de Santa Sofia em Harbin",
+      "caption_pt": "Igreja neobizantina de 1907 em tijolo vermelho na Praça Santa Sofia (Daoli), hoje Museu de Arquitetura de Harbin.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-822-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral,_Harbin_10.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Saint_Sophia_Cathedral%2C_Harbin_10.jpg",
+      "author": "闫恩铭 / Enming Yan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Catedral de Santa Sofia coberta de neve sob o sol de inverno em janeiro",
+      "caption_pt": "Vista de janeiro em plena estação de neve, refletindo a atmosfera esperada durante fevereiro.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-822-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral,_Harbin_06.01.2026.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Saint_Sophia_Cathedral%2C_Harbin_06.01.2026.jpg",
+      "author": "SmallSonMarex",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cúpulas e torre da Catedral de Santa Sofia no inverno de 2026",
+      "caption_pt": "Registro de inverno (06/01/2026) mostrando as cúpulas verdes e a praça nevada ao redor do monumento.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-822-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St_Sophia_-night_(5791810665).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/St_Sophia_-night_%285791810665%29.jpg",
+      "author": "Anthony Woodside",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Iluminação noturna de fevereiro na Catedral de Santa Sofia",
+      "caption_pt": "Cena noturna de inverno (03/02/2011) com iluminação cênica típica das noites de fevereiro em Harbin.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-822-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:St._Alexeevsky_Church_-_Harbin_(15279108749).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/St._Alexeevsky_Church_-_Harbin_%2815279108749%29.jpg",
+      "author": "(Rush) Keith Simpkins from Harbin - Heilongjiang Province, China",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Igreja de Santo Alekseyev no distrito de Nangang, Harbin",
+      "caption_pt": "Segundo polo da ficha: Igreja barroca russa de Santo Alekseyev (1931, Shike St, Nangang; Q4061888).",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral_in_Harbin",
@@ -96,12 +167,46 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q1632027 — Saint Sophia Cathedral in Harbin",
+      "url": "https://www.wikidata.org/wiki/Q1632027",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikidata Q4061888 — St. Alexius Church (Santo Alekseyev), Harbin",
+      "url": "https://www.wikidata.org/wiki/Q4061888",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Cathedral of Holy Wisdom, Harbin & St. Alexius Church",
+      "url": "https://commons.wikimedia.org/wiki/Category:Cathedral_of_Holy_Wisdom,_Harbin",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Nota: a entrada em Volga Manor custa ~150–188 CNY à parte caso queira ver a réplica de São Nicolau."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Nota: a entrada em Volga Manor custa ~150–188 CNY à parte caso queira ver a réplica de São Nicolau.",
+    "Geolocalização principal (WGS84, Wikidata Q1632027): Catedral de Santa Sofia em Daoli (45.76818, 126.62128). Ponto complementar do roteiro: Igreja de Santo Alekseyev em Nangang (Wikidata Q4061888: 45.749278, 126.653667).",
+    "Rejeitada imagem File:Harbin Ice & Snow Festival 2026 - Saint Sophia Cathedral.jpg por retratar a réplica de gelo em Songbei e não a catedral original.",
+    "Tempo estimado inclui deslocamento entre Daoli (Santa Sofia) e Nangang (Santo Alekseyev) (~0.6h metrô/táxi ida e volta + 0.4h fila de bilheteria + 1.5h min = 2.5h)."
   ],
   "active": true
 }

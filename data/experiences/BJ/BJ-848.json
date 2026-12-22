@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.905,
+    "longitude": 116.336,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.3,
+    "total": 5.0
   },
   "cost": {
     "currency": "CNY",
@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta a segunda-feira, 9h às 17h (última entrada 16h).",
+    "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:00)",
     "closed_days": [
-      "terça-feira, exceto feriados nacionais"
+      "monday"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": "https://www.capitalmuseum.org.cn/",
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-848-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capital_Museum_(20200821160736).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Capital_Museum_%2820200821160736%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista externa do Museu da Capital de Pequim e seu volume cônico inclinado de bronze",
+      "caption_pt": "Arquitetura icônica de Jean-Marie Duthilleul com volume elíptico de bronze no Museu da Capital.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-848-img-02",
+      "type": "gallery",
+      "author": "そらみみ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Capital_Museum_at_dusk_20150829.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Capital_Museum_at_dusk_20150829.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Museu da Capital iluminado ao anoitecer em Xicheng",
+      "caption_pt": "Iluminação crepuscular da cobertura metálica em balanço sobre a Avenida Fuxingmenwai.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-848-img-03",
+      "type": "gallery",
+      "author": "Gary Lee Todd, Ph.D.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2008_Capital_Museum,_Beijing_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2008_Capital_Museum%2C_Beijing_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Grande saguão interno iluminado por zenital de vidro no Museu da Capital",
+      "caption_pt": "Saguão monumental em pedra e aço articulando a circulação vertical do museu.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-848-img-04",
+      "type": "gallery",
+      "author": "gongfu_king",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CapitalMuseum7.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/CapitalMuseum7.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Interior de galeria expositiva com vitrines iluminadas no Museu da Capital",
+      "caption_pt": "Ala permanente de artes decorativas e patrimônio histórico de Pequim.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.capitalmuseum.org.cn/",
@@ -99,13 +156,37 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Capital Museum (Q1189666) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1189666",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Capital Museum — informações ao visitante e agendamento",
+      "url": "https://www.capitalmuseum.org.cn/",
+      "publisher": "Capital Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "reservation",
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 16 Fuxingmenwai Street, Xicheng (Metrô Linha 1 Estação Muxidi saída A). Entrar pelo Portão Norte com passaporte físico.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Correção operacional: exige reserva prévia online com nome real e seleção explícita de 'Passport' (护照) antes da visita; levar passaporte físico à portaria. Metrô Linha 1 Muxidi.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 1 Muxidi); waiting=0.3h; total=5.0h sobre recommended=4h."
   ],
   "active": true
 }

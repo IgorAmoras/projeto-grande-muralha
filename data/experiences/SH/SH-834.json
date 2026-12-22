@@ -37,8 +37,8 @@
     "citywalk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2706832,
+    "longitude": 121.5518761,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.0,
+    "total": 4.5
   },
   "cost": {
     "currency": "CNY",
@@ -67,14 +67,14 @@
     "seasonality": [
       "Ano inteiro; fim de tarde e crepúsculo oferecem a melhor luz sobre guindastes e chaminés"
     ],
-    "best_time": null,
+    "best_time": "Fim de tarde seco em fevereiro/março (15:00–18:30) para caminhar do Parque das Ruínas da Usina Yangshupu em direção ao oeste até os guindastes e Green Hills no entardecer.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-834-img-01",
+      "type": "cover",
+      "author": "我爱波音哈",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yangshupu_Power_Plant_at_sunset.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Yangshupu_Power_Plant_at_sunset.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Panorama da Usina Elétrica de Yangshupu ao pôr do sol no inverno sobre o Huangpu",
+      "caption_pt": "Usina Termelétrica de Yangshupu no crepúsculo de dezembro (dezembro de 2013).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-834-img-02",
+      "type": "gallery",
+      "author": "Fayhoo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Gongbuju_Dianqichu_Xinchang_Jiuzhi.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Shanghai_Gongbuju_Dianqichu_Xinchang_Jiuzhi.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo edifício de tijolos de 1913 do Departamento de Eletricidade em Yangpu",
+      "caption_pt": "Estruturas industriais históricas preservadas no trecho leste de Yangpu Riverside.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-834-img-03",
+      "type": "gallery",
+      "author": "Legolas1024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Yangshupu_power_plant.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanghai_Yangshupu_power_plant.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Chaminés monumentais e esteiras de carvão preservadas na orla de Yangpu",
+      "caption_pt": "Patrimônio industrial da antiga maior usina térmica do Extremo Oriente.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-834-img-04",
+      "type": "gallery",
+      "author": "Coolmanjackey",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%A8%E6%A0%91%E6%B5%A6%E5%8F%91%E7%94%B5%E5%8E%82.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%E6%9D%A8%E6%A0%91%E6%B5%A6%E5%8F%91%E7%94%B5%E5%8E%82.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista ribeirinha das torres da Usina de Yangshupu refletidas no Rio Huangpu",
+      "caption_pt": "Perfil industrial da orla leste de Xangai vista do rio.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shyp.gov.cn/",
@@ -96,13 +153,25 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Yangshupu Power Plant (Q15709505) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15709505",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acesso gratuito 24h ao parque linear e às ruínas externas; cafés e galerias internas têm horários próprios.",
-    "Candidato D-G2-038 promovido em G2-B35. Vizinho geográfico direto do Museu da Água de Yangshupu (SH-819)."
+    "Candidato D-G2-038 promovido em G2-B35. Vizinho geográfico direto do Museu da Água de Yangshupu (SH-819).",
+    "Coordenada na Usina de Yangshupu (extremo nordeste do parque linear, Q15709505; ponto médio/oeste em Green Hills / Ningguo Rd Pier OSM node/4406479341: 31.258226, 121.538492). Acesso aberto 24h gratuito; passeio a pé extenso e exposto ao vento fluvial no inverno.",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 12 Ningguo Rd / Longchang Rd); waiting=0.0h; total=4.5h sobre recommended=3.5h."
   ],
   "active": true
 }

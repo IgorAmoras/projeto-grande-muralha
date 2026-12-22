@@ -37,8 +37,8 @@
     "Yunnan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.70849,
+    "longitude": 100.14594,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Fevereiro tem céu azul seco e neve nos cumes de Cangshan ao fundo — luz ideal para fotografia pela manhã."
     ],
     "best_time": "Manhã cedo (~8h00–10h30) com sol frontal sobre os pagodes e Cangshan.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "YN-814-01",
+      "type": "cover",
+      "author": "Ngguls",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Três Pagodes do Templo Chongsheng e Lago Erhai em Dali (23 de fevereiro de 2026)",
+      "caption_pt": "Três torres de tijolo Nanzhao–Dali alinhadas diante do Lago Erhai sob céu límpido de fevereiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-814-02",
+      "type": "gallery",
+      "author": "Ngguls",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva do eixo dos Três Pagodes de Dali com o lago ao fundo em fevereiro",
+      "caption_pt": "Alinhamento clássico entre o maciço Cangshan e a planície lacustre de Erhai",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-814-03",
+      "type": "gallery",
+      "author": "Ngguls",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/20260223_Dali_Chongsheng_Temple_Pagoda_and_Erhai_Lake_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relação panorâmica entre Chongsheng e a bacia de Erhai (fevereiro de 2026)",
+      "caption_pt": "Registro invernal recente do complexo histórico de Dali em plena estação seca",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-814-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240502_Chongshengsi_Santa_(131232).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/20240502_Chongshengsi_Santa_%28131232%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pagode central Qianxun (16 pavimentos) e torres octogonais laterais",
+      "caption_pt": "Tijolo caiado e cornijas escalonadas da era Tang/Nanzhao (século IX)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-814-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240502_Chongshengsi_Santa_(125913).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/20240502_Chongshengsi_Santa_%28125913%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esplanada e jardim frontal do complexo dos Três Pagodes em Dali",
+      "caption_pt": "Conjunto axial que antecede os salões reconstruídos do Templo Chongsheng",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -95,13 +166,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Three Pagodas of Chongsheng Temple — Wikidata Q1257126",
+      "url": "https://www.wikidata.org/wiki/Q1257126",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto 75 CNY (inclui Parque do Reflexo); carrinho elétrico interno opcional ~15–20 CNY por trecho. Trem-bala direto desde Kunming (~2h) ou Lijiang (~1h30).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata dos Três Pagodes do Templo Chongsheng (Wikidata Q1257126); fotos 1–3 tiradas em 23 de fevereiro de 2026 refletindo fielmente as condições de fim de fevereiro."
   ],
   "active": true
 }

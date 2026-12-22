@@ -36,8 +36,8 @@
     "acesso-restrito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.625,
+    "longitude": 91.06861111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Opera o ano inteiro; no inverno (fev–mar) combina com o Winter Tour Tibet (XZ-810), exigindo planejamento prévio de TTP."
     ],
     "best_time": "Embarcar em Xining à noite para cruzar Kekexili e o Passo Tanggula à luz do dia seguinte.",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-812-01",
+      "type": "cover",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201107_Qinghai-Tibet_Railway_and_Road.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/201107_Qinghai-Tibet_Railway_and_Road.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Viaduto ferroviário da Ferrovia Qinghai–Tibete paralelo à rodovia no planalto de permafrost",
+      "caption_pt": "Engenharia com estacas de termossifão para manter o solo congelado sob os trilhos acima de 4.500 m",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-812-02",
+      "type": "gallery",
+      "author": "Laika ac from UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lhasa_Railway_Station_(23835981495).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Lhasa_Railway_Station_%2823835981495%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Fachada monumental da Estação Ferroviária de Lhasa integrando traços da arquitetura tibetana",
+      "caption_pt": "Terminal sul da linha ferroviária de maior altitude do mundo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "XZ-812-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20140430_Lhasa_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/20140430_Lhasa_Railway_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Plataformas de embarque da Estação de Lhasa com vista para o vale e montanhas secas",
+      "caption_pt": "Embarque/desembarque controlado com checagem obrigatória do original do Tibet Travel Permit",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-812-04",
+      "type": "gallery",
+      "author": "Hiroki Ogawa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4,594m_Lake_Cuona_Qinghai_Tibet_Railway_Tibet_China_%E8%A5%BF%E8%97%8F_%E9%9D%92%E8%97%8F%E9%93%81%E8%B7%AF_%E6%8E%AA%E9%82%A3%E6%B9%96_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/4%2C594m_Lake_Cuona_Qinghai_Tibet_Railway_Tibet_China_%E8%A5%BF%E8%97%8F_%E9%9D%92%E8%97%8F%E9%93%81%E8%B7%AF_%E6%8E%AA%E9%82%A3%E6%B9%96_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Lago sagrado Cuona (4.594 m) margeado imediatamente pelos trilhos em novembro (nov. 2014)",
+      "caption_pt": "Trecho de inverno próximo ao ponto mais alto da ferrovia entre Amdo e Nagqu",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-812-05",
+      "type": "gallery",
+      "author": "Dale Eaton",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tanggula_Pass.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tanggula_Pass.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Registro histórico de 1987 do marco rodoviário do Passo Tanggula (anterior à inauguração ferroviária de 2006)",
+      "caption_pt": "Documentação histórica do corredor de mais de 5.000 m na divisa Qinghai–Tibete",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.tibettravel.org/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata — Lhasa Railway Station Q2223515",
+      "url": "https://www.wikidata.org/wiki/Q2223515",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-258 promovido em G2-B40. Faixa de tarifa aproximada para Hard Sleeper (~495 CNY) a Soft Sleeper (~781–820 CNY) Xining–Lhasa; proibido embarcar cilindros pressurizados próprios de oxigênio."
+    "Candidato D-G2-258 promovido em G2-B40. Faixa de tarifa aproximada para Hard Sleeper (~495 CNY) a Soft Sleeper (~781–820 CNY) Xining–Lhasa; proibido embarcar cilindros pressurizados próprios de oxigênio.",
+    "Coordenada WGS84: Estação Ferroviária de Lhasa (terminal operacional e controle documental) no Wikidata Q2223515 (29.625, 91.06861111); Passo Tanggula Q2166365 (32.8826237, 91.9184292). Estrangeiros precisam portar o Tibet Travel Permit físico original no embarque ferroviário."
   ],
   "active": true
 }

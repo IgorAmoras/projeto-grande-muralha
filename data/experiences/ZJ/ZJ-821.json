@@ -35,8 +35,8 @@
     "Lishui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.30694389,
+    "longitude": 119.72416687,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-821-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%E9%80%9A%E6%B5%8E%E5%A0%B01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:通济堰1.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Barragem em arco de pedra do sistema hidráulico Tongjiyan (505 d.C.) em Lishui",
+      "caption_pt": "Corpo do açude curvo em lajes de pedra construindo uma das mais antigas barragens em arco em operação (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%E9%80%9A%E6%B5%8E%E5%A0%B02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:通济堰2.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Canal de derivação e ponte-aqueduto em cantaria de Tongjiyan",
+      "caption_pt": "Sistema de tomada e cruzamento hídrico de 505 d.C. ainda ativo irrigando a planície de Lishui (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E9%80%9A%E6%B5%8E%E5%A0%B04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:通济堰4.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Comportas de controle e leito em pedra do complexo de Tongjiyan",
+      "caption_pt": "Dispositivo hidráulico de regulação de vazão preservado no canal mestre de Tongjiyan (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E9%80%9A%E6%B5%8E%E5%A0%B0_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:通济堰_-_panoramio.jpg",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Vista ampla do reservatório e crista arqueada da represa sobre o rio Songyin",
+      "caption_pt": "Implantação fluvial da barragem histórica Tongjiyan nos arredores de Liandu, Lishui (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -92,6 +149,26 @@
         "cost",
         "visit.opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "Wikidata Q15954403 — Tongji Weir",
+      "url": "https://www.wikidata.org/wiki/Q15954403",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

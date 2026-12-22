@@ -36,8 +36,8 @@
     "artesanato"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.00238,
+    "longitude": 116.39124,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.3,
+    "total": 4.8
   },
   "cost": {
     "currency": "CNY",
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:00)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.gmfyg.org.cn/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-847-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Arts_and_Crafts_Museum_(20260917153802).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/China_National_Arts_and_Crafts_Museum_%2820260917153802%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do Museu Nacional de Artes e Ofícios e Patrimônio Cultural Imaterial da China",
+      "caption_pt": "Fachada monumental com treliça metálica e cobertura tradicional no Parque Olímpico (setembro de 2026).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-847-img-02",
+      "type": "gallery",
+      "author": "J. Patrick Fischer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240810_164931_Beijing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/20240810_164931_Beijing.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva da praça e volume em balanço do Museu Nacional de Artes e Ofícios",
+      "caption_pt": "Escala arquitetônica do museu vizinho ao Museu de História do PCC em Hujing East Road.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gmfyg.org.cn/",
@@ -98,13 +127,37 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "China National Arts and Crafts Museum (Q10873736) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10873736",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China National Arts and Crafts Museum — agendamento oficial",
+      "url": "https://www.gmfyg.org.cn/",
+      "publisher": "China National Arts and Crafts Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "reservation",
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 16 Hujing East Road, Chaoyang (Metrô Linha 8/15 Olympic Park). Reserva via WeChat 中国工美馆中国非遗馆.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Reserva prévia obrigatória com até 7 dias de antecedência via site/WeChat oficial informando passaporte; entrada gratuita mediante apresentação do passaporte físico.",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 8 até Olympic Green); waiting=0.3h; total=4.8h sobre recommended=3.5h."
   ],
   "active": true
 }

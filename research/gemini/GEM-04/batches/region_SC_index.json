@@ -1,0 +1,2260 @@
+[
+  {
+    "id": "SC-001",
+    "name": {
+      "pt": "Museu de Sanxingdui",
+      "en": "Sanxingdui Museum",
+      "zh": "三星堆博物馆",
+      "pinyin": "Sanxingdui Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "guanghan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 31.00308,
+      "longitude": 104.21814,
+      "system": "WGS84"
+    },
+    "images_count": 2,
+    "duration_hours": {
+      "minimum": 3,
+      "recommended": 6,
+      "deep_dive": 8
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 36,
+      "maximum": 72,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diurno regular 08:30–18:00 (entra até 17:00); em férias de inverno escolares (inclui fevereiro) costuma estender para 08:30–20:00 (entra até 18:00). Pavilhão de Restauro 09:00–18:00.",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.sxd.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": true,
+    "sources_count": 3,
+    "summary": "Investigue como os artesãos de Shu transformavam metal em rostos, árvores e símbolos rituais."
+  },
+  {
+    "id": "SC-002",
+    "name": {
+      "pt": "Museu de Jinsha",
+      "en": "Jinsha Site Museum",
+      "zh": "金沙遗址博物馆",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.681183,
+      "longitude": 104.012602,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 35,
+      "maximum": 70,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Regular 09:00–18:00 (entra até 17:00); durante o Festival do Sol de Jinsha em fevereiro costuma estender até 21:00–22:00",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unavailable",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 4,
+    "summary": "Compare ouro e jade de Jinsha com os bronzes de Sanxingdui. A reforma coincide com a viagem."
+  },
+  {
+    "id": "SC-003",
+    "name": {
+      "pt": "Museu de Chengdu",
+      "en": "Chengdu Museum",
+      "zh": "成都博物馆",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.65973,
+      "longitude": 104.0612,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Qui e Dom 09:00–17:00 (corte 16:30); SEXTA E SÁBADO 09:00–20:30 (corte 19:30–20:00!)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 3,
+    "summary": "Percorra a história urbana até chegar ao teatro de sombras e às marionetes."
+  },
+  {
+    "id": "SC-004",
+    "name": {
+      "pt": "Museu de Sichuan",
+      "en": "Sichuan Museum",
+      "zh": "四川博物院",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Compare a escultura budista com relevos funerários e reproduções de Dunhuang."
+  },
+  {
+    "id": "SC-005",
+    "name": {
+      "pt": "Santuário de Wuhou",
+      "en": "Wuhou Shrine",
+      "zh": "武侯祠",
+      "pinyin": null
+    },
+    "entity_type": "shrine",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 25,
+      "maximum": 50,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Regular ~09:00–18:00 (entra até 17:00); em temporada do Grande Festival de Primavera (fev) estende frequentemente até 21:00–22:00!",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Revisite a estratégia e a administração dos Três Reinos a partir de Liu Bei e Zhuge Liang."
+  },
+  {
+    "id": "SC-006",
+    "name": {
+      "pt": "Cabana de Du Fu",
+      "en": "Du Fu Thatched Cottage",
+      "zh": "杜甫草堂",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.66278,
+      "longitude": 104.02611,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 25,
+      "maximum": 50,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Regular 09:00–18:00 (em feriados de primavera costuma abrir já às 08:30)",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": true,
+    "sources_count": 3,
+    "summary": "Leia a guerra e o deslocamento na poesia de Du Fu em meio aos jardins."
+  },
+  {
+    "id": "SC-007",
+    "name": {
+      "pt": "Museu do Brocado e Bordado de Shu",
+      "en": "Shu Brocade and Embroidery Museum",
+      "zh": "成都蜀锦织绣博物馆",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Procure no tear a passagem do desenho para uma sequência de movimentos mecânicos."
+  },
+  {
+    "id": "SC-008",
+    "name": {
+      "pt": "Complexo de Museus Jianchuan",
+      "en": "Jianchuan Museum Cluster",
+      "zh": "建川博物馆聚落",
+      "pinyin": null
+    },
+    "entity_type": "complex",
+    "city_id": "anren",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.5032,
+      "longitude": 103.618,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Explore a memória das guerras e das rupturas políticas a partir de objetos comuns."
+  },
+  {
+    "id": "SC-009",
+    "name": {
+      "pt": "Anren e propriedade da família Liu",
+      "en": "Liu Family Manor",
+      "zh": "刘氏庄园",
+      "pinyin": null
+    },
+    "entity_type": "complex",
+    "city_id": "anren",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Compare a propriedade da família Liu com a narrativa de classe das esculturas do pátio."
+  },
+  {
+    "id": "SC-010",
+    "name": {
+      "pt": "Base de Pesquisa de Pandas de Chengdu",
+      "en": "Chengdu Research Base of Giant Panda Breeding",
+      "zh": "成都大熊猫繁育研究基地",
+      "pinyin": null
+    },
+    "entity_type": "reserve",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.73861,
+      "longitude": 104.14194,
+      "system": "WGS84"
+    },
+    "images_count": 2,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": "Nov–fev · entradas 08:00–12:00 e 12:00–16:30. Saída a partir de 17:30.",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.panda.org.cn/en/service/ticket/",
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 3,
+    "summary": "Observe pandas gigantes e pandas-vermelhos sob a perspectiva da conservação."
+  },
+  {
+    "id": "SC-011",
+    "name": {
+      "pt": "Sistema de irrigação de Dujiangyan",
+      "en": "Dujiangyan Irrigation System",
+      "zh": "都江堰",
+      "pinyin": null
+    },
+    "entity_type": "infrastructure",
+    "city_id": "dujiangyan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 31.00167,
+      "longitude": 103.60528,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Siga o caminho da água para entender a separação de sedimentos e o controle de vazão."
+  },
+  {
+    "id": "SC-012",
+    "name": {
+      "pt": "Indústria histórica do sal de Zigong",
+      "en": "Zigong salt industry",
+      "zh": "自贡盐业",
+      "pinyin": null
+    },
+    "entity_type": "complex",
+    "city_id": "zigong",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 29.35167,
+      "longitude": 104.76861,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Investigue a ligação entre perfuração, salmoura e gás natural."
+  },
+  {
+    "id": "SC-013",
+    "name": {
+      "pt": "Museu dos Dinossauros de Zigong",
+      "en": "Zigong Dinosaur Museum",
+      "zh": "自贡恐龙博物馆",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "zigong",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 29.39889,
+      "longitude": 104.82611,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 21,
+      "maximum": 42,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diariamente 08:30–17:30 (bilheteria encerra 16:45, última entrada 17:00)",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 3,
+    "summary": "Veja como o sítio de Dashanpu transforma uma escavação em exposição."
+  },
+  {
+    "id": "SC-014",
+    "name": {
+      "pt": "Festival das Lanternas de Zigong",
+      "en": "Zigong Lantern Festival",
+      "zh": "自贡灯会",
+      "pinyin": null
+    },
+    "entity_type": "event",
+    "city_id": "zigong",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 98,
+      "maximum": 168,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Temporada do Festival da Primavera (fev 2027): portões ~16:00–23:30 (acendimento das lanternas ~18:00). ATENÇÃO: tradicionalmente FECHA NA VÉSPERA DO ANO NOVO LUNAR (05/02/2027)!",
+    "closed_days": [
+      "Véspera do Ano Novo Chinês (fechamento recorrente para manutenção antes da abertura no Dia 1 Lunar)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": true,
+    "sources_count": 4,
+    "summary": "Compare as lanternas monumentais de Zigong com o trabalho cênico de conduzir o público por uma história a céu aberto."
+  },
+  {
+    "id": "SC-015",
+    "name": {
+      "pt": "Grande Buda de Leshan",
+      "en": "Leshan Giant Buddha",
+      "zh": "乐山大佛",
+      "pinyin": null
+    },
+    "entity_type": "monument",
+    "city_id": "leshan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 29.5470194,
+      "longitude": 103.7692389,
+      "system": "WGS84"
+    },
+    "images_count": 2,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Observe a escultura de 71 metros e investigue como o escoamento de água protege a pedra."
+  },
+  {
+    "id": "SC-016",
+    "name": {
+      "pt": "Monte Emei",
+      "en": "Mount Emei",
+      "zh": "峨眉山",
+      "pinyin": null
+    },
+    "entity_type": "mountain",
+    "city_id": "emeishan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 29.51972,
+      "longitude": 103.3325,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Suba em direção aos mosteiros e ao cume dourado, com margem para o inverno."
+  },
+  {
+    "id": "SC-017",
+    "name": {
+      "pt": "Monte Qingcheng",
+      "en": "Mount Qingcheng",
+      "zh": "青城山",
+      "pinyin": null
+    },
+    "entity_type": "mountain",
+    "city_id": "dujiangyan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.910499,
+      "longitude": 103.5577829,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Aproxime a leitura de Laozi da paisagem e dos templos da montanha."
+  },
+  {
+    "id": "SC-018",
+    "name": {
+      "pt": "Mosteiro Wenshu",
+      "en": "Wenshu Monastery",
+      "zh": "文殊院",
+      "pinyin": null
+    },
+    "entity_type": "temple",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.681333,
+      "longitude": 104.078992,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Observe a prática religiosa contemporânea em um mosteiro urbano."
+  },
+  {
+    "id": "SC-019",
+    "name": {
+      "pt": "Ópera de Sichuan",
+      "en": "Sichuan Opera",
+      "zh": "川剧",
+      "pinyin": null
+    },
+    "entity_type": "performance",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Acompanhe a mudança de máscaras e repare no ritmo que sustenta a ilusão teatral."
+  },
+  {
+    "id": "SC-020",
+    "name": {
+      "pt": "People's Park e Casa de Chá Heming",
+      "en": "People’s Park and Heming Teahouse",
+      "zh": "人民公园与鹤鸣茶社",
+      "pinyin": null
+    },
+    "entity_type": "park",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.6595,
+      "longitude": 104.0549,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Peça chá e deixe a tarde correr entre conversas e partidas de mahjong."
+  },
+  {
+    "id": "SC-021",
+    "name": {
+      "pt": "Rua Jinli",
+      "en": "Jinli Street",
+      "zh": "锦里",
+      "pinyin": null
+    },
+    "entity_type": "district",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.6484759,
+      "longitude": 104.04738,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Depois de Wuhou, explore as lanternas e as bancas de comida."
+  },
+  {
+    "id": "SC-022",
+    "name": {
+      "pt": "Kuanzhai Alley",
+      "en": "Kuanzhai Alley",
+      "zh": "宽窄巷子",
+      "pinyin": null
+    },
+    "entity_type": "district",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Compare pátios restaurados e ruas comerciais antes de decidir se vale combinar com Jinli."
+  },
+  {
+    "id": "SC-023",
+    "name": {
+      "pt": "Gastronomia de Sichuan",
+      "en": "Sichuan cuisine",
+      "zh": "川菜",
+      "pinyin": null
+    },
+    "entity_type": "food",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 9,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Compare o efeito da pimenta-de-Sichuan em massas, tofu e caldos."
+  },
+  {
+    "id": "SC-024",
+    "name": {
+      "pt": "Museu da Culinária de Sichuan",
+      "en": "Sichuan Cuisine Museum",
+      "zh": "川菜博物馆",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 1,
+    "summary": "Investigue o papel da fermentação no doubanjiang e a possibilidade de uma aula prática."
+  },
+  {
+    "id": "SC-025",
+    "name": {
+      "pt": "Jiuzhaigou",
+      "en": "Jiuzhaigou",
+      "zh": "九寨沟",
+      "pinyin": null
+    },
+    "entity_type": "reserve",
+    "city_id": "jiuzhaigou",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 33.2,
+      "longitude": 103.9,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Investigue como o inverno altera as cores dos lagos e o acesso às cascatas."
+  },
+  {
+    "id": "SC-026",
+    "name": {
+      "pt": "Huanglong",
+      "en": "Huanglong",
+      "zh": "黄龙",
+      "pinyin": null
+    },
+    "entity_type": "reserve",
+    "city_id": "songpan",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 32.7432,
+      "longitude": 103.833,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Observe as piscinas em terraços minerais se as condições de altitude e acesso permitirem."
+  },
+  {
+    "id": "SC-027",
+    "name": {
+      "pt": "Kangding e Tagong",
+      "en": "Kangding and Tagong",
+      "zh": "康定与塔公",
+      "pinyin": null
+    },
+    "entity_type": "complex",
+    "city_id": "kangding",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 30.32167,
+      "longitude": 101.51972,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Explore a relação entre mosteiros tibetanos e a paisagem de altitude."
+  },
+  {
+    "id": "SC-028",
+    "name": {
+      "pt": "Siguniangshan",
+      "en": "Mount Siguniang",
+      "zh": "四姑娘山",
+      "pinyin": null
+    },
+    "entity_type": "mountain",
+    "city_id": "xiaojin",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 31.10667,
+      "longitude": 102.90167,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": null,
+      "recommended": null,
+      "deep_dive": null
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 0,
+    "has_historical_context": false,
+    "sources_count": 2,
+    "summary": "Compare os vales alpinos e as condições de acesso no inverno."
+  },
+  {
+    "id": "SC-810",
+    "name": {
+      "pt": "Livraria Fangsuo em Taikoo Li e Cena Musical Independente de Yulin (Little Bar)",
+      "en": "Fangsuo Commune Bookstore and Yulin Independent Music Scene (Little Bar)",
+      "zh": "成都方所书店与玉林小酒馆",
+      "pinyin": "Chéngdū Fāngsuǒ Shūdiàn yǔ Yùlín Xiǎojiǔguǎn"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 100,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Fangsuo: diariamente 10h às 22h30 (entrada livre); Little Bar Yulin: diariamente 15h às 2h.",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde na Livraria Fangsuo seguido de noite em Yulin.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Duas faces da cena intelectual e urbana de Chengdu: a monumental livraria subterrânea de concreto sob o templo Daci (Fangsuo) e o lendário Little Bar de Yulin, berço do rock e da música independente chinesa."
+  },
+  {
+    "id": "SC-811",
+    "name": {
+      "pt": "Eastern Suburb Memory · Antiga Fábrica de Válvulas Eletrônicas Hongguang em Chengdu",
+      "en": "Eastern Suburb Memory (Former Chengdu Hongguang Electron Tube Plant)",
+      "zh": "成都东郊记忆",
+      "pinyin": "Chéngdū Dōngjiāo Jìyì"
+    },
+    "entity_type": "industrial_site",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Parque aberto 24h gratuitamente; galerias e lojas tipicamente 10h às 18h–20h.",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde até o início da noite.",
+    "availability": "confirmed",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Antiga fábrica estatal de válvulas eletrônicas e tubos de raios catódicos dos anos 1950 em Chengdu, preservando galpões de tijolo vermelho, torres de água, locomotivas e tubulações hoje integrados a casas de show e museus."
+  },
+  {
+    "id": "SC-812",
+    "name": {
+      "pt": "Museu da Construção da Terceira Frente da China em Panzhihua",
+      "en": "China Third Front Construction Museum, Panzhihua",
+      "zh": "攀枝花中国三线建设博物馆",
+      "pinyin": "Pānzhīhuā Zhōngguó Sānxiàn Jiànshè Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "panzhihua",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "O maior museu nacional dedicado especificamente à história social, industrial e geopolítica da Terceira Frente (1964–1980), situado na cidade siderúrgica criada do zero nos desfiladeiros de Panzhihua."
+  },
+  {
+    "id": "SC-813",
+    "name": {
+      "pt": "Museu de Arte A4 e Centro de Exposições Luxelakes (Chengdu)",
+      "en": "A4 Art Museum & Luxelakes A4X Art Center",
+      "zh": "成都A4美术馆与麓湖艺展中心（A4X）",
+      "pinyin": "Chéngdū A4 Měishùguǎn yǔ Lùhú Yìzhǎn Zhōngxīn"
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 60,
+      "maximum": 90,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.a4residency.com/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta à tarde.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Instituição de arte contemporânea experimental e pesquisa espacial de Chengdu, com destaque para a arquitetura monolítica geométrica do Centro de Exposições de Luxelakes (projetado por Antoine Predock) na Nova Área de Tianfu."
+  },
+  {
+    "id": "SC-814",
+    "name": {
+      "pt": "Museu de Ficção Científica de Chengdu (Zaha Hadid Architects)",
+      "en": "Chengdu Science Fiction Museum",
+      "zh": "成都科幻馆",
+      "pinyin": "Chéngdū Kēhuànguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta à tarde, ficando até o acendimento noturno da fachada sobre o lago.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Edifício futurista em forma de nebulosa estelar flutuando sobre o Lago Jingrong (distrito de Pidu), projetado por Zaha Hadid Architects em tempo recorde (12 meses) para sediar a 81ª Worldcon (2023) e hoje dedicado à história da ficção científica chinesa ('O Problema dos Três Corpos') e da imaginação tecnológica."
+  },
+  {
+    "id": "SC-815",
+    "name": {
+      "pt": "Base de Pandas Gigantes de Wolong Shenshuping (Habitat de Montanha no Inverno)",
+      "en": "Wolong Shenshuping Giant Panda Base",
+      "zh": "卧龙中华大熊猫苑神树坪基地",
+      "pinyin": "Wòlóng Zhōnghuá Dàxióngmāo Yuàn Shénshùpíng Jīdì"
+    },
+    "entity_type": "natural_area",
+    "city_id": "wolong",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 85,
+      "maximum": 90,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno: 9h00 às 17h00 (última entrada 16h30).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar logo às 9h00–10h30 no horário de alimentação matinal.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Centro de pesquisa, reprodução e preparação para reintrodução na natureza do Centro de Conservação de Pandas Gigantes da China, situado a 1.700 m de altitude no coração da Reserva Natural de Wolong — muito menos lotado que a base urbana de Chengdu e célebre pelos pandas brincando na neve em fevereiro."
+  },
+  {
+    "id": "SC-816",
+    "name": {
+      "pt": "Museu de Ciência e Tecnologia de Sichuan (Antigo Pavilhão de 1969 na Praça Tianfu)",
+      "en": "Sichuan Science and Technology Museum",
+      "zh": "四川科技馆",
+      "pinyin": "Sìchuān Kējìguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h20 às 17h00 (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu científico gratuito sediado no monumental edifício de 1969 da Praça Tianfu em Chengdu (com a colossal estátua de Mao Zedong diante da fachada), destacando-se pelas galerias de hidráulica antiga de Dujiangyan, engenharia aeroespacial da Terceira Frente, robótica e física aplicada."
+  },
+  {
+    "id": "SC-817",
+    "name": {
+      "pt": "Museu da Universidade de Sichuan (Nova Sede · Etnografia do Sudoeste e História Natural)",
+      "en": "Sichuan University Museum (New Building)",
+      "zh": "四川大学博物馆（新馆）",
+      "pinyin": "Sìchuān Dàxué Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://museum.scu.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu universitário mais antigo do sudoeste da China (fundado em 1914) em nova sede contemporânea monumental inaugurada em 2023 às margens do rio Jinjiang em Chengdu, integrando antropologia das etnias tibeto-birmanesas (Qiang, Yi, Tibete), arqueologia de Sichuan e acervos de história natural."
+  },
+  {
+    "id": "SC-818",
+    "name": {
+      "pt": "Museu de Imagem Contemporânea de Chengdu (Fotografia e Videoarte)",
+      "en": "Chengdu Contemporary Image Museum",
+      "zh": "成都当代影像馆",
+      "pinyin": "Chéngdū Dāngdài Yǐngxiàngguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 60,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta à tarde.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu dedicado exclusivamente à fotografia contemporânea, cinema experimental e arte da imagem em Chengdu, instalado em edifício minimalista de concreto no Parque de Fotografia de Fuhe (Jinniu)."
+  },
+  {
+    "id": "SC-819",
+    "name": {
+      "pt": "Centro de Lançamento de Satélites de Xichang (Base Espacial — Acesso Restrito)",
+      "en": "Xichang Satellite Launch Center",
+      "zh": "西昌卫星发射中心",
+      "pinyin": "Xīchāng Wèixīng Fāshè Zhōngxīn"
+    },
+    "entity_type": "infrastructure",
+    "city_id": "xichang",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.0,
+      "recommended": 3.0,
+      "deep_dive": 4.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 50,
+      "maximum": 100,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Visitas domésticas ~08:30–17:00 sujeitas a bloqueios por agenda de lançamentos; estrangeiros em regra não admitidos.",
+    "closed_days": [
+      "períodos de preparação e lançamento de foguetes"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "best_time": "Não planejar visita espontânea com passaporte estrangeiro; considerar Wenchang (HI-811) como alternativa.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Histórica base militar espacial nas montanhas de Liangshan (Sichuan), ativa desde 1984 nos programas Longa Marcha, BeiDou e missões lunares Chang'e — mantida no atlas com alerta crítico de fechamento geral para portadores de passaporte estrangeiro."
+  },
+  {
+    "id": "SC-820",
+    "name": {
+      "pt": "Trens Lentos Comunitários 5633/5634 da Velha Ferrovia Chengdu–Kunming (Daliangshan · Puxiong ↔ Panzhihua)",
+      "en": "Old Chengdu–Kunming Railway Community Slow Train 5633/5634",
+      "zh": "成昆铁路老线公益慢火车（5633/5634次）",
+      "pinyin": "Chéngkūn Tiělù Mànhuǒchē"
+    },
+    "entity_type": "route",
+    "city_id": "panzhihua",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3.0,
+      "recommended": 6.0,
+      "deep_dive": 10.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 35,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Serviço ferroviário diário regular (verificar horários atualizados dos trens 5633/5634 ou 5619/5620 no 12306).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Embarcar em trecho parcial diurno entre Xichang e Puxiong (ou Emei–Puxiong no 5619) conferindo o 12306 antes.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Serviço ferroviário lento de interesse social ('trem verde' a menos de 40 km/h e tarifa popular congelada há décadas) percorrendo 376 km da histórica ferrovia de montanha Chengdu–Kunming (1970) entre Puxiong e Panzhihua Sul via Xichang e o Passo Shamalada nas Montanhas Daliang."
+  },
+  {
+    "id": "SC-821",
+    "name": {
+      "pt": "Trem a Vapor de Bitola Estreita de Jiayang (Ferrovia Bashi de 762 mm · Qianwei)",
+      "en": "Jiayang Narrow-Gauge Steam Train (Bashi Railway, Sichuan)",
+      "zh": "嘉阳小火车（芭石铁路窄轨蒸汽列车）",
+      "pinyin": "Jiāyáng Xiǎohuǒchē"
+    },
+    "entity_type": "route",
+    "city_id": "qianwei",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 4.0,
+      "deep_dive": 6.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 80,
+      "maximum": 160,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno: saída turística matinal típica às 10:30 de Yuejin (retorno ~15:30; saída vespertina ~14:30 em fins de semana/feriados).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar à Estação Yuejin até 09:45 para a saída de 10:30 e combinar com a mina de Huangcunjing.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Último sistema ferroviário de bitola estreita (762 mm) operado regularmente por locomotivas a vapor C2 a carvão em zona montanhosa da China (Ferrovia Bashi, construída em 1958–1959 para escoar a mina de carvão de Bagou em Sichuan), combinando mecânica a vapor autêntica e descida opcional à mina histórica de Huangcunjing."
+  },
+  {
+    "id": "SC-822",
+    "name": {
+      "pt": "Poço Profundo de Sal e Gás Natural Shenhai (1835)",
+      "zh": "燊海井",
+      "en": "Shenhai Deep Brine & Natural Gas Well",
+      "pinyin": "Shenhai Jing"
+    },
+    "entity_type": "site",
+    "city_id": "zigong",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 25,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diariamente 08:30–17:30",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Combinar no mesmo dia com o Museu da História da Indústria Salineira de Zigong (SC-012)",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Primeiro poço perfurado do mundo a ultrapassar 1.000 metros (1835) com brocas de percussão por cabos de bambu para extrair salmoura e gás natural na mesma coluna."
+  },
+  {
+    "id": "SC-823",
+    "name": {
+      "pt": "Gráfica Monástica de Xilogravura de Dege (Derge Parkhang · Sichuan Ocidental)",
+      "zh": "德格印经院",
+      "en": "Dege Scripture Printing Monastery (Derge Parkhang)",
+      "pinyin": "Dege Yinjingyuan"
+    },
+    "entity_type": "monument",
+    "city_id": "dege",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 50,
+      "maximum": 50,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diariamente 09:00–11:30 e 14:00–16:30 (intervalo fechado ao meio-dia!)",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Manhã (09:30) durante o turno ativo dos impressores manuais",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Gráfica viva do século XVIII (1729) que preserva mais de 320 mil pranchas entalhadas em bétula e segue imprimindo cânones budistas, medicina tibetana e astronomia inteiramente à mão."
+  },
+  {
+    "id": "SC-824",
+    "name": {
+      "pt": "Casa de Ópera de Sichuan Shufeng Yayun (Pátio Histórico e Camarins em Chengdu)",
+      "zh": "成都蜀风雅韵（琴台路老戏台）",
+      "en": "Shufeng Yayun Sichuan Opera House",
+      "pinyin": "Chengdu Shufeng Yayun"
+    },
+    "entity_type": "activity",
+    "city_id": "chengdu",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 99,
+      "maximum": 300,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Casa aberta 14:00–21:30; apresentação principal diária 20:00–21:30",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.shufengyayun.com/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar por volta das 19:15 para o espetáculo das 20:00",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Palco tradicional em casa de chá dentro do Parque Cultural de Chengdu com Ópera de Sichuan (troca instantânea de máscaras, fogo e lâmpada equilibrada na cabeça) e acesso prévio aos bastidores de maquiagem."
+  },
+  {
+    "id": "SC-825",
+    "name": {
+      "pt": "Montanha Frontal de Qingcheng (Palácios Jianfu, Caverna Tianshi e Shangqing)",
+      "zh": "青城山前山（建福宫·天师洞·上清宫）",
+      "en": "Mount Qingcheng (Front Mountain Taoist Temples)",
+      "pinyin": "Qingchengshan Qianshan"
+    },
+    "entity_type": "religion",
+    "city_id": "dujiangyan",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3.5,
+      "recommended": 5.0,
+      "deep_dive": 7.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 40,
+      "maximum": 80,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (1/nov–31/mar): 08:30–17:00 (venda de bilhetes encerra às 16:30)",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã inteira após 08:30 combinada ou alternada com o Parque Hidráulico de Dujiangyan",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Berço lendário da igreja taoísta celeste de Zhang Daoling no século II d.C., incrustado sob floresta subtropical sempre-verde úmida e névoa invernal a menos de 1 hora de Chengdu."
+  },
+  {
+    "id": "SC-826",
+    "name": {
+      "pt": "Cidade das Duas Bombas em Zitong (Antiga Sede da Academia Chinesa de Física Aplicada)",
+      "zh": "绵阳梓潼两弹城",
+      "en": "Two-Bomb City (Former CAEP Headquarters, Zitong)",
+      "pinyin": "Mianyang Zitong Liangdancheng"
+    },
+    "entity_type": "history",
+    "city_id": "zitong",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.0,
+      "recommended": 3.0,
+      "deep_dive": 4.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 60,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.zgldc.net/",
+    "foreign_visitor_access": "restricted",
+    "best_time": "Não viajar ao local sem confirmação telefônica prévia explícita para portadores de passaporte estrangeiro",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Antigo quartel-general secreto da Terceira Frente (1969–1992) em bosques de Sichuan onde Deng Jiaxian e equipes da CAEP projetaram sistemas nucleares em prédios camuflados de tijolo vermelho — com forte restrição/exigência de aprovação prévia para estrangeiros."
+  },
+  {
+    "id": "SC-827",
+    "name": {
+      "pt": "Museu Nacional das Lanternas da China em Zigong (Engenharia Luminosa Artesanal)",
+      "zh": "自贡中国彩灯博物馆",
+      "en": "China Lantern Museum (Zigong)",
+      "pinyin": "Zhongguo Caideng Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "zigong",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.0,
+      "deep_dive": 3.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–17:30 (última entrada 17:00; feriado do Festival da Primavera geralmente abre inclusive às segundas)",
+    "closed_days": [
+      "Segunda-feira fora de feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "http://www.lantern-museum.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "À tarde (14:00–16:00) antes de seguir diretamente para o acendimento das 18:00 no parque noturno (`SC-014`)",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Único museu nacional dedicado exclusivamente à história técnica e artística da confecção de lanternas monumentais na China — explicando armações de aço/bambu, motores cinéticos e materiais inusitados como frascos de vidro e porcelana."
+  }
+]

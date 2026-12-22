@@ -36,8 +36,8 @@
     "Wuhan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5619208,
+    "longitude": 114.2374383,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -64,18 +64,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Museu interno adequado ao inverno; reserva via miniprograma 湖北文旅码 (confirmar fluxo com passaporte)."
+      "Museu interno adequado ao inverno; estrangeiros sem ID chinesa no miniprograma 湖北文旅码 utilizam o guichê/acesso manual com apresentação do passaporte original."
     ],
     "best_time": "Terça a sexta pela manhã.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-811-01",
+      "type": "cover",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada do museu histórico dedicado a Zhang Zhidong e à Siderúrgica de Hanyang no inverno",
+      "caption_pt": "Complexo da antiga Siderúrgica de Hanyang e Museu de Zhang Zhidong em Qintai Avenue (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-811-02",
+      "type": "gallery",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Relíquia industrial e edifício do Museu Zhang Zhidong na avenida Qintai",
+      "caption_pt": "Equipamentos e área externa do sítio siderúrgico histórico de Hanyang no inverno (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-811-03",
+      "type": "gallery",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%281%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%281%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acervo ferroviário e peças metálicas em exibição junto ao museu de Hanyang",
+      "caption_pt": "Acervo industrial histórico do complexo da Siderúrgica de Hanyang em fevereiro (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-811-04",
+      "type": "gallery",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%282%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%282%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Memorial e pátio de patrimônio siderúrgico de Zhang Zhidong",
+      "caption_pt": "Espaço museológico e vestígios da industrialização Qing tardia em Hanyang (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-811-05",
+      "type": "gallery",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%283%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E5%BC%A0%E4%B9%8B%E6%B4%9E%E4%B8%8E%E6%B1%89%E9%98%B3%E9%93%81%E5%8E%82%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_-_fllee_%283%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva do sítio histórico da Siderúrgica de Hanyang em Wuhan",
+      "caption_pt": "Conjunto externo do museu em Hanyang no mês de fevereiro (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Hanyang_Ironworks",
@@ -95,13 +166,25 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 张之洞与武汉博物馆 (way/1218438142)",
+      "url": "https://www.openstreetmap.org/way/1218438142",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 169 Qintai Avenue, distrito de Hanyang, Wuhan (汉阳区琴台大道169号). Gratuito com reserva.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas diretamente no edifício atual do 张之洞与武汉博物馆 (OSM way/1218438142: 30.5619208, 114.2374383).",
+    "Acesso de estrangeiros atualizado para allowed mediante registro presencial com passaporte original no guichê de visitantes caso o miniprograma 湖北文旅码 recuse documentos não chineses."
   ],
   "active": true
 }

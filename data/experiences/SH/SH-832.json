@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.235301,
+    "longitude": 121.4862975,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 2.6
   },
   "cost": {
     "currency": "CNY",
@@ -59,21 +59,23 @@
   "visit": {
     "environment": "indoor",
     "opening_hours": "Apenas sábados e domingos: 09:30–12:00 (última entrada 11:00) e 13:00–16:30 (última entrada 16:00); fechado de segunda a sexta",
-    "closed_days": [],
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro (somente fins de semana e feriados nacionais)"
     ],
-    "best_time": null,
+    "best_time": "Manhã (09:30–11:00) ou início da tarde (13:00–15:30) de terça a sexta; atenção à pausa do almoço das 12:00 às 13:00.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-832-img-01",
+      "type": "cover",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Telecom_Museum.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Shanghai_Telecom_Museum.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada clássica de 1922 do Museu das Telecomunicações na Yan'an East Road nº 34",
+      "caption_pt": "Antigo edifício de 1922 da Great Northern / Eastern Extension Telegraph na Yan'an East Rd 34.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-832-img-02",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%BF%90%E9%87%8F%E5%BC%80%E9%80%9A%E5%BB%B6%E5%AE%89%E4%B8%9C%E8%B7%AF%E5%A4%96%E6%BB%A9.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E4%B8%AD%E8%BF%90%E9%87%8F%E5%BC%80%E9%80%9A%E5%BB%B6%E5%AE%89%E4%B8%9C%E8%B7%AF%E5%A4%96%E6%BB%A9.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredor da Yan'an East Road junto ao Bund com o Museu das Telecomunicações ao fundo",
+      "caption_pt": "Entorno urbano em fevereiro na junção da Yan'an East Road com o Bund (fevereiro de 2017).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.shdxbwg.com/",
@@ -95,13 +126,35 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Shanghai Telecom Museum (34 Yan'an East Rd) — OpenStreetMap Way 378107164",
+      "url": "https://www.openstreetmap.org/way/378107164",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shanghai Telecom Museum (Q28413883) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q28413883",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita mediante reserva real-name prévia (WeChat 上海电信博物馆 ou site oficial) com passaporte.",
-    "Candidato D-G2-034 promovido em G2-B34. Atenção crítica ao calendário: fechado de segunda a sexta."
+    "Candidato D-G2-034 promovido em G2-B34. Atenção crítica ao calendário: fechado de segunda a sexta.",
+    "Coordenada exata da sede atual na Av. Yan'an Leste nº 34 (OSM way/378107164; distinto da sede de 1908 no Bund nº 7 / Bangkok Bank). Horário dividido: 09:30–12:00 (entra até 11:00) e 13:00–16:30 (entra até 16:00), gratuito com passaporte físico (Metrô Yuyuan / East Nanjing Rd).",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta centro/Bund); waiting=0.1h; total=2.6h sobre recommended=2.0h."
   ],
   "active": true
 }

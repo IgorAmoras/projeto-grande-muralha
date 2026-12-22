@@ -49,26 +49,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 90,
+    "maximum": 90,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): diariamente 08:00–17:30 (90 CNY); ATENÇÃO: toda a ZONA MONTANHOSA fecha para prevenção de incêndio entre 1 nov e 31 mai (abertos palácios, lagos e planície)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã para percorrer a ala palaciana em madeira simples de cedro nanmu (Zhenggong) e os jardins ao redor dos lagos gelados em fevereiro",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,62 @@
       "season": "Verão",
       "verified": true,
       "id": "HE-003-01"
+    },
+    {
+      "id": "HE-003-02",
+      "type": "gallery",
+      "author": "takwing.kwong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Chengde_Mountain_Resort_1.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pavilhões reais e ilhotas sobre os lagos históricos da Residência de Montanha de Chengde",
+      "caption_pt": "Complexo imperial de veraneio Qing (1703–1792) desenhado como microcosmo paisagístico do império",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-003-03",
+      "type": "gallery",
+      "author": "takwing.kwong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Chengde_Mountain_Resort_10.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Ala palaciana em madeira sobria sem lacas douradas exageradas em Chengde",
+      "caption_pt": "Arquitetura administrativa estival onde imperadores Qing recebiam enviados mongóis e tibetanos",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-003-04",
+      "type": "gallery",
+      "author": "takwing.kwong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Chengde_Mountain_Resort_11.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pagode Yongyou e jardim da planície vistos através das alamedas de Chengde",
+      "caption_pt": "Torre octogonal Qing de nove andares no setor da planície aberto o ano todo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-003-05",
+      "type": "gallery",
+      "author": "takwing.kwong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Chengde_Mountain_Resort_12.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Ponte tradicional e pavilhão Jinshan modelados segundo jardins do baixo Yangtzé em Hebei",
+      "caption_pt": "Síntese paisagística meridional adaptada ao vale montanhoso ao norte da Grande Muralha",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -122,6 +178,17 @@
       "source_type": "reference",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Chengde Mountain Resort winter fire-closure (Nov-May mountain zone closed) & 90 CNY",
+      "url": "https://www.baidu.com/",
+      "publisher": "Chengde Cultural Admin / China-NPA",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

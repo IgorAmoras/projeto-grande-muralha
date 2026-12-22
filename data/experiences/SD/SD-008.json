@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 50,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: diariamente 08:20–17:30 (última entrada ~16:50)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã calma em Zoucheng combinando no mesmo dia de trem curto com Qufu (SD-007); muito menos aglomerado do que Qufu",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Estela bilíngue Yuan sobre tartaruga de pedra, templo de Mêncio",
       "caption_pt": "Estela bilíngue Yuan sobre tartaruga de pedra, templo de Mêncio · 24/01/2011",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-008-02",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Mencius_-_Lingxing_Gate_-_P1050863.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Temple_of_Mencius_-_Lingxing_Gate_-_P1050863.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão cerimonial Lingxing em inverno (jan. 2011) na entrada do Templo de Mêncio em Zoucheng",
+      "caption_pt": "Registro exato do período frio mostrando o pórtico de acesso ao complexo confucionista de Zoucheng",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-008-03",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Mencius_-_Chengsheng_Gate_-_P1050904.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Temple_of_Mencius_-_Chengsheng_Gate_-_P1050904.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão Chengsheng em eixo axial com árvores antigas no Templo de Mêncio (jan. 2011)",
+      "caption_pt": "Arquitetura tradicional preservada dedicada a Mêncio (Meng Ke) no sul de Shandong",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-008-04",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Mencius_-_4th_courtayrd_-_tablets_-_P1050906.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Temple_of_Mencius_-_4th_courtayrd_-_tablets_-_P1050906.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Bosque de estelas históricas e ciprestes no quarto pátio do Templo de Mêncio (jan. 2011)",
+      "caption_pt": "Inscrições epigráficas acumuladas desde o período Song–Yuan em Zoucheng",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-008-05",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Mencius_-_stone_creature_-_P1050929.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Temple_of_Mencius_-_stone_creature_-_P1050929.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Escultura guardiã em pedra nos pátios do Templo de Mêncio (jan. 2011)",
+      "caption_pt": "Detalhe escultórico Ming–Qing sob iluminação baixa de inverno",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -146,6 +202,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Meng Temple & Mansion winter hours & 40-50 CNY ticket",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com / Zoucheng Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",

@@ -34,8 +34,8 @@
     "马尾造船厂旧址"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.9885427,
+    "longitude": 119.443306,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo: 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã entre terça e sexta combinando com o Museu Chuanzheng (FJ-819)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -79,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-004-01",
+      "type": "cover",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Architectures_of_Fujian_Ship_Administration,_2019-09-28_07.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Architectures_of_Fujian_Ship_Administration%2C_2019-09-28_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antiga oficina de máquinas e turbinas do Estaleiro de Mawei (Fuzhou)",
+      "caption_pt": "Pavilhão industrial oitocentista em tijolo e tesouras metálicas preservado no complexo da Administração Naval de Fujian",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-004-02",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Architectures_of_Fujian_Ship_Administration,_2019-09-28_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Architectures_of_Fujian_Ship_Administration%2C_2019-09-28_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior estrutural da oficina de máquinas navais de Mawei",
+      "caption_pt": "Treliças e vão industrial do complexo criado a partir de 1866 para modernização naval chinesa",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-004-03",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%94%BF%E5%AE%98%E7%95%8C%E7%A2%91.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/%E8%88%B9%E6%94%BF%E5%AE%98%E7%95%8C%E7%A2%91.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco demarcatório de fronteira da Administração Naval em Mawei",
+      "caption_pt": "Estela histórica delimitando a zona industrial estatal da era Qing em Fuzhou",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Shipyard retains its historical glory_ Events_ Fujian Provincial People's Government",
@@ -123,6 +168,16 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Estaleiro de Mawei, Fuzhou",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%A9%AC%E5%B0%BE%E9%80%A0%E8%88%B9%E5%8E%82%20%E7%A6%8F%E5%B7%9E&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -130,7 +185,8 @@
   "notes": [
     "No cadastro de Mawei de 2023, o museu de Gangkou Lu era gratuito de terça a domingo das 9h às 17h. Reconfirmar esses dados. A estimativa cobre a parte patrimonial diurna. Apurar ingresso, idioma e temporada do espetáculo em separado.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do sítio industrial histórico do Estaleiro de Mawei (OSM way/431595199). Conjunto fotográfico 100% disjunto de FJ-819."
   ],
   "active": true
 }

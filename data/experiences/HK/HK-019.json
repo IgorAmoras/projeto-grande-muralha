@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Parque temático da ilha de Lantau.",
-  "description": null,
-  "historical_context": null,
+  "description": "Parque temático da franquia Disney instalado em aterro na baía de Penny's Bay na Ilha de Lantau, com linha própria de metrô (Disneyland Resort Line) e áreas temáticas recentes como World of Frozen.",
+  "historical_context": "Inaugurado em setembro de 2005 após grande projeto de aterramento marítimo em Penny's Bay na costa norte de Lantau, o complexo expandiu-se em 2011–2013 (Mystic Manor e Grizzly Gulch) e novamente em novembro de 2023 com a primeira área temática dedicada a Frozen no mundo.",
   "why_visit": "Parque temático da ilha de Lantau.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Atração original sem trilhos Mystic Manor com tecnologia trackless e acervo ficcional de artefatos",
+    "Área World of Frozen inaugurada em novembro de 2023 ao pé dos morros de Lantau",
+    "Linha ferroviária temática dedicada entre Sunny Bay e Penny's Bay com janelas em formato Mickey"
+  ],
   "categories": [
     "popular"
   ],
@@ -30,9 +34,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 5.0,
+    "recommended": 8.0,
+    "deep_dive": 10.0
   },
   "time_hours": {
     "travel": null,
@@ -41,26 +45,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 669,
+    "maximum": 939,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~10:00/10:30 às 20:30/21:30 (conforme calendário diário oficial)",
     "closed_days": [],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "reservation_required": true,
+    "reservation_url": "https://www.hongkongdisneyland.com",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Durante o Ano-Novo Chinês (fev/2027) vigora precificação Tier 3 ou Tier 4 (HK$ 849–939) e exigência obrigatória de agendamento prévio de data no aplicativo/site."
+    ],
+    "best_time": "Terça a quinta após a primeira semana de fevereiro.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 1,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,6 +86,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Hong Kong Disneyland",
       "caption_pt": "Hong Kong Disneyland",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-019-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Hong_Kong_Disneyland_MTR_Exit.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_MTR_Exit.jpg",
+      "author": "InfinityAtom",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão arquitetônico da saída da estação MTR Hong Kong Disneyland Resort",
+      "caption_pt": "Saída da estação ferroviária dedicada na entrada do Hong Kong Disneyland Resort em Lantau (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-019-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Disneyland_Hong_Kong_China_2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_2.jpg",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Praça central e fachada temática de entrada do parque em Penny's Bay",
+      "caption_pt": "Pórtico vitoriano e área principal de acesso no interior do Hong Kong Disneyland (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-019-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Disneyland_Hong_Kong_China_3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Disneyland_Hong_Kong_China_3.jpg",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Atração aérea clássica cercada pelas encostas da Ilha de Lantau",
+      "caption_pt": "Área externa de atrações com a paisagem verde de Penny's Bay ao fundo (CC BY 4.0).",
       "season": null,
       "verified": true
     }
@@ -104,6 +152,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Hong Kong Disneyland — 1-Day Ticket 4-Tier Calendar & Reservation",
+      "url": "https://www.hongkongdisneyland.com",
+      "publisher": "Hong Kong Disneyland",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

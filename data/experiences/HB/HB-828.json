@@ -58,24 +58,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "09:00–12:00 (última entrada 11:00) e 14:00–17:00",
+    "opening_hours": "Quarta a domingo, 09:00–12:00 (última entrada 11:00) e 14:00–17:00 (última entrada 16:00).",
     "closed_days": [
-      "Verificar localmente eventuais fechamentos de segunda-feira ou feriado"
+      "Segunda-feira e terça-feira (fechamento semanal duplo; confirmar feriados)"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "allowed",
+    "foreign_visitor_access": "unknown",
     "seasonality": [
-      "Fevereiro interno climatizado; funciona como extensão natural de meio dia após visita a Wudangshan na mesma prefeitura de Shiyan."
+      "Museu coberto em Shiyan; requer agendamento prévio nominal obrigatório via conta WeChat '东风头条' (seção 博物馆), podendo enfrentar lotação elevada no recesso de Ano-Novo Chinês."
     ],
     "best_time": "Manhã entre 09:00 e 11:30 ou tarde após as 14:00 com passaporte no acesso local",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,12 +96,26 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "东风汽车博物馆 开放时间（周三至周日）、“东风头条”预约制及咨询电话",
+      "url": "https://www.dfmc.com.cn/",
+      "publisher": "Dongfeng Motor / Imprensa de Wuhan e Shiyan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Confirmar na véspera eventual ajuste de turno de almoço."
+    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Confirmar na véspera eventual ajuste de turno de almoço.",
+    "CORREÇÃO OPERACIONAL GEM-04: ao contrário do registro anterior sem reserva, o Museu do Automóvel Dongfeng FECHA ÀS SEGUNDAS E TERÇAS-FEIRAS (funcionando apenas de quarta a domingo) e exige RESERVA NOMINAL OBRIGATÓRIA via conta WeChat '东风头条'.",
+    "Acesso de estrangeiros reclassificado honestamente para unknown: como a entrada sem agendamento é barrada e o cadastro por passaporte não foi confirmado na plataforma online, recomenda-se ligar previamente para +86 0719-8227822.",
+    "Coordenadas WGS84 intencionalmente mantidas como null: Nominatim retornou apenas o centro administrativo do distrito 张湾区 (32.6533956, 110.7653616, relation/3206793), insuficiente pelo contrato geográfico. Sem fotografias qualificadas no Wikimedia Commons até a data."
   ],
   "active": true
 }

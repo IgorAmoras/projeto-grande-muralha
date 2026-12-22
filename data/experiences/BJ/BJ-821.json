@@ -36,8 +36,8 @@
     "ferrovia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.358158,
+    "longitude": 116.00679,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 3.75
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-821-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E9%9D%92%E9%BE%99%E6%A1%A5%E7%AB%99%E6%B2%99%E7%9B%98%E6%A8%A1%E5%9E%8B_3059.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E9%BE%99%E6%A1%A5%E7%AB%99%E6%B2%99%E7%9B%98%E6%A8%A1%E5%9E%8B_3059.jpg",
+      "author": "David290",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete topográfica da Estação Qinglongqiao e do traçado ferroviário em zigue-zague no Memorial Zhan Tianyou",
+      "caption_pt": "Maquete do traçado em zigue-zague ('人') de Qinglongqiao em exposição (14/08/2019)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_01.jpg",
+      "author": "深鸣",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Exposições históricas sobre a Ferrovia Pequim-Zhangjiakou no Memorial Zhan Tianyou",
+      "caption_pt": "Galeria interna do Memorial Zhan Tianyou em Badaling (10/07/2024)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_02.jpg",
+      "author": "深鸣",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sala expositiva com documentos e painéis de engenharia ferroviária no Memorial Zhan Tianyou",
+      "caption_pt": "Documentação e projetos de engenharia ferroviária (10/07/2024)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A9%B9%E5%A4%A9%E4%BD%91%E7%BA%AA%E5%BF%B5%E9%A6%86-20240710_03.jpg",
+      "author": "深鸣",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Artefatos e instrumentos topográficos preservados no Memorial Zhan Tianyou",
+      "caption_pt": "Acervo de artefatos ferroviários em Badaling (10/07/2024)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Zhan_Tianyou",
@@ -95,13 +152,25 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q16928955",
+      "title": "Zhan Tianyou Memorial Hall (Q16928955) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto: 20 CNY. Completa a tríade do Museu Ferroviário da China junto a BJ-005 e BJ-006.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Trem-bala a partir de Beijing North ou Qinghe até Badaling Great Wall Station (19–30 min cada trecho, 16–31 CNY, embarque direto com passaporte); o trem suburbano histórico S2 de Huangtudian leva ~2h cada trecho.",
+    "Tempo estimado (time_hours): travel=2.0h (ida e volta via metrô + trem-bala de Beijing North/Qinghe até Badaling); waiting=0.25h (embarque ferroviário e bilheteria); total=3.75h sobre recommended=1.5h."
   ],
   "active": true
 }

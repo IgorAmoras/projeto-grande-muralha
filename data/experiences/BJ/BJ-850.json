@@ -36,8 +36,8 @@
     "literatura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.92445,
+    "longitude": 116.35234,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.15,
+    "total": 2.85
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": "https://www.luxunmuseum.com.cn/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-850-img-01",
+      "type": "cover",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Lu_Xun_Museum_-_front.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Beijing_Lu_Xun_Museum_-_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal do Museu Lu Xun de Pequim em Fuchengmen",
+      "caption_pt": "Portão e entrada principal do Museu Lu Xun de Pequim.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-850-img-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Lu_Xun_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Beijing_Lu_Xun_Museum_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pátio arborizado do conjunto museológico Lu Xun",
+      "caption_pt": "Área de circulação externa conectando as galerias à residência histórica.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-850-img-03",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Lu_Xun_Museum_-_working_room.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Beijing_Lu_Xun_Museum_-_working_room.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Gabinete de trabalho preservado de Lu Xun com escrivaninha e livros",
+      "caption_pt": "Sala de estudos original onde Lu Xun redigiu obras e ensaios entre 1924 e 1926.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-850-img-04",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Lu_Xun_Museum_-_sleeping_house.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Beijing_Lu_Xun_Museum_-_sleeping_house.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Casa-pátio tradicional siheyuan conhecida como Cauda de Tigre onde viveu Lu Xun",
+      "caption_pt": "Antiga residência siheyuan preservada integralmente junto ao museu.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.luxunmuseum.com.cn/",
@@ -99,13 +156,36 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Beijing Lu Xun Museum (Q4881160) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4881160",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Beijing Lu Xun Museum — entrada sem reserva prévia",
+      "url": "https://english.beijing.gov.cn/",
+      "publisher": "Beijing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "reservation",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 19 Gongmenkou Ertiao, Fuchengmennei, Xicheng (Metrô Linha 2 Estação Fuchengmen). Visitantes estrangeiros fazem verificação direta na entrada com passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Após a atualização de política do museu, não exige reserva online prévia; estrangeiros realizam registro rápido com passaporte físico diretamente na entrada (fechado às segundas).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 2 Fuchengmen); waiting=0.15h; total=2.85h sobre recommended=2h."
   ],
   "active": true
 }

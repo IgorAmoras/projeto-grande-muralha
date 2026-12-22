@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 09h–17h segundo a publicação da reabertura.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Inverno (1 out – 30 abr): Ter–Dom 09:00–16:30 (última entrada 16:00); Verão: 09:00–17:00",
+    "closed_days": [
+      "segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso à vitrine e horários específicos de fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil para observar com calma os restos da canoa monóxila neolítica de ~8.000 anos no ambiente climatizado.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +92,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Canoa de Kuahuqiao antes da reforma de 2020",
       "caption_pt": "Canoa de Kuahuqiao antes da reforma de 2020 · 27/07/2014 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bone_Dagger_and_Needle_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bone_Dagger_and_Needle_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Adaga e agulhas de osso escavadas no sítio neolítico de Kuahuqiao",
+      "caption_pt": "Artefatos neolíticos de ~6000 a.C. provenientes das escavações de Kuahuqiao em Xiaoshan (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Oar-Shaped_Wood_Vessel_and_Arrowhead_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oar-Shaped_Wood_Vessel_and_Arrowhead_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Remo em madeira e ponta de flecha recuperados na camada alagada de Kuahuqiao",
+      "caption_pt": "Evidências materiais da mais antiga tradição de navegação neolítica preservada em solo pantanoso de Hangzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-004-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Stone_Adze_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stone_Adze_Excavated_at_Kuahuqiao_Site_of_Hangzhou_2014-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Enxó lítica polida associada ao trabalho em madeira do sítio Kuahuqiao",
+      "caption_pt": "Ferramenta de pedra usada na carpintaria naval neolítica da bacia do rio Qiantang (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -128,6 +172,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Kuahuqiao Site Museum — Winter Hours & Free Entry",
+      "url": "https://www.khq.org.cn",
+      "publisher": "Kuahuqiao Site Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

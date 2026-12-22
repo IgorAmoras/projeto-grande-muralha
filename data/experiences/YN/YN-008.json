@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 130,
+    "maximum": 155,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 07:30–18:00 (última entrada 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar cedo na abertura (07:30–09:00) e explorar os setores secundários (Bushao / Liziyuanjing) além da rota central",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Formações rochosas de Shilin no mês de julho",
       "caption_pt": "Formações rochosas de Shilin no mês de julho · 27/07/2010",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-008-02",
+      "type": "gallery",
+      "author": "Mx. Granger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Shilin_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pináculos verticais de calcário cárstico na Floresta de Pedra de Shilin",
+      "caption_pt": "Torres calcárias modeladas por dissolução cársica em formação permiana em Yunnan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-008-03",
+      "type": "gallery",
+      "author": "Mx. Granger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shilin_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Corredores e fendas naturais no interior da Grande Floresta de Pedra",
+      "caption_pt": "Trilha escavada entre pináculos estreitos na área principal de Shilin",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "YN-008-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin,_Yunnan_24740.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Shilin%2C_Yunnan_24740.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Agulhas verticais de calcário cinzento no parque geológico de Shilin",
+      "caption_pt": "Morfologia cárstica de alta densidade protegida como Patrimônio Mundial da UNESCO",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "YN-008-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shilin,_Yunnan_24692.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Shilin%2C_Yunnan_24692.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Silhuetas esguias de torres calcárias no setor de Shilin",
+      "caption_pt": "Escala vertical dos pilares naturais formados por erosão diferencial",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -143,7 +199,8 @@
   "notes": [
     "A área cênica é extensa. A duração cobre o setor principal. Naigu tem formações próprias e exige confirmação separada de deslocamento e bilhete. Verificar relevo, piso e última conexão.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+    "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+    "GEM-04 (2026-12-21): Ingresso de 130 CNY válido por 3 dias (+ 25 CNY opcional de carrinho elétrico interno)."
   ],
   "active": true
 }

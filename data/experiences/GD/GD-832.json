@@ -36,8 +36,8 @@
     "arquitetura noturna"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.11743056,
+    "longitude": 113.26590278,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.75,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Inverno (fev): período do Ano Novo Chinês gera ALTA DEMANDA no sul — comprar bilhetes com antecedência especialmente em fevereiro de 2027."
     ],
     "best_time": "Partida por volta das 19:30–20:00 no Píer Tianzi ou Dashatou para pegar iluminação total e menor vento",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 1,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-832-01",
+      "type": "cover",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%B8%B8_-_Pearl_River_Night_Cruise_-_2015.12_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E7%8F%A0%E6%B1%9F%E5%A4%9C%E6%B8%B8_-_Pearl_River_Night_Cruise_-_2015.12_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Horizonte iluminado do Rio das Pérolas visto durante cruzeiro noturno em dezembro",
+      "caption_pt": "Paisagem noturna das margens iluminadas do Rio das Pérolas vista a bordo em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-832-02",
+      "type": "gallery",
+      "author": "TONY LU",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pearl_River_Sightseeing_Boat_(Guangzhou_Red).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Pearl_River_Sightseeing_Boat_%28Guangzhou_Red%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Embarcação turística iluminada 'Guangzhou Red' navegando pelo Rio das Pérolas à noite",
+      "caption_pt": "Barco turístico noturno operando no eixo central de Guangzhou entre os píeres e a Torre de Cantão.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-832-03",
+      "type": "gallery",
+      "author": "Daniel Lu ( User:dllu )",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canton_Tower_at_night_Guangzhou_2024_dllu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Canton_Tower_at_night_Guangzhou_2024_dllu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre de Cantão e reflexos coloridos sobre o Rio das Pérolas à noite",
+      "caption_pt": "Trecho leste do percurso fluvial dominado pela Torre de Cantão iluminada à noite.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-832-04",
+      "type": "gallery",
+      "author": "Eduardo M. C.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_at_night,_Guangzhou_(5929153722).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Zhujiang_New_Town_at_night%2C_Guangzhou_%285929153722%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Orla de Zhujiang New Town e arranha-céus iluminados na margem norte do Rio das Pérolas",
+      "caption_pt": "Frente urbana de Zhujiang New Town vista ao longo da navegação noturna.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-832-05",
+      "type": "gallery",
+      "author": "WKDx417",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TinZiMaaTau.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/TinZiMaaTau.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do terminal histórico de embarque do Píer Tianzi em Guangzhou",
+      "caption_pt": "Píer Tianzi (天字码头), ponto tradicional de partida e retorno dos cruzeiros noturnos.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zjyeyou.com/",
@@ -94,12 +165,34 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — Tianzi Wharf (Q7227364)",
+      "url": "https://www.wikidata.org/wiki/Q7227364",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Pearl River Night Cruise and Tianzi Wharf files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Tianzi_Wharf",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha China Noturna (G3-B014). Reservar assentos em convés aberto previamente sobretudo se coincidir com o período de Ano Novo Chinês em fevereiro de 2027."
+    "Campanha China Noturna (G3-B014). Reservar assentos em convés aberto previamente sobretudo se coincidir com o período de Ano Novo Chinês em fevereiro de 2027.",
+    "Coordenadas WGS84 (23.11743056, 113.26590278 · Wikidata Q7227364) referem-se ao histórico Píer Tianzi (天字码头), principal ponto de embarque dos cruzeiros noturnos pelo Rio das Pérolas em Yuexiu, Guangzhou.",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Guangzhou (Linha 2 Haizhu Square / Linha 6 Beijing Rd) até o píer + ~0.75h de antecedência para troca/checagem de bilhete e fila de embarque + 1.0h mínimo de travessia (total >= 2.25h)."
   ],
   "active": true
 }

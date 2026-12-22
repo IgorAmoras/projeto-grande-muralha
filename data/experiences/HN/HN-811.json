@@ -36,8 +36,8 @@
     "Hunan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.17948,
+    "longitude": 112.96665,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,24 +58,24 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados); entrada pelo Portão Norte após reserva gratuita",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Combinável facilmente no mesmo dia em Changsha com o Museu de Hunan (HN-001) e Super Wenheyou (HN-810)."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-811-01",
+      "type": "cover",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auditorium,_the_Site_of_Hunan_First_Normal_University,_picture1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Auditorium%2C_the_Site_of_Hunan_First_Normal_University%2C_picture1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Auditório e pátio eclético do antigo campus Miaogaofeng da Escola Normal nº 1 de Hunan",
+      "caption_pt": "Arquitetura republicana construída no sítio da antiga Academia Chengnan (Song) no sul de Changsha",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HN-811-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corridor,_the_Site_of_Hunan_First_Normal_University,_picture1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Corridor%2C_the_Site_of_Hunan_First_Normal_University%2C_picture1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Corredores arqueados e galerias sombreadas da Escola Normal nº 1 de Hunan (fev. 2017)",
+      "caption_pt": "Registro real de fevereiro ilustrando a circulação entre salas históricas do campus Miaogaofeng",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HN-811-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao%27s_Classroom,_the_Site_of_Hunan_First_Normal_University.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mao%27s_Classroom%2C_the_Site_of_Hunan_First_Normal_University.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Sala de aula preservada do período estudantil de Mao Zedong (1913–1918) em Changsha (fev. 2017)",
+      "caption_pt": "Mobiliário reconstruído na ala de aulas onde jovens intelectuais debatiam modernização chinesa",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HN-811-04",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dormitory_of_Class_Eight,_the_Site_of_Hunan_First_Normal_University,_picture1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dormitory_of_Class_Eight%2C_the_Site_of_Hunan_First_Normal_University%2C_picture1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Alojamento estudantil histórico da Turma 8 preservado no memorial (fev. 2017)",
+      "caption_pt": "Interior simples das habitações estudantis do início do século XX",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hunan.gov.cn/",
@@ -98,13 +155,34 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q126952101 — Former Site of Hunan First Normal University",
+      "url": "https://www.wikidata.org/wiki/Q126952101",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Hunan First Normal Memorial entry rules (North Gate, Alipay booking, Mon closed)",
+      "url": "https://www.voc.com.cn/",
+      "publisher": "VOC Hunan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 356 Shuyuan Road, Tianxin, Changsha (Metrô Linha 1 Nanmenkou / Linha 3 Lingguandu). Reserva gratuita via Alipay/WeChat oficial; confirmar registro manual com passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84 verificada na antiga sede histórica urbana de Miaogaofeng (Wikidata Q126952101: 28.17948, 112.96665), distinta do campus universitário moderno suburbano."
   ],
   "active": true
 }

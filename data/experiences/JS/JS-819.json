@@ -35,8 +35,8 @@
     "Nantong"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.0255,
+    "longitude": 120.85345,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -61,21 +61,21 @@
     "closed_days": [
       "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
-    "best_time": "Manhã combinada com passeio ao redor do rio Haohe e Museu de Nantong",
-    "availability": "unverified",
+    "best_time": "Terça a sexta entre 09:00 e 16:00 em conjunto com o próximo Museu de Nantong às margens do fosso histórico Haohe.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -87,7 +87,64 @@
     "Entrada gratuita na área histórica de Haohe em Nantong.",
     "Dimensão B3 (2026-12-21): Gratuito, aberto Ter–Dom 09:00–17:00 (entra até 16:30), fecha às segundas."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "JS-819-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/China_Abacuses_Museum_01_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Abacuses_Museum_01_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pavilhão em formato arquitetônico de ábaco estilizado do Museu do Ábaco da China em Nantong",
+      "caption_pt": "Fachada temática do Museu Nacional do Ábaco às margens do fosso histórico Haohe em Nantong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-819-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/China_Abacuses_Museum_03_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Abacuses_Museum_03_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Ábaco Qing monumental de 49 fileiras em jade confeccionado por Zhou Maoqi em Nantong",
+      "caption_pt": "Instrumento de cálculo mecânico Qing de altíssima precisão numérica preservado no acervo (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-819-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/China_Abacuses_Museum_02_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Abacuses_Museum_02_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Soroban japonês e tratado impresso clássico Meiji sobre algoritmos de ábaco",
+      "caption_pt": "Coleção internacional comparada de ábacos e manuais históricos de cálculo em Nantong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-819-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/China_Abacuses_Museum_05_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Abacuses_Museum_05_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Exemplar raro de ábaco cerâmico policromo exposto nas galerias temáticas",
+      "caption_pt": "Diversidade de materiais e tipologias construtivas no Museu do Ábaco da China (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://nt.bendibao.com/",
@@ -111,6 +168,26 @@
         "cost",
         "visit.opening_hours",
         "visit.closed_days"
+      ]
+    },
+    {
+      "title": "Wikidata Q15940575 — China Abacuses Museum",
+      "url": "https://www.wikidata.org/wiki/Q15940575",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

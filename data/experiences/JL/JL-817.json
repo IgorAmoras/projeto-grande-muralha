@@ -36,8 +36,8 @@
     "universidade-jilin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.87995277777778,
+    "longitude": 125.30122777777778,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-817-01",
+      "type": "cover",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%BD%E5%BA%86%E5%89%8D%E6%9C%9F%E5%9C%B0%E8%B4%A8%E5%AE%AB_Di_Zhi_Gong_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/%E5%9B%BD%E5%BA%86%E5%89%8D%E6%9C%9F%E5%9C%B0%E8%B4%A8%E5%AE%AB_Di_Zhi_Gong_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada monumental do Palácio Geológico da Universidade de Jilin em Changchun",
+      "caption_pt": "Coroamento com telhado verde tradicional sobre base neoclássica concluído em 1953 na Praça da Cultura",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JL-817-02",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E8%B4%A8%E5%AE%AB_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%9C%B0%E8%B4%A8%E5%AE%AB_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista ampla do Palácio Geológico (Di Zhi Gong)",
+      "caption_pt": "Conjunto frontal voltado à Praça da Cultura na cabeceira norte da Rua Xinmin",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-817-03",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E8%B4%A8%E5%AE%AB_di_zhi_gong_-_panoramio_(2).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%9C%B0%E8%B4%A8%E5%AE%AB_di_zhi_gong_-_panoramio_%282%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corpo principal e frontão do Palácio Geológico",
+      "caption_pt": "Detalhe estrutural da fachada histórica da década de 1950",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-817-04",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%B0%E8%B4%A8%E5%AE%AB_(di_zhi_gong)_%E8%A5%BF%E9%98%B6%E6%A2%AF%E6%95%99%E5%AE%A4_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%E5%9C%B0%E8%B4%A8%E5%AE%AB_%28di_zhi_gong%29_%E8%A5%BF%E9%98%B6%E6%A2%AF%E6%95%99%E5%AE%A4_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Ala oeste histórica (anfiteatro) do complexo do Palácio Geológico",
+      "caption_pt": "Corpo lateral oeste em alvenaria tradicional do conjunto acadêmico",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-817-05",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2002%E5%B9%B4%E5%9C%B0%E8%B4%A8%E5%AE%AB%E5%B9%BF%E5%9C%BA_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2002%E5%B9%B4%E5%9C%B0%E8%B4%A8%E5%AE%AB%E5%B9%BF%E5%9C%BA_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Esplanada em frente ao Palácio Geológico em registro de 2002",
+      "caption_pt": "Relação espacial entre o edifício e a praça cívica aberta",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jl.gov.cn/",
@@ -94,12 +165,23 @@
         "historical_context",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Changchun Geological Palace — Wikidata Q97280117",
+      "url": "https://www.wikidata.org/wiki/Q97280117",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir política vigente do campus da Universidade de Jilin para estrangeiros."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir política vigente do campus da Universidade de Jilin para estrangeiros.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Palácio Geológico (Wikidata Q97280117). Como integra campus universitário (JLU), confirmar operação interna durante o recesso acadêmico de fevereiro."
   ],
   "active": true
 }

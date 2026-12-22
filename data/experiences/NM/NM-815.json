@@ -36,8 +36,8 @@
     "Mongólia Interior"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.0725,
+    "longitude": 102.21,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Área natural aberta 24h; travessias internas dependem obrigatoriamente de veículos 4x4 locais credenciados",
+    "opening_hours": "Portões do geoparque operam em horário diurno (~08:30–17:30); no inverno (nov–abr) é estritamente proibido entrar sem veículo 4x4 habilitado e guia local",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Inverno (fev): baixíssima temporada; diversas pousadas de pastores no interior fecham e exige confirmação prévia de motorista 4x4 e frio abaixo de -10 °C."
     ],
-    "best_time": "Expedição diurna confirmada antecipadamente com motorista de Alxa Youqi (sem depender de pouso improvisado no deserto em fev)",
-    "availability": "unverified",
+    "best_time": "Manhã clara com motorista 4x4 local contratado em Alxa Direita após confirmar previamente autorização para estrangeiros e condições de vento/areia",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-815-01",
+      "type": "cover",
+      "author": "Sjoerd van Oort",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bilutu_Peak.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bilutu_Peak.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Dunas monumentais e Pico Bilutu no deserto de Badain Jaran, Mongólia Interior",
+      "caption_pt": "A duna estacionária mais alta do mundo (~500 m de desnível relativo) no coração de Badain Jaran",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-815-02",
+      "type": "gallery",
+      "author": "Schwendi13",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Biluthu_Yinderitu.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Biluthu_Yinderitu.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lago interdunário Yinderitu rodeado por cristas de areia gigantescas",
+      "caption_pt": "Oásis salino/dulcícola alimentado por lençóis freáticos sob dunas de centenas de metros",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-815-03",
+      "type": "gallery",
+      "author": "张骐",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Badanjilin.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Badanjilin.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Complexo de dunas em estrela e lago no deserto de Badain Jaran",
+      "caption_pt": "Geomorfologia eólica extrema na faixa sul do deserto de Gobi em Alxa",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.china-npa.org/",
@@ -94,12 +137,24 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q939033 — Badain Jaran Desert",
+      "url": "https://www.wikidata.org/wiki/Q939033",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). Exige veículo 4x4 com condutor experiente em dunas e reserva prévia em fevereiro devido ao fechamento de vários acampamentos internos no inverno."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). Exige veículo 4x4 com condutor experiente em dunas e reserva prévia em fevereiro devido ao fechamento de vários acampamentos internos no inverno.",
+    "Coordenada WGS84 representativa do deserto/área lacustre central: Wikidata Q939033 (40.0725, 102.21). Área extensa sem portão urbano único.",
+    "Estrangeiros devem confirmar previamente junto ao departamento de segurança/turismo de Alxa Right Banner e à operadora 4x4 se há restrições pontuais ou exigência de registro policial no inverno."
   ],
   "active": true
 }

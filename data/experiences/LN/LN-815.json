@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.32546,
+    "longitude": 123.76169,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.6,
+    "waiting": 0.15,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,12 +98,26 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Wikidata Q19852765 — Benxihu Industrial Heritage Complex",
+      "url": "https://www.wikidata.org/wiki/Q19852765",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Portar documento de identidade/passaporte na entrada dos galpões."
+    "Campanha I Manchúria Industrial (G3-B002). Portar documento de identidade/passaporte na entrada dos galpões.",
+    "Geolocalização (WGS84, Wikidata Q19852765): Conjunto do Patrimônio Industrial de Benxihu / Alto-forno nº 1 da Bengang (1915) em Benxi.",
+    "Nenhuma fotografia livre >=1000px com licença verificável específica das ruínas fabris no Commons nesta rodada (excluídas imagens pequenas <700px de arquivo da zhwiki e fotos de parque vizinho); images=[].",
+    "Tempo estimado a partir de Shenyang via trem rápido (~30 min por trecho até Estação Benxi + táxi curto): travel 1.6h ida e volta + waiting 0.15h + dur. min 1.5h = 3.25h."
   ],
   "active": true
 }

@@ -26,42 +26,42 @@
     "district"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.66734,
+    "longitude": 104.04918,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 2.0
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Ruas históricas abertas 24h; lojas, pátios e casas de chá ~10:00–22:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã cedo (~08:30–09:45) para fotografar a morfologia urbana Qing antes da abertura comercial intensa, ou crepúsculo para lanternas.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,34 @@
       "caption_pt": "Kuanzhai Alley",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-022-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Narrow_Lane_of_Chengdu.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Narrow_Lane_of_Chengdu.jpg",
+      "author": "AlexHe34",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vielas históricas iluminadas ao entardecer em Kuanzhai Xiangzi",
+      "caption_pt": "Arquitetura em tijolo cinzento dos antigos quarteirões de guarnição Qing em Chengdu (Kuan, Zhai e Jing Alleys).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-022-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:020_Sichuan-160811_20_(29867966961).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/020_Sichuan-160811_20_%2829867966961%29.jpg",
+      "author": "Franco Pecchio from Milano, Italy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vitrine comercial de pimentas e especiarias de Sichuan nas vielas históricas",
+      "caption_pt": "Comércio sensorial de pimentas secas e temperos típicos no circuito pedestre de Kuanzhai.",
+      "season": "Verão",
+      "verified": true
     }
   ],
   "sources": [
@@ -96,10 +124,47 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q10951691 — Kuanzhai Xiangzi (Wide and Narrow Alleys)",
+      "url": "https://www.wikidata.org/wiki/Q10951691",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Wide and Narrow Alleys",
+      "url": "https://commons.wikimedia.org/wiki/Category:Wide_and_Narrow_Alleys",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Kuanzhai Alley — acesso gratuito 24h e comércio ~10:00–22:00 (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10951691",
+      "publisher": "Real Chengdu / Bendibao / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Geolocalização (WGS84, Wikidata Q10951691): quarteirão Kuanzhai Xiangzi (宽窄巷子, Qingyang, conectado à Estação Kuanzhaixiangzi Alleys da Linha 4).",
+    "Acesso gratuito nas três alamedas públicas; consumo opcional em casas de chá (chá gaiwan típico a partir de ~38 CNY) e pequenos pátios privados não somado ao ingresso mínimo gratuito.",
+    "Tempo estimado no centro de Chengdu: travel 0.4h ida e volta (metrô Linha 4) + waiting 0.1h + dur. min 1.5h = 2.0h."
+  ],
   "active": true
 }

@@ -32,14 +32,14 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.5,
+    "recommended": 4.0,
+    "deep_dive": 6.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 3.2
   },
   "cost": {
     "currency": "CNY",
@@ -57,14 +57,14 @@
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Sexta-feira ou sábado no período estendido (17:00–20:30, última entrada 20:00) na Praça Tianfu para menos filas e combinação noturna.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,62 @@
       "alt_pt": "Museu de Chengdu",
       "caption_pt": "Museu de Chengdu",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-003-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+      "author": "来斤小仓鼠吧",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal do Museu de Chengdu na Praça Tianfu",
+      "caption_pt": "Pórtico envidraçado e malha metálica contemporânea no centro cívico de Chengdu (Qingyang).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-003-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%82%8D%E6%99%9A%E7%9A%84%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E5%82%8D%E6%99%9A%E7%9A%84%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada iluminada do Museu de Chengdu ao anoitecer",
+      "caption_pt": "Vista crepuscular que ilustra o funcionamento noturno estendido de sextas e sábados até 20:30.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-003-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%85%E6%A5%BC%E6%A2%AF.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86%E5%86%85%E6%A5%BC%E6%A2%AF.jpg",
+      "author": "来斤小仓鼠吧",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadarias e átrio de circulação interna no Museu de Chengdu",
+      "caption_pt": "Estrutura geométrica interior conectando seis andares de galerias históricas, folclóricas e de teatro de sombras.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-003-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Museum_20260513-1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Chengdu_Museum_20260513-1.jpg",
+      "author": "Suicasmo",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Volume exterior do Museu de Chengdu visto da Praça Tianfu",
+      "caption_pt": "Edifício inaugurado em 2016 integrado à estação de metrô Tianfu Square (Linhas 1 e 2).",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -121,12 +177,35 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata Q55696247 — Chengdu Museum",
+      "url": "https://www.wikidata.org/wiki/Q55696247",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "images"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Chengdu Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chengdu_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva abre com 14 DIAS de antecedência; sextas e sábados funcionam em horário noturno estendido até 20:30 na Praça Tianfu (destaques: galerias de marionetes de sombra, rinoceronte monolítico de pedra Han e arqueologia de Chengdu)."
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): reserva abre com 14 DIAS de antecedência; sextas e sábados funcionam em horário noturno estendido até 20:30 na Praça Tianfu (destaques: galerias de marionetes de sombra, rinoceronte monolítico de pedra Han e arqueologia de Chengdu).",
+    "Duração ajustada ao porte de 6+ pavimentos (história de Chengdu pré-Qin a contemporânea, escultura em pedra do rinoceronte Han/Qin, acervo nacional de teatro de sombras e exposições temporárias).",
+    "Tempo estimado na Praça Tianfu: travel 0.4h ida e volta (metrô central) + waiting 0.3h triagem/passaporte + dur. min 2.5h = 3.2h."
   ],
   "active": true
 }

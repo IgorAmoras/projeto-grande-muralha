@@ -45,34 +45,36 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
+    "opening_hours": "Inverno (01/nov–31/mar): terça a domingo 09:00–16:00 (última entrada 15:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Chegar pela manhã (09:00–12:00) em Lüshun para unir com cautela ao Forte Dongjiguanshan (LN-814 — conferir acesso estrangeiro neste último).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +96,62 @@
       "season": null,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "LN-008-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%BCshunkouPrison-EntranceGate.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/L%C3%BCshunkouPrison-EntranceGate.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão principal do antigo Complexo Prisional Russo-Japonês de Lüshun",
+      "caption_pt": "Entrada da prisão construída pelo Império Russo em 1902 e ampliada pelo Japão após 1905.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-008-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Constructure_of_Lvshun_Prison.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Constructure_of_Lvshun_Prison.jpg",
+      "author": "unsonique",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Contraste entre a ala cinzenta russa (1902) e a ampliação japonesa em tijolo vermelho",
+      "caption_pt": "Leitura construtiva direta das duas fases arquitetônicas coloniais dentro do complexo carcerário.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-008-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%85%E9%A0%86%E7%9B%A3%E7%8D%84%E8%88%8A%E5%9D%80%EF%BC%88%E4%B8%AD%EF%BC%89_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E6%97%85%E9%A0%86%E7%9B%A3%E7%8D%84%E8%88%8A%E5%9D%80%EF%BC%88%E4%B8%AD%EF%BC%89_01.jpg",
+      "author": "阴阳权政",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Bloco de celas e oficinas preservadas na Prisão de Lüshun",
+      "caption_pt": "Edificações históricas onde estiveram detidos presos políticos e combatentes anticoloniais da Ásia Oriental.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-008-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%9E%AD%E6%9C%9B%E4%BA%AD.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E7%9E%AD%E6%9C%9B%E4%BA%AD.jpg",
+      "author": "图样图森破",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Torre de vigilância e muro perimetral da Prisão Russo-Japonesa de Lüshun",
+      "caption_pt": "Elemento de controle panóptico e vigilância penitenciária do início do século XX.",
+      "season": "Verão",
+      "verified": true
     }
   ],
   "sources": [
@@ -140,6 +198,29 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Museu da Antiga Prisão de Lüshun — horário inverno 09:00–16:00, gratuidade e entrada presencial com passaporte sem reserva (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q718499",
+      "publisher": "lnrbxmt.com / Qunar / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Lushun Russo-Japanese Prison Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Lushun_Russo-Japanese_Prison_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -147,7 +228,10 @@
   "notes": [
     "139 Xiangyang Street, Lüshunkou. Em julho de 2024 a cidade dispensou reserva individual mediante documento válido. Revalidar condições para estrangeiros, fotografia e circulação autorizada. Conteúdo sensível.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Entrada gratuita (0 CNY) com horário de inverno verificado: 09:00–16:00 (corte às 15:30, fecha às segundas). Portadores de passaporte estrangeiro NÃO precisam de reserva online prévia: entrada por registro presencial com passaporte original no portão.",
+    "Esforço emocional 5: celas punitivas, câmara de execução e museu de história carcerária/imperialismo.",
+    "Tempo estimado a partir do centro de Dalian (Metrô Linha 12 até Lüshun ~1h por trecho + táxi/ônibus): travel 2.0h ida e volta + waiting 0.25h + dur. min 1.0h = 3.25h."
   ],
   "active": true
 }

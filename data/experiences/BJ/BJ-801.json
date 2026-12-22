@@ -48,9 +48,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.1,
+    "total": 5.6
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -110,6 +110,34 @@
       "alt_pt": "Alto-Forno nº 1 no Parque Industrial Shougang em Pequim",
       "caption_pt": "Alto-Forno nº 1 no Parque Shougang · 16/09/2024",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "BJ-801-img-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Air_Shougang_(20220207093457).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Big_Air_Shougang_%2820220207093457%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Rampa Big Air Shougang no inverno diante das torres de resfriamento industriais",
+      "caption_pt": "Rampa Big Air Shougang em fevereiro com as antigas torres de resfriamento ao fundo (07 de fevereiro de 2022).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-801-img-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:No._2_Blast_Furnace_of_Shougang_Park_(20240914153758).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/No._2_Blast_Furnace_of_Shougang_Park_%2820240914153758%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Complexo siderúrgico do Alto-Forno nº 2 no Parque Industrial Shougang",
+      "caption_pt": "Escala industrial do conjunto de altos-fornos e tubulações em Shijingshan.",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -146,6 +174,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Big Air Shougang (20220207093457).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Big_Air_Shougang_(20220207093457).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -155,7 +193,8 @@
     "Custos: entrada no parque aberto gratuita (0 CNY); subida à plataforma panorâmica de 40 m do Alto-Forno nº 3 tem referência de 58 CNY (reserva/compra via miniprograma WeChat AI尚首钢园; verificar compra presencial com passaporte). Atrações comerciais internas como SoReal Sci-Fi Park (no Alto-Forno nº 1) cobram ingresso separado.",
     "Coordenadas WGS84 correspondem ao ponto do Alto-Forno nº 3 no Commons (39.918050, 116.149108); o centroide geral do parque no Wikidata (Q132103533) é 39.912753, 116.153586.",
     "Contraste crítico: distinguir a preservação estrutural das instalações pesadas (1919–2010) dos usos comerciais e de entretenimento inseridos após 2022.",
-    "Gem-03 Dimensão B: melhor janela noturna ciber-industrial nos altos-fornos e SoReal Blast Furnace No.1 entre 19:00 e 21:00 antes da redução gradual das luzes às 21:30–22:00."
+    "Gem-03 Dimensão B: melhor janela noturna ciber-industrial nos altos-fornos e SoReal Blast Furnace No.1 entre 19:00 e 21:00 antes da redução gradual das luzes às 21:30–22:00.",
+    "Tempo estimado (time_hours): travel=1.5h (ida e volta Metrô Linha 6 Jin'anqiao / Linha 11 Xinshougang a partir do centro); waiting=0.1h; total=5.6h sobre recommended=4h."
   ],
   "active": true
 }

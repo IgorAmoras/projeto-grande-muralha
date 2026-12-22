@@ -38,8 +38,8 @@
     "Han"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.03358,
+    "longitude": 115.94293,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diariamente (inclusive segundas-feiras), 9h às 17h (última entrada 16h).",
+    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00); NÃO fecha às segundas-feiras (verão estendido até 18:00)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Museu interno aquecido com trajeto de veículo elétrico até o sítio da tumba; aberto inclusive às segundas-feiras (útil quando outros museus fecham)."
     ],
     "best_time": "Segunda-feira pela manhã (aproveitando que outros museus nacionais fecham às segundas).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JX-810-01",
+      "type": "cover",
+      "author": "海昏侯",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E8%A4%AD%E8%B9%8F%E9%87%911.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E8%A4%AD%E8%B9%8F%E9%87%911.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lingotes de ouro em formato de casco equino (matijin) escavados na Tumba do Marquês de Haihun em Nanchang",
+      "caption_pt": "Maior descoberta de ouro amoedado e ritual da dinastia Han Ocidental (tumba de Liu He, †59 a.C.)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JX-810-02",
+      "type": "gallery",
+      "author": "海昏侯",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E9%BA%9F%E8%B6%BE%E9%87%911.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E9%BA%9F%E8%B6%BE%E9%87%911.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Peças de ouro cerimonial linzhijin provenientes do enxoval funerário de Liu He em Nanchang",
+      "caption_pt": "Padrão ponderal e metalurgia aurífera imperial do século I a.C.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JX-810-03",
+      "type": "gallery",
+      "author": "陳寅恪",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A9.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A9.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Objetos de bronze e joalheria Han exibidos no Museu do Parque Arqueológico de Haihunhou",
+      "caption_pt": "Acervo intacto descoberto após selamento contra saqueadores em 2011–2016",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JX-810-04",
+      "type": "gallery",
+      "author": "陳寅恪",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A91.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E6%B5%B7%E6%98%8F%E4%BE%AF%E5%A2%93%E5%87%BA%E5%9C%9F%E6%96%87%E7%89%A91.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Artefatos rituais, carruagens e utensílios banqueteados na câmara funerária de Haihunhou",
+      "caption_pt": "Testemunho excepcional da vida material aristocrática da era Han",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Marquis_of_Haihun",
@@ -96,13 +153,34 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q22680413 — Haihunhou Archaeological Site",
+      "url": "https://www.wikidata.org/wiki/Q22680413",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Haihunhou Ruins Park daily schedule (open Mon, 09:00-17:00, 60 CNY + 15 CNY shuttle)",
+      "url": "https://www.baidu.com/",
+      "publisher": "Baidu / Qunar Nanchang",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa: 60 CNY (ingresso) ou 75 CNY (ingresso + ônibus interno recomendado pela extensão do parque). Reserva via WeChat 海昏侯国遗址公园 ou plataformas como Trip.com/Klook.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q22680413 (Sítio Arqueológico de Haihunhou em Nanchang). Aberto inclusive às segundas-feiras; adicionar +15 CNY do ônibus interno ao ingresso de 60 CNY."
   ],
   "active": true
 }

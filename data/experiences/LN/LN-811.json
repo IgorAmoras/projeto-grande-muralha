@@ -35,8 +35,8 @@
     "jade"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.3343868,
+    "longitude": 119.5298245,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,8 +46,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-811-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hongshan_Jade_Burial_Objects.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hongshan_Jade_Burial_Objects.jpg",
+      "author": "Gary Lee Todd, Ph.D.",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Artefatos funerários em jade da Cultura Hongshan (Museu Provincial de Liaoning)",
+      "caption_pt": "Objetos rituais neolíticos em jade (~3500 a.C.) representativos da tradição de Niuheliang (exibidos na galeria de pré-história em Shenyang; mantidos distintos de LN-824).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-811-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neolithic_pottery_pregnant_woman,_Hongshan_Culture,_Liaoning,_1982.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Neolithic_pottery_pregnant_woman%2C_Hongshan_Culture%2C_Liaoning%2C_1982.JPG",
+      "author": "Prof. Gary Lee Todd",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estatueta feminina em terracota da Cultura Hongshan escavada em Liaoning (1982)",
+      "caption_pt": "Peça ritual neolítica (~3500 a.C.) associada aos cultos de fertilidade do complexo Hongshan.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-811-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shuiquan_Village,_Songzhangzi_Town,_Lingyuan_(20220824110534).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Shuiquan_Village%2C_Songzhangzi_Town%2C_Lingyuan_%2820220824110534%29.jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paisagem rural de Lingyuan na aproximação ao Sítio Arqueológico de Niuheliang",
+      "caption_pt": "Relevo ondulado das colinas de Liaoxi entre Chaoyang e Lingyuan onde se distribui o parque arqueológico.",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ctrip.com/",
@@ -93,13 +136,45 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 牛河梁遗址博物馆 (Niuheliang Archaeological Museum)",
+      "url": "https://www.openstreetmap.org/way/1035290812",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q7041693 — Niuheliang Site",
+      "url": "https://www.wikidata.org/wiki/Q7041693",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Niuheliang & Hongshan Culture files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Hongshan_culture",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa de referência 60–80 CNY (com opção de carrinho interno entre os sítios). Acesso ferroviário via estação Chaoyang (linha de alta velocidade Pequim–Shenyang) + transporte rodoviário local.",
-    "Pendência de confirmação de fonte institucional direta, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de confirmação de fonte institucional direta, mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização (WGS84, OSM way/1035290812 / zhwiki Q7041693): Museu e Parque Arqueológico de Niuheliang (牛河梁遗址博物馆, Jianping/Lingyuan, oeste de Liaoning).",
+    "Travel preservado como null porque o acesso combina trem rápido até Niuheliang/Chaoyang + táxi local em deslocamento intermunicipal extenso. As peças arqueológicas retratadas pertencem a acervos museológicos regionais (sem repetição com LN-824)."
   ],
   "active": true
 }

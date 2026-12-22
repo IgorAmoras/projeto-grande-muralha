@@ -35,8 +35,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.94,
+    "longitude": 116.45861111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.2,
+    "total": 3.5
   },
   "cost": {
     "currency": "CNY",
@@ -59,7 +59,7 @@
     "environment": "mixed",
     "opening_hours": "Terça a domingo, 09:00–16:30 (última entrada 16:00).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-860-img-01",
+      "type": "cover",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%85%A8%E5%9B%BD%E5%86%9C%E4%B8%9A%E5%B1%95%E8%A7%88%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/%E5%85%A8%E5%9B%BD%E5%86%9C%E4%B8%9A%E5%B1%95%E8%A7%88%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão principal com cobertura tradicional do Centro Nacional de Exposições Agrícolas de 1959",
+      "caption_pt": "Fachada cerimonial de 1959 do Centro Nacional de Exposições Agrícolas (Dez Grandes Edifícios).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-860-img-02",
+      "type": "gallery",
+      "author": "Max12Max",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Agricultural_Museum,_Beijing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/China_Agricultural_Museum%2C_Beijing.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício principal do Museu da Agricultura da China sob luz de inverno",
+      "caption_pt": "Ala expositiva do Museu da Agricultura da China em janeiro (janeiro de 2017).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-860-img-03",
+      "type": "gallery",
+      "author": "cameramancn",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%86%9C%E4%B8%9A%E5%B1%95%E8%A7%88%E9%A6%86_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%E5%86%9C%E4%B8%9A%E5%B1%95%E8%A7%88%E9%A6%86_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Praça frontal e conjuntos escultóricos do Centro de Exposições Agrícolas",
+      "caption_pt": "Praça cívica de acesso ao complexo em Chaoyang (Metrô Linha 10 Agricultural Exhibition Center).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-860-img-04",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%BB%BF%E9%87%89%E7%BE%8A%E5%9C%88.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%E7%BB%BF%E9%87%89%E7%BE%8A%E5%9C%88.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete funerária em cerâmica esmaltada verde da dinastia Han representando aprisco",
+      "caption_pt": "Modelo agrícola funerário da dinastia Han exposto nas galerias permanentes do museu.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.visitbeijing.com.cn/",
@@ -96,12 +153,34 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "China Agricultural Museum (Q1074285) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1074285",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China Agricultural Museum.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:China_Agricultural_Museum,_Beijing.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-001 promovido em G2-B40. Portar passaporte original para registro na entrada."
+    "Candidato D-G2-001 promovido em G2-B40. Portar passaporte original para registro na entrada.",
+    "Fechado às segundas; exposições permanentes gratuitas com verificação por passaporte físico na portaria (caso o agendamento por WeChat peça ID local, solicitar registro presencial no balcão sujeito à lotação).",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 10 Agricultural Exhibition Center); waiting=0.2h; total=3.5h sobre recommended=2.5h."
   ],
   "active": true
 }

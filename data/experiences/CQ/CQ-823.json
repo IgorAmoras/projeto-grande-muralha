@@ -36,8 +36,8 @@
     "chongqing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5479478,
+    "longitude": 106.5988349,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 南山一棵树观景台 (way/249650423)",
+      "url": "https://www.openstreetmap.org/way/249650423",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-087 promovido em G2-B40. Ingresso adulto 30 CNY (meia 15 CNY)."
+    "Candidato D-G2-087 promovido em G2-B40. Ingresso adulto 30 CNY (meia 15 CNY).",
+    "Coordenadas WGS84 ancoradas diretamente no mirante 一棵树 em Nanshan (OSM way/249650423: 29.5479478, 106.5988349).",
+    "Atenção prática: os principais holofotes arquitetônicos da península de Yuzhong costumam desligar por volta das 22:00 — subir antes das 21:00. Sem fotografias específicas do mirante no Commons até a data (descartadas fotos do Jardim Botânico de Nanshan, que é atração distinta)."
   ],
   "active": true
 }

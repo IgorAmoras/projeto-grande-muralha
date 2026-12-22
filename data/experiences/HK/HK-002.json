@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Uma pausa para observar como a cidade ocupa seus espaços livres.",
-  "description": "Tai chi e usos cotidianos do parque.",
-  "historical_context": null,
+  "description": "Maior parque público da Ilha de Hong Kong, situado entre Causeway Bay e Tin Hau sobre aterro urbano dos anos 1950, servindo como termômetro cotidiano de práticas esportivas, dança comunitária, tai chi matinal e grandes feiras sazonais.",
+  "historical_context": "Construído entre 1955 e 1957 sobre o antigo abrigo de tufões aterrado de Causeway Bay, o parque incorporou a estátua de bronze da Rainha Vitória oriunda de Statue Square e consolidou-se como o principal espaço cívico a céu aberto da ilha e sede da tradicional Feira de Flores do Ano-Novo Lunar.",
   "why_visit": "Uma pausa para observar como a cidade ocupa seus espaços livres.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Prática matinal de tai chi e exercícios coletivos nos gramados e alamedas centrais",
+    "Estátua histórica da Rainha Vitória preservada na entrada sul de Causeway Bay",
+    "Lago para modelos navais radiocontrolados e quadras esportivas de uso comunitário"
+  ],
   "categories": [
     "daily",
     "society"
@@ -31,9 +35,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 0.75,
+    "recommended": 1.5,
+    "deep_dive": 2.5
   },
   "time_hours": {
     "travel": null,
@@ -42,26 +46,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Áreas abertas do parque acessíveis 24h diariamente (instalações esportivas operam por horário e reserva)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Antes de 06/02/2027 o parque sedia tradicionalmente a maior Feira de Flores do Ano-Novo Lunar de Hong Kong; na semana da chegada (07/02/2027) volta ao uso cotidiano."
+    ],
+    "best_time": "Manhã entre 06:30 e 09:00 para observar a rotina matinal de tai chi e aeromodelismo.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,6 +87,34 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt_pt": "Victoria Park",
       "caption_pt": "Victoria Park",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Victoria_Park_0606.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_Park_0606.JPG",
+      "author": "Baycrest",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Áreas arborizadas e pistas do Victoria Park em Causeway Bay",
+      "caption_pt": "Alameda e áreas arborizadas do Victoria Park cercadas pelos edifícios de Causeway Bay (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Glowing_lanterns%2C_Mid-Autumn_Lantern_Carnival_2012%2C_Victoria_Park_%28Hong_Kong%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glowing_lanterns,_Mid-Autumn_Lantern_Carnival_2012,_Victoria_Park_(Hong_Kong).jpg",
+      "author": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Instalação de lanternas festivas no Victoria Park",
+      "caption_pt": "Festival noturno de lanternas montado no Victoria Park em Causeway Bay (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -105,6 +139,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Victoria Park — Leisure and Cultural Services Department",
+      "url": "https://www.lcsd.gov.hk/en/parks/vp/",
+      "publisher": "LCSD Hong Kong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

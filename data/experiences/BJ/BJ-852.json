@@ -37,8 +37,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9975,
+    "longitude": 116.2689,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 6.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.3,
+    "total": 6.1
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-852-img-01",
+      "type": "cover",
+      "author": "Lucas Vandroux",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Summer_Palace,_Beijing,_The_Iced_Kunming_Lake_-3_(16204961462).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Summer_Palace%2C_Beijing%2C_The_Iced_Kunming_Lake_-3_%2816204961462%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Lago Kunming completamente congelado no inverno diante do Palácio de Verão",
+      "caption_pt": "Lago Kunming congelado em janeiro sob o sol de inverno em Yiheyuan.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-852-img-02",
+      "type": "gallery",
+      "author": "Lucas Vandroux",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boats_Caught_in_the_Ice,_Summer_Palace,_Beijing_(16018298788).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Boats_Caught_in_the_Ice%2C_Summer_Palace%2C_Beijing_%2816018298788%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Barcos de madeira aprisionados no gelo do Lago Kunming com pavilhão ao fundo",
+      "caption_pt": "Embarcações retidas no gelo invernal do Lago Kunming.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-852-img-03",
+      "type": "gallery",
+      "author": "Jacob Ehnmark",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_skating_summer_palace.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ice_skating_summer_palace.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Patinadores e visitantes sobre o gelo do Lago Kunming no Palácio de Verão",
+      "caption_pt": "Atividade sazonal no Lago Kunming durante o auge do inverno.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-852-img-04",
+      "type": "gallery",
+      "author": "Sneakeace",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%90%8E%E9%A2%90%E5%92%8C%E5%9B%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E9%9B%AA%E5%90%8E%E9%A2%90%E5%92%8C%E5%9B%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões e pinheiros do Palácio de Verão cobertos após nevasca em fevereiro",
+      "caption_pt": "Cenário pós-nevasca de final de fevereiro em Yiheyuan (26 de fevereiro de 2017).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.summerpalace.net.cn/",
@@ -98,13 +155,35 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Summer Palace (Q4132) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4132",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "雪后颐和园.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E5%90%8E%E9%A2%90%E5%92%8C%E5%9B%AD.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 4 Estação Beigongmen (北宫门站) ou Xiyuan. Próximo às Universidades de Pequim (BJ-831) e Tsinghua (BJ-826).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Tarifas de inverno (nov–mar): 20 CNY entrada simples / 50 CNY combinado completo; na primeira semana da viagem (fev/2027), o Lago Kunming ainda costuma oferecer paisagem parcial ou integralmente congelada (patinação sujeita ao degelo do início de fevereiro). Metrô Linha 4 Beigongmen.",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta Metrô Linha 4 a partir do centro); waiting=0.3h; total=6.1h sobre recommended=4.5h."
   ],
   "active": true
 }

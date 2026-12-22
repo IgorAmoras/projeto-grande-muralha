@@ -36,8 +36,8 @@
     "livraria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2695,
+    "longitude": 121.48366667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.1,
+    "total": 3.8
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-828-img-01",
+      "type": "cover",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E9%B2%81%E8%BF%85%E7%BA%AA%E5%BF%B5%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E4%B8%8A%E6%B5%B7%E9%B2%81%E8%BF%85%E7%BA%AA%E5%BF%B5%E9%A6%86.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio e fachada do Memorial Lu Xun de Xangai no Parque Lu Xun",
+      "caption_pt": "Edifício principal do Memorial Lu Xun em Hongkou (fechado para reforma integral iniciada em nov/2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-828-img-02",
+      "type": "gallery",
+      "author": "user:Mountain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Luxun_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shanghai_Luxun_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Fachada em dois pisos do Memorial Lu Xun no Parque Lu Xun em Hongkou",
+      "caption_pt": "Complexo museográfico dedicado a Lu Xun dentro do Parque Lu Xun.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-828-img-03",
+      "type": "gallery",
+      "author": "XiaYZ2023",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Luxun_at_Shanghai%27_Luxun_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Statue_of_Luxun_at_Shanghai%27_Luxun_Museum.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Estátua em bronze de Lu Xun sentado diante do memorial em dezembro",
+      "caption_pt": "Escultura de Lu Xun junto ao jardim do memorial (dezembro de 2023).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-828-img-04",
+      "type": "gallery",
+      "author": "Shwangtianyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_Uchiyama_Bookstore-20240420.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Site_of_Uchiyama_Bookstore-20240420.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada restaurada da livraria memorial 1927 Lu Xun e Uchiyama na Sichuan Norte",
+      "caption_pt": "1927 · Livraria Memorial Lu Xun e Uchiyama (2056 Sichuan North Rd), aberta diariamente de 10:00 às 21:00.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shhk.gov.cn/",
@@ -97,13 +154,35 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Shanghai Lu Xun Memorial Hall (Q23180) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q23180",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "1927 Lu Xun & Uchiyama Bookstore — OpenStreetMap Node 12585101766",
+      "url": "https://www.openstreetmap.org/node/12585101766",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 3/8 Estação Hongkou Football Stadium. Memorial Lu Xun na 200 Tian'ai Rd; Livraria Uchiyama na 2050–2056 Sichuan North Rd.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "ALERTA PARA FEVEREIRO/MARÇO DE 2027: o edifício principal do Memorial Lu Xun no Parque Lu Xun (Q23180) fechou em 03/11/2025 para reforma arquitetônica integral sem data confirmada de reabertura. Contudo, a 1927 · Livraria Memorial Lu Xun e Uchiyama (2056 Sichuan North Rd, node/12585101766: 31.266708, 121.479218), o Túmulo no parque e a Antiga Residência na Shanyin Rd permanecem visitáveis (livraria grátis 10:00–21:00).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 3/8 Hongkou Football Stadium); waiting=0.1h; total=3.8h sobre recommended=3h."
   ],
   "active": true
 }

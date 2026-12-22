@@ -38,8 +38,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.876094,
+    "longitude": 116.458293,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.05,
+    "total": 3.65
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-823-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Panjiayuan_Market_Beijing_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panjiayuan_Market_Beijing_China.jpg",
+      "author": "Ben Tilley",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corredor coberto de barracas e visitantes no Mercado de Antiguidades de Panjiayuan",
+      "caption_pt": "Galeria coberta de barracas no Mercado de Panjiayuan (15/10/2011)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-823-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Panjiayuan_Market_20230409.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Panjiayuan_Market_20230409.jpg",
+      "author": "Steven Sun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada externa do Mercado de Antiguidades de Panjiayuan",
+      "caption_pt": "Pórtico de acesso ao Mercado de Panjiayuan (09/04/2023)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-823-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2016-09-10_Beijing_Panjiayuan_market_01_anagoria.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-09-10_Beijing_Panjiayuan_market_01_anagoria.jpg",
+      "author": "Anagoria",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fileiras de bancas a céu aberto e pavilhões de Panjiayuan",
+      "caption_pt": "Fileiras de barracas no mercado de pulgas de Panjiayuan (10/09/2016)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-823-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2016-09-10_Beijing_Panjiayuan_market_05_anagoria.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-09-10_Beijing_Panjiayuan_market_05_anagoria.jpg",
+      "author": "Anagoria",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Detalhe de objetos antigos e colecionáveis em banca de Panjiayuan",
+      "caption_pt": "Objetos e antiguidades em banca de colecionismo (10/09/2016)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Panjiayuan_Market",
@@ -95,13 +152,24 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q4881099",
+      "title": "Panjiayuan Antique Market (Q4881099) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita sem reserva. Metrô Linha 10 até Panjiayuan (saídas B ou C1). Tratar antiguidades com ceticismo técnico (muitas réplicas); negociação faz parte do protocolo local.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linha 10 até Panjiayuan a partir do centro); waiting=0.05h (acesso livre sem bilheteria); total=3.65h sobre recommended=3h."
   ],
   "active": true
 }

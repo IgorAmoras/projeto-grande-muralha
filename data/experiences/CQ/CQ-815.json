@@ -36,8 +36,8 @@
     "Chongqing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5786431,
+    "longitude": 106.5852369,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,13 +98,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 重庆市规划展览馆 南滨路新馆 (way/1055574267)",
+      "url": "https://www.openstreetmap.org/way/1055574267",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 131 Nanbin Road, Nan'an (南岸区南滨路131号). Sem necessidade de reserva antecipada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas diretamente na NOVA sede de Nanbin Road 131 em Nan'an (OSM way/1055574267: 29.5786431, 106.5852369), não na antiga sede de Chaotianmen.",
+    "Sem fotografias específicas da nova sede no Wikimedia Commons até a data (descartada imagem genérica de passeio em Nanbin Road)."
   ],
   "active": true
 }

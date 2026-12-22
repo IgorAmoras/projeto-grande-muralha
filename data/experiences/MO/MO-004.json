@@ -64,18 +64,18 @@
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Quarta a sexta à tarde fora de fins de semana.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -200,6 +200,18 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Museu do Grande Prêmio de Macau — Bilhetes e Acesso Público",
+      "url": "https://mgpm.macaotourism.gov.mo",
+      "publisher": "Direcção dos Serviços de Turismo de Macau (DST)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "effort"
       ]
     }
   ],

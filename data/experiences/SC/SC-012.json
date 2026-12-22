@@ -31,37 +31,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.5,
+    "waiting": 0.25,
+    "total": 4.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 33,
+    "maximum": 45,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 08:30–17:30 (última entrada 17:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta em Zigong, combinando mecanicamente com o Poço Shenhai de 1835 (SC-822) e Museu das Lanternas (SC-827) antes do Festival noturno (SC-014).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +84,48 @@
       "alt_pt": "Produção de sal em Zigong",
       "caption_pt": "Produção de sal em Zigong",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-012-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8603.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8603.jpg",
+      "author": "寻森",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do histórico Salão da Guilda de Xiqin (Museu do Sal de Zigong)",
+      "caption_pt": "Edifício Qing de 1736 construído por mercadores de sal de Shaanxi, sede do Museu de História da Indústria Salineira de Zigong.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-012-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8601.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8601.jpg",
+      "author": "苏你妹~",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio cerimonial e arquitetura entalhada em madeira no Salão Xiqin",
+      "caption_pt": "Escultura em madeira e alvenaria comercial da guilda que financiava a extração profunda em Zigong.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-012-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%86_(4195509561).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%86_%284195509561%29.jpg",
+      "author": "Einar Fredriksen",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Entrada cerimonial de pedra do Museu da Indústria do Sal de Zigong",
+      "caption_pt": "Escadaria e leões de pedra na entrada do complexo (acervo focado em ferramentas de perfuração percussiva até 1.001 m).",
+      "season": "Verão",
       "verified": true
     }
   ],
@@ -106,10 +150,36 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Museu de História da Indústria Salineira de Zigong — horário 08:30–17:30, fechamento às segundas e faixa 33–45 CNY (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10919529",
+      "publisher": "Qunar / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Xiqin Guild Hall / Zigong Salt Museum files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Xiqin_Guild_Hall",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Esforço cognitivo 5 pela coleção única mundial de ferramentas tradicionais de perfuração mecânica em rocha profunda (sécs. XI–XIX) e recuperação de brocas partidas antes da era industrial moderna.",
+    "Mantido foreign_visitor_access='unknown' até confirmação presencial de leitura/troca de passaporte na bilheteria (tarifa típica ~33–45 CNY; fecha às segundas exceto feriados).",
+    "Tempo estimado em bate-volta de Chengdu via trem rápido até Zigong + táxi urbano (~2.5h RT + 0.25h + dur. min 1.5h = 4.25h)."
+  ],
   "active": true
 }

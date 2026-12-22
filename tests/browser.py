@@ -34,6 +34,7 @@ with sync_playwright() as pw:
             p.wait_for_function('!globe.flight && !globe.frame')
         tags=p.locator('.atlas-tag')
         assert 1<=tags.count()<=6
+        assert p.locator('#atlas-coverage').inner_text().split() == ['726','fichas','33','regiões','713','WGS84','2.687','fotografias']
         assert p.evaluate("globeCode([104.21814,31.00308])==='SC'")
         # Reset and rotation work offline and never uncover a dense layer.
         p.locator('#graph-canvas').press('ArrowRight')
@@ -44,7 +45,7 @@ with sync_playwright() as pw:
         click('fit');settled()
         if w==1366:
             click('tours')
-            assert p.locator('[data-tour]').count()==5
+            assert p.locator('[data-tour]').count()==7
             p.locator('[data-tour="0"]').click();settled()
             assert p.evaluate('graphId')=='HA-007'
             click('tourNext');settled()
@@ -62,6 +63,8 @@ with sync_playwright() as pw:
         p.locator('#index-list [data-id="SC-001"]').click()
         settled()
         assert 'Sanxingdui' in p.inner_text('#info')
+        assert 'Esforço estimado' in p.inner_text('#info')
+        assert 'Reserva' in p.inner_text('#info')
         click('global')
         assert 1<p.locator('.link-card').count()<=7
         check('conexoes')
@@ -90,7 +93,7 @@ with sync_playwright() as pw:
         # Catálogo e ficha completa
         visit('explorar')
         records=json.loads(p.locator('#data').text_content())['experiences']
-        assert p.locator('.card').count()==len(records)>=50
+        assert p.locator('.card').count()==len(records)==726
         p.fill('#search','三星堆')
         assert p.locator('[data-field="vote:SC-001"]').count()==1
         p.locator('[data-field="vote:SC-001"]').select_option('approved')

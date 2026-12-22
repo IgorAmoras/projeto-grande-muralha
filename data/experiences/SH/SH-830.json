@@ -36,8 +36,8 @@
     "Shanghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.18638889,
+    "longitude": 121.49,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.15,
+    "total": 4.35
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-830-img-01",
+      "type": "cover",
+      "author": "A Chinese ID",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Art_Museum,_Aug_10_2023.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/China_Art_Museum%2C_Aug_10_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão vermelho em balanço invertido estilo dougong do Palácio de Arte da China",
+      "caption_pt": "Antigo Pavilhão da China na Expo 2010 convertido no Palácio de Arte da China em Pudong.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-830-img-02",
+      "type": "gallery",
+      "author": "Qa003qa003",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Art_Museum_20150621_134135.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/China_Art_Museum_20150621_134135.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria monumental frontal e esplanada do Palácio de Arte da China",
+      "caption_pt": "Fachada principal vermelha de 63 metros erguida por He Jingtang em Shangnan Rd.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-830-img-03",
+      "type": "gallery",
+      "author": "DavidXiaoDaShan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Art_Museum,_Shanghai.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/China_Art_Museum%2C_Shanghai.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Saguão de entrada e recepção do Palácio de Arte da China",
+      "caption_pt": "Amplo saguão de atendimento e orientação ao visitante no térreo.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-830-img-04",
+      "type": "gallery",
+      "author": "Shwangtianyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Art_Museum-06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/China_Art_Museum-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria interna de pintura e caligrafia chinesa moderna no museu",
+      "caption_pt": "Exposição de pintura moderna chinesa no acervo permanente em Pudong.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.artmuseumonline.org/",
@@ -98,13 +155,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "China Art Museum, Shanghai (Q5099572) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5099572",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 205 Shangnan Road, Pudong (Metrô Linha 8 China Art Museum saída 3 ou Linha 7 Yaohua Rd saída 1). Reserva gratuita pelo WeChat 上海美术馆 中华艺术宫 (levar passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Galerias permanentes gratuitas para estrangeiros apresentando passaporte físico na portaria (sem reserva rígida para entrada geral; a instalação multimídia 'Ao Longo do Rio no Festival Qingming' e mostras especiais cobram ~20 CNY). Fecha segundas. Metrô Linha 8 China Art Museum.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 8); waiting=0.15h; total=4.35h sobre recommended=3.5h."
   ],
   "active": true
 }

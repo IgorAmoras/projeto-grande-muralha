@@ -1,0 +1,984 @@
+{
+  "batch_id": "G4-B041",
+  "updates": [
+    {
+      "id": "GX-001",
+      "coordinates": {
+        "latitude": 25.8080881,
+        "longitude": 110.1436436,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-22"
+      },
+      "visit": {
+        "opening_hours": "Área cênica aberta 24h para quem pernoita nas vilas Yao/Zhuang; bilheteria geral e teleférico Jinkeng operam diariamente ~08:30–17:00",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Nascer do sol no Mirante nº 2 ou nº 1 de Jinkeng (em fevereiro os terraços costumam estar vazios ou com lâminas d'água espelhando neblina)",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-001-02",
+          "type": "gallery",
+          "author": "chensiyuan",
+          "source_url": "https://commons.wikimedia.org/wiki/File:1_da_zhai_longsheng_rice_terrace_2011.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/1_da_zhai_longsheng_rice_terrace_2011.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Anfiteatro de terraços agrícolas de Jinkeng em Dazhai, Longsheng",
+          "caption_pt": "Encostas escalonadas de cultivo em degraus nas montanhas de Longji",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-001-03",
+          "type": "gallery",
+          "author": "西安兵马俑",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0%E6%97%A5%E5%87%BA.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0%E6%97%A5%E5%87%BA.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Alvorecer sobre as curvas de nível alagadas nos terraços de Longji",
+          "caption_pt": "Reflexo solar matinal sobre a lâmina de água nos degraus de montanha",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GX-001-04",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:87708-Longsheng_(42953584320).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/87708-Longsheng_%2842953584320%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Casas tradicionais de madeira sobre os terraços em Longsheng",
+          "caption_pt": "Relação entre arquitetura rural Yao/Zhuang e os degraus agrícolas",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-001-05",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:87774-Longsheng_(42953579650).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/87774-Longsheng_%2842953579650%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Cristas em curvas de nível entre neblina nos terraços de Longji",
+          "caption_pt": "Detalhe topográfico dos muros de contenção e canais gravitacionais",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: node OSM 5881214828 (setor Dazhai / Jinkeng de Longji, Longsheng, Guilin). Rejeitados resultados homônimos em Yunnan e Taiwan.",
+        "Ingresso base da área cênica ~80 CNY (teleférico opcional de Jinkeng cobrado à parte)."
+      ],
+      "sources": [
+        {
+          "title": "OSM / Nominatim — 金坑 大寨 龙胜",
+          "url": "https://www.openstreetmap.org/node/5881214828",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-002",
+      "coordinates": {
+        "latitude": 25.1505771,
+        "longitude": 110.4268581,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 200,
+        "maximum": 360,
+        "verified_at": "2026-12-22"
+      },
+      "visit": {
+        "opening_hours": "Partidas regulares matinais no Píer Mopanshan / Zhujiang (~09:00–10:00, duração ~4 h até Yangshuo; rotas ou pontos de desembarque podem encurtar na seca de inverno)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Reservar barco 3 ou 4 estrelas com 1–5 dias de antecedência usando passaporte original e conferir o nível fluvial de fevereiro",
+        "availability": "seasonal"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-002-02",
+          "type": "gallery",
+          "author": "Jakub Hałun",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20090503_6305_Guilin.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20090503_6305_Guilin.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Picos cársticos em torre refletidos nas águas calmas do rio Li",
+          "caption_pt": "Karst tropical cônico ao longo da rota fluvial Guilin–Yangshuo",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GX-002-03",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:87318-Li-River.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/87318-Li-River.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Embarcação turística navegando sob paredões cársticos no rio Li",
+          "caption_pt": "Perspectiva fluvial a partir do convés ao longo da travessia de ~60 km",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-002-04",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:87303-Li-River.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/87303-Li-River.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Vila ribeirinha e colinas calcárias entre névoa no vale do rio Li",
+          "caption_pt": "Sequência de torres de calcário e planície de inundação próxima a Xingping",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-002-05",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:87271-Li-River_(43717491380).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/87271-Li-River_%2843717491380%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Sequência profunda de planos calcários na curva do rio Li",
+          "caption_pt": "Parallax visual entre sucessivos morros testemunhos ao longo da navegação",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84 no ponto oficial de embarque: Píer de Mopanshan (relation OSM 13773239: 25.1505771, 110.4268581); píer vizinho de Zhujiang para 4 estrelas fica em ~25.13069, 110.42868.",
+        "Passageiros estrangeiros precisam comprar passagem nominal com passaporte antecipadamente (~200–360 CNY conforme categoria 3★/4★)."
+      ],
+      "sources": [
+        {
+          "title": "OSM / Nominatim — 磨盘山码头 桂林",
+          "url": "https://www.openstreetmap.org/relation/13773239",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-003",
+      "coordinates": {
+        "latitude": 22.777209,
+        "longitude": 108.397774,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-22"
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:15); segundas fechado (exceto feriados nacionais)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã em dia útil para examinar o grande salão dos tambores de bronze (tonggu) de diferentes tipologias e épocas",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-003-01",
+          "type": "cover",
+          "author": "Cangminzho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada contemporânea em forma de tambor de bronze do Museu das Culturas Étnicas de Guangxi",
+          "caption_pt": "Complexo arquitetônico às margens do rio Yong em Nanning inspirado nos tambores históricos de bronze",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-003-02",
+          "type": "gallery",
+          "author": "Cangminzho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4098.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4098.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio e cobertura estrutural do Museu das Culturas Étnicas de Guangxi",
+          "caption_pt": "Circulação externa junto às galerias principais em Nanning",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-003-03",
+          "type": "gallery",
+          "author": "Cangminzho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4133.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4133.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão monumental de tambores de bronze (tonggu) históricos em Guangxi",
+          "caption_pt": "Conjunto de tambores de bronze fundidos da antiguidade meridional chinesa",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-003-04",
+          "type": "gallery",
+          "author": "Cangminzho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4134.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4134.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Expositores comparativos das minorias étnicas de Guangxi",
+          "caption_pt": "Trajes, instrumentos musicais e engenharia têxtil Zhuang, Yao, Miao e Dong",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-003-05",
+          "type": "gallery",
+          "author": "EditQ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A3%AE%E6%96%87%E5%8C%96%E5%B1%95.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A3%AE%E6%96%87%E5%8C%96%E5%B1%95.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Galeria temática da cultura Zhuang no Museu de Nanning",
+          "caption_pt": "Painéis e objetos rituais dedicados ao povo Zhuang e à bacia do Zuojiang",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: Wikidata Q48886574 (Museu de Antropologia/Etnologia de Guangxi em Nanning)."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q48886574 — Anthropology Museum of Guangxi",
+          "url": "https://www.wikidata.org/wiki/Q48886574",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-004",
+      "coordinates": {
+        "latitude": 24.32323,
+        "longitude": 109.4248,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a sexta de manhã; se o miniprograma WeChat não aceitar passaporte, dirigir-se ao balcão de atendimento para registro manual",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-004-01",
+          "type": "cover",
+          "author": "Changzhensky",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20140914_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/China_Railways_DF4B_1787_20140914_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Locomotiva diesel China Railways DF4B 1787 preservada no Museu Industrial de Liuzhou",
+          "caption_pt": "Material ferroviário histórico em exposição externa na antiga área fabril têxtil nº 1 de Liuzhou",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GX-004-02",
+          "type": "gallery",
+          "author": "Changzhensky",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20140914_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/China_Railways_DF4B_1787_20140914_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista lateral da cabine e engates da locomotiva DF4B 1787 em Liuzhou",
+          "caption_pt": "Tração pesada histórica exibida ao ar livre no parque industrial",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GX-004-03",
+          "type": "gallery",
+          "author": "Changzhensky",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_SY_1504_20180114_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/China_Railways_SY_1504_20180114_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Locomotiva a vapor China Railways SY 1504 em Liuzhou no mês de janeiro",
+          "caption_pt": "Locomotiva industrial de manobras fotografada em janeiro no Museu Industrial de Liuzhou",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: Wikidata Q98074402 (Museu Industrial de Liuzhou). Conjunto fotográfico 100% distinto da ficha GX-815.",
+        "Estrangeiros são admitidos gratuitamente mediante registro presencial por passaporte caso o QR WeChat local solicite documento chinês."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q98074402 — Liuzhou Industrial Museum",
+          "url": "https://www.wikidata.org/wiki/Q98074402",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-810",
+      "coordinates": {
+        "latitude": 25.286138,
+        "longitude": 110.2949077,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Inverno: diariamente 08:00–18:00 (trilha de subida ao Pico Duxiu encerra por volta de 17:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã clara para subir os 306 degraus do Pico Duxiu com vista de 360° sobre o carste urbano de Guilin antes das excursões",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-810-01",
+          "type": "cover",
+          "author": "Zhangzhugang",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guilin_Jingjiang_Wangfu_2012.09.28_12-10-50.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Guilin_Jingjiang_Wangfu_2012.09.28_12-10-50.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Portão Chengyun e escadaria imperial da Cidade dos Príncipes de Jingjiang em Guilin",
+          "caption_pt": "Complexo principesco Ming construído em 1372–1392 ao redor do pico isolado Duxiu",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GX-810-02",
+          "type": "gallery",
+          "author": "Zhangzhugang",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Guilin_Jingjiang_Wangfu_2012.09.28_12-11-14.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Guilin_Jingjiang_Wangfu_2012.09.28_12-11-14.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Eixo cerimonial interno do Palácio Jingjiang em direção ao Pico Duxiu",
+          "caption_pt": "Alinhamento arquitetônico palaciano na área central de Guilin",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "GX-810-03",
+          "type": "gallery",
+          "author": "DMY",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C61-270.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/C61-270.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Afloramento calcário vertical do Pico Duxiu erguendo-se acima da muralha principesca",
+          "caption_pt": "Torre cárstica isolada de Duxiu integrada ao complexo real Ming",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-810-04",
+          "type": "gallery",
+          "author": "DMY",
+          "source_url": "https://commons.wikimedia.org/wiki/File:C61-390.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/C61-390.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhão superior e inscrições rupestres históricas na encosta de Duxiu",
+          "caption_pt": "Santuário de altura entre paredões calcários com estelas literárias históricas",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-810-05",
+          "type": "gallery",
+          "author": "xiquinhosilva",
+          "source_url": "https://commons.wikimedia.org/wiki/File:89784-Guilin_(30620376737).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/89784-Guilin_%2830620376737%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Panorama urbano de Guilin e torres cársticas visto do alto do complexo",
+          "caption_pt": "Paisagem urbana cercada por cones calcários observável a partir de Duxiu",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84 verificada no Pico Duxiu / Palácio Jingjiang no centro de Guilin: node OSM 5981119758 (25.2861380, 110.2949077), em acordo com a Wikipedia chinesa (25.283889, 110.294444). Descartadas coordenadas incorretas no Wikidata Q6202332 (25.1614, 110.1731) e falso positivo Nominatim em Yongfu."
+      ],
+      "sources": [
+        {
+          "title": "OSM node 5981119758 — 独秀峰 & zhwiki 靖江王府",
+          "url": "https://www.openstreetmap.org/node/5981119758",
+          "publisher": "OpenStreetMap / zhwiki",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-811",
+      "coordinates": {
+        "latitude": 22.8169481,
+        "longitude": 108.3159186,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Quarteirão histórico aberto 24h; museus e antigas residências internas operam Ter–Dom ~09:00–17:00",
+        "closed_days": [
+          "Segunda-feira nas casas-museu internas"
+        ],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Final de tarde entrando pela noite para ver as arcadas iluminadas e jantar laoyoufen no centro histórico de Nanning",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-811-01",
+          "type": "cover",
+          "author": "重庆轨交18",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Alameda histórica de tijolos e madeira restaurada em Sanjie Liangxiang, Nanning",
+          "caption_pt": "Arquitetura comercial tradicional do bairro preservado no centro antigo de Nanning",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-811-02",
+          "type": "gallery",
+          "author": "MspreilsCN",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Travessa de pedestres e casario tradicional em Sanjie Liangxiang (fev. 2026)",
+          "caption_pt": "Registro recente de fevereiro de 2026 mostrando a ambiência real de inverno em Nanning",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: way OSM 908428559 (三街两巷 em Xingning, Nanning)."
+      ],
+      "sources": [
+        {
+          "title": "OSM / Nominatim — 三街两巷 南宁",
+          "url": "https://www.openstreetmap.org/way/908428559",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-812",
+      "coordinates": {
+        "latitude": 24.3144198,
+        "longitude": 109.4042693,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Mercado diurno ativo diariamente ~06:00–19:00; pico gastronômico matinal do bairro Qingyun concentra-se entre 06:30 e 11:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "07:30–10:00 para encontrar as barracas matinais frescas e escolher luosifen em lojas vizinhas de Liuzhou",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 2,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "GX-812-01",
+          "type": "cover",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fengzhang_Luosifen_Restaurant,_Liuzhou_(20190420185154).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Fengzhang_Luosifen_Restaurant%2C_Liuzhou_%2820190420185154%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Loja tradicional de luosifen no centro urbano de Liuzhou",
+          "caption_pt": "Ponto comercial típico dedicado à sopa de macarrão de arroz e caracol em Liuzhou",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GX-812-02",
+          "type": "gallery",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Luosifen_at_Guangya,_Liuzhou_(20190420141814).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Luosifen_at_Guangya%2C_Liuzhou_%2820190420141814%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Tigela de luosifen servida em Liuzhou com brotos de bambu fermentados e pele de tofu frita",
+          "caption_pt": "Caldo aromático de osso e caracol com acompanhamentos crocantes e ácidos típicos de Guangxi",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "GX-812-03",
+          "type": "gallery",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Components_of_instant_Luosifen_(20200710184923).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Components_of_instant_Luosifen_%2820200710184923%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ingredientes característicos da cadeia de fermentados do luosifen de Liuzhou",
+          "caption_pt": "Pacotes de broto de bambu azedo, amendoim, fungo negro e feijão-vagem em conserva",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "GX-812-04",
+          "type": "gallery",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Railway_Market_in_Liuzhou_(20190421113216).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Railway_Market_in_Liuzhou_%2820190421113216%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Mercado urbano popular a céu aberto nas ruas de Liuzhou",
+          "caption_pt": "Comércio local de produtos frescos e comida de rua em Liuzhou",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: way OSM 1355899376 (青云菜市 / Mercado Qingyun em Chengzhong, Liuzhou). Rejeitadas 9 fotos de automóveis e registros de luosifen fora de Guangxi (Pequim)."
+      ],
+      "sources": [
+        {
+          "title": "OSM / Nominatim — 青云菜市 柳州",
+          "url": "https://www.openstreetmap.org/way/1355899376",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-813",
+      "coordinates": {
+        "latitude": 25.5989333,
+        "longitude": 110.6898333,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Inverno: diariamente 08:30–17:00 (passeio de barco no canal sujeito ao nível mínimo de água na estiagem de inverno)",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã para examinar a barragem triangular em 'bico de arado' (Huazui) e o vertedouro divisor entre o rio Xiang e o rio Li",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-813-01",
+          "type": "cover",
+          "author": "Farm",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lingqu_Canal.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Lingqu_Canal.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Trecho histórico e ponte de pedra sobre o Canal Lingqu em Xing'an, Guangxi",
+          "caption_pt": "Canal hidráulico construído em 214 a.C. conectando as bacias do Yangtzé e do Rio das Pérolas",
+          "season": "unspecified",
+          "verified": true
+        },
+        {
+          "id": "GX-813-02",
+          "type": "gallery",
+          "author": "TONY LU",
+          "source_url": "https://commons.wikimedia.org/wiki/File:GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Estrutura hidráulica de divisão de fluxo do Canal Lingqu em Xing'an",
+          "caption_pt": "Obra de engenharia hidráulica antiga da dinastia Qin preservada ao sul de Guilin",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: Wikipedia chinesa 灵渠 (25.5989333, 110.6898333 — barragem Huazui / ponto central histórico do canal em Xing'an; Wikidata Q966140 aponta ~3 km ao noroeste)."
+      ],
+      "sources": [
+        {
+          "title": "zhwiki / Wikidata Q966140 — 灵渠",
+          "url": "https://www.wikidata.org/wiki/Q966140",
+          "publisher": "Wikidata / zhwiki",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-814",
+      "coordinates": {
+        "latitude": 21.4864325,
+        "longitude": 109.1136932,
+        "system": "WGS84"
+      },
+      "visit": {
+        "opening_hours": "Rua de pedestres histórica aberta diariamente 24h (lojas e pequenos museus locais operam ~09:00–22:00)",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Tarde amena subtropical de fevereiro em Beihai (~16–22 °C) caminhando até o entardecer pelas arcadas qilou da Rua Zhuhai",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-814-01",
+          "type": "cover",
+          "author": "Nyx Ning",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E5%B8%82_%E7%99%BE%E5%B9%B4%E8%80%81%E8%A1%97_-_panoramio.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%8C%97%E6%B5%B7%E5%B8%82_%E7%99%BE%E5%B9%B4%E8%80%81%E8%A1%97_-_panoramio.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachadas contínuas de arcadas qilou na Rua Antiga de Zhuhai em Beihai",
+          "caption_pt": "Sobrado comercial sino-colonial erguido após a abertura portuária de 1876 no Golfo de Tonquim",
+          "season": "unspecified",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: node OSM 4772446921 (北海老街 em Haicheng, Beihai). Descartado falso positivo Nominatim de 珠海路 em Weihai (Shandong)."
+      ],
+      "sources": [
+        {
+          "title": "OSM / Nominatim — 北海老街",
+          "url": "https://www.openstreetmap.org/node/4772446921",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-815",
+      "coordinates": {
+        "latitude": 24.32323,
+        "longitude": 109.4248,
+        "system": "WGS84"
+      },
+      "visit": {
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "GX-815-01",
+          "type": "cover",
+          "author": "Changzhensky",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20180114.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/China_Railways_DF4B_1787_20180114.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Locomotiva diesel China Railways DF4B 1787 no pátio ferroviário do Museu Industrial de Liuzhou (jan. 2018)",
+          "caption_pt": "Acervo ferroviário externo de inverno no complexo fabril preservado em Liuzhou",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GX-815-02",
+          "type": "gallery",
+          "author": "Changzhensky",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_SY_1504_20180114_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/China_Railways_SY_1504_20180114_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Rodeiros e biela da locomotiva a vapor SY 1504 no Museu Industrial de Liuzhou (jan. 2018)",
+          "caption_pt": "Detalhe mecânico das válvulas e bielas motrizes expostas no parque",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: Wikidata Q98074402 (Museu Industrial de Liuzhou). Conjunto fotográfico 100% distinto da ficha GX-004."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q98074402 — Liuzhou Industrial Museum",
+          "url": "https://www.wikidata.org/wiki/Q98074402",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "GX-816",
+      "coordinates": {
+        "latitude": 22.248327,
+        "longitude": 107.042276,
+        "system": "WGS84"
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 90,
+        "maximum": 130,
+        "verified_at": "2026-12-22"
+      },
+      "visit": {
+        "opening_hours": "Diariamente 08:30–18:00 (embarcações obrigatórias partem em horários regulares do Píer Bahe ~09:00–14:30; última admissão ~16:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Outubro a abril (estiagem seca e águas límpidas no rio Mingjiang); levar binóculos ou teleobjetiva para detalhar os pigmentos ocre de hematita no paredão",
+        "availability": "confirmed"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "images": [
+        {
+          "id": "GX-816-01",
+          "type": "cover",
+          "author": "Yumeto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(111353).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/20260211_Hua_Shan_%28111353%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Paredão calcário da Montanha Huashan sobre o rio Mingjiang em fevereiro de 2026",
+          "caption_pt": "Registro exato da estação seca de fevereiro (11/02/2026) mostrando o rio calmo diante da escarpa monumental de Huashan",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GX-816-02",
+          "type": "gallery",
+          "author": "Yumeto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114344).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/20260211_Hua_Shan_%28114344%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pictogramas vermelhos em hematita da cultura Luoyue no paredão de Huashan (fev. 2026)",
+          "caption_pt": "Detalhe aproximado das figuras humanas frontais, tambores de bronze e cães pintados entre o século V a.C. e o século II d.C.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GX-816-03",
+          "type": "gallery",
+          "author": "Yumeto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114246).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/20260211_Hua_Shan_%28114246%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Conjunto denso de pinturas rupestres em frente à passarela de observação fluvial (fev. 2026)",
+          "caption_pt": "Concentração de painéis ocre visível a partir da margem oposta e do barco",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GX-816-04",
+          "type": "gallery",
+          "author": "Yumeto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114519).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20260211_Hua_Shan_%28114519%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Secção de parede côncava sob saliência natural protegendo os pigmentos pré-históricos",
+          "caption_pt": "Teto calcário em balanço que preservou a hematita por mais de dois milênios",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "GX-816-05",
+          "type": "gallery",
+          "author": "Yumeto",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260211_Hua_Shan_(114627).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/20260211_Hua_Shan_%28114627%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista do paredão de Huashan durante o percurso panorâmico de inverno (fev. 2026)",
+          "caption_pt": "Escala vertical da falésia sobre a curva do rio Zuojiang/Mingjiang em Ningming",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Coordenada WGS84: Wikidata Q1632877 (Arte Rupestre de Huashan em Ningming, Chongzuo).",
+        "Pacote obrigatório de barco + plataforma panorâmica a partir do Píer Bahe (岜荷码头): ~90–130 CNY. Fotos verificadas foram capturadas em 11/02/2026 — exatamente dentro da janela sazonal de fevereiro."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q1632877 — Rock Paintings of Hua Mountain",
+          "url": "https://www.wikidata.org/wiki/Q1632877",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Huashan Rock Art Ningming boat schedule & ticket package",
+          "url": "https://www.qunar.com/",
+          "publisher": "Qunar / Ningming Cultural Tourism",
+          "source_type": "reference",
+          "accessed_at": "2026-12-22",
+          "supports": [
+            "visit",
+            "cost"
+          ]
+        }
+      ]
+    }
+  ]
+}

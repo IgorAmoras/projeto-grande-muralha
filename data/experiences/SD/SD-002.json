@@ -34,8 +34,8 @@
     "青岛啤酒博物馆"
   ],
   "coordinates": {
-    "latitude": 36.07889,
-    "longitude": 120.34139,
+    "latitude": 36.0789716,
+    "longitude": 120.342564,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 60,
+    "maximum": 120,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "ALERTA REFORMA 2026–2027: sede principal fechada para reforma desde 01/12/2026, com REABERTURA PARCIAL prevista a partir de 21/02/2027 e reabertura integral apenas no fim de jun/2027 (alternativa aberta: Tour Industrial Pure Draft na Rua Tailiu)",
+    "closed_days": [
+      "Fechamento em etapas entre 01/12/2026 e 20/02/2027; confirmar reabertura parcial a partir de 21/02/2027"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "ATENÇÃO À JANELA DA VIAGEM: se passar em Qingdao entre 07 e 20/02/2027 o museu histórico estará fechado (restam lojas/padaria 1903 na Rua Dengzhou e o tour Pure Draft na Rua Tailiu); verificar disponibilidade após 21/02/2027",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +94,62 @@
       "alt_pt": "Edifício histórico da cervejaria Tsingtao",
       "caption_pt": "Edifício histórico da cervejaria Tsingtao · 23/01/2019",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-002-02",
+      "type": "gallery",
+      "author": "M. Weitzel",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsingdao_Brewery.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tsingdao_Brewery.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Edifícios históricos de tijolo vermelho da cervejaria original de 1903 em Qingdao",
+      "caption_pt": "Conjunto industrial germano-chinês da Rua Dengzhou nº 56 que abriga o Museu da Cerveja Tsingtao",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-002-03",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qingdao_Beer_Factory.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Qingdao_Beer_Factory.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio interno histórico e fachada de alvenaria da antiga fábrica Tsingtao",
+      "caption_pt": "Patrimônio industrial da presença alemã de Kiautschou e continuidade fabril chinesa",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SD-002-04",
+      "type": "gallery",
+      "author": "See-ming Lee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forms_in_Green_Historic_Brewery_Tank,_Tsingtao_Beer_Museum_SML2Qingdao_SML.20121009.7D.08785_(8194248705).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Forms_in_Green_Historic_Brewery_Tank%2C_Tsingtao_Beer_Museum_SML2Qingdao_SML.20121009.7D.08785_%288194248705%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Antigos tanques de fermentação e tubulações de cobre preservados na ala histórica",
+      "caption_pt": "Equipamentos originais de mosturação e controle térmico do início do século XX",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SD-002-05",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Affiliated_shops_of_Tsingtao_Brewery_Museum_(20250919133830).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Affiliated_shops_of_Tsingtao_Brewery_Museum_%2820250919133830%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lojas e fachada comercial da Rua Dengzhou junto ao Museu da Cerveja Tsingtao (set. 2025)",
+      "caption_pt": "Área comercial externa na Rua Dengzhou que permanece em operação mesmo durante a reforma interna 2026–2027",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -127,6 +185,28 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OSM / Nominatim — 青岛啤酒博物馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Tsingtao Beer Museum 2026-12-01 to 2027-06 renovation closure & 2027-02-21 partial reopen notice",
+      "url": "https://www.tsingtaomuseum.com/",
+      "publisher": "Tsingtao Beer Museum Official",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -134,7 +214,9 @@
   "notes": [
     "Dengzhou Lu, 56, distrito de Shibei. Confirmar categoria de ingresso, exposição de equipamentos, atividade real da linha no feriado e restrições de gravação.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+    "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+    "Coordenada WGS84 confirmada no edifício histórico (OSM 36.0789716, 120.3425640; Wikidata 36.07889, 120.34139).",
+    "ALERTA CRÍTICO FEV–MAR 2027: comunicado oficial do Museu da Cerveja Tsingtao (tsingtaomuseum.com) determinou fechamento para modernização em 01/12/2026, com reabertura parcial estimada em 21/02/2027 e abertura plena em jun/2027. Alternativa funcional: Tsingtao Pure Draft Tour (青岛啤酒纯生之旅工业旅游) na Rua Tailiu."
   ],
   "active": true
 }

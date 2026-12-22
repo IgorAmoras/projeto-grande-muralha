@@ -36,8 +36,8 @@
     "jardins"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.879603,
+    "longitude": 116.176423,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.2,
+    "total": 4.5
   },
   "cost": {
     "currency": "CNY",
@@ -64,7 +64,7 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Os jardins reconstituídos internos são ideais para fevereiro em Pequim; atenção ao horário cedo de última entrada (15h30)."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-824-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/The_Grand_Hall_in_Beijing_Garden_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Grand_Hall_in_Beijing_Garden_Museum.jpg",
+      "author": "HappyNikita",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio principal interno climatizado do Museu dos Jardins da China em janeiro de 2015",
+      "caption_pt": "Salão principal interno no inverno (01/01/2015)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/%E5%9B%AD%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%AD%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "author": "Qinyongr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada externa do Museu dos Jardins da China em Fengtai",
+      "caption_pt": "Fachada externa do Museu dos Jardins da China (24/08/2013)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Plants_in_Southern_China%2C_an_ancient_Chinese_book_in_Beijing_Garden_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plants_in_Southern_China,_an_ancient_Chinese_book_in_Beijing_Garden_Museum.jpg",
+      "author": "HappyNikita",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe expositivo sobre tratado botânico antigo no Museu dos Jardins da China",
+      "caption_pt": "Mostra sobre o tratado botânico Nanfang Caomu Zhuang (01/01/2015)",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Museum_of_Chinese_Gardens_and_Landscape_Architecture",
@@ -95,13 +138,25 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q18651344",
+      "title": "Museum of Chinese Gardens and Landscape Architecture (Q18651344) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 15 Shejichang Road, Fengtai (丰台区射击场路15号). Entrada gratuita mediante reserva real-name no WeChat 中国园林博物馆; confirmar registro com passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Metrô Linha 14 até Garden Expo Park (园博园站) + ônibus 专55 / 专115 / 903, ou Linha 16 até Wanpingcheng. Passaporte estrangeiro aceito na reserva real-name e verificado presencialmente no portão.",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta metrô + ônibus em Fengtai a partir do centro); waiting=0.2h (controle de passaporte/reserva); total=4.5h sobre recommended=3h."
   ],
   "active": true
 }

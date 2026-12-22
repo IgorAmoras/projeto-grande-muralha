@@ -37,8 +37,8 @@
     "Guangzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.109444444444,
+    "longitude": 113.23944444444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 5.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-821-01",
+      "type": "cover",
+      "author": "善行者无疆",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Building_of_Poste_Francaise,_Shamian_Island_20220119.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Former_Building_of_Poste_Francaise%2C_Shamian_Island_20220119.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Antigo edifício da Poste Française na Ilha Shamian, bairro das ex-concessões europeias em Guangzhou.",
+      "caption_pt": "Arquitetura neocolonial preservada da antiga concessão franco-britânica na Ilha Shamian (janeiro).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-821-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Shamian_2019.03.08_12-19-20.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Guangzhou_Shamian_2019.03.08_12-19-20.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Boulevard arborizado e fachadas históricas ao longo da Rua Shamian Primeira em março.",
+      "caption_pt": "Passeio sombreado na Ilha Shamian no início de março.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-821-03",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_Yongqingfang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gate_of_Yongqingfang.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal de entrada do bairro histórico revitalizado de Yongqing Fang em Liwan, Guangzhou.",
+      "caption_pt": "Acesso histórico a Yongqing Fang na Rua Enning, centro das arcadas qilou de Xiguan.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-821-04",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yongqingfang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Yongqingfang.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vielas restauradas em tijolo azul e madeira do bairro histórico de Yongqing Fang em Liwan.",
+      "caption_pt": "Viela tradicional em arquitetura Xiguan requalificada em Yongqing Fang.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-821-05",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_ancestral_home,_Guangzhou_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bruce_Lee_ancestral_home%2C_Guangzhou_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em tijolo cinza Xiguan da Casa Ancestral de Bruce Lee dentro de Yongqing Fang.",
+      "caption_pt": "Casa ancestral da família de Lee Hoi-chuen / Bruce Lee em Yongqing Yixiang nº 13 (aberta gratuitamente até 17:00).",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -95,13 +166,35 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata · Shamian Island (Q529977) & Yongqing Fang (Q63925707)",
+      "url": "https://www.wikidata.org/wiki/Q529977",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · Bruce Lee Ancestral Home (node/11062004916)",
+      "url": "https://www.openstreetmap.org/node/11062004916",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 1 ou 6, Estação Huangsha (黄沙站), conectando a pé Shamian, Yongqing Fang, Museu da Ópera Cantonesa (GD-010) e Museu Ferroviário (GD-818).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto âncora na Ilha Shamian via Wikidata Q529977 (WGS84); bairro Yongqing Fang verificado em 23.11804, 113.2326 (Q63925707) e Casa Ancestral de Bruce Lee (13 Yongqing 1st Alley) em 23.1179365, 113.2317548 (OSM node/11062004916).",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 1/6 (Estação Huangsha, saindo em Shamian e retornando por Changshou Rd) desde o centro; acesso aberto sem filas (~0,1h). Total = 0,5 + 0,1 + 2,5 (mínimo) = 3,1h."
   ],
   "active": true
 }

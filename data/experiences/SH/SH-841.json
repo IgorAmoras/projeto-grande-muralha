@@ -35,8 +35,8 @@
     "Xuhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.19558,
+    "longitude": 121.45211,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.1,
+    "total": 2.8
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "Ingresso econômico (~15 CNY) junto à entrada de pesquisa do CAS em Fenglin Rd."
+    "Ingresso econômico (~15 CNY) junto à entrada de pesquisa do CAS em Fenglin Rd.",
+    "Aberto diariamente 09:00–16:30 (última entrada 16:00); ingresso ~15 CNY na portaria apresentando passaporte físico. Sem fotos verificadas no Wikimedia Commons até 2026-12-21 (resultados de busca no Commons pertenciam a museus de Xinjiang/Tianjin e foram rejeitados).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 9/12 Jiashan Rd ou Zhaojiabang Rd); waiting=0.1h; total=2.8h sobre recommended=2h."
   ],
   "images": [],
   "sources": [
@@ -96,6 +98,16 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "Shanghai Entomological Museum (Q10867935) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10867935",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

@@ -32,8 +32,8 @@
     "刘家琨：明月构想"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.1846,
+    "longitude": 121.4986,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -42,9 +42,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.0,
+    "waiting": 0.15,
+    "total": 0.9
   },
   "cost": {
     "currency": "CNY",
@@ -54,24 +54,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Ter–Dom 11:00–19:00 (última entrada 18:00)",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Exposição anunciada de 14/11/2026 a 28/02/2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta no período da tarde dentro do roteiro pela Power Station of Art (em cartaz 14/11/2026–28/02/2027)",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -79,7 +79,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-009-01",
+      "type": "cover",
+      "author": "Huangchinhsu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%9C%88%E6%9E%84%E6%83%B3_20260718.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/%E6%98%8E%E6%9C%88%E6%9E%84%E6%83%B3_20260718.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painel de apresentação do projeto arquitetônico 'A Lua e o Poço' (明月构想) de Liu Jiakun.",
+      "caption_pt": "Registro visual de apresentação do projeto 'A Lua e o Poço' (明月构想) de Liu Jiakun.",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "SH-009-02",
+      "type": "gallery",
+      "author": "Huangchinhsu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Jiakun_20260718.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Liu_Jiakun_20260718.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Retrato do arquiteto chinês Liu Jiakun em palestra pública de julho de 2026.",
+      "caption_pt": "O arquiteto de Chengdu Liu Jiakun, laureado Pritzker e autor da retrospectiva no 7º andar da PSA.",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "SH-009-03",
+      "type": "gallery",
+      "author": "Hihitytyty",
+      "source_url": "https://commons.wikimedia.org/wiki/File:15th_Shanghai_Biennale.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/15th_Shanghai_Biennale.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Salão expositivo amplo no interior da Power Station of Art em Xangai.",
+      "caption_pt": "Interior cavernoso da antiga usina termelétrica reconvertida (PSA), sede da retrospectiva.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-009-04",
+      "type": "gallery",
+      "author": "Kimon Berlin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavilion_of_the_Future,_river_view.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Pavilion_of_the_Future%2C_river_view.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista a partir do rio Huangpu da Power Station of Art e sua grande chaminé.",
+      "caption_pt": "Sede da Power Station of Art na margem oeste do Huangpu (distinta do conjunto usado em SH-008).",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Liu Jiakun: The Moon and the Well_Events",
@@ -114,6 +171,28 @@
         "cost",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata · Power Station of Art (Q7236419)",
+      "url": "https://www.wikidata.org/wiki/Q7236419",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Power Station of Art · Visitor Information (11:00–19:00 & Passport Check)",
+      "url": "https://www.powerstationofart.com/",
+      "publisher": "Power Station of Art",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -121,7 +200,10 @@
   "notes": [
     "7º andar, ingresso integral próprio. Considerar a duração dentro da visita à PSA. Conferir exceções de feriados e disponibilidade dos ingressos.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "[Geolocalização] Coordenadas herdadas do prédio sede da Power Station of Art (678 Miaojiang Rd) via Wikidata Q7236419 (WGS84).",
+    "[Janela 2027] Exposição aberta entre 14/11/2026 e 28/02/2027: cobre as três primeiras semanas da viagem, mas fecha no último domingo de fevereiro. Compra nominal de ingresso especial via serviço oficial da PSA no WeChat ou atendimento no local com passaporte físico original.",
+    "[Tempo] Subexperiência interna da Power Station of Art (SH-008): travel=0 (deslocamento já contabilizado na ficha mãe), waiting=~0,15h para bilhete/acesso ao 7º piso. Total = 0 + 0,15 + 0,75 (mínimo) = 0,9h."
   ],
   "active": true
 }

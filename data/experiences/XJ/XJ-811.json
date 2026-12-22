@@ -38,8 +38,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.4720554,
+    "longitude": 75.9876279,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XJ-811-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:H%C3%ABytgah_Mosque,_Kashi_(20230923100109).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/H%C3%ABytgah_Mosque%2C_Kashi_%2820230923100109%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada amarela em ladrilhos da Mesquita Id Kah (1442) na praça central de Kashgar (set. 2023)",
+      "caption_pt": "Principal templo islâmico histórico de Xinjiang e referência arquitetônica do centro antigo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "XJ-811-02",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-09-10-135433_-_Kashgar,_Id_Kah_Moschee.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/2015-09-10-135433_-_Kashgar%2C_Id_Kah_Moschee.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão de oração com colunata de madeira pintada no interior do pátio da Mesquita Id Kah",
+      "caption_pt": "Marcenaria tradicional uigur e pátio sombreado fechado aos horários de reza",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "XJ-811-03",
+      "type": "gallery",
+      "author": "MasaneMiyaPA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250525%E5%96%80%E4%BB%80%E5%8F%A4%E5%9F%8E%E5%A4%A7%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/20250525%E5%96%80%E4%BB%80%E5%8F%A4%E5%9F%8E%E5%A4%A7%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal monumental da Cidade Antiga de Kashgar iluminado (mai. 2025)",
+      "caption_pt": "Acesso público gratuito aberto 24h ao bairro histórico de tijolos de barro",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-811-04",
+      "type": "gallery",
+      "author": "MasaneMiyaPA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250525%E5%96%80%E4%BB%80%E5%8F%A4%E5%9F%8E%E8%A1%97%E9%81%93.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/20250525%E5%96%80%E4%BB%80%E5%8F%A4%E5%9F%8E%E8%A1%97%E9%81%93.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vielas pavimentadas, varandas de madeira talhada e fachadas em ocre de Kashgar (mai. 2025)",
+      "caption_pt": "Ambiência urbana e comércio artesanal ao longo dos eixos preservados/reconstruídos",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-811-05",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:East_gate_of_the_Ancient_City_of_Kashi_(20230923104429).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/East_gate_of_the_Ancient_City_of_Kashi_%2820230923104429%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão Leste da Cidade Antiga de Kashgar onde ocorrem apresentações matinais de boas-vindas (set. 2023)",
+      "caption_pt": "Referência de orientação no perímetro oriental do centro antigo",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Id_Kah_Mosque",
@@ -96,6 +167,16 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 喀什古城 喀什",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%96%80%E4%BB%80%E5%8F%A4%E5%9F%8E%20%E5%96%80%E4%BB%80&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +184,8 @@
   "notes": [
     "Acesso de estrangeiros: Kashgar e a Cidade Antiga são abertos a estrangeiros com passaporte; reservar somente hotéis com licença para hospedar estrangeiros. Excursões para zonas de fronteira (Planalto do Pamir / Tashkurgan) exigem permissão de fronteira adicional via agência licenciada.",
     "Ingresso da Mesquita Id Kah: referência 30 CNY. Cidade Antiga gratuita.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: perímetro da Cidade Antiga de Kashgar no OSM relation/13508451 (39.4720554, 75.9876279); Mesquita Id Kah Q1325825 (39.47227, 75.984106). Imagens totalmente disjuntas de XJ-817."
   ],
   "active": true
 }

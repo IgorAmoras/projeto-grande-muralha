@@ -35,8 +35,8 @@
     "USTC"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.7098452,
+    "longitude": 117.3164913,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,26 +57,26 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Qua–Dom 09:00–16:30 (última entrada 16:00)",
+    "opening_hours": "Qua–Dom 09:00–16:30 (última entrada 16:00); FECHADO ÀS SEGUNDAS E TERÇAS-FEIRAS (exceto feriados nacionais)",
     "closed_days": [
       "Segunda-feira",
-      "Terça-feira (exceto feriados específicos)"
+      "Terça-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
     "best_time": "Quarta a sexta-feira fora de fins de semana lotados por excursões escolares",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,9 +85,26 @@
     "seasonal_value": null
   },
   "notes": [
-    "ATENÇÃO AO CALENDÁRIO: fecha às SEGUNDAS e TERÇAS-FEIRAS (não apenas segunda!). Requer reserva gratuita antecipada via WeChat oficial do museu."
+    "ATENÇÃO AO CALENDÁRIO: fecha às SEGUNDAS e TERÇAS-FEIRAS (não apenas segunda!). Requer reserva gratuita antecipada via WeChat oficial do museu.",
+    "Coordenada WGS84 representativa na junção Hong Kong Rd / Huanhu North Rd (nova sede de Binhu em frente ao Lago Chaohu: way OSM 1472636068: 31.7098452, 117.3164913; antiga sede fechada em Shushan ficava em 31.8537, 117.2007).",
+    "ATENÇÃO DE CALENDÁRIO: fecha às SEGUNDAS E TERÇAS-FEIRAS (Qua–Dom 09:00–16:30); acesso gratuito para estrangeiros mediante passaporte/reserva."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "AH-814-01",
+      "type": "cover",
+      "author": "HCCB3947",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anhui_Provincal_Science_and_Technology_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Anhui_Provincal_Science_and_Technology_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nova sede futurista do Museu de Ciência e Tecnologia de Anhui na margem norte do Lago Chaohu (ago. 2025)",
+      "caption_pt": "Edifício monumental inaugurado em Binhu/Baohe abrigando a exposição permanente de física quântica",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ahstm.org.cn/",
@@ -100,6 +117,27 @@
         "opening_hours",
         "closed_days",
         "description"
+      ]
+    },
+    {
+      "title": "OSM / Nominatim — 香港路 环湖北路 (Nova sede Museu de Ciência de Anhui)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%A6%99%E6%B8%AF%E8%B7%AF%20%E5%8C%85%E6%B2%B3%20%E5%90%88%E8%82%A5&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Anhui Science & Technology Museum new hall hours (Wed-Sun 09:00-16:30, Mon/Tue closed)",
+      "url": "https://www.ahstm.org.cn/",
+      "publisher": "Anhui Science & Tech Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
       ]
     }
   ],

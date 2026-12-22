@@ -37,8 +37,8 @@
     "patrimonio-industrial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.9118874,
+    "longitude": 121.6946276,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.3,
+    "waiting": 0.3,
+    "total": 1.6
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-812-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dairen_tram.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Dairen_tram.jpg",
+      "author": "Kiselev d",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Bonde histórico de carroceria de madeira da década de 1930 em operação em Dalian",
+      "caption_pt": "Composição clássica DL3000 preservada na Linha 201 operando diariamente entre Xinggong St, Estação de Dalian e Haizhiyun.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-812-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:DL2000_%26_DL7000.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/DL2000_%26_DL7000.jpg",
+      "author": "user:unsonique（本人/myself/moi-même）",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Bonde histórico DL2000 (frente arredondada) cruzando carro moderno DL7000 na Linha 201",
+      "caption_pt": "Convivência singular em Dalian entre veículos históricos preservados e VLT moderno na mesma bitola urbana.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-812-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo.jpg",
+      "author": "Kentaro Iemoto from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Detalhe frontal de bonde tradicional circulando pelas avenidas de Dalian",
+      "caption_pt": "Herança ferroviária urbana mantida em funcionamento ininterrupto desde 1909.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-812-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo_(1).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo_%281%29.jpg",
+      "author": "Kentaro Iemoto from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Bonde tradicional na malha de trilhos centrais de Dalian",
+      "caption_pt": "Transporte urbano autêntico a 1–2 CNY por viagem (carros históricos de madeira intercalados às composições modernas).",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.dalianbus.com/",
@@ -95,13 +152,45 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 海之韵公园 (Haizhiyun Park Tram Terminus, Dalian Line 201)",
+      "url": "https://www.openstreetmap.org/node/7605250410",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 兴工街 (Xinggong Street Terminus, Line 201)",
+      "url": "https://www.openstreetmap.org/node/10751370390",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Trams in Dalian",
+      "url": "https://commons.wikimedia.org/wiki/Category:Trams_in_Dalian",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Para pegar especificamente o carro de madeira dos anos 1930, basta aguardar na parada da Estação Ferroviária de Dalian ou Praça Minzhu (eles intercalam com os carros mais novos). Tarifa regular 1–2 CNY em dinheiro ou QR code.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização (WGS84, OSM node/7605250410): terminal leste Haizhiyun Park (海之韵公园) da Linha 201; parada oeste principal em Xinggong Street (OSM node/10751370390: 38.916012, 121.583575).",
+    "Tempo estimado no centro de Dalian: travel 0.3h até parada central (Estação Dalian/Praça Minzhu) + waiting 0.3h espera opcional para coincidir com um carro de madeira antigo + dur. min 1.0h = 1.6h."
   ],
   "active": true
 }

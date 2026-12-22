@@ -37,8 +37,8 @@
     "Áreas de recomposição"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.8350402,
+    "longitude": 123.8529869,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -63,20 +63,20 @@
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã em Fushun após confirmar abertura telefônica prévia (+86 24-52512425), combinando com LN-828 e LN-819.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,6 +98,20 @@
       "season": null,
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "LN-006-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+      "author": "Gcycaas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva/carro elétrico histórico 102-4 da ferrovia mineira de Fushun",
+      "caption_pt": "Material rodante preservado da malha elétrica da bacia carbonífera de Fushun (mantida galeria separada de LN-828).",
+      "season": "Primavera",
+      "verified": true
     }
   ],
   "sources": [
@@ -135,6 +149,38 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 抚顺煤矿博物馆 (Fushun Coal Mine Museum)",
+      "url": "https://www.openstreetmap.org/way/1005595926",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museu do Carvão de Fushun — tarifa ~30 CNY, bilheteria com passaporte e telefone +86 24-52512425 (consulta 2026-12-21)",
+      "url": "https://www.openstreetmap.org/way/1005595926",
+      "publisher": "Trip / Tianqi / OSM",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "visit.reservation_required",
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Fushun Coal Mine Museum files",
+      "url": "https://commons.wikimedia.org/wiki/File:Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -142,7 +188,10 @@
   "notes": [
     "A mina a céu aberto oeste atingiu ~380–420 m de profundidade e teve a extração comercial encerrada em 2019.",
     "Confirmar funcionamento do mirante com neve, vento e gelo. Permanecer nas áreas abertas ao público. Não há visita ao fundo da cava documentada nestas fontes.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Geolocalização (WGS84, OSM way/1005595926): 抚顺煤矿博物馆 (Museu do Carvão de Fushun, distrito de Wanghua). Mirante da cava oeste próximo em OSM way/637088340 (ver também LN-828).",
+    "Atenção operacional: confirmar funcionamento prévio pelo telefone +86 24-52512425 pois relatos indicam janelas de manutenção esporádicas; estrangeiros compram ingresso (~30 CNY) na bilheteria presencial com passaporte.",
+    "Tempo estimado a partir de Shenyang (~50 min por trecho até Wanghua/Fushun): travel 2.0h ida e volta + waiting 0.25h + dur. min 1.0h = 3.25h."
   ],
   "active": true
 }

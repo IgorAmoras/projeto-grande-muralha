@@ -36,8 +36,8 @@
     "neoconfucionismo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.4818247,
+    "longitude": 113.027221,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Pátios abertos ao pé do Monte Song; inverno frio e seco em fevereiro, com pouca multidão fora do Festival da Primavera."
     ],
     "best_time": "Manhã em dia útil.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-810-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629_Songyang_Academy_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/20250629_Songyang_Academy_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátios arborizados e salões da Academia Songyang em Dengfeng (jun. 2025)",
+      "caption_pt": "Uma das quatro grandes academias neoconfucionistas clássicas da dinastia Song, aos pés do Monte Songshan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-810-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629_Songyang_Academy_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/20250629_Songyang_Academy_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões históricos de madeira nos eixos internos da Academia Songyang",
+      "caption_pt": "Arquitetura educacional tradicional onde lecionaram Cheng Hao, Cheng Yi e Sima Guang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-810-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629_Songyang_Academy_08.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/20250629_Songyang_Academy_08.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ciprestes monumentais da dinastia Han nos jardins da Academia Songyang",
+      "caption_pt": "Árvores milenares associadas segundo a tradição ao imperador Han Wudi (~110 a.C.)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-810-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250629_Songyang_Academy_09.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/20250629_Songyang_Academy_09.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estelas históricas e pavilhão das preleções em Songyang Shuyuan",
+      "caption_pt": "Inscrições epigráficas da dinastia Tang e Song preservadas no recinto",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-810-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250528_Songyang_Shuyuan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/20250528_Songyang_Shuyuan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão frontal e placa monumental da Academia Songyang (mai. 2025)",
+      "caption_pt": "Acesso histórico em alvenaria tradicional em Dengfeng",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Songyang_Academy",
@@ -94,13 +165,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 嵩阳书院 登封",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%B5%A9%E9%98%B3%E4%B9%A6%E9%99%A2%20%E7%99%BB%E5%B0%81&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso avulso de referência: 30 CNY (há bilhete combinado da área Songyang em torno de 80 CNY incluindo o Pagode Songyue e trilha Taishi).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (嵩阳书院, Dengfeng)."
   ],
   "active": true
 }

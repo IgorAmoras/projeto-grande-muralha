@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.0,
+    "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.5,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 260,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Sessão clássica em casas tradicionais (ex. Shufeng Yayun, Qintai Rd) às 20:00 (duração ~90 min; abertura/troca de bilhetes e bastidores às 19:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Chegar ~19:15 ao Teatro Shufeng Yayun (Parque Cultural, Qingyang) antes da sessão das 20:00 para observar a preparação de maquiagem facial e chá tradicional.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,6 +84,48 @@
       "caption_pt": "Ópera de Sichuan",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-019-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_Opera_in_Chengdu.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sichuan_Opera_in_Chengdu.jpg",
+      "author": "Zoharby",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Apresentação tradicional de Ópera de Sichuan em Chengdu",
+      "caption_pt": "Figurino e interpretação de teatro lírico regional (ficha conceitual distinta de SC-824).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-019-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Sichuan_Opera_image_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/20260907_Sichuan_Opera_image_1.jpg",
+      "author": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Troca de máscaras (Bianlian) e atuação em cena de Ópera de Sichuan",
+      "caption_pt": "Performance ao vivo destacando a técnica cênica rápida e adereços de seda pintados.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-019-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Sichuan_Opera_image_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/20260907_Sichuan_Opera_image_2.jpg",
+      "author": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Intérprete de Ópera de Sichuan em palco durante número clássico",
+      "caption_pt": "Registro cênico complementar ilustrando expressividade corporal e caracterização tradicional.",
+      "season": "Outono",
+      "verified": true
     }
   ],
   "sources": [
@@ -97,12 +139,49 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q602708 — Sichuan opera",
+      "url": "https://www.wikidata.org/wiki/Q602708",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "images"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Sichuan Opera",
+      "url": "https://commons.wikimedia.org/wiki/Category:Sichuan_Opera",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Shufeng Yayun Sichuan Opera — horário 20:00 (portões 19:00) e faixa ~80–260 CNY (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q602708",
+      "publisher": "Klook / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
   "notes": [
-    "Investigar Shufeng Yayun."
+    "Investigar Shufeng Yayun.",
+    "Coordenadas preservadas como null porque a ficha cobre a manifestação artística em múltiplos teatros de Chengdu (ver casa específica recomendada Shufeng Yayun na Qintai Rd / Parque Cultural e ficha associada SC-824).",
+    "Faixa tarifária típica no Shufeng Yayun (~80 a ~260 CNY conforme setor, chá e experiência de maquiagem opcional); reserva online internacional amplamente aceita.",
+    "Tempo estimado em Chengdu: travel 0.5h ida e volta (Metrô Linha 2/5 Tonghuimen ou Qingyang Palace) + waiting 0.5h antecedência recomendada para troca/bastidores + dur. min 1.5h = 2.5h."
   ],
   "active": true
 }

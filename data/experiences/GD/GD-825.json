@@ -36,8 +36,8 @@
     "Shenzhen"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.4831641,
+    "longitude": 113.9120268,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.1,
+    "total": 3.0
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-825-01",
+      "type": "cover",
+      "author": "李汉宗 (Lhzss8)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seaworld_CAC1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Seaworld_CAC1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Volumes brancos em balanço voltados para a Baía de Shenzhen no Sea World Culture and Arts Center em fevereiro.",
+      "caption_pt": "Obra de Fumihiko Maki em Shekou voltada para a montanha, a cidade e o mar (fevereiro).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-825-02",
+      "type": "gallery",
+      "author": "李汉宗 (Lhzss8)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seaworld_CAC2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Seaworld_CAC2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça costeira e elevação marítima do centro Design Society em Shekou em fevereiro.",
+      "caption_pt": "Relação direta da cobertura com o calçadão costeiro da Baía de Shenzhen (fevereiro).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-825-03",
+      "type": "gallery",
+      "author": "Mx. Granger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E4%B8%8A%E4%B8%96%E7%95%8C%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%B5%B7%E4%B8%8A%E4%B8%96%E7%95%8C%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escadaria monumental externa e acesso principal ao centro Design Society em março.",
+      "caption_pt": "Escadaria aberta ao público levando ao terraço panorâmico sem exigência de ingresso.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-825-04",
+      "type": "gallery",
+      "author": "Hoai Chonag Fornai",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Nanshan_Shekou_1187_Wanghai_Road_n_Gongye_2nd_Road_Sea_World_Culture_and_Arts_Center_April_2025_R12S_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/SZ_Shenzhen_Nanshan_Shekou_1187_Wanghai_Road_n_Gongye_2nd_Road_Sea_World_Culture_and_Arts_Center_April_2025_R12S_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada voltada para a Wanghai Road nº 1187 em Shekou, Nanshan (abril de 2025).",
+      "caption_pt": "Inserção urbana na esquina de Wanghai Rd com Gongye 2nd Rd.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-825-05",
+      "type": "gallery",
+      "author": "Thilsebatti",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SeaWorld,_Shekou_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/SeaWorld%2C_Shekou_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Terraço aberto e orla costeira do centro cultural em Shekou em 2025.",
+      "caption_pt": "Terraço panorâmico sobre o Estreito de Shenzhen/Hong Kong.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -94,13 +165,25 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Sea World Culture and Arts Center (way/740022007)",
+      "url": "https://www.openstreetmap.org/way/740022007",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 1187 Wanghai Road, Shekou, Nanshan (Metrô Linha 2/12 Estação Sea World saída A). Prédio e exposições permanentes de Shekou gratuitos; passe de exposições especiais ~90–115 CNY.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Sea World Culture and Arts Center (1187 Wanghai Rd, Shekou) via OpenStreetMap way/740022007 (coincide com Wikidata Q53762460, WGS84).",
+    "[Tempo] Deslocamento de ~0,9h ida e volta via Metrô Linha 2/12 (Estação Sea World Saída A) desde Futian; circulação livre nas áreas públicas e compra avulsa de mostras Design Society (~0,1h). Total = 0,9 + 0,1 + 2,0 (mínimo) = 3,0h."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "yau-ma-tei"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.3107,
+    "longitude": 114.169,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -65,14 +65,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Fim de tarde para explorar o acervo de cinema e filosofia da livraria-café Kubrick antes de uma sessão noturna.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-819-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Broadway_Cinematheque_2020.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Broadway_Cinematheque_2020.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Complexo da Broadway Cinematheque integrado à livraria Kubrick em Yau Ma Tei",
+      "caption_pt": "Fachada e área pública da Broadway Cinematheque e livraria Kubrick em Prosperous Garden (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-819-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Broadway_Cinematheque.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Broadway_Cinematheque.jpg",
+      "author": "Pedist",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Entrada principal e bilheteria do cinema de arte em Public Square Street",
+      "caption_pt": "Acesso externo à Broadway Cinematheque no centro de Kowloon (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-819-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Broadway_Cinematheque_2013.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Broadway_Cinematheque_2013.JPG",
+      "author": "Tksteven",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Praça fronteira ao cinema independente de Yau Ma Tei",
+      "caption_pt": "Espaço urbano de Prosperous Garden em frente à Broadway Cinematheque (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-819-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Director_Ann_Hui_%40_Broadway_Cinematheque.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Director_Ann_Hui_@_Broadway_Cinematheque.JPG",
+      "author": "Rmlowe",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Sessão comentada com a cineasta Ann Hui na Broadway Cinematheque",
+      "caption_pt": "Debate de repertório com a diretora Ann Hui após exibição na sala da Broadway Cinematheque (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.discoverhongkong.com/",
@@ -93,6 +150,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q4972434 — Broadway Cinematheque",
+      "url": "https://www.wikidata.org/wiki/Q4972434",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

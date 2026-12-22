@@ -28,42 +28,42 @@
     "museum"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.6597044,
+    "longitude": 104.0346028,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.0,
+    "recommended": 2.0,
+    "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.15,
+    "total": 1.65
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 09:30–18:30 (última entrada 18:00; NÃO fecha às segundas-feiras)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Segunda-feira (aproveitando que os grandes museus municipais/provinciais fecham) ou logo após a Cabana de Du Fu (SC-006) e o Museu de Sichuan (SC-004).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,62 @@
       "caption_pt": "Tear em uma fábrica de brocado de Chengdu, 1991. Registro histórico, fora do museu.",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-007-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_Brocade_Machine_(9958524853).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Sichuan_Brocade_Machine_%289958524853%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Tear manual tradicional de brocado de Shu com sistema de controle por fios (acervo museológico de Chengdu)",
+      "caption_pt": "Representação museológica do tear Xiaohualou (pequena torre floral), tecnologia de memória programável pré-Jacquard para padrões têxteis complexos (foto tirada em galeria de Chengdu).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-007-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_Brocade_Machine_(9958439286).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sichuan_Brocade_Machine_%289958439286%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estrutura de madeira de tear tradicional de brocado de Sichuan",
+      "caption_pt": "Detalhe da armação de madeira e elevação de fios de urdidura em exposição museológica.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-007-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_(Shu)_Brocade_(9958396875).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sichuan_%28Shu%29_Brocade_%289958396875%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Amostra histórica de brocado policromado de Shu (acervo museológico)",
+      "caption_pt": "Tecido policromado em seda exemplificando a gramática geométrica e cromática da tradição de Chengdu.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-007-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_Brocade_(9958423984).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sichuan_Brocade_%289958423984%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Tecelagem policromada de brocado de Shu exibida em galeria têxtil de Chengdu",
+      "caption_pt": "Padronagem tradicional em seda (fotografada nas galerias de artes populares do Museu Provincial de Sichuan).",
+      "season": "Primavera",
+      "verified": true
     }
   ],
   "sources": [
@@ -98,10 +154,45 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 蜀锦织绣博物馆 (Shu Brocade and Embroidery Museum)",
+      "url": "https://www.openstreetmap.org/way/1359340641",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q15932134 — Sichuan brocade (Shu brocade heritage)",
+      "url": "https://www.wikidata.org/wiki/Q15932134",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Shu brocade",
+      "url": "https://commons.wikimedia.org/wiki/Category:Shu_brocade",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Geolocalização (WGS84, OSM way/1359340641): Museu do Brocado e Bordado de Shu (蜀锦织绣博物馆, nº 2 Caotang East Rd, Qingyang), imediatamente ao leste do Museu de Sichuan e da Cabana de Du Fu.",
+    "Para engenharia e história da computação mecânica: observar a demonstração ao vivo no tear de madeira da era Qing Daoguang (小花楼木织机), operado a duas pessoas para codificação de padrões têxteis antes do cartão perfurado de Jacquard.",
+    "Nota visual: as imagens SC-007-02 a SC-007-05 documentam peças e teares históricos fotografados nas galerias têxteis de Sichuan em 2010, complementando a foto de fábrica de 1991 (SC-007-01).",
+    "Tempo estimado no eixo Caotang/Huanhuaxi: travel 0.5h ida e volta + waiting 0.15h + dur. min 1.0h = 1.65h."
+  ],
   "active": true
 }

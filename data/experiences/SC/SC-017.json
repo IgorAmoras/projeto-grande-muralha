@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.0,
+    "recommended": 5.0,
+    "deep_dive": 7.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.3,
+    "total": 5.3
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 140,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (01/nov–31/mar): Montanha Frontal 08:30–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Subir pela manhã (08:30–13:00), considerando degraus úmidos em fevereiro e eventual parada de manutenção invernal do teleférico.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,34 @@
       "alt_pt": "Monte Qingcheng",
       "caption_pt": "Monte Qingcheng",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-017-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1_Mount_Qingcheng_2017.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E9%9D%92%E5%9F%8E%E5%B1%B1_Mount_Qingcheng_2017.jpg",
+      "author": "JianEn Yu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Floresta perene e montanha úmida do Monte Qingcheng",
+      "caption_pt": "Cobertura florestal sempre-verde característica que mantém o tom escuro característico mesmo no inverno.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-017-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D_%E9%9D%92%E5%9F%8E%E5%B1%B1-%E7%B4%A2%E9%81%93%E4%B8%8B%E5%8F%A3%E7%AB%99_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%E5%9B%9B%E5%B7%9D_%E9%9D%92%E5%9F%8E%E5%B1%B1-%E7%B4%A2%E9%81%93%E4%B8%8B%E5%8F%A3%E7%AB%99_-_panoramio.jpg",
+      "author": "Nyx Ning",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estação inferior do teleférico da Montanha Frontal de Qingcheng",
+      "caption_pt": "Ponto de embarque do teleférico até o Palácio Shangqing (confirmar ausência de manutenção invernal antes da subida).",
+      "season": "Verão",
       "verified": true
     }
   ],
@@ -107,10 +135,37 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Monte Qingcheng — tarifa 80 CNY, horário inverno nov–mar e checagem de manutenção de teleférico (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q905536",
+      "publisher": "Sohu / Qingchengshan Dujiangyan / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Mount Qingcheng",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mount_Qingcheng",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Tarifa da Montanha Frontal = 80 CNY (teleférico opcional ~35 ida / 60 ida-e-volta e balsa do Lago Yuecheng ~5 CNY elevam o teto para ~140 CNY; Montanha Traseira opcional é outra bilheteria ~20 CNY).",
+    "Teleférico costuma sofrer breves janelas de manutenção anual em dezembro/inverno — verificar status antes de contar com subida mecânica.",
+    "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Estação Qingchengshan + ônibus 101A): travel 2.0h ida e volta + waiting 0.3h + dur. min 3.0h = 5.3h. Fotos distintas de SC-825."
+  ],
   "active": true
 }

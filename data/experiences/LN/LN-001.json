@@ -47,15 +47,15 @@
     "deep_dive": 7
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.25,
+    "total": 3.05
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
@@ -63,20 +63,20 @@
     "closed_days": [
       "Segunda-feira, salvo feriados oficiais."
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta (09:00–12:30) no polo industrial de Tiexi, combinando com Parque 1905 (LN-810) e Hongmei (LN-816); apresentar passaporte no balcão manual caso o sistema online exija ID chinês.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -126,6 +126,20 @@
       "season": null,
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "LN-001-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling_of_China_Industrial_Museum_in_Shenyang.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ceiling_of_China_Industrial_Museum_in_Shenyang.jpg",
+      "author": "Pauloleong2002",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura metálica e treliças originais da antiga fundição de Shenyang no Museu da Indústria",
+      "caption_pt": "Infraestrutura fabril preservada (vãos e pontes rolantes) da era industrial pesada do Nordeste.",
+      "season": "Outono",
+      "verified": true
     }
   ],
   "sources": [
@@ -172,6 +186,28 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Museu da Indústria da China (Tiexi) — gratuidade, horário 09:00–16:00/16:30 e assistência presencial com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10873446",
+      "publisher": "cmes.org / Ctrip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.foreign_visitor_access",
+        "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:China Industrial Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:China_Industrial_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -179,7 +215,9 @@
   "notes": [
     "A reabertura de 2024 foi parcial na fundição e admitia reserva via WeChat. Revalidar setores, peças em sala e canal atual. O horário de inverno foi publicado para 2026–27.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Entrada gratuita confirmada (horário até 31/03/2027: ter–dom 09:00–16:30, entrada até 16:00, fechado às segundas); atendimento/registro presencial com passaporte disponível para estrangeiros.",
+    "Tempo estimado via Metrô de Shenyang (Tiexi Industrial Corridor / Weigong North Rd): travel 0.8h ida e volta + waiting 0.25h balcão manual + dur. min 2.0h = 3.05h."
   ],
   "active": true
 }

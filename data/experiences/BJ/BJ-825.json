@@ -36,8 +36,8 @@
     "arte-moderna"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.92382,
+    "longitude": 116.40275,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 4.15
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-825-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/National_Art_Museum_of_China_facade.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Art_Museum_of_China_facade.jpg",
+      "author": "Jackiejackie123123",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do Museu Nacional de Arte da China (NAMOC) em janeiro de 2025",
+      "caption_pt": "Fachada monumental de 1962 do NAMOC no inverno (15/01/2025)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-825-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/National_Art_Museum_of_China_%2820211212161924%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Art_Museum_of_China_(20211212161924).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Silhueta do telhado tradicional do NAMOC ao entardecer de dezembro de 2021",
+      "caption_pt": "Silhueta do NAMOC ao entardecer de inverno (12/12/2021)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-825-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Beijing_%28November_2016%29_-_463.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_463.jpg",
+      "author": "Another Believer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão e galeria de exposições no interior do NAMOC",
+      "caption_pt": "Saguão expositivo interno do NAMOC (22/11/2016)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-825-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/National_Art_Museum_of_China_gallery.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Art_Museum_of_China_gallery.JPG",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Galeria semicircular interna durante mostra de caligrafia no NAMOC",
+      "caption_pt": "Galeria semicircular interna (21/10/2007)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.namoc.org/",
@@ -99,6 +156,16 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q233705",
+      "title": "National Art Museum of China (Q233705) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -106,7 +173,9 @@
   "notes": [
     "Endereço: 1 Wusi Street, Dongcheng (东城区五四大街1号). Metrô Linha 8, Estação National Art Museum (中国美术馆站).",
     "Gratuito mediante reserva nominal de 1 a 7 dias antes; aceita passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Metrô Linha 8 Estação National Art Museum (saída A, em frente ao museu) ou Linhas 5/6 Dongsi (5 min a pé). Atenção: não confundir com o Museu Nacional da China (BJ-827, Tiananmen).",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 8 a partir do centro); waiting=0.25h (verificação de passaporte/reserva e raio-X); total=4.15h sobre recommended=3.5h."
   ],
   "active": true
 }

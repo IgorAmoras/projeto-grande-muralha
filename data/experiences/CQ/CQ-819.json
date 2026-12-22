@@ -36,8 +36,8 @@
     "mirante"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5525115,
+    "longitude": 106.5368261,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,14 +66,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
+    "best_time": "Fim da tarde em dia útil para caminhar entre os antigos galpões gráficos e observar a curva do rio Jialing antes de descer a pé ou de ônibus a Liziba (CQ-002).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,13 +95,25 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 鹅岭正街 Eling Main St (way/249728670 — eixo de acesso ao Testbed 2)",
+      "url": "https://www.openstreetmap.org/way/249728670",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita ao parque externo; galerias temporárias específicas podem cobrar ingresso separado.",
-    "Candidato D-G2-088 promovido em G2-B35."
+    "Candidato D-G2-088 promovido em G2-B35.",
+    "PRECISÃO GEOGRÁFICA (nível de rua): sem POI próprio cadastrado para a antiga gráfica nº 2 no OSM/Wikidata, coordenadas WGS84 (29.5525115, 106.5368261) ancoram-se na rua 鹅岭正街 (OSM way/249728670), endereço direto do Testbed 2 (nº 1 Eling Main St).",
+    "Sem fotografias próprias dos galpões do Testbed 2 no Wikimedia Commons até a data (descartadas fotos do adjacente Parque Eling)."
   ],
   "active": true
 }

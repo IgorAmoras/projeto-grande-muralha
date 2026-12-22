@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.250491,
+    "longitude": 121.443469,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.05,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-836-img-01",
+      "type": "cover",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201703_M50_Creative_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/201703_M50_Creative_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio central e galpões fabris históricos convertidos em galerias no M50",
+      "caption_pt": "Conjunto industrial da antiga fiação Chunming convertido no polo de arte M50 (março de 2017).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-836-img-02",
+      "type": "gallery",
+      "author": "Marshmack",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M50_Entrance.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/M50_Entrance.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal do 50 Moganshan Road (M50 Creative Park)",
+      "caption_pt": "Acesso ao distrito artístico em Putuo às margens do Riacho Suzhou.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-836-img-03",
+      "type": "gallery",
+      "author": "Lcsun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M50_Graffiti_inside,Jan_2020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/M50_Graffiti_inside%2CJan_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muros e corredores pintados em janeiro no M50 Creative Park",
+      "caption_pt": "Arte urbana nos muros internos do distrito M50 em janeiro (2020).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-836-img-04",
+      "type": "gallery",
+      "author": "Marshmack",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M50_Pathway.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/M50_Pathway.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredor de galerias contemporâneas junto ao Edifício 3 do M50",
+      "caption_pt": "Alameda de galerias contemporâneas e estúdios de artistas em Putuo.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.travelchinaguide.com/",
@@ -97,12 +154,24 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "M50 Art District (Q23817) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q23817",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-032 promovido em G2-B39. Exposições temporárias pontuais podem cobrar 30–80 CNY."
+    "Candidato D-G2-032 promovido em G2-B39. Exposições temporárias pontuais podem cobrar 30–80 CNY.",
+    "Muitas galerias fecham às segundas-feiras e na semana do Ano-Novo Chinês (06–12/02/2027); preferir visita de terça a domingo entre meados de fev e mar. Metrô Linha 13 Jiangning Rd.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 13 Jiangning Rd); waiting=0.05h; total=3.25h sobre recommended=2.5h."
   ],
   "active": true
 }

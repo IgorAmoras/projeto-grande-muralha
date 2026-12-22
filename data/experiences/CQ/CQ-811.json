@@ -37,8 +37,8 @@
     "Chongqing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.56445888888889,
+    "longitude": 106.55029305555556,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-811-01",
+      "type": "cover",
+      "author": "flyerletian",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_Great_Hall_of_the_People_2017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chongqing_Great_Hall_of_the_People_2017.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Rotunda e telhados cerimoniais verdes e vermelhos do Grande Salão do Povo de Chongqing",
+      "caption_pt": "Grande Salão do Povo de Chongqing (década de 1950) visto da praça cívica central (março de 2017) · foto: flyerletian",
+      "season": "primavera",
+      "verified": true
+    },
+    {
+      "id": "CQ-811-02",
+      "type": "gallery",
+      "author": "Eng.Justus Byebirooha",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAt_Chongqing_Manuncipality_Council_Building.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/At_Chongqing_Manuncipality_Council_Building.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pórtico clássico e colunata frontal do Grande Salão do Povo em Yuzhong",
+      "caption_pt": "Pórtico axial de inspiração palaciana do Grande Salão do Povo de Chongqing · foto: Eng.Justus Byebirooha",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-811-03",
+      "type": "gallery",
+      "author": "putneymark",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_city_hall_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Chongqing_city_hall_2.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Grande Salão do Povo iluminado à noite contrastando com torres modernas ao fundo",
+      "caption_pt": "Iluminação noturna da cúpula tradicional e das alas neoclássicas do Grande Salão · foto: putneymark",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-811-04",
+      "type": "gallery",
+      "author": "Nat4Eben",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20180725_Streetlight_of_Chongqing_People%27s_Auditorium.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/20180725_Streetlight_of_Chongqing_People%27s_Auditorium.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cúpula e postes históricos da Praça do Povo diante do auditório monumental",
+      "caption_pt": "Detalhe do eixo monumental da Praça do Povo em Chongqing · foto: Nat4Eben",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-811-05",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_2007_825.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Chongqing_2007_825.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva completa das escadarias e arco de entrada do Grande Salão de Chongqing",
+      "caption_pt": "Escadaria cívica e frontão do Grande Salão do Povo · foto: G41rn8",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Great_Hall_of_the_People_(Chongqing)",
@@ -94,6 +165,16 @@
         "summary",
         "description",
         "historical_context"
+      ]
+    },
+    {
+      "title": "Wikidata: Great Hall of the People, Chongqing (Q10563872)",
+      "url": "https://www.wikidata.org/wiki/Q10563872",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

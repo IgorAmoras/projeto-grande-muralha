@@ -32,8 +32,8 @@
     "中共一大纪念馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.22208333,
+    "longitude": 121.47069444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -42,9 +42,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.3,
+    "total": 2.9
   },
   "cost": {
     "currency": "CNY",
@@ -56,22 +56,22 @@
     "environment": "mixed",
     "opening_hours": "9h às 17h, entrada até 16h30 segundo a página municipal de 2023.",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Primeira hora da manhã (09:00) em dia útil fora da semana do Ano-Novo Chinês para evitar grandes grupos escolares e de turismo interno.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Sítio do Primeiro Congresso em Xangai",
       "caption_pt": "Sítio do Primeiro Congresso em Xangai · 29/05/2025",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-006-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_of_the_First_CPC_National_Congress_(20250610161623).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Memorial_Hall_of_the_First_CPC_National_Congress_%2820250610161623%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nova ala expositiva do Memorial do Primeiro Congresso do PCC em Xintiandi",
+      "caption_pt": "Edifício expositivo contemporâneo inaugurado em 2021 diante do sítio histórico de 1921.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-006-img-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_the_First_CPC_National_Congress_(20250610163439).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Site_of_the_First_CPC_National_Congress_%2820250610163439%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica Shikumen em tijolo vermelho e cinza onde ocorreu o I Congresso do PCC em 1921",
+      "caption_pt": "Casa Shikumen original na Rua Xingye (antiga Rue Wantz) onde o partido foi fundado em julho de 1921.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-006-img-04",
+      "type": "gallery",
+      "author": "BrokenSphere",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_the_1st_National_Congress_of_the_CCP_interior_courtyard_1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Site_of_the_1st_National_Congress_of_the_CCP_interior_courtyard_1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio interno histórico do conjunto Shikumen do I Congresso do PCC",
+      "caption_pt": "Pátio residencial Shikumen preservado no sítio original.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-006-img-05",
+      "type": "gallery",
+      "author": "WiNG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mem_Site_for_First_National_Congress_of_the_CPC_Interior_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mem_Site_for_First_National_Congress_of_the_CPC_Interior_1.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Reconstituição da sala de reuniões de julho de 1921 com mesa comprida",
+      "caption_pt": "Sala histórica reconstituída onde os 13 delegados realizaram as sessões iniciais de 1921.",
+      "season": "year_round",
       "verified": true
     }
   ],
@@ -131,6 +187,28 @@
         "notes",
         "description"
       ]
+    },
+    {
+      "title": "Site of the First National Congress of the CPC (Q41728) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q41728",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Memorial Hall of the First CPC National Congress — visitante",
+      "url": "https://www.zgyd1921.com/",
+      "publisher": "Memorial Hall of the First CPC National Congress",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "reservation",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -138,7 +216,9 @@
   "notes": [
     "Memorial na Huangpi Nan Lu 374. Casa histórica na Xingye Lu 76. Revalidar acesso a cada espaço. Algumas temporárias requerem reserva à parte.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Correção operacional: entrada gratuita, porém EXIGE reserva antecipada nominal com número do passaporte e porte do passaporte físico nos controles de entrada (fecha às segundas). Metrô Linha 1/14 Site of the First CPC National Congress · South Huangpi Rd.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Xintiandi / Huangpi Sul); waiting=0.3h; total=2.9h sobre recommended=2h."
   ],
   "active": true
 }

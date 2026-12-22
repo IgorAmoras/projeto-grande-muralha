@@ -36,8 +36,8 @@
     "cinema"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9951,
+    "longitude": 116.514931,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.1,
+    "waiting": 0.25,
+    "total": 4.85
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-811-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/China_National_Film_Museum_%2820240808162205%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_(20240808162205).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura contemporânea externa do Museu Nacional do Cinema da China em Chaoyang",
+      "caption_pt": "Fachada contemporânea do Museu Nacional do Cinema (08/08/2024)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-811-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/China_National_Film_Museum_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_1.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Praça de acesso e fachada vermelha e preta do Museu Nacional do Cinema",
+      "caption_pt": "Acesso frontal do Museu Nacional do Cinema (28/06/2025)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-811-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/China_National_Film_Museum_20230407_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_20230407_01.jpg",
+      "author": "Steven Sun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista externa do edifício do Museu Nacional do Cinema na primavera de 2023",
+      "caption_pt": "Conjunto arquitetônico em Chaoyang (07/04/2023)",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/China_National_Film_Museum",
@@ -95,6 +138,16 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q5099799",
+      "title": "China National Film Museum (Q5099799) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -102,7 +155,10 @@
   "notes": [
     "Entrada gratuita para exposições mediante reserva real-name pelo miniprograma WeChat 影博之友; aceita passaporte estrangeiro (pode exigir número chinês para SMS de verificação — hotel ou contato local podem auxiliar). Levar passaporte original.",
     "Sessões de cinema/IMAX são pagas à parte.",
-    "Pendência de mídia, URL oficial direta e coordenadas WGS84: revalidar em sessão sem restrição de VPN corporativa."
+    "Pendência de mídia, URL oficial direta e coordenadas WGS84: revalidar em sessão sem restrição de VPN corporativa.",
+    "ATENÇÃO DE CATÁLOGO: BJ-811 e BJ-876 referem-se à mesma instituição (中国电影博物馆); evitar dupla contagem de tempo/custo em itinerários.",
+    "Não há estação de metrô na porta: ir até Cuigezhuang (Linha 15) + ônibus 专116 ou Jiangtai/Wangjing South (Linha 14) + táxi/Didi (10–15 min). Fica próximo a BJ-005.",
+    "Tempo estimado (time_hours): travel=1.1h (ida e volta do centro via metrô + táxi/ônibus); waiting=0.25h (conferência de reserva/passaporte e raio-X); total=4.85h sobre recommended=3.5h."
   ],
   "active": true
 }

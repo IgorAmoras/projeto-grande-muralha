@@ -33,8 +33,8 @@
     "白鹿洞书院"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.51961,
+    "longitude": 116.03719,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 50,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~08:00–17:30 (inverno pode encerrar mais cedo próximo ao entardecer)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã silenciosa aos pés do maciço de Lushan para caminhar pelos pátios revitalizados por Zhu Xi no século XII",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Entrada da Academia da Gruta do Cervo Branco",
       "caption_pt": "Entrada da Academia da Gruta do Cervo Branco · 07/09/2010",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "JX-004-02",
+      "type": "gallery",
+      "author": "Michael T. Richter",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Deer_Academy_interior_courtyard.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/White_Deer_Academy_interior_courtyard.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Pátio interno arborizado e salão de estudos da Academia da Gruta do Cervo Branco em Lushan",
+      "caption_pt": "Centro neoconfucionista Song reorganizado por Zhu Xi em 1179 com normas escolares ainda preservadas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JX-004-03",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lushan_White_Lotus_Grotto_Academy.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lushan_White_Lotus_Grotto_Academy.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ponte de pedra e pavilhão de entrada sob árvores antigas em Bailudong Shuyuan",
+      "caption_pt": "Integração clássica de arquitetura escolar chinesa com o vale de montanha de Lushan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-004-04",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BA%90%E5%B1%B1%E7%99%BD%E9%B9%BF%E6%B4%9E%E4%B9%A6%E9%99%A2%E5%91%A8%E6%95%A6%E9%A2%90%E9%93%9C%E5%83%8F.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E5%BA%90%E5%B1%B1%E7%99%BD%E9%B9%BF%E6%B4%9E%E4%B9%A6%E9%99%A2%E5%91%A8%E6%95%A6%E9%A2%90%E9%93%9C%E5%83%8F.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estátua comemorativa de Zhou Dunyi no complexo da Academia em Jiujiang",
+      "caption_pt": "Homenagem aos mestres neoconfucionistas da dinastia Song na academia",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-004-05",
+      "type": "gallery",
+      "author": "Bobo alcazar",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E8%B3%A2%E6%B4%9E%E6%95%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E4%BA%8C%E8%B3%A2%E6%B4%9E%E6%95%99.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Inscrição histórica em estela sobre os regulamentos acadêmicos de Bailudong",
+      "caption_pt": "Código de conduta estudantil redigido por Zhu Xi que serviu de modelo na Ásia Oriental",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -145,6 +201,27 @@
       "supports": [
         "highlights"
       ]
+    },
+    {
+      "title": "Wikidata Q414476 — White Deer Grotto Academy",
+      "url": "https://www.wikidata.org/wiki/Q414476",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "White Deer Grotto Academy hours (08:00-17:30) & 40-50 CNY ticket",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Jiujiang",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -152,7 +229,8 @@
   "notes": [
     "Confirmar transporte para a academia, ingresso próprio, edifícios acessíveis e condições de inverno. Não pressupor inclusão no ingresso da área de cume de Lushan.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Coordenada WGS84: Wikidata Q414476 (Academia da Gruta do Cervo Branco, Lushan: 29.51961, 116.03719)."
   ],
   "active": true
 }

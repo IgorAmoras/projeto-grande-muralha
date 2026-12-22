@@ -36,8 +36,8 @@
     "arquivo-historico"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.9040013,
+    "longitude": 125.3449284,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-815-01",
+      "type": "cover",
+      "author": "Licjar Xeymelloz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_History_of_Northeast_China_Under_Japanese_Occupation_2024.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Museum_of_the_History_of_Northeast_China_Under_Japanese_Occupation_2024.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada do Museu da História da Ocupação Japonesa do Nordeste em Changchun",
+      "caption_pt": "Edifício expositivo dedicado ao período da ocupação japonesa (1931–1945), anexo ao complexo de Manchukuo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JL-815-02",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%8C%97%E6%B2%A6%E9%99%B7%E5%8F%B2%E9%99%88%E5%88%97%E9%A6%862017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E4%B8%9C%E5%8C%97%E6%B2%A6%E9%99%B7%E5%8F%B2%E9%99%88%E5%88%97%E9%A6%862017.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada e painel exterior do Pavilhão da História da Ocupação do Nordeste",
+      "caption_pt": "Vista da entrada museológica em Changchun (junho de 2017)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -105,12 +134,23 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Museu da Ocupação do Nordeste",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%9C%E5%8C%97%E6%B2%A6%E9%99%B7%E5%8F%B2%E9%99%88%E5%88%97%E9%A6%86%20%E9%95%BF%E6%98%A5&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Acesso frequentemente integrado ou articulado ao complexo JL-001 (ingresso do palácio ~70 CNY; conferir gratuidade autônoma do salão leste)."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Acesso frequentemente integrado ou articulado ao complexo JL-001 (ingresso do palácio ~70 CNY; conferir gratuidade autônoma do salão leste).",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do edifício museológico (OSM way/227337999); conjunto fotográfico 100% disjunto de JL-001. Esforço emocional máximo pela exposição documental sobre atrocidades da ocupação."
   ],
   "active": true
 }

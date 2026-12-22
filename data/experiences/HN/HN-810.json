@@ -37,8 +37,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.1923571,
+    "longitude": 112.9641942,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Ambiente interno excelente para noites frias e úmidas de fevereiro em Changsha; filas intensas durante o Festival da Primavera."
     ],
     "best_time": "11h na abertura ou 14h–16h para fotografar com menos multidão; após 21h para atmosfera noturna.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-810-01",
+      "type": "cover",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B2%99%E8%B6%85%E7%BA%A7%E6%96%87%E5%92%8C%E5%8F%8B%E5%85%A5%E5%8F%A3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E9%95%BF%E6%B2%99%E8%B6%85%E7%BA%A7%E6%96%87%E5%92%8C%E5%8F%8B%E5%85%A5%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada comercial histórica reconstruída no acesso ao complexo Super Wenheyou em Changsha",
+      "caption_pt": "Cenografia hiper-realista dos bairros populares de Changsha dos anos 1980 junto ao rio Xiang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-810-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B2%99%E8%B6%85%E7%BA%A7%E6%96%87%E5%92%8C%E5%8F%8B.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E9%95%BF%E6%B2%99%E8%B6%85%E7%BA%A7%E6%96%87%E5%92%8C%E5%8F%8B.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio vertical de vários andares com letreiros retro e varandas cenográficas no Super Wenheyou",
+      "caption_pt": "Instalação gastronômica e museográfica recriando vielas urbanas antigas",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-810-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%B2%99%E5%9D%A1%E5%AD%90%E8%A1%97.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/%E9%95%BF%E6%B2%99%E5%9D%A1%E5%AD%90%E8%A1%97.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Movimento noturno e gastronomia popular na Rua Pozi, centro histórico de Changsha",
+      "caption_pt": "Polo de culinária Hunan (tofu preto estufado, pimentas e espetos) vizinho ao Wenheyou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-810-04",
+      "type": "gallery",
+      "author": "gdczjkk",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9D%A1%E5%AD%90%E8%A1%97%E7%81%AB%E5%AE%AB%E6%AE%BF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E5%9D%A1%E5%AD%90%E8%A1%97%E7%81%AB%E5%AE%AB%E6%AE%BF_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Portal histórico do tradicional complexo gastronômico Huogongdian na Rua Pozi",
+      "caption_pt": "Templo ancestral culinário documentado desde a dinastia Qing como referência da cozinha Xiang",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,13 +152,24 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 文和友 & 坡子街 长沙",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%96%87%E5%92%8C%E5%8F%8B%20%E9%95%BF%E6%B2%99&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita para passeio e barracas de rua internas; para mesa no restaurante principal, retirar senha online no miniprograma WeChat 文和友 a partir das 11h.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (超级文和友 na Av. Xiangjiang Central 36: 28.1923571, 112.9641942; Rua Pozi em 28.19349, 112.96842)."
   ],
   "active": true
 }

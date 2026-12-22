@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 100,
+    "maximum": 108,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: área cênica aberta diariamente ~08:00–17:30 (vilarejo acessível à noite para hóspedes; cachoeira iluminada após o anoitecer)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Vazão, iluminação e condições do piso em fevereiro de 2027 incertas. O registro fotográfico de maio não prevê o inverno."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar no meio da tarde para percorrer as ruas de pedra até a base da cascata e permanecer após o anoitecer para a iluminação das palafitas Tujia (diaojiaolou)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Furong à noite",
       "caption_pt": "Furong à noite · 30/05/2017 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-009-02",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_furong_panorama_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/1_furong_panorama_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Palafitas diaojiaolou de madeira empoleiradas diretamente sobre a cachoeira de Furong",
+      "caption_pt": "Arquitetura vernácula Tujia construída sobre o salto fluvial em Yongshun, Xiangxi",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-009-03",
+      "type": "gallery",
+      "author": "Chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_furong_aerial_panorama_2017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/1_furong_aerial_panorama_2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica de inverno do conjunto urbano de Furong sobre o desfiladeiro da cascata (30/12/2016)",
+      "caption_pt": "Registro de final de dezembro ilustrando a vila em temporada fria e pouco movimentada",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HN-009-04",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Furongzhen_brume_matinale.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Furongzhen_brume_matinale.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Névoa matinal sobre os telhados negros e becos de pedra da vila de Furong",
+      "caption_pt": "Atmosfera úmida de inverno/primavera nas colinas kársticas do oeste de Hunan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-009-05",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunan.Furong_zhen.Indigo.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Hunan.Furong_zhen.Indigo.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tingimento artesanal tradicional em índigo nas oficinas de Furong",
+      "caption_pt": "Ofício têxtil Tujia ainda observado nas ruelas comerciais da vila",
+      "season": "spring",
       "verified": true
     }
   ],

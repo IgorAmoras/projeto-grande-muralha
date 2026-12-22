@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.0064512,
+    "longitude": 116.3925638,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.25,
+    "total": 3.75
   },
   "cost": {
     "currency": "CNY",
@@ -58,13 +58,13 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:30–17:00 (última entrada 16:30)",
+    "opening_hours": "09:30-17:00 (terça a domingo; última entrada 16:00)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.mmcs.org.cn/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; visita aquecida combinável no mesmo dia com BJ-820."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,12 +97,24 @@
         "visit.reservation_required",
         "description"
       ]
+    },
+    {
+      "title": "National Communication Center for Science and Technology (China Scientists Museum) — OpenStreetMap Way 930904787",
+      "url": "https://www.openstreetmap.org/way/930904787",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha História da Ciência (G3-B017). Verificar aceitação de passaporte estrangeiro no mini-programa '国家科技传播中心'."
+    "Campanha História da Ciência (G3-B017). Verificar aceitação de passaporte estrangeiro no mini-programa '国家科技传播中心'.",
+    "Acesso gratuito permitido a estrangeiros com reserva obrigatória (7 dias antes em mmcs.org.cn ou WeChat 国家科技传播中心 selecionando passaporte; entrada pelo Portão Leste com passaporte físico). Sem fotos verificadas no Wikimedia Commons até 2026-12-21.",
+    "Tempo estimado (time_hours): travel=1.0h (ida e volta Metrô Linha 8/15 Olympic Green); waiting=0.25h; total=3.75h sobre recommended=2.5h."
   ],
   "active": true
 }

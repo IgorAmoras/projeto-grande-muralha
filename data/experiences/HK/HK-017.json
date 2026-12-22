@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Trilha mantida como alternativa para uma viagem futura.",
-  "description": null,
-  "historical_context": null,
+  "description": "Trecho 8 da Hong Kong Trail estendendo-se pela crista ondulada de granito e tufo vulcânico entre To Tei Wan e Big Wave Bay no Parque Campestre de Shek O, oferecendo vista simultânea das baías costeiras, ilhas do Mar da China Meridional e vilas litorâneas.",
+  "historical_context": "Incorporada ao sistema oficial da Hong Kong Trail de 50 km inaugurado em 1985 sobre antigos caminhos militares e rurais da península de D'Aguilar, a rota atravessa cristas expostas acima das praias de Shek O até a enseada histórica de Big Wave Bay (onde há petróglifos da Idade do Bronze).",
   "why_visit": "Trilha mantida como alternativa para uma viagem futura.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Crista ondulada até Shek O Peak (284 m) com vista aberta em 360 graus sobre o mar",
+    "Plataforma de decolagem de parapente debruçada sobre a baía de Shek O",
+    "Chegada à praia de Big Wave Bay com petróglifos pré-históricos tombados na extremidade sul"
+  ],
   "categories": [
     "nature",
     "mountains"
@@ -31,9 +35,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.5,
+    "recommended": 3.5,
+    "deep_dive": 5.0
   },
   "time_hours": {
     "travel": null,
@@ -42,26 +46,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Trilha pública aberta 24h (percorrer exclusivamente durante o período diurno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro e início de março oferecem o clima ideal do ano para caminhada na crista: ar seco, 14–20 °C e ausência do calor úmido extremo de verão; vento forte frequente no topo."
+    ],
+    "best_time": "Manhã (08:30–12:30) pegando ônibus 9 em Shau Kei Wan até To Tei Wan e finalizando na praia de Big Wave Bay.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 1,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +88,48 @@
       "alt_pt": "Dragon's Back",
       "caption_pt": "Dragon's Back",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-017-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Dragons-Back-Northwards.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragons-Back-Northwards.jpg",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista para norte ao longo da crista do Dragon's Back sobre Shek O",
+      "caption_pt": "Trilha alongada sobre a cumeada de Dragon's Back com a costa leste da Ilha de Hong Kong ao fundo (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-017-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/%E9%BE%99%E8%84%8A%E5%BE%84%E8%B5%B7%E7%82%B9_-_Starting_Point_of_Dragon%27s_Back_Trail_-_2015.01_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:龙脊径起点_-_Starting_Point_of_Dragon's_Back_Trail_-_2015.01_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ponto de início da trilha do Dragon's Back em To Tei Wan em janeiro",
+      "caption_pt": "Sinalização de início e mata de encosta na entrada de Dragon's Back fotografadas em janeiro (CC BY 3.0).",
+      "season": "Janeiro",
+      "verified": true
+    },
+    {
+      "id": "HK-017-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E9%BE%99%E8%84%8A%E5%BE%84_-_Dragon%27s_Back_Trail_-_2015.01_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:龙脊径_-_Dragon's_Back_Trail_-_2015.01_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Trecho aberto da crista panorâmica de Dragon's Back no inverno",
+      "caption_pt": "Caminhada pelo topo sem arborização densa da Dragon's Back Trail em janeiro (CC BY 3.0).",
+      "season": "Janeiro",
       "verified": true
     }
   ],
@@ -105,6 +153,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "AFCD Hong Kong Trail Stage 8 (Shek O Country Park)",
+      "url": "https://www.hiking.gov.hk",
+      "publisher": "AFCD Hong Kong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

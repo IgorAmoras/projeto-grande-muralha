@@ -38,8 +38,8 @@
     "Dongcheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.945183,
+    "longitude": 116.408299,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.45,
+    "waiting": 0.15,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-813-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/BeijingConfuciusTemple2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BeijingConfuciusTemple2.jpg",
+      "author": "LuxTonnerre",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pátio principal e Salão Dachengdian do Templo de Confúcio de Pequim",
+      "caption_pt": "Salão Dachengdian no Templo de Confúcio de Pequim (29/06/2008)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-813-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Guozijian_building_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guozijian_building_1.jpg",
+      "author": "Peiyu Liu",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pavilhão Biyong cercado por canal circular na Academia Imperial Guozijian",
+      "caption_pt": "Pavilhão Biyong (辟雍) no Guozijian (16/03/2009)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-813-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Beijing_Confucius_Temple_2009-07-03_16-18-40_DSC-H2_DSC06609_%2846306706965%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Confucius_Temple_2009-07-03_16-18-40_DSC-H2_DSC06609_(46306706965).jpg",
+      "author": "Miguel Discart & Kiri Karma",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pátios e estelas históricas no conjunto Templo de Confúcio e Guozijian",
+      "caption_pt": "Arquitetura e estelas históricas no pátio do Templo de Confúcio (03/07/2009)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.kmgzj.com/",
@@ -101,6 +144,16 @@
         "visit.closed_days",
         "highlights"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1064580",
+      "title": "Beijing Temple of Confucius (Q1064580) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -108,7 +161,9 @@
   "notes": [
     "Endereço: 15 Guozijian Street, Andingmennei, distrito de Dongcheng (东城区安定门内国子监街15号), próximo à estação Yonghegong (Linhas 2 e 5).",
     "Ingresso adulto: 30 CNY; comprável online via WeChat (孔庙和国子监博物馆, até 3 dias antes) ou na bilheteria presencial com documento/passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84 na entrada do Templo de Confúcio (Q1064580); pavilhão adjacente do Guozijian em 39.9455, 116.407 (Q718582).",
+    "Tempo estimado (time_hours): travel=0.45h (ida e volta metrô Linhas 2/5 até Yonghegong saída G + caminhada na Rua Guozijian); waiting=0.15h (bilheteria com passaporte); total=3.1h sobre recommended=2.5h."
   ],
   "active": true
 }

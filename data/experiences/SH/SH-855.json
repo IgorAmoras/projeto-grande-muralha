@@ -34,8 +34,8 @@
     "Hengshan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2083974,
+    "longitude": 121.4426709,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -44,9 +44,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.2,
+    "total": 2.8
   },
   "cost": {
     "currency": "CNY",
@@ -69,9 +69,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,12 +92,25 @@
         "description",
         "best_time"
       ]
+    },
+    {
+      "title": "OpenStreetMap · No. 8 Hengshan Road (way/1160136225)",
+      "url": "https://www.openstreetmap.org/way/1160136225",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Submundo Cultural & China Noturna (G3-B029)."
+    "Campanha Submundo Cultural & China Noturna (G3-B029).",
+    "[Geolocalização] Endereço atual da sede na Rua Hengshan nº 8 (衡山路8号 / Water Tower Plaza, Xuhui) via OpenStreetMap way/1160136225 (WGS84). Nota: o ponto antigo em Julu Rd ainda aparece desatualizado em bases como OSM node/5136775021.",
+    "[Fotografia] Sem fotografias dedicadas do JZ Club ou da Praça da Torre d'Água (Hengshan Rd 8) na Wikimedia Commons até dez/2026.",
+    "[Tempo] Deslocamento de ~0,6h ida e volta (ida de metrô Linha 1/7 até Hengshan Rd / Changshu Rd; retorno de Didi/táxi à noite); entrada e acomodação em mesa ~0,2h. Total = 0,6 + 0,2 + 2,0 (mínimo) = 2,8h."
   ],
   "active": true
 }

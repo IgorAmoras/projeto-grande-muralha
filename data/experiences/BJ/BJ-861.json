@@ -35,8 +35,8 @@
     "inverno-40-cny"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.295,
+    "longitude": 116.21583333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.8,
+    "waiting": 0.25,
+    "total": 6.05
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-861-img-01",
+      "type": "cover",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dingling_Museum_(9863871654).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Dingling_Museum_%289863871654%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pavilhão e pátios cerimoniais da dinastia Ming no Mausoléu de Dingling",
+      "caption_pt": "Pátios de superfície do Mausoléu de Dingling (Túmulos Ming) em Changping.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-861-img-02",
+      "type": "gallery",
+      "author": "Charlie fong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dingling_Mausoleum_after_snow2022.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Dingling_Mausoleum_after_snow2022.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e muralhas do Mausoléu Dingling sob neve em março",
+      "caption_pt": "Cenário pós-nevasca de março no eixo cerimonial de Dingling (março de 2022).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-861-img-03",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dingling_Rear_Chamber_(Main_Burial_Vault)_(9864018044).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Dingling_Rear_Chamber_%28Main_Burial_Vault%29_%289864018044%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Câmara funerária traseira abobadada a 27 metros abaixo do solo no Palácio Subterrâneo",
+      "caption_pt": "Câmara principal em abóbada de pedra no Palácio Subterrâneo do imperador Wanli.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "BJ-861-img-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emperor%27s_Throne_(9864012664).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Emperor%27s_Throne_%289864012664%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Trono imperial esculpido em mármore branco na câmara central do Palácio Subterrâneo",
+      "caption_pt": "Trono de mármore branco preservado na câmara subterrânea de Dingling.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.beijingtourism.org/",
@@ -94,12 +151,34 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Dingling Mausoleum (Q11087810) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11087810",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Dingling Mausoleum after snow2022.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dingling_Mausoleum_after_snow2022.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-018 promovido em G2-B40. Tarifa adulto 40 CNY no inverno (60 CNY alta temporada; meia 20 CNY)."
+    "Candidato D-G2-018 promovido em G2-B40. Tarifa adulto 40 CNY no inverno (60 CNY alta temporada; meia 20 CNY).",
+    "No inverno (01/11–31/03), ingresso individual de Dingling custa 40 CNY (combo com outros túmulos até ~60–100 CNY); bilheteira presencial ou Trip/Klook com passaporte físico obrigatório. Câmara subterrânea fria e úmida em fevereiro.",
+    "Tempo estimado (time_hours): travel=2.8h (ida e volta Metrô Changping Line até Changping Xishankou + ônibus 872/táxi); waiting=0.25h; total=6.05h sobre recommended=3.0h."
   ],
   "active": true
 }

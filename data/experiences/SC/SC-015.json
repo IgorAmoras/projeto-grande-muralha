@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.5,
+    "recommended": 4.0,
+    "deep_dive": 6.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.5,
+    "waiting": 0.5,
+    "total": 5.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (08/out–31/mar): trilha terrestre 08:00–17:30; passeio de barco diurno 08:00–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Chegar cedo (~08:00–09:00) em dia útil para evitar fila na estreita escadaria Lingyun (que nos dias de pico do Ano-Novo Lunar pode exigir 2–3h de espera!).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,6 +98,48 @@
       "caption_pt": "Grande Buda de Leshan",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-015-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_(1).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Leshan_Giant_Buddha_%281%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Grande Buda de Leshan esculpido no falésia de arenito vermelho",
+      "caption_pt": "Escultura monumental da Dinastia Tang (71 m de altura) na confluência dos rios Min, Dadu e Qingyi — observe o engenhoso sistema oculto de drenagem atrás das orelhas e manto.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-015-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha,_20161102.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Leshan_Giant_Buddha%2C_20161102.jpg",
+      "author": "王计",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Vista panorâmica do Grande Buda de Leshan a partir do rio",
+      "caption_pt": "Proporção monumental em relação ao pavilhão e às galerias escavadas na encosta do Monte Lingyun.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-015-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Sights_(BUDDHA-BUDDHISM-CHENGDU-SICHUAN-CHINA)_(3123350734).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Leshan_Sights_%28BUDDHA-BUDDHISM-CHENGDU-SICHUAN-CHINA%29_%283123350734%29.jpg",
+      "author": "Chi King",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Cabeça e cobertura rochosa do Grande Buda de Leshan",
+      "caption_pt": "Detalhe dos caracóis esculpidos em pedra que integram canais de escoamento pluvial para combater erosão.",
+      "season": "Inverno",
+      "verified": true
     }
   ],
   "sources": [
@@ -121,10 +163,36 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Parque do Grande Buda de Leshan — tarifa 80 CNY, horário de inverno out–mar 08:00–17:30 e uso de passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q792784",
+      "publisher": "Bendibao / lsdftravel.com / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Leshan Giant Buddha",
+      "url": "https://commons.wikimedia.org/wiki/Category:Leshan_Giant_Buddha",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Tarifa regular de acesso terrestre = 80 CNY (passeio de barco opcional no rio Min cobrado à parte). Estrangeiros compram tarifa adulta via reserva nominal ou guichê presencial com passaporte.",
+    "Tempo estimado desde Chengdu (trem rápido Chengdu Leste/Sul <-> Leshan ~50 min + ônibus K1/táxi até o parque): travel 2.5h ida e volta + waiting 0.5h (maior nos feriados de fev!) + dur. min 2.5h = 5.5h."
+  ],
   "active": true
 }

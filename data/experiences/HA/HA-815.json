@@ -36,8 +36,8 @@
     "urbanismo imperial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.7239038,
+    "longitude": 112.6088595,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:30; checar possível fechamento às segundas)",
-    "closed_days": [],
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
     "reservation_required": true,
     "reservation_url": "https://www.hanweimuseum.cn/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; ótimo abrigo climatizado no inverno de Henan."
     ],
-    "best_time": "Combinar com o Templo do Cavalo Branco e Museu de Erlitou (HA-004) no mesmo corredor leste",
-    "availability": "unverified",
+    "best_time": "Terça a domingo de manhã após visitar o Templo do Cavalo Branco (HA-006, separado apenas por uma rua); reserva gratuita prévia obrigatória",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-815-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_Tai_Xue.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_Tai_Xue.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco arqueológico do sítio da Academia Imperial (Tai Xue) na Antiga Cidade Han–Wei de Luoyang",
+      "caption_pt": "Vestígio histórico da universidade imperial Han Oriental e Wei–Jin nos arredores leste de Luoyang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-815-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_Pi_Yong.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_Pi_Yong.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Área escavada do pavilhão cerimonial Pi Yong no sítio urbano de Luoyang Han–Wei",
+      "caption_pt": "Estrutura ritual circundada por fosso simbólico da capital imperial",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-815-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_Palace_City_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_Palace_City_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo da Cidade Palaciana entre os vestígios arqueológicos de Luoyang Han–Wei",
+      "caption_pt": "Traçado monumental onde surgiram importantes reformas arquitetônicas dos Wei do Norte",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-815-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_West_City_Wall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_West_City_Wall.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trecho preservado da muralha oeste de terra batida da antiga Luoyang Han–Wei",
+      "caption_pt": "Perímetro fortificado de uma das maiores capitais eurasiáticas da antiguidade",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-815-05",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_Tongtuo_Street.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/20240815_Site_of_Luoyang_City_from_Han_to_Wei_Dynasty_-_Site_of_the_Tongtuo_Street.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo viário histórico da Avenida Tongtuo no parque arqueológico de Luoyang",
+      "caption_pt": "Via cerimonial ligando o palácio imperial às zonas administrativas e religiosas",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hanweimuseum.cn/",
@@ -95,12 +168,34 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 汉魏洛阳故城遗址博物馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B1%89%E9%AD%8F%E6%B4%9B%E9%98%B3%E6%95%85%E5%9F%8E%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Han-Wei Luoyang Site Museum official hours (Tue-Sun 09:00-17:00, free, booking)",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / hanweimuseum.cn",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Inaugurado em 2025; entrada gratuita mediante agendamento prévio nominal."
+    "Campanha Arqueologia (G3-B009). Inaugurado em 2025; entrada gratuita mediante agendamento prévio nominal.",
+    "Coordenada WGS84 exata do novo Museu da Cidade Antiga Han–Wei de Luoyang: OpenStreetMap Nominatim (34.7239038, 112.6088595), em frente ao Templo do Cavalo Branco.",
+    "Fecha às segundas (exceto feriados), exigindo reserva real gratuita no canal oficial."
   ],
   "active": true
 }

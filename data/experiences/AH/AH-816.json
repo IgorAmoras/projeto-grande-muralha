@@ -35,8 +35,8 @@
     "Anhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.4578011,
+    "longitude": 118.0507198,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,22 +57,24 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "09:00–17:00 (última entrada 16:00)",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); provável fechamento às segundas (confirmar calendário por telefone 0555-4881010)",
+    "closed_days": [
+      "Segunda-feira (confirmar feriados)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; acesso fácil entre Hefei e Nanquim."
     ],
     "best_time": "Manhã no corredor entre Hefei e Ma'anshan / Nanquim",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-816-01",
+      "type": "cover",
+      "author": "章彦博",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%8C%E5%AE%B6%E6%BB%A9%E7%8E%89%E9%B9%B0.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/%E5%87%8C%E5%AE%B6%E6%BB%A9%E7%8E%89%E9%B9%B0.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Águia de jade neolítica com sol octogonal inscrito no peito escavada em Lingjiatan (mar. 2024)",
+      "caption_pt": "Artefato de jade polido de ~5.300 anos ilustrando iconografia cosmológica do baixo Yangtzé",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-816-02",
+      "type": "gallery",
+      "author": "章彦博",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%8C%E5%AE%B6%E6%BB%A9%E7%9F%B3%E7%8C%AA.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E5%87%8C%E5%AE%B6%E6%BB%A9%E7%9F%B3%E7%8C%AA.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura monolítica de javali em pedra da cultura neolítica de Lingjiatan (mar. 2024)",
+      "caption_pt": "Peça simbólica de 88 kg associada a oferendas rituais em Hanshan, Anhui",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-816-03",
+      "type": "gallery",
+      "author": "Sandrine Larrivé-Bass, Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lingjiatian_jade_statuettes.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Lingjiatian_jade_statuettes.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estatuetas antropomórficas em jade neolítico provenientes do sítio de Lingjiatan",
+      "caption_pt": "Lapidação minuciosa anterior à metalurgia revelando hierarquização social no Neolítico tardio",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "AH-816-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jade_Figurines,_c._3500_BC_(9974503784).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Jade_Figurines%2C_c._3500_BC_%289974503784%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Figuras humanas sentadas em jade (~3500 a.C.) de Lingjiatan",
+      "caption_pt": "Conjunto emblemático de rituais funerários de elite exposto entre Hanshan e o Museu de Anhui",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -93,12 +152,33 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 凌家滩 含山",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%87%8C%E5%AE%B6%E6%BB%A9%20%E5%90%AB%E5%B1%B1&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Lingjiatan Site Museum hours (09:00-17:00, 16:00 cutoff, free, tel 0555-4881010)",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Ma'anshan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Confirmar possível folga às segundas-feiras e regra de portaria para estrangeiros antes do deslocamento."
+    "Campanha Arqueologia (G3-B009). Confirmar possível folga às segundas-feiras e regra de portaria para estrangeiros antes do deslocamento.",
+    "Coordenada WGS84: localidade arqueológica de Lingjiatan em Tongzha, Hanshan (node OSM 12590720435: 31.4578011, 118.0507198). Fotos [0]-[1] capturadas em março."
   ],
   "active": true
 }

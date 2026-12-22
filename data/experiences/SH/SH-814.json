@@ -37,8 +37,8 @@
     "Jing'an"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.22666667,
+    "longitude": 121.44805556,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 2.1
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-814-img-01",
+      "type": "cover",
+      "author": "DvTor8303",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center_20260418_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Shanghai_Exhibition_Center_20260418_%281%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista externa ampla do Centro de Exposições de Xangai de 1955 em Jing'an",
+      "caption_pt": "Antigo Palácio da Amizade Sino-Soviética (1955) visto da Via Elevada Yan'an (abril de 2026).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-814-img-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260209_Shanghai_Exhibition_Center_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/20260209_Shanghai_Exhibition_Center_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre escalonada e agulha dourada estilo neoclássico soviético em fevereiro",
+      "caption_pt": "Coroamento estalinista sob sol de fevereiro de 2026 (09/02/2026).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-814-img-03",
+      "type": "gallery",
+      "author": "Another Believer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center,_December_2015_-_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shanghai_Exhibition_Center%2C_December_2015_-_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio sul e torre central do Centro de Exposições de Xangai no inverno",
+      "caption_pt": "Praça sul do conjunto monumental (dezembro de 2015).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-814-img-04",
+      "type": "gallery",
+      "author": "Another Believer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center,_December_2015_-_04.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Shanghai_Exhibition_Center%2C_December_2015_-_04.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Colunata neoclássica soviética e pórtico do pavilhão em Jing'an",
+      "caption_pt": "Detalhe da colunata cerimonial e esculturas do pórtico frontal.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Shanghai_Exhibition_Center",
@@ -95,13 +152,25 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Shanghai Exhibition Center (Q3481394) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3481394",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 1000 Yan'an Middle Road, Jing'an (静安区延安中路1000号). Metrô Linhas 2 ou 7 até Jing'an Temple.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "O interior abre APENAS durante feiras ou mostras públicas com ingresso/cadastro (checar Damai/SmartShanghai em fev/2027); fora de eventos, a visita se limita à vista externa das calçadas e gradis em torno do nº 1000 da Yan'an Middle Rd (Metrô Jing'an Temple).",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 2/7/14 Jing'an Temple); waiting=0.1h; total=2.1h sobre recommended=1.5h."
   ],
   "active": true
 }

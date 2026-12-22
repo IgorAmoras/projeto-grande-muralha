@@ -37,8 +37,8 @@
     "pesca-no-gelo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 44.05454,
+    "longitude": 128.94213,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 7.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.5,
+    "waiting": 0.5,
+    "total": 6.0
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-824-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingpo_Lake_Winter.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jingpo_Lake_Winter.jpg",
+      "author": "Kelly Zhang120",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lago Jingpo congelado no inverno com paredão nevado e vegetação gelada",
+      "caption_pt": "Cenário de inverno no Geoparque do Lago Jingpo (Mudanjiang), ilustrando as condições de gelo de fevereiro.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diaoshuilou_Waterfall_%E5%90%8A%E6%B0%B4%E6%A8%93%E7%80%91%E5%B8%83_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diaoshuilou_Waterfall_%E5%90%8A%E6%B0%B4%E6%A8%93%E7%80%91%E5%B8%83_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Cachoeira Diaoshuilou sobre basalto vulcânico no Lago Jingpo",
+      "caption_pt": "Salto em ferradura escavado em derrame basáltico; em fevereiro forma cortina monumental de gelo azulado sobre águas abertas.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingpohu_Lake,_Jingpohu_Global_Geopark,_Heilongjiang,_China_(10_September_2014).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jingpohu_Lake%2C_Jingpohu_Global_Geopark%2C_Heilongjiang%2C_China_%2810_September_2014%29.jpg",
+      "author": "William L. Farr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama geológico do Lago Jingpo no Geoparque Global",
+      "caption_pt": "Lago de barragem vulcânica formado há ~10 mil anos ao sul de Mudanjiang.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -96,12 +139,45 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q10917467 — Diaoshuilou Waterfall",
+      "url": "https://www.wikidata.org/wiki/Q10917467",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikidata Q716287 — Jingpo Lake",
+      "url": "https://www.wikidata.org/wiki/Q716287",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Diaoshuilou Waterfall & Jingpo Lake",
+      "url": "https://commons.wikimedia.org/wiki/Category:Diaoshuilou_Waterfall",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Evitar áreas não demarcadas do gelo; temperaturas rotineiras entre -20 °C e -30 °C."
+    "Campanha I Manchúria de Inverno (G3-B004). Evitar áreas não demarcadas do gelo; temperaturas rotineiras entre -20 °C e -30 °C.",
+    "Geolocalização (WGS84, Wikidata Q10917467): Cachoeira Diaoshuilou (吊水楼瀑布) no setor norte do Lago Jingpo. Ponto amplo do lago registrado em Wikidata Q716287 (43.88, 128.94).",
+    "Tempo estimado a partir de Mudanjiang (cidade-base de pernoite/trem rápido): ~1,25h por trecho de carro/ônibus = travel 2.5h ida e volta + waiting 0.5h bilheteria/shuttle + dur. min 3.0h = 6.0h."
   ],
   "active": true
 }

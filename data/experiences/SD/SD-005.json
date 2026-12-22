@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados). Reserva gratuita obrigatória no canal '山东博物馆'",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta às 09:00 com reserva prévia para percorrer o acervo de Lâminas Han de Yinqueshan, cultura Dawenkou–Longshan e bronzes Qi–Lu",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Edifício do Museu de Shandong em Jinan",
       "caption_pt": "Edifício do Museu de Shandong em Jinan · 03/06/2014",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-005-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shandong_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Shandong_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista ampla do edifício do Museu de Shandong com cúpula escalonada em Jinan",
+      "caption_pt": "Complexo cultural ao sul da Avenida Jingshi na região leste de Jinan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SD-005-03",
+      "type": "gallery",
+      "author": "Sunyiming",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shandong_Museum_hall_20190707.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Shandong_Museum_hall_20190707.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão monumental e escadarias centrais iluminadas do Museu de Shandong",
+      "caption_pt": "Átrio central em forma de pedra/jade bi que distribui o público às alas temáticas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-005-04",
+      "type": "gallery",
+      "author": "Vitsuha",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E6%9D%B1%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%AD%A3%E5%BB%B3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E5%B1%B1%E6%9D%B1%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%AD%A3%E5%BB%B3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Hall principal no inverno de janeiro (jan. 2020) no Museu de Shandong",
+      "caption_pt": "Ambiente interno amplo fotografado em janeiro com estrutura radial da cúpula",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-005-05",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shandong_Museum_(10127062856).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Shandong_Museum_%2810127062856%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Perspectiva da fachada frontal com grande escadaria do Museu de Shandong em Jinan",
+      "caption_pt": "Instituição provincial fundada originalmente no século XIX como uma das mais antigas do país",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -137,6 +195,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Shandong Museum official reservation, 09:00-17:00 & Monday closed",
+      "url": "https://www.sdmuseum.com/",
+      "publisher": "Shandong Museum / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",

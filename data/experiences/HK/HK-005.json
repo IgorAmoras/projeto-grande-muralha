@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Siga as mudanças de luz, mercadoria e movimento de uma rua para a outra.",
-  "description": "Inclui Ladies' Market, Sneakers Street, Goldfish Market, mercados e fotografia urbana noturna.",
-  "historical_context": null,
+  "description": "Distrito hiperdenso no centro de Kowloon estruturado por eixos comerciais temáticos paralelos — Fa Yuen Street, Tung Choi Street, Sai Yeung Choi Street e arredores de Yuen Po — onde prédios residenciais antigos e mercados de rua se sobrepõem até tarde da noite.",
+  "historical_context": "Originalmente uma vila agrícola cercada por samambaias alagadas, Mong Kok urbanizou-se rapidamente nos anos 1950–1970 através de blocos mistos tong lau com lojas no térreo e habitação compacta nos pisos superiores, atingindo algumas das maiores densidades populacionais do planeta.",
   "why_visit": "Siga as mudanças de luz, mercadoria e movimento de uma rua para a outra.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Corredor de calçados esportivos em Fa Yuen Street (Sneakers Street) e barracas do Ladies' Market",
+    "Lojas do Goldfish Market expondo peixes ornamentais em fileiras de sacos oxigenados",
+    "Mercado das Flores e jardim tradicional de pássaros ao norte na Flower Market Rd / Yuen Po",
+    "Sobreposição vertical de letreiros, fachadas de tong lau e calçadões em plena atividade noturna"
+  ],
   "categories": [
     "markets",
     "shopping",
@@ -33,9 +38,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 3.0,
+    "deep_dive": 4.5
   },
   "time_hours": {
     "travel": null,
@@ -44,26 +49,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Vias públicas abertas 24h; lojas e mercados de rua mais ativos diariamente entre 12:00 e 23:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Na primeira semana do Ano-Novo Lunar (06–09/02/2027), parte do comércio independente fecha por folga familiar; o Mercado das Flores tem movimento intenso imediatamente antes de 06/02."
+    ],
+    "best_time": "Fim de tarde até 22:00 para observar comércio aberto e iluminação noturna das ruas.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +90,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "alt_pt": "Mong Kok",
       "caption_pt": "Mong Kok",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/HK_Mong_Kok_night_Soy_Street_shop_signs_Oct-2012.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Soy_Street_shop_signs_Oct-2012.JPG",
+      "author": "Ekratoem",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Letreiros comerciais e fachada noturna na Soy Street em Mong Kok",
+      "caption_pt": "Rua Soy em Mong Kok à noite com comércio térreo e placas luminosas de lojas locais (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/HK_Mong_Kok_night_Soy_Street_Tung_Choi_Street_Oct-2012.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Soy_Street_Tung_Choi_Street_Oct-2012.JPG",
+      "author": "Ekratoem",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Movimento noturno no cruzamento da Soy Street com a Tung Choi Street",
+      "caption_pt": "Interseção da Rua Tung Choi (Ladies' Market) com a Soy Street em Mong Kok durante a noite (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/HK_Mong_Kok_night_Soy_Street_view_Tung_Choi_Street_%E8%8A%B1%E5%9C%92%E9%A4%90%E5%BB%B3_Sweetheart_Garden_Restaurant_sign_Oct-2012.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Mong_Kok_night_Soy_Street_view_Tung_Choi_Street_花園餐廳_Sweetheart_Garden_Restaurant_sign_Oct-2012.JPG",
+      "author": "Ekratoem",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Letreiro luminoso e multidão de pedestres na área de Mong Kok à noite",
+      "caption_pt": "Circulação intensa de pedestres sob fachadas iluminadas na área de Tung Choi Street, Mong Kok (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -107,6 +156,27 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Mong Kok Neighbourhood Guide",
+      "url": "https://www.discoverhongkong.com",
+      "publisher": "Hong Kong Tourism Board",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "highlights"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

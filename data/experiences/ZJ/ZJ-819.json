@@ -35,8 +35,8 @@
     "Hangzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.3185471,
+    "longitude": 120.133527,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "winter_good"
     ],
     "best_time": "Manhã ou tarde integrado com o Museu do Guarda-Chuva",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,9 +84,67 @@
     "seasonal_value": null
   },
   "notes": [
-    "Excelente passeio a pé pela margem oeste da Ponte Gongchen do Grande Canal."
+    "Excelente passeio a pé pela margem oeste da Ponte Gongchen do Grande Canal.",
+    "Galeria fotográfica mantida 100% disjunta de ZJ-818."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-819-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hangzhou_Arts_and_Crafts_Museum_03_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hangzhou_Arts_and_Crafts_Museum_03_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pavilhão industrial reciclado de Qiaoxi dedicado aos museus de cutelaria e leques",
+      "caption_pt": "Antigas instalações fabris de Hangzhou adaptadas para os museus nacionais de tesouras e leques (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-819-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/%E5%BC%A0%E5%B0%8F%E6%B3%89%E5%89%AA%E5%88%80.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:张小泉剪刀.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tesoura forjada histórica Zhang Xiaoquan de Hangzhou em exposição",
+      "caption_pt": "Peça da secular cutelaria Zhang Xiaoquan ilustrando a metalurgia artesanal em ferro e aço de Hangzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-819-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E5%94%90%E4%BB%A3%E5%89%AA%E5%88%80.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:唐代剪刀.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tesoura metálica arqueológica em forma de mola em U da dinastia Tang",
+      "caption_pt": "Exemplar histórico de tesoura contínua sem pivô da era Tang conservado no Museu das Facas e Tesouras (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-819-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Circular_Silk_Fan_with_the_Calligraphy_%26_Painting_and_a_Lacquered_Handle_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Circular_Silk_Fan_with_the_Calligraphy_&amp;_Painting_and_a_Lacquered_Handle_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Leque circular de seda Qing com cabo em laca no Museu Nacional do Leque",
+      "caption_pt": "Leque fino de seda pintada e caligrafia do acervo do Museu do Leque em Qiaoxi (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://hz.bendibao.com/",
@@ -98,6 +156,26 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 中国刀剪剑博物馆 (way/457632686)",
+      "url": "https://www.openstreetmap.org/way/457632686",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

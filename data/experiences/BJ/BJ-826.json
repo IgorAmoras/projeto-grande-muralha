@@ -36,8 +36,8 @@
     "Haidian"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.000539,
+    "longitude": 116.329194,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.25,
+    "total": 4.05
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-826-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tsinghua_University_Art_Museum_Huang_Rulun_Building_%2820240707145554%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsinghua_University_Art_Museum_Huang_Rulun_Building_(20240707145554).jpg",
+      "author": "HoweyYuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício geométrico do Museu de Arte da Universidade Tsinghua projetado por Mario Botta",
+      "caption_pt": "Museu de Arte da Universidade Tsinghua (Edifício Huang Rulun, 07/07/2024)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-826-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+      "author": "葉又嘉",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada frontal e praça de acesso do Museu de Arte da Tsinghua",
+      "caption_pt": "Fachada principal em pedra (30/11/2016)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-826-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Beijing_Haidian_IMG_5966_Tsinghua_University_Art_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Haidian_IMG_5966_Tsinghua_University_Art_Museum.jpg",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista ampla do museu junto ao setor leste da Universidade Tsinghua",
+      "caption_pt": "Inserção urbana no setor leste de Tsinghua (16/07/2017)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-826-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%95%86%E4%BB%A3%E6%99%9A%E6%9C%9F%E9%A5%95%E9%A4%AE%E7%BA%B9%E6%96%9D1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%95%86%E4%BB%A3%E6%99%9A%E6%9C%9F%E9%A5%95%E9%A4%AE%E7%BA%B9%E6%96%9D1.jpg",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vaso ritual de bronze jia da dinastia Shang tardia exposto no Museu de Arte da Tsinghua",
+      "caption_pt": "Vaso ritual de bronze Shang (jia com motivo taotie) em exposição (28/10/2016)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.artmuseum.tsinghua.edu.cn/",
@@ -99,13 +156,25 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q28412420",
+      "title": "Tsinghua University Art Museum (Q28412420) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "REGRA CRÍTICA: o ingresso do museu (50 CNY padrão;特展 extra) NÃO concede acesso livre ao campus da Universidade Tsinghua; é necessário agendar separadamente a entrada no campus pelo sistema oficial (参观清华) e estrangeiros compram o ingresso do museu no balcão presencial com passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "O museu possui portão próprio ao nordeste do Portão Leste de Tsinghua (Heqing Road), dispensando passe do campus principal para ver apenas o museu (compra no balcão com passaporte físico); para visitar o campus geral da Tsinghua, estrangeiros devem enviar e-mail 1–7 dias antes para bwb@mail.tsinghua.edu.cn.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta metrô Linha 15 até Tsinghua East Road Xikou / Linha 13 Wudaokou); waiting=0.25h (bilheteria com passaporte e guarda-volumes); total=4.05h sobre recommended=3h."
   ],
   "active": true
 }

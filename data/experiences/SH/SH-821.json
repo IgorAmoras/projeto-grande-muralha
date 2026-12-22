@@ -37,8 +37,8 @@
     "Lujiazui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2355,
+    "longitude": 121.501,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.4,
+    "total": 4.0
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-821-img-01",
+      "type": "cover",
+      "author": "MasaneMiyaPA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Amortecedor de massa sintonizada de 1.000 toneladas com cabos de aço e escultura no topo da Shanghai Tower",
+      "caption_pt": "Amortecedor eletromagnético de 1.000 t e instalação espacial 'Olho de Xangai' nos pisos 125–126 (dezembro de 2019).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-821-img-02",
+      "type": "gallery",
+      "author": "Melvin Loi from Macau, Macau",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20211125_Shanghai_Tower_(51713673194).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20211125_Shanghai_Tower_%2851713673194%29.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada helicoidal de 632 metros da Shanghai Tower vista de baixo",
+      "caption_pt": "Torção helicoidal aerodinâmica de 120° desenhada para reduzir em 24% as cargas de vento lateral.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-821-img-03",
+      "type": "gallery",
+      "author": "Stefan Fussan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_-_Shanghai_Tower_-_0003.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Shanghai_-_Shanghai_Tower_-_0003.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva vertical da dupla pele de vidro da Shanghai Tower em Lujiazui",
+      "caption_pt": "Torre de 632 m no núcleo financeiro de Lujiazui, onde o amortecedor atua contra tufões e sismos.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-821-img-04",
+      "type": "gallery",
+      "author": "DvTor8303",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_at_night_20260417_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Shanghai_Tower_at_night_20260417_%281%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Shanghai Tower iluminada à noite vista da margem do Bund",
+      "caption_pt": "Silhueta noturna da Shanghai Tower em Lujiazui (abril de 2026).",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shanghaitower.com/",
@@ -96,13 +153,25 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Shanghai Tower (Q18547) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18547",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "ATENÇÃO AO BILHETE: o ingresso padrão de ~180 CNY dá acesso apenas ao 118º andar; para visitar o amortecedor nos andares 125 e 126 é preciso adquirir o combo (~300–398 CNY) ou fazer upgrade no 118º/119º andar. Levar passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Para subir ao amortecedor de 1.000 t nos pisos 125–126 (Sky 632), adquirir o bilhete combinado 118F+125F/126F (~268–398 CNY conforme plataforma/combo) via Trip.com, Klook ou GetYourGuide usando passaporte físico; o bilhete padrão de 180 CNY cobre apenas os andares 118–119. Metrô Linha 2/14 Lujiazui.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 2 Lujiazui); waiting=0.4h (elevador de alta velocidade e triagem); total=4.0h sobre recommended=3h."
   ],
   "active": true
 }

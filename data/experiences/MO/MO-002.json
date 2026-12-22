@@ -38,8 +38,8 @@
     "Nau do trato"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.18594444,
+    "longitude": 113.53058333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -64,20 +64,20 @@
     "closed_days": [
       "Terça-feira"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Temporada oficialmente anunciada de 16/12/2026 a 14/06/2027. Consultar exceções do feriado."
     ],
-    "best_time": null,
+    "best_time": "Quarta a sexta pela manhã na galeria temporária do Museu Marítimo.",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "MO-002-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chinese_five-storey_boat%2C_Macau_Maritime_Museum.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_five-storey_boat,_Macau_Maritime_Museum.JPG",
+      "author": "Underbar dk",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Modelo em madeira de junco chinês de cinco conveses no Museu Marítimo de Macau",
+      "caption_pt": "Maquete histórica de embarcação chinesa multicamadas exposta no acervo naval do Museu Marítimo (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Chinese_paddle-wheel_boat%2C_Macau_Maritime_Museum.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_paddle-wheel_boat,_Macau_Maritime_Museum.JPG",
+      "author": "Underbar dk",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Maquete de embarcação propulsora a rodas de pás da dinastia Tang",
+      "caption_pt": "Modelo detalhado de embarcação tradicional a rodas de pás exibido no Museu Marítimo de Macau (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/The_Creoula%2C_Macau_Maritime_Museum_20180526.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Creoula,_Macau_Maritime_Museum_20180526.jpg",
+      "author": "Solomon203",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Modelo em escala 1:90 do lugre bacalhoeiro português Creoula no Museu Marítimo",
+      "caption_pt": "Construção naval lusa representada pelo modelo em escala 1:90 do lugre Creoula no 2º andar (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-002-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Primitive_Boats%2C_Macau_Maritime_Museum_20180526.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Primitive_Boats,_Macau_Maritime_Museum_20180526.jpg",
+      "author": "Solomon203",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Série comparativa de embarcações primitivas mundiais em escala no Museu Marítimo",
+      "caption_pt": "Mostra comparativa de tipos primitivos de barcos em madeira e juncos no Museu Marítimo de Macau (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Inauguração da Exposição “Do Traço ao Oceano – A Evolução do Comércio Marítimo através de Modelos Navais” no Museu Marítimo dá a conhecer a estrutura naval e a história do transporte marítimo – Portal do Governo da RAE de Macau",
@@ -113,13 +170,34 @@
         "visit.availability",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q11149600 — Museu Marítimo (Macau)",
+      "url": "https://www.wikidata.org/wiki/Q11149600",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Temporada confirmada nas versões portuguesa e chinesa do mesmo comunicado institucional. A data pontual fica vazia porque se trata de um intervalo. Parte da visita a MO-001, sem somar ingresso ou duração novamente.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Exposição temporária alojada dentro do Museu Marítimo de Macau (Largo do Pagode da Barra, compartilhando coordenadas com MO-001); acervo fotográfico 100% disjunto das fotos externas/salão já usadas em MO-001."
   ],
   "active": true
 }

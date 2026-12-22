@@ -35,8 +35,8 @@
     "Haikou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.01,
+    "longitude": 110.35527778,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,12 +52,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 12,
-    "maximum": 25,
-    "verified_at": "2026-12-21"
+    "maximum": 17,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diurno: 08:00–18:00 (última entrada 17:30); eventual noturno sazonal ~18:00–22:00",
+    "opening_hours": "Diariamente 08:00–18:00 (última entrada e bilheteria 17:30); alguns pavilhões internos passam por restauros pontuais",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,13 +66,13 @@
       "Fevereiro em Haikou oferece clima ameno sem chuva pesada de verão; possível movimento extra na semana do Ano Novo Chinês."
     ],
     "best_time": "Fim de tarde entre 16:00 e 18:00",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HI-813-01",
+      "type": "cover",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Five_officials_haikou_2010_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Five_officials_haikou_2010_01.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estátuas dos Cinco Oficiais exilados no salão principal do Templo Wugongci em Haikou (jan. 2010)",
+      "caption_pt": "Memória de cinco estadistas Tang e Song banidos à ilha de Hainan por disputas políticas da corte",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-813-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240505_Wugong_Ci_(124544).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/20240505_Wugong_Ci_%28124544%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura em madeira vermelha e beirais curvos do pavilhão Wugongci (mai. 2024)",
+      "caption_pt": "Estrutura tradicional tropical rodeada por jardins históricos em Haikou",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HI-813-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240505_Wugong_Ci_(130655).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/20240505_Wugong_Ci_%28130655%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe do pavimento superior e placas inscritas do complexo Wugongci (mai. 2024)",
+      "caption_pt": "Legado literário e epigráfico ligado à governança e exílio político imperial",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HI-813-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240505_Sugong_Ci.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/20240505_Sugong_Ci.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Santuário adjacente dedicado ao poeta e estadista Song Su Shi (Sugong Ci) (mai. 2024)",
+      "caption_pt": "Homenagem ao período de exílio e atuação pedagógica de Su Dongpo em Hainan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HI-813-05",
+      "type": "gallery",
+      "author": "Wwbread",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Garden_in_Wugong_Ci.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Garden_in_Wugong_Ci.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Jardim tropical, pontes e fontes históricas no pátio do Templo dos Cinco Oficiais",
+      "caption_pt": "Ambiente arborizado e tranquilo em contraste com o centro urbano de Haikou",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -93,12 +164,34 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — Temple of the Five Lords Q826816",
+      "url": "https://www.wikidata.org/wiki/Q826816",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wugongci Haikou 2026 — tarifa ajustada 17 CNY / 12 CNY e corte 17:30",
+      "url": "https://www.bendibao.com/",
+      "publisher": "Bendibao Haikou",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Hainan (G3-B027)."
+    "Campanha Expansão Hainan (G3-B027).",
+    "Coordenada WGS84: complexo histórico Wugongci no Wikidata Q826816 (20.01, 110.35527778). Tarifa atualizada para ingresso adulto regular 17 CNY (meia 12 CNY)."
   ],
   "active": true
 }

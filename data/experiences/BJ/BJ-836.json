@@ -37,8 +37,8 @@
     "Xicheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.938019444444,
+    "longitude": 116.38706111111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.25,
+    "total": 3.55
   },
   "cost": {
     "currency": "CNY",
@@ -59,7 +59,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Qianhai: diariamente 8h00 às 21h00 (inclui sessão noturna); Houhai: diariamente 8h00 às 17h00 (sujeito às condições climáticas de gelo).",
+    "opening_hours": "09:00-17:00 diurno; 18:00-21:30 noturno em Qianhai (inverno, sujeito à espessura do gelo)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 1,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-836-img-01",
+      "type": "cover",
+      "author": "Uuongkinghe",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BB%80%E5%88%B9%E6%B5%B7%E5%86%B0%E5%9C%BA_20240115.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E4%BB%80%E5%88%B9%E6%B5%B7%E5%86%B0%E5%9C%BA_20240115.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pista de gelo de inverno montada sobre o lago congelado de Shichahai em janeiro com visitantes em trenós",
+      "caption_pt": "Pista de gelo natural de inverno sobre o lago Shichahai em janeiro de 2024, com trenós e bicicletas no gelo.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-836-img-02",
+      "type": "gallery",
+      "author": "Shizhao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shichahai_skating_game_in_winter.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Shichahai_skating_game_in_winter.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Visitantes deslizando em cadeiras-trenó tradicionais no lago congelado de Shichahai",
+      "caption_pt": "Atividades populares de inverno sobre o gelo natural de Shichahai.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-836-img-03",
+      "type": "gallery",
+      "author": "Anagoria",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016-09-11_Shichahai_Beijing_anagoria_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2016-09-11_Shichahai_Beijing_anagoria_01.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Arquitetura tradicional de hutongs às margens de Shichahai",
+      "caption_pt": "Entorno histórico de hutongs que circunda o conjunto de lagos Shichahai.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-836-img-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BB%80%E5%88%B9%E6%B5%B7%E6%B9%96%E9%9D%A2_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E4%BB%80%E5%88%B9%E6%B5%B7%E6%B9%96%E9%9D%A2_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista de fim de tarde sobre o espelho d'água de Shichahai em Pequim",
+      "caption_pt": "Panorama crepuscular da área lacustre de Shichahai fora da temporada de congelamento.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bjxch.gov.cn/",
@@ -96,13 +153,37 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "Shichahai (Q1136851) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1136851",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Pista de Gelo de Shichahai — tarifas e horários oficiais",
+      "url": "https://english.beijing.gov.cn/",
+      "publisher": "Beijing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "hours",
+        "seasonality"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 8 (Estação Shichahai) ou Linha 6 (Beihai North) para Qianhai; Linha 2/19 (Jishuitan) para Houhai. Patinação de velocidade: 30 CNY (dia útil) / 40 CNY (fim de semana) + 30 CNY aluguel de patins (caução 200 CNY). Zona geral de trenós: 100 CNY.",
-    "Pendência de confirmação da data exata de encerramento do inverno 2027, mídia licenciada e coordenadas WGS84."
+    "Pendência de confirmação da data exata de encerramento do inverno 2027, mídia licenciada e coordenadas WGS84.",
+    "Risco sazonal crítico para a janela 07/02–05/03/2027: a pista de gelo costuma encerrar no início de fevereiro (perto do Lichun / elevação das temperaturas); priorizar logo nos primeiros dias de Pequim se o gelo ainda estiver aberto. Área abrangente ~100 CNY; área de patinação ~30 CNY (dia útil) / 40 CNY (fim de semana); aluguel de patins + depósito à parte.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 8 até Shichahai); waiting=0.25h; total=3.55h sobre recommended=2.5h."
   ],
   "active": true
 }

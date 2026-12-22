@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Na orla de Tsim Sha Tsui, acompanhe o movimento dos barcos contra as luzes de Central.",
-  "description": "Inclui orla de Tsim Sha Tsui, skyline, embarcações, Symphony of Lights e fogos do Ano-Novo Lunar. Registrar o evento de 07/02/2027 separadamente como oportunidade dependente do horário de chegada e das condições de acesso.",
-  "historical_context": null,
+  "description": "Canal marítimo profundo entre a Ilha de Hong Kong e a península de Kowloon cuja orla em Tsim Sha Tsui oferece a leitura mais clara da geografia portuária, do tráfego naval contínuo e da fachada vertical financeira iluminada à noite.",
+  "historical_context": "Originalmente denominado Hong Kong Harbour antes de ser rebatizado em homenagem à Rainha Vitória em 1861, este canal de águas profundas de calado natural viabilizou a ascensão de Hong Kong como entreposto naval britânico e sofreu sucessivos aterros em ambas as margens ao longo dos séculos XX e XXI.",
   "why_visit": "Na orla de Tsim Sha Tsui, acompanhe o movimento dos barcos contra as luzes de Central.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Passeio marítimo de Tsim Sha Tsui e Torre do Relógio de 1915 da antiga estação KCR",
+    "Tráfego cruzado contínuo de balsas Star Ferry, juncos de turismo e barcaças de carga",
+    "Iluminação coordenada A Symphony of Lights às 20:00 vista da orla sul de Kowloon",
+    "Trecho da Avenue of Stars com vista frontal sobre Central e Wan Chai"
+  ],
   "categories": [
     "night",
     "contemplation",
@@ -33,9 +38,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.0,
+    "recommended": 2.0,
+    "deep_dive": 3.5
   },
   "time_hours": {
     "travel": null,
@@ -44,26 +49,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Orla pública de Tsim Sha Tsui e Avenue of Stars abertas 24h diariamente; show de luzes às 20:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Em 07/02/2027 a orla passa por controle de acesso para os fogos do Ano-Novo Lunar (ver HK-022); nos demais dias de fevereiro o ar seco favorece nitidez do skyline."
+    ],
+    "best_time": "Fim de tarde até as 20:30 para acompanhar o crepúsculo e o acendimento completo das torres.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +90,34 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "alt_pt": "Vista noturna do porto a partir de Tsim Sha Tsui",
       "caption_pt": "Vista noturna do porto a partir de Tsim Sha Tsui",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-003-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/HK_TST_night_Harbour_City_stone_stairs_view_Victoria_Harbour_Mar-2013.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_TST_night_Harbour_City_stone_stairs_view_Victoria_Harbour_Mar-2013.JPG",
+      "author": "Stcalsoue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Escadaria de pedra na orla de Tsim Sha Tsui voltada ao Victoria Harbour à noite",
+      "caption_pt": "Orla noturna em Tsim Sha Tsui com vista para embarcações iluminadas no Victoria Harbour em março (CC BY-SA 3.0).",
+      "season": "Março",
+      "verified": true
+    },
+    {
+      "id": "HK-003-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Skyline noturno de Central visto a partir de Tsim Sha Tsui",
+      "caption_pt": "Fachada luminosa dos arranha-céus de Central vista através do Victoria Harbour desde Tsim Sha Tsui (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -107,6 +142,27 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Avenue of Stars & Tsim Sha Tsui Promenade",
+      "url": "https://www.avenueofstars.com.hk",
+      "publisher": "Avenue of Stars HK",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

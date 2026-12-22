@@ -36,8 +36,8 @@
     "Yangtze"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.564853,
+    "longitude": 106.546982,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-816-01",
+      "type": "cover",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Chongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada curva e domo de vidro do Museu das Três Gargantas da China em Chongqing",
+      "caption_pt": "Edifício monumental do Museu das Três Gargantas da China diante da Praça do Povo (2014) · foto: Zhangzhugang",
+      "season": "primavera",
+      "verified": true
+    },
+    {
+      "id": "CQ-816-02",
+      "type": "gallery",
+      "author": "Hugh Llewelyn from Keynsham, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Three_Gorges_Museum%2C_Chonqing_%2850621240121%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Three_Gorges_Museum%2C_Chonqing_%2850621240121%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Perspectiva frontal do Museu das Três Gargantas e praça em Yuzhong",
+      "caption_pt": "Inserção urbana do Museu das Três Gargantas alinhada ao Grande Salão do Povo · foto: Hugh Llewelyn",
+      "season": "primavera",
+      "verified": true
+    },
+    {
+      "id": "CQ-816-03",
+      "type": "gallery",
+      "author": "Jpbowen",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAtrium_of_the_Three_Gorges_Museum%2C_Chongqing.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Atrium_of_the_Three_Gorges_Museum%2C_Chongqing.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio central iluminado por claraboia e rampas de distribuição das galerias",
+      "caption_pt": "Átrio central do Museu das Três Gargantas distribuindo as alas Ba-Yu, Três Gargantas e Tempo de Guerra · foto: Jpbowen",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "CQ-816-04",
+      "type": "gallery",
+      "author": "Jpbowen",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AModel_of_the_Three_Gorges_Dam.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Model_of_the_Three_Gorges_Dam.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete técnica em escala da Barragem das Três Gargantas e suas eclusas no museu de Chongqing",
+      "caption_pt": "Maquete hidráulica das Três Gargantas em exposição no museu (complemento analítico a HB-001/HB-002) · foto: Jpbowen",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "CQ-816-05",
+      "type": "gallery",
+      "author": "Jpbowen",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AInside_entrance_of_the_Three_Gorges_Museum%2C_Chongqing.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Inside_entrance_of_the_Three_Gorges_Museum%2C_Chongqing.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão de entrada com relevos escultóricos monumentais no Museu das Três Gargantas",
+      "caption_pt": "Hall interno de ingresso do Museu das Três Gargantas da China · foto: Jpbowen",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -98,13 +169,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata: Chongqing China Three Gorges Museum (Q10872783)",
+      "url": "https://www.wikidata.org/wiki/Q10872783",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Abolição da reserva prévia confirmada para a sede principal; visitantes estrangeiros apresentam passaporte na entrada (ou fazem registro rápido no WeChat na porta).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q10872783 (29.564853, 106.546982)."
   ],
   "active": true
 }

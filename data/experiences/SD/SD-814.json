@@ -36,8 +36,8 @@
     "Quanzhen"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.1402049,
+    "longitude": 120.6718195,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -54,11 +54,11 @@
     "currency": "CNY",
     "minimum": 120,
     "maximum": 165,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diariamente ~08:00–17:00 (última entrada por volta das 16:30)",
+    "opening_hours": "Inverno: diariamente ~08:00–17:00 (última entrada ~16:30); o Palácio Taiqing cobra bilhete próprio adicional (~27 CNY) além do ingresso do parque + ônibus de Laoshan (teleférico sujeito a vento costeiro)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.qdlaoshan.cn/",
@@ -67,13 +67,13 @@
       "Inverno ventoso na costa do Mar Amarelo; visibilidade oceânica límpida quando não há nevoeiro marinho."
     ],
     "best_time": "Manhã clara partindo pelo eixo sul (Linha 4 de metrô + centro de visitantes Dahedong)",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SD-814-01",
+      "type": "cover",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laoshan_taiqing_gong_hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Laoshan_taiqing_gong_hall.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Salão histórico do Palácio Taoísta Taiqing encaixado entre as encostas graníticas de Laoshan",
+      "caption_pt": "Santuário fundado segundo a tradição sob os Han e consolidado na era Song em Qingdao",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-814-02",
+      "type": "gallery",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laoshan_taiqing_gong_gate.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Laoshan_taiqing_gong_gate.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão de jardim com camélias centenárias no interior do Palácio Taiqing, Laoshan",
+      "caption_pt": "Pátios antigos abrigados contra os ventos do Mar Amarelo por encostas de granito",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-814-03",
+      "type": "gallery",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laoshan_rocky_beach_near_taiqing_gong.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Laoshan_rocky_beach_near_taiqing_gong.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Costão granítico do Mar Amarelo imediatamente diante do Palácio Taiqing",
+      "caption_pt": "Encontros singulares entre montanha sagrada taoísta e litoral oceânico na península de Shandong",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-814-04",
+      "type": "gallery",
+      "author": "---=XEON=---",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_-_panoramio_(14).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Entrance_-_panoramio_%2814%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pórtico frontal voltado ao mar na entrada do Palácio Taiqing de Laoshan",
+      "caption_pt": "Chegada pela rota cênica sul de Laoshan a leste de Qingdao",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qdlaoshan.cn/",
@@ -94,12 +151,34 @@
         "visit.reservation_required",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 太清宫 崂山",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%A4%AA%E6%B8%85%E5%AE%AB%20%E5%B4%82%E5%B1%B1&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Laoshan Scenic Area & Taiqing Palace 27 CNY internal ticket",
+      "url": "https://www.qdlaoshan.cn/",
+      "publisher": "Laoshan Scenic Official",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar suporte a passaporte na reserva online do portal oficial ou via bilheteria física local."
+    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar suporte a passaporte na reserva online do portal oficial ou via bilheteria física local.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (太清宫 崂山: 36.1402049, 120.6718195). Acesso interno ao templo cobra ~27 CNY extras na bilheteria interna além do ingresso da rota sul de Laoshan."
   ],
   "active": true
 }

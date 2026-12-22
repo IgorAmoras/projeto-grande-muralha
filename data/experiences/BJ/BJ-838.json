@@ -37,8 +37,8 @@
     "24h"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9246609,
+    "longitude": 116.4048635,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.05,
+    "total": 2.15
   },
   "cost": {
     "currency": "CNY",
@@ -59,7 +59,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Operação tradicional 24 horas (verificar eventuais pausas breves de balanço anual ou Ano-Novo Lunar).",
+    "opening_hours": "09:00-22:00 (ou noturno estendido conforme escala sazonal atual — confirmar localmente se 24h está ativo)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-838-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanlian_Taofen_Bookstore_(20200924181744).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sanlian_Taofen_Bookstore_%2820200924181744%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada iluminada ao entardecer da livraria Sanlian Taofen em Pequim",
+      "caption_pt": "Fachada noturna da sede histórica da Livraria Sanlian Taofen (Dongcheng).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-838-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Office_entrance_of_SDX_Joint_Publishing_Company_(20230605181438).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Office_entrance_of_SDX_Joint_Publishing_Company_%2820230605181438%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada e letreiro da Editora SDX / Sanlian Taofen em Pequim",
+      "caption_pt": "Acesso ao edifício da editora SDX Joint Publishing (sede matriz da livraria).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sdxjpc.com/",
@@ -94,13 +123,25 @@
         "summary",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Sanlian Taofen Bookstore (Meishuguan Dongjie 22) — OpenStreetMap Node 12833583649",
+      "url": "https://www.openstreetmap.org/node/12833583649",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 22 Meishuguan East Street, Dongcheng (东城区美术馆东街22号, lado leste do NAMOC).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 obtidas do OpenStreetMap (node/12833583649), pois a entrada Wikidata Q12270157 não possuía P625. Acesso livre sem reserva nem passaporte.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 8 até National Art Museum / Linha 5-6 Dongsi); waiting=0.05h; total=2.15h sobre recommended=1.5h."
   ],
   "active": true
 }

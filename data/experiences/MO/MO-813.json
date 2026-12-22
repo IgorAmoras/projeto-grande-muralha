@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.1965,
+    "longitude": 113.55,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,21 +59,23 @@
   "visit": {
     "environment": "outdoor",
     "opening_hours": "Fortaleza: diária 09:00–18:00 (última entrada 17:30); Capela e Túnel A: ter–dom 10:00–17:00 (fecha segundas)",
-    "closed_days": [],
+    "closed_days": [
+      "segunda-feira (apenas para Capela de N. Sra. da Guia e Túnel militar A; fortaleza externa abre diariamente)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ou fim de tarde de terça a domingo (10:00–16:30) para visitar fortaleza, farol, capela afrescada e túneis militares.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "MO-813-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Colina_da_Guia.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colina_da_Guia.JPG",
+      "author": "9old9 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Farol de 1865 e Capela de Nossa Senhora da Guia no topo da Colina da Guia",
+      "caption_pt": "Conjunto histórico do farol moderno pioneiro da costa chinesa e da capela seiscentista na Fortaleza da Guia (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-813-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Fortaleza_da_Guia_22-02-2023%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fortaleza_da_Guia_22-02-2023(1).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio em pedra da Fortaleza da Guia fotografado em fevereiro de 2023",
+      "caption_pt": "Baluartes e caminho murado da Fortaleza da Guia em visitação de fevereiro de 2023 (CC BY-SA 4.0).",
+      "season": "Fevereiro",
+      "verified": true
+    },
+    {
+      "id": "MO-813-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Fortaleza_da_Guia_22-02-2023%2811%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fortaleza_da_Guia_22-02-2023(11).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muralha superior e mirante sobre a península de Macau na Fortaleza da Guia em fevereiro",
+      "caption_pt": "Parapeito da fortaleza seiscentista voltado à península urbana de Macau em fevereiro de 2023 (CC BY-SA 4.0).",
+      "season": "Fevereiro",
+      "verified": true
+    },
+    {
+      "id": "MO-813-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/A_big_anchor_leaned_on_the_Guia_Fortress.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_big_anchor_leaned_on_the_Guia_Fortress.jpg",
+      "author": "K.Y.K.Z.K.",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Âncora marítima histórica junto ao muro de pedra da Fortaleza da Guia",
+      "caption_pt": "Elemento naval preservado no recinto histórico da Colina da Guia (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gov.mo/",
@@ -94,6 +153,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q3078465 — Guia Fortress",
+      "url": "https://www.wikidata.org/wiki/Q3078465",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

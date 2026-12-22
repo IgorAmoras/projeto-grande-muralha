@@ -46,34 +46,36 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–16:30 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta em Dandong combinada com a Ponte Quebrada do Rio Yalu (LN-822); apresentar passaporte no Centro de Atendimento caso o WeChat exija ID chinês.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +97,62 @@
       "season": null,
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    {
+      "id": "LN-010-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Memorial_Hall_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+      "author": "红烧腰果",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Novo edifício principal do Memorial da Guerra da Coreia em Dandong",
+      "caption_pt": "Fachada monumental contemporânea sobre o monte Yinghua, acima do centro de Dandong.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-010-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Tower_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Memorial_Tower_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+      "author": "红烧腰果",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Torre memorial da Guerra de Resistência aos EUA e Ajuda à Coreia em Dandong",
+      "caption_pt": "Obelisco comemorativo na esplanada frontal do complexo museológico.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-010-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14228176748).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korean_War_Museum_and_Memorial_of_Dandong_%2814228176748%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Esculturas e salão memorial do complexo em Dandong",
+      "caption_pt": "Conjunto memorial em honra aos voluntários chineses da Guerra da Coreia (1950–1953) — acervo separado de LN-825.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-010-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14228264190).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Korean_War_Museum_and_Memorial_of_Dandong_%2814228264190%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Equipamentos militares preservados na área externa do Memorial de Dandong",
+      "caption_pt": "Artilharia e blindados expostos na área aberta do parque memorial.",
+      "season": "Primavera",
+      "verified": true
     }
   ],
   "sources": [
@@ -140,6 +198,30 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Memorial da Guerra da Coreia em Dandong — gratuidade, horário ter–dom 09:00–16:30 e auxílio presencial passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q6815505",
+      "publisher": "Qunar / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Memorial of the War to Resist U.S. Aggression and Aid Korea",
+      "url": "https://commons.wikimedia.org/wiki/Category:Memorial_of_the_War_to_Resist_U.S._Aggression_and_Aid_Korea",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -147,7 +229,9 @@
   "notes": [
     "Confirmar acesso separado ao panorama, horários e eventuais restrições de fotografia. Limitar a visita ao circuito público do memorial.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Entrada gratuita com reserva nominal prévia no WeChat 抗美援朝纪念馆 (visitantes com passaporte contam com assistência presencial no balcão de serviço). Mantida separação estrita de fotos em relação à ficha pareada LN-825.",
+    "Tempo estimado dentro de Dandong (desde a estação ferroviária/centro até o monte Yinghua): travel 0.5h ida e volta + waiting 0.25h + dur. min 1.5h = 2.25h."
   ],
   "active": true
 }

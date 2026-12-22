@@ -33,8 +33,8 @@
     "zhenfeng"
   ],
   "coordinates": {
-    "latitude": 25.7047,
-    "longitude": 105.5881,
+    "latitude": 25.70472222,
+    "longitude": 105.58805556,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,25 +50,25 @@
   "cost": {
     "currency": "CNY",
     "minimum": 99,
-    "maximum": 99,
-    "verified_at": "2026-12-21"
+    "maximum": 209,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "9h–17h na divulgação de abril de 2026. Confirmar funcionamento de inverno.",
+    "opening_hours": "Acesso à ponte e área turística 09:00–17:00 (última entrada 17:00, evacuação 18:00; Área de Serviço Yundu 24h); passarela envidraçada pode fechar com ventos >= força 8",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Meio da manhã ou fim de tarde; reservar 1–15 dias antes no mini-programa 花江峡谷大桥旅游区",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -76,7 +76,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-002-01",
+      "type": "cover",
+      "author": "Glabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huajiang_Canyon_Bridge1.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Huajiang_Canyon_Bridge1.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Ponte do Cânion de Huajiang cruzando o rio Beipanjiang em Guizhou (set. 2025)",
+      "caption_pt": "Vista principal da ponte suspensa de vão principal de 1.420 m a 625 m acima do leito do desfiladeiro",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GZ-002-02",
+      "type": "gallery",
+      "author": "Glabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huajiang_Canyon_Bridge2.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Huajiang_Canyon_Bridge2.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perfil estrutural das torres e cabos da Ponte de Huajiang sobre o vale cárstico (set. 2025)",
+      "caption_pt": "Escala vertical dos pilares sobre a garganta fluvial em Guizhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GZ-002-03",
+      "type": "gallery",
+      "author": "Glabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huajiang_Canyon_Bridge3.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Huajiang_Canyon_Bridge3.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe do tabuleiro em treliça e pendurais verticais da Ponte de Huajiang (set. 2025)",
+      "caption_pt": "Engenharia de suspensão voltada a grandes vãos em terreno cárstico profundo",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Height of attraction: Guizhou bridge is a magnet for thrill-seekers",
@@ -131,13 +174,35 @@
       "supports": [
         "summary"
       ]
+    },
+    {
+      "title": "Wikidata — Huajiang Canyon Bridge Q117857889",
+      "url": "https://www.wikidata.org/wiki/Q117857889",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Guia Ponte do Cânion de Huajiang 2026 — horários Yundu e tarifas 99–209 CNY",
+      "url": "https://www.bendibao.com/",
+      "publisher": "Bendibao / Área Yundu",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "WGS84 da ponte. Acesso turístico por Yundu, em Zhenfeng. Em abril de 2026 a área de serviço exigia agendamento no WeChat para entrada e estacionamento gratuitos. O bilhete de 99 CNY refere-se à visita padrão à ponte. Confirmar operação do elevador, passaporte, preço e condições de vento.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84 validada no Wikidata Q117857889 (25.70472222, 105.58805556); tabuleiro OSM way/1352795418 (25.7020103, 105.5851344) e Área de Serviço Yundu way/1433775218 (25.6998106, 105.5741176)."
   ],
   "active": true
 }

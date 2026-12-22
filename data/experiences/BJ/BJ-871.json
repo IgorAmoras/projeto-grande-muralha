@@ -36,8 +36,8 @@
     "Shabu-shabu de cobre"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.885139,
+    "longitude": 116.357441,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.25,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-871-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_start_of_Niujie_St_(20201125145623).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/North_start_of_Niujie_St_%2820201125145623%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trecho norte movimentado da Avenida Niujie com fachadas de estilo Hui em Pequim",
+      "caption_pt": "Início norte da rua Niujie em Xicheng, polo histórico da gastronomia halal pequinense.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-871-img-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Center_of_Niujie_(20201125150530).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Center_of_Niujie_%2820201125150530%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo central da Rua Niujie cercado de comércios muçulmanos tradicionais",
+      "caption_pt": "Setor central de Niujie onde se concentram padarias, açougues e casas de lanches Hui.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-871-img-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qingshunzhai_restaurant_at_Niujie_(20230422161544).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Qingshunzhai_restaurant_at_Niujie_%2820230422161544%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada movimentada do restaurante halal tradicional Qingshunzhai em Niujie",
+      "caption_pt": "Restaurante tradicional muçulmano Qingshunzhai em plena atividade na rua Niujie.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-871-img-04",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Niujie_-_halal_restaurants_-_CIMG3721.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Niujie_-_halal_restaurants_-_CIMG3721.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Casas de refeição e movimento matinal próximo à Mesquita de Niujie",
+      "caption_pt": "Lojas gastronômicas ao longo do corredor histórico vizinho à Mesquita de Niujie.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -94,12 +151,24 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "Niujie Street (Q15554799) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15554799",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial (G3-B016). Lojas históricas como Jubaoyuan têm filas enormes no almoço/jantar — chegar bem antes da abertura do turno ou pegar janela fora de pico."
+    "Campanha A China Sensorial (G3-B016). Lojas históricas como Jubaoyuan têm filas enormes no almoço/jantar — chegar bem antes da abertura do turno ou pegar janela fora de pico.",
+    "Coordenada principal na avenida Niujie (Q15554799; Mesquita de Niujie em 39.884444, 116.358056; polo secundário Menkuang Hutong perto de Qianmen em 39.896488, 116.396018 / Q10564654). Pico de café da manhã matinal 06:30–11:30 (Hongji Snacks abre às ~05:30–06:00).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 7 Guang'anmennei ou Caishikou); waiting=0.25h (filas em casas tradicionais como Baiji/Hongji); total=3.45h sobre recommended=2.5h."
   ],
   "active": true
 }

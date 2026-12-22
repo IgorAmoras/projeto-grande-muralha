@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.90683,
+    "longitude": 116.36266,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.15,
+    "total": 3.15
   },
   "cost": {
     "currency": "CNY",
@@ -58,8 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "09:00–16:30 (última entrada 16:00); conferir abertura às segundas-feiras antes da visita",
-    "closed_days": [],
+    "opening_hours": "09:00-16:30 (terça a domingo; última entrada 16:00)",
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
@@ -71,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-855-img-01",
+      "type": "cover",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Cultural_Palace_of_Nationalities.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/The_Cultural_Palace_of_Nationalities.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre branca com telhados vidrados turquesa do Palácio Cultural das Nacionalidades na Avenida Chang'an",
+      "caption_pt": "Palácio Cultural das Nacionalidades (1959), outro dos Dez Grandes Edifícios monumentais da Avenida Chang'an Oeste.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-855-img-02",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Cultural_Palace_of_Nationalities,_southwest.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_Cultural_Palace_of_Nationalities%2C_southwest.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva sudoeste do conjunto arquitetônico do Palácio Cultural das Nacionalidades",
+      "caption_pt": "Fachada sudoeste combinando revestimento cerâmico branco e telhados chineses tradicionais.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-855-img-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20211226_Headgear_in_the_Cultural_Palace_of_Nationalities.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/20211226_Headgear_in_the_Cultural_Palace_of_Nationalities.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Adorno cerimonial tibetano exposto no Museu do Palácio Cultural das Nacionalidades",
+      "caption_pt": "Indumentária e adorno cerimonial étnico em exibição no museu (dezembro de 2021).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-855-img-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dong_clothing_in_the_Cultural_Palace_of_Nationalities.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Dong_clothing_in_the_Cultural_Palace_of_Nationalities.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Traje tradicional do povo Dong em vitrine do Museu das Nacionalidades",
+      "caption_pt": "Têxteis bordados e indumentária tradicional do grupo étnico Dong no acervo permanente.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.visitbeijing.com.cn/",
@@ -95,13 +154,35 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Cultural Palace of Nationalities (Q1791802) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1791802",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "The Cultural Palace of Nationalities.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Cultural_Palace_of_Nationalities.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita para galerias permanentes mediante apresentação de passaporte original.",
-    "Candidato D-G2-003 promovido em G2-B34. Acesso via Metrô Fuxingmen (Linhas 1 e 2)."
+    "Candidato D-G2-003 promovido em G2-B34. Acesso via Metrô Fuxingmen (Linhas 1 e 2).",
+    "Entrada gratuita e em geral direta na recepção com passaporte físico (sem exigência de reserva digital complexa); situado na Av. Chang'an Oeste perto de Xidan — atenção a eventuais controles de tráfego durante as Duas Sessões no início de março de 2027.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 1/4 Xidan ou Fuxingmen); waiting=0.15h; total=3.15h sobre recommended=2.5h."
   ],
   "active": true
 }

@@ -43,9 +43,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.05,
+    "total": 2.35
   },
   "cost": {
     "currency": "CNY",
@@ -57,20 +57,20 @@
     "environment": "indoor",
     "opening_hours": "9h às 17h segundo a operadora.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Combinar imediatamente antes ou depois da viagem no Maglev (SH-001), no 1º piso da estação Longyang Road.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,20 @@
       "alt_pt": "Museu do Maglev em Longyang Road",
       "caption_pt": "Museu do Maglev em Longyang Road · 03/10/2018",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-002-img-02",
+      "type": "gallery",
+      "author": "そらみみ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Shanghai_Maglev_20181003.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Headquarters_of_Shanghai_Maglev_20181003.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Complexo da Estação Longyang Road e sede operacional do Maglev que abriga o museu",
+      "caption_pt": "Edifício da Estação Longyang Road e sede técnica do Shanghai Maglev onde funciona o museu no térreo.",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -157,6 +171,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Shanghai Maglev Transportation Development Co. (SMTDC)",
+      "url": "https://www.smtdc.com/",
+      "publisher": "SMTDC",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -165,7 +191,9 @@
     "Longyang Road 2100. O guia indica saída 4 das linhas 2, 7 e 16. Grupos e visita guiada dependem de agendamento. Confirmar circulação entre a galeria e a estação antes de passar pelas catracas.",
     "Durações estimadas para exploração, sem transporte nem filas.",
     "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
-    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente."
+    "Ponto de vista da câmera registrado no Commons, referência aproximada para o mapa. Localize a entrada separadamente.",
+    "Entrada gratuita no 1º piso da Estação Longyang Road sem necessidade de reserva prévia; levar passaporte por praxe em instalações de transporte.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Longyang Rd — zero deslocamento adicional se combinado com SH-001); waiting=0.05h; total=2.35h sobre recommended=1.5h."
   ],
   "active": true
 }

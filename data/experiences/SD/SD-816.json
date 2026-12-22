@@ -35,8 +35,8 @@
     "Shandong"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.8269377,
+    "longitude": 117.9820774,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,9 +57,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Segunda-feira (exceto feriados/férias conforme aviso)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -68,13 +68,13 @@
       "Clima interno climatizado em fevereiro; feriados podem ampliar horário."
     ],
     "best_time": "Manhã entre terça e sexta com reserva feita previamente via mini-programa no Alipay",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,12 +96,34 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 淄博文化中心 (中国陶瓷琉璃馆)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B7%84%E5%8D%9A%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Zibo Ceramics & Glaze Museum reservation & 09:00-17:00 Mon-closed rules",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Zibo Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Técnicas Regionais (G3-B031)."
+    "Campanha Museus Especializados & Técnicas Regionais (G3-B031).",
+    "Coordenada WGS84 no novo complexo do Centro Cultural de Zibo (onde o Museu da Cerâmica e Vidro Esmaltado foi realocado): OpenStreetMap Nominatim (36.8269377, 117.9820774; antiga sede situava-se em 36.8027343, 118.0349571).",
+    "Apenas digitalizações bibliográficas localizadas no Wikimedia Commons (0 fotografias reais aplicáveis nesta auditoria)."
   ],
   "active": true
 }

@@ -38,8 +38,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.91717,
+    "longitude": 118.581,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Inverno ameno em Fujian em fevereiro; confirmar programação especial de Nanyin durante o Festival da Primavera e Festival das Lanternas de 2027."
     ],
     "best_time": "Tarde no Templo Kaiyuan seguida de apresentação de Nanyin ao entardecer ou à noite na cidade antiga.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-810-01",
+      "type": "cover",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_-_main_courtyard_-_DSCF8567.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Kaiyuan_Temple_-_main_courtyard_-_DSCF8567.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio central e grandes figueiras-de-bengala do Templo Kaiyuan em Quanzhou (fevereiro)",
+      "caption_pt": "Átrio monumental entre o portão principal e o Salão Mahavira registrado em fevereiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-810-02",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_-_main_courtyard_-_DSCF8573.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Kaiyuan_Temple_-_main_courtyard_-_DSCF8573.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Eixo principal do Templo Kaiyuan de Quanzhou com lanternas de inverno",
+      "caption_pt": "Vista axial pelo pátio do templo fundado em 686 d.C. durante a Dinastia Tang",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-810-03",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_-_main_courtyard_-_DSCF8574.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kaiyuan_Temple_-_main_courtyard_-_DSCF8574.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Jardins de pedra e colunas históricas no pátio do Templo Kaiyuan",
+      "caption_pt": "Estelas e pagodes miniatura da Dinastia Song junto ao pátio central",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-810-04",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_-_landscaping_near_Renshou_Pagoda_-_DSCF8598.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kaiyuan_Temple_-_landscaping_near_Renshou_Pagoda_-_DSCF8598.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Área ajardinada junto ao Pagode Renshou (Pagode Oeste) em Quanzhou",
+      "caption_pt": "Paisagismo de inverno próximo a um dos pagodes gêmeos de pedra da Dinastia Song",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-810-05",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_-_DSCF8604.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Kaiyuan_Temple_-_DSCF8604.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Recinto interno de pagodes e galerias do Templo Kaiyuan",
+      "caption_pt": "Conjunto arquitetônico religioso em pedra e madeira preservado no centro histórico de Quanzhou",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
@@ -96,13 +167,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Kaiyuan Temple (Quanzhou) — Wikidata Q1721819",
+      "url": "https://www.wikidata.org/wiki/Q1721819",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Templo Kaiyuan: entrada gratuita sem reserva. Apresentações de Nanyin no Quanzhou Nanyin Art Center (新门街) têm ingressos de referência entre 50 e 100 CNY (verificar agenda na conta WeChat 泉州南音乐团); casas de chá da cidade antiga oferecem sessões gratuitas ou mediante consumo de chá.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Templo Kaiyuan (Wikidata Q1721819); todas as fotografias foram tiradas em 23 de fevereiro. Templo aboliu reserva prévia."
   ],
   "active": true
 }

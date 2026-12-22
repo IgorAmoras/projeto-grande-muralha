@@ -37,8 +37,8 @@
     "Gelug"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.49011,
+    "longitude": 101.567121,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Tarifa de inverno reduzida (40 CNY de nov a mar, ante 70 CNY na alta temporada). Em fevereiro o frio seco é intenso e degraus podem ter gelo; usar calçado antiderrapante."
     ],
     "best_time": "Entre 11h e 14h no inverno para temperaturas mais amenas e luz direta sobre os telhados dourados.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "QH-810-01",
+      "type": "cover",
+      "author": "EricDiao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Cover_of_Taer_Temple.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/A_Cover_of_Taer_Temple.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Oito estupas brancas em frente aos pavilhões do Mosteiro Ta'er (Kumbum) em Huangzhong, Xining",
+      "caption_pt": "Portal simbólico clássico do complexo monástico fundador da tradição Gelugpa em Amdo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-810-02",
+      "type": "gallery",
+      "author": "Charlie fong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Temple_in_Kumbum_Monastery.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/A_Temple_in_Kumbum_Monastery.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e telhado dourado tibetano em um dos principais salões de oração de Ta'er",
+      "caption_pt": "Síntese construtiva de alvenaria tibetana, colunas de madeira pintada e coberturas chinesas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "QH-810-03",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_May_2007_196.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/China_May_2007_196.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Três estupas memoriais e pórtico interno no circuito de peregrinação de Ta'er",
+      "caption_pt": "Escala espacial das construções religiosas distribuídas pelo vale",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "QH-810-04",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_May_2007_197.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/China_May_2007_197.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão do Pequeno Telhado Dourado (Xiaojinwadan) no Mosteiro Ta'er",
+      "caption_pt": "Arquitetura cerimonial característica das grandes residências hierárquicas Gelug",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "QH-810-05",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_May_2007_194.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/China_May_2007_194.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala de dormitórios e prédios monásticos em alvenaria branca e barras vermelhas nas encostas",
+      "caption_pt": "Tecido urbano-monástico erguido em socalcos no planalto próximo a Xining",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Kumbum_Monastery",
@@ -95,13 +166,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata — Kumbum Monastery Q1791988",
+      "url": "https://www.wikidata.org/wiki/Q1791988",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Regras estritas de respeito religioso: fotografia rigorosamente proibida no interior dos salões e do pavilhão de esculturas em manteiga; retirar chapéu/óculos escuros ao entrar nos templos e circular em sentido horário.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: mosteiro no Wikidata Q1791988 (36.49011, 101.567121)."
   ],
   "active": true
 }

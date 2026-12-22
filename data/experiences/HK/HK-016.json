@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Leia a história imperial através de roupas, objetos e cerâmicas.",
-  "description": "Arte imperial, objetos históricos, vestimentas e cerâmica.",
-  "historical_context": null,
+  "description": "Museu em West Kowloon que combina acervo rotativo de cerca de novecentas peças preciosas emprestadas pelo Museu do Palácio de Pequim com curadoria contemporânea bilíngue (inglês e chinês) sobre corte imperial Qing, porcelanas, pintura e artes decorativas.",
+  "historical_context": "Inaugurado em julho de 2022 com projeto de Rocco Design Architects (Rocco Yim), o edifício reorganiza verticalmente a sucessão axial de pátios da Cidade Proibida em três átrios sobrepostos abertos ao mar e abriga empréstimos de longa duração do Museu do Palácio de Pequim.",
   "why_visit": "Leia a história imperial através de roupas, objetos e cerâmicas.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Três átrios empilhados verticalmente reinterpretando o eixo cerimonial da Cidade Proibida",
+    "Galerias 1 e 2 de arquitetura palaciana, selos imperiais, vestimentas e cotidiano da corte Qing",
+    "Galeria 3 com acervo destacado de porcelanas policromas e monocromas Ming e Qing",
+    "Galerias especiais 8 e 9 para exposições internacionais e tesouros nacionais rotativos"
+  ],
   "categories": [
     "imperial",
     "art"
@@ -31,9 +36,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.5,
+    "recommended": 4.5,
+    "deep_dive": 6.5
   },
   "time_hours": {
     "travel": null,
@@ -42,26 +47,31 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 90,
+    "maximum": 180,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "opening_hours": "Seg, Qua, Qui e Dom 10:00–18:00; Sex, Sáb e feriados públicos 10:00–20:00",
+    "closed_days": [
+      "terça-feira",
+      "1º e 2º dias do Ano-Novo Lunar (06–07/02/2027)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.hkpm.org.hk",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Aberto às segundas-feiras (ótimo dia para combinar com o fechamento do M+); ingresso Full Access (Galerias 1–9) custa HK$ 180 e convém reservar antes em fins de semana de fevereiro."
+    ],
+    "best_time": "Segunda-feira pela manhã ou sexta/sábado entre 16:00 e 20:00.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,6 +91,48 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "alt_pt": "Hong Kong Palace Museum",
       "caption_pt": "Hong Kong Palace Museum",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-016-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Hong_Kong_Palace_Museum_Model_201706.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_Model_201706.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete arquitetônica de Rocco Yim para o Hong Kong Palace Museum",
+      "caption_pt": "Modelo em escala do projeto vertical de átrios empilhados do Hong Kong Palace Museum (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-016-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Hong_Kong_Palace_Museum_under_construction_in_May_2020.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_under_construction_in_May_2020.jpg",
+      "author": "Prosperity Horizons",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estrutura monumental em cantiléver do museu durante a construção em West Kowloon",
+      "caption_pt": "Volumes inclinados em construção do Hong Kong Palace Museum sobre a orla de West Kowloon (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-016-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Hong_Kong_Palace_Museum_bus_stop_03-07-2022%282%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_bus_stop_03-07-2022(2).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acesso externo junto ao terminal de ônibus na inauguração do Hong Kong Palace Museum",
+      "caption_pt": "Praça e fachada exterior do Hong Kong Palace Museum em julho de 2022 (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -106,10 +158,34 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Hong Kong Palace Museum — Admission Fees & Hours",
+      "url": "https://www.hkpm.org.hk",
+      "publisher": "Hong Kong Palace Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Admissão Geral (Galerias 1–7): HK$ 90 adulto; Full Access (Galerias 1–9): HK$ 180 adulto (ou Flex HK$ 220). Fecha às terças-feiras e nos dias 6 e 7/02/2027."
+  ],
   "active": true
 }

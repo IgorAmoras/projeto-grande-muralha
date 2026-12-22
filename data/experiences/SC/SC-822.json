@@ -35,8 +35,8 @@
     "história da engenharia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.3769,
+    "longitude": 104.7852,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 1.55
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,9 +82,69 @@
     "seasonal_value": null
   },
   "notes": [
-    "Complemento essencial ao Museu do Sal de Zigong (SC-012): lá estão os instrumentos de recuperação de brocas partidas; aqui está o poço vivo de 1 km em funcionamento demonstrativo."
+    "Complemento essencial ao Museu do Sal de Zigong (SC-012): lá estão os instrumentos de recuperação de brocas partidas; aqui está o poço vivo de 1 km em funcionamento demonstrativo.",
+    "Geolocalização (WGS84, Wikidata Q42279): Poço Profundo Shenhai (燊海井, Distrito Daan, Zigong).",
+    "Esforço cognitivo 5 pela relevância extraordinária na história da engenharia mecânica e química: primeira perfuração acima de 1 km no mundo com captação simultânea de salmoura e gás natural canalizado em tubulações de bambu.",
+    "Tempo estimado dentro de Zigong (combinado ao mesmo dia que SC-012): travel 0.4h ida e volta urbano + waiting 0.15h + dur. min 1.0h = 1.55h."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "SC-822-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-49-30.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zigong_Shenhai_Jing_2014.04.23_18-49-30.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Torre de perfuração em madeira e estrutura histórica do Poço Shenhai (1835) em Zigong",
+      "caption_pt": "Poço histórico concluído em 1835 com 1.001,42 metros de profundidade mediante percussão manual em cabo de bambu.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-822-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-50-09.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Zigong_Shenhai_Jing_2014.04.23_18-50-09.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Casa dos tachos de evaporação alimentada por gás natural no Poço Shenhai",
+      "caption_pt": "Exemplo histórico singular de cogeração direta: o próprio gás natural captado no poço ferve a salmoura extraída.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-822-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Tambores de enrolamento em bambu e sistema mecânico de içamento no Poço Shenhai",
+      "caption_pt": "Engenharia de transmissão por tambor gigante e força motriz de bois adaptada para cargas em grande profundidade.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-822-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-52-27.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Zigong_Shenhai_Jing_2014.04.23_18-52-27.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Conjunto industrial histórico de extração de salmoura e gás em Shenhaijing",
+      "caption_pt": "Acervo fotográfico estritamente separado do Museu do Sal de Xiqin (SC-012).",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zigong.gov.cn/",
@@ -96,6 +156,27 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "Wikidata Q42279 — Shenhai Well (Zigong)",
+      "url": "https://www.wikidata.org/wiki/Q42279",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Shenhai Well",
+      "url": "https://commons.wikimedia.org/wiki/Category:Shenhai_Well",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

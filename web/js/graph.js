@@ -113,6 +113,7 @@ function graphStage(){
    </div>
   </div>
   <div id="orbit-labels"></div>
+  <div id="atlas-coverage" aria-label="Cobertura do catálogo"></div>
   <div class="orbit-zoom" ${globalGraph?'':'hidden'}>
     <button data-do="plus" aria-label="Aproximar">+</button>
     <button data-do="minus" aria-label="Afastar">−</button>
@@ -155,7 +156,8 @@ function graphDetails(id,nodes,chosen,links){
  if(!info)return
  const n=nodes[id]
  if(!chosen.length){info.innerHTML='<p>Nenhum resultado para estes filtros.</p>';return}
- if(X[id])info.innerHTML=contextualExperiencePanel(X[id])
+ if(id==='CN')info.innerHTML=atlasOverview(chosen)
+ else if(X[id])info.innerHTML=contextualExperiencePanel(X[id])
  else if(R[id])info.innerHTML=contextualRegionPanel(R[id],chosen)
  else if(C[id])info.innerHTML=contextualCityPanel(C[id],chosen)
  else if(T[id])info.innerHTML=contextualThemePanel(id,T[id],chosen)
@@ -274,7 +276,10 @@ function drawGraph(){
   link.edge={...link.edge,kindLabel:'Tema'}
  graphDetails(graphId,nodes,chosen,links)
  const n=nodes[graphId],mapped=chosen.filter(hasGeo)
- $('#graph-stats').textContent=count+' fichas · '+regions.size+' regiões'
+ const coverage=$('#atlas-coverage')
+ coverage.hidden=!globalGraph||graphId!=='CN'
+ coverage.innerHTML=atlasCoverage(chosen)
+ $('#graph-stats').textContent=count+' de '+E.length+' fichas · '+regions.size+' regiões'
  $('#orbit-title').innerHTML=`<small>${globalGraph?(X[graphId]&&!hasGeo(X[graphId])?'Localização regional':'Atlas geográfico'):'Grafo de conhecimento'}</small>
  <h2>${esc(globalGraph?R[current]?.name||'China':n.label)} <i lang="zh">${esc(globalGraph?R[current]?.zh||'中国':n.zh)}</i></h2>`
  $('#orbit-caption').textContent=globalGraph?
@@ -343,7 +348,9 @@ const flyovers=[
  {name:'Depois da fábrica',prompt:'O que uma galeria de arte guarda do chão de fábrica?',ids:['LN-001','BJ-801','BJ-802','SH-802','JX-002']},
  {name:'A água e a máquina',prompt:'Quem controla a vazão de um rio?',ids:['YN-003','SC-011','CQ-001','HB-001']},
  {name:'Cidades em movimento',prompt:'Como se atravessa uma cidade que cresceu para cima?',ids:['HK-004','CQ-002','SH-001','LN-002']},
- {name:'Paisagens de outro mundo',prompt:'Como a rocha ganha cor, altura e forma?',ids:['GS-003','AH-001','HN-007','GZ-004','YN-008']}
+ {name:'Paisagens de outro mundo',prompt:'Como a rocha ganha cor, altura e forma?',ids:['GS-003','AH-001','HN-007','GZ-004','YN-008']},
+ {name:'Manchúria: gelo e memória',prompt:'Que histórias e paisagens o inverno do Nordeste revela?',ids:['LN-826','JL-001','HL-006','HL-001','JL-819','JL-811']},
+ {name:'Antes dos impérios',prompt:'O que o bronze e a escrita contam sobre as primeiras civilizações?',ids:['SC-001','SN-817','HA-001','GS-814']}
 ]
 let flightTour=null
 function tourOptions(chosen){
@@ -354,7 +361,7 @@ function chooseTour(chosen){
  const tours=tourOptions(chosen)
  modal.innerHTML=`<div class="atlas-index tour-menu"><div class="heading"><h2>Sobrevoos</h2>${btn('close','Fechar ×')}</div>
  <p>Uma pergunta, vários lugares. As linhas indicam conexões culturais, sem estimar trajetos.</p>
- ${tours.map((t,i)=>`<button type="button" data-tour="${i}"><small>0${i+1}　/　${t.ids.length} paradas</small>
+ ${tours.map((t,i)=>`<button type="button" data-tour="${i}"><small>${t.ids.length} paradas</small>
  <strong>${esc(t.name)}</strong><span>${esc(t.prompt)}</span></button>`).join('')||'<p>Amplie os filtros para encontrar pelo menos duas paradas do mesmo tema.</p>'}</div>`
  modal.querySelectorAll('[data-tour]').forEach(el=>{
   el.onclick=()=>{

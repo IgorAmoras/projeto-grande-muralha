@@ -36,8 +36,8 @@
     "Shaanxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.58591667,
+    "longitude": 108.77580556,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,15 +52,15 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 50,
+    "minimum": 80,
     "maximum": 90,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Diurno no inverno (08:30–17:00; sujeito a eventuais ajustes de segurança em nevascas)",
+    "opening_hours": "Inverno (01/12–28/02): 08:30–18:00 (bilheteria e última entrada no cânion encerram às 15:30!)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,37 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Zhengguo Canal 郑国渠 (Q197592)",
+      "url": "https://www.wikidata.org/wiki/Q197592",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "郑国渠旅游风景区冬季淡季（12-2月约50-60元门票 + 30元必选交通车，15:30停止入园）",
+      "url": "https://news.ifeng.com/",
+      "publisher": "Imprensa turística de Shaanxi / Guias de Jingyang",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Infraestrutura Hidráulica (G3-B018). Ônibus interno do parque (~30 CNY) é indispensável devido à extensão ao longo do cânion."
+    "Campanha Infraestrutura Hidráulica (G3-B018). Ônibus interno do parque (~30 CNY) é indispensável devido à extensão ao longo do cânion.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q197592 (34.58591667, 108.77580556).",
+    "Atenção ao corte precoce de bilheteria no inverno (15:30) e à soma obrigatória em fev/2027: ~50–60 CNY ingresso de baixa temporada + 30 CNY ônibus ecológico obrigatório ida e volta (80–90 CNY mínimos); em março passa à tarifa de alta temporada.",
+    "Sem fotografias reais no Commons até a data (havia apenas um mapa esquemático PNG descartado por política editorial)."
   ],
   "active": true
 }

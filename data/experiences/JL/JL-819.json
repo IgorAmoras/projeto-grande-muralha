@@ -37,8 +37,8 @@
     "inverno-extremo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.233333333333,
+    "longitude": 124.28333333333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Sazonal (fim de dezembro a final de fevereiro); fevereiro corresponde à segunda metade e reta final da safra de pesca no gelo."
     ],
     "best_time": "Segunda ou terceira semana de fevereiro de 2027, confirmando localmente em Songyuan os horários exatos de puxada das redes.",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-819-01",
+      "type": "cover",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chagan_Lake_-_2025.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Chagan_Lake_-_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Superfície do Lago Chagan em Songyuan (registro sem gelo)",
+      "caption_pt": "Bacia lacustre do Lago Chagan em Qian Gorlos; em janeiro–fevereiro a superfície espessa permite a pesca sob o gelo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JL-819-02",
+      "type": "gallery",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yurts-shaped_buildings_at_Chagan_Lake.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Yurts-shaped_buildings_at_Chagan_Lake.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edificações em formato de yurt mongol na orla do Lago Chagan",
+      "caption_pt": "Infraestrutura turística e cultural mongol junto às margens do Lago Chagan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JL-819-03",
+      "type": "gallery",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monument_for_Chagan_Lake-Songhua_River_canal,_Songyuan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Monument_for_Chagan_Lake-Songhua_River_canal%2C_Songyuan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Monumento do canal de adução Songhua–Chagan em Songyuan",
+      "caption_pt": "Marco da obra hidráulica de transposição hídrica que sustenta o volume do Lago Chagan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JL-819-04",
+      "type": "gallery",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_in_Chagan_Lake-2018-02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lotus_in_Chagan_Lake-2018-02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Área úmida e lótus no Lago Chagan no verão (referência de contraste sazonal)",
+      "caption_pt": "Paisagem de verão no Lago Chagan, contrastando com a planície congelada de fevereiro",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gojilin.gov.cn/",
@@ -96,12 +153,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Chagan Lake — Wikidata Q835789",
+      "url": "https://www.wikidata.org/wiki/Q835789",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). O acesso às áreas abertas do lago/observação costuma variar entre gratuito e ingressos de parques/transporte local (~0–150 CNY); proteger eletrônicos contra frio extremo."
+    "Campanha I Manchúria de Inverno (G3-B004). O acesso às áreas abertas do lago/observação costuma variar entre gratuito e ingressos de parques/transporte local (~0–150 CNY); proteger eletrônicos contra frio extremo.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 representativa do Lago Chagan (Wikidata Q835789). Temporada de pesca sob o gelo vai do fim de dezembro até o fim de fevereiro, condicionada à espessura do gelo e agenda diária das redes; fotos livres disponíveis no Commons são de primavera/verão (anotar contraste sazonal)."
   ],
   "active": true
 }

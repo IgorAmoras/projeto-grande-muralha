@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 130,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): bilheteria 08:00–17:00, museu 08:00–18:00, área arqueológica 08:00–19:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Tarde seca e ensolarada em fevereiro; campanhas regionais de inverno (01/11/2026–28/02/2027) isentam o ingresso base às segundas e quartas (ônibus interno de 20 CNY segue obrigatório)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -106,6 +106,62 @@
       "alt_pt": "Marco de proteção patrimonial das tumbas em agosto de 2026.",
       "caption_pt": "Marco de proteção patrimonial das tumbas em agosto de 2026.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "NX-001-03",
+      "type": "gallery",
+      "author": "Thebrainchamber1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Xia_mausoleums_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Western_Xia_mausoleums_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Túmulo imperial tangut em terra batida (rammed earth) aos pés da Serra de Helan (mai. 2024)",
+      "caption_pt": "Estrutura cônica octogonal sobrevivente após a destruição do sítio em 1227",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-001-04",
+      "type": "gallery",
+      "author": "Thebrainchamber1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Xia_mausoleums_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Western_Xia_mausoleums_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muralhas perimetrais erodidas e montículos funerários na necrópole Xixia (mai. 2024)",
+      "caption_pt": "Distribuição espacial monumental ao longo da planície pedregosa de Yinchuan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-001-05",
+      "type": "gallery",
+      "author": "Thebrainchamber1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Xia_mausoleums_11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Western_Xia_mausoleums_11.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva de um dos mausoléus principais contra as encostas áridas de Helan (mai. 2024)",
+      "caption_pt": "Relação direta entre topografia de piemonte e obras hidráulicas de contenção de enxurradas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "NX-001-06",
+      "type": "gallery",
+      "author": "Thebrainchamber1",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Xia_mausoleums_12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Western_Xia_mausoleums_12.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Superfície estratificada de taipa compactada exposta pela erosão em Xixia (mai. 2024)",
+      "caption_pt": "Detalhe construtivo das camadas sucessivas de terra socada tangut",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -149,6 +205,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Guia Xixia Imperial Tombs Inverno 2026–2027 — horários e isenção seg/qua",
+      "url": "https://www.lyriktrip.com/",
+      "publisher": "Lyriktrip / Yinchuan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

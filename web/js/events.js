@@ -11,6 +11,7 @@ function refreshActiveWorkspaceView(){
  else if(view==='logistica')drawLogisticsView()
 }
 function render(top=false){
+ haltGlobe();graphRenderNow=graphControl=null;globe.hover=''
  activeScenario()
  if(mapInstance){mapInstance.remove();mapInstance=null}
  if(modal.open)modal.close()
@@ -23,7 +24,8 @@ function render(top=false){
  if(page==='regioes'&&!Object.hasOwn(R,arg))arg=''
  if(page==='cidade'&&!Object.hasOwn(C,arg))page='explorar'
  if(page==='tema'&&!Object.hasOwn(T,arg))page='explorar'
- if(page==='mapa')state.ui.perspective='mapa'
+ if(page==='grafo')state.ui.perspective='grafo'
+ else if(page==='mapa')state.ui.perspective='mapa'
  else if(page==='logistica')state.ui.perspective='logistica'
  header()
  const pages={
@@ -81,25 +83,19 @@ document.addEventListener('click',ev=>{
    break
   }
   case 'toggleLeft':
+   if(window.innerWidth<1160&&!state.ui.leftOpen)state.ui.rightOpen=false
    state.ui.leftOpen=!state.ui.leftOpen;save()
-   $('#left-pane')?.classList.toggle('collapsed',!state.ui.leftOpen)
-   button.classList.toggle('active',state.ui.leftOpen)
-   button.textContent=state.ui.leftOpen?'◧ Ocultar filtros':'◧ Filtros'
-   setTimeout(()=>{if(state.ui.perspective==='grafo')drawGraph();mapInstance?.invalidateSize()},40)
+   render()
+   if(state.ui.leftOpen)$('#search')?.focus()
    return
   case 'toggleRight':
-   state.ui.rightOpen=!state.ui.rightOpen;save()
-   $('#right-pane')?.classList.toggle('collapsed',!state.ui.rightOpen)
-   button.classList.toggle('active',state.ui.rightOpen)
-   button.textContent=state.ui.rightOpen?'Ficha ◨':'◨ Ficha'
-   setTimeout(()=>{if(state.ui.perspective==='grafo')drawGraph();mapInstance?.invalidateSize()},40)
+   if(window.innerWidth<1160&&!state.ui.rightOpen)state.ui.leftOpen=false
+   state.ui.rightOpen=!state.ui.rightOpen;save();render()
+   if(state.ui.rightOpen&&window.innerWidth<=860)$('#right-pane')?.scrollIntoView({block:'start'})
    return
   case 'perspective':
    state.ui.perspective=id;save()
-   if(page!=='grafo'&&page!=='mapa'&&page!=='logistica')return go('grafo')
-   page='grafo'
-   render()
-   return
+   return go(id)
   case 'prev':case 'next':slide=(slide+(action==='next'?1:3))%4;break
   case 'reset':filters={};break
   case 'list':list=!list;break
@@ -139,14 +135,15 @@ document.addEventListener('click',ev=>{
   case 'regionGraph':filters={region:id};state.ui.perspective='grafo';globalGraph=true;save();return go('grafo')
   case 'regionResearch':return go('pesquisa/'+id)
   case 'pin':filters={q:id};graphId=id;state.ui.perspective='mapa';save();return go('mapa')
-  case 'syncMap':graphId=id;state.ui.perspective='mapa';save();return render()
+  case 'syncMap':graphId=id;state.ui.perspective='mapa';save();return go('mapa')
   case 'theme':filters={theme:id,...(arg&&Object.hasOwn(R,arg)?{region:arg}:{})};return go('explorar')
-  case 'filterRegion':filters.region=id;expandedClusters.clear();break
+  case 'filterRegion':filters.region=id;break
   case 'filterCity':filters.city=id;break
   case 'filterTheme':filters.theme=id;break
   case 'filterCityGo':filters={city:id};state.ui.perspective='grafo';save();return go('grafo')
   case 'filterThemeGo':filters={theme:id};state.ui.perspective='grafo';save();return go('grafo')
   case 'selectNode':
+   if($('#orbit'))return focusAtlas(id)
    graphId=id;pushGraphNav(id)
    state.ui.rightOpen=true;save()
    if($('#stage')){
@@ -157,16 +154,26 @@ document.addEventListener('click',ev=>{
     return
    }
    return go('grafo')
-  case 'expandCluster':expandedClusters.add(id);break
+
   case 'local':
    graphId=id;pushGraphNav(id);globalGraph=false;state.ui.globalGraph=false;depth=1;state.ui.perspective='grafo'
    if(page!=='grafo'){filters={};hideRejected=false;state.ui.hideRejected=false}
    save();return go('grafo')
   case 'global':
-   globalGraph=!globalGraph;state.ui.globalGraph=globalGraph;break
+   globalGraph=!globalGraph;state.ui.globalGraph=globalGraph;globe.page=0
+   save();render()
+   if(globalGraph)aimAt(graphId)
+   return
   case 'hide':
    hideRejected=!hideRejected;state.ui.hideRejected=hideRejected;break
-  case 'plus':case 'minus':case 'center':case 'fit':case 'graphBack':case 'graphForward':case 'collapseClusters':
+  case 'graphBack':case 'graphForward':{
+   const dest=stepGraphNav(action==='graphBack'?-1:1)
+   if(dest)focusAtlas(dest)
+   return
+  }
+  case 'tours':case 'tourPrev':case 'tourNext':case 'tourClose':
+  case 'openIndex':case 'randomPlace':case 'linkPrev':case 'linkNext':
+  case 'plus':case 'minus':case 'center':case 'fit':
    return graphControl?.(action)
   case 'discScore':discoverAction('score',id);break
   case 'discFlag':discoverAction('flag',id);break
@@ -231,12 +238,15 @@ document.addEventListener('change',async ev=>{
   case 'person':state.person=v;break
   case 'vote':editVote(id,v);toast(v?'Voto salvo neste navegador':'Voto removido');break
   case 'score':setRating(id,{score:v?Number(v):null});toast(v?`Nota ${v}/10 salva`:'Nota removida');break
-  case 'f':filters[id]=v;filters.more=$('#more')?.open;break
+  case 'f':
+   filters[id]=v;filters.more=$('#more')?.open
+   if($('#orbit')&&['region','city'].includes(id))return focusAtlas(v||'CN',false)
+   break
   case 'day':setPlanDay(id,v);break
   case 'council':councilFilter=v;break
   case 'focus':graphId=v;pushGraphNav(v);globalGraph=false;break
   case 'depth':depth=Number(v);globalGraph=false;state.ui.globalGraph=false;break
-  case 'groupBy':state.ui.groupBy=v;expandedClusters.clear();break
+  case 'groupBy':state.ui.groupBy=v;break
   case 'scenario':setActiveScenario(v);break
   case 'disc':
    if(id==='status')discoverState.statusFilter=v

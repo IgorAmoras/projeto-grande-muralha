@@ -28,7 +28,53 @@ with sync_playwright() as pw:
         # Entrada principal: Grafo de Conhecimento
         check('grafo')
         assert p.locator('#graph-canvas').count()==1
-        click('plus');click('fit')
+        p.wait_for_function('!!globe.mask')
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-globo.png')
+        def settled():
+            p.wait_for_function('!globe.flight && !globe.frame')
+        tags=p.locator('.atlas-tag')
+        assert 1<=tags.count()<=6
+        assert p.locator('#atlas-coverage').inner_text().split() == ['726','fichas','33','regiões','713','WGS84','2.687','fotografias']
+        assert p.evaluate("globeCode([104.21814,31.00308])==='SC'")
+        # Reset and rotation work offline and never uncover a dense layer.
+        p.locator('#graph-canvas').press('ArrowRight')
+        assert p.evaluate('globe.lon!==105')
+        click('fit');settled()
+        click('plus');settled()
+        assert p.evaluate('globe.zoom>1')
+        click('fit');settled()
+        if w==1366:
+            click('tours')
+            assert p.locator('[data-tour]').count()==7
+            p.locator('[data-tour="0"]').click();settled()
+            assert p.evaluate('graphId')=='HA-007'
+            click('tourNext');settled()
+            assert p.evaluate('graphId')=='BJ-003'
+            p.screenshot(path=f'{gettempdir()}/gw-{w}-voo.png')
+            click('tourPrev');settled()
+            click('tourClose');settled()
+            assert p.locator('.tour-stop').count()==0
+        tags.first.click();settled()
+        assert p.locator('#info h2').count()
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-regiao3d.png')
+        click('openIndex')
+        p.locator('[data-field="indexMode"]').select_option('none')
+        p.fill('#atlas-query','SC-001')
+        p.locator('#index-list [data-id="SC-001"]').click()
+        settled()
+        assert 'Sanxingdui' in p.inner_text('#info')
+        assert 'Esforço estimado' in p.inner_text('#info')
+        assert 'Reserva' in p.inner_text('#info')
+        click('global')
+        assert 1<p.locator('.link-card').count()<=7
+        check('conexoes')
+        p.screenshot(path=f'{gettempdir()}/gw-{w}-rede.png')
+        click('global')
+        click('fit');settled()
+        click('randomPlace');settled()
+        assert p.evaluate("!!X[graphId] && graphId!=='SC-001'")
+        click('graphBack');settled()
+        assert p.evaluate('graphId')=='SC-001'
         # Alternar para perspectivas sincronizadas (Mapa e Logística)
         p.locator('[data-do="perspective"][data-id="mapa"]').click()
         p.wait_for_timeout(400)
@@ -47,7 +93,7 @@ with sync_playwright() as pw:
         # Catálogo e ficha completa
         visit('explorar')
         records=json.loads(p.locator('#data').text_content())['experiences']
-        assert p.locator('.card').count()==len(records)>=50
+        assert p.locator('.card').count()==len(records)==726
         p.fill('#search','三星堆')
         assert p.locator('[data-field="vote:SC-001"]').count()==1
         p.locator('[data-field="vote:SC-001"]').select_option('approved')

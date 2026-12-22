@@ -11,8 +11,8 @@ let state={
  budget:trip.budget,
  rates:trip.rates,
  ui:{
-  leftOpen:true,
-  rightOpen:true,
+  leftOpen:false,
+  rightOpen:false,
   perspective:'grafo',
   groupBy:'region',
   layers:{regions:true,cities:true,experiences:true,events:true,themes:true,clusters:true,scenario:true},
@@ -27,8 +27,8 @@ try{
   const savedUi=saved.ui&&typeof saved.ui==='object'?saved.ui:{}
   Object.assign(state,saved)
   state.ui={
-   leftOpen:savedUi.leftOpen??true,
-   rightOpen:savedUi.rightOpen??true,
+   leftOpen:savedUi.leftOpen??false,
+   rightOpen:savedUi.rightOpen??false,
    perspective:savedUi.perspective||'grafo',
    groupBy:savedUi.groupBy||'region',
    layers:{regions:true,cities:true,experiences:true,events:true,themes:true,clusters:true,scenario:true,...(savedUi.layers||{})},
@@ -260,9 +260,9 @@ for(const [k,c] of Object.entries(state.changes)){
  if(equal(original[k]||null,c.after))delete state.changes[k]
  else if(!equal(original[k]||null,c.before))toast('Há votos locais em conflito com a nova base. Exporte e revise.')
 }
-let filters={}, list=false, slide=0, page, arg, graphId='SC-001', depth=1, globalGraph=state.ui.globalGraph, hideRejected=state.ui.hideRejected, researchFilter='event', councilFilter='', mapInstance
-const graphNav={stack:['SC-001'],index:0}
-const graphCamera={tx:null,ty:null,z:null,modeKey:null,positions:{}}
+let filters={}, list=false, slide=0, page, arg, graphId='CN', depth=1, globalGraph=state.ui.globalGraph, hideRejected=state.ui.hideRejected, researchFilter='event', councilFilter='', mapInstance
+const graphNav={stack:['CN'],index:0}
+
 function pushGraphNav(id){
  if(!id)return
  if(graphNav.stack[graphNav.index]===id)return

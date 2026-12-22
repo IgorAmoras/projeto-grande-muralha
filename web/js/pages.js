@@ -110,6 +110,7 @@ function detail(e){
  <p>Acesso de estrangeiros · <b>${foreignAccess[v.foreign_visitor_access]}</b></p>
  <p>Base sugerida · ${esc(C[e.base_city_id]?.name||'A definir')}<br>${hasGeo(e)?`Referência WGS84 · ${coords.latitude}, ${coords.longitude}`:'Localização WGS84 a verificar'}</p>
  <p>Visita em horas · mínima ${h.minimum??'—'} / sugerida ${h.recommended??'—'} / aprofundada ${h.deep_dive??'—'}<br>Deslocamento · ${e.time_hours.travel??'—'} h &nbsp; Espera · ${e.time_hours.waiting??'—'} h &nbsp; Total · ${e.time_hours.total??'—'} h</p>
+ ${effortDisplay(e)}
  <p>Custo · ${c.minimum==null&&c.maximum==null?'A pesquisar':c.currency+' '+(c.minimum??'—')+' a '+(c.maximum??'—')+' · '+date(c.verified_at)}</p>
  ${[...e.notes,...v.seasonality].map(x=>'<p class="gold">'+esc(x)+'</p>').join('')}
  <h2>Conexões</h2>${chips([e.parent_id,...children].filter(Boolean))}

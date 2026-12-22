@@ -1,5 +1,3 @@
-const colors={País:'#e34f39',Região:'#e0b464',Cidade:'#76bfa8',Experiência:'#e5dfd5',Evento:'#ff886d',Tema:'#8aaed0',Conjunto:'#bc96ce',Itinerário:'#d59a7a',Agrupamento:'#d5b479'}
-const NODE_SHAPES={País:'seal',Região:'double-circle',Cidade:'square',Experiência:'circle',Evento:'star',Tema:'hex',Conjunto:'dashed-circle',Itinerário:'flag',Agrupamento:'cluster'}
 const graphNodes=()=>[
  {id:'CN',label:'China',zh:'中国',type:'País'},
  ...D.regions.map(r=>({id:r.id,label:r.name,zh:r.zh,type:'Região',cover:r.cover})),
@@ -9,7 +7,6 @@ const graphNodes=()=>[
  ...D.itineraries.map(g=>({id:g.id,label:g.name,type:'Itinerário'})),
  ...E.map(e=>({id:e.id,label:e.name.pt,zh:e.name.zh,type:e.entity_type==='event'?'Evento':'Experiência',region_id:e.region_id,city_id:e.city_id}))
 ]
-let expandedClusters=new Set()
 let graphControl, graphRenderNow
 function buildGraphModel(){
  const baseNodes=index(graphNodes()), allEdges=[]
@@ -67,673 +64,341 @@ function buildGraphModel(){
  const edges=allEdges.filter(e=>nodeVisible(e.a)&&nodeVisible(e.b))
  return {nodes:baseNodes,edges,chosen,allowed}
 }
-function computeGroupedGraph(model){
- const {nodes,edges,chosen}=model
- const gMode=state.ui.groupBy
- if(!globalGraph||gMode==='none'||chosen.length<=45){
-  return null
- }
- const clustersMap={}, expToCluster={}
- for(const e of chosen){
-  let key, label, zh='', cover=e.id, kindLabel='Região'
-  if(gMode==='region'){
-   const reg=R[e.region_id]
-   key='CL:R:'+e.region_id; label=reg.name; zh=reg.zh; cover=reg.cover; kindLabel='Região'
-  }else if(gMode==='city'){
-   const cId=e.city_id||('r:'+e.region_id)
-   const cit=C[e.city_id]
-   key='CL:C:'+cId; label=cit?cit.name:R[e.region_id].name; zh=cit?.zh||''; kindLabel='Localidade'
-  }else{
-   const tId=e.categories[0]
-   key='CL:T:'+tId; label=T[tId]||tId; kindLabel='Tema principal'
-  }
-  if(expandedClusters.has(key))continue
-  if(!clustersMap[key])clustersMap[key]={id:key,label,zh,type:'Agrupamento',kindLabel,cover,members:[],region_id:e.region_id}
-  clustersMap[key].members.push(e.id)
-  expToCluster[e.id]=key
- }
- const groupedNodes={...nodes,...clustersMap}
- const dedup=new Map(), groupedEdges=[]
- // Em visão macro agrupada, priorizar conexões entre os agrupamentos (ocultando nós auxiliares/cidades não expandidas até abrir o cluster).
- const isMacroVisible=k=>{
-  if(k==='CN'||clustersMap[k])return true
-  const n=groupedNodes[k];if(!n)return false
-  if(n.type==='Experiência'||n.type==='Evento'||n.type==='Itinerário')return true
-  if(n.type==='Cidade')return expandedClusters.has('CL:R:'+n.region_id)
-  if(n.type==='Região')return expandedClusters.has('CL:R:'+k)
-  return false
- }
- for(const ed of edges){
-  const mapNode=id=>expToCluster[id]||(gMode==='region'&&clustersMap['CL:R:'+id]?'CL:R:'+id:id)
-  const a=mapNode(ed.a)
-  const b=mapNode(ed.b)
-  if(a===b||!isMacroVisible(a)||!isMacroVisible(b))continue
-  const k=a<b?`${a}|${b}|${ed.family}`:`${b}|${a}|${ed.family}`
-  if(!dedup.has(k)){
-   const item={a,b,family:ed.family,kindLabel:ed.kindLabel,note:ed.note,weight:1}
-   dedup.set(k,item);groupedEdges.push(item)
-  }else{
-   const prev=dedup.get(k);prev.weight++
-   if(ed.note&&!prev.note)prev.note=ed.note
+// A bounded view of the network. Traversal never allocates a full force layout.
+function neighborhood(edges,center,limit){
+ const adj=new Map()
+ for(const edge of edges){
+  for(const [from,to] of [[edge.a,edge.b],[edge.b,edge.a]]){
+   if(!adj.has(from))adj.set(from,[])
+   adj.get(from).push({to,edge})
   }
  }
- return {nodes:groupedNodes,edges:groupedEdges,expToCluster,clusters:clustersMap}
+ const seen=new Set([center]),links=[]
+ let queue=[center]
+ for(let level=1;level<=limit;level++){
+  const next=[]
+  for(const from of queue){
+   for(const {to,edge} of adj.get(from)||[]){
+    if(seen.has(to))continue
+    seen.add(to);links.push({id:to,from,edge,level});next.push(to)
+   }
+  }
+  queue=next
+ }
+ return links
 }
-function layoutNodes(ids,edges,nodes,isLocal,focusId){
- const positions={}
- // Seed determinístico por região (baseado em média geográfica quando existir, senão espiral áurea).
- const regCenters={CN:[0,0]}
- const regList=D.regions
- regList.forEach((r,idx)=>{
-  const pts=E.filter(e=>e.region_id===r.id&&hasGeo(e))
-  if(pts.length){
-   const avgLat=pts.reduce((s,e)=>s+e.coordinates.latitude,0)/pts.length
-   const avgLon=pts.reduce((s,e)=>s+e.coordinates.longitude,0)/pts.length
-   regCenters[r.id]=[(avgLon-108)*58,-(avgLat-33)*66]
-  }else{
-   const ang=idx*2.39996, rad=240+Math.sqrt(idx+1)*135
-   regCenters[r.id]=[Math.cos(ang)*rad,Math.sin(ang)*rad]
+function regionIndex(rows){
+ const regions=new Map()
+ for(const e of rows){
+  if(!regions.has(e.region_id))regions.set(e.region_id,[])
+  regions.get(e.region_id).push(e)
+ }
+ return regions
+}
+function graphPage(){return exploreWorkspace('grafo')}
+function deckMarkup(){
+ return `${globalGraph?btn('tours','Sobrevoos','','tours'):''}
+    ${btn('randomPlace','✧ &nbsp;Surpreenda-me','','shuffle')}
+    <span id="orbit-caption"></span>
+    <span id="orbit-pages"></span>`
+}
+function graphStage(){
+ return `<div id="orbit" class="${globalGraph?'':'local-orbit'}">
+  <canvas id="graph-canvas" tabindex="0" aria-label="Globo terrestre. Arraste ou use setas para girar, + e − para zoom e 0 para voltar à China."></canvas>
+  <div class="orbit-head">
+   <div id="orbit-title"></div>
+   <div class="orbit-actions">
+    ${btn('openIndex','Índice','','index-btn')}
+    ${btn('global',globalGraph?'Conexões ↗':'Globo 3D ↗','','mode-btn')}
+   </div>
+  </div>
+  <div id="orbit-labels"></div>
+  <div id="atlas-coverage" aria-label="Cobertura do catálogo"></div>
+  <div class="orbit-zoom" ${globalGraph?'':'hidden'}>
+    <button data-do="plus" aria-label="Aproximar">+</button>
+    <button data-do="minus" aria-label="Afastar">−</button>
+    <button data-do="center" aria-label="Centralizar seleção" title="Centralizar seleção">⌖</button>
+    <button data-do="fit" aria-label="Enquadrar a China" title="Enquadrar a China">⤢</button>
+  </div>
+  <div class="orbit-bottom">
+   <div class="flight-deck"></div>
+   <div class="orbit-foot"><span id="orbit-hint"></span><span>Natural Earth · 1:10m</span></div>
+  </div>
+ </div>`
+}
+function openAtlasIndex(chosen){
+ const byRegion=regionIndex(chosen)
+ const modes={region:'Regiões',city:'Cidades',theme:'Temas',none:'Fichas'}
+ const rows={
+  region:[...byRegion.keys()].map(k=>[k,R[k].name,R[k].zh,byRegion.get(k).length+' fichas']),
+  city:D.cities.filter(c=>chosen.some(e=>e.city_id===c.id)).map(c=>[c.id,c.name,c.zh,R[c.region_id].name]),
+  theme:Object.entries(T).filter(([k])=>chosen.some(e=>e.categories.includes(k))).map(([k,v])=>[k,v,'','Tema']),
+  none:chosen.map(e=>[e.id,e.name.pt,e.name.zh,R[e.region_id].name,e.name.pinyin,e.name.en])
+ }
+ modal.innerHTML=`<div class="atlas-index">
+  <div class="heading"><h2>Índice do atlas</h2>${btn('close','Fechar ×')}</div>
+  <div class="row">${sel('indexMode',modes,state.ui.groupBy,'Categoria do índice')}
+  <input type="search" id="atlas-query" placeholder="Buscar por nome ou ID" aria-label="Buscar no índice"></div>
+  <p class="meta" id="index-status"></p><div id="index-list"></div>
+ </div>`
+ const query=$('#atlas-query'),mode=$('[data-field="indexMode"]')
+ function search(){
+  const list=rows[mode.value].filter(r=>norm(r.join(' ')).includes(norm(query.value)))
+  $('#index-status').textContent=list.length+' resultados nos filtros atuais'
+  $('#index-list').innerHTML=list.map(([id,title,zh,subtitle])=>btn('selectNode',
+    `<span>${esc(title)} <i lang="zh">${esc(zh)}</i></span><span>${esc(subtitle)} ↗</span>`,id)).join('')
+ }
+ mode.onchange=ev=>{ev.stopPropagation();state.ui.groupBy=mode.value;save();search()}
+ query.oninput=search;search();modal.showModal();query.focus()
+}
+function graphDetails(id,nodes,chosen,links){
+ const info=$('#info')
+ if(!info)return
+ const n=nodes[id]
+ if(!chosen.length){info.innerHTML='<p>Nenhum resultado para estes filtros.</p>';return}
+ if(id==='CN')info.innerHTML=atlasOverview(chosen)
+ else if(X[id])info.innerHTML=contextualExperiencePanel(X[id])
+ else if(R[id])info.innerHTML=contextualRegionPanel(R[id],chosen)
+ else if(C[id])info.innerHTML=contextualCityPanel(C[id],chosen)
+ else if(T[id])info.innerHTML=contextualThemePanel(id,T[id],chosen)
+ else info.innerHTML=`<small>${esc(n?.type)}</small><h2>${esc(n?.label)}</h2>
+    <p>Explore as ligações desta seleção.</p><div class="mini-list">${links.filter(l=>l.level===1).map(l=>btn('selectNode',esc(nodes[l.id]?.label),l.id,'chip')).join('')}</div>`
+}
+function focusAtlas(id,show=true){
+ if(!id)return
+ if(modal.open)modal.close()
+ graphId=id;pushGraphNav(id);globe.page=0
+ if(show)state.ui.rightOpen=true
+ if(window.innerWidth<1160)state.ui.leftOpen=false
+ save()
+ if(!$('#stage')){state.ui.perspective='grafo';return go('grafo')}
+ render()
+ if(state.ui.perspective==='grafo'&&globalGraph){
+  if(flightTour&&hasGeo(X[id]))moveGlobe(X[id].coordinates.longitude,X[id].coordinates.latitude,2.35)
+  else aimAt(id)
+ }
+ if(!flightTour&&show&&$('#right-pane')&&window.innerWidth<=860)
+  $('#right-pane').scrollIntoView({block:'start'})
+}
+function globeLabels(w,h,regions,current){
+ const {cx,cy,r}=globeGeometry(w,h)
+ const project=sphere(globe.lon,globe.lat).project
+ const compact=w<620, lanes=h<544||compact?2:3
+ const width=compact?Math.min(112,w*.32):Math.min(170,w*.218)
+ const pad=compact?10:Math.max(24,w*.035)
+ const candidates=[]
+ const selected=X[graphId]
+ // Opening a region reveals real points. Unlocated fichas keep a region label only.
+ if(current&&globe.zoom>=1.75&&regions.has(current)){
+  for(const e of regions.get(current)){
+   if(hasGeo(e))candidates.push({id:e.id,title:e.name.pt,sub:e.id+' · WGS84',ll:[e.coordinates.longitude,e.coordinates.latitude],weight:e.id===graphId?100:5})
   }
+ }
+ for(const [id,rows] of regions){
+  if(!anchors[id])continue
+  const exact=candidates.some(e=>e.id===graphId)
+  if(current===id&&exact)continue
+  const preferred=['SC','HL','XJ','BJ','HK','YN'].includes(id)
+  candidates.push({id,title:R[id].name,sub:rows.length+(rows.length===1?' ficha':' fichas'),ll:anchors[id],
+   weight:id===current?90:preferred?3:1})
+ }
+ const points=candidates.map(p=>{
+  const [u,v,z]=project(...p.ll)
+  return {...p,x:cx+r*u,y:cy+r*v,z}
+ }).filter(p=>p.z>.12&&p.x>12&&p.x<w-12&&p.y>68&&p.y<h-75)
+ points.sort((a,b)=>b.weight-a.weight||b.z-a.z)
+ const chosenPins=[],gap=compact?34:44
+ for(const p of points){
+  if(chosenPins.some(q=>Math.hypot(q.x-p.x,q.y-p.y)<gap))continue
+  chosenPins.push(p)
+  if(chosenPins.length===lanes*2)break
+ }
+ chosenPins.sort((a,b)=>a.x-b.x)
+ const split=clampGlobe(chosenPins.filter(p=>p.x<cx).length,chosenPins.length-lanes,lanes)
+ let paths='',labels=''
+ for(const side of [0,1]){
+  const column=(side?chosenPins.slice(split):chosenPins.slice(0,split)).sort((a,b)=>a.y-b.y)
+  column.forEach((p,i)=>{
+   const left=side?w-width-pad:pad
+   const top=compact?104:Math.max(162,h*.275),bottom=h-(compact?92:146)
+   const y=column.length===1?clampGlobe(p.y,top,bottom):top+(bottom-top)*i/(column.length-1)
+   const start=side?left:left+width,mid=(p.x+start)/2
+   const active=p.id===graphId||p.id===current&&!hasGeo(selected)
+   const ink=active?'#ffca77':'#b5e2ce'
+   paths+=`<path stroke="${ink}" opacity=".78" fill="none" d="M${start},${y} C${mid},${y} ${mid},${p.y} ${p.x},${p.y}"/>
+    <path fill="${ink}" stroke="#173c3e" stroke-width="1.5" d="M${p.x},${p.y-6}l5,6 -5,6 -5,-6Z"/>`
+   labels+=`<button class="atlas-tag ${active?'chosen-tag':''}" style="left:${left}px;top:${y}px;width:${width}px"
+    title="${esc(p.title)}" data-do="selectNode" data-id="${esc(p.id)}"><strong>${esc(p.title)}</strong><span>${esc(p.sub)}</span></button>`
+  })
+ }
+ return `<svg width="${w}" height="${h}" aria-hidden="true">${paths}</svg>${labels}`
+}
+function networkLabels(w,h,links,nodes){
+ const compact=w<660||h<540,limit=compact?4:6
+ const pages=Math.max(1,Math.ceil(links.length/limit))
+ globe.page=clampGlobe(globe.page,0,pages-1)
+ $('#orbit-pages').innerHTML=pages===1?'':btn('linkPrev','‹')+` ${globe.page+1} / ${pages} `+btn('linkNext','›')
+ const width=Math.min(222,w*(compact ? .445 : .282))
+ const center=[w*.5,h*.49],offset=compact ? .26 : .325
+ let paths='',labels=''
+ function card(id,x,y,sub,color,tip='',primary=false){
+  const n=nodes[id]
+  return `<button data-do="${primary?'toggleRight':'selectNode'}" data-id="${esc(id)}" title="${esc(tip||n.label)}"
+   class="link-card ${primary?'core-card':''}" style="left:${x}px;top:${y}px;width:${width}px;--ink:${color}">
+   <span>${esc(sub)}</span><strong>${isFavorite(id)?'★ ':''}${esc(n.label)}</strong></button>`
+ }
+ links.slice(globe.page*limit,(globe.page+1)*limit).forEach(({id,edge,level,from},i)=>{
+  const x=center[0]+w*offset*(i%2?1:-1)
+  const y=center[1]+(compact?(i<2?-1:1)*Math.max(80,h*.225):(Math.floor(i/2)-1)*h*.255)
+  const fam=REL_FAMILY_META[edge.family]||REL_FAMILY_META.editorial
+  const detail=level>1?'Via '+nodes[from]?.label:edge.kindLabel
+  const tip=[detail,nodes[id].label,edge.note].filter(Boolean).join(' · ')
+  paths+=`<path stroke="${fam.color}" fill="none" stroke-width="1.6" stroke-dasharray="${level>1?'5 6':fam.dash.join(' ')||'none'}" d="M${center.join(' ')} C${center[0]+(x-center[0])*.48} ${center[1]} ${(x+center[0])/2} ${y} ${x} ${y}"/>`
+  labels+=card(id,x,y,detail,fam.color,tip)
  })
- if(isLocal){
-  positions[focusId]=[0,0]
-  const adj=new Map(ids.map(k=>[k,[]]))
-  edges.forEach(ed=>{if(adj.has(ed.a)&&adj.has(ed.b)){adj.get(ed.a).push({to:ed.b,ed});adj.get(ed.b).push({to:ed.a,ed})}})
-  const ring1=(adj.get(focusId)||[]).filter((x,i,arr)=>arr.findIndex(y=>y.to===x.to)===i)
-  const aux1=ring1.filter(x=>['Tema','Conjunto'].includes(nodes[x.to]?.type))
-  const core1=ring1.filter(x=>!['Tema','Conjunto'].includes(nodes[x.to]?.type))
-  const rCore=Math.max(210,core1.length*28), rAux=rCore+120
-  core1.forEach((x,i)=>{
-   const ang=(i/Math.max(1,core1.length))*Math.PI*2-Math.PI/2
-   positions[x.to]=[Math.cos(ang)*rCore,Math.sin(ang)*rCore]
-  })
-  aux1.forEach((x,i)=>{
-   const ang=(i/Math.max(1,aux1.length))*Math.PI*2-Math.PI/4
-   positions[x.to]=[Math.cos(ang)*rAux,Math.sin(ang)*rAux]
-  })
-  // Demais níveis (profundidade 2–3).
-  const placed=new Set(Object.keys(positions))
-  let ringIdx=0
-  for(const k of ids){
-   if(placed.has(k))continue
-   const nb=(adj.get(k)||[]).find(x=>placed.has(x.to))
-   const base=nb?positions[nb.to]:[0,0]
-   const ang=Math.atan2(base[1],base[0])+(ringIdx%5-2)*0.34
-   const dist=165+Math.floor(ringIdx/5)*55
-   positions[k]=[base[0]+Math.cos(ang)*dist,base[1]+Math.sin(ang)*dist]
-   placed.add(k);ringIdx++
-  }
- }else{
-  const regCounters={}, themeCount=Object.keys(T).length
-  let tIdx=0, clIdx=0
-  const maxR=Math.max(...Object.values(regCenters).map(([x,y])=>Math.hypot(x,y)),650)
-  ids.forEach((k,i)=>{
-   if(graphCamera.positions[k]){positions[k]=[...graphCamera.positions[k]];return}
-   const n=nodes[k]
-   if(k==='CN'){positions[k]=[0,0];return}
-   if(n.type==='Região'){const c=regCenters[k]||[0,0];positions[k]=[c[0],c[1]];return}
-   if(n.type==='Agrupamento'){
-    if(k.startsWith('CL:R:')){const c=regCenters[n.region_id]||[0,0];positions[k]=[c[0],c[1]];return}
-    if(k.startsWith('CL:C:')){
-     const c=regCenters[n.region_id]||[0,0], idx=(regCounters[n.region_id]=(regCounters[n.region_id]||0)+1)
-     const ang=idx*2.39996, rad=70+Math.sqrt(idx)*42
-     positions[k]=[c[0]+Math.cos(ang)*rad,c[1]+Math.sin(ang)*rad];return
-    }
-    const ang=i*2.39996, rad=160+Math.sqrt(i+1)*85
-    positions[k]=[Math.cos(ang)*rad,Math.sin(ang)*rad];return
-   }
-   if(n.type==='Tema'){
-    const ang=(tIdx++/Math.max(1,themeCount))*Math.PI*2, rad=maxR+260
-    positions[k]=[Math.cos(ang)*rad,Math.sin(ang)*rad];return
-   }
-   if(n.type==='Conjunto'||n.type==='Itinerário'){
-    const ang=(clIdx++)*2.39996, rad=maxR+390
-    positions[k]=[Math.cos(ang)*rad,Math.sin(ang)*rad];return
-   }
-   const regId=n.region_id||(X[k]?.region_id)||'SC'
-   const center=regCenters[regId]||[0,0]
-   const idx=(regCounters[regId]=(regCounters[regId]||0)+1)
-   const ang=idx*2.39996, rad=58+Math.sqrt(idx)*40
-   positions[k]=[center[0]+Math.cos(ang)*rad,center[1]+Math.sin(ang)*rad]
-  })
-  // Relaxação espacial rápida O(N) por grade para evitar sobreposição mesmo em 1.200+ nós.
-  const minDist=ids.length>300?52:68, cellSize=minDist
-  for(let iter=0;iter<10;iter++){
-   const grid=new Map()
-   for(const k of ids){
-    const [x,y]=positions[k], gx=Math.floor(x/cellSize), gy=Math.floor(y/cellSize), gk=gx+','+gy
-    if(!grid.has(gk))grid.set(gk,[])
-    grid.get(gk).push(k)
-   }
-   for(const k of ids){
-    if(graphCamera.positions[k]||k==='CN')continue
-    const p=positions[k], gx=Math.floor(p[0]/cellSize), gy=Math.floor(p[1]/cellSize)
-    let fx=0, fy=0
-    for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++){
-     const cell=grid.get((gx+dx)+','+(gy+dy))
-     if(!cell)continue
-     for(const o of cell){
-      if(o===k)continue
-      const q=positions[o], vx=p[0]-q[0], vy=p[1]-q[1], d=Math.hypot(vx,vy)||0.1
-      if(d<minDist){
-       const push=(minDist-d)/minDist*0.42
-       fx+=(vx/d)*push*minDist;fy+=(vy/d)*push*minDist
-      }
-     }
-    }
-    p[0]+=fx;p[1]+=fy
-   }
-  }
- }
- return positions
-}
-function drawStar(ctx,x,y,outerR,innerR,points=8){
- ctx.beginPath()
- for(let i=0;i<points*2;i++){
-  const r=i%2?innerR:outerR, a=(i*Math.PI)/points-Math.PI/2
-  if(i===0)ctx.moveTo(x+Math.cos(a)*r,y+Math.sin(a)*r)
-  else ctx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r)
- }
- ctx.closePath()
-}
-function drawPolygon(ctx,x,y,r,sides,rot=0){
- ctx.beginPath()
- for(let i=0;i<sides;i++){
-  const a=rot+(i*Math.PI*2)/sides
-  if(i===0)ctx.moveTo(x+Math.cos(a)*r,y+Math.sin(a)*r)
-  else ctx.lineTo(x+Math.cos(a)*r,y+Math.sin(a)*r)
- }
- ctx.closePath()
-}
-function edgeControlPoint(ax,ay,bx,by,curve){
- if(!curve)return [(ax+bx)/2,(ay+by)/2]
- const mx=(ax+bx)/2, my=(ay+by)/2, dx=bx-ax, dy=by-ay, len=Math.hypot(dx,dy)||1
- return [mx-(dy/len)*(len*curve), my+(dx/len)*(len*curve)]
-}
-function distToEdge(px,py,ax,ay,bx,by,curve){
- if(!curve){
-  const vx=bx-ax, vy=by-ay, len2=vx*vx+vy*vy
-  if(!len2)return Math.hypot(px-ax,py-ay)
-  const t=Math.max(0,Math.min(1,((px-ax)*vx+(py-ay)*vy)/len2))
-  return Math.hypot(px-(ax+t*vx),py-(ay+t*vy))
- }
- const [cx,cy]=edgeControlPoint(ax,ay,bx,by,curve)
- let best=Infinity
- for(let i=0;i<=12;i++){
-  const t=i/12, u=1-t
-  const x=u*u*ax+2*u*t*cx+t*t*bx, y=u*u*ay+2*u*t*cy+t*t*by
-  const d=Math.hypot(px-x,py-y)
-  if(d<best)best=d
- }
- return best
-}
-function graphPage(){
- return exploreWorkspace('grafo')
+ return `<svg width="${w}" height="${h}" aria-hidden="true">${paths}</svg>`+labels+card(graphId,...center,nodes[graphId].type+' · Ficha','#f7cf8a','Alternar ficha',true)
 }
 function drawGraph(){
- const model=buildGraphModel()
- const grouped=!globalGraph?null:computeGroupedGraph(model)
- const nodes=grouped?grouped.nodes:model.nodes
- const edges=grouped?grouped.edges:model.edges
- const chosen=model.chosen
- const infoEl=$('#info')
- if(!chosen.length){
-  if(infoEl)infoEl.innerHTML='<p class="meta">Nenhum resultado com esses filtros. Limpe os filtros no painel lateral.</p>'
-  const svgGroup=$('#graph g');if(svgGroup)svgGroup.innerHTML=''
-  graphControl=null;return
- }
- const neighborsOf=k=>edges.filter(e=>e.a===k||e.b===k).map(e=>e.a===k?e.b:e.a)
- if(!nodes[graphId]||(X[graphId]&&!model.allowed.has(graphId)))graphId=chosen[0].id
- let focusKey=graphId
- if(grouped&&grouped.expToCluster[graphId])focusKey=grouped.expToCluster[graphId]
- if(!globalGraph&&!neighborsOf(focusKey).length&&!nodes[focusKey]){
-  focusKey=graphId=chosen[0].id
- }
- const show=new Set([focusKey])
- if(globalGraph){
-  edges.forEach(e=>{show.add(e.a);show.add(e.b)})
-  chosen.forEach(e=>{const k=grouped?.expToCluster[e.id]||e.id;if(nodes[k])show.add(k)})
+ const canvas=$('#graph-canvas')
+ if(!canvas)return
+ haltGlobe()
+ const model=buildGraphModel(),{nodes,chosen,edges}=model
+ const regions=regionIndex(chosen),count=chosen.length
+ const deck=$('.flight-deck')
+ deck.innerHTML=deckMarkup()
+ if(flightTour&&(!globalGraph||flightTour.ids[flightTour.at]!==graphId||!flightTour.ids.every(id=>model.allowed.has(id))))flightTour=null
+ if(!nodes[graphId]||(X[graphId]&&!model.allowed.has(graphId))||(R[graphId]&&!regions.has(graphId)))graphId='CN'
+ if(count===1&&graphId==='CN')graphId=chosen[0].id
+ const current=X[graphId]?.region_id||C[graphId]?.region_id||(R[graphId]?graphId:filters.region)
+ const links=neighborhood(edges,graphId,depth)
+ // Show the name of the connected theme only once.
+ for(const link of links)if(T[link.id]&&link.edge.kindLabel.startsWith('Tema:'))
+  link.edge={...link.edge,kindLabel:'Tema'}
+ graphDetails(graphId,nodes,chosen,links)
+ const n=nodes[graphId],mapped=chosen.filter(hasGeo)
+ const coverage=$('#atlas-coverage')
+ coverage.hidden=!globalGraph||graphId!=='CN'
+ coverage.innerHTML=atlasCoverage(chosen)
+ $('#graph-stats').textContent=count+' de '+E.length+' fichas · '+regions.size+' regiões'
+ $('#orbit-title').innerHTML=`<small>${globalGraph?(X[graphId]&&!hasGeo(X[graphId])?'Localização regional':'Atlas geográfico'):'Grafo de conhecimento'}</small>
+ <h2>${esc(globalGraph?R[current]?.name||'China':n.label)} <i lang="zh">${esc(globalGraph?R[current]?.zh||'中国':n.zh)}</i></h2>`
+ $('#orbit-caption').textContent=globalGraph?
+   (X[graphId]?(hasGeo(X[graphId])?'WGS84 · ':'Só região · ')+n.label:
+   graphId!=='CN'&&!R[graphId]?n.label:current?(regions.get(current)||[]).length+' fichas em '+R[current].name:
+   mapped.length+' com coordenadas · '+(count-mapped.length)+' sem coordenadas'):
+   links.length+' conexões · '+depth+(depth===1?' nível':' níveis')
+ $('#orbit-hint').textContent=globalGraph?'Arraste para girar · Role para aproximar':'Escolha uma conexão para avançar'
+ if(flightTour){
+  deck.innerHTML=tourControls(flightTour)
+  $('#orbit-hint').textContent='Conexão temática · sem indicação de trajeto'
  }else{
-  for(let i=0;i<depth;i++)for(const k of [...show])neighborsOf(k).forEach(n=>show.add(n))
+  const pick=deck.querySelector('.shuffle')
+  pick.disabled=!count
  }
- const visible=edges.filter(e=>show.has(e.a)&&show.has(e.b))
- const ids=[...show]
- const positions=layoutNodes(ids,visible,nodes,!globalGraph,focusKey)
- // Atualiza texto de resumo no painel lateral se houver.
- const statEl=$('#graph-stats')
- if(statEl)statEl.textContent=`${chosen.length} experiências · ${ids.length} nós visíveis · ${visible.length} conexões`
- // Atualiza painel de ficha contextual (#info).
- function updateInfo(selectedKey=focusKey){
-  if(!infoEl)return
-  const n=nodes[selectedKey]
-  if(!n){infoEl.innerHTML='';return}
-  if(X[n.id]){
-   infoEl.innerHTML=contextualExperiencePanel(X[n.id],neighborsOf(selectedKey),nodes)
-  }else if(n.type==='Agrupamento'){
-   infoEl.innerHTML=contextualClusterPanel(n,nodes)
-  }else if(R[n.id]){
-   infoEl.innerHTML=contextualRegionPanel(R[n.id])
-  }else if(C[n.id]){
-   infoEl.innerHTML=contextualCityPanel(C[n.id])
-  }else if(T[n.id]){
-   infoEl.innerHTML=contextualThemePanel(n.id,T[n.id])
-  }else{
-   infoEl.innerHTML=`<small>${esc(n.type)}</small><h3>${esc(n.label)}</h3><div class="row">${btn('local','Explorar conexões',n.id,'primary')}</div><p>${[...new Set(neighborsOf(selectedKey))].slice(0,24).map(k=>nodes[k]?btn('selectNode',esc(nodes[k].label),k,'chip'):'').join(' ')}</p>`
-  }
- }
- // Fallback leve para testes Node VM sem Canvas 2D.
- const canvas=$('#graph-canvas'), svg=$('#graph'), svgGroup=$('#graph g')
- if(!canvas||typeof canvas.getContext!=='function'){
-  if(svgGroup){
-   const near=neighborsOf(focusKey)
-   svgGroup.innerHTML=visible.map(({a,b,note})=>`<path d="M${positions[a]}L${positions[b]}"><title>${esc(note||'Estrutural')}</title></path>`).join('')+
-   ids.map(k=>{const n=nodes[k];return `<g data-node="${esc(k)}" transform="translate(${positions[k]})" opacity="${k===focusKey||near.includes(k)?1:.52}"><title>${esc(n.label)}</title><circle r="${k===focusKey?14:9}" fill="${colors[n.type]||'#ccc'}"/></g>`}).join('')
-  }
-  graphControl=()=>{}
-  updateInfo(focusKey)
-  return
- }
- // Motor Canvas 2D 60fps para o navegador real.
- const ctx=canvas.getContext('2d')
- const stage=$('#stage')
- const dpr=Math.min(window.devicePixelRatio||1,2)
- const w=Math.max(300,stage.clientWidth||900), h=Math.max(300,stage.clientHeight||560)
- canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)
- canvas.style.width=w+'px';canvas.style.height=h+'px'
- const modeKey=`${globalGraph?'G':'L'}:${state.ui.groupBy}:${JSON.stringify(filters)}:${hideRejected}`
- let tx=0, ty=0, z=1, hoverId=null, hoverEdge=null, pinnedEdge=null
- function fit(){
-  const pts=ids.map(k=>positions[k])
-  const xs=pts.map(p=>p[0]), ys=pts.map(p=>p[1])
-  const minX=Math.min(...xs), maxX=Math.max(...xs), minY=Math.min(...ys), maxY=Math.max(...ys)
-  const width=Math.max(120,maxX-minX), height=Math.max(120,maxY-minY)
-  const padX=Math.min(190,w*0.28), padY=Math.min(140,h*0.24)
-  z=Math.max(0.08,Math.min(1.35,Math.min((w-padX)/width,(h-padY)/height)))
-  tx=w/2-(minX+width/2)*z
-  ty=h/2-(minY+height/2)*z
-  saveCam()
- }
- function centerOn(k,targetZoom=null){
-  const p=positions[k];if(!p)return
-  if(targetZoom!=null)z=targetZoom
-  else if(z<0.65)z=0.95
-  tx=w/2-p[0]*z;ty=h/2-p[1]*z
-  saveCam()
- }
- function saveCam(){
-  graphCamera.tx=tx;graphCamera.ty=ty;graphCamera.z=z;graphCamera.modeKey=modeKey
- }
- if(graphCamera.modeKey===modeKey&&graphCamera.z!=null){
-  tx=graphCamera.tx;ty=graphCamera.ty;z=graphCamera.z
- }else{
-  fit()
- }
- function zoomAt(factor,sx=w/2,sy=h/2){
-  const next=Math.max(0.06,Math.min(4.5,z*factor))
-  tx=sx-(sx-tx)*next/z;ty=sy-(sy-ty)*next/z;z=next
-  saveCam();schedulePaint()
- }
- function nodeRadius(k,n){
-  if(n.type==='País')return 26
-  if(n.type==='Região')return 22
-  if(n.type==='Agrupamento')return Math.min(34,18+Math.sqrt(n.members.length)*2.6)
-  if(n.type==='Cidade')return 14
-  if(n.type==='Tema'||n.type==='Conjunto')return 11
-  if(n.type==='Itinerário')return 13
-  if(n.type==='Evento')return 15
-  const degBoost=isFavorite(k)||isMustDo(k)?3:0
-  return 14+degBoost
- }
- let raf=0
- function schedulePaint(){
-  if(raf)return
-  raf=requestAnimationFrame(()=>{raf=0;paint()})
- }
- graphRenderNow=schedulePaint
- function paint(){
-  ctx.save()
-  ctx.scale(dpr,dpr)
+ const labels=$('#orbit-labels'),ctx=canvas.getContext('2d')
+ const w=canvas.clientWidth,h=canvas.clientHeight,ratio=Math.min(2,window.devicePixelRatio||1)
+ if(!w||!h)return
+ canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio)
+ ctx.scale(ratio,ratio)
+ function paint(moving=false){
+  if(!canvas.isConnected)return
   ctx.clearRect(0,0,w,h)
-  // Fundo sutil com grade pontilhada imperial.
-  const step=28*z
-  if(step>=10){
-   ctx.fillStyle='rgba(213,180,121,0.08)'
-   const ox=((tx%step)+step)%step, oy=((ty%step)+step)%step
-   for(let gx=ox;gx<w;gx+=step)for(let gy=oy;gy<h;gy+=step)ctx.fillRect(gx,gy,1.2,1.2)
-  }
-  const activeKey=focusKey
-  const nearSet=new Set(neighborsOf(activeKey))
-  const pad=80
-  const toScreen=(wx,wy)=>[wx*z+tx,wy*z+ty]
-  const inView=(sx,sy,r=40)=>sx>=-r-pad&&sx<=w+r+pad&&sy>=-r-pad&&sy<=h+r+pad
-  // 1. Arestas
-  for(const ed of visible){
-   const pa=positions[ed.a], pb=positions[ed.b]
-   if(!pa||!pb)continue
-   const [ax,ay]=toScreen(pa[0],pa[1]), [bx,by]=toScreen(pb[0],pb[1])
-   if((ax<-pad&&bx<-pad)||(ax>w+pad&&bx>w+pad)||(ay<-pad&&by<-pad)||(ay>h+pad&&by>h+pad))continue
-   const fam=REL_FAMILY_META[ed.family]||REL_FAMILY_META.editorial
-   const isRelated=ed.a===activeKey||ed.b===activeKey||ed.a===hoverId||ed.b===hoverId
-   const isEdgeHot=ed===hoverEdge||ed===pinnedEdge
-   ctx.save()
-   ctx.beginPath()
-   if(fam.curve){
-    const [cx,cy]=edgeControlPoint(ax,ay,bx,by,fam.curve)
-    ctx.moveTo(ax,ay);ctx.quadraticCurveTo(cx,cy,bx,by)
-   }else{
-    ctx.moveTo(ax,ay);ctx.lineTo(bx,by)
-   }
-   ctx.setLineDash(fam.dash)
-   ctx.strokeStyle=isEdgeHot?'#ffffff':isRelated?fam.color:fam.color+'55'
-   ctx.lineWidth=isEdgeHot?3:isRelated?fam.width*1.35:fam.width*(ed.weight>1?1.2:0.85)
-   ctx.stroke()
-   ctx.setLineDash([])
-   // Seta direcional ou marcador de ponto médio quando relevante.
-   if(fam.arrow&&(isRelated||isEdgeHot||z>0.65)){
-    const ang=Math.atan2(by-ay,bx-ax), rb=nodeRadius(ed.b,nodes[ed.b])*z+4
-    const tipX=bx-Math.cos(ang)*rb, tipY=by-Math.sin(ang)*rb
-    ctx.fillStyle=isEdgeHot?'#fff':fam.color
-    ctx.beginPath()
-    ctx.moveTo(tipX,tipY)
-    ctx.lineTo(tipX-Math.cos(ang-0.45)*8,tipY-Math.sin(ang-0.45)*8)
-    ctx.lineTo(tipX-Math.cos(ang+0.45)*8,tipY-Math.sin(ang+0.45)*8)
-    ctx.closePath();ctx.fill()
-   }
-   if(ed.note&&(isEdgeHot||(isRelated&&z>0.7))){
-    const [mx,my]=edgeControlPoint(ax,ay,bx,by,fam.curve)
-    ctx.fillStyle='#101113'
-    ctx.strokeStyle=fam.color
-    ctx.lineWidth=1.5
-    ctx.beginPath()
-    ctx.moveTo(mx,my-5);ctx.lineTo(mx+5,my);ctx.lineTo(mx,my+5);ctx.lineTo(mx-5,my);ctx.closePath()
-    ctx.fill();ctx.stroke()
-   }
-   ctx.restore()
-  }
-  // 2. Nós (auxiliares primeiro, selecionados por último).
-  const order=[...ids].sort((a,b)=>{
-   const scoreA=(a===activeKey?100:a===hoverId?90:nearSet.has(a)?50:['Tema','Conjunto'].includes(nodes[a].type)?0:20)
-   const scoreB=(b===activeKey?100:b===hoverId?90:nearSet.has(b)?50:['Tema','Conjunto'].includes(nodes[b].type)?0:20)
-   return scoreA-scoreB
-  })
-  const labelCandidates=[]
-  for(const k of order){
-   const n=nodes[k], p=positions[k];if(!p)continue
-   const [sx,sy]=toScreen(p[0],p[1])
-   const baseR=nodeRadius(k,n), sr=Math.max(4,baseR*z)
-   if(!inView(sx,sy,sr+30))continue
-   const isSel=k===activeKey, isHover=k===hoverId, isNear=nearSet.has(k)
-   const isAux=n.type==='Tema'||n.type==='Conjunto'
-   const isRej=X[k]&&vote(k)==='rejected'
-   const isFav=X[k]&&isFavorite(k), isMust=X[k]&&isMustDo(k), isPlan=k in state.plan
-   const sc=X[k]?userScore(k):null
-   let alpha=1
-   if(isRej)alpha=0.32
-   else if(isAux&&!isSel&&!isHover&&!isNear)alpha=0.58
-   else if(!isSel&&!isHover&&!isNear&&!globalGraph)alpha=0.72
-   ctx.save()
-   ctx.globalAlpha=alpha
-   // Halo externo para seleção ou item no cenário.
-   if(isSel||isHover){
-    ctx.beginPath();ctx.arc(sx,sy,sr+6,0,Math.PI*2)
-    ctx.strokeStyle=isSel?'#f1ede4':'#d5b479';ctx.lineWidth=isSel?2.5:1.8;ctx.stroke()
-   }else if(isPlan){
-    ctx.beginPath();ctx.setLineDash([3,3]);ctx.arc(sx,sy,sr+4,0,Math.PI*2)
-    ctx.strokeStyle='#89cdb2';ctx.lineWidth=1.6;ctx.stroke();ctx.setLineDash([])
-   }
-   const fill=colors[n.type]||'#e5dfd5'
-   // Forma por tipo de entidade.
-   if(n.type==='País'){
-    const s=sr*1.1
-    ctx.fillStyle='#bd402f';ctx.strokeStyle='#d5b479';ctx.lineWidth=2.4
-    ctx.beginPath();ctx.roundRect(sx-s,sy-s,s*2,s*2,5);ctx.fill();ctx.stroke()
-    if(sr>=12){ctx.fillStyle='#fff';ctx.font=`600 ${Math.round(sr*0.72)}px Georgia,serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('中国',sx,sy+1)}
-   }else if(n.type==='Cidade'){
-    const s=sr*0.92
-    ctx.fillStyle='#192223';ctx.strokeStyle=fill;ctx.lineWidth=2
-    ctx.beginPath();ctx.roundRect(sx-s,sy-s,s*2,s*2,4);ctx.fill();ctx.stroke()
-   }else if(n.type==='Tema'){
-    drawPolygon(ctx,sx,sy,sr,6,Math.PI/6)
-    ctx.fillStyle='#171e26';ctx.fill();ctx.strokeStyle=fill;ctx.lineWidth=1.4;ctx.stroke()
-   }else if(n.type==='Conjunto'){
-    ctx.beginPath();ctx.arc(sx,sy,sr,0,Math.PI*2)
-    ctx.fillStyle='#211c26';ctx.fill()
-    ctx.setLineDash([4,3]);ctx.strokeStyle=fill;ctx.lineWidth=1.6;ctx.stroke();ctx.setLineDash([])
-   }else if(n.type==='Itinerário'){
-    drawPolygon(ctx,sx,sy,sr,4,0)
-    ctx.fillStyle='#281d18';ctx.fill();ctx.strokeStyle=fill;ctx.lineWidth=1.8;ctx.stroke()
-   }else if(n.type==='Evento'){
-    const img=(sr>=14)?nodeImage(k,schedulePaint):null
-    if(img){
-     ctx.save();drawStar(ctx,sx,sy,sr*1.12,sr*0.84,8);ctx.clip()
-     ctx.drawImage(img,sx-sr*1.12,sy-sr*1.12,sr*2.24,sr*2.24)
-     ctx.restore()
-    }else{
-     drawStar(ctx,sx,sy,sr*1.08,sr*0.78,8);ctx.fillStyle='#3a201b';ctx.fill()
-    }
-    drawStar(ctx,sx,sy,sr*1.08,sr*0.78,8);ctx.strokeStyle=fill;ctx.lineWidth=2;ctx.stroke()
-   }else{
-    // Experiência, Região ou Agrupamento (com foto real quando disponível e zoom suficiente!).
-    const photoExpId=X[k]?k:(n.cover||null)
-    const img=(photoExpId&&sr>=13)?nodeImage(photoExpId,schedulePaint):null
-    ctx.beginPath();ctx.arc(sx,sy,sr,0,Math.PI*2)
-    ctx.fillStyle=n.type==='Região'||n.type==='Agrupamento'?'#231f18':'#1d2024'
-    ctx.fill()
-    if(img){
-     ctx.save();ctx.beginPath();ctx.arc(sx,sy,sr-1.5,0,Math.PI*2);ctx.clip()
-     ctx.drawImage(img,sx-sr,sy-sr,sr*2,sr*2)
-     ctx.restore()
-    }
-    ctx.beginPath();ctx.arc(sx,sy,sr,0,Math.PI*2)
-    if(isRej)ctx.setLineDash([4,3])
-    ctx.strokeStyle=isSel?'#fff':isFav?'#d5b479':fill
-    ctx.lineWidth=n.type==='Região'||n.type==='Agrupamento'?2.6:1.9
-    ctx.stroke();ctx.setLineDash([])
-    if(n.type==='Agrupamento'&&sr>=14){
-     ctx.fillStyle='rgba(16,17,19,0.78)'
-     ctx.beginPath();ctx.roundRect(sx-16,sy+sr-9,32,16,8);ctx.fill()
-     ctx.strokeStyle='#d5b479';ctx.lineWidth=1;ctx.stroke()
-     ctx.fillStyle='#f1ede4';ctx.font='600 10px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
-     ctx.fillText(String(n.members.length),sx,sy+sr-1)
-    }
-   }
-   // Glifos de estado não-cromáticos (sem depender só de cor!).
-   if(sr>=9){
-    if(isFav){
-     ctx.fillStyle='#d5b479';ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
-     ctx.fillText('★',sx+sr*0.85,sy-sr*0.85)
-    }
-    if(isMust){
-     ctx.fillStyle='#ff886d';ctx.font='bold 11px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
-     ctx.fillText('◆',sx-sr*0.85,sy-sr*0.85)
-    }
-    if(sc!=null){
-     ctx.fillStyle='#101113';ctx.strokeStyle='#89cdb2';ctx.lineWidth=1.2
-     ctx.beginPath();ctx.roundRect(sx+sr*0.45,sy+sr*0.45,18,14,5);ctx.fill();ctx.stroke()
-     ctx.fillStyle='#89cdb2';ctx.font='700 10px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
-     ctx.fillText(String(sc),sx+sr*0.45+9,sy+sr*0.45+7)
-    }else if(isRej){
-     ctx.fillStyle='#ff886d';ctx.font='bold 11px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle'
-     ctx.fillText('✕',sx+sr*0.8,sy+sr*0.8)
-    }
-   }
-   ctx.restore()
-   // Coletar candidato a rótulo com prioridade.
-   let prio=1
-   if(isSel||isHover)prio=100
-   else if(isNear)prio=60
-   else if(n.type==='País'||n.type==='Região'||n.type==='Agrupamento')prio=45
-   else if(isFav||isMust||(sc!=null&&sc>=8))prio=35
-   else if(n.type==='Cidade')prio=25
-   else if(!isAux)prio=15
-   const minZ=prio>=45?0.05:prio>=35?0.28:prio>=25?0.42:0.65
-   if(z>=minZ||isSel||isHover||isNear){
-    labelCandidates.push({k,n,sx,sy,sr,prio,isSel,isHover,isNear,isRej})
-   }
-  }
-  // 3. Rótulos com prevenção de sobreposição (AABB collision).
-  labelCandidates.sort((a,b)=>b.prio-a.prio)
-  const placedBoxes=[]
-  const overlaps=(bx,by,bw,bh)=>placedBoxes.some(([x,y,w0,h0])=>bx<x+w0&&bx+bw>x&&by<y+h0&&by+bh>y)
-  ctx.font='12px "Segoe UI",Arial,sans-serif'
-  for(const item of labelCandidates){
-   const text=item.n.label.length>26?item.n.label.slice(0,24)+'…':item.n.label
-   const tw=ctx.measureText(text).width+12, th=20
-   const lx=item.sx-tw/2, ly=item.sy+item.sr+6
-   if(!item.isSel&&!item.isHover&&overlaps(lx,ly,tw,th))continue
-   placedBoxes.push([lx,ly,tw,th])
-   ctx.save()
-   ctx.globalAlpha=item.isRej?0.5:1
-   ctx.fillStyle=item.isSel?'rgba(189,64,47,0.92)':item.isHover?'rgba(38,40,44,0.95)':'rgba(16,17,19,0.84)'
-   ctx.strokeStyle=item.isSel?'#f1ede4':item.isNear?'rgba(213,180,121,0.55)':'rgba(255,255,255,0.12)'
-   ctx.lineWidth=1
-   ctx.beginPath();ctx.roundRect(lx,ly,tw,th,4);ctx.fill();ctx.stroke()
-   ctx.fillStyle='#f1ede4'
-   ctx.textAlign='center';ctx.textBaseline='middle'
-   ctx.fillText(text,item.sx,ly+th/2)
-   if(item.isSel&&item.n.zh&&z>=0.55){
-    ctx.font='11px Georgia,serif';ctx.fillStyle='#d5b479'
-    ctx.fillText(item.n.zh,item.sx,ly+th+11)
-   }
-   ctx.restore()
-  }
-  ctx.restore()
+  paintEarth(ctx,w,h,current,moving)
+  if(moving){labels.style.visibility='hidden';return}
+  labels.style.visibility=''
+  if(!count){labels.innerHTML='<div class="no-orbit">Sem resultados. '+btn('reset','Limpar filtros')+'</div>';return}
+  labels.innerHTML=flightTour?tourStage(w,h,flightTour):globalGraph?globeLabels(w,h,regions,current):networkLabels(w,h,links,nodes)
  }
- function hitNode(sx,sy){
-  const wx=(sx-tx)/z, wy=(sy-ty)/z
-  for(let i=ids.length-1;i>=0;i--){
-   const k=ids[i], p=positions[k];if(!p)continue
-   const r=Math.max(10/z,nodeRadius(k,nodes[k])+5/z)
-   if(Math.hypot(wx-p[0],wy-p[1])<=r)return k
-  }
-  return null
- }
- function hitEdge(sx,sy){
-  let best=null, bestD=9
-  for(const ed of visible){
-   const pa=positions[ed.a], pb=positions[ed.b];if(!pa||!pb)continue
-   const fam=REL_FAMILY_META[ed.family]||REL_FAMILY_META.editorial
-   const d=distToEdge(sx,sy,pa[0]*z+tx,pa[1]*z+ty,pb[0]*z+tx,pb[1]*z+ty,fam.curve)
-   if(d<bestD){bestD=d;best=ed}
-  }
-  return best
- }
- function updateEdgeTip(ed,sx=null,sy=null){
-  const tip=$('#graph-edge-tip');if(!tip)return
-  if(!ed){tip.hidden=true;return}
-  const fam=REL_FAMILY_META[ed.family]||REL_FAMILY_META.editorial
-  const aName=nodes[ed.a]?.label||ed.a, bName=nodes[ed.b]?.label||ed.b
-  tip.innerHTML=`<span class="edge-badge" style="border-color:${fam.color};color:${fam.color}">${esc(fam.label)} · ${esc(ed.kindLabel)}</span><strong>${esc(aName)} ↔ ${esc(bName)}</strong>${ed.note?`<p>${esc(ed.note)}</p>`:`<p>${esc(fam.desc)}</p>`}`
-  tip.hidden=false
- }
- function selectEntity(k,center=false){
-  if(!k)return
-  if(nodes[k]?.type==='Agrupamento'){
-   expandedClusters.add(k)
-   if(nodes[k].members[0]){graphId=nodes[k].members[0];pushGraphNav(graphId)}
-   saveCam();drawGraph();return
-  }
-  graphId=k;pushGraphNav(k);focusKey=k
-  if(center)centerOn(k)
-  if(!state.ui.rightOpen){state.ui.rightOpen=true;save();const rp=$('#right-pane');if(rp)rp.classList.remove('collapsed')}
-  updateInfo(k);updateHistoryButtons();schedulePaint()
- }
- function updateHistoryButtons(){
-  const b=$('[data-do="graphBack"]'), f=$('[data-do="graphForward"]')
-  if(b)b.disabled=!canGraphBack()
-  if(f)f.disabled=!canGraphForward()
- }
+ graphRenderNow=paint
+ loadGlobe()
+ if(globalGraph)globeGestures(canvas,paint,focusAtlas,regions)
  graphControl=action=>{
-  if(action==='fit')fit()
-  else if(action==='center')centerOn(focusKey,Math.max(z,1))
-  else if(action==='plus')zoomAt(1.35)
-  else if(action==='minus')zoomAt(1/1.35)
-  else if(action==='graphBack'){const prev=stepGraphNav(-1);if(prev){focusKey=prev;centerOn(prev);updateInfo(prev);updateHistoryButtons()}}
-  else if(action==='graphForward'){const next=stepGraphNav(1);if(next){focusKey=next;centerOn(next);updateInfo(next);updateHistoryButtons()}}
-  else if(action==='collapseClusters'){expandedClusters.clear();drawGraph();return}
-  schedulePaint()
- }
- let drag=null, moved=false
- canvas.onpointerdown=ev=>{
-  const rect=canvas.getBoundingClientRect(), sx=ev.clientX-rect.left, sy=ev.clientY-rect.top
-  const id=hitNode(sx,sy)
-  moved=false
-  drag={id,x:ev.clientX,y:ev.clientY,pos:id?[...positions[id]]:[tx,ty]}
-  canvas.setPointerCapture?.(ev.pointerId)
- }
- canvas.onpointermove=ev=>{
-  const rect=canvas.getBoundingClientRect(), sx=ev.clientX-rect.left, sy=ev.clientY-rect.top
-  if(!drag){
-   const hid=hitNode(sx,sy)
-   const hedge=hid?null:hitEdge(sx,sy)
-   if(hid!==hoverId||hedge!==hoverEdge){
-    hoverId=hid;hoverEdge=hedge
-    canvas.style.cursor=hid||hedge?'pointer':'grab'
-    updateEdgeTip(hedge||pinnedEdge)
-    schedulePaint()
+  if(action==='tours')return chooseTour(chosen)
+  if(action==='tourNext'||action==='tourPrev'||action==='tourClose'){
+   if(!flightTour)return
+   const step=flightTour.at+(action==='tourNext'?1:-1)
+   if(action==='tourClose'||step>=flightTour.ids.length){
+    flightTour=null;return focusAtlas('CN',false)
    }
-   return
+   flightTour.at=Math.max(0,step)
+   return focusAtlas(flightTour.ids[flightTour.at])
   }
-  const dx=ev.clientX-drag.x, dy=ev.clientY-drag.y
-  if(Math.hypot(dx,dy)>4)moved=true
-  if(drag.id){
-   positions[drag.id]=[drag.pos[0]+dx/z,drag.pos[1]+dy/z]
-   graphCamera.positions[drag.id]=[...positions[drag.id]]
-  }else{
-   tx=drag.pos[0]+dx;ty=drag.pos[1]+dy;saveCam()
+  if(action==='openIndex')return openAtlasIndex(chosen)
+  if(action==='randomPlace'&&count){
+   const options=chosen.filter(e=>e.id!==graphId)
+   return focusAtlas((options[Math.floor(Math.random()*options.length)]||chosen[0]).id)
   }
-  schedulePaint()
- }
- canvas.onpointerup=ev=>{
-  const rect=canvas.getBoundingClientRect(), sx=ev.clientX-rect.left, sy=ev.clientY-rect.top
-  if(drag&&!moved){
-   if(drag.id){pinnedEdge=null;updateEdgeTip(null);selectEntity(drag.id,false)}
-   else{
-    const edgeHit=hitEdge(sx,sy)
-    pinnedEdge=edgeHit===pinnedEdge?null:edgeHit
-    updateEdgeTip(pinnedEdge)
-    schedulePaint()
-   }
+  if(action==='linkNext'||action==='linkPrev'){
+   const pages=Math.ceil(links.length/(w<660||h<540?4:6))
+   globe.page=(globe.page+(action==='linkNext'?1:pages-1))%pages
+   labels.innerHTML=networkLabels(w,h,links,nodes)
   }
-  drag=null
+  if(action==='fit')return aimAt('CN')
+  if(action==='center')return aimAt(graphId)
+  if(action==='plus'||action==='minus')moveGlobe(globe.lon,globe.lat,clampGlobe(globe.zoom*(action==='plus'?1.4:1/1.4),.73,10))
  }
- canvas.onpointercancel=()=>drag=null
- canvas.onwheel=ev=>{
-  ev.preventDefault()
-  const rect=canvas.getBoundingClientRect()
-  zoomAt(ev.deltaY>0?0.86:1.16,ev.clientX-rect.left,ev.clientY-rect.top)
- }
- canvas.onkeydown=ev=>{
-  if(ev.key==='+'||ev.key==='='){ev.preventDefault();graphControl('plus')}
-  else if(ev.key==='-'||ev.key==='_'){ev.preventDefault();graphControl('minus')}
-  else if(ev.key==='0'){ev.preventDefault();graphControl('center')}
-  else if(ev.key==='f'||ev.key==='F'){ev.preventDefault();graphControl('fit')}
-  else if(ev.key==='['||(ev.altKey&&ev.key==='ArrowLeft')){ev.preventDefault();graphControl('graphBack')}
-  else if(ev.key===']'||(ev.altKey&&ev.key==='ArrowRight')){ev.preventDefault();graphControl('graphForward')}
-  else if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(ev.key)){
-   ev.preventDefault()
-   const cur=positions[focusKey];if(!cur)return
-   const dir={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[ev.key]
-   const candidates=neighborsOf(focusKey).filter(k=>positions[k])
-   let best=null, bestScore=-Infinity
-   for(const k of candidates){
-    const dx=positions[k][0]-cur[0], dy=positions[k][1]-cur[1], len=Math.hypot(dx,dy)||1
-    const dot=(dx*dir[0]+dy*dir[1])/len
-    if(dot>0.25&&dot/Math.sqrt(len)>bestScore){bestScore=dot/Math.sqrt(len);best=k}
-   }
-   if(!best&&candidates.length){
-    // Fallback para o nó visível mais próximo na direção se não houver vizinho nesse quadrante.
-    for(const k of ids){
-     if(k===focusKey||!positions[k])continue
-     const dx=positions[k][0]-cur[0], dy=positions[k][1]-cur[1], len=Math.hypot(dx,dy)||1
-     const dot=(dx*dir[0]+dy*dir[1])/len
-     if(dot>0.5&&dot/len>bestScore){bestScore=dot/len;best=k}
-    }
-   }
-   if(best)selectEntity(best,true)
-  }else if(ev.key==='Enter'&&X[focusKey]){
-   go('ficha/'+focusKey)
+ paint()
+ if(globalGraph&&count===1&&globe.key!==graphId)aimAt(graphId)
+ globe.key=graphId
+}
+
+// Editorial walks through existing records, independent of routes and ratings.
+const flyovers=[
+ {name:'Da sombra ao sinal',prompt:'Como medir o céu sem tocar nele?',ids:['HA-007','BJ-003','JS-003','GZ-001']},
+ {name:'Depois da fábrica',prompt:'O que uma galeria de arte guarda do chão de fábrica?',ids:['LN-001','BJ-801','BJ-802','SH-802','JX-002']},
+ {name:'A água e a máquina',prompt:'Quem controla a vazão de um rio?',ids:['YN-003','SC-011','CQ-001','HB-001']},
+ {name:'Cidades em movimento',prompt:'Como se atravessa uma cidade que cresceu para cima?',ids:['HK-004','CQ-002','SH-001','LN-002']},
+ {name:'Paisagens de outro mundo',prompt:'Como a rocha ganha cor, altura e forma?',ids:['GS-003','AH-001','HN-007','GZ-004','YN-008']},
+ {name:'Manchúria: gelo e memória',prompt:'Que histórias e paisagens o inverno do Nordeste revela?',ids:['LN-826','JL-001','HL-006','HL-001','JL-819','JL-811']},
+ {name:'Antes dos impérios',prompt:'O que o bronze e a escrita contam sobre as primeiras civilizações?',ids:['SC-001','SN-817','HA-001','GS-814']}
+]
+let flightTour=null
+function tourOptions(chosen){
+ const allowed=new Set(chosen.filter(hasGeo).map(e=>e.id))
+ return flyovers.map(t=>({...t,ids:t.ids.filter(id=>allowed.has(id))})).filter(t=>t.ids.length>1)
+}
+function chooseTour(chosen){
+ const tours=tourOptions(chosen)
+ modal.innerHTML=`<div class="atlas-index tour-menu"><div class="heading"><h2>Sobrevoos</h2>${btn('close','Fechar ×')}</div>
+ <p>Uma pergunta, vários lugares. As linhas indicam conexões culturais, sem estimar trajetos.</p>
+ ${tours.map((t,i)=>`<button type="button" data-tour="${i}"><small>${t.ids.length} paradas</small>
+ <strong>${esc(t.name)}</strong><span>${esc(t.prompt)}</span></button>`).join('')||'<p>Amplie os filtros para encontrar pelo menos duas paradas do mesmo tema.</p>'}</div>`
+ modal.querySelectorAll('[data-tour]').forEach(el=>{
+  el.onclick=()=>{
+   flightTour={...tours[el.dataset.tour],at:0}
+   focusAtlas(flightTour.ids[0])
   }
+ })
+ modal.showModal()
+}
+function tourStage(w,h,t){
+ const {cx,cy,r}=globeGeometry(w,h)
+ const project=sphere(globe.lon,globe.lat).project
+ const points=t.ids.map(id=>{
+  const e=X[id],{latitude,longitude}=e.coordinates
+  const [x,y,z]=project(longitude,latitude)
+  return {x:cx+r*x,y:cy+r*y,z,id}
+ })
+ let lines='',markers=''
+ const sel=points[t.at]
+ // Draw only the current span. Extremely close stops share one visual anchor.
+ const other=points[t.at-1]||points[t.at+1]
+ const dist=Math.hypot(sel.x-other.x,sel.y-other.y)
+ if(sel.z>0&&other.z>0&&dist>40){
+  const mid=(sel.x+other.x)/2,high=(sel.y+other.y)/2-Math.min(h*.29,dist*.56)
+  lines=`<path d="M${other.x} ${other.y} Q${mid} ${high} ${sel.x} ${sel.y}" fill="none" stroke="#ffda93" stroke-width="2" stroke-dasharray="10 6" />`
+  markers+=`<path fill="#d5f5ee" d="M${other.x},${other.y-6}l5,6 -5,6 -5,-6Z"/>`
  }
- updateInfo(focusKey);updateHistoryButtons();schedulePaint()
+ if(sel.z>0&&sel.x>0&&sel.x<w&&sel.y>0&&sel.y<h){
+  markers+=`<path fill="#ffda93" stroke="#34261b" stroke-width="2" d="M${sel.x},${sel.y-10}l8,10 -8,10 -8,-10Z"/>`
+ }
+ return `<svg width="${w}" height="${h}" aria-hidden="true">${lines+markers}</svg>
+ <button class="tour-stop" data-do="toggleRight"><span>${esc(t.name)} · ${t.at+1} / ${t.ids.length}</span>
+ <strong>${esc(X[sel.id].name.pt)}</strong></button>`
+}
+function tourControls(t){
+ return `<div class="tour-controls">
+ <button data-do="tourPrev" aria-label="Parada anterior" ${t.at===0?'disabled':''}>←</button>
+ <button data-do="tourNext">${t.at+1<t.ids.length?'Próxima →':'Concluir'}</button>
+ <button data-do="tourClose" aria-label="Sair do sobrevoo">×</button></div>`
 }

@@ -9,7 +9,14 @@ let cache={}
 const noop=()=>{};const mkEl=()=>({classList:{toggle:noop,add:noop,remove:noop},style:{},setAttribute:noop,innerHTML:'',textContent:''})
 const ctx={console,assert,location:{hash:''},setTimeout(){},clearTimeout(){},localStorage:{setItem(k,v){cache[k]=v},getItem(k){return cache[k]}},document:{querySelector(k){return k==='#data'?{textContent:data}:k==='main'||k==='header'||k==='dialog'||k==='#toast'?mkEl():null},querySelectorAll(){return []},getElementById(){return null},addEventListener(){},documentElement:{classList:{toggle:noop}}},window:{addEventListener(){},devicePixelRatio:1}}
 vm.runInNewContext(scripts[1][1]+`
-assert.ok(matches().length>=50)
+assert.equal(matches().length,726)
+assert.equal(D.regions.length,33)
+assert.equal(E.filter(hasGeo).length,713)
+assert.equal(E.reduce((n,e)=>n+e.images.length,0),2687)
+assert.equal(E.filter(e=>e.images.length).length,659)
+assert.equal(E.filter(e=>!hasGeo(e)).length,13)
+assert.equal(E.filter(e=>Object.values(e.duration_hours).every(v=>v!=null)).length,726)
+assert.equal(E.filter(e=>Object.values(e.effort).every(v=>v!=null)).length,726)
 assert.equal(matches().length,D.experiences.length)
 filters={region:'SC'};assert.equal(matches().length,D.experiences.filter(e=>e.region_id==='SC').length)
 filters={q:'三星堆'};assert.ok(matches().some(e=>e.id==='SC-001'))
@@ -109,23 +116,36 @@ assert.equal(JSON.parse(localStorage.getItem(storage)).person,people[0])
 `,ctx)
 console.log('OK · catálogo, filtros, fichas, preferências 1–10, descoberta, planejamento, cenários e workspace')
 vm.runInNewContext(`
-const svgGroup={setAttribute(){},innerHTML:''},svgContainer={clientWidth:1280,clientHeight:720}
+// The browser now renders the globe and a paged network rather than hidden SVG.
 const infoPanel={}
-const elements={'#graph':svgContainer,'#graph g':svgGroup,'#info':infoPanel}
-document.querySelector=k=>elements[k]
-// Global agrupado por região
-globalGraph=true;state.ui.groupBy='region';drawGraph()
-assert.ok(svgGroup.innerHTML.includes('CL:R:SC')&&svgGroup.innerHTML.includes('CL:R:HK'))
-// Local em foco
-globalGraph=false;graphId='SC-001';drawGraph()
-assert.ok(svgGroup.innerHTML.includes('SC-001')&&svgGroup.innerHTML.includes('SC-002'))
+document.querySelector=k=>k==='#info'?infoPanel:null
+const model=buildGraphModel()
+const regionGroups=regionIndex(model.chosen)
+assert.ok(regionGroups.has('SC')&&regionGroups.has('HK'))
+assert.ok(regionGroups.get('HK').some(e=>e.id==='HK-001'))
+assert.equal(regionGroups.size,D.regions.length)
+for(const code of regionGroups.keys())assert.ok(anchors[code],code)
+assert.equal(tourOptions(model.chosen).length,7)
+assert.equal(atlasMetrics(model.chosen).photos,2687)
+assert.ok(atlasOverview(model.chosen).includes("726 fichas"))
+for(const e of E)assert.ok(contextualExperiencePanel(e).includes("Esforço estimado"))
+assert.equal(tourOptions(model.chosen.filter(e=>!hasGeo(e))).length,0)
+const near=neighborhood(model.edges,'SC-001',1)
+assert.ok(near.some(x=>x.id==='SC-002'))
+graphDetails('SC-001',model.nodes,model.chosen,near)
 assert.ok(infoPanel.innerHTML.includes('Abrir ficha'))
-// Global expandido com 500+ nós
-globalGraph=true;state.ui.groupBy='none';drawGraph()
-assert.ok(svgGroup.innerHTML.includes('HK-001'))
-// Filtrado por região
-filters={region:'HK'};drawGraph()
-assert.ok(!svgGroup.innerHTML.includes('SC-001'))
+const far=neighborhood(model.edges,'SC-001',3)
+assert.equal(far.length,new Set(far.map(n=>n.id)).size)
+assert.ok(far.length>near.length)
+filters={region:'HK'}
+assert.ok(!regionIndex(buildGraphModel().chosen).has('SC'))
+for(const [lon,lat] of Object.values(anchors)){
+ const camera=sphere(105,34), [x,y,z]=camera.project(lon,lat)
+ assert.ok(z>0)
+ const [lng,phi]=camera.inverse(x,y)
+ assert.ok(Math.abs(lon-lng)+Math.abs(lat-phi)<1e-6)
+}
+assert.equal(sphere(0,0).inverse(2,0),null)
 // Desempenho com catálogo grande (1.500 experiências sintéticas)
 filters={};const baseLen=E.length
 for(let i=0;i<1000;i++){
@@ -134,7 +154,13 @@ for(let i=0;i<1000;i++){
  E.push(copy);X[id]=copy
 }
 const t0=Date.now()
-globalGraph=true;state.ui.groupBy='none';drawGraph()
+const expanded=buildGraphModel(), expandedRegions=regionIndex(expanded.chosen)
+assert.equal(expanded.chosen.length,E.length)
+for(const [w,h,max] of [[390,500,4],[1366,760,6]]){
+ const labels=globeLabels(w,h,expandedRegions,'')
+ assert.ok((labels.match(/data-do="selectNode"/g)||[]).length<=max)
+}
+assert.ok(neighborhood(expanded.edges,'CN',3).length>=1500)
 const elapsed=Date.now()-t0
 assert.ok(E.length>=1500)
 assert.ok(elapsed<2000,'Layout de 1.500+ nós demorou '+elapsed+' ms')

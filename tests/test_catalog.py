@@ -30,6 +30,7 @@ class CatalogTests(unittest.TestCase):
             ('experiences.0.duration_hours',dict(minimum=5,recommended=1,deep_dive=None)),
             ('experiences.0.categories',['bad_category']), ('experiences.0.region_id','ZZ'),
             ('experiences.0.images.0.local_path','assets/images/broken.jpg'),
+            ('experiences.0.images.0.source_url','https://commons.wikimedia.org/invalid space'),
             ('relations.0.target','SC-999'),('cities.1.id',self.d['cities'][0]['id'])]:
             with self.subTest(path=path):
                 d=deepcopy(self.d)

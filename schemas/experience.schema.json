@@ -614,7 +614,7 @@
           "source_url": {
             "type": "string",
             "minLength": 1,
-            "format": "iri",
+            "anyOf": [{"format": "uri"}, {"format": "iri"}],
             "pattern": "^https?://[^/\\s]+(?:/[^\\s]*)?$"
           },
           "author": {

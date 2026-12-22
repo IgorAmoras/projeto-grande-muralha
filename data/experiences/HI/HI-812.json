@@ -35,8 +35,8 @@
     "Rota Marítima da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 20.0175,
+    "longitude": 110.37472222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -61,20 +61,20 @@
     "closed_days": [
       "Segunda-feira (exceto feriados)"
     ],
-    "reservation_required": true,
+    "reservation_required": false,
     "reservation_url": "https://www.hainanmuseum.org/",
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): clima tropical ameno em Haikou — alta temporada turística doméstica durante a semana do Ano Novo Chinês."
     ],
-    "best_time": "Manhã em dia útil antes da visita vespertina à Rua Qilou de Haikou (HI-810)",
-    "availability": "unverified",
+    "best_time": "Ter–Dom manhã ou início de tarde; visitantes individuais acessam diretamente sem reserva prévia portando passaporte",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HI-812-01",
+      "type": "cover",
+      "author": "Anna Frodesiak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hainan_Museum_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hainan_Museum_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada frontal e cobertura do Museu Provincial de Hainan em Haikou (jan. 2012)",
+      "caption_pt": "Principal acervo histórico, marítimo e etnográfico Li/Miao da ilha",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-812-02",
+      "type": "gallery",
+      "author": "drs2biz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spring_and_Autumn_Bronze_Ding.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Spring_and_Autumn_Bronze_Ding.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Tripé ritual de bronze (Ding) do período das Primaveras e Outonos no Museu de Hainan",
+      "caption_pt": "Peça metalúrgica arcaica em exibição nas galerias históricas permanentes",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HI-812-03",
+      "type": "gallery",
+      "author": "drs2biz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Han_soldiers_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Western_Han_soldiers_2.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Estatuetas de soldados em cerâmica pintada da dinastia Han Ocidental no Museu de Hainan",
+      "caption_pt": "Registro arqueológico da presença administrativa Han nas fronteiras meridionais",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HI-812-04",
+      "type": "gallery",
+      "author": "Misha Yurasov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_IMG_2242_(3109643117).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/China_IMG_2242_%283109643117%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Galeria interior e espaços expositivos do Museu Provincial de Hainan (dez. 2008)",
+      "caption_pt": "Ambiente indoor climatizado ideal em qualquer época em Haikou",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hainanmuseum.org/",
@@ -95,12 +152,23 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata — Hainan Museum Q11150077",
+      "url": "https://www.wikidata.org/wiki/Q11150077",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Regional Hainan (G3-B022). Portadores de passaporte estrangeiro sem Permanent Residence ID devem dirigir-se diretamente ao guichê manual da bilheteria."
+    "Campanha Expansão Regional Hainan (G3-B022). Portadores de passaporte estrangeiro sem Permanent Residence ID devem dirigir-se diretamente ao guichê manual da bilheteria.",
+    "Coordenada WGS84: museu no Wikidata Q11150077 (20.0175, 110.37472222)."
   ],
   "active": true
 }

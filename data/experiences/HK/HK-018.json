@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Destino mantido no acervo para outra ocasião.",
-  "description": null,
-  "historical_context": null,
+  "description": "Península pesqueira e porta de entrada para o Parque Geológico Global da UNESCO de Hong Kong no leste dos Novos Territórios, combinando restaurantes navais na orla de Sai Kung com colossais colunas vulcânicas hexagonais de tufo riolítico na Barragem Leste do Reservatório de High Island.",
+  "historical_context": "Originalmente vila piscatória Hakka e base naval de juncos pesqueiros, Sai Kung abriga no seu setor costeiro formações geológicas raras criadas há cerca de 140 milhões de anos pelo colapso de uma supercaldeira vulcânica, hoje integradas ao Geoparque Mundial da UNESCO.",
   "why_visit": "Destino mantido no acervo para outra ocasião.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Muralhas de colunas hexagonais de tufo riolítico ácido na East Dam de High Island Reservoir",
+    "Orla pesqueira de Sai Kung com tanques vivos e botes de travessia para ilhas geológicas",
+    "Geopark Visitor Centre alternativo no Lions Nature Education Centre em Pak Kong (durante a reforma do centro da orla)"
+  ],
   "categories": [
     "nature"
   ],
@@ -30,9 +34,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.0,
+    "recommended": 5.0,
+    "deep_dive": 8.0
   },
   "time_hours": {
     "travel": null,
@@ -41,26 +45,31 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Orla de Sai Kung aberta 24h; Volcano Discovery Centre na orla FECHADO para reforma desde 01/01/2026 (reabertura prevista para H1/2027); alternativa: Geopark Visitor Centre em Pak Kong, 09:30–16:30 (fecha às terças)",
+    "closed_days": [
+      "terça-feira (Geopark Visitor Centre em Pak Kong)",
+      "Volcano Discovery Centre na orla fechado para reforma em 2026–H1/2027"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "ATENÇÃO FEV/2027: confirmar antes da viagem se o Volcano Discovery Centre da orla já concluiu a reforma anunciada para o 1º semestre de 2027; o acesso ao reservatório East Dam e trilhas costeiras permanece aberto todo o inverno."
+    ],
+    "best_time": "Manhã ensolarada de dia útil (táxi verde de Sai Kung Town até High Island Reservoir East Dam).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,6 +89,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Sai Kung",
       "caption_pt": "Sai Kung",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-018-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/HK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E9%A6%99%E6%B8%AF%E8%81%AF%E5%90%88%E5%9C%8B%E6%95%99%E7%A7%91%E6%96%87%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92_%E7%81%AB%E5%B1%B1%E6%8E%A2%E7%9F%A5%E9%A4%A8_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_%E5%B2%A9%E7%9F%B3%E6%A8%A3%E6%9C%AC_rock_sample_June_2025_R12S_127.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_SKD_西貢_Sai_Kung_Town_香港聯合國教科文組織世界地質公園_火山探知館_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_岩石樣本_rock_sample_June_2025_R12S_127.jpg",
+      "author": "Littootze 622 Miammoel",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Amostras minerais e de rocha vulcânica no Volcano Discovery Centre em Sai Kung",
+      "caption_pt": "Vitrines com amostras litológicas de rochas vulcânicas do Geoparque Global de Hong Kong em Sai Kung (CC0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-018-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/HK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E9%A6%99%E6%B8%AF%E8%81%AF%E5%90%88%E5%9C%8B%E6%95%99%E7%A7%91%E6%96%87%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92_%E7%81%AB%E5%B1%B1%E6%8E%A2%E7%9F%A5%E9%A4%A8_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_%E5%B2%A9%E7%9F%B3%E6%A8%A3%E6%9C%AC_rock_sample_June_2025_R12S_128.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_SKD_西貢_Sai_Kung_Town_香港聯合國教科文組織世界地質公園_火山探知館_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_岩石樣本_rock_sample_June_2025_R12S_128.jpg",
+      "author": "Littootze 622 Miammoel",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Coleção didática de rochas riolíticas e basálticas em exposição em Sai Kung",
+      "caption_pt": "Exposição comparativa de texturas vulcânicas no centro interpretativo do geoparque em Sai Kung (CC0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-018-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/HK_SKD_%E8%A5%BF%E8%B2%A2_Sai_Kung_Town_%E9%A6%99%E6%B8%AF%E8%81%AF%E5%90%88%E5%9C%8B%E6%95%99%E7%A7%91%E6%96%87%E7%B5%84%E7%B9%94%E4%B8%96%E7%95%8C%E5%9C%B0%E8%B3%AA%E5%85%AC%E5%9C%92_%E7%81%AB%E5%B1%B1%E6%8E%A2%E7%9F%A5%E9%A4%A8_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_June_2025_R12S_203.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_SKD_西貢_Sai_Kung_Town_香港聯合國教科文組織世界地質公園_火山探知館_Hong_Kong_UNESCO_Global_Geopark_Volcano_Discovery_Centre_June_2025_R12S_203.jpg",
+      "author": "Littootze 622 Miammoel",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Painéis e galerias internas do Volcano Discovery Centre em Sai Kung",
+      "caption_pt": "Sala expositiva dedicada à formação geológica da supercaldeira vulcânica de Sai Kung (CC0).",
       "season": null,
       "verified": true
     }
@@ -105,10 +156,34 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Volcano Discovery Centre Refurbishment Notice (from Jan 1, 2026 to H1 2027)",
+      "url": "https://www.geopark.gov.hk",
+      "publisher": "Hong Kong UNESCO Global Geopark",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "availability",
+        "seasonality"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Acesso gratuito às áreas abertas; deslocamento de táxi entre Sai Kung e East Dam custa ~HK$ 130–160 por trajeto e ônibus KMB 9A opera apenas em domingos/feriados."
+  ],
   "active": true
 }

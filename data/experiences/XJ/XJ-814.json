@@ -36,8 +36,8 @@
     "Bacia de Junggar"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 46.1144049,
+    "longitude": 85.7609614,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,20 +60,20 @@
     "environment": "outdoor",
     "opening_hours": "Diariamente no inverno ~10:00–18:30 (horário solar de Xinjiang)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): tarifa reduzida de baixa temporada, ventos gélidos frequentes; proteção facial e óculos contra areia/frio recomendados."
     ],
     "best_time": "Fim de tarde (horário de Pequim ~17:00–18:30) para luz oblíqua nos estratos",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XJ-814-01",
+      "type": "cover",
+      "author": "M3th04",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%96%86%E4%B9%8C%E5%B0%94%E7%A6%BE%E9%AD%94%E9%AC%BC%E5%9F%8E%E6%99%AF%E8%A7%82.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E6%96%B0%E7%96%86%E4%B9%8C%E5%B0%94%E7%A6%BE%E9%AD%94%E9%AC%BC%E5%9F%8E%E6%99%AF%E8%A7%82.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Formações sedimentares yardang esculpidas pelo vento na Cidade Fantasma de Wuerhe (jun. 2026)",
+      "caption_pt": "Morros estratificados e corredores áridos em Karamay na bacia norte de Xinjiang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-814-02",
+      "type": "gallery",
+      "author": "Fanghong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Devil%27s_City.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Devil%27s_City.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pináculos de arenito erodido sob céu aberto no parque geológico de Wuerhe",
+      "caption_pt": "Efeito da erosão eólica diferencial sobre camadas lacustres cretáceas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-814-03",
+      "type": "gallery",
+      "author": "Nyx Ning",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%96%86-%E5%88%B6%E9%AB%98%E7%82%B9%E4%B8%8A%E8%A7%82%E9%AD%94%E9%AC%BC%E5%9F%8E_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%E6%96%B0%E7%96%86-%E5%88%B6%E9%AB%98%E7%82%B9%E4%B8%8A%E8%A7%82%E9%AD%94%E9%AC%BC%E5%9F%8E_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista do mirante elevado sobre o campo extenso de yardangs em Karamay",
+      "caption_pt": "Leitura espacial do alinhamento paralelo das cristas ao longo dos ventos dominantes",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-814-04",
+      "type": "gallery",
+      "author": "罗布泊",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%B8%82_China_Xinjiang,_Karamay_China_Xinjiang_Urumqi_-_panoramio_(5).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%B8%82_China_Xinjiang%2C_Karamay_China_Xinjiang_Urumqi_-_panoramio_%285%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Estrada interna e paredões laminares vermelhos no labirinto de Wuerhe",
+      "caption_pt": "Escala geológica próxima observada ao longo do trajeto do trenzinho/ônibus",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-814-05",
+      "type": "gallery",
+      "author": "罗布泊",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%B8%82_China_Xinjiang,_Karamay_China_Xinjiang_Urumqi_-_panoramio_(9).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/%E4%B8%AD%E5%9B%BD%E6%96%B0%E7%96%86%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%B8%82_China_Xinjiang%2C_Karamay_China_Xinjiang_Urumqi_-_panoramio_%289%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Silhuetas escalonadas em tons ocres nos setores centrais da Cidade Fantasma",
+      "caption_pt": "Detalhe das superfícies esculpidas que originaram a fama sonora dos ventos no local",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +165,23 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 魔鬼城 乌尔禾",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%AD%94%E9%AC%BC%E5%9F%8E%20%E4%B9%8C%E5%B0%94%E7%A6%BE&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). Lembre-se de que em Xinjiang a luz solar acompanha ~2 horas de defasagem em relação ao horário oficial de Pequim."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). Lembre-se de que em Xinjiang a luz solar acompanha ~2 horas de defasagem em relação ao horário oficial de Pequim.",
+    "Coordenada WGS84: parque geológico no OSM way/1262110121 (46.1144049, 85.7609614)."
   ],
   "active": true
 }

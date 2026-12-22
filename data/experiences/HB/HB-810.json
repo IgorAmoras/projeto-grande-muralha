@@ -38,8 +38,8 @@
     "ponte"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.55220108,
+    "longitude": 114.28278652,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Travessia pedonal pública aberta diariamente (24h); confirmar horários de elevadores e mirantes das torres de cabeceira.",
+    "opening_hours": "Tabuleiro pedonal superior da ponte aberto 24h gratuitamente; torre/elevador panorâmico da cabeceira de Wuchang com operação diurna (tipicamente 08:00–18:00, ingresso avulso local).",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-810-01",
+      "type": "cover",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A0286-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/0286-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Treliça de aço da Primeira Ponte do Rio Yangtzé em Wuhan iluminada ao entardecer",
+      "caption_pt": "Travessia pedonal da Ponte do Yangtzé de Wuhan rumo a Wuchang ao entardecer (setembro de 2008) · foto: Vmenkov",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-810-02",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A0279-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/0279-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cabeceira de Hanyang e torre monumental da Ponte do Yangtzé em Wuhan",
+      "caption_pt": "Entrada pela cabeceira de Hanyang na Ponte do Yangtzé de Wuhan com perfil de Wuchang ao fundo (2008) · foto: Vmenkov",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-810-03",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A0280-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/0280-Wuhan-First-Bridge-in-the-evening-Hanyang-end.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Tabuleiro rodoviário superior e pilares da Primeira Ponte do Yangtzé vistos do lado de Hanyang",
+      "caption_pt": "Tabuleiro superior e torres históricas da extremidade Hanyang da Ponte do Yangtzé (2008) · foto: Vmenkov",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-810-04",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A0287-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/0287-Wuhan-First-Bridge-in-the-evening-going-to-Wuchang.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva estrutural das vigas metálicas e iluminação da ponte de Wuhan sobre o rio",
+      "caption_pt": "Geometria da treliça contínua e perspectiva ao longo da travessia para Wuchang (2008) · foto: Vmenkov",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-810-05",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A0290-Wuhan-First-Bridge-in-the-evening-Wuchang-end.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/0290-Wuhan-First-Bridge-in-the-evening-Wuchang-end.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acesso pedonal na extremidade de Wuchang da Primeira Ponte do Rio Yangtzé",
+      "caption_pt": "Escadaria e entrada da passarela pedonal na cabeceira de Wuchang (2008) · foto: Vmenkov",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.wuhan.gov.cn/bridge/wuhanyangtze/index.shtml",
@@ -96,6 +167,16 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: First Wuhan Yangtze Bridge (Q8039097)",
+      "url": "https://www.wikidata.org/wiki/Q8039097",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +184,9 @@
   "notes": [
     "Desenvolve a pista D-CQ-005 registrada em research/DISCOVERIES.json.",
     "Verificar no local o funcionamento e eventual tarifa simbólica do elevador histórico da torre de cabeceira de Wuchang; a caminhada pela ponte em si é gratuita.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q8039097 (30.55220108, 114.28278652).",
+    "Passarela pública gratuita 24h; em outubro de 2026 foi noticiada a reabertura/operação do terraço panorâmico da torre de cabeceira de Wuchang em horário diurno (~08:00–18:00)."
   ],
   "active": true
 }

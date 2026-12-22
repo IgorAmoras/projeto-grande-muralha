@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Reserve tempo para cruzar cinema, design e cultura visual contemporânea.",
-  "description": "Arte contemporânea, arquitetura, design, cinema e cultura visual. Reservar duração compatível com visitante altamente interessado.",
-  "historical_context": null,
+  "description": "Primeiro museu global de cultura visual contemporânea da Ásia no West Kowloon Cultural District, reunindo em 33 galerias e mais de 17.000 m² arte contemporânea chinesa pós-1979 (Coleção Sigg), design industrial asiático, arquitetura radical, cinema e exposições especiais de grande escala.",
+  "historical_context": "Projetado por Herzog & de Meuron em parceria com TFP Farrells e Arup e inaugurado em novembro de 2021, o edifício em T invertido foi estruturalmente suspenso sobre os túneis ferroviários subterrâneos do Airport Express através de megavigas que escavaram e revelaram o átrio subterrâneo chamado Found Space.",
   "why_visit": "Reserve tempo para cruzar cinema, design e cultura visual contemporânea.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Found Space: vazio estrutural subterrâneo escavado sobre as vigas que transpassam o metrô Airport Express",
+    "Coleção M+ Sigg abrangendo quatro décadas de arte experimental chinesa de 1979 aos anos 2010",
+    "Galerias Things, Spaces, Interactions de design industrial, eletrônica asiática e arquitetura moderna",
+    "Roof Garden voltado ao porto e fachada LED monumental na torre horizontal"
+  ],
   "categories": [
     "art",
     "cinema",
@@ -27,14 +32,14 @@
     "museum"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.300958,
+    "longitude": 114.159645,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.0,
+    "recommended": 5.0,
+    "deep_dive": 7.5
   },
   "time_hours": {
     "travel": null,
@@ -45,24 +50,28 @@
     "currency": "HKD",
     "minimum": 190,
     "maximum": 190,
-    "verified_at": "2026-12-20"
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Qui e Dom 10:00–18:00; Sexta 10:00–22:00; Sábado 10:00–20:00",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Qui, Sáb e Dom 10:00–18:00; Sexta 10:00–22:00 (última entrada 30 min antes)",
+    "closed_days": [
+      "segunda-feira"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Aberto o ano inteiro (fechado às segundas); às sextas opera até 22h permitindo explorar o vasto acervo com tranquilidade."
+    ],
+    "best_time": "Sexta-feira da tarde até as 22:00, ou dia útil na abertura às 10:00.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +91,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Museu M+",
       "caption_pt": "Museu M+",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-015-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/M%2B%2C_West_Kowloon%2C_Hong_Kong.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M+,_West_Kowloon,_Hong_Kong.jpg",
+      "author": "Noshoelaces 99",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista aérea do edifício em T invertido do Museu M+ em West Kowloon",
+      "caption_pt": "Volume horizontal em laje de cerâmica e torre vertical do Museu M+ junto à orla de West Kowloon (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-015-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/WKCD_M%2B%2C_2021.11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WKCD_M+,_2021.11.jpg",
+      "author": "Lord Jaraxxus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada inaugurada do Museu M+ vista do parque de West Kowloon",
+      "caption_pt": "Perspectiva externa do Museu M+ em novembro de 2021 no mês de sua abertura ao público (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-015-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/HK_%E8%A5%BF%E4%B9%9D%E9%BE%8D_Kowloon_West_%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%80_WKCD_M%2B_Plus_%E7%BE%8E%E8%A1%93%E9%A4%A8_Museum_May_2022_Px3_45.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_西九龍_Kowloon_West_西九文化區_WKCD_M+_Plus_美術館_Museum_May_2022_Px3_45.jpg",
+      "author": "Tong Tong Ying Yung Lim Liu Lau",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior de galerias e circulação em concreto do Museu M+",
+      "caption_pt": "Espaço interno expositivo de pé-direito elevado no Museu M+ fotografado em maio de 2022 (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-015-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/HK_Kln_%E8%A5%BF%E4%B9%9D%E9%BE%8D_Kowloon_West_%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%80_WKCD_M%2B_Plus_%E7%BE%8E%E8%A1%93%E9%A4%A8_Museum_July_2022_Px3_106.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Kln_西九龍_Kowloon_West_西九文化區_WKCD_M+_Plus_美術館_Museum_July_2022_Px3_106.jpg",
+      "author": "KWANRZEEM Won LIMDDABBIE",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Exposição e instalações artísticas internas no Museu M+",
+      "caption_pt": "Galeria de arte contemporânea e design em visitação no Museu M+ (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -119,13 +184,46 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata Q10851500 — M+",
+      "url": "https://www.wikidata.org/wiki/Q10851500",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "M+ Museum Official Tickets & Opening Hours",
+      "url": "https://www.mplus.org.hk",
+      "publisher": "M+ Museum West Kowloon",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso padrão pago. Há espaços gratuitos. Revalidar tarifa em 2027.",
-    "Gem-03 Dimensão B: sexta-feira estende regularmente até 22:00, além de eventos sazonais noturnos M+ at Night (19:00–24:00) no West Kowloon."
+    "Gem-03 Dimensão B: sexta-feira estende regularmente até 22:00, além de eventos sazonais noturnos M+ at Night (19:00–24:00) no West Kowloon.",
+    "Ingresso padrão unificado de HK$ 190 (cobre galerias gerais e exposições especiais conforme política vigente); Found Space, átrio térreo e Roof Garden têm acesso livre."
   ],
   "active": true
 }

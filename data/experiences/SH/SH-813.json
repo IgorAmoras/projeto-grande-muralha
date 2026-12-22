@@ -37,8 +37,8 @@
     "automação"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.169515,
+    "longitude": 121.366325,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.15,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
@@ -61,7 +61,7 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 10h às 16h (última entrada 15h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-813-img-01",
+      "type": "cover",
+      "author": "Szalai.laci",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Metro_Museum.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Shanghai_Metro_Museum.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada externa do Museu do Metrô de Xangai na Wuzhong Road",
+      "caption_pt": "Fachada do Museu do Metrô de Xangai próximo à estação Ziteng Road (Linha 10).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-813-img-02",
+      "type": "gallery",
+      "author": "Szalai.laci",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Metro_Museum_interior.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Shanghai_Metro_Museum_interior.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão expositivo interno do Museu do Metrô de Xangai com maquetes de estações",
+      "caption_pt": "Galeria interna dedicada à engenharia de túneis em solo aluvial de Xangai.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-813-img-03",
+      "type": "gallery",
+      "author": "Ilovechinarailways",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ShanghaiMetroMuseumSimulator.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/ShanghaiMetroMuseumSimulator.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Simulador de cabine de condução de trem do metrô dentro do museu",
+      "caption_pt": "Cabine simuladora interativa de condução metroviária em Minhang.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-813-img-04",
+      "type": "gallery",
+      "author": "Antigng",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retired_control_panel_of_People%27s_Square_interlocking_on_Shanghai_Metro_Line_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Retired_control_panel_of_People%27s_Square_interlocking_on_Shanghai_Metro_Line_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painel sinótico de intertravamento desativado da Estação Praça do Povo na Linha 1",
+      "caption_pt": "Painel original de sinalização e intertravamento ferroviário da Linha 1 preservado em exposição.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Shanghai_Metro_Museum",
@@ -96,6 +153,16 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Shanghai Metro Museum (Q22100477) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q22100477",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +170,9 @@
   "notes": [
     "Endereço: 1799 Wuzhong Road, Minhang (闵行区吴中路1799号). Metrô Linha 10 até Ziteng Road (紫藤路站, saída 1).",
     "Tarifa padrão 30 CNY; terças-feiras gratuitas para visitantes individuais.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Horário 10:00–16:00 (última entrada 15:30; fecha segundas); tarifa ~30 CNY com passaporte físico (confirmar eventuais sessões pós-reabertura de 2026). Metrô Linha 10 Ziteng Rd.",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta Metrô Linha 10 Ziteng Rd); waiting=0.15h; total=3.45h sobre recommended=2h."
   ],
   "active": true
 }

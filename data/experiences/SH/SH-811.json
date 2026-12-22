@@ -37,8 +37,8 @@
     "telescópio"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.0963,
+    "longitude": 121.1885,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.4,
+    "waiting": 0.15,
+    "total": 5.05
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-811-img-01",
+      "type": "cover",
+      "author": "User:Mountain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sheshan_Observatory.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício histórico de tijolos de 1900 com cúpula metálica no alto da Colina Sheshan",
+      "caption_pt": "Observatório Astronômico de Sheshan (1900) em Songjiang, sede do Museu Astronômico histórico.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-811-img-02",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory,_2026-12-05_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sheshan_Observatory%2C_2026-12-05_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista externa de inverno da cúpula astronômica na Colina Sheshan Oeste",
+      "caption_pt": "Pavilhão e cúpula do astrógrafo refrator duplo em dezembro (dezembro de 2026).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-811-img-03",
+      "type": "gallery",
+      "author": "HouZ42",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%98%E5%B1%B1%E5%A4%A9%E6%96%87%E5%8F%B0%E7%9A%84%E5%8D%8A%E7%90%83%E5%BD%A2%E9%A1%B6.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E4%BD%98%E5%B1%B1%E5%A4%A9%E6%96%87%E5%8F%B0%E7%9A%84%E5%8D%8A%E7%90%83%E5%BD%A2%E9%A1%B6.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe estrutural da cúpula giratória de ferro de 1900 em Sheshan",
+      "caption_pt": "Cúpula hemisférica histórica abrigando o telescópio refrator de 40 cm (1900).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-811-img-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory,_2026-12-05_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sheshan_Observatory%2C_2026-12-05_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala museológica anexa ao Observatório Histórico de Sheshan",
+      "caption_pt": "Pátio expositivo no topo da colina arborizada em Songjiang.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sham.ac.cn/",
@@ -97,6 +154,16 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Sheshan Observatory (Q10886470) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10886470",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +171,9 @@
   "notes": [
     "Não confundir com SH-003 (Museu de Astronomia de Xangai em Lingang, Pudong): Sheshan fica no distrito de Songjiang (acesso via Metrô Linha 9 até Sheshan Station seguido de ônibus local ou táxi até West Sheshan).",
     "Ingresso de referência: 12 CNY pago no local (muito menor e mais acessível que o megamuseu de Lingang).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Distinto de SH-003 (planetário em Lingang): trata-se do observatório histórico fundado em 1900 no topo de West Sheshan (Songjiang). Acesso via Metrô Linha 9 até Sheshan + ônibus/táxi + subida a pé pela colina.",
+    "Tempo estimado (time_hours): travel=2.4h (ida e volta Metrô Linha 9 até Sheshan + trecho rodoviário); waiting=0.15h; total=5.05h sobre recommended=2.5h."
   ],
   "active": true
 }

@@ -49,30 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Cadastro municipal de 2022, terça a domingo das 9h às 17h, verificação até 16h30. Revalidar.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta pela manhã com reserva gratuita antecipada (ou verificação de passaporte no acesso) no antigo Grande Hotel Jiangxi",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "alt_pt": "Antigo Jiangxi Grand Hotel, memorial da insurreição",
       "caption_pt": "Antigo Jiangxi Grand Hotel, memorial da insurreição · 12/07/2012",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "JX-003-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Qiyi_Jinianguan_20120712-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nanchang_Bayi_Qiyi_Jinianguan_20120712-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício histórico do antigo Grande Hotel Jiangxi, quartel-general de 1 de agosto de 1927 em Nanchang",
+      "caption_pt": "Arquitetura republicana de 1924 convertida no Memorial da Insurreição de Nanchang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JX-003-03",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Qiyi_Jinianguan_2018.01.20_16-02-26.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Nanchang_Bayi_Qiyi_Jinianguan_2018.01.20_16-02-26.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e fachada de inverno (jan. 2018) do complexo memorial em Nanchang",
+      "caption_pt": "Registro de janeiro mostrando o pavilhão expositivo anexo e o prédio histórico",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-003-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Calligraphy_by_Jiang_Zemin_at_Nanchang_Uprising_Museum,_2016-11-05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Calligraphy_by_Jiang_Zemin_at_Nanchang_Uprising_Museum%2C_2016-11-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão interno comemorativo e painel monumental no Museu da Insurreição de Nanchang",
+      "caption_pt": "Exposição histórica detalhando o levante militar de agosto de 1927",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-003-05",
+      "type": "gallery",
+      "author": "Vnana",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20211211_%E5%8D%97%E6%98%8C%E8%B5%B7%E4%B9%89%E8%B4%BA%E9%BE%99%E6%8C%87%E6%8C%A5%E9%83%A8%E6%97%A7%E5%9D%80.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/20211211_%E5%8D%97%E6%98%8C%E8%B5%B7%E4%B9%89%E8%B4%BA%E9%BE%99%E6%8C%87%E6%8C%A5%E9%83%A8%E6%97%A7%E5%9D%80.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo posto de comando de He Long em dezembro de Nanchang (dez. 2021)",
+      "caption_pt": "Anexo histórico associado ao mesmo circuito urbano de memória de 1927",
+      "season": "winter",
       "verified": true
     }
   ],

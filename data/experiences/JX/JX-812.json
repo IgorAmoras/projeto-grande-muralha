@@ -36,8 +36,8 @@
     "historia-politica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.5709944,
+    "longitude": 114.1604417,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 8h00 às 17h00 (última entrada 16h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais — verificar calendário invernal)"
     ],
     "reservation_required": false,
     "reservation_url": "https://www.jgsgmbwg.com/",
@@ -69,13 +69,13 @@
       "Inverno úmido e nebuloso na serra de Jinggangshan; não é permitido entrar no museu com malas grandes."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JX-812-01",
+      "type": "cover",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%95%E5%86%88%E5%B1%B1%E9%9D%A9%E5%91%BD%E5%8D%9A%E7%89%A9%E9%A6%86_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E4%BA%95%E5%86%88%E5%B1%B1%E9%9D%A9%E5%91%BD%E5%8D%9A%E7%89%A9%E9%A6%86_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental do Museu Revolucionário de Jinggangshan em Ciping, Jiangxi",
+      "caption_pt": "Acervo histórico documentando a base rural de 1927–1929 nas montanhas entre Jiangxi e Hunan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JX-812-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%95%E5%86%88%E5%B1%B1%E9%9D%A9%E5%91%BD%E5%8D%9A%E7%89%A9%E9%A6%86_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E4%BA%95%E5%86%88%E5%B1%B1%E9%9D%A9%E5%91%BD%E5%8D%9A%E7%89%A9%E9%A6%86_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esplanada de acesso e escadarias centrais do Museu Revolucionário de Jinggangshan",
+      "caption_pt": "Complexo museográfico implantado no vale de Ciping a ~800 m de altitude",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jgsgmbwg.com/",
@@ -98,13 +127,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q122869264 — Jinggangshan Revolutionary Museum",
+      "url": "https://www.wikidata.org/wiki/Q122869264",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Visitantes individuais entram gratuitamente com documento/passaporte sem necessidade de reserva fora de feriados de pico; malas são proibidas na segurança.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q122869264 (Jinggangshan Revolutionary Museum)."
   ],
   "active": true
 }

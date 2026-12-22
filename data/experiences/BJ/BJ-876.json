@@ -36,8 +36,8 @@
     "CNFM"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9951,
+    "longitude": 116.51493056,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 7.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.3,
+    "total": 6.8
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Ter–Sex 09:00–17:00 (entra até 16:30); Sáb–Dom 09:00–20:30 (pisos 2–4 encerram 17:00, piso 1 segue até 20:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados nacionais)"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": "http://www.cnfm.org.cn/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-876-img-01",
+      "type": "cover",
+      "author": "Steven Sun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_20230407_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/China_National_Film_Museum_20230407_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada geométrica contemporânea do Museu Nacional do Cinema da China",
+      "caption_pt": "Fachada externa e volume arquitetônico do Museu Nacional do Cinema da China (CNFM).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-876-img-02",
+      "type": "gallery",
+      "author": "Steven Sun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IMAX_film_projector_in_China_National_Film_Museum_20230407.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/IMAX_film_projector_in_China_National_Film_Museum_20230407.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Projetor cinematográfico IMAX histórico em exposição no Museu Nacional do Cinema",
+      "caption_pt": "Projetor IMAX de grande formato exibido na ala tecnológica do CNFM.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-876-img-03",
+      "type": "gallery",
+      "author": "Steven Sun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_20230407_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/China_National_Film_Museum_20230407_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe de painéis pretos e pele de vidro inclinada do CNFM",
+      "caption_pt": "Composição arquitetônica em alumínio preto e vidro do pavilhão expositivo.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-876-img-04",
+      "type": "gallery",
+      "author": "Carla Antonini",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Film_Museum_Entrance.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/China_National_Film_Museum_Entrance.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pórtico de ingresso em quatro arcos metálicos no CNFM",
+      "caption_pt": "Arcos geométricos da entrada principal voltados para a ala de exposições e cinemas.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.cnfm.org.cn/",
@@ -97,12 +154,34 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "China National Film Museum (Q5099799) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5099799",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "IMAX film projector in China National Film Museum 20230407.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:IMAX_film_projector_in_China_National_Film_Museum_20230407.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Cinema & Museus Especializados (G3-B028). Fica no nordeste de Chaoyang próximo a 798; deslocamento por táxi/aplicativo costuma ser mais direto que baldeações de metrô."
+    "Campanha Cinema & Museus Especializados (G3-B028). Fica no nordeste de Chaoyang próximo a 798; deslocamento por táxi/aplicativo costuma ser mais direto que baldeações de metrô.",
+    "Sobreposição institucional identificada com BJ-811 (China National Film Museum / 中国电影博物馆): não duplicar deslocamento nem visita no roteiro. Entrada gratuita às galerias mediante reserva prévia com passaporte físico (verificação manual na portaria; sessões IMAX cobradas à parte; sábado e domingo o térreo estende até 20:30).",
+    "Tempo estimado (time_hours): travel=1.5h (ida e volta Metrô Linha 14/15 até Wangjing + ônibus/táxi em Nangao); waiting=0.3h; total=6.8h sobre recommended=5.0h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.909465,
+    "longitude": 116.42502,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.15,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Ter–Dom 09:00–16:00 (última entrada entre 15:00 e 15:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados; sujeito a pausas eventuais de montagem de exposição)"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-877-img-01",
+      "type": "cover",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E9%82%AE%E6%94%BF%E9%82%AE%E7%A5%A8%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%E4%B8%AD%E5%9B%BD%E9%82%AE%E6%94%BF%E9%82%AE%E7%A5%A8%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada externa do Museu Nacional dos Correios e Selos em Jianguomen",
+      "caption_pt": "Sede do Museu Nacional dos Correios e Selos da China em Dongcheng.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-877-img-02",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E9%82%AE%E6%94%BF%E9%82%AE%E7%A5%A8%E5%8D%9A%E7%89%A9%E9%A6%862.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E4%B8%AD%E5%9B%BD%E9%82%AE%E6%94%BF%E9%82%AE%E7%A5%A8%E5%8D%9A%E7%89%A9%E9%A6%862.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica da entrada e vitrines externas do Museu Postal",
+      "caption_pt": "Acesso ao público do Museu dos Correios e Filatelia próximo à estação Jianguomen.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-877-img-03",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%A9%BF%E4%BD%BF%E7%94%BB%E5%83%8F%E7%A0%96.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%E9%A9%BF%E4%BD%BF%E7%94%BB%E5%83%8F%E7%A0%96.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tijolo pintado Wei-Jin retratando mensageiro postal a cavalo de Jiayuguan",
+      "caption_pt": "Tijolo funerário pintado do mensageiro imperial (Wei-Jin, Gansu) preservado na coleção postal.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "BJ-877-img-04",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%B3%E9%99%B5%E8%99%8E%E7%AC%A6.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E9%98%B3%E9%99%B5%E8%99%8E%E7%AC%A6.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Selos de autoridade em bronze em formato de tigre (Hufu de Yangling) da dinastia Qin",
+      "caption_pt": "Exemplar do selo bipartido em bronze de Yangling (dinastia Qin) usado para despacho militar oficial.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chnppmuseum.com/",
@@ -97,12 +154,24 @@
         "visit.closed_days",
         "description"
       ]
+    },
+    {
+      "title": "China National Post and Postage Stamp Museum (Q16699149) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16699149",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados (G3-B029). Confirmar se o sistema de reserva na véspera aceita passaporte ou registro presencial no prédio."
+    "Campanha Museus Especializados (G3-B029). Confirmar se o sistema de reserva na véspera aceita passaporte ou registro presencial no prédio.",
+    "Atenção operacional: o museu registrou períodos de fechamento temporário em 2025–2026 para manutenção; confirmar obrigatoriamente por telefone (010-65213816) antes do deslocamento.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 1/2 Jianguomen); waiting=0.15h; total=3.25h sobre recommended=2.5h."
   ],
   "active": true
 }

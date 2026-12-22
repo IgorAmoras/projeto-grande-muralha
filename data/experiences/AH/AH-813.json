@@ -35,8 +35,8 @@
     "anhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 33.8509783,
+    "longitude": 115.7800908,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Ano inteiro (temperatura subterrânea amena no inverno)."
     ],
     "best_time": "Manhã ou tarde em Bozhou (acessível por trem-bala desde Hefei ou Zhengzhou).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-813-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/20260210_Ancient_Tunnels_of_Bozhou_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acesso externo aos túneis militares antigos sob o centro de Bozhou em fevereiro de 2026",
+      "caption_pt": "Registro exato da segunda semana de fevereiro (10/02/2026) no complexo subterrâneo atribuído a Cao Cao",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "AH-813-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/20260210_Ancient_Tunnels_of_Bozhou_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria abobadada em tijolos cinzentos do Túnel Subterrâneo de Cao Cao em Bozhou (10/02/2026)",
+      "caption_pt": "Rede tática subterrânea multinível da transição Han Oriental / Três Reinos com respiros e armadilhas",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "AH-813-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/20260210_Ancient_Tunnels_of_Bozhou_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passagem estreita e nichos defensivos internos no labirinto militar de Bozhou (fev. 2026)",
+      "caption_pt": "Engenharia militar oculta projetada para deslocamento secreto de tropas sob a cidade",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "AH-813-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260210_Ancient_Tunnels_of_Bozhou_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/20260210_Ancient_Tunnels_of_Bozhou_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interseções subterrâneas em diferentes cotas no complexo tático de Bozhou (fev. 2026)",
+      "caption_pt": "Sistema de controle defensivo preservado no nordeste de Anhui",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -93,12 +150,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 曹操公园 亳州 (área representativa)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%9B%B9%E6%93%8D%E5%85%AC%E5%9B%AD%20%E4%BA%B3%E5%B7%9E&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-187 promovido em G2-B40. Ingresso adulto ~50 CNY (meia para estudantes/60–69)."
+    "Candidato D-G2-187 promovido em G2-B40. Ingresso adulto ~50 CNY (meia para estudantes/60–69).",
+    "Coordenada WGS84 representativa adjacente no Parque Cao Cao (way OSM 609697578 em Qiaocheng, Bozhou: 33.8509783, 115.7800908 — sem POI isolado para a portaria dos túneis). Todas as 4 fotos foram capturadas em 10/02/2026!"
   ],
   "active": true
 }

@@ -34,8 +34,8 @@
     "Memória da ocupação"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.832222,
+    "longitude": 123.460361,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -44,9 +44,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.25,
+    "total": 1.85
   },
   "cost": {
     "currency": "CNY",
@@ -62,18 +62,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta após reserva online com passaporte, reservando atenção emocional para a densidade do memorial de 1931.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +95,20 @@
       "season": null,
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "LN-003-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg",
+      "author": "陳炬燵",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Monumento monumental em forma de calendário no Museu de 18 de Setembro (dez/2009)",
+      "caption_pt": "Registro de dezembro marcando a entrada histórica do memorial (18 de setembro de 1931).",
+      "season": "Inverno",
+      "verified": true
     }
   ],
   "sources": [
@@ -143,6 +157,38 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata Q10878634 — 9.18 Historical Museum (Shenyang)",
+      "url": "https://www.wikidata.org/wiki/Q10878634",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Museu de 18 de Setembro — gratuidade, horário 09:00–16:30 e suporte a passaporte na reserva (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10878634",
+      "publisher": "Bendibao / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Mukden Incident Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mukden_Incident_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -150,7 +196,11 @@
   "notes": [
     "Conteúdo potencialmente perturbador. Separar a cronologia da interpretação oficial e confirmar acesso à praça em dias de gelo.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Gem-03 Dimensão B2: gratuito mediante reserva online antecipada em Shenyang."
+    "Gem-03 Dimensão B2: gratuito mediante reserva online antecipada em Shenyang.",
+    "Geolocalização (WGS84, Wikidata Q10878634): Museu Histórico de 18 de Setembro em Dadong, Shenyang (não duplicada a imagem LN-003-01 já existente).",
+    "Esforço emocional 5: memorial de guerra, ocupação militar e crimes contra civis em 1931–1945.",
+    "Acesso estrangeiro confirmado ('allowed'): reserva gratuita no WeChat oficial aceita passaporte (exige original na passagem presencial).",
+    "Tempo estimado via Metrô Linha 10/carro em Shenyang Norte: travel 0.6h ida e volta + waiting 0.25h + dur. min 1.0h = 1.85h."
   ],
   "active": true
 }

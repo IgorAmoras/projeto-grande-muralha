@@ -45,9 +45,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.05,
+    "total": 2.1
   },
   "cost": {
     "currency": "CNY",
@@ -57,13 +57,13 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 10:00–17:00",
+    "opening_hours": "09:30-12:30 e 13:30-16:30 (terça a domingo; fecha às segundas e no intervalo do almoço 12:30–13:30)",
     "closed_days": [
-      "Segunda-feira"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "Fica relativamente próximo do Museu Entomológico da Academia Chinesa de Ciências (Fenglin Rd) no mesmo distrito de Xuhui."
+    "Fica relativamente próximo do Museu Entomológico da Academia Chinesa de Ciências (Fenglin Rd) no mesmo distrito de Xuhui.",
+    "Coordenadas mantidas em null por ausência de entrada verificada no Wikidata/OSM (acesso fica próximo ao Metrô Linha 12 Middle Longhua Rd Saída 2, ~5 min a pé, na margem norte/sul conforme sinalização local). Entrada gratuita sem necessidade de reserva prévia; atenção ao fechamento do almoço 12:30–13:30. Sem fotos no Wikimedia Commons.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 12 Middle Longhua Rd); waiting=0.05h; total=2.1h sobre recommended=1.25h."
   ],
   "images": [],
   "sources": [

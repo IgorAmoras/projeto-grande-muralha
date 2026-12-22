@@ -36,8 +36,8 @@
     "realocação patrimonial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.7233333,
+    "longitude": 110.6875,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Baixa temporada (1/nov–31/mar): Ter–Dom 09:00–17:00 (última entrada 16:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados nacionais)"
+      "Segunda-feira (confirmar feriados e calendário de inverno antes do deslocamento a Ruicheng)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Inverno seco e frio em Ruicheng; pouquíssimos turistas estrangeiros garantem silêncio no Salão Sanqing."
     ],
     "best_time": "Manhã entre terça e sexta-feira, combinando audioguia ou guia local para leitura iconográfica do mural",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-817-01",
+      "type": "cover",
+      "author": "Underbar dk",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Palace_-_Chunyang_Hall.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Yongle_Palace_-_Chunyang_Hall.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão Chunyang no complexo do Palácio Yongle reconstruído em Ruicheng",
+      "caption_pt": "Conjunto de arquitetura taoísta da dinastia Yuan desmontado e realocado integralmente nos anos 1959–1965 antes do reservatório Sanmenxia",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-817-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260504_Yongle_Gong_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/20260504_Yongle_Gong_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo monumental dos salões do Palácio Yongle em registro de maio de 2026",
+      "caption_pt": "Alinhamento axial dos quatro edifícios reais preservando mais de 1.000 m² de murais Yuan intactos",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SX-817-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260504_Yongle_Gong_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/20260504_Yongle_Gong_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão Longhu e pátio arborizado do Palácio Yongle em Ruicheng (mai. 2026)",
+      "caption_pt": "Arquitetura em madeira e tijolo transferida peça a peça para evitar a inundação da antiga cidade de Yongle",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SX-817-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260504_Yongle_Gong_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/20260504_Yongle_Gong_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhes de cobertura e entablamento nos pavilhões Yuan do Palácio Yongle (mai. 2026)",
+      "caption_pt": "Reconstrução meticulosa da carpintaria de época Yuan no extremo sul de Shanxi",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SX-817-05",
+      "type": "gallery",
+      "author": "Francisco Anzola",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yongle_Palace_Votive_ribbon.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yongle_Palace_Votive_ribbon.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Fitas votivas taoístas e pátio silencioso no complexo do Palácio Yongle",
+      "caption_pt": "Continuidade devocional e atmosfera contemplativa ao redor dos salões de afrescos",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.yuncheng.gov.cn/",
@@ -106,12 +177,23 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "Wikidata Q2600698 — Yongle Palace",
+      "url": "https://www.wikidata.org/wiki/Q2600698",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024). Fotografia estritamente proibida no interior dos salões de murais para proteção de pigmentos."
+    "Campanha Taoísmo & Bibliotecas (G3-B024). Fotografia estritamente proibida no interior dos salões de murais para proteção de pigmentos.",
+    "Coordenada WGS84: Wikidata Q2600698 (Palácio Yongle em Ruicheng, Yuncheng)."
   ],
   "active": true
 }

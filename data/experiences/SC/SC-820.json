@@ -37,8 +37,8 @@
     "etnografia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.519722,
+    "longitude": 102.648611,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 10.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.0,
+    "waiting": 0.6,
+    "total": 3.6
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-820-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B6%8A%E8%A5%BF_SS3-8038%E7%89%B5%E5%BC%955634%E6%8E%A5%E8%BF%91%E6%99%AE%E9%9B%84%E7%AB%99_08.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E8%B6%8A%E8%A5%BF_SS3-8038%E7%89%B5%E5%BC%955634%E6%8E%A5%E8%BF%91%E6%99%AE%E9%9B%84%E7%AB%99_08.jpg",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva elétrica SS3-8038 rebocando o trem lento comunitário 5634 na chegada a Puxiong",
+      "caption_pt": "Composição ferroviária cruzando as montanhas de Daliangshan na antiga linha Chengdu–Kunming em trecho de interesse paisagístico.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_03.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_03.jpg",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem comunitário 5634 parado na estação rural de Mali na velha ferrovia Chengdu–Kunming",
+      "caption_pt": "Operação diária o ano inteiro servindo vilas Yi e municípios serranos com tarifas populares.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_01.jpg",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vagões de serviço público do trem lento 5634 em Daliangshan",
+      "caption_pt": "Contraste entre a infraestrutura ferroviária pesada original de 1970 e o cotidiano rural local.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinadaily.com.cn/",
@@ -95,12 +138,45 @@
         "historical_context",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q11089921 — Puxiong Railway Station",
+      "url": "https://www.wikidata.org/wiki/Q11089921",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q10894979 — Mianning Railway Station",
+      "url": "https://www.wikidata.org/wiki/Q10894979",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Chengdu-Kunming Railway (5633/5634 files)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chengdu%E2%80%93Kunming_Railway",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005). Bilhete comprável com passaporte pelo app/site oficial 12306 ou Trip.com."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Bilhete comprável com passaporte pelo app/site oficial 12306 ou Trip.com.",
+    "Geolocalização (WGS84, Wikidata Q11089921): âncora de embarque/término em Puxiong (普雄站, Yuexi, Liangshan). Estação intermediária relevante no percurso: Mianning (Q10894979: 28.286761, 102.190474).",
+    "Confirmado para estrangeiros e inverno: os trens lentos comunitários 5633/5634 operam diariamente o ano todo em fevereiro; bilhete comprável com passaporte no app 12306 ou no guichê manual da estação.",
+    "Convenção de tempo: travel=0.0 evita dupla contagem do deslocamento ferroviário já medido em duration_hours; waiting=0.6h para check-in de passaporte/embarque + dur. min 3.0h = total 3.6h."
   ],
   "active": true
 }

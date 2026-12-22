@@ -36,8 +36,8 @@
     "Ningbo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.81738889,
+    "longitude": 121.54122222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Combinável em Ningbo com o Pavilhão Tianyi (ZJ-007), o Museu dos Portos (ZJ-008) e o Sítio de Hemudu (ZJ-812)."
     ],
     "best_time": "Sábado ou domingo no fim da tarde para fotografar as fachadas sob luz rasante e depois iluminadas à noite (aberto até 21h).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-815-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Ningbo_Museum_-_55495581769.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Museum_-_55495581769.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Paredes inclinadas em técnica wa pan de tijolos e telhas reciclados no Museu de Ningbo",
+      "caption_pt": "Obra emblemática de Wang Shu erguida com milhões de tijolos e telhas demolidos de antigas aldeias (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-815-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ningbo_Museum_-_55495522958.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Museum_-_55495522958.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fendas angulares de iluminação natural no pátio superior do Museu de Ningbo",
+      "caption_pt": "Volumetria fraturada inspirada nas falésias costeiras da baía de Ningbo (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-815-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Mingzhou_city_model_in_Tang_Dynasty.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mingzhou_city_model_in_Tang_Dynasty.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Maquete urbana de Mingzhou (Ningbo) na dinastia Tang em exposição",
+      "caption_pt": "Reconstituição em escala da antiga cidade portuária de Mingzhou dentro das galerias históricas (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-815-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bamboo_art_exhibition%2C_Ningbo_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_art_exhibition,_Ningbo_Museum.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Galeria de entalhes em bambu no Museu de Ningbo",
+      "caption_pt": "Sala expositiva dedicada aos entalhes artesanais regionais de Zhejiang em Ningbo (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.nbmuseum.cn/",
@@ -97,6 +154,26 @@
         "visit.opening_hours",
         "visit.closed_days",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q1070226 — Ningbo Museum",
+      "url": "https://www.wikidata.org/wiki/Q1070226",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

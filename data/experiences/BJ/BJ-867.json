@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.90333333,
+    "longitude": 116.3875,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,21 +46,21 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 1.25,
+    "total": 3.35
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
+    "minimum": 30,
+    "maximum": 30,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Fechado à visitação avulsa na maior parte dos dias; acesso interno restrito a sessões/grupos autorizados ou datas específicas divulgadas",
+    "opening_hours": "09:00-15:00 (terça a domingo quando aberto; última entrada 14:30; fecha segundas e com frequência para atos de Estado)",
     "closed_days": [
-      "Datas com sessões políticas (incluindo preparativos das Duas Sessões em início de março!)"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-867-img-01",
+      "type": "cover",
+      "author": "Another Believer",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_(November_2016)_-_061.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Beijing_%28November_2016%29_-_061.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada leste e colunata monumental do Grande Salão do Povo vista da Praça Tiananmen",
+      "caption_pt": "Fachada principal do Grande Salão do Povo (1959) na borda oeste da Praça Tiananmen.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-867-img-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251026_Great_Hall_of_the_People.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20251026_Great_Hall_of_the_People.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico leste e escadaria cerimonial do Grande Salão do Povo",
+      "caption_pt": "Detalhe da colunata de ordem gigante e escadaria frontal (outubro de 2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-867-img-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Hall_of_the_People_at_night_(20231231184747).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Great_Hall_of_the_People_at_night_%2820231231184747%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grande Salão do Povo iluminado na véspera de Ano-Novo no inverno",
+      "caption_pt": "Iluminação noturna de inverno do edifício parlamentar chinês (dezembro de 2023).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-867-img-04",
+      "type": "gallery",
+      "author": "Palácio do Planalto from Brasilia, Brasil",
+      "source_url": "https://commons.wikimedia.org/wiki/File:14.03.2023_-_Encontro_com_o_Presidente_da_Assembleia_Popular_Nacional_da_China,_Zhao_Leji_(52815631317).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/14.03.2023_-_Encontro_com_o_Presidente_da_Assembleia_Popular_Nacional_da_China%2C_Zhao_Leji_%2852815631317%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Salão nobre interno de recepção oficial no Grande Salão do Povo",
+      "caption_pt": "Ambiência interna de um dos grandes salões cerimoniais do Grande Salão do Povo.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.people.com.cn/",
@@ -96,12 +153,36 @@
         "historical_context",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Great Hall of the People (Q72891) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q72891",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Great Hall of the People — ingresso e horário",
+      "url": "https://english.visitbeijing.com.cn/",
+      "publisher": "Visit Beijing",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "hours",
+        "reservation"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Socialista (G3-B011). ATENÇÃO PARA MARÇO DE 2027: início de março coincide tradicionalmente com as Duas Sessões (Lianghui), tornando o interior inacessível e aumentando segurança em toda a Avenida Chang'an."
+    "Campanha Arquitetura Socialista (G3-B011). ATENÇÃO PARA MARÇO DE 2027: início de março coincide tradicionalmente com as Duas Sessões (Lianghui), tornando o interior inacessível e aumentando segurança em toda a Avenida Chang'an.",
+    "Quando aberto ao público (ingresso 30 CNY liberado às 17:00 com 3 dias de antecedência via WeChat 人民大会堂参观预约 usando passaporte físico), exige passar pelos controles de Tiananmen (+1–1,5h de fila). ALERTA MÁXIMO: fecha com certeza durante as Duas Sessões (两会) no início de março de 2027 e sem aviso prévio por reuniões de Estado.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Tiananmen Oeste); waiting=1.25h (barreiras de segurança de Tiananmen); total=3.35h sobre recommended=1.5h."
   ],
   "active": true
 }

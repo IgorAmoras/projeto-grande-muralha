@@ -36,8 +36,8 @@
     "botanica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 21.9276,
+    "longitude": 101.2542,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro e início de março estão na estação seca ideal de Xishuangbanna (sem monções, céu claro e temperaturas agradáveis)."
     ],
     "best_time": "Chegar cedo (~8h) e dedicar o dia inteiro (combinando Zona Oeste e Zona Leste).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "YN-812-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/20251225_Banyan_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Figueira-estranguladora (banyan) na floresta do Jardim Botânico Tropical de Xishuangbanna (CAS, dezembro)",
+      "caption_pt": "Coleção viva de ecologia tropical mantida pela Academia Chinesa de Ciências em Menglun (dezembro de 2025)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-812-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251225_Coffea_arabica_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/20251225_Coffea_arabica_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cultivares de Coffea arabica no Jardim Botânico Tropical de Xishuangbanna (CAS)",
+      "caption_pt": "Coleção econômica e agronômica tropical ao ar livre em dezembro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-812-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251225_Cacao_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/20251225_Cacao_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Árvores de cacau (Theobroma cacao) com frutos no jardim de Menglun",
+      "caption_pt": "Diversidade botânica úmida conservada na península formada pelo Rio Luosuo",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-812-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251225_Adonidia_merrillii_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/20251225_Adonidia_merrillii_trees_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Palmeiras tropicais Adonidia merrillii no jardim da CAS em Xishuangbanna",
+      "caption_pt": "Alameda botânica das coleções de palmeiras do setor oeste em dezembro de 2025",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-812-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251225_Amorphophallus_paeoniifolius_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/20251225_Amorphophallus_paeoniifolius_in_the_Xishuangbanna_Tropical_Botanical_Garden%2C_Chinese_Academy_of_Sciences.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espécime de Amorphophallus paeoniifolius no Jardim Botânico Tropical de Xishuangbanna",
+      "caption_pt": "Coleção de flora tropical especializada aberta no inverno ameno do sul de Yunnan",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xtbg.ac.cn/",
@@ -94,13 +165,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Jardim Botânico Tropical de Xishuangbanna — Wikipedia / Menglun",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E9%99%A2%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3%E7%83%AD%E5%B8%A6%E6%A4%8D%E7%89%A9%E5%9B%AD",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto 80 CNY; carrinhos elétricos internos opcionais (50 CNY Zona Oeste / 100 CNY parque completo). Acesso via estação de trem-bala Xishuangbanna (linha Kunming–Vientiane) + traslado rodoviário (~1h até Menglun).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Jardim Botânico Tropical de Xishuangbanna (CAS) na península de Menglun (Wikipedia). Todas as fotografias foram tiradas em 25 de dezembro de 2025, atestando a exuberância verde no inverno."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Guanggu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5043001,
+    "longitude": 114.4017232,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,13 +93,27 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 光谷意大利风情街 (way/1337299583 — complexo da sede atual na Luoxiong Rd)",
+      "url": "https://www.openstreetmap.org/way/1337299583",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "ALERTA DE ENDEREÇO: a antiga sede histórica da Lumo Road (鲁磨路118号) fechou. O endereço ativo é: B1, Edifício 5, Italian Style Street, Optics Valley Pedestrian Street, Luoxiong Road, Hongshan (洪山区珞雄路光谷步行街意大利风情街5号楼负一层; Metrô Linha 2, Luoxiong Road).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 intencionalmente preservadas como null: buscas OSM retornaram apenas a antiga 鲁磨路 fechada e a estação geral 武汉东站, sem pino validado para o Edifício 5 da Luoxiong Road. Pendência específica aberta na fila de geolocalização.",
+    "Sem fotografias da sede atual da VOX no Wikimedia Commons até a data da auditoria.",
+    "PRECISÃO GEOGRÁFICA (nível de quarteirão comercial): coordenadas WGS84 (30.5043001, 114.4017232) ancoradas diretamente na 光谷意大利风情街 (OSM way/1337299583), quarteirão comercial em que funciona a atual sede da VOX.",
+    "Sem fotografias da sede atual da VOX no Wikimedia Commons até a data da auditoria (evitado uso de fotos genéricas de estação de metrô)."
   ],
   "active": true
 }

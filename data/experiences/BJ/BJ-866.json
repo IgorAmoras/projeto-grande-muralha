@@ -35,8 +35,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.0022844,
+    "longitude": 116.3224857,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.1,
+    "waiting": 0.35,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
@@ -65,7 +65,7 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "restricted",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "academic_term",
       "winter_good"
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -86,7 +86,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "O museu em si é gratuito de quarta a domingo, porém o ENTRAR no campus da Universidade Tsinghua requer reserva altamente disputada do passe de visitante ou convite acadêmico; planejar juntamente com BJ-826 (Museu de Arte de Tsinghua, que fica fora do perímetro restrito ou tem entrada dedicada)."
+    "O museu em si é gratuito de quarta a domingo, porém o ENTRAR no campus da Universidade Tsinghua requer reserva altamente disputada do passe de visitante ou convite acadêmico; planejar juntamente com BJ-826 (Museu de Arte de Tsinghua, que fica fora do perímetro restrito ou tem entrada dedicada).",
+    "Atualização oficial de acesso estrangeiro ('allowed' via e-mail prévio): como o miniprograma 参观清华 aceita apenas ID chinês, visitantes estrangeiros podem solicitar acesso ao campus 1 a 7 dias antes pelo e-mail bwb@mail.tsinghua.edu.cn (enviando nome completo, número e foto do passaporte, telefone, data e turno). Confirmar funcionamento durante as férias de inverno da universidade em fev/2027. Instalado no piso B2 do Edifício de Humanidades Meng Minwei.",
+    "Tempo estimado (time_hours): travel=1.1h (ida e volta Metrô Linha 4/15 Tsinghua East Road West Exit); waiting=0.35h (controle de portão); total=3.45h sobre recommended=2h."
   ],
   "images": [],
   "sources": [
@@ -101,6 +103,28 @@
         "opening_hours",
         "closed_days",
         "foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Mong Man Wai Humanities Building (Tsinghua Science Museum) — OpenStreetMap Way 80717723",
+      "url": "https://www.openstreetmap.org/way/80717723",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Tsinghua University — foreign campus visit booking",
+      "url": "https://www.tsinghua.edu.cn/",
+      "publisher": "Tsinghua University",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "foreign_access",
+        "reservation",
+        "hours"
       ]
     }
   ],

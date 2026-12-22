@@ -37,8 +37,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.54837,
+    "longitude": 114.05702,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 2.15
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-811-01",
+      "type": "cover",
+      "author": "Pathfinbird",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MOCAUP,_Futian,_Shenzhen_-_20260702_-_Front.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MOCAUP%2C_Futian%2C_Shenzhen_-_20260702_-_Front.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada envidraçada e exoesqueleto em treliça de aço do MOCAUP no Centro Cívico de Futian.",
+      "caption_pt": "Edifício unido de Arte Contemporânea e Planejamento Urbano projetado pela Coop Himmelb(l)au em Futian.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-811-02",
+      "type": "gallery",
+      "author": "Pathfinbird",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MOCAUP,_Futian,_Shenzhen_-_20260702_-_Stairs.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MOCAUP%2C_Futian%2C_Shenzhen_-_20260702_-_Stairs.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Átrio interno com escadaria escultural e a 'Nuvem' metálica suspensa dentro do MOCAUP.",
+      "caption_pt": "Estrutura interna da 'Nuvem' metálica e circulações verticais de grande vão livre.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-811-03",
+      "type": "gallery",
+      "author": "Timeahfurm002",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Futian_Fuzhong_Road_MOCAPE_Museum_of_Contemporary_Art_%26_Planning_Exhibition_facade_Sept_2017_IX1_03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_Futian_Fuzhong_Road_MOCAPE_Museum_of_Contemporary_Art_%26_Planning_Exhibition_facade_Sept_2017_IX1_03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva de rua a partir da Fuzhong 1st Road mostrando a extensão da fachada do MOCAPE.",
+      "caption_pt": "Fachada desconstrutivista no eixo cultural do Centro Cívico de Shenzhen.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-811-04",
+      "type": "gallery",
+      "author": "Renek78",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/01_The_Museum_of_Contemporary_Art_%26_Planning_Exhibition_in_2025.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Praça frontal e acesso público ao Museu de Arte Contemporânea e Planejamento Urbano em 2025.",
+      "caption_pt": "Entorno da praça cívica em Futian ao lado da Estação Children's Palace.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art_%26_Planning_Exhibition",
@@ -97,6 +154,16 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata · Museum of Contemporary Art and Planning Exhibition (Q17498976)",
+      "url": "https://www.wikidata.org/wiki/Q17498976",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +171,9 @@
   "notes": [
     "Endereço: 184 Fuzhong Road, Futian (福田区福中路184号). Metrô Linhas 3 ou 4 até Children's Palace (少年宫站, saída A2).",
     "Exposições permanentes gratuitas mediante reserva real-name (WeChat MOCAUP深圳两馆预约); visitantes estrangeiros sem telefone continental podem solicitar assistência presencial na entrada principal com passaporte. Exposições temporárias especiais podem ser pagas.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do MOCAUP / MOCAPE no Centro Cívico de Futian via Wikidata Q17498976 (WGS84).",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 3/4 (Estação Children's Palace / Civic Center); controle nominal por reserva/passaporte e segurança ~0,25h. Total = 0,4 + 0,25 + 1,5 (mínimo) = 2,15h."
   ],
   "active": true
 }

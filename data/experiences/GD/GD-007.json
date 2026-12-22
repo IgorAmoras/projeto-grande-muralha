@@ -46,9 +46,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 2.15
   },
   "cost": {
     "currency": "CNY",
@@ -64,18 +64,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta às 09:00, garantindo a reserva gratuita separada da 'câmara inferior da tumba' (墓室下层) na véspera pelo WeChat oficial",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -111,6 +111,76 @@
       "season": null,
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "GD-007-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231004_Mausoleum_of_Tri%E1%BB%87u_M%E1%BA%A1t.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/20231004_Mausoleum_of_Tri%E1%BB%87u_M%E1%BA%A1t.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Câmara funerária original em blocos de arenito vermelho escavada do Rei de Nanyue Zhao Mo.",
+      "caption_pt": "Câmara megalítica intacta da tumba real Han Ocidental preservada in situ dentro do museu.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-007-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231004_Outside_of_the_mausoleum_of_Tri%E1%BB%87u_M%E1%BA%A1t.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/20231004_Outside_of_the_mausoleum_of_Tri%E1%BB%87u_M%E1%BA%A1t.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura protetora piramidal e acesso superior ao mausoléu na Colina Xianggang.",
+      "caption_pt": "Estrutura arquitetônica em vidro e arenito protegendo o fosso funerário escavado.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-007-05",
+      "type": "gallery",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_King%E2%80%99s_Tomb,_Nanyue_King_Museum_2025.06-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Site_of_King%E2%80%99s_Tomb%2C_Nanyue_King_Museum_2025.06-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada modernista revestida de arenito vermelho da ala do Mausoléu do Rei de Nanyue.",
+      "caption_pt": "Edifício projetado por Mo Bozhi e He Jingtang sobre a encosta histórica.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-007-06",
+      "type": "gallery",
+      "author": "No Raisin At All",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_and_gold_tiger.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bronze_and_gold_tiger.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Talisma de tigre em bronze com incrustação de ouro escavado na tumba de Zhao Mo.",
+      "caption_pt": "Insignia de comando militar em bronze e ouro ('王命车徒') encontrada no mausoléu.",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "GD-007-07",
+      "type": "gallery",
+      "author": "中少",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Western_Han_Dynasty_Mausoleum_of_the_Nanyue_King_20230505.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Museum_of_the_Western_Han_Dynasty_Mausoleum_of_the_Nanyue_King_20230505.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria cerimonial frontal do Museu da Tumba do Rei de Nanyue em Yuexiu.",
+      "caption_pt": "Pórtico de acesso na Rua Jiefang Norte 867 em Guangzhou.",
+      "season": "spring",
+      "verified": true
     }
   ],
   "sources": [
@@ -195,6 +265,19 @@
         "visit.closed_days",
         "notes"
       ]
+    },
+    {
+      "title": "Nanyue King Museum Official · Tomb Exhibition Area Ticketing & Passport Access",
+      "url": "https://www.nywmuseum.org.cn/",
+      "publisher": "Museum of the Nanyue King",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access",
+        "cost.minimum"
+      ]
     }
   ],
   "research_status": "partial",
@@ -203,7 +286,9 @@
     "Metrô Yuexiu Park, saída E, 867 Jiefang North Road. Inteira comum de 10 CNY. O guia de 2026 admite compra presencial com identificação, enquanto a página geral pede reserva nominal. Para descer, reservar separadamente no WeChat do museu, gratuitamente, com um dia de antecedência. Confirmar aceitação de passaporte em ambos os controles. Visita guiada às 9h30, até 20 lugares, idioma a verificar.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
     "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
-    "Dimensão B4 (2026-12-21): O Museu Nanyue divide-se em dois núcleos distantes (~2 km) com regras distintas: Setor do Túmulo Real (10 CNY; subsolo da câmara funerária exige reserva extra e sistema para estrangeiros merece checagem pelo +86-20-36182920) vs. Setor do Palácio Real (`GD-008`, gratuito e com suporte direto a passaporte via WeChat)."
+    "Dimensão B4 (2026-12-21): O Museu Nanyue divide-se em dois núcleos distantes (~2 km) com regras distintas: Setor do Túmulo Real (10 CNY; subsolo da câmara funerária exige reserva extra e sistema para estrangeiros merece checagem pelo +86-20-36182920) vs. Setor do Palácio Real (`GD-008`, gratuito e com suporte direto a passaporte via WeChat).",
+    "[Reserva & Acesso] Sistema oficial WeChat ('南越王博物院') aceita reservas com passaporte para visitantes estrangeiros; ingresso adulto 10 CNY não inclui automaticamente a descida à câmara inferior da tumba ('墓室下层参观'), que exige reserva gratuita extra (vagas normalmente liberadas no dia anterior). Levar passaporte físico original para catraca/canal assistido.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 2 (Estação Yuexiu Park Saída E) desde o centro; checagem de ingresso/passaporte e fila da câmara inferior ~0,25h. Total = 0,4 + 0,25 + 1,5 (mínimo) = 2,15h."
   ],
   "active": true
 }

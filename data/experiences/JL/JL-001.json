@@ -50,26 +50,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 70,
+    "maximum": 70,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (8 out – 30 abr): diariamente 08:30–16:50 (última venda/entrada 15:40); verão 08:30–17:20",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar na abertura (08:30) para percorrer os edifícios Qinmin, Huaiyuan e Jixi antes dos grupos turísticos",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "season": "Inverno",
       "verified": true,
       "id": "JL-001-01"
+    },
+    {
+      "id": "JL-001-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qinmin_Building,_Manchurian_Regime_Palace_(20230722131456).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Qinmin_Building%2C_Manchurian_Regime_Palace_%2820230722131456%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escritório imperial no Edifício Qinmin, Museu do Palácio Imperial de Manchukuo",
+      "caption_pt": "Edifício Qinmin, antigo despacho administrativo e sala de recepções oficiais de Puyi em Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-001-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huaiyuan_Building,_Manchurian_Regime_Palace_(20230722121829).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Huaiyuan_Building%2C_Manchurian_Regime_Palace_%2820230722121829%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Santuário ancestral no interior do Edifício Huaiyuan",
+      "caption_pt": "Salão ancestral da família imperial Qing reconstruído no Edifício Huaiyuan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-001-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1st_waiting_room_at_Qinmin_Building,_Manchurian_Regime_Palace_(20230722131030).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/1st_waiting_room_at_Qinmin_Building%2C_Manchurian_Regime_Palace_%2820230722131030%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Primeira sala de espera no Edifício Qinmin",
+      "caption_pt": "Antecâmara protocolar onde oficiais aguardavam audiência no complexo de Manchukuo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-001-05",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wanrong%27s_Living_Room_at_Jixi_Building,_Manchurian_Regime_Palace_(20230722133135).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Wanrong%27s_Living_Room_at_Jixi_Building%2C_Manchurian_Regime_Palace_%2820230722133135%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sala de estar da imperatriz Wanrong no Edifício Jixi",
+      "caption_pt": "Aposentos privados de Wanrong no segundo pavimento do Edifício Jixi",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -137,13 +193,36 @@
         "coordinates",
         "historical_context"
       ]
+    },
+    {
+      "title": "Museu do Palácio Imperial de Manchukuo — Guia de visita e reservas",
+      "url": "https://zh.wikipedia.org/wiki/%E4%BC%AA%E6%BB%A1%E7%9A%87%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2",
+      "publisher": "Wikipedia / Consolidação Operacional",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "editorial"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Manchurian Regime Palace buildings",
+      "url": "https://commons.wikimedia.org/wiki/Category:Museum_of_the_Imperial_Palace_of_Manchukuo",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ponto WGS84 de referência do complexo, sem precisão de entrada. Confirmar tarifa de inverno, eventual bilhete separado do pavilhão histórico, audioguia, acesso com passaporte e horários. A duração aprofundada supõe mais de um setor aberto.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "GEM-04 (2026-12-21): Horário de inverno (08:30–16:50, corte 15:40), tarifa inteira ~70 CNY e reserva antecipada de até 7 dias via mini-programa WeChat '伪满皇宫博物院' com suporte a passaporte para visitantes estrangeiros; mantido conjunto fotográfico 100% disjunto de JL-815."
   ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "Huizhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.8040653,
+    "longitude": 117.2146527,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -61,8 +61,7 @@
     "environment": "indoor",
     "opening_hours": "Ambas as sedes: 9h às 17h (última entrada 16h30); Shushan fecha às segundas, Luyang fecha às terças.",
     "closed_days": [
-      "segunda-feira (Sede Shushan)",
-      "terça-feira (Sede Luyang)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -71,13 +70,13 @@
       "Museu interno adequado ao inverno; fins de semana e feriados na Sede Shushan exigem reserva prévia via WeChat/Alipay (安徽博物院); dias úteis dispensam reserva."
     ],
     "best_time": "Quarta a sexta (ambas as sedes abertas e sem necessidade de reserva).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-810-01",
+      "type": "cover",
+      "author": "Virgil Guo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anhui_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Anhui_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nova sede monumental do Museu Provincial de Anhui inspirada em pátios Huizhou (Shushan, Hefei)",
+      "caption_pt": "Edifício revestido de cinza e metal com cinco pavilhões articulados junto ao Lago dos Cisnes",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "AH-810-02",
+      "type": "gallery",
+      "author": "源義信",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-08-08_Anhui_Provincial_Museum_%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2026-08-08_Anhui_Provincial_Museum_%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Pátio espelhado e entrada da sede Shushan do Museu de Anhui (ago. 2026)",
+      "caption_pt": "Arquitetura contemporânea dialogando com o estilo 'Sishui Guitang' das casas mercantis de Huizhou",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "AH-810-03",
+      "type": "gallery",
+      "author": "Gary Lee Todd, Ph.D.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Anhui_Provincial_History_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2012_Anhui_Provincial_History_Museum_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Edifício histórico em estilo soviético da antiga sede (Luyang) do Museu de Anhui (dez. 2012)",
+      "caption_pt": "Sede de 1956 em Luyang usada em conjunto para exposições temáticas (registro real de final de dezembro)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "AH-810-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anhui_Provincial_History_Museum_(9974502195).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Anhui_Provincial_History_Museum_%289974502195%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Detalhe do pórtico neoclássico da sede histórica de Luyang em Hefei (dez. 2012)",
+      "caption_pt": "Arquitetura monumental dos anos 1950 preservada no centro antigo de Hefei",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Anhui_Museum",
@@ -97,13 +153,24 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 安徽博物院 合肥",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%20%E5%90%88%E8%82%A5&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Atenção aos dias de fechamento alternados: Sede Shushan fecha às segundas e Sede Luyang fecha às terças.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84 na sede nova de Shushan (way OSM 318703618: 31.8040653, 117.2146527); sede histórica de Luyang opera no centro antigo."
   ],
   "active": true
 }

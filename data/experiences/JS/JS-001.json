@@ -69,13 +69,13 @@
       "O guia local de 2026 indica fechamento na véspera e no primeiro dia do ano lunar. Reconfirmar exceções para fevereiro de 2027."
     ],
     "best_time": null,
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,6 +95,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Edifício principal do Museu de Nanquim",
       "caption_pt": "Edifício principal do Museu de Nanquim · 02/02/2017 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-001-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Inside_the_hall_of_Nanjing_Museum%2C_2015-06-20.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_the_hall_of_Nanjing_Museum,_2015-06-20.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão nobre com teto caixotado em madeira no Pavilhão Histórico do Museu de Nanquim",
+      "caption_pt": "Hall monumental do edifício original dos anos 1930 concebido por Liang Sicheng e Xu Jingzhi no Museu de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-001-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Knife_money_1_-_Nanjing_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Knife_money_1_-_Nanjing_Museum.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Moedas arcaicas em formato de faca exibidas nas galerias do Museu de Nanquim",
+      "caption_pt": "Numismática da Antiguidade Pré-Imperial do acervo arqueológico de Jiangsu em Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-001-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lamp_1_-_Nanjing_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lamp_1_-_Nanjing_Museum.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Luminária histórica em bronze preservada no Museu de Nanquim",
+      "caption_pt": "Peça de engenharia utilitária e metalurgia Han no acervo permanente do Museu de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-001-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lamp_2_-_Nanjing_Museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lamp_2_-_Nanjing_Museum.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Objeto cerimonial de iluminação em bronze exibido no Museu de Nanquim",
+      "caption_pt": "Detalhe de fundição de bronze da dinastia Han na coleção permanente de Nanquim (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -187,6 +243,27 @@
         "cost",
         "visit.opening_hours",
         "notes"
+      ]
+    },
+    {
+      "title": "Nanjing Museum — 7-Day Timed Free Reservation with Passport",
+      "url": "https://www.njmuseum.com",
+      "publisher": "Nanjing Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

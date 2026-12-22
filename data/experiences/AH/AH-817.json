@@ -36,8 +36,8 @@
     "Anhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.866176,
+    "longitude": 118.4305894,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Museu (1/out–30/abr): Ter–Dom 09:00–17:00 (entra até 16:30; extensão comum sex–sáb). Tunxi: rua 24h (lojas ~09:00–21:30)",
     "closed_days": [
-      "Museu fecha às segundas-feiras (exceto feriados nacionais)"
+      "Segunda-feira nos museus internos (Rua Antiga Tunxi aberta 24h)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Fevereiro úmido e frio no sul de Anhui; excelente abrigo cultural em caso de chuva ou neblina na montanha de Huangshan."
     ],
     "best_time": "Manhã/tarde no Museu Histórico e Cidade Antiga de Shexian (terça a domingo), encerrando a noite na Rua Antiga Tunxi",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-817-01",
+      "type": "cover",
+      "author": "猫猫的日记本",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tong_Deren_06_2013-04.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tong_Deren_06_2013-04.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Farmácia tradicional secular Tong Deren na Rua Antiga de Tunxi em Huangshan",
+      "caption_pt": "Fachada comercial em madeira talhada preservada desde a era Qing ao longo do eixo histórico de Tunxi",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-817-02",
+      "type": "gallery",
+      "author": "Arne Hückelheim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HuangShanCity.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/HuangShanCity.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Eixo pavimentado em lajes de pedra e sobrados Huizhou na Rua Antiga de Tunxi",
+      "caption_pt": "Arquitetura mercantil contínua conectada ao acervo documental da cultura Huizhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "AH-817-03",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Daizhen.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Daizhen.jpg",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Memorial ao filósofo e filólogo Qing Dai Zhen na Rua Antiga de Tunxi",
+      "caption_pt": "Memória intelectual da escola de erudição crítica (kaojuxue) originária do sul de Anhui",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "AH-817-04",
+      "type": "gallery",
+      "author": "章彦博",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E4%B8%AD%E5%9B%BD%E5%BE%BD%E5%B7%9E%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%E5%AE%89%E5%BE%BD%E4%B8%AD%E5%9B%BD%E5%BE%BD%E5%B7%9E%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86.jpeg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada e cobertura monumental inspirada em Huizhou do Museu da Cultura de Huizhou",
+      "caption_pt": "Acervo de contratos fundiários Ming–Qing, xilogravuras e arquitetura doméstica da região",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ahhzlsbwg.com/",
@@ -108,12 +165,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 徽州历史博物馆 歙县 & 屯溪老街",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%BE%BD%E5%B7%9E%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Ofícios (G3-B028)."
+    "Campanha Museus Especializados & Ofícios (G3-B028).",
+    "Coordenada WGS84 registrada no Museu Histórico de Huizhou em Shexian (way OSM 983765385: 29.8661760, 118.4305894); Rua Antiga de Tunxi (29.71058, 118.30091) e Museu da Cultura de Huizhou (29.72044, 118.26925) integram o corredor sul de Huangshan."
   ],
   "active": true
 }

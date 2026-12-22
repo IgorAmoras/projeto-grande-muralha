@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Ponte aberta gratuitamente 24h diariamente; santuário de Cai Xiang no extremo sul ~09:00–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Fim de tarde ou maré baixa para observar os pilares graníticos em forma de proa e o leito com ostras",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -105,6 +105,62 @@
       "alt_pt": "Panorama da ponte de Luoyang",
       "caption_pt": "Panorama da ponte de Luoyang · 30/09/2013",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "FJ-002-03",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HuiAn_-_Luoyang_Bridge_-_P1230931.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/HuiAn_-_Luoyang_Bridge_-_P1230931.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Tabuleiro de blocos graníticos da Ponte de Luoyang em Quanzhou",
+      "caption_pt": "Lajes maciças de granito assentadas na era Song do Norte (1053–1059) sobre o estuário de Luoyang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-002-04",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HuiAn_-_Luoyang_Bridge_-_P1230932.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/HuiAn_-_Luoyang_Bridge_-_P1230932.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pilares em proa de barco e cultivo natural de ostras da Ponte de Luoyang",
+      "caption_pt": "Fundação engenhosa que utilizou fixação biológica de ostras para consolidar a alvenaria de pedra",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-002-05",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HuiAn_-_Luoyang_Bridge_-_P1230933.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/HuiAn_-_Luoyang_Bridge_-_P1230933.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estelas e guarda-corpos históricos ao longo da Ponte de Luoyang",
+      "caption_pt": "Elementos comemorativos e passarelas de pedra da ponte de Cai Xiang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-002-06",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HuiAn_-_Luoyang_Bridge_-_P1230937.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/HuiAn_-_Luoyang_Bridge_-_P1230937.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva da ponte estuarina e ilhota central em Quanzhou",
+      "caption_pt": "Extensão completa da ponte construída pelo método de fundação flutuante e consolidação biológica",
+      "season": "autumn",
       "verified": true
     }
   ],

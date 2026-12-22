@@ -37,8 +37,8 @@
     "Shanxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.1984063,
+    "longitude": 112.1806937,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": "2027-02-06"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-812-01",
+      "type": "cover",
+      "author": "AkakiBalanchivadze",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Old_City_at_Night.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Pingyao_Old_City_at_Night.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Rua principal da cidade murada de Pingyao iluminada por lanternas à noite",
+      "caption_pt": "Eixo comercial histórico iluminado durante a atmosfera noturna dentro das muralhas de Pingyao",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-812-02",
+      "type": "gallery",
+      "author": "Shakti",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rue_de_Pingyao_la_nuit.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Rue_de_Pingyao_la_nuit.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Lanternas vermelhas tradicionais ao longo dos beirais noturnos de Pingyao",
+      "caption_pt": "Corredor de lojas Ming–Qing e arquitetura mercantil sob luz noturna",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-812-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:76678-Pingyao_(49217579981).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/76678-Pingyao_%2849217579981%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Portão e muralha de terra batida revestida de tijolos em Pingyao",
+      "caption_pt": "Sistema defensivo contínuo que emoldura as celebrações de Ano-Novo Lunar",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-812-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:76587-Pingyao_(49217573986).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/76587-Pingyao_%2849217573986%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Circulação de visitantes pelas ruelas tradicionais de Pingyao",
+      "caption_pt": "Ambiência diurna do conjunto urbano histórico preservado em Shanxi",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinadaily.com.cn/",
@@ -95,13 +152,24 @@
         "visit.opening_hours",
         "visit.event_date"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 迎薰门 平遥",
+      "url": "https://www.openstreetmap.org/node/2495017561",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Caminhar nas ruas da cidade murada é gratuito; passe unificado de 3 dias para os 22 monumentos internos (incluindo Rishengchang SX-005 e muralhas) custa ~125 CNY.",
-    "Pendência de confirmação do calendário oficial 2027, mídia licenciada e coordenadas WGS84."
+    "Pendência de confirmação do calendário oficial 2027, mídia licenciada e coordenadas WGS84.",
+    "Coordenada WGS84 no Portão Sul (Yingxun Gate) das muralhas de Pingyao: node OSM 2495017561 (37.1984063, 112.1806937). Rejeitadas fotos de sedes isoladas fora do contexto festivo urbano."
   ],
   "active": true
 }

@@ -33,8 +33,8 @@
     "中国宣纸文化园"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.645499,
+    "longitude": 118.308417,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 70,
+    "maximum": 80,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 08:30–16:30 (última entrada 15:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil em Jingxian para observar os tanques de polpa e demonstração da folha gigantesca artesanal 'San Zhang Liu'",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -122,6 +122,27 @@
       "supports": [
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 丁家桥镇 泾县 (中国宣纸文化园)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%81%E5%AE%B6%E6%A1%A5%E9%95%87%20%E6%B3%BE%E5%8E%BF&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China Xuan Paper Cultural Park hours (08:30-16:30, cutoff 15:30) & 70-80 CNY",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Xuancheng",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -129,7 +150,9 @@
   "notes": [
     "Parque em Langqiao, às margens da rodovia 205. Conferir transporte de volta, demonstrações em funcionamento e taxas para atividades. Nem todas as etapas ocorrem durante a visita.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Coordenada WGS84 representativa do município de Dingjiaqiao (丁家桥镇, Jingxian — relation OSM 12401635: 30.6454990, 118.3084170), onde se localiza o Parque Cultural do Papel Xuan, sem POI isolado mapeado no OSM/Wikidata.",
+    "Sem fotografias locais verificadas do complexo em Jingxian no Wikimedia Commons até esta auditoria (0 imagens; evitado uso de fotos expositivas externas de Hefei)."
   ],
   "active": true
 }

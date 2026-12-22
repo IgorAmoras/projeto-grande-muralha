@@ -33,8 +33,8 @@
     "上海汽车博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.28066,
+    "longitude": 121.165851,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -43,9 +43,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.15,
+    "total": 5.15
   },
   "cost": {
     "currency": "CNY",
@@ -57,22 +57,22 @@
     "environment": "indoor",
     "opening_hours": "9h30 às 16h30, entrada até 16h.",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": null,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã ou início da tarde de dia útil (terça a sexta, 09:30–13:00), combinando com o Parque de Anting antes do último ingresso às 16:00.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -107,6 +107,62 @@
       "alt_pt": "Santana da Shanghai Volkswagen apresentado no museu",
       "caption_pt": "Santana da Shanghai Volkswagen apresentado no museu · 19/07/2015",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-005-img-03",
+      "type": "gallery",
+      "author": "Morio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_2016_January.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shanghai_Auto_Museum_2016_January.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica externa de inverno do Museu do Automóvel de Xangai em Anting",
+      "caption_pt": "Edifício envidraçado do Museu do Automóvel em Anting no inverno (janeiro de 2016).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-005-img-04",
+      "type": "gallery",
+      "author": "Morio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_evening_2016_January.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Shanghai_Auto_Museum_evening_2016_January.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada iluminada ao entardecer do Museu do Automóvel em Jiading",
+      "caption_pt": "Iluminação crepuscular da fachada curvilínea no mês de janeiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-005-img-05",
+      "type": "gallery",
+      "author": "Morio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_interiror_1F_entrance_2016_January.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shanghai_Auto_Museum_interiror_1F_entrance_2016_January.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio de entrada do 1º piso do Museu do Automóvel de Xangai",
+      "caption_pt": "Saguão de ingresso e rampas de acesso às galerias históricas.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-005-img-06",
+      "type": "gallery",
+      "author": "Morio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_interiror_2F_2016_January.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Shanghai_Auto_Museum_interiror_2F_2016_January.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão de automóveis antigos no 2º piso do Museu do Automóvel de Xangai",
+      "caption_pt": "Galeria cronológica de veículos clássicos e protótipos no 2º andar.",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -163,6 +219,16 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "Shanghai Auto Museum (Q7488401) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7488401",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -171,7 +237,9 @@
     "Boyuan Lu 7565. Metrô 11 até Shanghai Automobile City, depois ônibus ou caminhada. A tarifa de referência é do ingresso básico adulto. Há audioguia para locação. Confirmar idioma e acesso a áreas extras.",
     "A política publicada em dezembro de 2026 proíbe flash, tripé, bastão de selfie e controle remoto. Produções organizadas exigem autorização.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Estrangeiros aceitos mediante compra presencial ou por Trip.com/Klook (60 CNY adulto; fecha às segundas). Acesso via Metrô Linha 11 até Anting + caminhada/táxi.",
+    "Tempo estimado (time_hours): travel=2.0h (ida e volta Metrô Linha 11 até Anting); waiting=0.15h; total=5.15h sobre recommended=3h."
   ],
   "active": true
 }

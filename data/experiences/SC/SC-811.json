@@ -37,8 +37,8 @@
     "Chengdu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.6711016,
+    "longitude": 104.1206232,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.1,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-811-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Dongjiao_Memory_(55562889075).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Chengdu_Dongjiao_Memory_%2855562889075%29.jpg",
+      "author": "Person-with-No Name",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Estruturas fabris preservadas da antiga planta de válvulas eletrônicas no Eastern Suburb Memory",
+      "caption_pt": "Antiga Fábrica Estadual de Válvulas Hongguang (anos 1950) convertida em parque industrial cultural no distrito de Chenghua.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-811-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86-by%E6%9C%A8%E6%A3%89_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86-by%E6%9C%A8%E6%A3%89_-_panoramio.jpg",
+      "author": "木棉",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Chaminés e tubulações industriais preservadas no parque Dongjiao Jiyi",
+      "caption_pt": "Arquitetura fabril soviética/Terceira Frente convertida em área cultural ao ar livre.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-811-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86_(123423479).jpeg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86_%28123423479%29.jpeg",
+      "author": "K8 Photo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátios industriais de tijolo vermelho no Eastern Suburb Memory",
+      "caption_pt": "Espaço público gratuito conectado à estação Dongjiao Memory da Linha 8 do metrô.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Eastern_Suburb_Memory",
@@ -94,13 +137,35 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 东郊记忆 (Eastern Suburb Memory Park, Chengdu)",
+      "url": "https://www.openstreetmap.org/way/259715485",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Dongjiao Memory",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dongjiao_Memory",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô de Chengdu Linha 8 até Dongjiao Jiyi (东郊记忆站, saída B1). Parque gratuito; shows e mostras específicas cobram ingresso próprio.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Geolocalização (WGS84, OSM way/259715485): polígono oficial do parque 东郊记忆 (Eastern Suburb Memory, Chenghua, Chengdu).",
+    "Tempo estimado via Metrô Linha 8 até Dongjiao Memory: travel 0.6h ida e volta + waiting 0.1h + dur. min 1.5h = 2.2h."
   ],
   "active": true
 }

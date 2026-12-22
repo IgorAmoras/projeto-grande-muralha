@@ -38,8 +38,8 @@
     "inverno-noturno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 42.8749786,
+    "longitude": 129.4881501,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Inverno: pátios nevados com iluminação noturna até 20:00."
     ],
     "best_time": "Fim de tarde entrando antes do pôr do sol para ver telhados na neve e a iluminação noturna.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-820-01",
+      "type": "cover",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BB%B6%E5%90%89%E4%B8%AD%E5%9B%BD%E6%9C%9D%E9%B2%9C%E6%97%8F%E6%B0%91%E4%BF%97%E5%9B%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E5%BB%B6%E5%90%89%E4%B8%AD%E5%9B%BD%E6%9C%9D%E9%B2%9C%E6%97%8F%E6%B0%91%E4%BF%97%E5%9B%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões tradicionais no Parque Folclórico Coreano Chinês de Yanji",
+      "caption_pt": "Casas tradicionais hanok com telhados curvos no parque cultural de Yanji, Yanbian",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-820-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Korean_Folk_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/China_Korean_Folk_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista do conjunto arquitetônico do Parque Folclórico Coreano em Yanji",
+      "caption_pt": "Ruas internas de arquitetura coreano-chinesa aos pés do Monte Mao'ershan",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -97,12 +126,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — China Korean Folk Park (Yanji)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD%E6%9C%9D%E9%B2%9C%E6%97%8F%E6%B0%91%E4%BF%97%E5%9B%AD%20%E5%BB%B6%E5%90%89&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Aluguel de trajes típicos e ensaios fotográficos são cobrados à parte (~50–150+ CNY)."
+    "Campanha I Manchúria de Inverno (G3-B004). Aluguel de trajes típicos e ensaios fotográficos são cobrados à parte (~50–150+ CNY).",
+    "GEM-04 (2026-12-21): Coordenada WGS84 na entrada / parada fronteira do Parque Folclórico Coreano em Yanji (OSM node/11422182515)."
   ],
   "active": true
 }

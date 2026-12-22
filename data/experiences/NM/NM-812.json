@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.60003,
+    "longitude": 109.77844,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo 09:00–17:30 (última entrada 17:00; estendido até 21:00 no verão); fechado às segundas",
-    "closed_days": [],
+    "opening_hours": "Inverno: Ter–Dom 09:00–17:30 (última entrada 17:00); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro (inverno rigoroso e ensolarado no planalto de Ordos)"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada de inverno para observar a pele metálica curva do estúdio MAD Architects contra o céu seco do platô de Ordos",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-812-01",
+      "type": "cover",
+      "author": "Popolon , architects : Ma Yansong, Yosuke Hayano, Dang Qun from MAD Architects [ 1 ]",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ordos_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Ordos_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada orgânica escultural do Museu de Ordos projetada pelo estúdio MAD Architects",
+      "caption_pt": "Volume biomórfico revestido em lâminas metálicas no eixo cívico de Kangbashi, Ordos",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-812-02",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ordos_museum.Mamenchisaurus_(bearb_Sp).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Ordos_museum.Mamenchisaurus_%28bearb_Sp%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esqueleto gigante de Mamenchisaurus exposto no interior do Museu de Ordos",
+      "caption_pt": "Acervo paleontológico de dinossauros da bacia de Ordos",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-812-03",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ordos_Museum-Gengis_Khan.arc.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ordos_Museum-Gengis_Khan.arc.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relevo arquitetônico de Genghis Khan no grande saguão curvo do Museu de Ordos",
+      "caption_pt": "Parede escultórica interna sob a claraboia orgânica de MAD Architects",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-812-04",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ordos_Museum-Mongolian_chess_and_cards.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ordos_Museum-Mongolian_chess_and_cards.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Peças de xadrez e jogos tradicionais mongóis em exibição em Ordos",
+      "caption_pt": "Cultura material das estepes na coleção etnográfica",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-812-05",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ordos_Museum-Portes_baguettes.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ordos_Museum-Portes_baguettes.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Utensílios metálicos históricos e suportes ornamentados da Mongólia Interior",
+      "caption_pt": "Artesanato metálico regional na galeria histórica",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.ordosbwg.org.cn/",
@@ -95,13 +168,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q17635460 — Ordos Museum",
+      "url": "https://www.wikidata.org/wiki/Q17635460",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita mediante apresentação de passaporte na triagem de segurança.",
-    "Candidato D-G2-249 promovido em G2-B35."
+    "Candidato D-G2-249 promovido em G2-B35.",
+    "Coordenada WGS84: Wikidata Q17635460 (Museu de Ordos em Kangbashi)."
   ],
   "active": true
 }

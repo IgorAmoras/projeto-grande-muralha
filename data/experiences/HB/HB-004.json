@@ -32,8 +32,8 @@
     "武汉桥梁博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5293522,
+    "longitude": 114.1984884,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,28 +48,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–12:00 (última entrada 11:30) e 14:00–17:00 (intervalo de almoço fechado 12:00–14:00)",
+    "closed_days": [
+      "Segunda-feira (confirmar feriados)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [
-      "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
+      "Museu coberto no térreo do Edifício de Tecnologia de Pontes em Hanyang; adequado para dias frios ou chuvosos de fevereiro."
     ],
-    "best_time": null,
+    "best_time": "Chegar entre 09:00–10:30 ou logo após a reabertura das 14:00 para não perder o turno antes do fechamento do almoço.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -119,6 +121,28 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 四新大道 Sixin Avenue (way/879986022, referência de rua para 四新大道6号)",
+      "url": "https://www.openstreetmap.org/way/879986022",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "中国桥梁博物馆 开放时间与免费预约规则",
+      "url": "https://www.hanyang.gov.cn/zwgk_38/xxgkml/gysyjs/lyly/202407/t20240725_2433548.shtml",
+      "publisher": "Governo de Hanyang / Guias oficiais",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -126,7 +150,10 @@
   "notes": [
     "Endereço registrado em 四新大道6号, edifício de tecnologia de pontes, primeiro piso, posto 3. Confirmar agendamento individual e exigências de documento antes de ir. A exibição atual da seda não foi confirmada.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "PRECISÃO GEOGRÁFICA (nível de via): sem POI próprio cadastrado no OSM/Wikidata, a coordenada WGS84 (30.5293522, 114.1984884) ancora-se no segmento da 四新大道 (Sixin Avenue, way/879986022) onde se localiza o endereço oficial 四新大道6号 (térreo do 中铁大桥局桥梁科技大厦).",
+    "Atenção ao intervalo de almoço: o museu fecha entre 12:00 e 14:00, com último acesso matutino às 11:30. Entrada gratuita, mas o agendamento via conta oficial no WeChat ('中国桥梁博物馆') exige confirmar previamente aceitação de passaporte ou verificação manual por telefone.",
+    "Rejeição fotográfica GEM-04: imagens retornadas sob busca '詹天佑纪念馆' pertencem ao museu de Badaling (Pequim), não ao China Bridge Museum de Wuhan; 0 fotos no Wikimedia Commons."
   ],
   "active": true
 }

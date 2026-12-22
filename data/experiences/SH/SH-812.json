@@ -38,8 +38,8 @@
     "Xuhui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.201,
+    "longitude": 121.436,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.15,
+    "total": 3.85
   },
   "cost": {
     "currency": "CNY",
@@ -62,7 +62,7 @@
     "environment": "indoor",
     "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-812-img-01",
+      "type": "cover",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Qian_Xuesen_Library%2C_Shanghai.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício revestido de terracota vermelha da Biblioteca e Museu Qian Xuesen em Xuhui",
+      "caption_pt": "Biblioteca e Museu Qian Xuesen junto ao campus Xuhui da Shanghai Jiao Tong University.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-812-img-02",
+      "type": "gallery",
+      "author": "SSYoung",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça frontal e entrada principal na Rua Huashan nº 1800",
+      "caption_pt": "Acesso principal pelo lado de fora da malha fechada do campus em Huashan Road.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-812-img-03",
+      "type": "gallery",
+      "author": "SSYoung",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_02.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_02.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada lateral com inscrição da Biblioteca Qian Xuesen na SJTU",
+      "caption_pt": "Pórtico lateral com letreiro oficial da Universidade Jiao Tong.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-812-img-04",
+      "type": "gallery",
+      "author": "SSYoung",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_04.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_04.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e volume lateral da Biblioteca e Museu Qian Xuesen",
+      "caption_pt": "Volume arquitetônico de tijolo vermelho simbolizando engenharia de controle e balística.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Qian_Xuesen",
@@ -110,6 +167,27 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Qian Xuesen Library and Museum (Q15925834) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15925834",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shanghai Jiao Tong University — Qian Xuesen Library guide",
+      "url": "https://www.sjtu.edu.cn/",
+      "publisher": "Shanghai Jiao Tong University",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -117,7 +195,9 @@
   "notes": [
     "Endereço: 1800 Huashan Road, Xuhui, Xangai (徐汇区华山路1800号). Entrada individual gratuita sem reserva; grupos acima de 20 pessoas exigem agendamento prévio.",
     "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
-    "Gem-03 Dimensão B: entrada do museu em si gratuita e sem reserva online obrigatória para individuais, mas atenção porque a entrada no CAMPUS Xuhui da SJTU exige registro de acesso pelo canal oficial da universidade."
+    "Gem-03 Dimensão B: entrada do museu em si gratuita e sem reserva online obrigatória para individuais, mas atenção porque a entrada no CAMPUS Xuhui da SJTU exige registro de acesso pelo canal oficial da universidade.",
+    "Gratuito (ter–dom 09:00–17:00, fecha seg; última entrada 16:30); portar passaporte físico original para cadastro na recepção da SJTU em Huashan Rd 1800 (Metrô Linha 1/9/11 Xujiahui).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Xujiahui/Jiao Tong Univ); waiting=0.15h; total=3.85h sobre recommended=3h."
   ],
   "active": true
 }

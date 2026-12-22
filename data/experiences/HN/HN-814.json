@@ -37,8 +37,8 @@
     "engenharia-ferroviaria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 27.8832201,
+    "longitude": 113.1274223,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,9 +59,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada ~16:30); confirmar disponibilidade individual.",
+    "opening_hours": "Seg–Sex 09:00–11:30 e 14:30–17:30 (predominantemente por agendamento de grupo/corporativo; confirmar atendimento a visitante avulso por telefone)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Sábado e domingo (confirmação obrigatória antes de ir)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-814-01",
+      "type": "cover",
+      "author": "Qa003qa003",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhuzhou_locomotives_20170715_125020.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Zhuzhou_locomotives_20170715_125020.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotivas e material rodante no polo ferroviário da CRRC em Tianxin, Zhuzhou",
+      "caption_pt": "Principal polo industrial chinês de locomotivas elétricas e sistemas de tração de alta potência",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-814-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_Zhuzhou_Electric_Locomotive_Co_Ltd_(20160324120414).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Gate_of_Zhuzhou_Electric_Locomotive_Co_Ltd_%2820160324120414%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portaria principal da fábrica da CRRC Zhuzhou Electric Locomotive em Tianxin",
+      "caption_pt": "Contexto fabril do aglomerado industrial que origina o acervo exibido em Power Valley",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-814-03",
+      "type": "gallery",
+      "author": "RENHAIKING39",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%A0%AA%E6%BD%AD%E5%9F%8E%E9%99%85%E9%93%81%E8%B7%AF%E7%9A%84CJ6%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%E9%95%BF%E6%A0%AA%E6%BD%AD%E5%9F%8E%E9%99%85%E9%93%81%E8%B7%AF%E7%9A%84CJ6%E5%9E%8B%E5%8A%A8%E8%BD%A6%E7%BB%84.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem unitário elétrico CJ6 fabricado pela base ferroviária de Zhuzhou (mar. 2025)",
+      "caption_pt": "Engenharia de tração e material rodante desenvolvido pelo ecossistema ferroviário de Hunan",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hndj.gov.cn/",
@@ -97,12 +140,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 田心 株洲 (polo ferroviário CRRC)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%94%B0%E5%BF%83%20%E6%A0%AA%E6%B4%B2&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-123 promovido em G2-B39. Acesso de estrangeiros marcado como unknown até confirmação telefônica prévia."
+    "Candidato D-G2-123 promovido em G2-B39. Acesso de estrangeiros marcado como unknown até confirmação telefônica prévia.",
+    "Coordenada WGS84 representativa no distrito fabril de Tianxin (polo ferroviário CRRC em Zhuzhou, OSM: 27.8832201, 113.1274223), por ausência de POI dedicado isolado ao pavilhão expositivo nos mapas abertos.",
+    "foreign_visitor_access mantido 'unknown': visitação individual não garantida e frequentemente vinculada a agendamento corporativo em dias úteis (Seg–Sex)."
   ],
   "active": true
 }

@@ -32,8 +32,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.606781,
+    "longitude": 126.633217,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -42,9 +42,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.25,
+    "waiting": 0.5,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -60,16 +60,16 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [],
     "best_time": null,
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -77,7 +77,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-005-01",
+      "type": "cover",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Unit_731_War_Crime_Exhibition_Hall_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Unit_731_War_Crime_Exhibition_Hall_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monolítica em pedra escura do Memorial de Evidências da Unidade 731 em Pingfang",
+      "caption_pt": "Pavilhão memorial contemporâneo inaugurado ao lado do complexo original da Unidade 731.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-005-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Unit_731_War_Crime_Exhibition_Hall_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Unit_731_War_Crime_Exhibition_Hall_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria e pátio arquitetônico de entrada do Memorial da Unidade 731",
+      "caption_pt": "Circulação externa e arquitetura de memorialismo da área expositiva.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-005-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Unit_731_War_Crime_Exhibition_Hall_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Unit_731_War_Crime_Exhibition_Hall_10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria documental interna com vitrines e registros históricos da Unidade 731",
+      "caption_pt": "Salão documental interno com evidências periciais, fotografias e depoimentos.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "HL-005-04",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Unit_731_War_Crime_Exhibition_Hall_14.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Unit_731_War_Crime_Exhibition_Hall_14.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edificações históricas preservadas e fundações do complexo original da Unidade 731",
+      "caption_pt": "Setor preservado das instalações históricas do antigo complexo em Pingfang.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "侵华日军第七三一部队罪证陈列馆启动网上预约-黑龙江省文化和旅游厅",
@@ -141,6 +198,27 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata — Museum of Evidence of War Crimes by Japanese Army Unit 731 (Q60577004)",
+      "url": "https://www.wikidata.org/wiki/Q60577004",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Unit 731 War Crime Exhibition Hall category",
+      "url": "https://commons.wikimedia.org/wiki/Category:Unit_731_War_Crime_Exhibition_Hall",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -148,7 +226,10 @@
   "notes": [
     "A orientação provincial indica metrô 1, Xinjiang Dajie (新疆大街), saída 2, cerca de 300 m a pé. O sistema por faixas horárias foi anunciado em 2024. Reconfirmar reserva com passaporte, setores abertos e restrições a fotos.",
     "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
-    "Gem-03 Dimensão B2: exige reserva nominal prévia gratuita com 3 dias de antecedência; corte do prédio principal às 16:00."
+    "Gem-03 Dimensão B2: exige reserva nominal prévia gratuita com 3 dias de antecedência; corte do prédio principal às 16:00.",
+    "Coordenadas WGS84 (45.606781, 126.633217 · Wikidata Q60577004) apontam diretamente para o Salão de Evidências de Crimes de Guerra da Unidade 731, em Pingfang, Harbin.",
+    "Acesso de estrangeiros classificado como restricted: o sistema on-line diário às 20:00 (侵华日军第七三一部队罪证陈列馆 / 畅游哈尔滨) prioriza ID chinês de 18 dígitos; portadores de passaporte estrangeiro devem confirmar e agendar atendimento pelos telefones +86 451-51747773 ou 51685222 (durante férias de inverno, segundas-feiras costumam abrir por exceção).",
+    "time_hours: estimativa editorial considerando ~1.25h de metrô ida e volta (Linha 1 até Xinjiang Dajie em Pingfang ~40 min/trecho) + ~0.5h de controle rigoroso de entrada/validação de passaporte + 1.5h mínimo nas galerias e ruínas (total >= 3.25h)."
   ],
   "active": true
 }

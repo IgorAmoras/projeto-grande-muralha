@@ -36,8 +36,8 @@
     "Guerra Fria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.116939,
+    "longitude": 124.365281,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-825-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%92%8C%E7%BA%AA%E5%BF%B5%E7%A2%91_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E6%8A%97%E7%BE%8E%E6%8F%B4%E6%9C%9D%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%92%8C%E7%BA%AA%E5%BF%B5%E7%A2%91_-_panoramio.jpg",
+      "author": "Jacky Lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Vista panorâmica do conjunto histórico do Memorial e Torre da Guerra da Coreia em Dandong",
+      "caption_pt": "Complexo monumental no Monte Yinghua, Dandong (acervo fotográfico 100% independente de LN-010).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-825-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14414875915).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Korean_War_Museum_and_Memorial_of_Dandong_%2814414875915%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Área externa de equipamentos e expositores no Memorial de Dandong",
+      "caption_pt": "Veículos e artilharia histórica no pátio do complexo comemorativo.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-825-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14411504771).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Korean_War_Museum_and_Memorial_of_Dandong_%2814411504771%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Peças históricas em exposição aberta em Dandong",
+      "caption_pt": "Detalhe de material histórico exposto (a visita inclui salas internas e o Salão Panorâmico 360°).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-825-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14228321907).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Korean_War_Museum_and_Memorial_of_Dandong_%2814228321907%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Monumento comemorativo e praça cerimonial em Dandong",
+      "caption_pt": "Arquitetura cívica memorialística vista a partir da esplanada principal.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -97,12 +154,35 @@
         "visit.closed_days",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q6815505 — Memorial of the War to Resist U.S. Aggression and Aid Korea",
+      "url": "https://www.wikidata.org/wiki/Q6815505",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Memorial of the War to Resist U.S. Aggression and Aid Korea",
+      "url": "https://commons.wikimedia.org/wiki/Category:Memorial_of_the_War_to_Resist_U.S._Aggression_and_Aid_Korea",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria Histórica & Guerra Fria (G3-B030)."
+    "Campanha Manchúria Histórica & Guerra Fria (G3-B030).",
+    "Geolocalização (WGS84, mesma entidade física que LN-010 em Monte Yinghua, Dandong: 40.116939, 124.365281). Sobreposição catalográfica preservada intencionalmente, com 0 imagens repetidas entre LN-010 e LN-825.",
+    "Tempo estimado dentro de Dandong: travel 0.5h ida e volta + waiting 0.25h balcão manual com passaporte + dur. min 2.5h = 3.25h."
   ],
   "active": true
 }

@@ -34,8 +34,8 @@
     "qinhuangdao"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9666462,
+    "longitude": 119.7953791,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,26 +50,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 25,
+    "maximum": 30,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): diariamente ~07:00–17:00 (última entrada 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada de inverno para ver a ponta em pedra da Muralha Ming mergulhando no gelo costeiro do Mar de Bohai sem multidões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "season": "Outono",
       "verified": true,
       "id": "HE-002-01"
+    },
+    {
+      "id": "HE-002-02",
+      "type": "gallery",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_(6237655068).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_%286237655068%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Ponteão fortificado de Laolongtou avançando sobre as águas do Mar de Bohai em Shanhaiguan",
+      "caption_pt": "Ponto extremo oriental da Grande Muralha Ming construído sobre enrocamento marítimo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-002-03",
+      "type": "gallery",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_(6237655830).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_%286237655830%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Muralha costeira de pedra e ameias do Forte Ninghai junto à praia de Shanhaiguan",
+      "caption_pt": "Guarnição anfíbia estratégica que protegia o flanco marítimo do Passo de Shanhai",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-002-04",
+      "type": "gallery",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:In_Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_(6237151367).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/In_Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_%286237151367%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pátio interno e baluarte Chenghai no conjunto marítimo de Laolongtou",
+      "caption_pt": "Arquitetura defensiva de madeira e alvenaria voltada ao oceano",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-002-05",
+      "type": "gallery",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_(6237679932).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Old_Dragon_Head_%E8%80%81%E9%BE%99%E5%A4%B4_%286237679932%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Linha litorânea e quebra-mar defensivo vistos a partir dos baluartes de Laolongtou",
+      "caption_pt": "Relação entre engenharia de costa e fortificação fronteiriça Ming",
+      "season": "autumn",
+      "verified": true
     }
   ],
   "sources": [
@@ -117,13 +173,24 @@
         "description",
         "highlights"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 老龙头 山海关",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%80%81%E9%BE%99%E5%A4%B4%20%E5%B1%B1%E6%B5%B7%E5%85%B3&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Confirmar bilhete específico de Laolongtou, acesso aos mirantes e circulação com vento, neve ou gelo. A placa de coordenadas citada na reportagem não informa o sistema geodésico.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: way OSM 487419521 (山海关老龙头: 39.9666462, 119.7953791)."
   ],
   "active": true
 }

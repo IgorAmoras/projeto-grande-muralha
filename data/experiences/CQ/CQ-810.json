@@ -37,8 +37,8 @@
     "cerâmica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.6041608,
+    "longitude": 106.2966836,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,24 +59,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "opening_hours": "Terça a domingo, 09:30–17:00 (última entrada 16:30); fecha segundas.",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Confirmar programação de mostras temporárias e recesso universitário de inverno em fevereiro de 2027."
+      "Estrangeiros sem ID chinesa para o miniprograma 四川美院美术馆 registram-se diretamente no balcão manual/portão leste com passaporte original; checar recesso universitário de inverno em fev/2027."
     ],
     "best_time": "Terça a sexta pela manhã.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-810-01",
+      "type": "cover",
+      "author": "重庆轨交18",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%9B%9B%E5%B7%9D%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A21.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/%E5%9B%9B%E5%B7%9D%E7%BE%8E%E6%9C%AF%E5%AD%A6%E9%99%A21.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Campus Huxi do Instituto de Belas Artes de Sichuan em Shapingba, onde fica o Museu Luo Zhongli",
+      "caption_pt": "Campus da Cidade Universitária (Huxi) do Instituto de Belas Artes de Sichuan em Chongqing · foto: 重庆轨交18",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Sichuan_Fine_Arts_Institute",
@@ -96,6 +111,16 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 罗中立美术馆 (way/734137023 — novo campus Huxi)",
+      "url": "https://www.openstreetmap.org/way/734137023",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +128,8 @@
   "notes": [
     "Endereço: 56 Daxuecheng South Road, distrito de Shapingba (沙坪坝区大学城南路56号). Metrô Linha 1 até University Town (大学城站, saída 2).",
     "Entrada gratuita mediante reserva real-name até 3 dias antes pelo miniprograma WeChat 四川美院美术馆; confirmar registro presencial com passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas diretamente no edifício do Museu de Arte Luo Zhongli em Huxi/Shapingba (OSM way/734137023: 29.6041608, 106.2966836 — distinto do antigo campus de Huangjueping). Acesso gratuito para estrangeiros mediante registro manual com passaporte."
   ],
   "active": true
 }

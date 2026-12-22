@@ -51,28 +51,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 150,
+    "maximum": 190,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Inverno (1 dez – 28 fev): bilhete 150 CNY (08:00–16:40; trilhas de subida bloqueadas em modo saída após 15:00). ATENÇÃO: Cânion Oeste (Xihai) e Pico Tiandu FECHAM para manutenção invernal!",
+    "closed_days": [
+      "Trilhas Xihai Grand Canyon e Pico Tiandu fechadas no inverno"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Acesso parcial no inverno de 2026–27. Reabertura de Xihai e Tiandu depende de comunicado posterior."
     ],
-    "best_time": null,
+    "best_time": "Subir bem cedo pelo teleférico Yungu (leste) ou Yuping (sul), dormir 1 noite no topo em fevereiro e usar grampos antiderrapantes nos degraus de granito nevados",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +95,62 @@
       "alt_pt": "Neve em Huangshan em um inverno anterior",
       "caption_pt": "Neve em Huangshan em um inverno anterior · 19/02/2006",
       "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "AH-001-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20230903_Huangshan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/20230903_Huangshan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Mar de nuvens contornando as agulhas graníticas e pinheiros retorcidos em Huangshan (set. 2023)",
+      "caption_pt": "Geologia intrusiva cretácea modelada por erosão vertical no sul de Anhui",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "AH-001-03",
+      "type": "gallery",
+      "author": "Nicolascornet",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20180614_CHINA_1432.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/20180614_CHINA_1432.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Macacos-tibetanos de Huangshan observados por visitantes ao longo das trilhas de granito",
+      "caption_pt": "Fauna típica das escarpas médias próximas ao Cânion Oeste",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "AH-001-04",
+      "type": "gallery",
+      "author": "Chi King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(188684679).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/500px_photo_%28188684679%29.jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Cristas em lâmina emergindo acima da neblina espessa no Monte Huangshan",
+      "caption_pt": "Estética paisagística Shanshui clássica que inspirou a escola pictórica Xin'an",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-001-05",
+      "type": "gallery",
+      "author": "Chi King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(188684727).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/500px_photo_%28188684727%29.jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Escadarias entalhadas na crista estreita entre picos verticais de Huangshan",
+      "caption_pt": "Infraestrutura pedonal de montanha esculpida diretamente no granito",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -138,6 +196,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Huangshan official winter policy (150 CNY Dec-Feb, 15:00 uphill cutoff, Xihai & Tiandu closed)",
+      "url": "https://www.huangshan.com.cn/",
+      "publisher": "Huangshan Scenic Admin",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

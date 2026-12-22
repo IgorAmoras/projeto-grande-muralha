@@ -62,20 +62,20 @@
     "closed_days": [
       "Primeiro ao terceiro dia do primeiro mês lunar"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ou meio da tarde para aproveitar com folga as estações práticas de telegrafia e eletromagnetismo.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "MO-003-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Museu_das_Comunica%C3%A7%C3%B5es.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museu_das_Comunicações.JPG",
+      "author": "9old9 (Wikimedia Commons)",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Edifício institucional do Museu das Comunicações junto ao Reservatório em Macau",
+      "caption_pt": "Fachada contemporânea do Museu das Comunicações na Estrada de D. Maria II em Macau (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-003-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E9%80%9A%E8%A8%8A%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%85%A5%E5%8F%A3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:通訊博物館入口.jpg",
+      "author": "Saber568438",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal envidraçada do Museu das Comunicações de Macau",
+      "caption_pt": "Pórtico frontal de acesso público ao Museu das Comunicações (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-003-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Museu_das_Comunica%C3%A7%C3%B5es_plaque_06-08-2023.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museu_das_Comunicações_plaque_06-08-2023.jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Placa institucional bilíngue na entrada do Museu das Comunicações",
+      "caption_pt": "Sinalização oficial em português e chinês no exterior do Museu das Comunicações (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-003-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Museu_das_Comunica%C3%A7%C3%B5es_06-08-2023%2863%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museu_das_Comunicações_06-08-2023(63).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Área expositiva de telecomunicações e instrumentos no Museu das Comunicações",
+      "caption_pt": "Equipamentos históricos e estações de experimentação no Museu das Comunicações de Macau (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Introdução ao Museu das Comunicações",
@@ -159,6 +216,27 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Museu das Comunicações de Macau — Horários e Preçário",
+      "url": "https://www.cmm.gov.mo",
+      "publisher": "Correios e Telecomunicações de Macau (CTT)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -166,7 +244,8 @@
   "notes": [
     "Estrada de D. Maria II, 7. Ônibus 2, 2A, 6A, 18, 18B e H2. Entrada gratuita também para turistas. A regra de fechamento nos três primeiros dias lunares corresponde a 6–8/02/2027 pelo calendário do Observatório de Hong Kong. Reconfirmar aviso local. Há conteúdo explicativo online em português.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84. Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84. Confirmar portaria separadamente.",
+    "Descartada imagem sem relação direta com telecomunicações (traje do Liechtenstein) durante a curadoria visual."
   ],
   "active": true
 }

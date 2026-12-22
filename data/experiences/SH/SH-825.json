@@ -36,8 +36,8 @@
     "ceramica"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.222107,
+    "longitude": 121.534338,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 8
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.9,
+    "waiting": 0.2,
+    "total": 6.1
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Qua–Seg 10:00–18:00 (corte 17:00) — FECHA ÀS TERÇAS-FEIRAS!",
     "closed_days": [
-      "Terça-feira (exceto feriados nacionais!)"
+      "tuesday"
     ],
     "reservation_required": false,
     "reservation_url": "https://reservation.shanghaimuseum.net/en/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-825-img-01",
+      "type": "cover",
+      "author": "Alexey Yakovlev",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_East.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Shanghai_Museum_East.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada em mármore ondulado da nova Sede Leste do Museu de Xangai em Pudong",
+      "caption_pt": "Sede Leste do Museu de Xangai na Av. Century 1952 (Pudong).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-825-img-02",
+      "type": "gallery",
+      "author": "源義信",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026-10-02_Shanghai_Museum_East_%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%9C%E9%A6%86_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2026-10-02_Shanghai_Museum_East_%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%9C%E9%A6%86_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Esplanada de acesso principal ao Museu de Xangai Leste em outubro de 2026",
+      "caption_pt": "Entrada principal do Museu de Xangai Leste em operação integral (outubro de 2026).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-825-img-03",
+      "type": "gallery",
+      "author": "Alexey Yakovlev",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_East_inside.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Shanghai_Museum_East_inside.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Átrio interno monumental com rampa helicoidal no Museu de Xangai Leste",
+      "caption_pt": "Átrio central em espiral iluminado por zenital integrando as galerias de bronze, jade e cerâmica.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-825-img-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Bronze_Gallery,_Shanghai_Museum_East_(20251026164213).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/The_Bronze_Gallery%2C_Shanghai_Museum_East_%2820251026164213%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria dos Bronzes Antigos chineses no primeiro piso do Museu de Xangai Leste",
+      "caption_pt": "Coleção enciclopédica de vasos rituais de bronze Shang/Zhou no 1º piso.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shanghaimuseum.net/",
@@ -111,6 +168,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Shanghai Museum East (Q124211936) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q124211936",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -118,7 +185,9 @@
   "notes": [
     "Endereço: nº 1952 Century Avenue, Pudong (entrada pedestre pelo Portão Leste B1 próximo à Dingxiang Road com passaporte físico). Apenas salas interativas/digitais e exposições especiais pagas pedem reserva.",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ATENÇÃO — fecha às TERÇAS e abre às segundas! Entrada individual GRATUITA SEM RESERVA PRÉVIA diretamente pela Porta Leste do subsolo B1 com passaporte original (apenas exposições especiais e sala digital/infantil exigem reserva separada)."
+    "Gem-03 Dimensão B2 (Museus dentro dos Museus): ATENÇÃO — fecha às TERÇAS e abre às segundas! Entrada individual GRATUITA SEM RESERVA PRÉVIA diretamente pela Porta Leste do subsolo B1 com passaporte original (apenas exposições especiais e sala digital/infantil exigem reserva separada).",
+    "Estrangeiros NÃO precisam de reserva online prévia para as galerias permanentes gratuitas: dirigir-se diretamente ao Portão Leste B1 apresentando o passaporte físico original para leitura (fechado às TERÇAS-FEIRAS; salas imersivas digitais especiais podem exigir vaga no WeChat). Metrô Linha 2 Shanghai Science & Technology Museum.",
+    "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 2); waiting=0.2h; total=6.1h sobre recommended=5h."
   ],
   "active": true
 }

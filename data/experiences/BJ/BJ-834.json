@@ -36,8 +36,8 @@
     "Tiananmen"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.90333,
+    "longitude": 116.38361,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 3.2
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-834-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/National_Centre_for_the_Performing_Arts.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Centre_for_the_Performing_Arts.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Cúpula elipsoidal de titânio e vidro do NCPA sobre espelho d'água em Pequim",
+      "caption_pt": "Centro Nacional de Artes Cênicas (Paul Andreu, 15/05/2024)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-834-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/National_Centre_for_the_Performing_Arts_in_2026_-_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Centre_for_the_Performing_Arts_in_2026_-_1.jpg",
+      "author": "Renek78",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Iluminação noturna da cúpula do NCPA refletida no espelho d'água em 2026",
+      "caption_pt": "Reflexo noturno da casca de titânio e vidro (06/09/2026)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-834-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Nationalen_Center_of_performing_arts_Interior-20110104-RM-183743.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nationalen_Center_of_performing_arts_Interior-20110104-RM-183743.jpg",
+      "author": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Saguão monumental interno sob a cúpula do NCPA em janeiro de 2011",
+      "caption_pt": "Foyer monumental interno no inverno (04/01/2011)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-834-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Inside_NCPA_Opera_House_%2820160909184308%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_NCPA_Opera_House_(20160909184308).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Auditório principal da Casa de Ópera no interior do NCPA",
+      "caption_pt": "Interior da sala da Casa de Ópera do NCPA (09/09/2016)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chncpa.org/",
@@ -98,13 +155,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q860188",
+      "title": "National Centre for the Performing Arts (Q860188) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 2 West Chang'an Avenue, Xicheng (西城区西长安街2号). Metrô Linha 1, Estação Tiananmen West saída C com passagem subterrânea direta. Compra nominal antecipada no site oficial ou WeChat 国家大剧院智慧管家.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "ALERTA INÍCIO DE MARÇO 2027 (Duas Sessões / 两会): localizado ao lado do Grande Salão do Povo (BJ-867), o entorno sofre restrições viárias e controles extras na abertura das sessões parlamentares (início de março).",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 1 Tiananmen West saída C); waiting=0.3h (segurança e validação do passaporte no acesso norte); total=3.2h sobre recommended=2.5h."
   ],
   "active": true
 }

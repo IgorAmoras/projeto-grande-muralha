@@ -36,8 +36,8 @@
     "Capacete de vime"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.1211872,
+    "longitude": 122.9818566,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.6,
+    "waiting": 0.25,
+    "total": 3.35
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-005-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_03.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/202512_Ansteel_Museum_03.jpg",
+      "author": "Jonashtand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada e área expositiva do Museu da Siderúrgica Ansteel em Anshan (dezembro)",
+      "caption_pt": "Registro de inverno (27/12/2025) na histórica sede siderúrgica que originou a 'Carta de Angang'.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "LN-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_09.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/202512_Ansteel_Museum_09.jpg",
+      "author": "Jonashtand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acervo histórico de produção de aço e alto-forno na Ansteel",
+      "caption_pt": "Documentação técnica da siderurgia pesada construída desde a época de Showa Steel Works e reconstrução pós-1949.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "LN-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_13.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/202512_Ansteel_Museum_13.jpg",
+      "author": "Jonashtand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquetes industriais e painéis organizacionais no Museu Ansteel",
+      "caption_pt": "Modelos operacionais de processos siderúrgicos e gestão fabril participativa ('Carta de Ansteel').",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "LN-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_18.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/202512_Ansteel_Museum_18.jpg",
+      "author": "Jonashtand",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria industrial interna do Museu Ansteel em Anshan (dez/2025)",
+      "caption_pt": "Equipamentos históricos e linha cronológica da metalurgia do Nordeste chinês.",
+      "season": "Inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "鞍山市·鞍钢集团展览馆景区",
@@ -122,13 +179,36 @@
         "visit.closed_days",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 鞍钢集团博物馆 (Ansteel Museum, Anshan)",
+      "url": "https://www.openstreetmap.org/way/814509871",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Ansteel Museum (Dec 2025 series)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Ansteel_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Rua Huangang nº 1, a oeste do portão principal de Ansteel, Tiexi. Confirmar reserva, mostra especial e áreas externas no inverno. A ficha abrange o museu, sem pressupor acesso à produção.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "Geolocalização (WGS84, OSM way/814509871): 鞍钢集团博物馆 (Museu Ansteel, Tiexi, Anshan; prédio administrativo principal próximo em way/1561960968).",
+    "Esforço cognitivo 5 pela relevância rara na interseção entre engenharia metalúrgica e teoria organizacional industrial ('Carta de Angang' — dois papéis/uma participação/três uniões).",
+    "Tempo estimado a partir de Shenyang em bate-volta de trem rápido (~35 min até Anshan Oeste + táxi): travel 1.6h ida e volta + waiting 0.25h + dur. min 1.5h = 3.35h."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "tianjin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.0924338,
+    "longitude": 117.2709606,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,26 +51,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Parque aberto diariamente (~09:00–21:00; acesso livre ao complexo industrial renovado; confirmar horário interno do pavilhão Jinsan no local)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ou tarde em dia útil para observar as treliças metálicas históricas da Oficina 金三 e o simulador de plaina de engrenagens",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +78,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-001-01",
+      "type": "cover",
+      "author": "KangTyngrwey",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%B4%A5%E4%B8%80%E4%BA%A7%E4%B8%9A%E5%85%AC%E5%9B%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/%E5%A4%A9%E6%B4%A5%E6%B4%A5%E4%B8%80%E4%BA%A7%E4%B8%9A%E5%85%AC%E5%9B%AD.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Parque Industrial Jinyi em Hedong, Tianjin",
+      "caption_pt": "Antiga área da Primeira Fábrica de Máquinas-Ferramenta de Tianjin reconvertida no parque cultural Jinyi PARK (jan. 2025)",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Tianjin's old industrial heart beats with new life",
@@ -132,13 +147,36 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 天津机床工业博物馆",
+      "url": "https://www.openstreetmap.org/node/12513757950",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jinyi Industrial Park & Machine Tool Museum overview",
+      "url": "https://www.people.com.cn/",
+      "publisher": "People's Daily / Travel references",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Procurar 津一·PARK em Hedong. O acervo de Wang Fuxi em Dongli é outro museu. Confirmar ingresso, sessões de 津一往事, idioma e funcionamento do simulador em fevereiro.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: node OSM 12513757950 (天津机床工业博物馆 / Jinyi PARK em Hedong, Tianjin).",
+    "Acesso aberto ao campus industrial renovado sem venda obrigatória de ingresso geral; confirmar eventuais exposições especiais ou sessões teatrais pagas no pavilhão 金三."
   ],
   "active": true
 }

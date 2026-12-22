@@ -36,8 +36,8 @@
     "fronteira"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 49.5798709,
+    "longitude": 117.4416414,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Museu: Ter–Dom 09:00–12:00 (entra até 11:30) e 14:30–17:30 (entra até 17:00). Portão Nacional (out–abr): 09:00–17:30 (vende até 16:00)",
+    "opening_hours": "Museu de Manzhouli: Ter–Dom 09:00–11:30 e 14:30–17:30 (fecha no almoço e às segundas); Área Cênica do Portal Nacional diariamente ~08:30–17:30",
     "closed_days": [
-      "Museu fecha às segundas-feiras (exceto feriados)"
+      "Segunda-feira no Museu de Manzhouli"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -68,14 +68,14 @@
     "seasonality": [
       "Fevereiro polar (-20 a -30 °C) com sol curto se pondo por volta das 16:30; checar no guichê do Portão Nacional se aceitam passaporte além de ID chinês."
     ],
-    "best_time": "Entre 09:30 e 14:30 nas ruas históricas/museu aproveitando a luz solar de fevereiro antes do anoitecer precoce das 16:30",
-    "availability": "unverified",
+    "best_time": "Manhã no Museu de Manzhouli (09:00–11:30) e tarde na esplanada ferroviária do Portal Nacional fronteiriço",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-820-01",
+      "type": "cover",
+      "author": "mayanming",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E6%8A%80%E6%9C%AF%E5%AD%A6%E6%A0%A1_%E7%8E%B0%E4%B8%BA%E6%BB%A1%E6%B4%B2%E9%87%8C%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E6%8A%80%E6%9C%AF%E5%AD%A6%E6%A0%A1_%E7%8E%B0%E4%B8%BA%E6%BB%A1%E6%B4%B2%E9%87%8C%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício histórico russo da Ferrovia Oriental Chinesa, atual Museu de Manzhouli",
+      "caption_pt": "Antiga escola técnica ferroviária do início do século XX convertida em museu histórico fronteiriço",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-820-02",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto do Portal Nacional (Guomen) de Manzhouli sobre a linha férrea China–Rússia",
+      "caption_pt": "Quinta geração do portal de fronteira sobre os trilhos da antiga Ferrovia Oriental Chinesa",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "NM-820-03",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA%E4%B9%8B%E8%BE%B9%E7%95%8C%E9%93%81%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA%E4%B9%8B%E8%BE%B9%E7%95%8C%E9%93%81%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão ferroviário de fronteira na divisa entre Manzhouli e Zabaykalsk",
+      "caption_pt": "Infraestrutura ferroviária internacional da passagem transcontinental",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "NM-820-04",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA%E5%86%85%E7%9A%84%E5%8C%97%E5%9B%BD%E7%AC%AC%E4%B8%80%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E6%99%AF%E5%8C%BA%E5%86%85%E7%9A%84%E5%8C%97%E5%9B%BD%E7%AC%AC%E4%B8%80%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Monumento 'Primeiro Portal do Norte' no complexo fronteiriço de Manzhouli",
+      "caption_pt": "Marco cívico na zona de visitação do Parque do Portal Nacional",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "NM-820-05",
+      "type": "gallery",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E7%AC%AC%E4%B8%80%E5%93%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%E6%BB%A1%E6%B4%B2%E9%87%8C_%E5%9B%BD%E9%97%A8%E7%AC%AC%E4%B8%80%E5%93%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Posto de observação fronteiriça junto à área histórica de Manzhouli",
+      "caption_pt": "Instalações preservadas que ilustram a vigilância ferroviária na fronteira tríplice",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -97,12 +168,24 @@
         "visit.closed_days",
         "seasonality"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 满洲里市博物馆 & 满洲里国门",
+      "url": "https://www.openstreetmap.org/way/1066004330",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria Ferroviária & Mongólia Interior (G3-B031). Confirmar previamente se a zona do Portão Nacional (41号界碑) permite passagem de estrangeiros com passaporte."
+    "Campanha Manchúria Ferroviária & Mongólia Interior (G3-B031). Confirmar previamente se a zona do Portão Nacional (41号界碑) permite passagem de estrangeiros com passaporte.",
+    "Coordenada WGS84 principal registrada no Museu de Manzhouli (way OSM 1066004330: 49.5798709, 117.4416414). O complexo do Portal Nacional (Guomen) fica a oeste junto à fronteira russa (way OSM 322203088: 49.6293909, 117.3408720).",
+    "foreign_visitor_access mantido como 'unknown' para a experiência conjunta: embora o Museu municipal seja aberto, a zona ativa de fronteira no Portal Nacional pode exigir verificação de visto/controle fronteiriço específico para estrangeiros conforme regulamento vigente."
   ],
   "active": true
 }

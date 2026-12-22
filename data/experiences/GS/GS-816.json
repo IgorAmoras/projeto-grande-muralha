@@ -36,8 +36,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.0890151,
+    "longitude": 100.7149938,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro frio e ventoso no Corredor de Hexi (-10 a +4 °C); calçado com sola aderente é importante nas descidas em sombra onde haja gelo."
     ],
     "best_time": "Chegada até 11:00–13:00 para aproveitar sol alto dentro das paredes estreitas do cânion antes do declínio térmico das 16:00",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,12 +95,24 @@
         "seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 平山湖大峡谷 张掖",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%B9%B3%E5%B1%B1%E6%B9%96%E5%A4%A7%E5%B3%A1%E8%B0%B7&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Paisagens Extraterrestres & Gansu (G3-B027)."
+    "Campanha Paisagens Extraterrestres & Gansu (G3-B027).",
+    "Coordenada WGS84: way OSM 689568811 (平山湖大峡谷 em Zhangye: 39.0890151, 100.7149938).",
+    "Sem fotografias verificadas no Wikimedia Commons até esta auditoria (0 imagens)."
   ],
   "active": true
 }

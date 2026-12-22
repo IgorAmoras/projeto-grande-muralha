@@ -1,0 +1,2651 @@
+{
+  "batch_id": "G4-B016",
+  "region": "SC",
+  "updates": [
+    {
+      "id": "SC-010",
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.0,
+        "waiting": 0.4,
+        "total": 3.9
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 55,
+        "maximum": 55,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Janela da manhã logo às 08:00 (pandas mais ativos no frio de fevereiro antes do almoço/sono); bilhete comprado online com até 14 dias usando passaporte.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-010-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E9%B9%85%E6%B9%96%EF%BC%8C%E6%88%90%E9%83%BD%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%B9%81%E8%82%B2%E7%A0%94%E7%A9%B6%E5%9F%BA%E5%9C%B0_Swan_Lake,_Chengdu_Panda_Base_07-04-12_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E5%A4%A9%E9%B9%85%E6%B9%96%EF%BC%8C%E6%88%90%E9%83%BD%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%B9%81%E8%82%B2%E7%A0%94%E7%A9%B6%E5%9F%BA%E5%9C%B0_Swan_Lake%2C_Chengdu_Panda_Base_07-04-12_-_panoramio.jpg",
+          "author": "jaysonh",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Lago dos Cisnes nos jardins da Base de Pesquisa de Pandas em Chengdu",
+          "caption_pt": "Paisagem de bambuzal e lago interno do parque de conservação em Chengdu.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-010-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Chengdu_Sichuan_China_Panda-breeding-and-research-center-02.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Panda-gigante em área de alimentação na Base de Chengdu",
+          "caption_pt": "Indivíduo adulto alimentando-se de brotos de bambu — atividade mais intensa nas primeiras horas da manhã em fevereiro.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-010-05",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Research_Base_Eingang.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chengdu_Research_Base_Eingang.jpg",
+          "author": "Kreisverkehrsampel",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Portão principal de acesso da Base de Pesquisa de Pandas Gigantes",
+          "caption_pt": "Portal de entrada onde ocorre a verificação nominal por passaporte em canal assistido.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa adulta confirmada: 55 CNY; não há venda presencial de ingresso no portão — compra antecipada obrigatória (até 14 dias antes) com passaporte original no dia da visita.",
+        "Tempo estimado a partir do centro de Chengdu (Metrô Linha 3 Xiongmaodadao + shuttle/táxi): travel 1.0h ida e volta + waiting 0.4h verificação/controle + dur. min 2.5h = 3.9h."
+      ],
+      "sources": [
+        {
+          "title": "Base de Pesquisa de Pandas de Chengdu — tarifa 55 CNY, janelas de inverno 08:00–16:30 e reserva nominal com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q1070022",
+          "publisher": "panda.org.cn / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Chengdu Research Base of Giant Panda Breeding files",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chengdu_Research_Base_of_Giant_Panda_Breeding",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-011",
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 4.5,
+        "deep_dive": 6.5
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.8,
+        "waiting": 0.3,
+        "total": 5.1
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (01/dez–28/fev): 08:00–17:30 (última venda/entrada ~17:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã ensolarada em fevereiro para observar a dinâmica hidráulica no Dique Boca de Peixe (Yuzui), Vertedouro Feishayan e Corte Baopingkou; combinar no mesmo dia ou no seguinte com Qingcheng (SC-017/SC-825).",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-011-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dujiang_Weir.jpg",
+          "author": "星星",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Panorama completo da engenharia hidráulica de Dujiangyan no rio Min",
+          "caption_pt": "Vista aérea mostrando a divisão de vazão e sedimentos entre o canal interno (Neijiang) e o externo (Waijiang) sem barramento fixo.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-011-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%B1%BC%E5%98%B4.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%B1%BC%E5%98%B4.jpg",
+          "author": "星星",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Espigão divisor Yuzui (Boca de Peixe) no sistema de Dujiangyan",
+          "caption_pt": "Estrutura hidrodinâmica concebida por Li Bing (256 a.C.) para partição proporcional automática de fluxo e controle de cheias.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Esforço cognitivo 5: obra-prima milenar de hidráulica não-barrada (controle proporcional de vazão 40/60 entre estiagem e cheia, escoamento secundário de sedimentos em Feishayan e limitação geométrica de Baopingkou).",
+        "Acesso estrangeiro confirmado via canal manual com passaporte original no guichê/portaria; entrada 80 CNY.",
+        "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Estação Lidui Park ~30 min + caminhada): travel 1.8h ida e volta + waiting 0.3h guichê passaporte + dur. min 3.0h = 5.1h."
+      ],
+      "sources": [
+        {
+          "title": "Dujiangyan Scenic Area — tarifa 80 CNY, horário de inverno dez–fev 08:00–17:30 e canal manual com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q619091",
+          "publisher": "djy517.com / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Dujiangyan Irrigation System",
+          "url": "https://commons.wikimedia.org/wiki/Category:Dujiangyan_Irrigation_System",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-012",
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 2.5,
+        "waiting": 0.25,
+        "total": 4.25
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 33,
+        "maximum": 45,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo 08:30–17:30 (última entrada 17:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": false,
+        "foreign_visitor_access": "unknown",
+        "best_time": "Manhã de terça a sexta em Zigong, combinando mecanicamente com o Poço Shenhai de 1835 (SC-822) e Museu das Lanternas (SC-827) antes do Festival noturno (SC-014).",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-012-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8603.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8603.jpg",
+          "author": "寻森",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada principal do histórico Salão da Guilda de Xiqin (Museu do Sal de Zigong)",
+          "caption_pt": "Edifício Qing de 1736 construído por mercadores de sal de Shaanxi, sede do Museu de História da Indústria Salineira de Zigong.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-012-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8601.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E8%87%AA%E8%B4%A1%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%8601.jpg",
+          "author": "苏你妹~",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio cerimonial e arquitetura entalhada em madeira no Salão Xiqin",
+          "caption_pt": "Escultura em madeira e alvenaria comercial da guilda que financiava a extração profunda em Zigong.",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-012-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%86_(4195509561).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E8%A5%BF%E7%A7%A6%E4%BC%9A%E9%A6%86_%284195509561%29.jpg",
+          "author": "Einar Fredriksen",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Entrada cerimonial de pedra do Museu da Indústria do Sal de Zigong",
+          "caption_pt": "Escadaria e leões de pedra na entrada do complexo (acervo focado em ferramentas de perfuração percussiva até 1.001 m).",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Esforço cognitivo 5 pela coleção única mundial de ferramentas tradicionais de perfuração mecânica em rocha profunda (sécs. XI–XIX) e recuperação de brocas partidas antes da era industrial moderna.",
+        "Mantido foreign_visitor_access='unknown' até confirmação presencial de leitura/troca de passaporte na bilheteria (tarifa típica ~33–45 CNY; fecha às segundas exceto feriados).",
+        "Tempo estimado em bate-volta de Chengdu via trem rápido até Zigong + táxi urbano (~2.5h RT + 0.25h + dur. min 1.5h = 4.25h)."
+      ],
+      "sources": [
+        {
+          "title": "Museu de História da Indústria Salineira de Zigong — horário 08:30–17:30, fechamento às segundas e faixa 33–45 CNY (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q10919529",
+          "publisher": "Qunar / Trip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Xiqin Guild Hall / Zigong Salt Museum files",
+          "url": "https://commons.wikimedia.org/wiki/Category:Xiqin_Guild_Hall",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-013",
+      "duration_hours": {
+        "minimum": 2.0,
+        "recommended": 3.5,
+        "deep_dive": 5.0
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 2.6,
+        "waiting": 0.3,
+        "total": 4.9
+      },
+      "visit": {
+        "closed_days": [
+          "1ª segunda-feira de cada mês (exceto feriados nacionais)"
+        ],
+        "foreign_visitor_access": "allowed",
+        "best_time": "Terça a domingo (evitar rigorosamente a 1ª segunda-feira de fevereiro/março se coincidir com manutenção mensal!) combinado com roteiro em Zigong.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-013-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_2014.04.24_09-57-38.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Zigong_Dinosaur_Museum_2014.04.24_09-57-38.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhão sobre leito fóssil do Jurássico Médio no Museu dos Dinossauros de Zigong",
+          "caption_pt": "Museu construído diretamente sobre a jazida fóssil de Dashanpu, preservando esqueletos articulados in situ.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-013-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Dinosaur_Museum_Omeisaurus_tianfuensis_(cropped_twice).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Zigong_Dinosaur_Museum_Omeisaurus_tianfuensis_%28cropped_twice%29.jpg",
+          "author": "User:Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Esqueleto montado de saurópode Omeisaurus tianfuensis em Zigong",
+          "caption_pt": "Espécime completo de saurópode endêmico do Jurássico da Bacia de Sichuan em exposição.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Regra crítica de fechamento: fecha na PRIMEIRA segunda-feira de cada mês (não toda segunda, exceto feriados nacionais). Atendimento presencial/suporte por telefone (+86 0813-5801235) para portadores de passaporte.",
+        "Tempo estimado desde Chengdu (trem rápido até Zigong + deslocamento até Dashanpu a NE): travel 2.6h ida e volta + waiting 0.3h + dur. min 2.0h = 4.9h."
+      ],
+      "sources": [
+        {
+          "title": "Museu dos Dinossauros de Zigong — regra de fechamento na 1ª segunda-feira do mês e suporte a passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q7927637",
+          "publisher": "GMW / Zigong Dinosaur Museum / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.closed_days",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Zigong Dinosaur Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Zigong_Dinosaur_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-015",
+      "duration_hours": {
+        "minimum": 2.5,
+        "recommended": 4.0,
+        "deep_dive": 6.0
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 3,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 2.5,
+        "waiting": 0.5,
+        "total": 5.5
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (08/out–31/mar): trilha terrestre 08:00–17:30; passeio de barco diurno 08:00–17:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Chegar cedo (~08:00–09:00) em dia útil para evitar fila na estreita escadaria Lingyun (que nos dias de pico do Ano-Novo Lunar pode exigir 2–3h de espera!).",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-015-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_(1).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Leshan_Giant_Buddha_%281%29.jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Grande Buda de Leshan esculpido no falésia de arenito vermelho",
+          "caption_pt": "Escultura monumental da Dinastia Tang (71 m de altura) na confluência dos rios Min, Dadu e Qingyi — observe o engenhoso sistema oculto de drenagem atrás das orelhas e manto.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-015-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha,_20161102.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Leshan_Giant_Buddha%2C_20161102.jpg",
+          "author": "王计",
+          "license": "CC BY 2.5",
+          "license_url": "https://creativecommons.org/licenses/by/2.5",
+          "alt_pt": "Vista panorâmica do Grande Buda de Leshan a partir do rio",
+          "caption_pt": "Proporção monumental em relação ao pavilhão e às galerias escavadas na encosta do Monte Lingyun.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-015-05",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Leshan_Sights_(BUDDHA-BUDDHISM-CHENGDU-SICHUAN-CHINA)_(3123350734).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Leshan_Sights_%28BUDDHA-BUDDHISM-CHENGDU-SICHUAN-CHINA%29_%283123350734%29.jpg",
+          "author": "Chi King",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Cabeça e cobertura rochosa do Grande Buda de Leshan",
+          "caption_pt": "Detalhe dos caracóis esculpidos em pedra que integram canais de escoamento pluvial para combater erosão.",
+          "season": "Inverno",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa regular de acesso terrestre = 80 CNY (passeio de barco opcional no rio Min cobrado à parte). Estrangeiros compram tarifa adulta via reserva nominal ou guichê presencial com passaporte.",
+        "Tempo estimado desde Chengdu (trem rápido Chengdu Leste/Sul <-> Leshan ~50 min + ônibus K1/táxi até o parque): travel 2.5h ida e volta + waiting 0.5h (maior nos feriados de fev!) + dur. min 2.5h = 5.5h."
+      ],
+      "sources": [
+        {
+          "title": "Parque do Grande Buda de Leshan — tarifa 80 CNY, horário de inverno out–mar 08:00–17:30 e uso de passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q792784",
+          "publisher": "Bendibao / lsdftravel.com / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Leshan Giant Buddha",
+          "url": "https://commons.wikimedia.org/wiki/Category:Leshan_Giant_Buddha",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-016",
+      "duration_hours": {
+        "minimum": 6.0,
+        "recommended": 10.0,
+        "deep_dive": 20.0
+      },
+      "effort": {
+        "physical": 5,
+        "cognitive": 3,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 3.0,
+        "waiting": 1.0,
+        "total": 10.0
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 160,
+        "maximum": 370,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Portões e ônibus ecológicos de inverno ~07:00–16:00/17:00; Teleférico Jinding nº 2 ~07:00–17:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Subir com pernoite no topo (Leidongping ou Jinding) entre terça e quinta fora da semana do CNY, conferindo operação dos teleféricos e gelo na trilha.",
+        "availability": "seasonal"
+      },
+      "images": [
+        {
+          "id": "SC-016-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Jinding.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jinding.jpg",
+          "author": "Zhou Yuji1028",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Santuário dourado no cume Jinding do Monte Emei coberto de neve em fevereiro",
+          "caption_pt": "Registro de 13/02/2022 ilustrando neve, gelo e nuvens esperados em meados de fevereiro no topo (3.077 m).",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-016-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E4%B9%8B%E9%87%91%E9%A1%B6%E5%A4%A7%E6%AE%BF_03.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E5%B3%A8%E7%9C%89%E5%B1%B1%E9%87%91%E9%A1%B6%E4%B9%8B%E9%87%91%E9%A1%B6%E5%A4%A7%E6%AE%BF_03.jpg",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão principal do Cume Dourado (Jinding) no Monte Emei",
+          "caption_pt": "Complexo monástico de alta montanha na borda do precipício em dias de visibilidade limpa.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-016-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_scenery_of_the_Golden_Summit_of_Mount_Emei(Sichuan,_PRC).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_scenery_of_the_Golden_Summit_of_Mount_Emei%28Sichuan%2C_PRC%29.jpg",
+          "author": "ArcticFox Leaves",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Panorama sobre o mar de nuvens visto do Cume Dourado do Monte Emei",
+          "caption_pt": "Paisagem subalpina e templos no cume acima da bacia de Sichuan.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "ATENÇÃO SAZONAL DE FEVEREIRO: A tarifa reduzida de inverno (110 CNY) vale apenas de 15/dez a 15/jan — em fevereiro retoma a tarifa integral de 160 CNY! Somar ônibus ecológico obrigatório (90 CNY ida e volta) e teleférico Jinding opcional (~65 subida / 55 descida).",
+        "Teleférico Jinding nº 1 (cabo grande) em reforma de longo prazo (previsão até 2027); circulação assegurada pelo Teleférico nº 2. Trilha e escadarias congeladas em fevereiro exigem crampons/grampos simples (bingzhua).",
+        "Tempo estimado a partir de Chengdu até o setor do parque (trem rápido ~1,5h por trecho + transporte interno até Leidongping): travel 3.0h ida e volta + waiting 1.0h filas de ônibus/teleférico + dur. min 6.0h = 10.0h (recomendável pernoitar na montanha para visita aprofundada)."
+      ],
+      "sources": [
+        {
+          "title": "Monte Emei — retomada de 160 CNY após 15/jan, transporte interno e reforma do Teleférico Jinding nº 1 (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q792635",
+          "publisher": "Sina / Leshan Gov / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access",
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Golden Summit of Mount Emei",
+          "url": "https://commons.wikimedia.org/wiki/Category:Golden_Summit_of_Mount_Emei",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-017",
+      "duration_hours": {
+        "minimum": 3.0,
+        "recommended": 5.0,
+        "deep_dive": 7.5
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.3,
+        "total": 5.3
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 140,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (01/nov–31/mar): Montanha Frontal 08:30–17:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Subir pela manhã (08:30–13:00), considerando degraus úmidos em fevereiro e eventual parada de manutenção invernal do teleférico.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-017-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1_Mount_Qingcheng_2017.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/%E9%9D%92%E5%9F%8E%E5%B1%B1_Mount_Qingcheng_2017.jpg",
+          "author": "JianEn Yu",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Floresta perene e montanha úmida do Monte Qingcheng",
+          "caption_pt": "Cobertura florestal sempre-verde característica que mantém o tom escuro característico mesmo no inverno.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-017-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D_%E9%9D%92%E5%9F%8E%E5%B1%B1-%E7%B4%A2%E9%81%93%E4%B8%8B%E5%8F%A3%E7%AB%99_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/%E5%9B%9B%E5%B7%9D_%E9%9D%92%E5%9F%8E%E5%B1%B1-%E7%B4%A2%E9%81%93%E4%B8%8B%E5%8F%A3%E7%AB%99_-_panoramio.jpg",
+          "author": "Nyx Ning",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Estação inferior do teleférico da Montanha Frontal de Qingcheng",
+          "caption_pt": "Ponto de embarque do teleférico até o Palácio Shangqing (confirmar ausência de manutenção invernal antes da subida).",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa da Montanha Frontal = 80 CNY (teleférico opcional ~35 ida / 60 ida-e-volta e balsa do Lago Yuecheng ~5 CNY elevam o teto para ~140 CNY; Montanha Traseira opcional é outra bilheteria ~20 CNY).",
+        "Teleférico costuma sofrer breves janelas de manutenção anual em dezembro/inverno — verificar status antes de contar com subida mecânica.",
+        "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Estação Qingchengshan + ônibus 101A): travel 2.0h ida e volta + waiting 0.3h + dur. min 3.0h = 5.3h. Fotos distintas de SC-825."
+      ],
+      "sources": [
+        {
+          "title": "Monte Qingcheng — tarifa 80 CNY, horário inverno nov–mar e checagem de manutenção de teleférico (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q905536",
+          "publisher": "Sohu / Qingchengshan Dujiangyan / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Mount Qingcheng",
+          "url": "https://commons.wikimedia.org/wiki/Category:Mount_Qingcheng",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-018",
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.1,
+        "total": 1.5
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Diariamente 08:00–17:00 (última entrada 16:30)",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã tranquila (08:30–10:30) para observar práticas budistas vivas, biblioteca de sutras e casa de chá interna ao ar livre.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "SC-018-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Creatures_-_Wenshu_Monastery_-_Chengdu,_China_-_DSC05242.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Creatures_-_Wenshu_Monastery_-_Chengdu%2C_China_-_DSC05242.jpg",
+          "author": "Daderot",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Cumeeiras ornamentadas e figuras protetoras no telhado do Mosteiro Wenshu",
+          "caption_pt": "Detalhe arquitetônico de carpintaria e cerâmica tradicional nos pátios reconstruídos da era Qing.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-018-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_monastery.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chengdu_monastery.jpg",
+          "author": "Charles Haynes",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Salão principal de adoração do Mosteiro Wenshu em Chengdu",
+          "caption_pt": "Arquitetura monástica Chan ativa no centro histórico (1024x683 px).",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-018-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu,_China_(28973444150).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Chengdu%2C_China_%2828973444150%29.jpg",
+          "author": "Sasha India",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Torre do Tambor no complexo do Mosteiro Wenshu",
+          "caption_pt": "Pavilhão tradicional no conjunto monástico de entrada gratuita e sem reserva.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Entrada totalmente gratuita e sem reserva antecipada; recebe incenso ecológico na entrada e abriga uma das casas de chá mais autênticas da cidade nos fundos.",
+        "Tempo estimado no centro de Chengdu (Metrô Linha 1 Estação Wenshu Monastery): travel 0.4h ida e volta + waiting 0.1h + dur. min 1.0h = 1.5h."
+      ],
+      "sources": [
+        {
+          "title": "Mosteiro Wenshu — entrada gratuita, sem necessidade de reserva e horário 08:00–17:00 (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q7982765",
+          "publisher": "Baidu / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Wenshu Monastery",
+          "url": "https://commons.wikimedia.org/wiki/Category:Wenshu_Monastery",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-020",
+      "duration_hours": {
+        "minimum": 1.5,
+        "recommended": 2.5,
+        "deep_dive": 4.0
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.15,
+        "total": 2.05
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 40,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Parque (inverno) ~06:30–22:00; Casa de Chá Heming ~08:30–22:00",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Início ou meio da tarde em fevereiro (entre 13:30 e 16:30) para chá gaiwan na Heming, mercado informal de casamentos e memorial histórico aos bombardeios e ferrovia de 1911.",
+        "availability": "confirmed"
+      },
+      "images": [
+        {
+          "id": "SC-020-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E9%B9%A4%E9%B8%A3.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E9%B9%A4%E9%B8%A3.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Placa histórica da Casa de Chá Heming no People's Park de Chengdu",
+          "caption_pt": "Casa de chá centenária (1923) à beira do lago no Parque do Povo, núcleo da sociabilidade diurna em bambu.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-020-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Muro memorial dos bombardeios de Chengdu (1938–1944) no People's Park",
+          "caption_pt": "Sítio histórico integrado ao parque recordando a resistência civil na Segunda Guerra.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-020-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E4%B8%80%E5%8F%B7%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E4%B8%80%E5%8F%B7%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Abrigo antiaéreo nº 1 preservado no Parque do Povo de Chengdu",
+          "caption_pt": "Infraestrutura defensiva civil da década de 1930–40 mantida no subsolo do parque (nota-se também o Monumento dos Mártires da Ferrovia Baolu de 1911).",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Parque de acesso livre gratuito (0 CNY); consumação típica de chá gaiwan na Casa de Chá Heming ~20–40 CNY opcional (documentado na faixa 0–40 CNY).",
+        "Tempo estimado no centro (Metrô Linha 2 Estação People's Park): travel 0.4h ida e volta + waiting 0.15h escolha de mesa/pedido + dur. min 1.5h = 2.05h."
+      ],
+      "sources": [
+        {
+          "title": "People's Park Chengdu & Heming Teahouse — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7165601",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:People's Park (Chengdu)",
+          "url": "https://commons.wikimedia.org/wiki/Category:People%27s_Park_(Chengdu)",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-021",
+      "duration_hours": {
+        "minimum": 1.0,
+        "recommended": 2.0,
+        "deep_dive": 3.0
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 2,
+        "emotional": 1
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.1,
+        "total": 1.5
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Rua comercial aberta 24h gratuitamente; lojas e barracas de comida ~09:30–22:30 (lanternas acendem ao entardecer ~18:00 em fev)",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Fim de tarde/anoitecer (~17:45–19:30) imediatamente após a visita ao Santuário de Wuhou (SC-005).",
+        "availability": "confirmed"
+      },
+      "images": [
+        {
+          "id": "SC-021-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Jinli_Street_35194-Chengdu_(49068149131).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Jinli_Street_35194-Chengdu_%2849068149131%29.jpg",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Alameda tradicional de madeira e telhados escuros na Rua Jinli",
+          "caption_pt": "Eixo pedestre comercial contíguo ao Santuário de Wuhou em Chengdu.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-021-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Jinli-Stra%C3%9Fe_bei_Nacht_Entenk%C3%B6pfe.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Chengdu_Jinli-Stra%C3%9Fe_bei_Nacht_Entenk%C3%B6pfe.jpg",
+          "author": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Barraca iluminada à noite com iguarias sichuanesas em Jinli",
+          "caption_pt": "Oferta gastronômica noturna sob iluminação vermelha tradicional.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-021-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Jinli-Stra%C3%9Fe_bei_Nacht_Durian.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Chengdu_Jinli-Stra%C3%9Fe_bei_Nacht_Durian.jpg",
+          "author": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Comércio noturno de doces e lanches sob lanternas em Jinli",
+          "caption_pt": "Movimento crepuscular e noturno — esperar alta densidade de visitantes na semana do Ano-Novo Chinês.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Acesso gratuito 24h sem ingresso (gastos pessoais de comida/chá opcionais). Contígua à saída leste de Wuhou (SC-005).",
+        "Tempo estimado a partir do centro de Chengdu: travel 0.4h ida e volta (ou 0h se conjugado a SC-005) + waiting 0.1h + dur. min 1.0h = 1.5h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q10924256 — Jinli Street",
+          "url": "https://www.wikidata.org/wiki/Q10924256",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Jinli Street",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jinli_Street",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-025",
+      "duration_hours": {
+        "minimum": 6.0,
+        "recommended": 8.0,
+        "deep_dive": 14.0
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.5,
+        "total": 6.5
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 160,
+        "maximum": 160,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Temporada de inverno (16/nov–31/mar): portão aberto 08:30–18:00 (última entrada ~14:00)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Chegar na abertura às 08:30 para subir direto de ônibus até o Lago Longo (Changhai, 3.100 m) e descer as passarelas geladas dos três vales sob céu claro de fevereiro.",
+        "availability": "seasonal"
+      },
+      "images": [
+        {
+          "id": "SC-025-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%86%AC%E5%A4%A9%E7%9A%84%E4%B9%9D%E5%AF%A8%E6%B2%9F%E9%95%BF%E6%B5%B7.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E5%86%AC%E5%A4%A9%E7%9A%84%E4%B9%9D%E5%AF%A8%E6%B2%9F%E9%95%BF%E6%B5%B7.jpg",
+          "author": "陈博洋",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Lago Longo (Changhai) parcialmente congelado no inverno em Jiuzhaigou",
+          "caption_pt": "Registro exato de fevereiro (23/02/2015) no lago glacial mais elevado de Jiuzhaigou (~3.100 m).",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-025-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_First_Snow_in_Jiuzhaigou_%E4%B9%9D%E5%AF%A8%E6%BA%9D%E5%88%9D%E9%9B%AA_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/The_First_Snow_in_Jiuzhaigou_%E4%B9%9D%E5%AF%A8%E6%BA%9D%E5%88%9D%E9%9B%AA_-_panoramio.jpg",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Neve cobrindo floresta e espelho d'água em Jiuzhaigou",
+          "caption_pt": "Contraste invernal entre neve nas margens e águas cársticas não totalmente congeladas pelas nascentes calcárias.",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-025-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Turquoise_Pond.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Turquoise_Pond.jpg",
+          "author": "ChiralJon",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Lagoa cárstica turquesa com depósitos de travertino submersos em Jiuzhaigou",
+          "caption_pt": "Transparência hídrica causada por baixa turbidez e alta saturação de carbonato de cálcio.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa de baixa temporada invernal (16/nov–31/mar) confirmada: entrada 80 CNY + ônibus interno obrigatório 80 CNY = 160 CNY total. Compra online nominal com passaporte.",
+        "Nova linha ferroviária de alta velocidade (Chengdu Leste <-> Huanglongjiuzhai em ~1h40–2h) reduziu muito a estrada; ainda assim mantido travel=null por depender da hospedagem em Zhangzha vs transferência de estação (~1,5–2h). Aclimatação recomendada (vales entre ~2.000 e 3.100 m)."
+      ],
+      "sources": [
+        {
+          "title": "Parque Nacional de Jiuzhaigou — tarifa de inverno 80+80 CNY (16/nov–31/mar), horário 08:30–18:00 e reserva com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q41225",
+          "publisher": "jiuzhai.com / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Jiuzhaigou Valley",
+          "url": "https://commons.wikimedia.org/wiki/Category:Jiuzhaigou_Valley",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-026",
+      "duration_hours": {
+        "minimum": 3.5,
+        "recommended": 5.0,
+        "deep_dive": 6.5
+      },
+      "effort": {
+        "physical": 5,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.4,
+        "total": 3.9
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 60,
+        "maximum": 60,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (16/dez–31/mar): parque ~09:00–16:30; ATENÇÃO: Teleférico de Huanglong frequentemente FECHADO/EM REVISÃO no inverno (16/dez–31/mar)",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Visitar somente em dia de tempo estável e após checar se há caminhada integral (~4,2–4,5 km de subida entre 3.100 e 3.576 m!) sem o teleférico em fevereiro.",
+        "availability": "seasonal"
+      },
+      "images": [
+        {
+          "id": "SC-026-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Golden-Sand-Field_Huanglong_Sichuan_China.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Golden-Sand-Field_Huanglong_Sichuan_China.jpg",
+          "author": "Kounosu",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Lajedo de travertino calcítico 'Golden Sand Field' no Vale de Huanglong",
+          "caption_pt": "Formação extensa de depósitos carbonáticos moldados pela água de degelo no vale alpino.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-026-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%89%E8%89%B3%E6%B1%A0_-_Beauty-Competing_Pond_-_2011.10_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E4%BA%89%E8%89%B3%E6%B1%A0_-_Beauty-Competing_Pond_-_2011.10_-_panoramio.jpg",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Terraços calcários escalonados em Huanglong",
+          "caption_pt": "Piscinas naturais de travertino a mais de 3.200 m de altitude em Songpan.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-026-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%B5%81_-_Clear_Stream_-_2011.10_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%B8%85%E6%B5%81_-_Clear_Stream_-_2011.10_-_panoramio.jpg",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Corredeiras rasas sobre depósitos de carbonato em Huanglong",
+          "caption_pt": "Substrato calcário esbranquiçado — parte das lagoas superiores seca parcialmente no inverno, exigindo expectativa realista em fevereiro.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "ALERTA CRÍTICO PARA FEVEREIRO: Tarifa de inverno = 60 CNY (16/dez–31/mar); contudo, o teleférico e ônibus interno do cume costumam ficar parados na baixa temporada invernal — exigir subida a pé (~4,5 km com forte desnível acima de 3.550 m, justificando esforço físico 5).",
+        "Adicionalmente, no inverno parte das bacias de travertino fica mais seca/gelada do que no outono. Mantido travel=null por depender da base em Chuanzhusi/Songpan vs trem Huanglongjiuzhai."
+      ],
+      "sources": [
+        {
+          "title": "Huanglong Scenic Area — tarifa inverno 60 CNY e paralisação sazonal de teleférico/shuttle em dez–mar (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q751598",
+          "publisher": "scol.com.cn / thepaper.cn / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access",
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Huanglong",
+          "url": "https://commons.wikimedia.org/wiki/Category:Huanglong",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-027",
+      "duration_hours": {
+        "minimum": 4.0,
+        "recommended": 8.0,
+        "deep_dive": 16.0
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 3,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.25,
+        "total": 4.25
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Pradarias e passos rodoviários livres 24h; Mosteiro de Tagong (Lhagang) no inverno ~08:00–17:30",
+        "closed_days": [],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã clara em Tagong (~3.730 m) diante do pico sagrado Yala Snow Mountain (5.820 m), monitorando condições da rodovia G318/Zheduoshan em fevereiro.",
+        "availability": "seasonal"
+      },
+      "images": [
+        {
+          "id": "SC-027-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Lhagang_G%C3%B6nba.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lhagang_G%C3%B6nba.jpg",
+          "author": "Marym1718",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Mosteiro tibetano Lhagang Gönba (Tagong) em Garzê",
+          "caption_pt": "Complexo monástico Sakya fundado em estilo tibetano no planalto de Tagong (Kham/Ganzi).",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-027-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tagong14.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tagong14.jpg",
+          "author": "Antoine Taveneaux",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Telhados dourados do Mosteiro de Tagong sob céu de altitude",
+          "caption_pt": "Santuário ao norte de Kangding onde peregrinos giram rodas de oração mesmo sob temperaturas negativas de inverno.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-027-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A1%94%E5%85%AC%E5%AF%BA-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E5%A1%94%E5%85%AC%E5%AF%BA-%E7%88%B5%E5%A3%AB%E9%BC%93%E6%89%8B_-_panoramio.jpg",
+          "author": "爵士鼓手",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Pátio externo do Mosteiro de Tagong com pradaria ao fundo",
+          "caption_pt": "Visão de conjunto na transição entre o planalto pastoral e o monte Yala (1024x635 px).",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Pradaria e circulação urbana de Tagong/Kangding são livres (0 CNY); entrada ao Mosteiro de Tagong (Lhagang) ~20 CNY presencial em dinheiro/WeChat. Garzê (Ganzi) NÃO exige permissão do Tibete para estrangeiros (passaporte + visto chinês bastam; checar hotéis registrados).",
+        "Atenção rodoviária em fev/2027: a travessia do passo Zheduo (4.298 m) entre Kangding e Xinduqiao/Tagong enfrenta neve e bloqueios noturnos no inverno; travel=null pela grande distância de Chengdu/Kangding."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata — Tagong / Kangding cultural plateau notes",
+          "url": "https://www.wikidata.org/wiki/Q7675274",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Lhagang Monastery (Tagong)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Lhagang_Monastery",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-028",
+      "duration_hours": {
+        "minimum": 5.0,
+        "recommended": 8.0,
+        "deep_dive": 14.0
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.4,
+        "total": 5.4
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 40,
+        "maximum": 120,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (01/dez–31/mar): bilheteria/entrada 08:30–15:00; últimos ônibus ecológicos saem às ~17:00",
+        "closed_days": [],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Chegar às 08:30 no Vale Shuangqiaogou (único com ônibus turístico integral até ~3.840 m) antes do fechamento da bilheteria às 15:00.",
+        "availability": "seasonal"
+      },
+      "images": [
+        {
+          "id": "SC-028-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Siguniang_2.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Mount_Siguniang_2.jpg",
+          "author": "Johannes Böckh",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Cadeia nevada do Monte Siguniang no final de março em Xiaojin",
+          "caption_pt": "Registro de 29/03/2019 mostrando paredes graníticas cobertas de neve na divisa de Aba.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-028-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Yaomei_Feng_Northface.JPG",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Yaomei_Feng_Northface.JPG",
+          "author": "Kogo",
+          "license": "CC BY-SA 3.0 de",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "alt_pt": "Face norte nevada do pico Yaomei Feng (6.250 m) no maciço Siguniang",
+          "caption_pt": "Cume principal das Quatro Irmãs em região alpina de escalada técnica.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-028-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_Chengdu_skyline_with_a_view_of_Mount_Siguniang.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E5%9C%A8%E6%88%90%E9%83%BD%E9%81%A5%E6%9C%9B%E9%9B%AA%E5%B1%B1_Chengdu_skyline_with_a_view_of_Mount_Siguniang.jpg",
+          "author": "书剑飘零",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Silhueta do Monte Siguniang visível a mais de 170 km desde o horizonte de Chengdu",
+          "caption_pt": "Alinhamento atmosférico raro revelando o maciço alpino a partir da planície de Chengdu.",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifas de baixa temporada invernal (01/dez–31/mar): Vale Shuangqiaogou = 50 CNY entrada + 70 CNY ônibus = 120 CNY; Changpinggou = 50 + 20 CNY; Haizigou = 40 CNY (a pé). Reserva antecipada pelo Abatourism com passaporte.",
+        "Em fevereiro faz frio intenso (estrada pelo túnel Balangshan acima de 3.800 m pode exigir correntes em dias de nevada); travel=null pois envolve traslado regional desde Chengdu (~3,5–4,5h por trecho)."
+      ],
+      "sources": [
+        {
+          "title": "Parque Nacional Siguniangshan — tarifa inverno dez–mar (120 CNY Shuangqiaogou), portões 08:30–15:00 e reserva com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q1016455",
+          "publisher": "Abatourism / gosctour / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Mount Siguniang",
+          "url": "https://commons.wikimedia.org/wiki/Category:Mount_Siguniang",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-810",
+      "coordinates": {
+        "latitude": 30.654768,
+        "longitude": 104.083209,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.15,
+        "total": 2.75
+      },
+      "images": [
+        {
+          "id": "SC-810-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Xinlu.JPG",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Chengdu_Xinlu.JPG",
+          "author": "本本一世",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Arquitetura preservada do quarteirão histórico ao lado do Templo Daci e Taikoo Li",
+          "caption_pt": "Entorno arquitetônico de Sino-Ocean Taikoo Li (ponto exato onde fica a Livraria Fangsuo no subsolo B1).",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-810-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_45_426000.jpeg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_45_426000.jpeg",
+          "author": "来斤小仓鼠吧",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Contraste entre beirais históricos e complexo cultural de Taikoo Li em Chengdu",
+          "caption_pt": "Integração urbana contemporânea em Jinjiang acima dos espaços culturais subterrâneos de Taikoo Li.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-810-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_56_456000.jpeg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_56_456000.jpeg",
+          "author": "来斤小仓鼠吧",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Passagem comercial e restauração histórica ao lado da Livraria Fangsuo",
+          "caption_pt": "Contexto urbano da primeira etapa do roteiro (0 fotos livres disponíveis do interior da Fangsuo ou do Little Bar em Yulin).",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q15933370): Sino-Ocean Taikoo Li Chengdu (Jinjiang, endereço da Livraria Fangsuo no subsolo B1). Polo noturno complementar: eixo Yulin West Rd em Wuhou (OSM way/265592587: 30.631973, 104.060060).",
+        "Imagens retratam o complexo Taikoo Li / Templo Daci que abriga a Livraria Fangsuo; ainda não há fotografias livres do Little Bar de Yulin no Commons.",
+        "Tempo estimado inclui deslocamento entre Taikoo Li e o bairro de Yulin (~0.6h táxi/metrô + 0.15h fila noturna + dur. min 2.0h = 2.75h)."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q15933370 — Sino-Ocean Taikoo Li Chengdu",
+          "url": "https://www.wikidata.org/wiki/Q15933370",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "OpenStreetMap — 玉林西路 (Yulin West Road, Wuhou, Chengdu)",
+          "url": "https://www.openstreetmap.org/way/265592587",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Sino-Ocean Taikoo Li Chengdu",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sino-Ocean_Taikoo_Li_Chengdu",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-811",
+      "coordinates": {
+        "latitude": 30.6711016,
+        "longitude": 104.1206232,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.1,
+        "total": 2.2
+      },
+      "images": [
+        {
+          "id": "SC-811-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Dongjiao_Memory_(55562889075).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Chengdu_Dongjiao_Memory_%2855562889075%29.jpg",
+          "author": "Person-with-No Name",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Estruturas fabris preservadas da antiga planta de válvulas eletrônicas no Eastern Suburb Memory",
+          "caption_pt": "Antiga Fábrica Estadual de Válvulas Hongguang (anos 1950) convertida em parque industrial cultural no distrito de Chenghua.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-811-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86-by%E6%9C%A8%E6%A3%89_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86-by%E6%9C%A8%E6%A3%89_-_panoramio.jpg",
+          "author": "木棉",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Chaminés e tubulações industriais preservadas no parque Dongjiao Jiyi",
+          "caption_pt": "Arquitetura fabril soviética/Terceira Frente convertida em área cultural ao ar livre.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-811-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86_(123423479).jpeg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E4%B8%9C%E9%83%8A%E8%AE%B0%E5%BF%86_%28123423479%29.jpeg",
+          "author": "K8 Photo",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Pátios industriais de tijolo vermelho no Eastern Suburb Memory",
+          "caption_pt": "Espaço público gratuito conectado à estação Dongjiao Memory da Linha 8 do metrô.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/259715485): polígono oficial do parque 东郊记忆 (Eastern Suburb Memory, Chenghua, Chengdu).",
+        "Tempo estimado via Metrô Linha 8 até Dongjiao Memory: travel 0.6h ida e volta + waiting 0.1h + dur. min 1.5h = 2.2h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 东郊记忆 (Eastern Suburb Memory Park, Chengdu)",
+          "url": "https://www.openstreetmap.org/way/259715485",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Dongjiao Memory",
+          "url": "https://commons.wikimedia.org/wiki/Category:Dongjiao_Memory",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-812",
+      "coordinates": {
+        "latitude": 26.52433,
+        "longitude": 101.73193,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.15,
+        "total": 2.75
+      },
+      "images": [
+        {
+          "id": "SC-812-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada monumental do Museu da Construção da Terceira Frente em Panzhihua (janeiro)",
+          "caption_pt": "Registro recente de inverno (14/01/2026) mostrando o sol seco de inverno característico de Panzhihua no extremo sul de Sichuan.",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "SC-812-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Third_Line_Construction_Museum_of_China_in_Panzhihua_(20231001134440).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/The_Third_Line_Construction_Museum_of_China_in_Panzhihua_%2820231001134440%29.jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Praça e volumes arquitetônicos do Museu da Terceira Frente em Panzhihua",
+          "caption_pt": "Acervo industrial-estratégico dedicado à interiorização siderúrgica, ferroviária e energética da China (1964–1980).",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q98074560): Museu da Construção da Terceira Frente da China em Panzhihua (77 Sanxian Avenue, Panzhihua).",
+        "Gratuito e sem reserva prévia (apresentação de documento/passaporte na entrada); fechado às segundas exceto feriados.",
+        "Tempo estimado dentro de Panzhihua (desde o centro ou estação Panzhihua Sul ~30 min por trecho): travel 0.6h ida e volta + waiting 0.15h + dur. min 2.0h = 2.75h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q98074560 — Third Line Construction Museum of China (Panzhihua)",
+          "url": "https://www.wikidata.org/wiki/Q98074560",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Third Line Construction Museum files",
+          "url": "https://commons.wikimedia.org/wiki/File:%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-814",
+      "coordinates": {
+        "latitude": 30.792461,
+        "longitude": 103.848798,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.4,
+        "waiting": 0.25,
+        "total": 3.65
+      },
+      "images": [
+        {
+          "id": "SC-814-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Science_Fiction_Museum_balcony.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Chengdu_Science_Fiction_Museum_balcony.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Terraço orgânico do Museu de Ficção Científica de Chengdu (Zaha Hadid Architects)",
+          "caption_pt": "Registro de inauguração em 21/10/2023 durante a 81ª Convenção Mundial de Ficção Científica sobre o Lago Jingrong em Pidu.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-814-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Science_Fiction_Museum_under_construction.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Chengdu_Science_Fiction_Museum_under_construction.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Cobertura em estrela radial durante fase final de obra em setembro de 2023",
+          "caption_pt": "Registro histórico da obra (23/09/2023) revelando a malha espacial paramétrica da cobertura em Pidu.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-814-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:People_waiting_hugo_award_at_81st_Worldcon.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/People_waiting_hugo_award_at_81st_Worldcon.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Átrio principal lotado durante a 81ª Worldcon / Prêmios Hugo de 2023",
+          "caption_pt": "Registro de evento histórico anterior (21/10/2023) ilustrando a escala interior da nave central.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-814-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:81st_Worldcon_artist.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/81st_Worldcon_artist.jpg",
+          "author": "MspreilsCN",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Escultura futurista inspirada na Ópera de Sichuan exibida na abertura do museu (2023)",
+          "caption_pt": "Registro da edição da 81ª Worldcon em outubro de 2023 conectando cultura regional e imaginário sci-fi.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q136766831): Museu de Ficção Científica de Chengdu (Distrito de Pidu, Lago Jingrong). Fecha às segundas; libera cota diária com 5 dias de antecedência às 10:00 no WeChat (manter foreign_visitor_access='unknown' até testar/confirmar campo de passaporte sem ID chinês).",
+        "Todas as 4 fotografias são CC0 de set–out/2023 (inauguração e 81ª Worldcon), devidamente contextualizadas nas legendas.",
+        "Tempo estimado desde o centro de Chengdu (Metrô Linha 6 + bonde/táxi em Pidu): travel 1.4h ida e volta + waiting 0.25h + dur. min 2.0h = 3.65h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q136766831 — Chengdu Science Fiction Museum",
+          "url": "https://www.wikidata.org/wiki/Q136766831",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Chengdu Science Fiction Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chengdu_Science_Fiction_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Museu de Ficção Científica de Chengdu — horário 10:00–18:00, fechamento às segundas e janela 5 dias/10:00 (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q136766831",
+          "publisher": "Bendibao Chengdu / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days",
+            "notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-816",
+      "coordinates": {
+        "latitude": 30.66231,
+        "longitude": 104.06331,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.3,
+        "total": 2.7
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed"
+      },
+      "images": [
+        {
+          "id": "SC-816-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%83%8F.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86%E4%B8%8E%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%83%8F.jpg",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada do Museu de Ciência e Tecnologia de Sichuan frente à Praça Tianfu",
+          "caption_pt": "Antigo pavilhão de exposições de 1969 voltado para a grande estátua central da Praça Tianfu (Qingyang).",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-816-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86_-_panoramio.jpg",
+          "author": "gdczjkk",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Vista frontal simétrica do Museu de C&T de Sichuan na Praça Tianfu",
+          "caption_pt": "Edifício monumental de escala cívica que hoje abriga módulos interativos aeroespaciais, hidráulica Dujiangyan e robótica.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-816-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%82%8D%E6%99%9A%E7%9A%84%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E5%82%8D%E6%99%9A%E7%9A%84%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Museu de Ciência e Tecnologia de Sichuan ao anoitecer na Praça Tianfu",
+          "caption_pt": "Contexto urbano imediato em frente ao Museu de Chengdu (SC-003).",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q7507431): Museu de Ciência e Tecnologia de Sichuan na borda norte da Praça Tianfu.",
+        "Atualizado foreign_visitor_access para 'allowed': portadores de passaporte ou residência permanente podem inserir o número do documento diretamente nos canais oficiais (WeChat 四川科技馆 ou app 天府科技云; vagas liberam 3 dias antes às 17:00). Fecha às segundas.",
+        "Tempo estimado na Praça Tianfu: travel 0.4h ida e volta + waiting 0.3h triagem nominal + dur. min 2.0h = 2.7h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q7507431 — Sichuan Science and Technology Museum",
+          "url": "https://www.wikidata.org/wiki/Q7507431",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Sichuan Science and Technology Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sichuan_Science_and_Technology_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Museu C&T Sichuan — reserva gratuita 3 dias antes às 17:00 aceitando passaporte estrangeiro (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q7507431",
+          "publisher": "Bendibao Chengdu / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.opening_hours"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-817",
+      "coordinates": {
+        "latitude": 30.6386188,
+        "longitude": 104.0881296,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.25,
+        "total": 3.35
+      },
+      "images": [
+        {
+          "id": "SC-817-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86%E7%89%B9%E5%B1%95%E6%96%87%E7%89%A9.jpeg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86%E7%89%B9%E5%B1%95%E6%96%87%E7%89%A9.jpeg",
+          "author": "章彦博",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Peça em exposição especial na nova sede do Museu da Universidade de Sichuan",
+          "caption_pt": "Acervo com mais de um século de coletas etnográficas do Sudoeste, arte religiosa tibetana/han e história natural.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-817-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%84%E6%80%A7%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98-%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86_2026-11-08.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%E9%9B%84%E6%80%A7%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98-%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86_2026-11-08.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Preparação anatômica zoológica nas galerias de História Natural da SCU",
+          "caption_pt": "Detalhe da ala de história natural do novo prédio aberto ao lado do campus Wangjiang.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-817-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%8C%E6%80%A7%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98-%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86_2026-11-08.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%E9%9B%8C%E6%80%A7%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%94%9F%E6%AE%96%E5%99%A8%E5%AE%98-%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86_2026-11-08.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Espécime biológico comparativo na seção de fauna de Sichuan da SCU",
+          "caption_pt": "Registro expositivo de novembro de 2026 documentando a abordagem científica universitária do acervo.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/711177630): Museu da Universidade de Sichuan (nova sede na nº 19 Wangjiang Rd, Wuhou).",
+        "Ingresso adulto 30 CNY (estrangeiros compram/trocam com passaporte original no balcão do Centro de Bilheteria; fechado às segundas exceto feriados).",
+        "Tempo estimado via Metrô Linha 8/3 + caminhada na margem norte do campus Wangjiang: travel 0.6h ida e volta + waiting 0.25h + dur. min 2.5h = 3.35h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 四川大学博物馆 (Sichuan University Museum)",
+          "url": "https://www.openstreetmap.org/way/711177630",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Sichuan University Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Sichuan_University_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Sichuan University Museum — tarifa 30 CNY, horário 09:00–17:00 e atendimento com passaporte (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/711177630",
+          "publisher": "scu.edu.cn / OSM",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-818",
+      "coordinates": {
+        "latitude": 30.7230128,
+        "longitude": 104.0435347,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.15,
+        "total": 2.55
+      },
+      "notes": [
+        "Geolocalização (WGS84, OSM node/14183391274): Museu de Imagem Contemporânea de Chengdu (成都当代影像馆, borda leste do Parque de Fotografia de Fuhe OSM way/837186653, Distrito de Jinniu).",
+        "Nenhuma fotografia livre específica verificada no Wikimedia Commons nesta rodada; imagens permanecem vazias até disponibilidade futura.",
+        "Tempo estimado desde o centro de Chengdu (Metrô Linha 5/6 + táxi até Jinfu Rd): travel 0.9h ida e volta + waiting 0.15h + dur. min 1.5h = 2.55h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 成都当代影像馆 (Chengdu Contemporary Image Museum)",
+          "url": "https://www.openstreetmap.org/node/14183391274",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "OpenStreetMap — 府河摄影公园 (Fuhe Photography Park adjacent)",
+          "url": "https://www.openstreetmap.org/way/837186653",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-819",
+      "coordinates": {
+        "latitude": 28.245556,
+        "longitude": 102.026667,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": null,
+        "total": 2.0
+      },
+      "images": [
+        {
+          "id": "SC-819-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B9%8A%E6%A1%A5%E5%8F%B7%E4%B8%AD%E7%BB%A7%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E9%B9%8A%E6%A1%A5%E5%8F%B7%E4%B8%AD%E7%BB%A7%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84.jpg",
+          "author": "中国新闻社",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Lançamento do satélite retransmissor Queqiao em Long March 4C na Base de Xichang",
+          "caption_pt": "Decolagem noturna a partir da plataforma nº 3 em Xichang (21/05/2018).",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-819-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Yaogan-36_satellite_launch.png",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Yaogan-36_satellite_launch.png",
+          "author": "China News Serivce",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Foguete Long March 2D ascendendo em lançamento espacial em Xichang",
+          "caption_pt": "Registro oficial de lançamento em 27/11/2022 na base orbital localizada nas montanhas de Liangshan.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-819-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:201908_7201_Line_at_Manshuiwan_Station.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/201908_7201_Line_at_Manshuiwan_Station.jpg",
+          "author": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ramal ferroviário industrial 7201 na Estação Manshuiwan rumo à Base Espacial de Xichang",
+          "caption_pt": "Infraestrutura logística ferroviária dedicada que conecta a linha Chengdu–Kunming às instalações da base em Zeyuan.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-819-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:202309_7201_Line_Over_Anning_River_in_Manshuiwan.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/202309_7201_Line_Over_Anning_River_in_Manshuiwan.jpg",
+          "author": "MNXANL",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Travessia ferroviária sobre o rio Anning em Manshuiwan rumo a XSLC",
+          "caption_pt": "Eixo ferroviário especializado de transporte pesado de estágios espaciais em Liangshan.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q734306): Centro de Lançamento de Satélites de Xichang (Mianning/Liangshan).",
+        "RESTRIÇÃO CONFIRMADA PARA ESTRANGEIROS (foreign_visitor_access='restricted'): área militar/aeroespacial sob restrição de sigilo; visitas e grupos de observação exigem obrigatoriamente carteira de identidade chinesa (Shenfenzheng). Mantida no catálogo como marco técnico/histórico de referência (ver Wenchang HI-811 para alternativa aberta).",
+        "Time_hours mantém travel/waiting como null por não haver acesso livre turístico estrangeiro."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q734306 — Xichang Satellite Launch Center",
+          "url": "https://www.wikidata.org/wiki/Q734306",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Xichang Satellite Launch Center",
+          "url": "https://commons.wikimedia.org/wiki/Category:Xichang_Satellite_Launch_Center",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Norma de acesso Xichang Satellite Launch Center — exclusivo para portadores de ID chinês (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q734306",
+          "publisher": "QQ / Sina / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-820",
+      "coordinates": {
+        "latitude": 28.519722,
+        "longitude": 102.648611,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 0.0,
+        "waiting": 0.6,
+        "total": 3.6
+      },
+      "images": [
+        {
+          "id": "SC-820-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B6%8A%E8%A5%BF_SS3-8038%E7%89%B5%E5%BC%955634%E6%8E%A5%E8%BF%91%E6%99%AE%E9%9B%84%E7%AB%99_08.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%E8%B6%8A%E8%A5%BF_SS3-8038%E7%89%B5%E5%BC%955634%E6%8E%A5%E8%BF%91%E6%99%AE%E9%9B%84%E7%AB%99_08.jpg",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Locomotiva elétrica SS3-8038 rebocando o trem lento comunitário 5634 na chegada a Puxiong",
+          "caption_pt": "Composição ferroviária cruzando as montanhas de Daliangshan na antiga linha Chengdu–Kunming em trecho de interesse paisagístico.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-820-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_03.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_03.jpg",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Trem comunitário 5634 parado na estação rural de Mali na velha ferrovia Chengdu–Kunming",
+          "caption_pt": "Operação diária o ano inteiro servindo vilas Yi e municípios serranos com tarifas populares.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-820-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/SS3B-5246%E7%89%B5%E5%BC%955634%E5%81%9C%E9%9D%A0%E4%BA%8E%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E9%BA%BB%E6%A0%97%E7%AB%99_01.jpg",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vagões de serviço público do trem lento 5634 em Daliangshan",
+          "caption_pt": "Contraste entre a infraestrutura ferroviária pesada original de 1970 e o cotidiano rural local.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q11089921): âncora de embarque/término em Puxiong (普雄站, Yuexi, Liangshan). Estação intermediária relevante no percurso: Mianning (Q10894979: 28.286761, 102.190474).",
+        "Confirmado para estrangeiros e inverno: os trens lentos comunitários 5633/5634 operam diariamente o ano todo em fevereiro; bilhete comprável com passaporte no app 12306 ou no guichê manual da estação.",
+        "Convenção de tempo: travel=0.0 evita dupla contagem do deslocamento ferroviário já medido em duration_hours; waiting=0.6h para check-in de passaporte/embarque + dur. min 3.0h = total 3.6h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q11089921 — Puxiong Railway Station",
+          "url": "https://www.wikidata.org/wiki/Q11089921",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikidata Q10894979 — Mianning Railway Station",
+          "url": "https://www.wikidata.org/wiki/Q10894979",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Chengdu-Kunming Railway (5633/5634 files)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Chengdu%E2%80%93Kunming_Railway",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-822",
+      "coordinates": {
+        "latitude": 29.3769,
+        "longitude": 104.7852,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.15,
+        "total": 1.55
+      },
+      "images": [
+        {
+          "id": "SC-822-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-49-30.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Zigong_Shenhai_Jing_2014.04.23_18-49-30.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Torre de perfuração em madeira e estrutura histórica do Poço Shenhai (1835) em Zigong",
+          "caption_pt": "Poço histórico concluído em 1835 com 1.001,42 metros de profundidade mediante percussão manual em cabo de bambu.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-822-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-50-09.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Zigong_Shenhai_Jing_2014.04.23_18-50-09.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Casa dos tachos de evaporação alimentada por gás natural no Poço Shenhai",
+          "caption_pt": "Exemplo histórico singular de cogeração direta: o próprio gás natural captado no poço ferve a salmoura extraída.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-822-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Zigong_Shenhai_Jing_2014.04.23_18-51-16.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Tambores de enrolamento em bambu e sistema mecânico de içamento no Poço Shenhai",
+          "caption_pt": "Engenharia de transmissão por tambor gigante e força motriz de bois adaptada para cargas em grande profundidade.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-822-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Zigong_Shenhai_Jing_2014.04.23_18-52-27.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Zigong_Shenhai_Jing_2014.04.23_18-52-27.jpg",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Conjunto industrial histórico de extração de salmoura e gás em Shenhaijing",
+          "caption_pt": "Acervo fotográfico estritamente separado do Museu do Sal de Xiqin (SC-012).",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q42279): Poço Profundo Shenhai (燊海井, Distrito Daan, Zigong).",
+        "Esforço cognitivo 5 pela relevância extraordinária na história da engenharia mecânica e química: primeira perfuração acima de 1 km no mundo com captação simultânea de salmoura e gás natural canalizado em tubulações de bambu.",
+        "Tempo estimado dentro de Zigong (combinado ao mesmo dia que SC-012): travel 0.4h ida e volta urbano + waiting 0.15h + dur. min 1.0h = 1.55h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q42279 — Shenhai Well (Zigong)",
+          "url": "https://www.wikidata.org/wiki/Q42279",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Shenhai Well",
+          "url": "https://commons.wikimedia.org/wiki/Category:Shenhai_Well",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-823",
+      "coordinates": {
+        "latitude": 31.806569,
+        "longitude": 98.580461,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.25,
+        "total": 1.75
+      },
+      "visit": {
+        "opening_hours": "Inverno/Ano todo: diariamente 09:00–11:30 e 14:00–16:30 (fecha para almoço)",
+        "foreign_visitor_access": "allowed"
+      },
+      "images": [
+        {
+          "id": "SC-823-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Imprimerie_de_Dergue_-_Derge.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Imprimerie_de_Dergue_-_Derge.jpg",
+          "author": "6-A04-W96-K38-S41-V38",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada vermelha da Gráfica Monástica de Xilogravura de Dege (Derge Parkhang)",
+          "caption_pt": "Fundada em 1729 em Dege (Kham/Ganzi), preserva centenas de milhares de matrizes em madeira entalhada dos cânones Kangyur e Tengyur.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-823-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Derge_typography.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Derge_typography.jpg",
+          "author": "Italian writer Mario Biondi",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Acervo denso de matrizes xilográficas entalhadas em bétula na Gráfica de Dege",
+          "caption_pt": "Sistema de arquivamento térmico e ventilação passiva em prateleiras de madeira no interior do Parkhang.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "SC-823-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Parkhang,_Deg%C3%A9,_Kham.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Parkhang%2C_Deg%C3%A9%2C_Kham.jpg",
+          "author": "Ljbonner",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio externo da Gráfica de Dege em fevereiro de 2012",
+          "caption_pt": "Registro exato de fevereiro (02/2012) ilustrando a arquitetura vermelha de Kham no inverno.",
+          "season": "Inverno",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q1808418): Gráfica Monástica de Dege (德格印经院, Dege, Ganzi, ~3.200–3.900 m na região).",
+        "Verificado acesso no inverno: abre normalmente em janeiro–fevereiro (09:00–11:30 e 14:00–16:30) e recebe estrangeiros com passaporte e visto chinês válidos (condado de Dege pertence a Sichuan, sem exigir autorização especial do Tibete; atenção à neve/gelo na rodovia G317 e no passo Chola/túnel em fev). Travel=null pela distância extrema em expedição regional."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q1808418 — Derge Parkhang Printing House",
+          "url": "https://www.wikidata.org/wiki/Q1808418",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Derge Parkhang",
+          "url": "https://commons.wikimedia.org/wiki/Category:Derge_Parkhang",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        },
+        {
+          "title": "Derge Parkhang — funcionamento diário no inverno (09:00–11:30, 14:00–16:30) e acesso regular para estrangeiros em Sichuan/Ganzi (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q1808418",
+          "publisher": "Ctrip / Trip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.foreign_visitor_access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-824",
+      "coordinates": {
+        "latitude": 30.6636274,
+        "longitude": 104.0427547,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.5,
+        "total": 2.5
+      },
+      "images": [
+        {
+          "id": "SC-824-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qintai_Road_-_Chengdu,_China_-_DSC03757.JPG",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Qintai_Road_-_Chengdu%2C_China_-_DSC03757.JPG",
+          "author": "Daderot",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Rua histórica de Qintai (Qingyang, Chengdu) onde funciona a Casa Shufeng Yayun",
+          "caption_pt": "Eixo tradicional de arquitetura arcaizante em Qintai Rd junto ao Parque Cultural de Chengdu.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "SC-824-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF.jpg",
+          "author": "螺钉",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pórticos e paisagem urbana noturna/vespertina da Rua Qintai",
+          "caption_pt": "Ambiente externo de chegada antes das sessões noturnas de Ópera de Sichuan das 20:00.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-824-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF_(Qintai_Road_of_Chengdu)_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF_%28Qintai_Road_of_Chengdu%29_-_panoramio.jpg",
+          "author": "风二中",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Perspectiva de fachada tradicional na Rua Qintai em Chengdu",
+          "caption_pt": "Acervo fotográfico contextual da rua do teatro totalmente distinto das fotos cênicas de SC-019.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/306455473): Teatro Shufeng Yayun (蜀风雅韵, Rua Qintai OSM way/461777183, Parque Cultural, Qingyang).",
+        "Sobreposição conceitual controlada com SC-019 (sem repetição de URLs). Tempo: travel 0.5h ida e volta (Metrô Linha 2/5) + waiting 0.5h recomendação pré-show às 19:15 para camarins + dur. min 1.5h = 2.5h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 蜀风雅韵 (Shufeng Yayun Theatre, Chengdu)",
+          "url": "https://www.openstreetmap.org/way/306455473",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Qintai Road Chengdu files",
+          "url": "https://commons.wikimedia.org/wiki/Category:Qintai_Road",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SC-825",
+      "coordinates": {
+        "latitude": 30.904588,
+        "longitude": 103.558414,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.3,
+        "total": 5.8
+      },
+      "images": [
+        {
+          "id": "SC-825-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E4%B8%89%E6%B8%85%E6%AE%BF.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E4%B8%89%E6%B8%85%E6%AE%BF.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão Sanqing na Caverna Tianshi (Montanha Frontal do Monte Qingcheng)",
+          "caption_pt": "Núcleo taoísta histórico na Montanha Frontal onde se conserva arquitetura tradicional da Escola Tianshi.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-825-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E5%A4%A9%E5%B8%88%E6%AE%BF.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E5%A4%A9%E5%B8%88%E6%AE%BF.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão do Mestre Celestial (Tianshi Hall) encravado sob penhascos florestais",
+          "caption_pt": "Santuário sob rocha de arenito envolto por vegetação sempre-verde em Dujiangyan.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "SC-825-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4-%E5%9B%BD%E4%BF%9D%E7%A2%91-%E7%AE%80%E4%BB%8B.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4-%E5%9B%BD%E4%BF%9D%E7%A2%91-%E7%AE%80%E4%BB%8B.jpg",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Marco de patrimônio nacional do Conjunto Arquitetônico Antigo de Qingchengshan",
+          "caption_pt": "Documentação patrimonial in situ integrando o conjunto Jianfu–Tianshi–Shangqing (fotos 100% distintas de SC-017).",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q21017439): templo central da Caverna Tianshi (天师洞) na Montanha Frontal do Monte Qingcheng (~650 m ao sul do ponto amplo de SC-017, mantendo galerias fotográficas separadas).",
+        "Atenção invernal: verificar status do teleférico na semana de fev/2027 (histórico de manutenção de curto prazo no inverno); escadarias de pedra úmidas justificam esforço físico 4.",
+        "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Qingchengshan + ônibus): travel 2.0h ida e volta + waiting 0.3h + dur. min 3.5h = 5.8h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q21017439 — Tianshi Cave, Mount Qingcheng",
+          "url": "https://www.wikidata.org/wiki/Q21017439",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Tianshi Cave (Mount Qingcheng)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Tianshi_Cave_(Mount_Qingcheng)",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    }
+  ]
+}

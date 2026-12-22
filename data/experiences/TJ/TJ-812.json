@@ -36,8 +36,8 @@
     "Hexi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.0841667,
+    "longitude": 117.2056944,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,9 +58,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00; estendido até 17:00 em alta temporada); segundas fechado (exceto feriados)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -68,14 +68,14 @@
     "seasonality": [
       "Programa indoor confortável para o inverno ventoso de Tianjin."
     ],
-    "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "best_time": "Manhã em dias úteis para percorrer bronzes Shang–Zhou, jade Hongshan e a galeria de história moderna de Tianjin",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-812-01",
+      "type": "cover",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tianjin_Museum_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada monumental do Museu de Tianjin no Centro Cultural de Hexi",
+      "caption_pt": "Edifício contemporâneo do Museu de Tianjin diante do espelho d'água cívico",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-812-02",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Museum_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tianjin_Museum_3.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escadaria e grande átrio envidraçado do Museu de Tianjin",
+      "caption_pt": "Interior iluminado do museu municipal no Centro Cultural de Tianjin",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-812-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Museum_4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tianjin_Museum_4.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Corredor de acesso e sinalização expositiva no Museu de Tianjin",
+      "caption_pt": "Circulação entre galerias arqueológicas e históricas em Hexi",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-812-04",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Museum_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tianjin_Museum_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Perspectiva vertical das coberturas inclinadas no Museu de Tianjin",
+      "caption_pt": "Cobertura metálica monumental projetada sobre o pátio central",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-812-05",
+      "type": "gallery",
+      "author": "Netopyr-e",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_museum_5_inside(small)(2008-08).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Tianjin_museum_5_inside%28small%29%282008-08%29.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acervo cerâmico e peças históricas exibidas em vitrine no Museu de Tianjin",
+      "caption_pt": "Detalhe de galeria de objetos históricos (registro de 2008, antes da abertura do prédio atual de 2012)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -98,13 +169,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q936345 — Tianjin Museum",
+      "url": "https://www.wikidata.org/wiki/Q936345",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 62 Pingjiang Road, Hexi (Metrô Linha 5/6 Estação Cultural Center). Reserva gratuita via WeChat 天津博物馆.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q936345 (Museu de Tianjin, distrito de Hexi)."
   ],
   "active": true
 }

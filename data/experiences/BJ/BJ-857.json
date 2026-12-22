@@ -35,8 +35,8 @@
     "fangshan"
   ],
   "coordinates": {
-    "latitude": 39.68333,
-    "longitude": 115.91667,
+    "latitude": 39.6890742,
+    "longitude": 115.9238148,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 3.4,
+    "waiting": 0.2,
+    "total": 7.1
   },
   "cost": {
     "currency": "CNY",
@@ -58,21 +58,23 @@
   "visit": {
     "environment": "outdoor",
     "opening_hours": "Inverno (11/10–31/03): ter–dom 09:00–16:00 (última entrada 15:30); verão: 09:00–16:30; fechado às segundas",
-    "closed_days": [],
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro (horário de inverno encerra entradas às 15:30)"
     ],
-    "best_time": null,
+    "best_time": "Manhã de dia útil (terça a sexta, chegar entre 09:00 e 10:00) para explorar museu e caverna antes do último ingresso de inverno às 15:30.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-857-img-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20220104_Zhoukoudian_Yizhi_Bowuguan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/20220104_Zhoukoudian_Yizhi_Bowuguan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Museu do Sítio de Zhoukoudian no inverno em Fangshan",
+      "caption_pt": "Museu Paleontológico do Sítio de Zhoukoudian em janeiro (janeiro de 2022).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-857-img-02",
+      "type": "gallery",
+      "author": "Mutt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhoukoudian_Entrance.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Zhoukoudian_Entrance.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão e monumento de entrada do Sítio Arqueológico de Zhoukoudian",
+      "caption_pt": "Entrada oficial do Parque Arqueológico do Homem de Pequim em Zhoukoudian.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-857-img-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20220104_Protective_shelter_at_Zhoukoudian.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/20220104_Protective_shelter_at_Zhoukoudian.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura estrutural protetora sobre a Localidade 1 na Colina do Osso do Dragão",
+      "caption_pt": "Estrutura de conservação ambiental cobrindo a caverna de escavação (Localidade 1) no inverno.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-857-img-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ash_layer_of_the_ape_hall,_Peking_Man_Site.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ash_layer_of_the_ape_hall%2C_Peking_Man_Site.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corte estratigráfico com camadas de cinzas paleolíticas preservadas dentro da caverna",
+      "caption_pt": "Estratigrafia e camadas de cinzas associadas ao uso antigo do fogo na caverna do Homem de Pequim.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zkd.cn/",
@@ -95,13 +154,47 @@
         "visit.reservation_required",
         "coordinates"
       ]
+    },
+    {
+      "title": "Zhoukoudian Site Museum — OpenStreetMap Way 1090515814",
+      "url": "https://www.openstreetmap.org/way/1090515814",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Peking Man Site at Zhoukoudian (Q499552) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q499552",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Zhoukoudian Peking Man Site Museum — visitante",
+      "url": "https://www.zkd.cn/",
+      "publisher": "Zhoukoudian Site Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "30 CNY adulto (cobre museu + parque das cavernas); meia-entrada 15 CNY.",
-    "Candidato D-G2-017 promovido em G2-B36. Coordenadas aproximadas (39°41'N, 115°55'E) registradas conforme fonte de referência."
+    "Candidato D-G2-017 promovido em G2-B36. Coordenadas aproximadas (39°41'N, 115°55'E) registradas conforme fonte de referência.",
+    "Coordenada corrigida (~870 m de precisão): substituído ponto aproximado anterior pela localização exata do edifício do Museu de Zhoukoudian (OSM way/1090515814: 39.6890742, 115.9238148; Localidade 1 em Q499552 a 80 m a leste: 39.68896, 115.92483). Levar passaporte físico para emissão do ingresso (30 CNY) na bilheteria.",
+    "Tempo estimado (time_hours): travel=3.4h (ida e volta Metrô Fangshan + ônibus F38/táxi até Zhoukoudian); waiting=0.2h; total=7.1h sobre recommended=3.5h."
   ],
   "active": true
 }

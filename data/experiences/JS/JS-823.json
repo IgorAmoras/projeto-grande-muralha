@@ -35,8 +35,8 @@
     "Huai'an"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 33.509078,
+    "longitude": 119.1394612,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-823-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Zhongguo_Caoyun_Bowuguan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhongguo_Caoyun_Bowuguan.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão em escala imperial do Museu do Transporte por Canal (Caoyun) em Huai'an",
+      "caption_pt": "Sede museográfica em Huai'an instalada sobre o antigo sítio da Vice-Governadoria imperial de tributos fluviais (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-823-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/20240810_Site_of_the_Water_Transport_Governor%E2%80%99s_Office.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240810_Site_of_the_Water_Transport_Governor’s_Office.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vestígios arqueológicos expostos da sede histórica do Governador-Geral do Transporte por Canal",
+      "caption_pt": "Escavação in situ das fundações da antiga burocracia logística Ming–Qing do Grande Canal em Huai'an (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zghaq.gov.cn/",
@@ -95,12 +124,33 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap · 中国漕运博物馆 (way/1257049529)",
+      "url": "https://www.openstreetmap.org/way/1257049529",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Infraestrutura Hidráulica (G3-B018). Consultar tarifário atual específico do Museu Caoyun no local (faixa fluvial externa gratuita)."
+    "Campanha Infraestrutura Hidráulica (G3-B018). Consultar tarifário atual específico do Museu Caoyun no local (faixa fluvial externa gratuita).",
+    "Ponto ancorado exatamente no Museu do Transporte Imperial por Canal (Caoyun) no centro histórico de Huai'an; as eclusas e espigões históricos de Qingkou ficam cerca de 18 km a oeste na confluência Huaihe–Grande Canal."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "1908"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.94492778055555,
+    "longitude": 116.43196943888888,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.8,
+    "waiting": 0.15,
+    "total": 2.45
   },
   "cost": {
     "currency": "CNY",
@@ -58,10 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Qua–Dom 09:00–16:00 (última entrada 15:30)",
+    "opening_hours": "09:00-16:00 (quarta a domingo)",
     "closed_days": [
-      "Segunda-feira",
-      "Terça-feira (exceto feriados nacionais)"
+      "monday",
+      "tuesday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-835-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_Beijing_Waterworks_at_Dongzhimen_(20200628142521).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Site_of_Beijing_Waterworks_at_Dongzhimen_%2820200628142521%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício histórico de tijolos da antiga usina de água de Dongzhimen, atual Museu da Água Encanada de Pequim",
+      "caption_pt": "Fachada histórica da antiga usina de água de Dongzhimen (1908), sede do Museu da Água Encanada de Pequim.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -113,6 +128,37 @@
         "visit.reservation_required",
         "cost"
       ]
+    },
+    {
+      "title": "Beijing Tap Water Museum (Q15907893) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15907893",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Site of Beijing Waterworks at Dongzhimen (20200628142521).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Site_of_Beijing_Waterworks_at_Dongzhimen_(20200628142521).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Beijing Tap Water Museum — horário e acesso",
+      "url": "https://english.visitbeijing.com.cn/",
+      "publisher": "Visit Beijing",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -120,7 +166,9 @@
   "notes": [
     "Endereço: nº 3 Xiangheyuan Street, Dongzhimenwai, Dongcheng (东城区东直门外香河园街3号). Visitantes individuais entram diretamente apresentando passaporte.",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Dimensão B3 (2026-12-21): Atenção ao fechamento duplo semanal (SEGUNDAS E TERÇAS-FEIRAS!). Para visitantes individuais, a entrada é gratuita e dispensa reserva prévia mediante apresentação de passaporte na portaria."
+    "Dimensão B3 (2026-12-21): Atenção ao fechamento duplo semanal (SEGUNDAS E TERÇAS-FEIRAS!). Para visitantes individuais, a entrada é gratuita e dispensa reserva prévia mediante apresentação de passaporte na portaria.",
+    "Coordenadas WGS84 da antiga usina histórica em Dongzhimen (Q15907893). Fecha às segundas e terças-feiras; levar passaporte físico para registro presencial na portaria.",
+    "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 2/13 até Dongzhimen a partir do centro); waiting=0.15h; total=2.45h sobre recommended=1.5h."
   ],
   "active": true
 }

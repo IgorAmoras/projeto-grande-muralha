@@ -1,0 +1,2043 @@
+{
+  "batch_id": "G4-B007",
+  "region_id": "SH",
+  "description": "Enriquecimento Xangai Lote 1: SH-001..SH-008, SH-015, SH-801..SH-803, SH-810..SH-821 (WGS84 Wikidata/OSM, Wikimedia Commons, operacao 2026-2027, acesso estrangeiro, time_hours e effort).",
+  "updates": [
+    {
+      "id": "SH-001",
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.2,
+        "total": 1.25
+      },
+      "visit": {
+        "opening_hours": "Diariamente ~06:45-21:40 (Longyang Rd ↔ Aeroporto Pudong; picos de 430 km/h em horários específicos reduzidos para 300 km/h)",
+        "reservation_required": false,
+        "best_time": "Manhã ou tarde em horários com velocidade máxima comercial vigente (evitar apenas espera longa na plataforma); combinável com SH-002 na mesma estação."
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-001-img-02",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/China-Shanghai_%282024%29_Maglev_train_-_img_01.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Nariz aerodinâmico do trem Maglev Transrapid estacionado na plataforma de Xangai",
+          "caption_pt": "Composição Transrapid do Maglev de Xangai em operação na plataforma (abril de 2024).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-001-img-03",
+          "type": "gallery",
+          "author": "Txo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Maglev_de_Shangh%C3%A1i_2.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Maglev_de_Shangh%C3%A1i_2.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Trem Maglev percorrendo o viaduto de levitação magnética em Xangai",
+          "caption_pt": "Via elevada em viga de concreto dedicada ao sistema de estator síncrono linear.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-001-img-04",
+          "type": "gallery",
+          "author": "J. Patrick Fischer",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2009_Shanghai_Maglev_interior.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2009_Shanghai_Maglev_interior.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Interior da cabine de passageiros do trem Maglev de Xangai",
+          "caption_pt": "Cabine interna de passageiros do sistema Transrapid em operação comercial.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-001-img-05",
+          "type": "gallery",
+          "author": "kallerna",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Maglev_4.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shanghai_Maglev_4.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Painel digital interno exibindo velocidade instantânea em km/h no Maglev",
+          "caption_pt": "Indicador digital de velocidade a bordo no inverno (janeiro de 2020).",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "China-Shanghai (2024) Maglev train - img 01.jpg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_(2024)_Maglev_train_-_img_01.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["images"]
+        }
+      ],
+      "notes": [
+        "Bilhete de 50 CNY (40 CNY apresentando cartão de embarque aéreo no mesmo dia); compra presencial sem reserva prévia aceitando passaporte/dinheiro/Alipay.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 2/7/16/18 até Longyang Rd a partir do centro); waiting=0.2h (intervalo de 15–20 min); total=1.25h para 1 perna de viagem (recommended=0.25h)."
+      ]
+    },
+    {
+      "id": "SH-002",
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.05,
+        "total": 2.35
+      },
+      "visit": {
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Combinar imediatamente antes ou depois da viagem no Maglev (SH-001), no 1º piso da estação Longyang Road."
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-002-img-02",
+          "type": "gallery",
+          "author": "そらみみ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Shanghai_Maglev_20181003.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Headquarters_of_Shanghai_Maglev_20181003.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Complexo da Estação Longyang Road e sede operacional do Maglev que abriga o museu",
+          "caption_pt": "Edifício da Estação Longyang Road e sede técnica do Shanghai Maglev onde funciona o museu no térreo.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Maglev Transportation Development Co. (SMTDC)",
+          "url": "https://www.smtdc.com/",
+          "publisher": "SMTDC",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "cost", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Entrada gratuita no 1º piso da Estação Longyang Road sem necessidade de reserva prévia; levar passaporte por praxe em instalações de transporte.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Longyang Rd — zero deslocamento adicional se combinado com SH-001); waiting=0.05h; total=2.35h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "SH-003",
+      "coordinates": {
+        "latitude": 30.915094,
+        "longitude": 121.92267,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 2.8,
+        "waiting": 0.3,
+        "total": 7.6
+      },
+      "visit": {
+        "best_time": "Manhã de dia útil (terça a sexta, chegar às 09:30), garantindo vaga e tempo integral para exposições e deslocamento a Lingang; evitar segundas."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-003-img-02",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Astronomy_Museum_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Shanghai_Astronomy_Museum_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Envoltória arquitetônica curva em aço e concreto do Museu de Astronomia de Xangai",
+          "caption_pt": "Geometria orbital sem ângulos retos na fachada do maior planetário museográfico do mundo em Lingang.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-003-img-03",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Earth,_Moon_and_Sun_Models_in_Shanghai_Astronomy_Museum.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Earth%2C_Moon_and_Sun_Models_in_Shanghai_Astronomy_Museum.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Modelos suspensos da Terra, Lua e Sol na galeria principal do Museu de Astronomia",
+          "caption_pt": "Maquetes monumentais de mecânica orbital no salão Home / Odyssey do museu.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-003-img-04",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%A9%E6%96%87%E9%A6%86%E5%86%85%E7%9A%84%E5%82%85%E7%A7%91%E6%91%86.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E4%B8%8A%E6%B5%B7%E5%A4%A9%E6%96%87%E9%A6%86%E5%86%85%E7%9A%84%E5%82%85%E7%A7%91%E6%91%86.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pêndulo de Foucault em oscilação no átrio vertical do Museu de Astronomia de Xangai",
+          "caption_pt": "Pêndulo de Foucault demonstrando a rotação terrestre no átrio principal do planetário.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Astronomy Museum (Q30595198) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30595198",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Ingresso geral 30 CNY (cinema Dome/IMAX custa 40 CNY extras); reserva nominal obrigatória liberada com 7 dias de antecedência usando passaporte (miniprograma oficial às vezes exige SMS +86, caso em que Trip.com/concierge resolve; portar passaporte original na entrada).",
+        "Tempo estimado (time_hours): travel=2.8h (ida e volta Metrô Linha 16 até Dishui Lake a partir do centro); waiting=0.3h; total=7.6h sobre recommended=4.5h."
+      ]
+    },
+    {
+      "id": "SH-004",
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.3,
+        "total": 5.2
+      },
+      "visit": {
+        "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:00; reaberto em fevereiro de 2026 após reforma integral)",
+        "closed_days": ["monday"],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã de terça a sexta às 09:00 para percorrer as 10 novas áreas expositivas reabertas em 2026 com menos filas escolares."
+      },
+      "effort": {
+        "physical": 4,
+        "cognitive": 5,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-004-img-02",
+          "type": "gallery",
+          "author": "Mussi Katz",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2019.05.09_Shanghai_Science_and_Technology_Museum.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/2019.05.09_Shanghai_Science_and_Technology_Museum.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada em espiral e esfera de vidro central do Museu de Ciência e Tecnologia de Xangai",
+          "caption_pt": "Complexo em espiral ascendente e cúpula vítrea do Museu de Ciência e Tecnologia em Pudong.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-004-img-03",
+          "type": "gallery",
+          "author": "MasaneMiyaPA",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20191221%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/20191221%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista externa da praça do Museu de Ciência e Tecnologia de Xangai no inverno",
+          "caption_pt": "Esplanada de ingresso do museu sob luz de dezembro (dezembro de 2019).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-004-img-04",
+          "type": "gallery",
+          "author": "xiquinhosilva from Cacau",
+          "source_url": "https://commons.wikimedia.org/wiki/File:23225-Shanghai_(32687925140).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/23225-Shanghai_%2832687925140%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Átrio monumental envidraçado voltado para a esfera suspensa interna",
+          "caption_pt": "Estrutura espacial de aço e vidro no grande átrio de distribuição do museu.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-004-img-05",
+          "type": "gallery",
+          "author": "xiquinhosilva from Cacau",
+          "source_url": "https://commons.wikimedia.org/wiki/File:23240-Shanghai_(32687928080).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/23240-Shanghai_%2832687928080%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Andares expositivos internos interconectados por rampas no museu",
+          "caption_pt": "Circulação multi-nível das galerias de ciência e tecnologia em Pudong.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Science and Technology Museum — reabertura 2026 e visitante",
+          "url": "https://www.sstm.org.cn/",
+          "publisher": "SSTM",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "reservation", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Reabertura integral confirmada em fevereiro de 2026 com 10 novas áreas expositivas permanentes; reserva online nominal obrigatória informando passaporte exato e apresentação do passaporte físico na portaria. Metrô Linha 2 Shanghai Science & Technology Museum.",
+        "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 2); waiting=0.3h; total=5.2h sobre recommended=4h."
+      ]
+    },
+    {
+      "id": "SH-005",
+      "coordinates": {
+        "latitude": 31.28066,
+        "longitude": 121.165851,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.15,
+        "total": 5.15
+      },
+      "visit": {
+        "closed_days": ["monday"],
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã ou início da tarde de dia útil (terça a sexta, 09:30–13:00), combinando com o Parque de Anting antes do último ingresso às 16:00."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-005-img-03",
+          "type": "gallery",
+          "author": "Morio",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_2016_January.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shanghai_Auto_Museum_2016_January.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista panorâmica externa de inverno do Museu do Automóvel de Xangai em Anting",
+          "caption_pt": "Edifício envidraçado do Museu do Automóvel em Anting no inverno (janeiro de 2016).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-005-img-04",
+          "type": "gallery",
+          "author": "Morio",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_evening_2016_January.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Shanghai_Auto_Museum_evening_2016_January.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada iluminada ao entardecer do Museu do Automóvel em Jiading",
+          "caption_pt": "Iluminação crepuscular da fachada curvilínea no mês de janeiro.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-005-img-05",
+          "type": "gallery",
+          "author": "Morio",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_interiror_1F_entrance_2016_January.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shanghai_Auto_Museum_interiror_1F_entrance_2016_January.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Átrio de entrada do 1º piso do Museu do Automóvel de Xangai",
+          "caption_pt": "Saguão de ingresso e rampas de acesso às galerias históricas.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-005-img-06",
+          "type": "gallery",
+          "author": "Morio",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Auto_Museum_interiror_2F_2016_January.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Shanghai_Auto_Museum_interiror_2F_2016_January.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhão de automóveis antigos no 2º piso do Museu do Automóvel de Xangai",
+          "caption_pt": "Galeria cronológica de veículos clássicos e protótipos no 2º andar.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Auto Museum (Q7488401) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7488401",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Estrangeiros aceitos mediante compra presencial ou por Trip.com/Klook (60 CNY adulto; fecha às segundas). Acesso via Metrô Linha 11 até Anting + caminhada/táxi.",
+        "Tempo estimado (time_hours): travel=2.0h (ida e volta Metrô Linha 11 até Anting); waiting=0.15h; total=5.15h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "SH-006",
+      "coordinates": {
+        "latitude": 31.22208333,
+        "longitude": 121.47069444,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.3,
+        "total": 2.9
+      },
+      "visit": {
+        "closed_days": ["monday"],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Primeira hora da manhã (09:00) em dia útil fora da semana do Ano-Novo Chinês para evitar grandes grupos escolares e de turismo interno."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 3
+      },
+      "images": [
+        {
+          "id": "SH-006-img-02",
+          "type": "gallery",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_of_the_First_CPC_National_Congress_(20250610161623).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Memorial_Hall_of_the_First_CPC_National_Congress_%2820250610161623%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Nova ala expositiva do Memorial do Primeiro Congresso do PCC em Xintiandi",
+          "caption_pt": "Edifício expositivo contemporâneo inaugurado em 2021 diante do sítio histórico de 1921.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-006-img-03",
+          "type": "gallery",
+          "author": "N509FZ",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_the_First_CPC_National_Congress_(20250610163439).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Site_of_the_First_CPC_National_Congress_%2820250610163439%29.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada histórica Shikumen em tijolo vermelho e cinza onde ocorreu o I Congresso do PCC em 1921",
+          "caption_pt": "Casa Shikumen original na Rua Xingye (antiga Rue Wantz) onde o partido foi fundado em julho de 1921.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-006-img-04",
+          "type": "gallery",
+          "author": "BrokenSphere",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_the_1st_National_Congress_of_the_CCP_interior_courtyard_1.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Site_of_the_1st_National_Congress_of_the_CCP_interior_courtyard_1.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Pátio interno histórico do conjunto Shikumen do I Congresso do PCC",
+          "caption_pt": "Pátio residencial Shikumen preservado no sítio original.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-006-img-05",
+          "type": "gallery",
+          "author": "WiNG",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mem_Site_for_First_National_Congress_of_the_CPC_Interior_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mem_Site_for_First_National_Congress_of_the_CPC_Interior_1.jpg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Reconstituição da sala de reuniões de julho de 1921 com mesa comprida",
+          "caption_pt": "Sala histórica reconstituída onde os 13 delegados realizaram as sessões iniciais de 1921.",
+          "season": "year_round",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Site of the First National Congress of the CPC (Q41728) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q41728",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Memorial Hall of the First CPC National Congress — visitante",
+          "url": "https://www.zgyd1921.com/",
+          "publisher": "Memorial Hall of the First CPC National Congress",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "reservation", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Correção operacional: entrada gratuita, porém EXIGE reserva antecipada nominal com número do passaporte e porte do passaporte físico nos controles de entrada (fecha às segundas). Metrô Linha 1/14 Site of the First CPC National Congress · South Huangpi Rd.",
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Xintiandi / Huangpi Sul); waiting=0.3h; total=2.9h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "SH-007",
+      "cost": {
+        "currency": "CNY",
+        "minimum": 20,
+        "maximum": 20,
+        "verified_at": "2026-12-21"
+      },
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.15,
+        "total": 3.45
+      },
+      "visit": {
+        "opening_hours": "09:00-17:00 (terça a domingo; última venda e entrada às 16:00)",
+        "closed_days": ["monday"],
+        "reservation_required": false,
+        "best_time": "Manhã de dia útil (terça a sexta, 09:00–11:30) para percorrer a Sinagoga Ohel Moishe e os painéis biográficos sem excursões."
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 4
+      },
+      "images": [
+        {
+          "id": "SH-007-img-02",
+          "type": "gallery",
+          "author": "SSYoung",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Jewish_Refugees_Museum,_Refurbished_2020.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Shanghai_Jewish_Refugees_Museum%2C_Refurbished_2020.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ala renovada e parede memorial do Museu dos Refugiados Judeus de Xangai",
+          "caption_pt": "Complexo ampliado após a reforma de 2020 no antigo gueto de Hongkou.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-007-img-03",
+          "type": "gallery",
+          "author": "源義信",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2026-10-03_Shanghai_Jewish_Refugees_Museum_%E4%B8%8A%E6%B5%B7%E7%8A%B9%E5%A4%AA%E9%9A%BE%E6%B0%91%E7%BA%AA%E5%BF%B5%E9%A6%86_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/2026-10-03_Shanghai_Jewish_Refugees_Museum_%E4%B8%8A%E6%B5%B7%E7%8A%B9%E5%A4%AA%E9%9A%BE%E6%B0%91%E7%BA%AA%E5%BF%B5%E9%A6%86_01.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Entrada de rua com edifícios de tijolos em Hongkou no Museu dos Refugiados Judeus",
+          "caption_pt": "Portaria de rua do Museu dos Refugiados Judeus em Tilanqiao (outubro de 2026).",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-007-img-04",
+          "type": "gallery",
+          "author": "HBarrison",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ohel_Moishe_Synagogue_Shanghai.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Ohel_Moishe_Synagogue_Shanghai.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Interior restaurado da Sinagoga Ohel Moishe no pátio do museu",
+          "caption_pt": "Sinagoga histórica Ohel Moishe preservada como núcleo original do complexo em Hongkou.",
+          "season": "year_round",
+          "verified": true
+        },
+        {
+          "id": "SH-007-img-05",
+          "type": "gallery",
+          "author": "HBarrison",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ho_Feng_Shan_plaque_(Shanghai_Jewish_Refugees_Museum).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Ho_Feng_Shan_plaque_%28Shanghai_Jewish_Refugees_Museum%29.jpg",
+          "license": "CC BY-SA 3.0 us",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+          "alt_pt": "Placa comemorativa em homenagem ao diplomata chinês Ho Feng-Shan",
+          "caption_pt": "Memorial dedicado ao cônsul-geral Ho Feng-Shan, responsável por emitir milhares de vistos em Viena.",
+          "season": "year_round",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Jewish Refugees Museum — tarifas e horários oficiais",
+          "url": "https://www.shhkjrm.com/",
+          "publisher": "Shanghai Jewish Refugees Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["cost", "hours", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Tarifa padrão adulto confirmada em 20 CNY na bilheteria presencial (idosos 60+ 15 CNY, estudantes 10 CNY); apresentação do passaporte físico original é obrigatória para comprar ingresso. Metrô Linha 12 Tilanqiao.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 12 Tilanqiao); waiting=0.15h; total=3.45h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "SH-008",
+      "coordinates": {
+        "latitude": 31.2031,
+        "longitude": 121.4938,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.7,
+        "waiting": 0.1,
+        "total": 3.8
+      },
+      "visit": {
+        "closed_days": ["monday"],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Tarde de dia útil (terça a sexta, 13:00–17:00), podendo estender até o anoitecer às 19:00 junto ao Huangpu; combinável com SH-009 até 28/02/2027."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-008-img-03",
+          "type": "gallery",
+          "author": "Wyanhache",
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_chimney_of_the_Power_Station_of_Art.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_chimney_of_the_Power_Station_of_Art.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Chaminé termômetro industrial de 165 metros da Power Station of Art em Huangpu",
+          "caption_pt": "Icônica chaminé termômetro de 165 m preservada da antiga usina termelétrica de Nanshi.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-008-img-04",
+          "type": "gallery",
+          "author": "Stevenliuyi",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Exhibition_at_Power_Station_of_Art.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Exhibition_at_Power_Station_of_Art.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Galeria expositiva com obras de arte contemporânea na Power Station of Art",
+          "caption_pt": "Espaço expositivo de grande vão nos pavimentos superiores da antiga usina.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Power Station of Art (Q7236419) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7236419",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Power Station of Art — portal oficial",
+          "url": "https://www.powerstationofart.com/",
+          "publisher": "Power Station of Art",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "cost", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Entrada geral ao edifício e biblioteca gratuita sem reserva; exposições temporárias principais (como grandes mostras internacionais) cobram tipicamente a partir de 60 CNY na bilheteria presencial com passaporte (ter–dom 11:00–19:00, fecha seg). Em 02/2027 abriga também SH-009 (Liu Jiakun até 28/02/2027).",
+        "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 4/8 South Xizang Rd); waiting=0.1h; total=3.8h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "SH-015",
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.5,
+        "total": 3.6
+      },
+      "visit": {
+        "opening_hours": "Luzes tipicamente ~17:00-22:00 (em dias de pico pode iniciar bilheteria a partir das 14:00; fechado na véspera do Ano-Novo em 05/02/2027)",
+        "foreign_visitor_access": "allowed",
+        "best_time": "Noite de segunda a quinta-feira (evitando sextas, fins de semana e a semana de pico logo após 06/02) com chegada ~17:00 para ver o acendimento crepuscular."
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-015-img-02",
+          "type": "gallery",
+          "author": "Augusthaiho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%AB%E5%9B%AD%E7%81%AF%E4%BC%9A04039.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E8%B1%AB%E5%9B%AD%E7%81%AF%E4%BC%9A04039.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ponte dos Nove Ângulos iluminada durante o Festival das Lanternas de Yuyuan no inverno",
+          "caption_pt": "Instalações luminosas na Ponte dos Nove Ângulos durante o Festival das Lanternas do Ano-Novo Chinês.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-015-img-03",
+          "type": "gallery",
+          "author": "Augusthaiho",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%AB%E5%9B%AD%E5%BA%99%E4%BC%9A04037.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%E8%B1%AB%E5%9B%AD%E5%BA%99%E4%BC%9A04037.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Conjunto monumental de lanternas iluminando a feira tradicional de Yuyuan à noite",
+          "caption_pt": "Pavilhões tradicionais e esculturas luminosas refletidas no espelho d'água em fevereiro.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-015-img-04",
+          "type": "gallery",
+          "author": "Marek Śliwecki",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Arquitetura tradicional iluminada no bazar histórico de Yuyuan em fevereiro",
+          "caption_pt": "Noite de inverno no conjunto comercial histórico vizinho ao Jardim Yu (fevereiro de 2026).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-015-img-05",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_Yu_Yuan_Garden_%E8%B1%AB%E5%9B%AD_-_img_20.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2024-Apr_Shanghai_Yu_Yuan_Garden_%E8%B1%AB%E5%9B%AD_-_img_20.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Pavilhão clássico e rochas ornamentais Taihu no interior do Jardim Yuyuan",
+          "caption_pt": "Arquitetura paisagística Ming preservada no núcleo do Jardim Yuyuan.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yuyuan Lantern Festival — visitor & 2027 dates reference",
+          "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["images"]
+        }
+      ],
+      "notes": [
+        "Janela 2027: em 2027 o Ano-Novo Lunar ocorre em 06/02 e o Festival das Lanternas (Yuanxiao) em 20/02/2027 — edição de 2027 prevista por tradição de 3–5 semanas nesse intervalo (calendário específico de cobrança por dias ainda não publicado para 2027). Ruas externas/BFC ficam abertas gratuitamente; zona folclórica central exige ingresso nominal com passaporte nos dias de pico (Trip.com ou canais locais).",
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 10/14 Yuyuan); waiting=0.5h (controle de fluxo sazonal); total=3.6h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "SH-801",
+      "time_hours": {
+        "travel": 0.7,
+        "waiting": 0.05,
+        "total": 2.75
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "images": [
+        {
+          "id": "SH-801-img-01",
+          "type": "cover",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_-_Propaganda_Poster_Art_Centre_(2024)_-_img_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/China-Shanghai_-_Propaganda_Poster_Art_Centre_%282024%29_-_img_01.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Entrada e sala inicial do Centro de Arte de Cartazes de Propaganda na Yan'an West Road",
+          "caption_pt": "Acesso no 7º andar da torre leste em Changning à coleção privada de Yang Peiming (2024).",
+          "season": "year_round",
+          "verified": true
+        },
+        {
+          "id": "SH-801-img-02",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_-_Propaganda_Poster_Art_Centre_(2024)_-_img_02.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/China-Shanghai_-_Propaganda_Poster_Art_Centre_%282024%29_-_img_02.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Parede expositiva com cartazes históricos chineses do século XX",
+          "caption_pt": "Painéis sequenciais reunindo propaganda política maoísta e litografias comerciais de Xangai.",
+          "season": "year_round",
+          "verified": true
+        },
+        {
+          "id": "SH-801-img-03",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_-_Propaganda_Poster_Art_Centre_(2024)_-_img_03.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/China-Shanghai_-_Propaganda_Poster_Art_Centre_%282024%29_-_img_03.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Cartazes originais emoldurados das décadas de 1950 a 1970 no acervo privado",
+          "caption_pt": "Peças originais preservadas cobrindo campanhas industriais, agrícolas e da Revolução Cultural.",
+          "season": "year_round",
+          "verified": true
+        },
+        {
+          "id": "SH-801-img-04",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_-_Propaganda_Poster_Art_Centre_(2024)_-_img_04.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/China-Shanghai_-_Propaganda_Poster_Art_Centre_%282024%29_-_img_04.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Vitrines e catálogo impresso de cartazes na galeria de Changning",
+          "caption_pt": "Espaço museográfico atual na Yan'an West Road 726 (não fica mais na Huashan Road).",
+          "season": "year_round",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "China-Shanghai - Propaganda Poster Art Centre (2024) - img 01.jpg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:China-Shanghai_-_Propaganda_Poster_Art_Centre_(2024)_-_img_01.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["images"]
+        }
+      ],
+      "notes": [
+        "ATENÇÃO AO ENDEREÇO ATUAL: mudou-se há anos do antigo porão da Huashan Road para a Sala K, 7º andar, Torre Leste do Huamin Han Zun International Plaza (726 Yan'an West Road, Changning — Metrô Linha 2/11 Jiangsu Rd Saída 4, ~10 min a pé). Ingresso 25 CNY.",
+        "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 2/11 Jiangsu Rd); waiting=0.05h; total=2.75h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "SH-802",
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.15,
+        "total": 3.45
+      },
+      "visit": {
+        "closed_days": ["monday"],
+        "opening_hours": "Inverno (01/11–31/03): ter–qui 10:00–17:30 (entra até 16:30); sex–dom 10:00–20:00 (entra até 19:00); fecha às segundas"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-802-img-03",
+          "type": "gallery",
+          "author": "Supanut Arunoprayote",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20251129_Long_Museum_West_Bund_(II).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/20251129_Long_Museum_West_Bund_%28II%29.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Praça ribeirinha e volume brutalista de concreto do Long Museum West Bund",
+          "caption_pt": "Inserção urbana à beira do Huangpu em Xuhui Riverside (novembro de 2025).",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-802-img-04",
+          "type": "gallery",
+          "author": "Fayhoo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Long_Meishuguan.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Long_Meishuguan.JPG",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada voltada para a Avenida Longteng do Long Museum West Bund",
+          "caption_pt": "Estruturas em abóbada guarda-chuva de concreto aparente projetadas por Liu Yichun (Atelier Deshaus).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-802-img-05",
+          "type": "gallery",
+          "author": "Shane Wu",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Art_Museum_In_The_Setting_Sun_(120753261).jpeg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Art_Museum_In_The_Setting_Sun_%28120753261%29.jpeg",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Entardecer sobre a orla de West Bund diante do Long Museum",
+          "caption_pt": "Orla de Xuhui ao pôr do sol em frente ao antigo cais de carvão de Beipiao.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Long Museum — visiting hours & free first Tuesday",
+          "url": "https://www.thelongmuseum.org/",
+          "publisher": "Long Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "cost"]
+        }
+      ],
+      "notes": [
+        "Horário de inverno oficial (01/11–31/03) reduzido durante a semana até 17:30 (sextas a domingos estende até 20:00); primeira terça-feira do mês gratuita nas exposições regulares. Levar passaporte na recepção. Sem fotos isoladas no Commons especificamente do funil de carvão de Beipiao.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 7/12 Middle Longhua Rd); waiting=0.15h; total=3.45h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "SH-803",
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.15,
+        "total": 3.95
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-803-img-03",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada principal do Museu do Cinema de Xangai na Avenida Caoxi Norte",
+          "caption_pt": "Sede do Museu do Cinema de Xangai construída sobre os antigos estúdios em Xujiahui.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "上海电影博物馆.jpg — Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E7%94%B5%E5%BD%B1%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["images"]
+        }
+      ],
+      "notes": [
+        "Passaporte exigido no balcão para compra do ingresso (60 CNY) ou retirada de voucher; Metrô Linha 1/4 Shanghai Indoor Stadium. Fecha às segundas.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 1/4); waiting=0.15h; total=3.95h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "SH-810",
+      "coordinates": {
+        "latitude": 31.25663333,
+        "longitude": 121.48785,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.05,
+        "total": 2.15
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-810-img-01",
+          "type": "cover",
+          "author": "Supanut Arunoprayote",
+          "source_url": "https://commons.wikimedia.org/wiki/File:1933_Old_Millfun_20251127.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/1933_Old_Millfun_20251127.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Fachada geométrica Art Déco em concreto armado de 1933 Old Millfun em Hongkou",
+          "caption_pt": "Antigo Matadouro Municipal da Concessão Internacional (1933) preservado em Hongkou (novembro de 2025).",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-810-img-02",
+          "type": "gallery",
+          "author": "Legolas1024",
+          "source_url": "https://commons.wikimedia.org/wiki/File:1933%C2%B7%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%85%B1%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%AE%B0%E7%89%B2%E5%9C%BA%C2%B7%E4%B8%8A%E6%B5%B7%E8%99%B9%E5%8F%A3%C2%B7%EF%BC%88%E6%AD%A3%E9%9D%A2%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/1933%C2%B7%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%85%B1%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%AE%B0%E7%89%B2%E5%9C%BA%C2%B7%E4%B8%8A%E6%B5%B7%E8%99%B9%E5%8F%A3%C2%B7%EF%BC%88%E6%AD%A3%E9%9D%A2%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista elevada do edifício quadrado de 1933 Old Millfun junto ao canal de Hongkou",
+          "caption_pt": "Volume estrutural em concreto projetado por Balfours em dezembro de 2017.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-810-img-03",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_1933_Old_Millfun_(Old_Slaughterhouse)_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2024-Apr_Shanghai_1933_Old_Millfun_%28Old_Slaughterhouse%29_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_01.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Fachada iluminada à noite de 1933 Old Millfun",
+          "caption_pt": "Iluminação noturna das grelhas de ventilação Art Déco de 1933 Old Millfun.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-810-img-04",
+          "type": "gallery",
+          "author": "Chainwit.",
+          "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_1933_Old_Millfun_(Old_Slaughterhouse)_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_10.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2024-Apr_Shanghai_1933_Old_Millfun_%28Old_Slaughterhouse%29_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_10.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Labirinto de passarelas aéreas de concreto e pilares cogumelo dentro de 1933 Old Millfun",
+          "caption_pt": "Passarelas entrecruzadas e pilares em capitel cogumelo concebidos para fluxos industriais separados.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "1933 Old Millfun (Q11056843) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11056843",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Entrada gratuita e livre pelo acesso da Rua Shajing (Metrô Linha 4/10 Hailun Rd), sem necessidade de reserva.",
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 4/10 Hailun Rd); waiting=0.05h; total=2.15h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "SH-811",
+      "coordinates": {
+        "latitude": 31.0963,
+        "longitude": 121.1885,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 2.4,
+        "waiting": 0.15,
+        "total": 5.05
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-811-img-01",
+          "type": "cover",
+          "author": "User:Mountain",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Sheshan_Observatory.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifício histórico de tijolos de 1900 com cúpula metálica no alto da Colina Sheshan",
+          "caption_pt": "Observatório Astronômico de Sheshan (1900) em Songjiang, sede do Museu Astronômico histórico.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-811-img-02",
+          "type": "gallery",
+          "author": "Siyuwj",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory,_2026-12-05_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Sheshan_Observatory%2C_2026-12-05_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Vista externa de inverno da cúpula astronômica na Colina Sheshan Oeste",
+          "caption_pt": "Pavilhão e cúpula do astrógrafo refrator duplo em dezembro (dezembro de 2026).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-811-img-03",
+          "type": "gallery",
+          "author": "HouZ42",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%98%E5%B1%B1%E5%A4%A9%E6%96%87%E5%8F%B0%E7%9A%84%E5%8D%8A%E7%90%83%E5%BD%A2%E9%A1%B6.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E4%BD%98%E5%B1%B1%E5%A4%A9%E6%96%87%E5%8F%B0%E7%9A%84%E5%8D%8A%E7%90%83%E5%BD%A2%E9%A1%B6.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Detalhe estrutural da cúpula giratória de ferro de 1900 em Sheshan",
+          "caption_pt": "Cúpula hemisférica histórica abrigando o telescópio refrator de 40 cm (1900).",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-811-img-04",
+          "type": "gallery",
+          "author": "Siyuwj",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Sheshan_Observatory,_2026-12-05_05.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sheshan_Observatory%2C_2026-12-05_05.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Ala museológica anexa ao Observatório Histórico de Sheshan",
+          "caption_pt": "Pátio expositivo no topo da colina arborizada em Songjiang.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Sheshan Observatory (Q10886470) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10886470",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Distinto de SH-003 (planetário em Lingang): trata-se do observatório histórico fundado em 1900 no topo de West Sheshan (Songjiang). Acesso via Metrô Linha 9 até Sheshan + ônibus/táxi + subida a pé pela colina.",
+        "Tempo estimado (time_hours): travel=2.4h (ida e volta Metrô Linha 9 até Sheshan + trecho rodoviário); waiting=0.15h; total=5.05h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "SH-812",
+      "coordinates": {
+        "latitude": 31.201,
+        "longitude": 121.436,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.7,
+        "waiting": 0.15,
+        "total": 3.85
+      },
+      "visit": {
+        "closed_days": ["monday"]
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-812-img-01",
+          "type": "cover",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Qian_Xuesen_Library%2C_Shanghai.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifício revestido de terracota vermelha da Biblioteca e Museu Qian Xuesen em Xuhui",
+          "caption_pt": "Biblioteca e Museu Qian Xuesen junto ao campus Xuhui da Shanghai Jiao Tong University.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-812-img-02",
+          "type": "gallery",
+          "author": "SSYoung",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_01.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_01.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Praça frontal e entrada principal na Rua Huashan nº 1800",
+          "caption_pt": "Acesso principal pelo lado de fora da malha fechada do campus em Huashan Road.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-812-img-03",
+          "type": "gallery",
+          "author": "SSYoung",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_02.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_02.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada lateral com inscrição da Biblioteca Qian Xuesen na SJTU",
+          "caption_pt": "Pórtico lateral com letreiro oficial da Universidade Jiao Tong.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-812-img-04",
+          "type": "gallery",
+          "author": "SSYoung",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Qian_Xuesen_Library,_Shanghai_Jiao_Tong_University_04.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Qian_Xuesen_Library%2C_Shanghai_Jiao_Tong_University_04.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio e volume lateral da Biblioteca e Museu Qian Xuesen",
+          "caption_pt": "Volume arquitetônico de tijolo vermelho simbolizando engenharia de controle e balística.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Qian Xuesen Library and Museum (Q15925834) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q15925834",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Shanghai Jiao Tong University — Qian Xuesen Library guide",
+          "url": "https://www.sjtu.edu.cn/",
+          "publisher": "Shanghai Jiao Tong University",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Gratuito (ter–dom 09:00–17:00, fecha seg; última entrada 16:30); portar passaporte físico original para cadastro na recepção da SJTU em Huashan Rd 1800 (Metrô Linha 1/9/11 Xujiahui).",
+        "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Xujiahui/Jiao Tong Univ); waiting=0.15h; total=3.85h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "SH-813",
+      "coordinates": {
+        "latitude": 31.169515,
+        "longitude": 121.366325,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 1.3,
+        "waiting": 0.15,
+        "total": 3.45
+      },
+      "visit": {
+        "closed_days": ["monday"]
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-813-img-01",
+          "type": "cover",
+          "author": "Szalai.laci",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Metro_Museum.jpeg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Shanghai_Metro_Museum.jpeg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Entrada externa do Museu do Metrô de Xangai na Wuzhong Road",
+          "caption_pt": "Fachada do Museu do Metrô de Xangai próximo à estação Ziteng Road (Linha 10).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-813-img-02",
+          "type": "gallery",
+          "author": "Szalai.laci",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Metro_Museum_interior.jpeg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Shanghai_Metro_Museum_interior.jpeg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Salão expositivo interno do Museu do Metrô de Xangai com maquetes de estações",
+          "caption_pt": "Galeria interna dedicada à engenharia de túneis em solo aluvial de Xangai.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-813-img-03",
+          "type": "gallery",
+          "author": "Ilovechinarailways",
+          "source_url": "https://commons.wikimedia.org/wiki/File:ShanghaiMetroMuseumSimulator.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/ShanghaiMetroMuseumSimulator.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Simulador de cabine de condução de trem do metrô dentro do museu",
+          "caption_pt": "Cabine simuladora interativa de condução metroviária em Minhang.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-813-img-04",
+          "type": "gallery",
+          "author": "Antigng",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Retired_control_panel_of_People%27s_Square_interlocking_on_Shanghai_Metro_Line_1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Retired_control_panel_of_People%27s_Square_interlocking_on_Shanghai_Metro_Line_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Painel sinótico de intertravamento desativado da Estação Praça do Povo na Linha 1",
+          "caption_pt": "Painel original de sinalização e intertravamento ferroviário da Linha 1 preservado em exposição.",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Metro Museum (Q22100477) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q22100477",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Horário 10:00–16:00 (última entrada 15:30; fecha segundas); tarifa ~30 CNY com passaporte físico (confirmar eventuais sessões pós-reabertura de 2026). Metrô Linha 10 Ziteng Rd.",
+        "Tempo estimado (time_hours): travel=1.3h (ida e volta Metrô Linha 10 Ziteng Rd); waiting=0.15h; total=3.45h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "SH-814",
+      "coordinates": {
+        "latitude": 31.22666667,
+        "longitude": 121.44805556,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.1,
+        "total": 2.1
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-814-img-01",
+          "type": "cover",
+          "author": "DvTor8303",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center_20260418_(1).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Shanghai_Exhibition_Center_20260418_%281%29.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Vista externa ampla do Centro de Exposições de Xangai de 1955 em Jing'an",
+          "caption_pt": "Antigo Palácio da Amizade Sino-Soviética (1955) visto da Via Elevada Yan'an (abril de 2026).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-814-img-02",
+          "type": "gallery",
+          "author": "Windmemories",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20260209_Shanghai_Exhibition_Center_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/20260209_Shanghai_Exhibition_Center_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Torre escalonada e agulha dourada estilo neoclássico soviético em fevereiro",
+          "caption_pt": "Coroamento estalinista sob sol de fevereiro de 2026 (09/02/2026).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-814-img-03",
+          "type": "gallery",
+          "author": "Another Believer",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center,_December_2015_-_01.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Shanghai_Exhibition_Center%2C_December_2015_-_01.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio sul e torre central do Centro de Exposições de Xangai no inverno",
+          "caption_pt": "Praça sul do conjunto monumental (dezembro de 2015).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-814-img-04",
+          "type": "gallery",
+          "author": "Another Believer",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Exhibition_Center,_December_2015_-_04.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Shanghai_Exhibition_Center%2C_December_2015_-_04.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Colunata neoclássica soviética e pórtico do pavilhão em Jing'an",
+          "caption_pt": "Detalhe da colunata cerimonial e esculturas do pórtico frontal.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Exhibition Center (Q3481394) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3481394",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "O interior abre APENAS durante feiras ou mostras públicas com ingresso/cadastro (checar Damai/SmartShanghai em fev/2027); fora de eventos, a visita se limita à vista externa das calçadas e gradis em torno do nº 1000 da Yan'an Middle Rd (Metrô Jing'an Temple).",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 2/7/14 Jing'an Temple); waiting=0.1h; total=2.1h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "SH-815",
+      "coordinates": {
+        "latitude": 31.23354,
+        "longitude": 121.48278,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.25,
+        "total": 4.75
+      },
+      "visit": {
+        "closed_days": ["tuesday"]
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-815-img-01",
+          "type": "cover",
+          "author": "SSYoung",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(New)_01.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Shanghai_Natural_History_Museum_%28New%29_01.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada em concha náutilo de Perkins+Will para o Museu de História Natural de Xangai",
+          "caption_pt": "Nova sede do Museu de História Natural no Parque de Esculturas de Jing'an.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-815-img-02",
+          "type": "gallery",
+          "author": "Another Believer",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(2015)_-_01.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Shanghai_Natural_History_Museum_%282015%29_-_01.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pele celular e rampa ajardinada do Museu de História Natural no inverno",
+          "caption_pt": "Paredes bio-celulares e parque externo em dezembro (dezembro de 2015).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-815-img-03",
+          "type": "gallery",
+          "author": "Another Believer",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Natural_History_Museum_(2015)_-_05.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Shanghai_Natural_History_Museum_%282015%29_-_05.JPG",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Átrio envidraçado helicoidal no Museu de História Natural de Xangai",
+          "caption_pt": "Estrutura em fachada celular de vidro iluminando as galerias descendentes.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-815-img-04",
+          "type": "gallery",
+          "author": "xiquinhosilva from Cacau",
+          "source_url": "https://commons.wikimedia.org/wiki/File:23006-Shanghai_(32943184781).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/23006-Shanghai_%2832943184781%29.jpg",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Átrio central em múltiplos níveis com modelos de baleias e fósseis suspensos",
+          "caption_pt": "Grande vazio central do museu articulando as galerias evolutivas.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Natural History Museum (Q1312291) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1312291",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "ATENÇÃO AO DIA DE FECHAMENTO: fecha às TERÇAS-FEIRAS (não segundas!), exceto feriados nacionais. Ingresso 30 CNY com reserva online prévia informando passaporte; na chegada, validar o passaporte físico no balcão do Service Center no saguão. Metrô Linha 13 Shanghai Natural History Museum.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 13); waiting=0.25h; total=4.75h sobre recommended=4h."
+      ]
+    },
+    {
+      "id": "SH-816",
+      "coordinates": {
+        "latitude": 31.173274,
+        "longitude": 121.458473,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.15,
+        "total": 5.05
+      },
+      "visit": {
+        "closed_days": ["monday"]
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-816-img-01",
+          "type": "cover",
+          "author": "Lcsun",
+          "source_url": "https://commons.wikimedia.org/wiki/File:West_Bund_Museum,_Shanghai,_Jun_2020.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/West_Bund_Museum%2C_Shanghai%2C_Jun_2020.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Entrada principal do Museu West Bund projetado por David Chipperfield",
+          "caption_pt": "Museu West Bund (parceria Centre Pompidou), obra de David Chipperfield na Avenida Longteng.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-816-img-02",
+          "type": "gallery",
+          "author": "Lcsun",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Appearance_of_west_bund_museum_shanghai,_June_2020.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Appearance_of_west_bund_museum_shanghai%2C_June_2020.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada em vidro fosco e esplanada ribeirinha do Museu West Bund",
+          "caption_pt": "Volumes rotacionados ao longo do calçadão de West Bund em Xuhui.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-816-img-03",
+          "type": "gallery",
+          "author": "Lcsun",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai,Jul_2020.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Tank_Shanghai%2CJul_2020.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Tanque de combustível de aviação convertido no complexo TANK Shanghai",
+          "caption_pt": "Antigo tanque cilíndrico nº 3 de combustível aeronáutico integrado ao TANK Shanghai.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-816-img-04",
+          "type": "gallery",
+          "author": "Tigerzeng",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tank_Shanghai_20210209_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tank_Shanghai_20210209_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pavilhões brancos dos tanques industriais no parque de West Bund em fevereiro",
+          "caption_pt": "Conjunto de tanques industriais reconvertidos em galerias no mês de fevereiro (09/02/2021).",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "West Bund Museum (Q85852944) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q85852944",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "West Bund Museum — visitor info",
+          "url": "https://www.wbmshanghai.com/",
+          "publisher": "West Bund Museum",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "cost", "foreign_access"]
+        }
+      ],
+      "notes": [
+        "Coordenada principal no West Bund Museum (Q85852944; TANK Shanghai Q97395464 fica ~720 m ao sul na mesma orla: 31.16682, 121.45966). Ambos fecham às segundas; compra de ingressos presencial no balcão aceita passaporte físico e cartões/Alipay/WeChat. Metrô Linha 11 Yunjin Rd.",
+        "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 11 Yunjin Rd + caminhada entre prédios); waiting=0.15h; total=5.05h sobre recommended=4h."
+      ]
+    },
+    {
+      "id": "SH-817",
+      "coordinates": {
+        "latitude": 31.22217,
+        "longitude": 121.54286,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.1,
+        "total": 3.5
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-817-img-01",
+          "type": "cover",
+          "author": "纳瓦拉的亨利",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East-Exterior_East-20250430.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Shanghai_Library_East-Exterior_East-20250430.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada envidraçada leste da Biblioteca de Xangai Leste junto ao Parque do Século",
+          "caption_pt": "Sede Leste da Biblioteca de Xangai em Pudong projetada por Schmidt Hammer Lassen (2025).",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-817-img-02",
+          "type": "gallery",
+          "author": "NMaia",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Shanghai_Library_East_Hall.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada em balanço revestida em vidro serigrafado da Biblioteca Leste",
+          "caption_pt": "Volumetria em balanço e pele de vidro inspirada em pedras eruditas Taihu.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-817-img-03",
+          "type": "gallery",
+          "author": "NMaia",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall_Atrium.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Shanghai_Library_East_Hall_Atrium.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Átrio central monumental com terraços de leitura em múltiplos pavimentos",
+          "caption_pt": "Átrio escalonado interno conectando os sete pavimentos públicos da biblioteca.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-817-img-04",
+          "type": "gallery",
+          "author": "WQL",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Library_East_Hall_under_construction,_17_Jul_2019_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shanghai_Library_East_Hall_under_construction%2C_17_Jul_2019_01.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Canteiro estrutural da Biblioteca de Xangai Leste durante construção em 2019",
+          "caption_pt": "Estrutura metálica e núcleo central durante a fase de obra em julho de 2019.",
+          "season": "summer",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Library East (Q48900562) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48900562",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Ter–dom 09:00–20:30; às segundas-feiras abre apenas à tarde (13:30–20:30) com pisos superiores 4F–7F fechados. Entrada gratuita: caso o miniprograma peça número local em dias de pico, o balcão do térreo realiza cadastro presencial com passaporte. Metrô Linha 2 Shanghai Science & Technology Museum / Linha 18 Yingchun Rd.",
+        "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 2/18); waiting=0.1h; total=3.5h sobre recommended=2.5h."
+      ]
+    },
+    {
+      "id": "SH-818",
+      "coordinates": {
+        "latitude": 31.2109995,
+        "longitude": 121.4121438,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.15,
+        "total": 3.95
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 2,
+        "emotional": 2
+      },
+      "sources": [
+        {
+          "title": "YuYinTang Livehouse (851 Kaixuan Rd) — OpenStreetMap Node 4476495995",
+          "url": "https://www.openstreetmap.org/node/4476495995",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        },
+        {
+          "title": "Yuyintang Livehouse — schedule & venue",
+          "url": "https://www.yuyintanglivehouse.com/",
+          "publisher": "Yuyintang",
+          "source_type": "official",
+          "accessed_at": "2026-12-21",
+          "supports": ["hours", "cost"]
+        }
+      ],
+      "notes": [
+        "Coordenadas WGS84 verificadas via OSM: casa clássica Yuyintang na Kaixuan Rd 851 (node/4476495995: 31.2109995, 121.4121438; unidade YuYinTang Park próxima ao Zhongshan Park em node/11245410915: 31.2210974, 121.4175216). Conferir em qual das duas casas ocorre o show (site em inglês yuyintanglivehouse.com e Resident Advisor ra.co). Sem fotos verificadas no Wikimedia Commons até 2026-12-21.",
+        "Tempo estimado (time_hours): travel=0.8h (ida e volta Metrô Linha 3/4/10 Hongqiao Rd ou Linha 2 Zhongshan Park); waiting=0.15h; total=3.95h sobre recommended=3h."
+      ]
+    },
+    {
+      "id": "SH-819",
+      "coordinates": {
+        "latitude": 31.2539,
+        "longitude": 121.5236,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.9,
+        "waiting": 0.25,
+        "total": 2.65
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 1
+      },
+      "images": [
+        {
+          "id": "SH-819-img-01",
+          "type": "cover",
+          "author": "Coolmanjackey",
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E8%87%AA%E6%9D%A5%E6%B0%B4%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/%E4%B8%8A%E6%B5%B7%E8%87%AA%E6%B5%B4%E6%B0%B4%E7%A7%91%E6%8A%80%E9%A6%86.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada neogótica de tijolos vermelhos do Museu da Água na Estação Yangshupu",
+          "caption_pt": "Edifício histórico da Estação de Água Yangshupu (1883) onde fica o Museu de Ciência e Tecnologia da Água.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-819-img-02",
+          "type": "gallery",
+          "author": "Poiuytre",
+          "source_url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks.JPG",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/YangshupuWaterworks.JPG",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Torre acastelada Tudor-gótica em tijolos da Usina Hidráulica Yangshupu",
+          "caption_pt": "Torre vitoriana acastelada da planta de abastecimento construída em 1883 em Yangpu (dezembro de 2017).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-819-img-03",
+          "type": "gallery",
+          "author": "Poiuytre",
+          "source_url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/YangshupuWaterworks1.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Pavilhões industriais históricos de tijolo aparente dentro da Estação Yangshupu",
+          "caption_pt": "Conjunto fabril vitoriano de filtragem e bombeamento fluvial em operação há mais de um século.",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-819-img-04",
+          "type": "gallery",
+          "author": "Poiuytre",
+          "source_url": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/YangshupuWaterworks4.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Pátio e fachada de alvenaria industrial em Yangshupu Waterworks",
+          "caption_pt": "Arcadas e alvenaria inglesa preservadas ao longo da Avenida Yangshupu.",
+          "season": "winter",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yangshupu Waterworks (Q30136) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30136",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Permanece 'restricted' pela condição de planta operacional crítica: visitas internas exigem agendamento prévio restrito via miniprograma local ou concierge do hotel ligando à recepção com passaporte; contudo, o calçadão ribeirinho de Yangpu (SH-834) passa diretamente ao lado da usina para observação externa.",
+        "Tempo estimado (time_hours): travel=0.9h (ida e volta Metrô Linha 4/12 Dalian Rd ou Yangshupu Rd); waiting=0.25h; total=2.65h sobre recommended=1.5h."
+      ]
+    },
+    {
+      "id": "SH-820",
+      "coordinates": {
+        "latitude": 31.24640278,
+        "longitude": 121.4800167,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.1,
+        "total": 2.6
+      },
+      "visit": {
+        "opening_hours": "09:00-17:00 (quarta a domingo; última entrada 16:00)",
+        "closed_days": ["monday", "tuesday"]
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-820-img-01",
+          "type": "cover",
+          "author": "Suicasmo",
+          "source_url": "https://commons.wikimedia.org/wiki/File:General_Post_Office_Building,_Shanghai_20250501-1.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/General_Post_Office_Building%2C_Shanghai_20250501-1.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Fachada neoclássica com colunata coríntia e torre barroca do Correio Geral de 1924",
+          "caption_pt": "Antigo Edifício Geral dos Correios de Xangai (1924) e Museu Postal em Beisuzhou Road.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-820-img-02",
+          "type": "gallery",
+          "author": "钉钉",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifício dos Correios refletido ao longo da curva do Rio Suzhou",
+          "caption_pt": "Perspectiva clássica da torre do relógio vista da margem sul do Riacho Suzhou.",
+          "season": "summer",
+          "verified": true
+        },
+        {
+          "id": "SH-820-img-03",
+          "type": "gallery",
+          "author": "Windmemories",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Postal_Museum_in_May_2016.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Shanghai_Postal_Museum_in_May_2016.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Esquina monumental em pedra com ordem coríntia no Museu Postal de Xangai",
+          "caption_pt": "Rótula de esquina e esculturas barrocas da cobertura projetada por Stewardson & Spence.",
+          "season": "spring",
+          "verified": true
+        },
+        {
+          "id": "SH-820-img-04",
+          "type": "gallery",
+          "author": "Siyuwj",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Former_Shanghai_General_Post_Office_Building,_2019-10-18_01.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Former_Shanghai_General_Post_Office_Building%2C_2019-10-18_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Iluminação noturna monumental do Museu Postal junto à Ponte Sichuan",
+          "caption_pt": "Vista noturna iluminada sobre o Rio Suzhou em Hongkou.",
+          "season": "autumn",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Postal Museum (Q4520139) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4520139",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Gratuito sem necessidade de reserva prévia; apresentar passaporte físico original na portaria de segurança. ATENÇÃO: fecha às SEGUNDAS e TERÇAS-FEIRAS (aberto apenas de quarta a domingo 09:00–17:00). Metrô Linha 10/12 Tiantong Rd.",
+        "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 10/12 Tiantong Rd); waiting=0.1h; total=2.6h sobre recommended=2h."
+      ]
+    },
+    {
+      "id": "SH-821",
+      "coordinates": {
+        "latitude": 31.2355,
+        "longitude": 121.501,
+        "system": "WGS84"
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.4,
+        "total": 4.0
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "images": [
+        {
+          "id": "SH-821-img-01",
+          "type": "cover",
+          "author": "MasaneMiyaPA",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/20191222%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E9%98%BB%E5%B0%BC%E5%99%A8.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Amortecedor de massa sintonizada de 1.000 toneladas com cabos de aço e escultura no topo da Shanghai Tower",
+          "caption_pt": "Amortecedor eletromagnético de 1.000 t e instalação espacial 'Olho de Xangai' nos pisos 125–126 (dezembro de 2019).",
+          "season": "winter",
+          "verified": true
+        },
+        {
+          "id": "SH-821-img-02",
+          "type": "gallery",
+          "author": "Melvin Loi from Macau, Macau",
+          "source_url": "https://commons.wikimedia.org/wiki/File:20211125_Shanghai_Tower_(51713673194).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20211125_Shanghai_Tower_%2851713673194%29.jpg",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Fachada helicoidal de 632 metros da Shanghai Tower vista de baixo",
+          "caption_pt": "Torção helicoidal aerodinâmica de 120° desenhada para reduzir em 24% as cargas de vento lateral.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-821-img-03",
+          "type": "gallery",
+          "author": "Stefan Fussan",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_-_Shanghai_Tower_-_0003.jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Shanghai_-_Shanghai_Tower_-_0003.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Perspectiva vertical da dupla pele de vidro da Shanghai Tower em Lujiazui",
+          "caption_pt": "Torre de 632 m no núcleo financeiro de Lujiazui, onde o amortecedor atua contra tufões e sismos.",
+          "season": "autumn",
+          "verified": true
+        },
+        {
+          "id": "SH-821-img-04",
+          "type": "gallery",
+          "author": "DvTor8303",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Tower_at_night_20260417_(1).jpg",
+          "local_path": null,
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Shanghai_Tower_at_night_20260417_%281%29.jpg",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Shanghai Tower iluminada à noite vista da margem do Bund",
+          "caption_pt": "Silhueta noturna da Shanghai Tower em Lujiazui (abril de 2026).",
+          "season": "spring",
+          "verified": true
+        }
+      ],
+      "sources": [
+        {
+          "title": "Shanghai Tower (Q18547) — Wikidata",
+          "url": "https://www.wikidata.org/wiki/Q18547",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": ["coordinates"]
+        }
+      ],
+      "notes": [
+        "Para subir ao amortecedor de 1.000 t nos pisos 125–126 (Sky 632), adquirir o bilhete combinado 118F+125F/126F (~268–398 CNY conforme plataforma/combo) via Trip.com, Klook ou GetYourGuide usando passaporte físico; o bilhete padrão de 180 CNY cobre apenas os andares 118–119. Metrô Linha 2/14 Lujiazui.",
+        "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 2 Lujiazui); waiting=0.4h (elevador de alta velocidade e triagem); total=4.0h sobre recommended=3h."
+      ]
+    }
+  ]
+}

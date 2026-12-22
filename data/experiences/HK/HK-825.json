@@ -36,8 +36,8 @@
     "1954"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.3340523,
+    "longitude": 114.1636781,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,13 +70,13 @@
       "ATENÇÃO FEV/2027: fecha do 1º ao 3º dia do Ano Novo Lunar (início de fevereiro de 2027) e fecha às 16:00 na véspera."
     ],
     "best_time": "Manhã em dia de semana ou domingo alternado às 11:00 para tour gratuito em inglês/mandarim",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-825-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Mei_Ho_House_in_2024.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House_in_2024.jpg",
+      "author": "姒姓賢寧",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Bloco habitacional Mark I em forma de H da Mei Ho House preservado em 2024",
+      "caption_pt": "Fachada e varandas contínuas de circulação do bloco histórico de reassentamento de 1954 em Shek Kip Mei (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-825-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mei_Ho_House_Enterance_200907.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House_Enterance_200907.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acesso e placa patrimonial do Bloco 41 Mei Ho House antes da reconversão museológica",
+      "caption_pt": "Registro histórico da fachada de Mei Ho House como último testemunho dos blocos H de 1954 (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-825-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Mei_Ho_House_Overview1_200907.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House_Overview1_200907.jpg",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista ampla do pátio e das duas alas paralelas conectadas em H da Mei Ho House",
+      "caption_pt": "Implantação espacial do bloco original de habitação de emergência pós-incêndio de 1953 (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-825-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Mei_Ho_House%2C_view_from_Pak_Tin_Street_%28Hong_Kong%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mei_Ho_House,_view_from_Pak_Tin_Street_(Hong_Kong).jpg",
+      "author": "Mk2010",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relação da Mei Ho House com o tecido urbano de Sham Shui Po / Shek Kip Mei",
+      "caption_pt": "Vista a partir da Pak Tin Street mostrando o contraste com os conjuntos habitacionais posteriores (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.yha.org.hk/",
@@ -97,6 +154,26 @@
         "visit.opening_hours",
         "visit.closed_days",
         "description"
+      ]
+    },
+    {
+      "title": "Wikidata Q6809925 — Mei Ho House",
+      "url": "https://www.wikidata.org/wiki/Q6809925",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

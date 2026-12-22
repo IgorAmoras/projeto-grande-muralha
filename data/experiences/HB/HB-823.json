@@ -35,8 +35,8 @@
     "metalurgia antiga"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.7003203,
+    "longitude": 114.2581748,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -63,18 +63,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Ano inteiro; inverno ameno no entorno do lago Panlong."
+      "Ano inteiro; reserva gratuita abre para o próprio dia e os 5 dias seguintes via conta oficial no WeChat (estrangeiros sem ID chinês resolvem com passaporte no balcão/centro de atendimento)."
     ],
     "best_time": "Manhã combinada com deslocamento pela Linha 2 do metrô de Wuhan",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-823-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20231126_Panlongcheng_Yizhi_Bowuyuan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/20231126_Panlongcheng_Yizhi_Bowuyuan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura contemporânea do Museu do Sítio Arqueológico de Panlongcheng em Wuhan",
+      "caption_pt": "Museu do Sítio Arqueológico de Panlongcheng (dinastia Shang) no norte de Wuhan (novembro de 2023) · foto: Yumeto",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-823-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20231126_Palace_in_Panlongcheng_%28114140%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20231126_Palace_in_Panlongcheng_%28114140%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fundações palacianas escavadas de Panlongcheng ao ar livre",
+      "caption_pt": "Plataforma palaciana restaurada da cidade Shang de Panlongcheng (novembro de 2023) · foto: Yumeto",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-823-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20231126_Palace_in_Panlongcheng_%28113334%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/20231126_Palace_in_Panlongcheng_%28113334%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Parque arqueológico de Panlongcheng contrastando vestígios Shang com a expansão urbana de Wuhan",
+      "caption_pt": "Área arqueológica palaciana de Panlongcheng com torres residenciais ao fundo (2023) · foto: Yumeto",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-823-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20251026_Bronze_Jia_from_Panlongcheng.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/20251026_Bronze_Jia_from_Panlongcheng.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vaso ritual jia de bronze Shang procedente do sítio de Panlongcheng",
+      "caption_pt": "Bronze ritual jia da dinastia Shang oriundo de Panlongcheng (exibição em Pequim em 2025; confirmar exibição original no local) · foto: Windmemories",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-823-05",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20251026_Bronze_Ding_from_Panlongcheng.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/20251026_Bronze_Ding_from_Panlongcheng.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caldeirão ding de bronze Shang proveniente das escavações de Panlongcheng",
+      "caption_pt": "Trípode bronze ding procedente de Panlongcheng (fotografado em empréstimo no Museu Nacional em 2025) · foto: Windmemories",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.plcsmuseum.com.cn/",
@@ -95,12 +166,35 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 盘龙城遗址博物院 (way/775329862; cf. Q217684)",
+      "url": "https://www.openstreetmap.org/way/775329862",
+      "publisher": "OpenStreetMap contributors / Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "盘龙城遗址博物院官方参观及预约规则",
+      "url": "https://www.plcsmuseum.com.cn/",
+      "publisher": "Museu do Sítio de Panlongcheng",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Requer reserva nominal gratuita com 24h de antecedência; verificar no posto de serviço aceitação de passaporte sem cartão ID."
+    "Campanha Arqueologia (G3-B009). Requer reserva nominal gratuita com 24h de antecedência; verificar no posto de serviço aceitação de passaporte sem cartão ID.",
+    "Coordenadas WGS84 ancoradas no edifício do Museu de Panlongcheng (OSM way/775329862: 30.7003203, 114.2581748; área escavada Q217684 adjacente em 30.694444, 114.265556).",
+    "Acesso de estrangeiros confirmado com passaporte mediante apoio no balcão manual/atendimento caso o agendamento por WeChat limite o campo de documento."
   ],
   "active": true
 }

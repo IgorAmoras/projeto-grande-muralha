@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Parque com área dedicada à fauna.",
-  "description": null,
-  "historical_context": null,
+  "description": "Tradicional parque zoológico, oceanário e parque de diversões em encosta costeira de Aberdeen/Wong Chuk Hang dividindo duas penínsulas ligadas por teleférico panorâmico sobre o Mar da China Meridional e túnel funicular Ocean Express.",
+  "historical_context": "Inaugurado em janeiro de 1977 como organização sem fins lucrativos voltada à educação e conservação marinha em terrenos costeiros de Brick Hill, tornou-se um marco sentimental local antes mesmo da abertura da concorrente Disney e passou a contar com estação própria de metrô (Ocean Park MTR) em 2016.",
   "why_visit": "Parque com área dedicada à fauna.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Travessia de 1,5 km pelo teleférico The Waterfront – The Summit debruçado sobre falésias marinhas",
+    "Grande aquário Grand Aquarium com túnel subaquático e recinto dos pandas gigantes",
+    "Área temática nostálgica Old Hong Kong reproduzindo bondes e ruas históricas de meados do século XX"
+  ],
   "categories": [
     "wildlife"
   ],
@@ -30,9 +34,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 4.5,
+    "recommended": 6.5,
+    "deep_dive": 8.5
   },
   "time_hours": {
     "travel": null,
@@ -41,26 +45,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 498,
+    "maximum": 538,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 10:00–19:00/19:30 (algumas terças-feiras fora de feriado podem fechar em baixa temporada; checar calendário de fev/2027)",
     "closed_days": [],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "reservation_required": true,
+    "reservation_url": "https://www.oceanpark.com.hk",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Durante o Ano-Novo Lunar (fev/2027) abre todos os dias com programação festiva e filas consideráveis no teleférico."
+    ],
+    "best_time": "Chegar na abertura às 10:00 e subir de imediato pelo teleférico até The Summit antes das excursões.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,6 +86,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Ocean Park",
       "caption_pt": "Ocean Park",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-020-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Hong_Kong_Ocean_Park_Flying_Swing.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Ocean_Park_Flying_Swing.jpg",
+      "author": "Cara Chow ( Charlotte1125 )",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Atrações suspensas na encosta costeira de The Summit no Ocean Park",
+      "caption_pt": "Carrossel aéreo na área de penhasco The Summit do Ocean Park com o mar ao fundo (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-020-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Old_Hong_Kong%2C_Ocean_Park_%28Hong_Kong%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Hong_Kong,_Ocean_Park_(Hong_Kong).jpg",
+      "author": "Mk2010",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vila temática Old Hong Kong reproduzindo bondes e fachadas históricas no Ocean Park",
+      "caption_pt": "Reconstituição de rua histórica de Hong Kong na seção Old Hong Kong do Ocean Park (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-020-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Main_Entrance_of_Ocean_Park.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Ocean_Park.jpg",
+      "author": "Anniewongw",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pórtico principal de entrada junto à estação Ocean Park MTR",
+      "caption_pt": "Fachada e área de acesso principal do Ocean Park em Wong Chuk Hang (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -104,6 +152,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Ocean Park Hong Kong — Tickets, Hours & Park Calendar",
+      "url": "https://www.oceanpark.com.hk",
+      "publisher": "Ocean Park Corporation",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

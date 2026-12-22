@@ -36,8 +36,8 @@
     "paleontologia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.821337,
+    "longitude": 106.4037444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-822-01",
+      "type": "cover",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_Natural_History_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chongqing_Natural_History_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura contemporânea da nova sede do Museu de História Natural de Chongqing em Beibei",
+      "caption_pt": "Nova sede do Museu de História Natural de Chongqing ao sopé do Monte Jinyun em Beibei (2018) · foto: STW932",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-822-02",
+      "type": "gallery",
+      "author": "Shallowell",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ASzechuanosaurus_campi_-_IMG_1247.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Szechuanosaurus_campi_-_IMG_1247.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Esqueleto montado de terópode jurássico Szechuanosaurus campi do acervo de Chongqing/Beibei",
+      "caption_pt": "Dinossauro jurássico da Bacia de Sichuan no acervo paleontológico de Chongqing (Beibei) · foto: Shallowell",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-822-03",
+      "type": "gallery",
+      "author": "Shallowell",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABeibei_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Beibei_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo edifício histórico do Instituto de Ciências da China Ocidental em Beibei (1933)",
+      "caption_pt": "Sede histórica pioneira do Instituto de Ciências da China Ocidental (1933), origem do museu em Beibei · foto: Shallowell",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-822-04",
+      "type": "gallery",
+      "author": "Shallowell",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AJianfengia_multisegmentalis_-_Beibei.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Jianfengia_multisegmentalis_-_Beibei.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fóssil cambriano Jianfengia multisegmentalis conservado no acervo de Beibei",
+      "caption_pt": "Espécime paleontológico fóssil de artrópode cambriano do acervo de Beibei · foto: Shallowell",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-822-05",
+      "type": "gallery",
+      "author": "Shallowell",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AMaotianoascus_octonarius_-_Beibei.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Maotianoascus_octonarius_-_Beibei.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fóssil raro Maotianoascus octonarius do acervo científico de Beibei",
+      "caption_pt": "Registro paleontológico cambriano conservado pelo museu de Beibei · foto: Shallowell",
+      "season": "verao",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.museums.io/",
@@ -98,12 +169,23 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 重庆自然博物馆 北碚新馆 (way/901715774 — Jinhua Rd 398)",
+      "url": "https://www.openstreetmap.org/way/901715774",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-089 promovido em G2-B39. Portar passaporte original para entrada direta."
+    "Candidato D-G2-089 promovido em G2-B39. Portar passaporte original para entrada direta.",
+    "Coordenadas WGS84 ancoradas diretamente na NOVA sede de Jinhua Road 398 em Beibei (OSM way/901715774: 29.8213370, 106.4037444), não no antigo prédio histórico de 1933 (29.82353, 106.41475). Entrada gratuita sem necessidade de agendamento individual prévio (portar passaporte)."
   ],
   "active": true
 }

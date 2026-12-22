@@ -36,8 +36,8 @@
     "Golfo de Tonquim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 21.4864325,
+    "longitude": 109.1136932,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Rua aberta gratuitamente 24h (lojas e pequenos cafés típicos ~08:00–22:00)",
+    "opening_hours": "Rua de pedestres histórica aberta diariamente 24h (lojas e pequenos museus locais operam ~09:00–22:00)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Inverno (fev): temperaturas frequentemente entre 15 e 22 °C — agradável refúgio climático costeiro de Guangxi."
     ],
-    "best_time": "Fim de tarde (16:30–19:30) para luz dourada e acendimento das arcadas",
-    "availability": "unverified",
+    "best_time": "Tarde amena subtropical de fevereiro em Beihai (~16–22 °C) caminhando até o entardecer pelas arcadas qilou da Rua Zhuhai",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-814-01",
+      "type": "cover",
+      "author": "Nyx Ning",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E5%B8%82_%E7%99%BE%E5%B9%B4%E8%80%81%E8%A1%97_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%8C%97%E6%B5%B7%E5%B8%82_%E7%99%BE%E5%B9%B4%E8%80%81%E8%A1%97_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachadas contínuas de arcadas qilou na Rua Antiga de Zhuhai em Beihai",
+      "caption_pt": "Sobrado comercial sino-colonial erguido após a abertura portuária de 1876 no Golfo de Tonquim",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +109,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 北海老街",
+      "url": "https://www.openstreetmap.org/node/4772446921",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Regional Guangxi (G3-B022). Pequenas casas expositivas internas podem cobrar ingresso separado; o trajeto arquitetônico das ruas é inteiramente gratuito."
+    "Campanha Expansão Regional Guangxi (G3-B022). Pequenas casas expositivas internas podem cobrar ingresso separado; o trajeto arquitetônico das ruas é inteiramente gratuito.",
+    "Coordenada WGS84: node OSM 4772446921 (北海老街 em Haicheng, Beihai). Descartado falso positivo Nominatim de 珠海路 em Weihai (Shandong)."
   ],
   "active": true
 }

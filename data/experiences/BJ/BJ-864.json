@@ -45,23 +45,25 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.8,
+    "waiting": 0.25,
+    "total": 4.55
   },
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": null,
+    "maximum": 98,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Conforme agenda oficial de sessões via mini-programa WeChat 机器人大世界",
-    "closed_days": [],
+    "opening_hours": "09:30-17:30 (terça a domingo em sessões programadas; confirmar segunda/feriados no canal oficial)",
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
@@ -71,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +84,10 @@
     "seasonal_value": null
   },
   "notes": [
-    "Diferenciar a visita permanente ao Robot World (Yizhuang) do evento anual World Robot Conference (agosto); o cadastro por mini-programa exige validação prévia de aceitação de passaporte estrangeiro."
+    "Diferenciar a visita permanente ao Robot World (Yizhuang) do evento anual World Robot Conference (agosto); o cadastro por mini-programa exige validação prévia de aceitação de passaporte estrangeiro.",
+    "Coordenadas mantidas em null por prudência: não houve correspondência exata inequívoca de POI para '机器人大世界 / Robot Mall' no Wikidata nem no Nominatim/OSM (apenas vias e pontos de ônibus distintos em Yizhuang); confirmar pino atualizado no Amap antes do deslocamento.",
+    "Tarifa geral reportada em torno de 98 CNY em períodos públicos regulares (com sessões gratuitas ocasionais); estrangeiros enfrentam fricção no miniprograma chinês e devem portar passaporte físico para verificação manual no balcão (ou agendar via operador).",
+    "Tempo estimado (time_hours): travel=1.8h (ida e volta Metrô Linha Yizhuang + táxi no polo robótico de E-Town); waiting=0.25h; total=4.55h sobre recommended=2.5h."
   ],
   "images": [],
   "sources": [

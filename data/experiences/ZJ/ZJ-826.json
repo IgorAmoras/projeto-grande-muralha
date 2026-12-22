@@ -35,8 +35,8 @@
     "logística"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.75866667,
+    "longitude": 121.90561389,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Inverno costeiro ventoso; visita inteiramente em ambiente fechado climatizado."
     ],
     "best_time": "Quarta-feira ou fim de semana quando alas interativas específicas como o Pavilhão de Exploração Portuária costumam operar",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-826-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E2%80%9C%E5%B0%8F%E7%99%BD%E7%A4%81%E4%B8%80%E5%8F%B7%E2%80%9D%E5%A4%8D%E5%8E%9F%E5%B1%95%E5%8C%BA.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:“小白礁一号”复原展区.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria de reconstrução do naufrágio Qing Xiaobaijiao nº 1 em escala no Museu dos Portos",
+      "caption_pt": "Exposição arqueológica da embarcação mercante da dinastia Qing escavada na costa de Ningbo (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-826-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Spinning_decoration_inside_China_Port_Museum%2C_2014-10-18.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spinning_decoration_inside_China_Port_Museum,_2014-10-18.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grande átrio circular central no interior do Museu dos Portos da China",
+      "caption_pt": "Teto escultural dinâmico do salão principal de distribuição no Museu dos Portos em Beilun (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-826-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Port_History_exhibition_entrance%2C_2014-10-18.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Port_History_exhibition_entrance,_2014-10-18.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal da exposição permanente sobre a história portuária chinesa",
+      "caption_pt": "Entrada da galeria 'Portos que Conectam o Mundo' dedicada às rotas e docas marítimas (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-826-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Beilun_History_and_Culture_Exhibition_entrance%2C_2014-10-18.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beilun_History_and_Culture_Exhibition_entrance,_2014-10-18.JPG",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Seção museográfica dedicada à história local portuária de Beilun",
+      "caption_pt": "Mostra de geografia costeira e história de Beilun no complexo do Museu dos Portos (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.portmuseum.cn/",
@@ -96,12 +153,33 @@
         "visit.foreign_visitor_access",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q17014355 — China Port Museum",
+      "url": "https://www.wikidata.org/wiki/Q17014355",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Técnicas (G3-B028). Beilun fica afastado do centro antigo de Ningbo — calcular ~45–60 min por transporte/metrô+ônibus."
+    "Campanha Museus Especializados & Técnicas (G3-B028). Beilun fica afastado do centro antigo de Ningbo — calcular ~45–60 min por transporte/metrô+ônibus.",
+    "Galeria fotográfica interna mantida 100% disjunta de ZJ-008."
   ],
   "active": true
 }

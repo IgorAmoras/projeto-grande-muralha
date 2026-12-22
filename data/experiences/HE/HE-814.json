@@ -35,8 +35,8 @@
     "combate"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.3016667,
+    "longitude": 116.7916667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,7 +59,7 @@
     "environment": "mixed",
     "opening_hours": "Museu de Cangzhou: Ter–Dom 09:00–17:00 (fechado segunda); centro de Mengcun exige agendamento prévio se visar aula ou observação",
     "closed_days": [
-      "Segunda-feira (Museu de Cangzhou)"
+      "Segunda-feira no Museu de Cangzhou (exceto feriados)"
     ],
     "reservation_required": null,
     "reservation_url": null,
@@ -68,13 +68,13 @@
       "Ano inteiro; treinamentos matinais de rua/parque diminuem com vento intenso de fevereiro, mantendo aulas internas."
     ],
     "best_time": "Bate-volta de dia inteiro saindo de Pequim Sul em trem-bala",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-814-01",
+      "type": "cover",
+      "author": "Augusthaiho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B2%A7%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%8604501.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%E6%B2%A7%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%8604501.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental contemporânea do Museu de Cangzhou em início de março (02/03/2019)",
+      "caption_pt": "Instituição municipal com galeria dedicada às escolas marciais de Hebei (Bajiquan, Piguaquan, Mizongquan)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-814-02",
+      "type": "gallery",
+      "author": "Baomi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cangzhou_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Cangzhou_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva de janeiro de 2026 do conjunto arquitetônico do Museu de Cangzhou",
+      "caption_pt": "Registro recente de inverno (jan. 2026) na esplanada cívica oeste de Cangzhou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-814-03",
+      "type": "gallery",
+      "author": "Baomi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cangzhou_Museum_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Cangzhou_Museum_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada lateral e jardins de inverno do Museu de Cangzhou (jan. 2026)",
+      "caption_pt": "Acesso público gratuito para explorar a história fluvial do Grande Canal e tradição marcial local",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-814-04",
+      "type": "gallery",
+      "author": "MrHeiHu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WLZ-liang-yi-ding2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/WLZ-liang-yi-ding2.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Mestre Wu Lianzhi demonstrando postura clássica de Bajiquan em Mengcun, Cangzhou",
+      "caption_pt": "Referência viva da linhagem tradicional de Bajiquan originária do condado autônomo Hui de Mengcun",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -95,12 +152,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q140461127 — Cangzhou Museum",
+      "url": "https://www.wikidata.org/wiki/Q140461127",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Marcial (G3-B015). Para participação em aula ou visita ao centro de treinamento de Mengcun, contatar previamente antes do deslocamento."
+    "Campanha A China Marcial (G3-B015). Para participação em aula ou visita ao centro de treinamento de Mengcun, contatar previamente antes do deslocamento.",
+    "Coordenada WGS84 principal no Museu de Cangzhou (Wikidata Q140461127: 38.3016667, 116.7916667); polo rural de Mengcun fica a ~40 km sudeste (38.0525, 117.0982)."
   ],
   "active": true
 }

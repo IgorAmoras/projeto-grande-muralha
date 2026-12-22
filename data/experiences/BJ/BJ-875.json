@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.8989,
+    "longitude": 116.338,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.2,
+    "total": 3.4
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-875-img-01",
+      "type": "cover",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Cloud_Temple_(9868119185).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/White_Cloud_Temple_%289868119185%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pátio principal e pavilhão taoista no Templo Nuvem Branca de Pequim",
+      "caption_pt": "Pátio e arquitetura tradicional Quanzhen no Templo Nuvem Branca (Baiyunguan).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-875-img-02",
+      "type": "gallery",
+      "author": "Nikolaj Potanin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Cloud_Temple_(9573959605).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/White_Cloud_Temple_%289573959605%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista arquitetônica dos pavilhões internos do Templo Nuvem Branca",
+      "caption_pt": "Eixo arquitetônico dos salões cerimoniais de Baiyunguan em Xicheng.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-875-img-03",
+      "type": "gallery",
+      "author": "高晶",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lingguandian.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lingguandian.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão Lingguan no primeiro eixo cerimonial do Templo Nuvem Branca",
+      "caption_pt": "Salão de Lingguan preservado ao longo do eixo sul-norte do mosteiro.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-875-img-04",
+      "type": "gallery",
+      "author": "Nikolaj Potanin from Russia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lantern_in_White_Cloud_Temple_(9552450273).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Lantern_in_White_Cloud_Temple_%289552450273%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Detalhe de lanterna pendente tradicional sob beiral pintado de Baiyunguan",
+      "caption_pt": "Ornamentação votiva e beirais históricos no complexo de Baiyunguan.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.visitbeijing.com.cn/",
@@ -105,12 +162,34 @@
         "cost",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "White Cloud Temple (Q804054) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q804054",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "White Cloud Temple (9868119185).jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:White_Cloud_Temple_(9868119185).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar regras de fotografia interna em cada salão."
+    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar regras de fotografia interna em cada salão.",
+    "Sobreposição institucional identificada com BJ-816 (Templo Nuvem Branca / 白云观): evitar dupla contagem de custo (10 CNY) e tempo. Fotos de estátuas no interior dos salões são estritamente proibidas; na primeira semana de fevereiro de 2027 (Ano-Novo Chinês), ocorre a tradicional Feira de Templo com multidões intensas.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 1 Muxidi + caminhada 1,5 km ou ônibus); waiting=0.2h; total=3.4h sobre recommended=2.5h."
   ],
   "active": true
 }

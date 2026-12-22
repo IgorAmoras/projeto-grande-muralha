@@ -36,8 +36,8 @@
     "Chengdu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.6636274,
+    "longitude": 104.0427547,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.5,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-824-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qintai_Road_-_Chengdu,_China_-_DSC03757.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Qintai_Road_-_Chengdu%2C_China_-_DSC03757.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Rua histórica de Qintai (Qingyang, Chengdu) onde funciona a Casa Shufeng Yayun",
+      "caption_pt": "Eixo tradicional de arquitetura arcaizante em Qintai Rd junto ao Parque Cultural de Chengdu.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF.jpg",
+      "author": "螺钉",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórticos e paisagem urbana noturna/vespertina da Rua Qintai",
+      "caption_pt": "Ambiente externo de chegada antes das sessões noturnas de Ópera de Sichuan das 20:00.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF_(Qintai_Road_of_Chengdu)_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%88%90%E9%83%BD%E7%90%B4%E5%8F%B0%E8%B7%AF_%28Qintai_Road_of_Chengdu%29_-_panoramio.jpg",
+      "author": "风二中",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Perspectiva de fachada tradicional na Rua Qintai em Chengdu",
+      "caption_pt": "Acervo fotográfico contextual da rua do teatro totalmente distinto das fotos cênicas de SC-019.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shufengyayun.com/",
@@ -94,12 +137,34 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 蜀风雅韵 (Shufeng Yayun Theatre, Chengdu)",
+      "url": "https://www.openstreetmap.org/way/306455473",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Qintai Road Chengdu files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Qintai_Road",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Teatro & Manifestações Tradicionais (G3-B013). Assentos comuns partem de ~99–148 CNY com chá; bilhetes VIP superiores cobram extras de maquiagem/fantasia."
+    "Campanha Teatro & Manifestações Tradicionais (G3-B013). Assentos comuns partem de ~99–148 CNY com chá; bilhetes VIP superiores cobram extras de maquiagem/fantasia.",
+    "Geolocalização (WGS84, OSM way/306455473): Teatro Shufeng Yayun (蜀风雅韵, Rua Qintai OSM way/461777183, Parque Cultural, Qingyang).",
+    "Sobreposição conceitual controlada com SC-019 (sem repetição de URLs). Tempo: travel 0.5h ida e volta (Metrô Linha 2/5) + waiting 0.5h recomendação pré-show às 19:15 para camarins + dur. min 1.5h = 2.5h."
   ],
   "active": true
 }

@@ -38,8 +38,8 @@
     "indie"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.654768,
+    "longitude": 104.083209,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.15,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-810-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Xinlu.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Chengdu_Xinlu.JPG",
+      "author": "本本一世",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Arquitetura preservada do quarteirão histórico ao lado do Templo Daci e Taikoo Li",
+      "caption_pt": "Entorno arquitetônico de Sino-Ocean Taikoo Li (ponto exato onde fica a Livraria Fangsuo no subsolo B1).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-810-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_45_426000.jpeg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_45_426000.jpeg",
+      "author": "来斤小仓鼠吧",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Contraste entre beirais históricos e complexo cultural de Taikoo Li em Chengdu",
+      "caption_pt": "Integração urbana contemporânea em Jinjiang acima dos espaços culturais subterrâneos de Taikoo Li.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-810-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_56_456000.jpeg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Details_of_Daci_Temple_%26_Tai_Koo_Li_Chengdu_12_13_56_456000.jpeg",
+      "author": "来斤小仓鼠吧",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passagem comercial e restauração histórica ao lado da Livraria Fangsuo",
+      "caption_pt": "Contexto urbano da primeira etapa do roteiro (0 fotos livres disponíveis do interior da Fangsuo ou do Little Bar em Yulin).",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.taikooli-chengdu.com/",
@@ -96,6 +139,36 @@
         "description",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q15933370 — Sino-Ocean Taikoo Li Chengdu",
+      "url": "https://www.wikidata.org/wiki/Q15933370",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 玉林西路 (Yulin West Road, Wuhou, Chengdu)",
+      "url": "https://www.openstreetmap.org/way/265592587",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Sino-Ocean Taikoo Li Chengdu",
+      "url": "https://commons.wikimedia.org/wiki/Category:Sino-Ocean_Taikoo_Li_Chengdu",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +176,10 @@
   "notes": [
     "Livraria Fangsuo (subsolo B1 de Taikoo Li, entrada gratuita) e Little Bar (55 Yulin West Road, consumação de referência ~50–100 CNY) ficam em bairros distintos de Chengdu (Jinjiang e Wuhou), ligados facilmente por metrô ou táxi.",
     "Para assistir a shows completos de bandas independentes (livehouse), conferir a agenda da sede Little Bar Space (小酒馆万象城店) ou NU SPACE em Chengdu.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Geolocalização (WGS84, Wikidata Q15933370): Sino-Ocean Taikoo Li Chengdu (Jinjiang, endereço da Livraria Fangsuo no subsolo B1). Polo noturno complementar: eixo Yulin West Rd em Wuhou (OSM way/265592587: 30.631973, 104.060060).",
+    "Imagens retratam o complexo Taikoo Li / Templo Daci que abriga a Livraria Fangsuo; ainda não há fotografias livres do Little Bar de Yulin no Commons.",
+    "Tempo estimado inclui deslocamento entre Taikoo Li e o bairro de Yulin (~0.6h táxi/metrô + 0.15h fila noturna + dur. min 2.0h = 2.75h)."
   ],
   "active": true
 }

@@ -67,13 +67,13 @@
       "Fevereiro frio e enevoado na serra de Tongren; dentro das galerias subterrâneas a temperatura mantém-se constante, porém úmida."
     ],
     "best_time": "Chegar pela manhã para percorrer primeiro as galerias da mina e depois a antiga vila operária",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Parque Nacional Mineiro de Wanshan (Zhusha Ancient Town) — horários de inverno e galerias",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Tongren",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Como em toda atração mineira reconvertida com setor temático ('Zhusha Guzhen'), separar claramente as galerias originais de partes turísticas acrescentadas posteriormente."
+    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Como em toda atração mineira reconvertida com setor temático ('Zhusha Guzhen'), separar claramente as galerias originais de partes turísticas acrescentadas posteriormente.",
+    "Coordenadas mantidas como null após triagem geográfica: não há POI dedicado do Parque Mineiro/Cidade do Cinábrio em Wanshan no OSM (apenas centroide administrativo do distrito relation/2778219 em 27.6947016, 109.1765871, rejeitado pela regra editorial). Imagens omitidas por haver apenas fachada de estação ferroviária no Commons."
   ],
   "active": true
 }

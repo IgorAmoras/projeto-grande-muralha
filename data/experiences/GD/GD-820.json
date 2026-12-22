@@ -37,8 +37,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.555948,
+    "longitude": 114.054325,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 1.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-820-01",
+      "type": "cover",
+      "author": "Sparktour",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Civic_Center,_Shenzhen_Lianhuashan_Park_(2018.9)_Night.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Civic_Center%2C_Shenzhen_Lianhuashan_Park_%282018.9%29_Night.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista noturna do Centro Cívico de Shenzhen e torres do CBD de Futian iluminadas a partir do topo de Lianhuashan.",
+      "caption_pt": "Espetáculo luminoso sincronizado nos arranha-céus de Futian observado do mirante da Colina Lianhua.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-820-02",
+      "type": "gallery",
+      "author": "Sparktour",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Civic_Center,_Shenzhen_Lianhuashan_Park_(2018.9)_Daytime.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Civic_Center%2C_Shenzhen_Lianhuashan_Park_%282018.9%29_Daytime.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo cívico diurno de Futian e cobertura em asas do Centro Cívico vistos do topo do Parque Lianhuashan.",
+      "caption_pt": "Orientação urbana Norte–Sul conectando a estátua de Deng Xiaoping no topo de Lianhuashan ao CBD de Futian.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-820-03",
+      "type": "gallery",
+      "author": "Pathfinbird",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Civic_Centre_and_Futian_CBD,_Shenzhen_-_20251227,_views_from_Lianhuashan_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Civic_Centre_and_Futian_CBD%2C_Shenzhen_-_20251227%2C_views_from_Lianhuashan_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Horizonte adensado de torres financeiras de Futian visto de Lianhuashan em dezembro de 2025.",
+      "caption_pt": "Skyline contemporâneo de Futian no inverno (dezembro de 2025) visto do mirante da montanha.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-820-04",
+      "type": "gallery",
+      "author": "Charlie fong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Civic_Center_Shenzhen(south)2021.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Civic_Center_Shenzhen%28south%292021.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grande cobertura alada do Centro Cívico de Shenzhen vista da esplanada em fevereiro.",
+      "caption_pt": "Praça do Centro Cívico em fevereiro (requer reserva gratuita se assistir na esplanada baixa, enquanto Lianhuashan é livre).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-820-05",
+      "type": "gallery",
+      "author": "Renek78",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01_View_from_Lianhuashan,_Shenzhen_in_2025.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/01_View_from_Lianhuashan%2C_Shenzhen_in_2025.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Panorama amplo de Shenzhen a partir da praça no cume do Parque Lianhuashan.",
+      "caption_pt": "Mirante aberto no cume de Lianhuashan (distinto das fotos do MOCAUP em GD-811).",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -96,13 +167,36 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Lianhuashan Summit / Deng Xiaoping Statue (node/1722037599)",
+      "url": "https://www.openstreetmap.org/node/1722037599",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata · Shenzhen Civic Center (Q11059491)",
+      "url": "https://www.wikidata.org/wiki/Q11059491",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linhas 2/4/8 Estação Civic Center (市民中心站) para a praça (exige reserva no miniprograma 福田中心区夜景灯光预约导引服务; proíbe tripés) ou Linha 3/4 Children's Palace para subir a pé ao topo de Lianhuashan (sem reserva).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do mirante no cume do Parque Lianhuashan (Praça da Estátua de Deng Xiaoping, melhor ponto livre para ver o show) via OpenStreetMap node/1722037599 (Centro Cívico abaixo em 22.54613, 114.05449 via Wikidata Q11059491, WGS84).",
+    "[Regra de Reserva] Assistir do alto do Parque Lianhuashan é 100% livre sem reserva; caso prefira ficar dentro da Praça do Centro Cívico, exige reserva gratuita até 3 dias antes no WeChat '福田中心区夜景灯光预约导引服务' (libera 10:00). Em nov–mar o show ocorre às 19:00, 20:00 e 21:00 (sex, sáb, vésperas e feriados nacionais).",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 3/4 (Estação Lianhuacun ou Children's Palace) desde Futian; acesso livre ao parque sem fila de entrada (~0,1h). Total = 0,4 + 0,1 + 1,0 (mínimo) = 1,5h."
   ],
   "active": true
 }

@@ -47,15 +47,15 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 1.7
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
@@ -63,20 +63,20 @@
     "closed_days": [
       "Segunda-feira, salvo feriados oficiais."
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Final da tarde (~16:30–19:30) para visitar galerias com luz natural e permanecer após o anoitecer vendo o palco sobre a água iluminado (integrado a Yongqing Fang)",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -112,6 +112,62 @@
       "season": null,
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "GD-010-03",
+      "type": "gallery",
+      "author": "PQ77wd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Opera_Museum_of_Art_(Night).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Guangdong_Opera_Museum_of_Art_%28Night%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões Lingnan iluminados à noite refletidos no lago e palco aquático do Museu de Arte da Ópera Cantonesa.",
+      "caption_pt": "Cenografia noturna sobre o canal Lizhiwan no Museu de Arte da Ópera Cantonesa.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-010-04",
+      "type": "gallery",
+      "author": "PQ77wd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavillion_in_GDOMA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Pavillion_in_GDOMA.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arco de pedra entalhado e pavilhão à beira d'água no jardim do museu em Liwan.",
+      "caption_pt": "Arco de granito e jardim aquático integrados à arquitetura tradicional Lingnan.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-010-05",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Opera_Museum_of_Art_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Guangdong_Opera_Museum_of_Art_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão em tijolo vermelho e jardim interno do Museu de Arte da Ópera Cantonesa.",
+      "caption_pt": "Fachadas em tijolo azul e vermelho com telhados curvos no complexo de Liwan.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-010-06",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Opera_Museum_of_Art_5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Guangdong_Opera_Museum_of_Art_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo principal das galerias expositivas e lago central do Museu de Arte da Ópera Cantonesa.",
+      "caption_pt": "Ala museológica coberta integrada aos pátios ajardinados da Enning Road.",
+      "season": "autumn",
+      "verified": true
     }
   ],
   "sources": [
@@ -160,6 +216,20 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Guangzhou Municipal Government & Bendibao · Cantonese Opera Art Museum Free Entry & 020-81820016 Support",
+      "url": "https://www.gz.gov.cn/",
+      "publisher": "Guangzhou Municipal People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost.minimum",
+        "cost.maximum",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -167,7 +237,9 @@
   "notes": [
     "127 Enning Road. A abertura noturna consta no diretório de setembro de 2026. Consultar separadamente a agenda de espetáculos, salas abertas à noite e necessidade de ingresso. Não há apresentação confirmada para fevereiro de 2027.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "[Reserva & Estrangeiros] Entrada gratuita com reserva prévia nominal por faixa horária no WeChat oficial ('粤剧艺术博物馆'); caso o mini-programa exija 身份证 chinês, estrangeiros podem contatar previamente o atendimento oficial (+86 20-81820016) ou apresentar o passaporte físico na recepção para registro manual assistido.",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 1/6 (Estação Huangsha Saída B) em Liwan; registro/triagem na portaria ~0,2h. Total = 0,5 + 0,2 + 1,0 (mínimo) = 1,7h."
   ],
   "active": true
 }

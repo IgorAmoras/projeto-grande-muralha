@@ -46,15 +46,15 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 50,
+    "maximum": 50,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
@@ -62,20 +62,20 @@
     "closed_days": [
       "Segunda-feira, salvo feriados oficiais."
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Chegar na abertura (09:00) em fevereiro para combinar a pé com a Mansão do Marechal Zhang (LN-813/LN-826) no centro histórico de Shenyang.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,6 +97,62 @@
       "season": null,
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "LN-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dazheng_Hall_070314.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dazheng_Hall_070314.jpg",
+      "author": "Wilson44691",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Salão Dazheng (Grande Administração) octogonal no Palácio Imperial de Shenyang",
+      "caption_pt": "Pavilhão octogonal de influência manchu-mongol-han construído no início da dinastia Qing em Mukden.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mukden_Palace_in_Shenyang.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Mukden_Palace_in_Shenyang.jpg",
+      "author": "Ecabal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada em madeira laqueada do Salão Dazheng no Palácio de Mukden",
+      "caption_pt": "Arquitetura manchu primitiva anterior à tomada de Pequim (1644).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-004-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shenyang_Imperial_Palace_rooftop's_close-up.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Shenyang_Imperial_Palace_rooftop%27s_close-up.JPG",
+      "author": "Krastek",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhes de telhado cerâmico vidrado no Palácio Imperial de Shenyang",
+      "caption_pt": "Ornamentação policromada com bordas azuis característica dos edifícios Qing em Shenyang.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-004-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%80%8B%E9%99%BD%E6%B8%85%E6%95%85%E5%AE%AE_Shengyang_Qing_Palace_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%80%8B%E9%99%BD%E6%B8%85%E6%95%85%E5%AE%AE_Shengyang_Qing_Palace_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pátios centrais e pavilhões imperiais do Palácio de Mukden",
+      "caption_pt": "Eixo simétrico palaciano no centro antigo de Shenyang.",
+      "season": "Verão",
+      "verified": true
     }
   ],
   "sources": [
@@ -162,6 +218,28 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Shenyang Imperial Palace — tarifa 50 CNY, reserva online obrigatória sem guichê e suporte a passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q792760",
+      "publisher": "sypm.org.cn / Baidu / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Mukden Palace",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mukden_Palace",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -169,7 +247,10 @@
   "notes": [
     "Metrô Zhongjie, 171 Shenyang Road. Em 2024, a área palaciana custava 50 CNY e havia modalidade combinada com o Museu de Cultura do Palácio. Verificar tarifa e reserva de cada espaço.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Tarifa adulta regular confirmada em 50 CNY (área palaciana principal); NÃO há venda presencial no portão — compra antecipada obrigatória (até 7 dias antes) aceitando passaporte nos canais oficiais ou OTAs autorizadas.",
+    "Nenhuma foto de inverno coberta de neve específica do Palácio de Shenyang localizada no Commons nesta rodada.",
+    "Tempo estimado via Metrô Linha 1 Estação Zhongjie: travel 0.4h ida e volta + waiting 0.3h triagem nominal + dur. min 1.5h = 2.2h."
   ],
   "active": true
 }

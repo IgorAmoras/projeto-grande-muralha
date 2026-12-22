@@ -33,8 +33,8 @@
     "Jin Dynasty Bronze Mirror Exhibition"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.0567717,
+    "longitude": 121.7620097,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -43,9 +43,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.1,
+    "total": 2.6
   },
   "cost": {
     "currency": "CNY",
@@ -61,18 +61,18 @@
     ],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Em cartaz até 28/02/2027 segundo o município."
     ],
-    "best_time": null,
+    "best_time": "Fim de semana ou dia útil antes de 28/02/2027 (em cartaz 01/12/2026–28/02/2027; Huinan fica distante no sudeste de Pudong; checar passaporte físico na portaria)",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-010-01",
+      "type": "cover",
+      "author": "Lt2818",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%A6%E4%B8%9C%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%E6%B5%A6%E4%B8%9C%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada externa do Museu de História de Pudong em Huinan, sede da exposição de espelhos Jin.",
+      "caption_pt": "Museu de História de Pudong (Rua Wenshi, 18), que abriga a mostra emprestada de Jin Shangjing.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-010-02",
+      "type": "gallery",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Museum_of_China_Bronze_double_fish_mirror.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/National_Museum_of_China_Bronze_double_fish_mirror.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Espelho de bronze da dinastia Jin com relevo de dois peixes escavado em Acheng (antiga Jin Shangjing).",
+      "caption_pt": "Exemplar comparativo de espelho de bronze de peixe duplo da dinastia Jin oriundo da região de Acheng (Jin Shangjing).",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "SH-010-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20241025_Handled_Bronze_Mirror_with_Landscape_Patterns,_Jin_Dynasty.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/20241025_Handled_Bronze_Mirror_with_Landscape_Patterns%2C_Jin_Dynasty.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espelho de bronze com cabo e motivos paisagísticos da dinastia Jin.",
+      "caption_pt": "Tipologia Jin com relevo narrativo em liga de bronze (acervo museológico comparativo).",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "SH-010-04",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jin_Bronze_Mirror_(10129328835).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jin_Bronze_Mirror_%2810129328835%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Espelho de bronze gravado da dinastia Jin exposto em vitrine museológica.",
+      "caption_pt": "Detalhe de fundição e gravação de espelho Jin representativo da coleção.",
+      "season": "all",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Pudong History Museum showcases Jin Dynasty bronze mirrors_Art & Exhibitions",
@@ -118,6 +175,27 @@
       ],
       "source_type": "official",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OpenStreetMap · Wenshi Street, Huinan (Pudong History Museum, way/171251561)",
+      "url": "https://www.openstreetmap.org/way/171251561",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shanghai Municipal Government · Pudong History Museum Huinan address & open admission",
+      "url": "https://www.shanghai.gov.cn/",
+      "publisher": "Shanghai Municipal People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "visit.opening_hours"
+      ]
     }
   ],
   "research_status": "partial",
@@ -125,7 +203,10 @@
   "notes": [
     "Exposição temporária no segundo piso do 浦东历史博物馆, Wenshi Street 18, Huinan. Conferir documento de entrada e exceções do feriado.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "[Geolocalização] Rua Wenshi (18 Wenshi St, Huinan Town, Pudong — endereço do Pudong History Museum Q10908262) via OpenStreetMap way/171251561 (precisão em nível de via, WGS84).",
+    "[Janela 2027 & Acesso] Em cartaz de 01/12/2026 até 28/02/2027; entrada gratuita sem reserva para público geral, mediante portaria com passaporte físico original para estrangeiros.",
+    "[Tempo] Huinan fica no sudeste de Pudong (~2,0h ida e volta via Metrô Linha 16 até Estação Huinan desde o centro de Xangai); fila mínima (~0,1h). Total = 2,0 + 0,1 + 0,5 (mínimo) = 2,6h."
   ],
   "active": true
 }

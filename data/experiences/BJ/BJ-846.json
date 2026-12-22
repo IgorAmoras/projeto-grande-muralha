@@ -36,8 +36,8 @@
     "Tongzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.8829,
+    "longitude": 116.7085,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.15,
+    "total": 5.15
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-846-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Library_(20231231140621).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Beijing_Library_%2820231231140621%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada envidraçada de 16 metros e cobertura em ginkgo da Biblioteca Municipal de Pequim no inverno",
+      "caption_pt": "Biblioteca Municipal de Pequim em Tongzhou com fachada de vidro estrutural no inverno (dezembro de 2023).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-846-img-02",
+      "type": "gallery",
+      "author": "E2568",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Library_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Beijing_Library_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista externa diurna do complexo cultural da Biblioteca de Pequim",
+      "caption_pt": "Inserção urbana do edifício projetado pelo escritório Snøhetta no subcentro de Tongzhou.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-846-img-03",
+      "type": "gallery",
+      "author": "Air7538",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%9F%8E%E5%B8%82%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%86%85%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E5%8C%97%E4%BA%AC%E5%9F%8E%E5%B8%82%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%86%85%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio interno em terraços e pilares em forma de folhas de ginkgo na Biblioteca de Pequim",
+      "caption_pt": "Vale de leitura em terraços escalonados sob a floresta estrutural de pilares-ginkgo (fevereiro de 2024).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-846-img-04",
+      "type": "gallery",
+      "author": "HoweyYuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Intangible_Cultural_Heritage_Documents_Area_of_Beijing_Library.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Intangible_Cultural_Heritage_Documents_Area_of_Beijing_Library.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Área dedicada a documentos de patrimônio cultural imaterial na Biblioteca de Pequim",
+      "caption_pt": "Coleção especializada em patrimônio cultural imaterial no interior da biblioteca.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.clcn.net.cn/",
@@ -97,13 +154,35 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Beijing Library (Q105718285) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q105718285",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "北京城市图书馆内景.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%9F%8E%E5%B8%82%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%86%85%E6%99%AF.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Localizada no Parque Green Heart (Tongzhou, leste de Pequim). Acesso gratuito sem reserva para visitação geral (consulta profunda de acervo do depósito robótico no 1F pode exigir cadastro).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Estrangeiros admitidos gratuitamente apresentando passaporte físico no balcão/catraca de acesso. Acesso via Metrô Linha 6 até Dongxiayuan (Saída B) ou Linha 7 até Yunhexi + ônibus local / Didi em Tongzhou.",
+    "Tempo estimado (time_hours): travel=2.0h (ida e volta do centro ao subcentro de Tongzhou); waiting=0.15h; total=5.15h sobre recommended=3h."
   ],
   "active": true
 }

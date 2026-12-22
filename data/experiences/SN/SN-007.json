@@ -34,8 +34,8 @@
     "交大西迁博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.2476753,
+    "longitude": 108.9789725,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,14 +66,14 @@
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta entre 09:00 e 11:30 (evitar domingos, quando fecha, e sábados à tarde no intervalo 12:00–14:00; verificar aprovação prévia de ingresso no campus XJTU).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -125,13 +125,36 @@
         "description",
         "visit"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 西安交通大学兴庆校区 (relation/17568632 — campus contendo o Museu Xiqian)",
+      "url": "https://www.openstreetmap.org/relation/17568632",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "交大西迁博物馆官方参观办法（含寒暑假校园预约与周一至周六冬季开放时间）",
+      "url": "https://museum.xjtu.edu.cn/",
+      "publisher": "Universidade Jiaotong de Xi'an (XJTU)",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Visita livre sem marcação interna, mas visitantes externos devem solicitar ingresso no campus 兴庆校区 pelo WeChat 西安交通大学 > 参观交大 e aguardar aprovação. Confirmar passaporte e férias universitárias. Guia pago requer reserva e não atende aos sábados.",
-    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida."
+    "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
+    "PRECISÃO GEOGRÁFICA (nível de campus): sem pino dedicado ao edifício do museu no OSM/Wikidata, as coordenadas WGS84 (34.2476753, 108.9789725) ancoram-se no Campus Xingqing da XJTU (OSM relation/17568632), dentro do qual o museu se localiza.",
+    "Rejeições fotográficas GEM-04: descartadas fotos no Wikimedia Commons referentes a estande em feira de Hong Kong e histórico escolar sem relação arquitetônica/expositiva com o Museu Xiqian; ficha permanece com 0 fotos."
   ],
   "active": true
 }

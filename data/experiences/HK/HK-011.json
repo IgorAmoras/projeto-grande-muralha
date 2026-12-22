@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Explore as bancas e experimente uma refeição de rua em Kowloon.",
-  "description": "Mercado, comida de rua e vida noturna.",
-  "historical_context": null,
+  "description": "Mercado noturno tradicional ao longo da Temple Street em Yau Ma Tei e Jordan, entrecortado pelo pátio histórico do Templo Tin Hau de 1876 e cercado por cozinhas de rua e panelas de barro (claypot rice) em operação noturna.",
+  "historical_context": "Nascido nas décadas do pós-guerra como feira informal voltada a estivadores e trabalhadores noturnos ao redor do complexo religioso de Tin Hau em Yau Ma Tei, preservou a convivência entre comércio popular, adivinhos tradicionais e gastronomia cantonesa de rua.",
   "why_visit": "Explore as bancas e experimente uma refeição de rua em Kowloon.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Arco de entrada iluminado e fileira de barracas sob o cânion residencial da Temple Street",
+    "Complexo do Templo Tin Hau em Yau Ma Tei dividindo os dois trechos da rua (diurno)",
+    "Cozinhas de rua e casas de claypot rice no entorno da Rua Woosung e Ning Po Street"
+  ],
   "categories": [
     "markets",
     "food",
@@ -32,9 +36,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.0,
+    "recommended": 2.0,
+    "deep_dive": 3.0
   },
   "time_hours": {
     "travel": null,
@@ -43,26 +47,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Barracas e trecho de pedestres ativos diariamente ~14:00–00:00 (pico noturno 18:30–23:00); Templo Tin Hau 08:00–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Nos dias 06–09/02/2027 (Ano-Novo Chinês) vários restaurantes e barracas familiares reduzem expediente; nos demais dias funciona normalmente."
+    ],
+    "best_time": "Entre 19:00 e 22:00 para feira completa e jantar de rua.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 1,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +88,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt_pt": "Temple Street Night Market",
       "caption_pt": "Temple Street Night Market",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-011-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Hong_Kong_Temple_Street_night_market_IMG_4768.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Temple_Street_night_market_IMG_4768.JPG",
+      "author": "Deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Barracas iluminadas ao longo do corredor da Temple Street à noite",
+      "caption_pt": "Movimento de visitantes entre as barracas iluminadas do Temple Street Night Market em Kowloon (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-011-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Hong_Kong_Temple_Street_night_market_IMG_4771.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Temple_Street_night_market_IMG_4771.JPG",
+      "author": "Deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Interior da galeria de barracas e mercadorias na Temple Street",
+      "caption_pt": "Comércio noturno e iluminação das tendas estendidas pela Temple Street (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-011-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Hong_Kong_Temple_Street_night_market_IMG_4776.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Temple_Street_night_market_IMG_4776.JPG",
+      "author": "Deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista do calçadão comercial e edifícios residenciais da Temple Street",
+      "caption_pt": "Relação entre as tendas térreas do mercado noturno e os edifícios de Yau Ma Tei acima delas (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -107,10 +155,33 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Temple Street Night Market — Hong Kong Tourism Board",
+      "url": "https://www.discoverhongkong.com",
+      "publisher": "HKTB",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Acesso gratuito às ruas; refeições de rua e panelas de barro (claypot rice) na área custam tipicamente entre HK$ 50 e HK$ 150 por pessoa."
+  ],
   "active": true
 }

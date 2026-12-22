@@ -37,8 +37,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.25663333,
+    "longitude": 121.48785,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.05,
+    "total": 2.15
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-810-img-01",
+      "type": "cover",
+      "author": "Supanut Arunoprayote",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1933_Old_Millfun_20251127.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/1933_Old_Millfun_20251127.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada geométrica Art Déco em concreto armado de 1933 Old Millfun em Hongkou",
+      "caption_pt": "Antigo Matadouro Municipal da Concessão Internacional (1933) preservado em Hongkou (novembro de 2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-810-img-02",
+      "type": "gallery",
+      "author": "Legolas1024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1933%C2%B7%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%85%B1%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%AE%B0%E7%89%B2%E5%9C%BA%C2%B7%E4%B8%8A%E6%B5%B7%E8%99%B9%E5%8F%A3%C2%B7%EF%BC%88%E6%AD%A3%E9%9D%A2%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/1933%C2%B7%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%85%B1%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%AE%B0%E7%89%B2%E5%9C%BA%C2%B7%E4%B8%8A%E6%B5%B7%E8%99%B9%E5%8F%A3%C2%B7%EF%BC%88%E6%AD%A3%E9%9D%A2%E4%BF%AF%E6%8B%8D%EF%BC%89.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista elevada do edifício quadrado de 1933 Old Millfun junto ao canal de Hongkou",
+      "caption_pt": "Volume estrutural em concreto projetado por Balfours em dezembro de 2017.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-810-img-03",
+      "type": "gallery",
+      "author": "Chainwit.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_1933_Old_Millfun_(Old_Slaughterhouse)_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2024-Apr_Shanghai_1933_Old_Millfun_%28Old_Slaughterhouse%29_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada iluminada à noite de 1933 Old Millfun",
+      "caption_pt": "Iluminação noturna das grelhas de ventilação Art Déco de 1933 Old Millfun.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-810-img-04",
+      "type": "gallery",
+      "author": "Chainwit.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_1933_Old_Millfun_(Old_Slaughterhouse)_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_10.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/2024-Apr_Shanghai_1933_Old_Millfun_%28Old_Slaughterhouse%29_1933%E8%80%81%E5%9C%BA%E5%9D%8A_-_img_10.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Labirinto de passarelas aéreas de concreto e pilares cogumelo dentro de 1933 Old Millfun",
+      "caption_pt": "Passarelas entrecruzadas e pilares em capitel cogumelo concebidos para fluxos industriais separados.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/1933_Old_Millfun",
@@ -96,6 +153,16 @@
         "historical_context",
         "cost"
       ]
+    },
+    {
+      "title": "1933 Old Millfun (Q11056843) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11056843",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +171,9 @@
     "Endereço: 611 Liyang Road, distrito de Hongkou (虹口区溧阳路611号). Metrô Linhas 4 ou 10 até Hailun Road (海伦路站, saída 2), cerca de 15 minutos a pé.",
     "Entrada gratuita no átrio e passarelas públicas; microteatros e exposições temporárias cobram ingresso próprio.",
     "Nota conceitual: não classificado como brutalism por datar de 1933 (arquitetura industrial/art déco em concreto armado anterior ao movimento brutalista pós-guerra), embora dialogue fortemente com a estética do concreto aparente.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Entrada gratuita e livre pelo acesso da Rua Shajing (Metrô Linha 4/10 Hailun Rd), sem necessidade de reserva.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 4/10 Hailun Rd); waiting=0.05h; total=2.15h sobre recommended=1.5h."
   ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.8822,
+    "longitude": 116.4066,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.25,
+    "total": 4.45
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-851-img-01",
+      "type": "cover",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_20160323_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Temple_of_Heaven_20160323_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão de Oração pelas Boas Colheitas (Qiniandian) no Templo do Céu",
+      "caption_pt": "Qiniandian: rotunda circular de três telhados em cobalto erguida sobre três terraços concêntricos de mármore.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-851-img-02",
+      "type": "gallery",
+      "author": "Immanuelle",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Altar_of_Heaven.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Altar_of_Heaven.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Altar Circular (Huanqiu) em mármore branco organizado em múltiplos de nove",
+      "caption_pt": "Geometria cosmológica em múltiplos de nove no Altar Circular (Huanqiu).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-851-img-03",
+      "type": "gallery",
+      "author": "Fumikas Sagisavas",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snow_of_the_Temple_of_Heaven_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Snow_of_the_Temple_of_Heaven_Park.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Ciprestes centenários e alamedas do Parque do Templo do Céu sob neve em fevereiro",
+      "caption_pt": "Bosque de ciprestes coberto de neve no Templo do Céu (13 de fevereiro de 2022).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-851-img-04",
+      "type": "gallery",
+      "author": "·˙·ChinaUli2010·.·",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%C2%B7%CB%99%C2%B7ChinaUli2010%C2%B7.%C2%B7_Beijing_-_Snow_at_the_Temple_of_Heaven_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%C2%B7%CB%99%C2%B7ChinaUli2010%C2%B7.%C2%B7_Beijing_-_Snow_at_the_Temple_of_Heaven_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Coberturas e muralhas nevadas do complexo do Templo do Céu no inverno",
+      "caption_pt": "Atmosfera de janeiro no eixo cerimonial do Templo do Céu sob neve.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -98,13 +155,35 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Temple of Heaven (Q125445) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q125445",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Snow of the Temple of Heaven Park.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Snow_of_the_Temple_of_Heaven_Park.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 5 Estação Tiantan East Gate (天坛东门站). Compra presencial com passaporte ou via WeChat 天坛公园官方预约服务.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Na baixa temporada de inverno (nov–mar), o ingresso do parque custa 10 CNY e o combinado completo 28 CNY; notar que monumentos internos como o Qiniandian costumam fechar às segundas-feiras (o parque abre normalmente). Metrô Linha 5 Tiantandongmen.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 5); waiting=0.25h; total=4.45h sobre recommended=3.5h."
   ],
   "active": true
 }

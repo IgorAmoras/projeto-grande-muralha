@@ -36,8 +36,8 @@
     "Lujiazui"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2355,
+    "longitude": 121.5014,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.4,
+    "total": 1.9
   },
   "cost": {
     "currency": "CNY",
@@ -62,7 +62,7 @@
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; em dias de neblina baixa de fevereiro em Xangai a vista externa fica parcialmente imersa em nuvens."
     ],
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,37 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Shanghai Tower (Q18547)",
+      "url": "https://www.wikidata.org/wiki/Q18547",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Duoyun Books Shanghai Tower booking via WeChat Century Duoyun",
+      "url": "https://sh.bendibao.com/",
+      "publisher": "Shanghai Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.foreign_visitor_access",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Livrarias & Vida Intelectual (G3-B019). NÃO há agendamento presencial na porta; confirmar se o sistema '世纪朵云' aceita número de celular estrangeiro/hotel."
+    "Campanha Livrarias & Vida Intelectual (G3-B019). NÃO há agendamento presencial na porta; confirmar se o sistema '世纪朵云' aceita número de celular estrangeiro/hotel.",
+    "[Geolocalização] Torre Shanghai Tower (52º andar) em Lujiazui via Wikidata Q18547 (WGS84).",
+    "[Estrangeiros/Reserva] Confirmado 'allowed': o mini-programa oficial no WeChat ('世纪朵云' -> '我的朵云' -> '朵云门店' -> '门店预约' -> '朵云书院旗舰店') aceita seleção de passaporte (junto a número de 11 dígitos) com até 7 dias de antecedência. Chegar pela Porta 2 Sul da torre portando o passaporte físico original para validação e subida de elevador ao 52º andar.",
+    "[Fotografia] Sem fotos verificadas da unidade flagship do 52º andar na Wikimedia Commons (resultados para '朵云' referem-se à filial de Fudan).",
+    "[Tempo] Deslocamento de ~0,5h ida e volta em metrô até Lujiazui (Linha 2/14) desde o centro; fila de elevador dedicado, segurança e conferência de QR/passaporte somam ~0,4h. Total = 0,5 + 0,4 + 1,0 (mínimo) = 1,9h."
   ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.818108,
+    "longitude": 87.580621,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,14 +69,14 @@
     "seasonality": [
       "Inverno muito frio em Ürümqi em fevereiro, mas o museu é climatizado e tem movimento bem menor do que no verão."
     ],
-    "best_time": "Terça a sexta na abertura (10h).",
-    "availability": "unverified",
+    "best_time": "Chegar logo na abertura matinal (~10h30 no inverno de Urumqi); estrangeiros sem reserva no WeChat devem ligar para +86-991-4536436 ou 4552826 para agendamento com passaporte",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XJ-810-01",
+      "type": "cover",
+      "author": "Gpwitteveen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xinjiang_Museum_front_view_in_Urumqi_in_June_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Xinjiang_Museum_front_view_in_Urumqi_in_June_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada frontal e cúpula do Museu da Região Autônoma Uigur de Xinjiang em Urumqi",
+      "caption_pt": "Sede institucional abrigando múmias da bacia do Tarim, têxteis da Rota da Seda e documentos de Turpan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-810-02",
+      "type": "gallery",
+      "author": "Baomi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xinjiang_museum_2015.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Xinjiang_museum_2015.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo central de entrada e pátio frontal do Museu de Xinjiang",
+      "caption_pt": "Acesso do visitante na avenida Xibei em Urumqi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-810-03",
+      "type": "gallery",
+      "author": "Dan Lundberg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beauty_of_Loulan,_Xinjiang_Uyghur_Autonomous_Region_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Beauty_of_Loulan%2C_Xinjiang_Uyghur_Autonomous_Region_Museum.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Múmia preservada da 'Bela de Loulan' na galeria arqueológica de Xinjiang",
+      "caption_pt": "Espécime antropológico dessecado naturalmente no deserto de Lop Nor há ~3.800 anos",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-810-04",
+      "type": "gallery",
+      "author": "Hiroooooo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reproduced_Murals_in_217_Astana_Cemetery.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Reproduced_Murals_in_217_Astana_Cemetery.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Reconstituição expositiva de murais funerários do cemitério de Astana em exibição em Urumqi",
+      "caption_pt": "Documentação pictórica da administração Tang nas fronteiras ocidentais da China",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-810-05",
+      "type": "gallery",
+      "author": "Gpwitteveen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Uyghur_display_room_(13_ethnicities_of_the_X.U.A.R.)_at_the_Xinjiang_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Uyghur_display_room_%2813_ethnicities_of_the_X.U.A.R.%29_at_the_Xinjiang_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala etnográfica dedicada às culturas da Bacia do Tarim e Dzungaria no Museu de Xinjiang",
+      "caption_pt": "Exposição comparativa de vestimentas, música e arquitetura doméstica regional",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Xinjiang_Regional_Museum",
@@ -108,6 +179,16 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata — Xinjiang Uyghur Autonomous Region Museum Q4306190",
+      "url": "https://www.wikidata.org/wiki/Q4306190",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -115,7 +196,8 @@
   "notes": [
     "Endereço: 581 Xibei Road, distrito de Saybagh, Ürümqi (沙依巴克区西北路581号). Entrada gratuita mediante reserva obrigatória de 1 a 7 dias antes pelo WeChat 新疆维吾尔自治区博物馆; levar passaporte original e verificar atendimento no guichê manual para estrangeiros.",
     "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
-    "Dimensão B4 (2026-12-21): Reserva gratuita 1–7 dias antes via WeChat '新疆维吾尔自治区博物馆'; caso o formulário rejeite passaporte estrangeiro, contatar previamente 0991-4536436 / 4552826 para registro no balcão físico com passaporte."
+    "Dimensão B4 (2026-12-21): Reserva gratuita 1–7 dias antes via WeChat '新疆维吾尔自治区博物馆'; caso o formulário rejeite passaporte estrangeiro, contatar previamente 0991-4536436 / 4552826 para registro no balcão físico com passaporte.",
+    "Coordenada WGS84: edifício do Museu de Xinjiang no Wikidata Q4306190 (43.818108, 87.580621)."
   ],
   "active": true
 }

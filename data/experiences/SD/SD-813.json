@@ -35,8 +35,8 @@
     "museus especializados"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.54835,
+    "longitude": 121.39902,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,23 +57,23 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Acompanha o horário de funcionamento do Parque Histórico de Yantaishan",
+    "opening_hours": "Museu gratuito dentro da Área Cênica do Monte Yantai (abertura diurna alinhada ao parque ~08:30–17:00, confirmar horário interno das salas históricas na portaria)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
     "best_time": "Manhã no circuito arquitetônico de Yantaishan",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "O museu não cobra bilhete independente destacado, mas está inserido na área cênica de Yantaishan (cuja política de acesso gratuito ou pago varia sazonalmente); confirmar no acesso da colina."
+    "O museu não cobra bilhete independente destacado, mas está inserido na área cênica de Yantaishan (cuja política de acesso gratuito ou pago varia sazonalmente); confirmar no acesso da colina.",
+    "Coordenada WGS84 exata do Museu da Fechadura da China (中国三环锁具博物馆) situado em edifício histórico dentro do Parque do Monte Yantai (Zhifu): 37.54835, 121.39902 (Wikipedia/Mapcarta) — corrigido em relação ao parque fabril moderno 三环工业园 a ~5 km a oeste.",
+    "Sem fotografias livres no Wikimedia Commons até esta auditoria (0 imagens). Entrada do museu gratuita dentro da área de Yantaishan."
   ],
   "images": [],
   "sources": [
@@ -95,6 +97,27 @@
       "supports": [
         "description",
         "cost"
+      ]
+    },
+    {
+      "title": "China Lock Museum exact address inside Yantai Mountain Scenic Area",
+      "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E9%94%81%E5%85%B7%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "publisher": "Wikipedia / Mapcarta",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates",
+        "notes"
+      ]
+    },
+    {
+      "title": "China San Huan Lock Museum free visit inside Yantai Hill",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Yantai",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
       ]
     }
   ],

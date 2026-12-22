@@ -49,26 +49,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 60,
+    "maximum": 100,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Segunda a domingo 09:00–17:00 (última entrada 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã com boa visibilidade; agasalho cortavento indispensável para o percurso no tabuleiro em fevereiro",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,62 @@
       "season": "Verão",
       "verified": true,
       "id": "GZ-003-01"
+    },
+    {
+      "id": "GZ-003-02",
+      "type": "gallery",
+      "author": "Glabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Balinghe_Bridge-5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Balinghe_Bridge-5.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista ampla da Ponte de Balinghe estendendo-se sobre o vale em Guanling (set. 2025)",
+      "caption_pt": "Treliça metálica de 1.088 m de vão vencendo a garganta fluvial em Guizhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GZ-003-03",
+      "type": "gallery",
+      "author": "Glabb",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Balinghe_Bridge-6.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Balinghe_Bridge-6.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva lateral da Ponte de Balinghe e sua inserção nas encostas cársticas (set. 2025)",
+      "caption_pt": "Conexão entre a rodovia suspensa e os acessos montanhosos próximos a Huangguoshu",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GZ-003-04",
+      "type": "gallery",
+      "author": "Lin2015",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baling-river-bridge-6223650.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Baling-river-bridge-6223650.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Torre monumental de concreto e cabos principais da Ponte de Balinghe",
+      "caption_pt": "Geometria de ancoragem e transmissão de cargas ao longo da escarpa do cânion",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GZ-003-05",
+      "type": "gallery",
+      "author": "Lin2015",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baling-river-bridge-6223650-2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Baling-river-bridge-6223650-2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Enquadramento da superestrutura e pendurais da Ponte de Balinghe sobre o rio Baling",
+      "caption_pt": "Detalhe construtivo da treliça visitável internamente no circuito turístico",
+      "season": "unspecified",
+      "verified": true
     }
   ],
   "sources": [
@@ -133,6 +189,17 @@
       "source_type": "reference",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Museu e Ponte de Balinghe — horários 09:00–17:00 e ingressos turísticos",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Guizhou",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

@@ -36,8 +36,8 @@
     "forense"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.20035,
+    "longitude": 121.46379,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-853-01",
+      "type": "cover",
+      "author": "DukeAnt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_of_Public_Security.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Shanghai_Museum_of_Public_Security.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal do Museu de Polícia de Xangai na Rua Ruijin Sul, 518.",
+      "caption_pt": "Sede do Museu de Segurança Pública (Polícia) de Xangai em Xuhui.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-853-02",
+      "type": "gallery",
+      "author": "DukeAnt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%AE%89%E5%8D%9A%E7%89%A9%E9%A6%86%E9%A6%86%E8%97%8F%E2%80%94%E2%80%94%E5%8F%B0%E6%B9%BE%E5%9B%BD%E6%B0%91%E5%85%9A%E7%89%B9%E5%8A%A1%E6%8A%95%E6%94%BE%E7%9A%84%E5%8F%8D%E5%8A%A8%E5%AE%A3%E4%BC%A0%E5%93%81.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E4%B8%8A%E6%B5%B7%E5%85%AC%E5%AE%89%E5%8D%9A%E7%89%A9%E9%A6%86%E9%A6%86%E8%97%8F%E2%80%94%E2%80%94%E5%8F%B0%E6%B9%BE%E5%9B%BD%E6%B0%91%E5%85%9A%E7%89%B9%E5%8A%A1%E6%8A%95%E6%94%BE%E7%9A%84%E5%8F%8D%E5%8A%A8%E5%AE%A3%E4%BC%A0%E5%93%81.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Peças históricas de arquivos políticos em vitrine do Museu de Polícia de Xangai.",
+      "caption_pt": "Acervo documental sobre policiamento municipal, concessões e transição pós-1949.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xuhui.gov.cn/",
@@ -97,12 +126,25 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata · Shanghai Museum of Public Security (Q10867747)",
+      "url": "https://www.wikidata.org/wiki/Q10867747",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia do Poder & Museus Especializados (G3-B029)."
+    "Campanha Arqueologia do Poder & Museus Especializados (G3-B029).",
+    "[Geolocalização] Ponto exato do Museu de Segurança Pública de Xangai (518 Ruijin South Rd) via Wikidata Q10867747 (WGS84).",
+    "[Estrangeiros] Passaporte físico original obrigatório na portaria/recepção para registro presencial gratuito.",
+    "[Tempo] Deslocamento de ~0,5h ida e volta via Metrô Linha 4/9 (Estação Luban Rd ou Dapuqiao); registro de passaporte na portaria ~0,2h. Total = 0,5 + 0,2 + 1,5 (mínimo) = 2,2h."
   ],
   "active": true
 }

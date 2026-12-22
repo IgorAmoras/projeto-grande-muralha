@@ -35,8 +35,8 @@
     "泉州海外交通史博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.912927777777778,
+    "longitude": 118.60694166666667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,28 +51,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo: 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil entre terça e sexta com reserva prévia no WeChat '泉州海外交通史博物馆'",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +95,62 @@
       "alt_pt": "Navio Song no pavilhão do templo Kaiyuan em montagem histórica",
       "caption_pt": "Navio Song no pavilhão do templo Kaiyuan em montagem histórica · 29/12/2006",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "FJ-001-02",
+      "type": "gallery",
+      "author": "Iswzo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quanzhou_Maritime_Museum_Front_View.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Quanzhou_Maritime_Museum_Front_View.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada frontal do Museu Marítimo de Quanzhou (Museu de Relações Ultramarinas)",
+      "caption_pt": "Edifício principal do museu em Fengze, Quanzhou, dedicado à Rota Marítima da Seda",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "FJ-001-03",
+      "type": "gallery",
+      "author": "Iswzo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quanzhou_Maritime_Museum_Entrance_View.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Quanzhou_Maritime_Museum_Entrance_View.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada monumental do Museu Marítimo de Quanzhou",
+      "caption_pt": "Acesso público ao complexo museológico junto à Rua Donghu",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "FJ-001-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Outside_Quanzhou_Overseas_Relations_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Outside_Quanzhou_Overseas_Relations_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio externo e arquitetura tradicional reinterpretada do Museu Marítimo",
+      "caption_pt": "Conjunto arquitetônico externo do Museu de História das Comunicações Ultramarinas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "FJ-001-05",
+      "type": "gallery",
+      "author": "jonjanego",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Boat_in_Quanzhou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ancient_Boat_in_Quanzhou.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Maquete histórica de embarcação oceânica no Museu Marítimo de Quanzhou",
+      "caption_pt": "Reconstituição detalhada de arquitetura naval chinesa da era Song–Yuan",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -129,6 +187,16 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Quanzhou Maritime Museum — Wikidata Q17163836",
+      "url": "https://www.wikidata.org/wiki/Q17163836",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -136,7 +204,8 @@
   "notes": [
     "A duração soma visitas às duas sedes e exclui o trajeto entre elas. Confirmar separadamente horários, reserva e exibição do navio. Em 2026 houve alteração do calendário lunar, sem extrapolação para 2027.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata (Wikidata Q17163836). Entrada gratuita com reserva prévia real; preservada cobertura do casco Song original (-01) e adicionadas 4 fotos 100% disjuntas de FJ-818."
   ],
   "active": true
 }

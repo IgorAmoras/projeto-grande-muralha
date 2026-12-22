@@ -35,8 +35,8 @@
     "Hangzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.3180424,
+    "longitude": 120.1332909,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "winter_good"
     ],
     "best_time": "Manhã ou tarde no bloco Qiaoxi junto à Ponte Gongchen",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,9 +84,67 @@
     "seasonal_value": null
   },
   "notes": [
-    "Fica lado a lado com o Museu das Facas, Tesouras e Espadas e o Museu do Leque no mesmo conjunto de antigos armazéns de Qiaoxi."
+    "Fica lado a lado com o Museu das Facas, Tesouras e Espadas e o Museu do Leque no mesmo conjunto de antigos armazéns de Qiaoxi.",
+    "Galeria fotográfica mantida 100% disjunta de ZJ-819 (Museus das Facas/Tesouras e do Leque)."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-818-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Hangzhou_Arts_and_Crafts_Museum_02_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hangzhou_Arts_and_Crafts_Museum_02_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo galpão têxtil à beira do Grande Canal em Qiaoxi que sedia o Museu do Guarda-Chuva",
+      "caption_pt": "Complexo histórico reconvertido de Qiaoxi junto à Ponte Gongchen em Hangzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-818-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Oiled_Paper_Umbrella_of_Yingyang%2C_Yunnan_Province_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oiled_Paper_Umbrella_of_Yingyang,_Yunnan_Province_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Guarda-chuva artesanal em papel oleado de Tengchong exposto no museu",
+      "caption_pt": "Exemplar de armação de bambu e papel impermeabilizado com óleo de tungue no acervo nacional (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-818-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Oiled_Paper_Umbrella_of_Fuzhou_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oiled_Paper_Umbrella_of_Fuzhou_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Guarda-chuva tradicional pintado de Fuzhou nas vitrines em Hangzhou",
+      "caption_pt": "Produção clássica de guarda-chuvas de papel oleado de Fujian exibida em Hangzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-818-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Traditional_Japanese_Umbrella_2013-07.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Traditional_Japanese_Umbrella_2013-07.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Exemplar comparativo de wagasa japonesa em bambu e papel encerado",
+      "caption_pt": "Galeria comparativa internacional sobre engenharia de articulação e varetas em guarda-chuvas (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://hz.bendibao.com/",
@@ -98,6 +156,26 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 中国伞博物馆 (way/457632685)",
+      "url": "https://www.openstreetmap.org/way/457632685",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

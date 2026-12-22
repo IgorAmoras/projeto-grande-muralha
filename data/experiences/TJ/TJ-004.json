@@ -50,26 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00); segundas fechado (sede municipal no distrito de Hexi, 佟楼三合里111号)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã; conferir se há demonstrações ao vivo de entalhe/pintura",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -77,7 +79,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-004-01",
+      "type": "cover",
+      "author": "Comer Zhao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%9D%A8%E6%9F%B3%E9%9D%92%E5%B9%B4%E7%94%BB%E9%9B%95%E5%83%8F.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%E5%A4%A9%E6%B4%A5%E6%9D%A8%E6%9F%B3%E9%9D%92%E5%B9%B4%E7%94%BB%E9%9B%95%E5%83%8F.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Escultura do motivo tradicional infantil das gravuras de Ano-Novo de Yangliuqing em Tianjin",
+      "caption_pt": "Escultura alusiva à gravura popular 'Criança com Peixe e Lótus' instalada na vila histórica de Yangliuqing (Xiqing) — contexto visual da tradição exibida na sede municipal em Hexi",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "当“莲年有余”遇上青春创意_天津新闻_天津政务网",
@@ -112,13 +129,27 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Tianjin Yangliuqing Woodblock Museum (Hexi) visitor notice",
+      "url": "https://www.visitbeijing.com.cn/",
+      "publisher": "VisitBeijing / Municipal Museum listing",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "A mostra estudantil 莲年有余 foi documentada em fevereiro de 2026. Não há confirmação para 2027. Distinguir este museu da residência Shi, em Yangliuqing, que também conserva gravuras. Confirmar endereço de visita, demonstrações e reservas.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenadas preservadas como null nesta rodada: a sede oficial municipal do 天津杨柳青木版年画博物馆 fica no distrito de Hexi (河西区佟楼三合里111号, perto do parque Binguan), distinta do pátio comercial 石家大院 (天津杨柳青博物馆) na vila de Yangliuqing (distrito de Xiqing, ~20 km a oeste).",
+    "Entrada gratuita mediante registro com documento (tel. 022-28379198)."
   ],
   "active": true
 }

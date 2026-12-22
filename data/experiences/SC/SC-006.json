@@ -32,14 +32,14 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.0,
+    "recommended": 3.0,
+    "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -55,14 +55,14 @@
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã tranquila (09:00) em dia útil, conectando o eixo literário-museológico de Huanhuaxi com o Museu de Sichuan (SC-004) e o Brocado de Shu (SC-007).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,48 @@
       "alt_pt": "Cabana de Du Fu",
       "caption_pt": "Cabana de Du Fu",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-006-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22Thatched_Cottage%22_Screen,_Dufu_Park,_Chengdu_(9964170224).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%22Thatched_Cottage%22_Screen%2C_Dufu_Park%2C_Chengdu_%289964170224%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Biombo memorial 'Thatched Cottage' no Parque da Cabana de Du Fu",
+      "caption_pt": "Marco clássico do sítio onde o poeta Tang Du Fu viveu quatro anos em exílio durante a Rebelião de An Lushan.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-006-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_Sichuan_China_Du-Fu-Thatched-Cottage-Park-01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Chengdu_Sichuan_China_Du-Fu-Thatched-Cottage-Park-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Paineis de madeira e bambu com caligrafia poética de Du Fu",
+      "caption_pt": "Exposição de poemas do período de Chengdu ao longo dos jardins sombreados por bambuzais.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-006-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_1991_Dufu_Park_Thatched_Cottage_Site_(10564873923).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chengdu_1991_Dufu_Park_Thatched_Cottage_Site_%2810564873923%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Registro histórico de 1991 da área de escavação/reconstrução da Cabana de Du Fu",
+      "caption_pt": "Fotografia histórica em slide digitalizado de 13/07/1991 (antes das amplas reconstruções recentes do complexo).",
+      "season": "Verão",
       "verified": true
     }
   ],
@@ -119,12 +161,34 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata Q4390891 — Du Fu Thatched Cottage",
+      "url": "https://www.wikidata.org/wiki/Q4390891",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Du Fu Thatched Cottage",
+      "url": "https://commons.wikimedia.org/wiki/Category:Du_Fu_Thatched_Cottage",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Dimensão B5 (2026-12-21): Tarifa adulta 50 CNY; visitantes estrangeiros sem facilidade de app chinês podem comprar presencialmente no guichê manual com passaporte original."
+    "Dimensão B5 (2026-12-21): Tarifa adulta 50 CNY; visitantes estrangeiros sem facilidade de app chinês podem comprar presencialmente no guichê manual com passaporte original.",
+    "Imagem SC-006-04 é registro histórico de 1991 do sítio da cabana, mantida com identificação cronológica explícita.",
+    "Tempo estimado no eixo Huanhuaxi/Caotang: travel 0.5h ida e volta (Metrô Linha 4 Caotang North Rd) + waiting 0.25h guichê manual + dur. min 2.0h = 2.75h."
   ],
   "active": true
 }

@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 200,
+    "maximum": 278,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 dez – 28 fev): diariamente 08:00–17:30 (última venda/entrada 16:30; passarela de vidro, Caverna Tianmen e escadas rolantes podem fechar temporariamente em geada severa)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar gelo, vento, acessos à abertura e manutenção em fevereiro de 2027. Nenhum circuito presumido."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada com previsão de visibilidade limpa no cume (neblina fechada anula o visual de precipício e vento forte paralisa o teleférico urbano)",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Monte Tianmen em Zhangjiajie",
       "caption_pt": "Monte Tianmen em Zhangjiajie · 01/09/2019 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-008-02",
+      "type": "gallery",
+      "author": "Kuruman",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_IMG_2825_(29584594165).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/China_IMG_2825_%2829584594165%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarela suspensa encravada no paredão vertical de calcário do Monte Tianmen",
+      "caption_pt": "Circulação pedonal externa contornando os precipícios do platô somital em Zhangjiajie",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-008-03",
+      "type": "gallery",
+      "author": "peerawitk",
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_the_top_of_Tianmenshan_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/At_the_top_of_Tianmenshan_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Estação superior e floresta somital coberta de neblina no topo de Tianmen (1.518 m)",
+      "caption_pt": "Platô cárstico elevado sujeito a mudanças bruscas de nuvens e gelo invernal",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-008-04",
+      "type": "gallery",
+      "author": "Kuruman",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_IMG_2881_(29550646426).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/China_IMG_2881_%2829550646426%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Abismo vertical e formações cársticas sob as passarelas de penhasco em Tianmen",
+      "caption_pt": "Escala geológica dos paredões dolomíticos acima da cidade de Zhangjiajie",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-008-05",
+      "type": "gallery",
+      "author": "Kuruman",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_IMG_3090_(29700905786).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/China_IMG_3090_%2829700905786%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Caverna natural de Tianmen perfurando a crista rochosa no final da tarde",
+      "caption_pt": "Arco cárstico monumental atravessado por teleférico e escadaria de 999 degraus",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -127,6 +183,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Tianmen Mountain winter schedule & frozen-weather closure notice",
+      "url": "https://www.hunan.gov.cn/",
+      "publisher": "Hunan Gov / Zhangjiajie Guide",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

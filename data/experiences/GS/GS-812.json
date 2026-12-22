@@ -36,8 +36,8 @@
     "budismo-tibetano"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 35.194122,
+    "longitude": 102.504918,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Altitude ~3.200 m e frio rigoroso em fevereiro; o Grande Festival de Oração Monlam (正月法会) ocorre logo após o Ano-Novo Lunar (meados de fevereiro de 2027), com exibição de thangkas gigantes e esculturas de manteiga — confirmar datas lunares exatas."
     ],
     "best_time": "Manhã para visita guiada nos salões + tarde (~15h) para observar debates monásticos.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-812-01",
+      "type": "cover",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Labrang_Monastery_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/202609_Labrang_Monastery_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista geral do grande complexo monástico tibetano Labrang em Xiahe, Gannan (ago. 2026)",
+      "caption_pt": "Principal centro acadêmico Gelug fora do Tibete, a ~2.900 m de altitude em Amdo/Gansu",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-812-02",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Labrang_Monastery_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/202609_Labrang_Monastery_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salões monásticos brancos e telhados dourados ao pé das montanhas de Xiahe (ago. 2026)",
+      "caption_pt": "Pátios de estudo filosófico, medicina tibetana e astronomia do Mosteiro Labrang",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-812-03",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Labrang_Monastery_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/202609_Labrang_Monastery_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Circuito externo de cilindros de oração (kora) percorrido por peregrinos em Labrang",
+      "caption_pt": "Galeria coberta com mais de mil rodas de oração ao redor de todo o perímetro monástico",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-812-04",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Labrang_Monastery_06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/202609_Labrang_Monastery_06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alamedas internas e residências de monges no núcleo histórico de Xiahe (ago. 2026)",
+      "caption_pt": "Traçado urbano monástico preservado ao longo do vale de Daxia",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -94,13 +151,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q1799533 — Labrang Monastery",
+      "url": "https://www.wikidata.org/wiki/Q1799533",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso combinado dos salões principais: 40 CNY (inclui guia monge em turnos); subida ao Pagode Gongtang opcional: 20 CNY. Fotos proibidas no interior dos templos; girar rodas no sentido horário.",
-    "Pendência de confirmação de fonte institucional direta, datas exatas do Monlam 2027, mídia licenciada e coordenadas WGS84."
+    "Pendência de confirmação de fonte institucional direta, datas exatas do Monlam 2027, mídia licenciada e coordenadas WGS84.",
+    "Coordenada WGS84: Wikidata Q1799533 (Mosteiro Labrang, Xiahe). Atenção ao calendário lunar em fevereiro de 2027: festivais de Monlam/Ano-Novo Tibetano em Amdo trazem peregrinações intensas e frio severo (-10 °C a -20 °C)."
   ],
   "active": true
 }

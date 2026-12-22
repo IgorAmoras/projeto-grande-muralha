@@ -36,8 +36,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.65115,
+    "longitude": 91.09728,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Inverno (fev): museu gratuito, mas TODA entrada de estrangeiro na Região Autônoma do Tibete exige Permissão de Viagem ao Tibete (TTP) via agência local autorizada e guia acompanhante."
     ],
     "best_time": "Manhã após aclimatação em Lhasa (~3.650 m)",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-813-01",
+      "type": "cover",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceramics_Gallery,_Tibet_Museum,_Lhasa.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Ceramics_Gallery%2C_Tibet_Museum%2C_Lhasa.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Galeria de cerâmicas históricas no Museu do Tibete em Lhasa (acervo exibido em jul. 2015)",
+      "caption_pt": "Peças preservadas das coleções arqueológicas e etnográficas centrais do planalto",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-813-02",
+      "type": "gallery",
+      "author": "Hiroki Ogawa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tibet_Museum_Lhasa_Tibet_China_%E8%A5%BF%E8%97%8F_%E6%8B%89%E8%90%A8_%E8%A5%BF%E8%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Tibet_Museum_Lhasa_Tibet_China_%E8%A5%BF%E8%97%8F_%E6%8B%89%E8%90%A8_%E8%A5%BF%E8%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Registro histórico de novembro de 2014 da antiga fachada do Museu do Tibete em Lhasa",
+      "caption_pt": "Foto de 2014 anterior à reconstrução integral que deu origem à nova sede reaberta em 2022",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-813-03",
+      "type": "gallery",
+      "author": "Gongfu King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tibet_Museum1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Tibet_Museum1.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Entrada da sede anterior do Museu do Tibete em fevereiro (fev. 2010)",
+      "caption_pt": "Registro histórico em fevereiro do pátio museológico próximo ao Norbulingka antes da reforma",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-813-04",
+      "type": "gallery",
+      "author": "Gongfu King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tibet_Museum3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Tibet_Museum3.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pátio e galerias externas da antiga estrutura do Museu do Tibete (fev. 2010)",
+      "caption_pt": "Contexto arquitetônico pré-2022 na cidade de Lhasa",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-813-05",
+      "type": "gallery",
+      "author": "Chen Zhi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengguan,_Lhasa,_Tibet,_China_-_panoramio_(104).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Chengguan%2C_Lhasa%2C_Tibet%2C_China_-_panoramio_%28104%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Conjunto histórico pré-reforma do Museu do Tibete junto ao parque Norbulingka (out. 2013)",
+      "caption_pt": "Localização permanente do museu em Chengguan antes da ampliação contemporânea",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.tibetmuseum.com.cn/",
@@ -96,12 +167,23 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata — Tibet Museum Q1139682",
+      "url": "https://www.wikidata.org/wiki/Q1139682",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Regional (G3-B022). Marcado 'restricted' no nível regional porque estrangeiros não podem entrar livremente em Lhasa sem Tibet Travel Permit (TTP) e agência; dentro de Lhasa o museu aceita passaporte no guichê da Portaria Norte."
+    "Campanha Expansão Regional (G3-B022). Marcado 'restricted' no nível regional porque estrangeiros não podem entrar livremente em Lhasa sem Tibet Travel Permit (TTP) e agência; dentro de Lhasa o museu aceita passaporte no guichê da Portaria Norte.",
+    "Coordenada WGS84: Museu do Tibete em Lhasa no Wikidata Q1139682 (29.65115, 91.09728). As imagens disponíveis no Commons (2010–2015) registram a sede anterior e peças do acervo previamente à reabertura do novo prédio em 2022."
   ],
   "active": true
 }

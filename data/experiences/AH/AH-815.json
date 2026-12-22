@@ -35,8 +35,8 @@
     "IA"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.8332316,
+    "longitude": 117.1388246,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "O salão corporativo da iFlytek / China Voice Valley exige agendamento prévio de visita técnica e não opera com bilheteria de turismo avulso."
+    "O salão corporativo da iFlytek / China Voice Valley exige agendamento prévio de visita técnica e não opera com bilheteria de turismo avulso.",
+    "Coordenada WGS84: sede corporativa da iFlytek na Zona de Alta Tecnologia de Hefei (node OSM 6622147979: 31.8332316, 117.1388246).",
+    "Sem fotografias verificadas da sede de Hefei no Wikimedia Commons (existem apenas fotos de filiais em Suzhou/Pequim). Acesso restrito a visitas corporativas pré-agendadas."
   ],
   "images": [],
   "sources": [
@@ -95,6 +97,16 @@
         "foreign_visitor_access",
         "reservation_required",
         "description"
+      ]
+    },
+    {
+      "title": "OSM / Nominatim — 科大讯飞 合肥",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%A7%91%E5%A4%A7%E8%AE%AF%E9%A3%9E%20%E5%90%88%E8%82%A5&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

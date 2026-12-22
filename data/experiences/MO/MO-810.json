@@ -38,8 +38,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.19722222,
+    "longitude": 113.54222222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "MO-810-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Fortaleza_del_Monte%2C_Macao%2C_2013-08-08%2C_DD_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fortaleza_del_Monte,_Macao,_2013-08-08,_DD_01.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Baluartes em pedra e canhões históricos da Fortaleza do Monte em Macau",
+      "caption_pt": "Muralhas jesuítas do século XVII da Fortaleza do Monte sobre o tecido urbano histórico de Macau (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-810-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/FortalegoDoMonte.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FortalegoDoMonte.jpg",
+      "author": "Holly Cheng",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Canhões de bronze apontados sobre os telhados de Macau na Fortaleza do Monte",
+      "caption_pt": "Plataforma superior e bateria costeira da Fortaleza do Monte adjacente ao Museu de Macau (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-810-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Historic_streets%2C_Museum_of_Macau_1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Historic_streets,_Museum_of_Macau_1.JPG",
+      "author": "BrokenSphere",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Reconstituição de fachadas históricas sino-portuguesas no Museu de Macau",
+      "caption_pt": "Cena urbana em tamanho real retratando ruas históricas e arquitetura híbrida no Museu de Macau (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-810-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cuisine_of_Macau_IMG_5404.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cuisine_of_Macau_IMG_5404.JPG",
+      "author": "deror_avi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vitrine dedicada à gastronomia macaense no Museu de Macau",
+      "caption_pt": "Exposição sobre o sincretismo culinário sino-português no interior do Museu de Macau (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.macaumuseum.gov.mo/",
@@ -100,13 +157,34 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Wikidata Q842525 — Museum of Macau",
+      "url": "https://www.wikidata.org/wiki/Q842525",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto: 15 MOP (gratuito às terças-feiras e no dia 15 de cada mês; Fortaleza do Monte sempre gratuita). Aceita patacas (MOP) e dólares de Hong Kong (HKD).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Museu de Macau cobra MOP 15 (gratuito às terças-feiras e no dia 15 de cada mês); Fortaleza do Monte tem acesso gratuito diário 07:00–19:00."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Hefei"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.91174,
+    "longitude": 117.14682,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Horário diurno regular do Museu de Ciência Moderna de Hefei (confirmar dias abertos e reserva no canal oficial).",
+    "opening_hours": "Área experimental fechada a turistas individuais; acesso ao Museu Moderno da Ilha da Ciência ou ao hall EAST exige pré-agendamento institucional/científico (estrangeiros necessitam autorização formal de relações exteriores da CAS Hefei)",
     "closed_days": [
       "segunda-feira (padrão de museus científicos; confirmar calendário vigente)"
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-811-01",
+      "type": "cover",
+      "author": "Xiang Gao et al.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_images.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/EAST_Tokamak_plasma_images.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Registro em câmera rápida de plasma confinado dentro do Tokamak supercondutor EAST em Hefei",
+      "caption_pt": "Descarga de plasma de alta temperatura no experimento Experimental Advanced Superconducting Tokamak (ASIPP/CAS)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-811-02",
+      "type": "gallery",
+      "author": "Xiang Gao et al.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_vacuum_vessel_2015.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/EAST_Tokamak_vacuum_vessel_2015.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Diagrama científico da câmara de vácuo toroidal e direção da corrente de plasma do EAST",
+      "caption_pt": "Seção técnica de projeto supercondutor utilizada para testes de fusão nuclear em estado estacionário",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hf.cas.cn/",
@@ -109,6 +138,27 @@
         "visit.foreign_visitor_access",
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata Q1384378 — Experimental Advanced Superconducting Tokamak (EAST)",
+      "url": "https://www.wikidata.org/wiki/Q1384378",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "CASHIPS Science Island / EAST foreign affairs approval requirement",
+      "url": "https://www.cas.cn/",
+      "publisher": "CAS Hefei / Smzdm",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -117,7 +167,9 @@
     "Endereço do Museu de Ciência Moderna de Hefei: nº 350 Hubin Road, distrito de Luyang, Hefei (庐阳区湖滨路350号).",
     "Acesso de estrangeiros ao museu na Ilha da Ciência deve ser confirmado previamente pelo canal oficial (合肥现代科技馆); acesso direto aos laboratórios do EAST exige convite/ofício institucional.",
     "Pendência de horários exatos atualizados, mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Dimensão B3 (2026-12-21): A Ilha da Ciência (HFIPS/CAS) NÃO recebe turistas individuais comuns no cotidiano de fevereiro; entrada pública regular ocorre sobretudo no Dia Público da Ciência (maio) ou Setembro Popular Ciência, enquanto visitas técnicas em outras datas exigem carta formal via Divisão de Cooperação Internacional (office@hfcas.ac.cn / 0551-65591295)."
+    "Dimensão B3 (2026-12-21): A Ilha da Ciência (HFIPS/CAS) NÃO recebe turistas individuais comuns no cotidiano de fevereiro; entrada pública regular ocorre sobretudo no Dia Público da Ciência (maio) ou Setembro Popular Ciência, enquanto visitas técnicas em outras datas exigem carta formal via Divisão de Cooperação Internacional (office@hfcas.ac.cn / 0551-65591295).",
+    "Coordenada WGS84 no reator EAST (Wikidata Q1384378: 31.91174, 117.14682); o Museu de Ciência Moderna na Ilha da Ciência situa-se em ~31.90092, 117.17179.",
+    "foreign_visitor_access RESTRITO: acesso ao complexo EAST depende de aprovação antecipada pelo departamento de cooperação internacional da ASIPP/CASHIPS."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "obscuro"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.1237247,
+    "longitude": 117.1960545,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diariamente, 9h00 às 19h00 (última entrada 18h30; no inverno pode fechar por volta de 18h00).",
+    "opening_hours": "Diariamente 09:00–18:00 (horário de inverno pode encerrar às 17:30–18:00; entrar antes de 17:00)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Funciona diariamente o ano todo; filas longas durante fins de semana e Festival da Primavera."
     ],
-    "best_time": "Manhã em dia útil logo na abertura às 9h00.",
-    "availability": "unverified",
+    "best_time": "Manhã cedo antes das filas na rua Chifeng e arredores das antigas concessões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-811-01",
+      "type": "cover",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_House_2021_(01).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/China_House_2021_%2801%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada recoberta de porcelana da Casa de Porcelana (Cifangzi) em Tianjin",
+      "caption_pt": "Residência histórica da rua Chifeng revestida por dezenas de milhares de cacos e peças de porcelana",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-811-02",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_House_2021_(02).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/China_House_2021_%2802%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe ornamental de relevos e vasos embutidos na Casa de Porcelana",
+      "caption_pt": "Mosaico cerâmico e escultura em dragão na fachada do Cifangzi",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-811-03",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_House_2021_(03).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/China_House_2021_%2803%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico de acesso e muros revestidos na rua Chifeng, Tianjin",
+      "caption_pt": "Entrada externa revestida de cerâmica em antiga concessão francesa",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-811-04",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_House_2021_(05).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/China_House_2021_%2805%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ângulo lateral da cobertura e janelas da Casa de Porcelana",
+      "caption_pt": "Detalhe das janelas europeias do edifício original sob incrustação cerâmica",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-811-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:21620-Tianjin_(49063757946).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/21620-Tianjin_%2849063757946%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Entorno arquitetônico histórico nas antigas concessões de Heping, Tianjin",
+      "caption_pt": "Ambiência urbana das antigas concessões ao redor da Casa de Porcelana",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.klook.com/",
@@ -94,13 +165,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 瓷房子 天津",
+      "url": "https://www.openstreetmap.org/way/300425536",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 72 Chifeng Road, Heping (和平区赤峰道72号). Metrô Linha 1 ou 3, Estações Hepinglu ou Yingkoudao (~10–15 min a pé). Ingresso adulto 50 CNY (45–50 CNY online).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: way OSM 300425536 (瓷房子 / Rua Chifeng nº 72, Heping, Tianjin)."
   ],
   "active": true
 }

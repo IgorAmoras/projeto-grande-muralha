@@ -36,8 +36,8 @@
     "Fengtai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.799,
+    "longitude": 116.4087,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.4,
+    "waiting": 0.4,
+    "total": 4.8
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-841-img-01",
+      "type": "cover",
+      "author": "Ilovechinarailways",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_space_museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/China_space_museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Museu Aeroespacial da China vinculado à CALT em Fengtai",
+      "caption_pt": "Edifício do Museu Aeroespacial da China (China Aerospace Museum) em Donggaodi, Fengtai.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -97,13 +112,35 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "China Aerospace Museum (Q10872452) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10872452",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China space museum.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:China_space_museum.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 1A Wanyuan Road, Fengtai (丰台区万源路甲1号). Reserva pelo WeChat 中国航天博物馆; marcado como foreign_visitor_access='restricted' até confirmação direta de liberação para passaporte estrangeiro dentro da área da CALT.",
-    "Pendência de tarifa atualizada exata, mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de tarifa atualizada exata, mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Localizado dentro do perímetro da Academia Chinesa de Tecnologia de Veículos Lançadores (CALT) em Fengtai; acesso de visitantes estrangeiros permanece restrito e sujeito a autorização prévia rigorosa na portaria do instituto (não arriscar sem confirmação formal).",
+    "Tempo estimado (time_hours): travel=1.4h (ida e volta sul de Fengtai); waiting=0.4h (triagem institucional); total=4.8h sobre recommended=3h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Zhengzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.7533347,
+    "longitude": 113.6603997,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Ano inteiro; visita rápida em conexão de trem em Zhengzhou."
     ],
     "best_time": "Subida no fim da tarde e contemplação externa após o acendimento noturno",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-816-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240920_Erqi_Memorial_Tower_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/20240920_Erqi_Memorial_Tower_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torres gêmeas em alvenaria e concreto da Torre Memorial Erqi em Zhengzhou (set. 2024)",
+      "caption_pt": "Monumento de 1971 em estilo revolucionário comemorando a greve ferroviária Pequim–Hankou de fevereiro de 1923",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-816-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20221108_Erqi_Memorial_Tower_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/20221108_Erqi_Memorial_Tower_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre Memorial Erqi vista ao longo da Avenida Renmin após renovação da praça cívica",
+      "caption_pt": "Verticalidade axial das torres gêmeas de 63 metros de altura no coração comercial de Zhengzhou",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-816-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20221108_North_entrance_of_Erqi_Memorial_Tower.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/20221108_North_entrance_of_Erqi_Memorial_Tower.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão norte de acesso museográfico na base da Torre Erqi",
+      "caption_pt": "Entrada para as exposições históricas nos andares internos até o mirante superior",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-816-04",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2006_Erqi_Tower_%26_Plaza.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/2006_Erqi_Tower_%26_Plaza.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Registro histórico de 2001 da Praça Erqi e entorno urbano anterior à remodelação recente",
+      "caption_pt": "Fotografia de 2001 (Gary Todd) documentando o contraste da transformação urbana ao redor da torre",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zz27.com.cn/",
@@ -97,12 +154,23 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 二七纪念塔 郑州",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%BA%8C%E4%B8%83%E7%BA%AA%E5%BF%B5%E5%A1%94%20%E9%83%91%E5%B7%9E&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Socialista (G3-B011). Entrada gratuita mediante apresentação de documento válido na portaria."
+    "Campanha Arquitetura Socialista (G3-B011). Entrada gratuita mediante apresentação de documento válido na portaria.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (二七纪念塔, Zhengzhou: 34.7533347, 113.6603997)."
   ],
   "active": true
 }

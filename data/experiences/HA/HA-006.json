@@ -48,28 +48,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 35,
+    "maximum": 35,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (8 out – 31 mar): diariamente 08:00–17:30 (última entrada 17:00); verão 07:40–18:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar na abertura (08:00) com reserva antecipada por faixa horária; combinar na mesma jornada com o novo Museu Han–Wei logo em frente (HA-815)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,62 @@
       "alt_pt": "Leão guardião junto ao portão do Templo do Cavalo Branco",
       "caption_pt": "Leão guardião junto ao portão do Templo do Cavalo Branco · 16/09/2011",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-006-02",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_01_-_Statue_Honoring_2_White_Horses_which_brought_Buddhist_Sutras_%26_2_Monks_from_India.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/2011-06_White_Horse_Temple_01_-_Statue_Honoring_2_White_Horses_which_brought_Buddhist_Sutras_%26_2_Monks_from_India.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estátua de cavalo branco de pedra diante da entrada histórica do Templo Baima, Luoyang",
+      "caption_pt": "Marco simbólico do templo fundado em 68 d.C. na dinastia Han Oriental",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-006-03",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/2011-06_White_Horse_Temple_02.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pavilhão Qingliangtai e terraço antigo onde segundo a tradição se traduziram sutras em Luoyang",
+      "caption_pt": "Conjunto histórico arborizado no interior do pátio central do Templo do Cavalo Branco",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-006-04",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2011-06_White_Horse_Temple_04.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estupa Qiyun erguida fora do muro leste do Templo do Cavalo Branco",
+      "caption_pt": "Pagode em estilo Jin de tijolos com 13 beirais construído no século XII",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-006-05",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/2011-06_White_Horse_Temple_05.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Complexo internacional de templos (estilo birmanês/tailandês/indiano) adjacente a Baima Si",
+      "caption_pt": "Ala comparativa moderna ilustrando a irradiação asiática do budismo a partir da Índia",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -125,6 +181,18 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Luoyang White Horse Temple winter hours (08:00-17:30) & 35 CNY mandatory reservation",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Luoyang Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -132,7 +200,8 @@
   "notes": [
     "Respeitar o culto. Verificar áreas acessíveis, autorização para fotos internas e programação religiosa do Ano-Novo.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência aproximada do complexo. Confirmar a entrada separadamente."
+    "Referência aproximada do complexo. Confirmar a entrada separadamente.",
+    "Reserva antecipada por faixa horária obrigatória no canal oficial de Baima Si (35 CNY; funciona diariamente inclusive às segundas — ótimo par para segundas em Luoyang quando museus fecham, enquanto HA-815 fecha às segundas)."
   ],
   "active": true
 }

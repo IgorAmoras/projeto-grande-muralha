@@ -36,8 +36,8 @@
     "subterrâneo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.554345,
+    "longitude": 106.569094,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
     "environment": "mixed",
     "opening_hours": "Shibati aberto 24h; restaurantes de caverna tipicamente das 11:00/12:00 até 01:00–02:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-824-01",
+      "type": "cover",
+      "author": "重庆轨交18",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E4%BD%9B%E5%9B%BE%E5%85%B3%E5%85%AC%E5%9B%AD%E4%B8%80%E5%A4%84%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/%E4%BD%9B%E5%9B%BE%E5%85%B3%E5%85%AC%E5%9B%AD%E4%B8%80%E5%A4%84%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal em arco de alvenaria de abrigo antiaéreo histórico escavado em rocha de Chongqing",
+      "caption_pt": "Galeria antiaérea escavada em rocha típica da rede subterrânea urbana de Chongqing (2024) · foto: 重庆轨交18",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-824-02",
+      "type": "gallery",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AEighteen_Stairs_20260507.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Eighteen_Stairs_20260507.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escadarias íngremes e arquitetura em madeira de Shibati conectando cidade alta e baixa em Yuzhong",
+      "caption_pt": "Escadaria tradicional de Shibati (Dezoito Degraus) em Yuzhong, repleta de entradas de abrigos antigos (2026) · foto: Suicasmo",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-824-03",
+      "type": "gallery",
+      "author": "JL Cogburn",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGuanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547400005%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Guanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547400005%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Terraços escalonados em falésia no conjunto urbano de Shibati / Guanyin Cliff",
+      "caption_pt": "Escalonamento vertical da escarpa entre o topo e a base em Shibati (2023) · foto: JL Cogburn",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-824-04",
+      "type": "gallery",
+      "author": "JL Cogburn",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGuanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547291994%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Guanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547291994%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Caminhos de pedra e passarelas tradicionais de Shibati em Chongqing",
+      "caption_pt": "Arquitetura regional Bayu restaurada em encosta em Shibati (2023) · foto: JL Cogburn",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-824-05",
+      "type": "gallery",
+      "author": "JL Cogburn",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AGuanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547150488%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Guanyin_Cliff_%E8%A7%82%E9%9F%B3%E5%B2%A9%EF%BC%88%E5%8D%81%E5%85%AB%E6%A2%AF%EF%BC%89%2C_Chongqing%2C_2023_%2853547150488%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista urbana em camadas mostrando o desnível da escarpa de Shibati",
+      "caption_pt": "Topografia acidentada de Yuzhong ao redor de Shibati (2023) · foto: JL Cogburn",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Shibati (Q32169345; cf. OSM way/312090247)",
+      "url": "https://www.wikidata.org/wiki/Q32169345",
+      "publisher": "Wikidata / OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha China Noturna & Subterrânea (G3-B014). Entrada gratuita na via de Shibati e nos acessos comerciais; refeição ~80–140 CNY por pessoa."
+    "Campanha China Noturna & Subterrânea (G3-B014). Entrada gratuita na via de Shibati e nos acessos comerciais; refeição ~80–140 CNY por pessoa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q32169345 (29.554345, 106.569094 — área histórica de Shibati)."
   ],
   "active": true
 }

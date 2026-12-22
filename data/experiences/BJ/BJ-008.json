@@ -35,8 +35,8 @@
     "Arquitetura ritual"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.876847,
+    "longitude": 116.386228,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,34 +45,36 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 15,
+    "maximum": 15,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo, 09h00–17h00 (última entrada 16h30).",
+    "closed_days": [
+      "Segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta pela manhã para estudar os tetos em caixotão (zaojing) e os pátios de Xiannongtan.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-008-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E5%8C%97%E4%BA%AC%E5%85%88%E5%86%9C%E5%9D%9B%E5%A4%AA%E5%B2%81%E6%AE%BF2021.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%85%88%E5%86%9C%E5%9D%9B%E5%A4%AA%E5%B2%81%E6%AE%BF2021.jpg",
+      "author": "ScareCriterion12",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do Salão Taisui em Xiannongtan, sede do Museu de Arquitetura Antiga de Pequim",
+      "caption_pt": "Salão Taisui (太岁殿) em Xiannongtan, galeria principal do museu (12/05/2021)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-008-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Xiannongtan_pic_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xiannongtan_pic_1.jpg",
+      "author": "Peiyu Liu",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pátio e pavilhões de madeira tradicionais do complexo Xiannongtan",
+      "caption_pt": "Pátio ritual de Xiannongtan (13/03/2009)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-008-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Temple_of_Agriculture_-_54790695932.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Agriculture_-_54790695932.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Detalhe arquitetônico e carpintaria tradicional no Altar da Agricultura",
+      "caption_pt": "Estrutura de madeira e pátio de Xiannongtan (17/09/2024)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Beijing Ancient Architecture Museum",
@@ -113,13 +158,25 @@
       "supports": [
         "visit.seasonality"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q341718",
+      "title": "Xiannongtan / Beijing Ancient Architecture Museum (Q341718) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "A mostra temporária 藻饰华章 tem término anunciado para 25/12/2026. Não contar com ela em fevereiro de 2027. Conferir pavilhões abertos e condições do pátio.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Ingresso adulto regular: 15 CNY (meia 8 CNY). Reserva nominal via WeChat oficial ou plataformas internacionais (Trip.com/Klook) com passaporte físico obrigatório na entrada.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 8 até Tianqiao + caminhada); waiting=0.25h (conferência de reserva/passaporte); total=3.25h sobre recommended=2.5h."
   ],
   "active": true
 }

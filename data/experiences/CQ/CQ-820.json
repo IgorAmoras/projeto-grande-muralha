@@ -37,8 +37,8 @@
     "chongqing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5313955,
+    "longitude": 106.5229918,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,7 +59,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diurno: 09:00–17:30 (bilheteria até 16:30, entrada até 17:00); noturno (navio 166): 18:00–22:00.",
+    "opening_hours": "Diurno: 09:00–17:30 (bilheteria encerra 16:30, entrada até 17:00); noturno (apenas área do navio 166): 18:00–22:00 (última entrada 21:00).",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-820-01",
+      "type": "cover",
+      "author": "Animeweebman",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AType_051_destroyer_Zhuhai_in_Chongqing%2C_China_-_31_December_2024.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Type_051_destroyer_Zhuhai_in_Chongqing%2C_China_-_31_December_2024.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Contratorpedeiro Tipo 051 'Zhuhai' (amurada 166) atracado como navio-museu no Yangtzé em Chongqing",
+      "caption_pt": "Contratorpedeiro Tipo 051 nº 166 'Zhuhai' preservado como navio-museu em Jiulongpo, Chongqing (dez/2024) · foto: Animeweebman",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jc-museum.cn/",
@@ -95,12 +110,35 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 九滨路 Jiubin Rd (way/1549253711 — via do Cais Jianshe / Jiubin Rd 7)",
+      "url": "https://www.openstreetmap.org/way/1549253711",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "重庆建川海疆博物馆（166舰）白/夜场开放时间（夜场21:00止入）及50元/40元票价政策",
+      "url": "https://www.jc-museum.cn/",
+      "publisher": "Museu Marítimo Jianchuan de Chongqing",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-094 promovido em G2-B38. Diurno 50 CNY; noturno 40 CNY; combo com Complexo Jianchuan (CQ-801) 70–78 CNY."
+    "Candidato D-G2-094 promovido em G2-B38. Diurno 50 CNY; noturno 40 CNY; combo com Complexo Jianchuan (CQ-801) 70–78 CNY.",
+    "PRECISÃO GEOGRÁFICA (nível de via ribeirinha): coordenadas WGS84 ancoram-se na avenida 九滨路 em Xiejiawan (OSM way/1549253711: 29.5313955, 106.5229918), separada dos bunkers da sede principal de Jianchuan (CQ-802 em 29.52414, 106.51844).",
+    "Fotografia capturada no último dia de dezembro (inverno), reproduzindo fielmente o aspecto fluvial de inverno do navio 166 em Chongqing."
   ],
   "active": true
 }

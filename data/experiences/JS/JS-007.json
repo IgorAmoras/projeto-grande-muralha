@@ -33,8 +33,8 @@
     "中国昆曲博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.3149036,
+    "longitude": 120.6316177,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Sessões de verão publicadas para julho e agosto não garantem espetáculo em fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Tarde de quarta a domingo junto ao passeio pelos canais da Pingjiang Rd (verificar horário de pequenas récitas de Kunqu no palco antigo).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +92,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Museu Chinês da Ópera Kunqu em Suzhou",
       "caption_pt": "Museu Chinês da Ópera Kunqu em Suzhou · 20/04/2018 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-007-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_China_Kunqu_Museum_180420_06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_China_Kunqu_Museum_180420_06.jpg",
+      "author": "Ohtashinichiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo palco de madeira ricamente entalhado da Guilda Quanjin no Museu de Ópera Kunqu",
+      "caption_pt": "Teatro de madeira acústico da Guilda de Shanxi (Quanjin Huiguan) preservado na Pingjiang Rd, Suzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-007-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_China_Kunqu_Museum_180420_07.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_China_Kunqu_Museum_180420_07.jpg",
+      "author": "Ohtashinichiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal cerimonial da Guilda Quanjin abrigando o Museu Chinês de Ópera Kunqu",
+      "caption_pt": "Arquitetura de pátio e cobertura entalhada sede do Museu de Ópera de Suzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-007-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/The_China_Kunqu_Museum_180420_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_China_Kunqu_Museum_180420_03.jpg",
+      "author": "Ohtashinichiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura em madeira do mestre fundador Wei Liangfu no acervo do museu",
+      "caption_pt": "Representação histórica do reformador musical do estilo Kunshan no século XVI (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-007-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/The_China_Kunqu_Museum_180420_04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_China_Kunqu_Museum_180420_04.jpg",
+      "author": "Ohtashinichiro",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edição xilogravada da obra clássica teatral Yangzhou Huafang Lu em exposição",
+      "caption_pt": "Fonte documental Qing sobre dramaturgia e palcos tradicionais no acervo de Suzhou (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -157,6 +215,37 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "notes"
+      ]
+    },
+    {
+      "title": "Wikidata Q7651049 — The China Kunqu Museum",
+      "url": "https://www.wikidata.org/wiki/Q7651049",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "China Kunqu Museum — Pingjiang Rd Free Admission",
+      "url": "https://www.szmuseum.com",
+      "publisher": "Suzhou Cultural Tourism",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

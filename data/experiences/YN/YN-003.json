@@ -50,17 +50,17 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 70,
+    "maximum": 70,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Mirantes principais abertos diariamente ~06:30–20:00 (bilheteria e controle diurno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Campos alagados recorrentes de fevereiro ao início de março. Verificar manejo e nebulosidade em 2027."
     ],
@@ -69,9 +69,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Amanhecer em Duoyishu em abril, fora da janela de inverno",
       "caption_pt": "Amanhecer em Duoyishu em abril, fora da janela de inverno · 27/04/2019",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-003-02",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/1_yuanyang_rice_terrace_duoyishu_sunrise_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nascer do sol sobre os terraços inundados de Duoyishu em Yuanyang (janeiro)",
+      "caption_pt": "Temporada de irrigação invernal (灌水期) refletindo nuvens e céu nos terraços Hani ao alvorecer",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-003-03",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_yuanyang_rice_terrace_laohuzhui_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1_yuanyang_rice_terrace_laohuzhui_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Terraços de Laohuzui (Boca do Tigre) em Yuanyang no fim da tarde",
+      "caption_pt": "Curvas vertiginosas de terraços esculpidos na vertente íngreme iluminadas ao entardecer",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-003-04",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_yuanyang_county_old_town_2012.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/1_yuanyang_county_old_town_2012.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista ampla de encostas com terraços inundados em Yuanyang (janeiro)",
+      "caption_pt": "Sistema gravitacional de irrigação floresta–aldeia–terraço em plena fase espelhada de inverno",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-003-05",
+      "type": "gallery",
+      "author": "Chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_yuanyang_rice_terrace_qingkou_2012b.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/1_yuanyang_rice_terrace_qingkou_2012b.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama de alta definição dos terraços Hani em Qingkou (janeiro)",
+      "caption_pt": "Vista panorâmica em janeiro mostrando canais contínuos de água represada nos degraus de cultivo",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -156,7 +212,8 @@
   "notes": [
     "Guia local de 2019 indica água mais extensa entre o início de fevereiro e o de março. É uma referência sazonal. Para duas luzes, considerar pernoite e deslocamentos independentes. Confirmar rota, acessos, visibilidade e lotação do feriado. Usar mirantes públicos.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência regional dos terraços, distinta dos mirantes. Confirmar a entrada separadamente."
+    "Referência regional dos terraços, distinta dos mirantes. Confirmar a entrada separadamente.",
+    "GEM-04 (2026-12-21): Fevereiro integra o auge da estação de inundação invernal (灌水期), garantindo espelho d'água máximo nos terraços; bilhete único dos mirantes principais ~70 CNY."
   ],
   "active": true
 }

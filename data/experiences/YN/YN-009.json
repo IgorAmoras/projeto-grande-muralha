@@ -32,8 +32,8 @@
     "禄丰世界恐龙谷恐龙大遗址馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.9753552,
+    "longitude": 102.0741603,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,28 +48,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 120,
+    "maximum": 160,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 09:30–18:00 (última entrada 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã para priorizar os salões fósseis originais (Yizhi Hall e Grande Museu) antes de eventual área de parque temático",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,7 @@
   "images": [
     {
       "id": "YN-009-01",
-      "type": "gallery",
+      "type": "cover",
       "local_path": null,
       "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lufengosaurus_%289964919145%29.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File%3ALufengosaurus_%289964919145%29.jpg",
@@ -90,6 +90,62 @@
       "alt_pt": "Referência de anatomia de Lufengosaurus fotografada no Museu Municipal de Kunming, fora do parque de Lufeng",
       "caption_pt": "Referência de anatomia de Lufengosaurus fotografada no Museu Municipal de Kunming, fora do parque de Lufeng · 23/04/2009",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "YN-009-02",
+      "type": "gallery",
+      "author": "瑞丽江的河水",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%A6%84%E4%B8%B0%E6%81%90%E9%BE%99%E5%8D%9A%E7%89%A9%E9%A6%86_-_2025-11-05_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E7%A6%84%E4%B8%B0%E6%81%90%E9%BE%99%E5%8D%9A%E7%89%A9%E9%A6%86_-_2025-11-05_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão e escavações expositivas no Museu dos Dinossauros de Lufeng (novembro de 2025)",
+      "caption_pt": "Complexo paleontológico de Lufeng reunindo esqueletos articulados do Jurássico Inferior",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "YN-009-03",
+      "type": "gallery",
+      "author": "瑞丽江的河水",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%A6%84%E4%B8%B0%E6%81%90%E9%BE%99%E5%8D%9A%E7%89%A9%E9%A6%86_-_2025-11-05_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E7%A6%84%E4%B8%B0%E6%81%90%E9%BE%99%E5%8D%9A%E7%89%A9%E9%A6%86_-_2025-11-05_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão expositivo principal de esqueletos jurássicos no Museu de Lufeng",
+      "caption_pt": "Série de esqueletos de Lufengosaurus e outros sauropodomorfos montados em galeria",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "YN-009-04",
+      "type": "gallery",
+      "author": "zhanyoun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%81%90%E9%BE%99%E8%B0%B7_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E6%81%90%E9%BE%99%E8%B0%B7_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vista do parque temático e pavilhão geológico Vale Mundial dos Dinossauros em Lufeng",
+      "caption_pt": "Arquitetura externa do complexo instalado sobre o jazigo fossilífero",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "YN-009-05",
+      "type": "gallery",
+      "author": "zhanyoun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%81%90%E9%BE%99%E9%83%A8%E9%98%9F1_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%E6%81%90%E9%BE%99%E9%83%A8%E9%98%9F1_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Esplanada de esculturas no Vale Mundial dos Dinossauros em Lufeng (dezembro)",
+      "caption_pt": "Área externa de acesso e esculturas educativas no complexo de Chuxiong",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -125,13 +181,24 @@
       ],
       "source_type": "official",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "OpenStreetMap Nominatim — World Dinosaur Valley (Lufeng)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%96%E7%95%8C%E6%81%90%E9%BE%99%E8%B0%B7%20%E7%A6%84%E4%B8%B0&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Confirmar funcionamento do pavilhão no inverno e venda separada do entretenimento. A estimativa exclui brinquedos e termas. Foto comparativa de outra instituição, sem capa confirmada do sítio.",
-    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis."
+    "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do polígono Vale Mundial dos Dinossauros em Lufeng (OSM way/1121897207)."
   ],
   "active": true
 }

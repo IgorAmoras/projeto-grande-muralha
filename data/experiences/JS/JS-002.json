@@ -48,9 +48,9 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
@@ -64,14 +64,14 @@
     "seasonality": [
       "Consultar eventuais mudanças no feriado de fevereiro de 2027 e confirmar qual exposição corresponde ao ingresso."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a quinta no primeiro horário da manhã (08:30), garantindo reserva com 1–7 dias de antecedência usando o passaporte.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Área externa do memorial de Jiangdongmen",
       "caption_pt": "Área externa do memorial de Jiangdongmen · 03/02/2017 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nanjing_Massacre_Memorial_Hall%2C_outside_3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanjing_Massacre_Memorial_Hall,_outside_3.jpg",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça externa e fachada de pedra escura do Memorial de Jiangdongmen em Nanquim",
+      "caption_pt": "Arquitetura contida desenhada por Qi Kang e He Jingtang no Memorial das Vítimas do Massacre de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/The_monument_in_the_front_of_Nanjing_Massacre_Memorial_Hall_%2820090614_9921%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_monument_in_the_front_of_Nanjing_Massacre_Memorial_Hall_(20090614_9921).jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura memorial na praça frontal do Museu de Jiangdongmen",
+      "caption_pt": "Monumento escultórico de abertura ao percurso memorial de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-002-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E7%BA%AA%E5%BF%B5%E9%A6%86%E5%86%85%E5%92%8C%E5%B9%B3%E9%9B%95%E5%A1%91_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:南京大屠杀纪念馆内和平雕塑_-_panoramio.jpg",
+      "author": "史氏",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Praça da Paz e escultura simbólica no encerramento do trajeto do memorial",
+      "caption_pt": "Monumento pela paz localizado no pátio aberto após as galerias documentais em Nanquim (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-002-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Memorial_Hall_to_the_Victims_in_Nanjing_Massacre.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_to_the_Victims_in_Nanjing_Massacre.jpg",
+      "author": "WL",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Mural e espelho d'água memorial no pátio de Jiangdongmen",
+      "caption_pt": "Ambientação arquitetônica de recolhimento histórico no Memorial de Nanquim (CC BY 2.0).",
       "season": null,
       "verified": true
     }
@@ -160,6 +216,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Memorial Hall Official Info — Free Admission & Reservation (1–7 Days)",
+      "url": "https://www.19371213.com.cn",
+      "publisher": "Memorial Hall Nanjing",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

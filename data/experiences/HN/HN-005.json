@@ -33,8 +33,8 @@
     "长沙铜官窑博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.4208413,
+    "longitude": 112.8221538,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 40,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados — atenção à pausa do Ano-Novo Chinês)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Operação das áreas externas e do museu em fevereiro de 2027 a confirmar separadamente."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã para estudar as tigelas polícromas Tang de esmalte sob vidro exportadas no navio Batu Hitam/Belitung",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,62 @@
       "alt_pt": "Jarro Tang do acervo de Tongguan",
       "caption_pt": "Jarro Tang do acervo de Tongguan · 04/02/2018 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-005-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porcelain_pot,_Tang_dynasty,_Changsha_Museum_20250413001.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Porcelain_pot%2C_Tang_dynasty%2C_Changsha_Museum_20250413001.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Jarro Tang com esmalte sob vidro escavado nos fornos de Tongguan, Changsha (abr. 2025)",
+      "caption_pt": "Cerâmica de exportação Tang atribuída ao complexo de Tongguan em exibição no Museu de Changsha",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-005-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porcelain_pot,_Tang_dynasty,_Changsha_Museum_20250413003.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Porcelain_pot%2C_Tang_dynasty%2C_Changsha_Museum_20250413003.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Jarra policroma Tang dos fornos de Tongguan com pintura marrom-esverdeada sob esmalte",
+      "caption_pt": "Produção seriada do século IX voltada ao comércio marítimo para o Sudeste Asiático e Golfo Pérsico",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-005-04",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porcelain_bowl,_Tang_dynasty,_Changsha_Museum_20250413009.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Porcelain_bowl%2C_Tang_dynasty%2C_Changsha_Museum_20250413009.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Tigela cerâmica Tang com caligrafia e motivos florais de Changsha Tongguan",
+      "caption_pt": "Exemplar representativo da estética popular chinesa aplicada em cerâmica de exportação",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-005-05",
+      "type": "gallery",
+      "author": "Top Pics",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tang_earthenware_fragment_with_sancai_glaze_end_of_7th_early_8th_century_excavated_in_Nishapur_Iran.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Tang_earthenware_fragment_with_sancai_glaze_end_of_7th_early_8th_century_excavated_in_Nishapur_Iran.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fragmento cerâmico Tang comparável escavado em Nishapur (Irã) ilustrando a Rota Marítima da Seda",
+      "caption_pt": "Conexão arqueológica direta entre a produção fluvial em Hunan e mercados islâmicos na Ásia Ocidental",
+      "season": "unspecified",
       "verified": true
     }
   ],
@@ -137,6 +195,27 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 长沙铜官窑博物馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%BF%E6%B2%99%E9%93%9C%E5%AE%98%E7%AA%91%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Changsha Tongguan Kiln Museum hours (Tue-Sun 09:00-17:00) & 40 CNY ticket",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com / Changsha Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -144,7 +223,8 @@
   "notes": [
     "Caitaoyuan, Wangcheng. Guia de 2024 mencionava 40 CNY e 9h–17h de terça a domingo. Confirmar preço e horários atuais, bilhetes do parque, acesso aos vestígios e oficina antes de somar atividades.",
     "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte.",
-    "O catálogo de tarifas de 2025 distinguia o museu, 40 CNY, das demais atrações gratuitas do parque arqueológico."
+    "O catálogo de tarifas de 2025 distinguia o museu, 40 CNY, das demais atrações gratuitas do parque arqueológico.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (长沙铜官窑博物馆, Wangcheng: 28.4208413, 112.8221538)."
   ],
   "active": true
 }

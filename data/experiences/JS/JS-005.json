@@ -58,20 +58,20 @@
     "environment": "mixed",
     "opening_hours": "Novembro a fevereiro, 07h30–17h, controle até 16h30. Março a outubro, 07h30–17h30, controle até 17h.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "A cidade indica noites no Festival da Primavera e geralmente de março a novembro. A edição de fevereiro de 2027 aguarda confirmação."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Logo após a abertura às 07:30 em dia útil de inverno para percorrer os pátios silenciosos antes das excursões.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "alt_pt": "Jardim do Mestre das Redes em Suzhou",
       "caption_pt": "Jardim do Mestre das Redes em Suzhou · 03/11/2019 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Master_of_Nets_Garden_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Master_of_Nets_Garden_1.jpg",
+      "author": "Chinatravelsavvy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lago central e pavilhões de madeira em miniatura no Jardim do Mestre das Redes",
+      "caption_pt": "Enquadramento hidráulico e galeria perimetral em um dos mais compactos e refinados jardins clássicos de Suzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Master_of_Nets_Garden_2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Master_of_Nets_Garden_2.jpg",
+      "author": "Chinatravelsavvy",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estúdio interno e mobília clássica da dinastia Qing no jardim Wangshiyuan",
+      "caption_pt": "Sala erudita com janelas vazadas integrando o jardim ao interior em Suzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Masterofthenetsgardeninsummer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Masterofthenetsgardeninsummer.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio aquático, pontes de pedra e galeria sombreada em Wangshiyuan",
+      "caption_pt": "Sequência espacial comprimida dos pavilhões em torno do espelho d'água de Suzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-005-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2004_0927-Suzhou_MasterOfNetGarden_PaintedMap.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2004_0927-Suzhou_MasterOfNetGarden_PaintedMap.jpg",
+      "author": "Kanga35 (Wikimedia Commons)",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Mapa ilustrativo da planta axial de pátios do Jardim do Mestre das Redes",
+      "caption_pt": "Planta explicativa das divisões residencial, central aquática e jardim interno em Suzhou (CC BY-SA 2.5).",
       "season": null,
       "verified": true
     }
@@ -157,6 +213,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Suzhou Gardens Official — Master of the Nets Winter 30 CNY",
+      "url": "https://www.szylj.suzhou.gov.cn",
+      "publisher": "Suzhou Gardens Bureau",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

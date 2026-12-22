@@ -36,8 +36,8 @@
     "Hong-Kong"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.28168,
+    "longitude": 114.2358,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,13 +70,13 @@
       "Clima seco e ameno de fevereiro em Hong Kong é ideal para a trilha militar ao ar livre; atenção ao fechamento às quintas-feiras e em 06–07/02/2027."
     ],
     "best_time": "Manhã de dia útil (inclusive segunda-feira); combinável na linha MTR Island com o Arquivo de Cinema de Hong Kong (HK-810) em Sai Wan Ho!",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-815-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/HK_Museum_of_Coastal_Defence.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Museum_of_Coastal_Defence.jpg",
+      "author": "DFANZ~commonswiki (Wikimedia Commons)",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Reduto histórico de Lei Yue Mun no Museu da Guerra de Resistência e Defesa Costeira",
+      "caption_pt": "Estrutura superior em tenda tensional cobrindo o reduto de 1887 sobre o estreito de Lei Yue Mun (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-815-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/HK_Museum_of_Coastal_Defence1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Museum_of_Coastal_Defence1.jpg",
+      "author": "DFANZ~commonswiki (Wikimedia Commons)",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Alameda externa e bateria costeira do Forte Lei Yue Mun em Shau Kei Wan",
+      "caption_pt": "Patrimônio militar britânico e exposições sobre a defesa costeira de Hong Kong em Lei Yue Mun (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-815-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/HK_SKW_Museum_of_Coastal_Defence_ditche.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_SKW_Museum_of_Coastal_Defence_ditche.JPG",
+      "author": "Ahoiyin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fosso defensivo em alvenaria escavado na encosta do forte em Shau Kei Wan",
+      "caption_pt": "Trincheira perimetral e parede defensiva histórica integradas à trilha militar do museu (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://hk.waranddefence.museum/",
@@ -98,6 +141,26 @@
         "visit.opening_hours",
         "visit.closed_days",
         "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikidata Q2918620 — HK Museum of Coastal Defence",
+      "url": "https://www.wikidata.org/wiki/Q2918620",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

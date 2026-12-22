@@ -36,8 +36,8 @@
     "habitação real"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.5585282,
+    "longitude": 106.5813482,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,24 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 白象居 Baixiangju (relation/11821437 — complexo residencial exato)",
+      "url": "https://www.openstreetmap.org/relation/11821437",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Urbanismo Vertical (G3-B014). AVISO ÉTICO: edifício puramente residencial habitado por idosos e famílias locais — NÃO visitar tarde da noite, não falar alto nos corredores nem apontar câmeras para portas privadas."
+    "Campanha Urbanismo Vertical (G3-B014). AVISO ÉTICO: edifício puramente residencial habitado por idosos e famílias locais — NÃO visitar tarde da noite, não falar alto nos corredores nem apontar câmeras para portas privadas.",
+    "Coordenadas WGS84 ancoradas diretamente no complexo residencial 白象居 em Yuzhong (OSM relation/11821437: 29.5585282, 106.5813482).",
+    "AVISO ÉTICO: edifício puramente residencial habitado por idosos e famílias locais — NÃO visitar tarde da noite, não falar alto nos corredores nem fotografar moradores/portas privadas. Mantemos 0 fotos no Commons para evitar confundir edifícios históricos comerciais de Baixiang Street (142) com a passarela de Baixiangju."
   ],
   "active": true
 }

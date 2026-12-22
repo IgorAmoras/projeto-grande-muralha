@@ -50,13 +50,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 70,
+    "minimum": 140,
     "maximum": 140,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno (1/dez–31/mar): bilhete de baixa temporada inclui filmes no Centro Digital (Dunhuang cidade) + ônibus + visita guiada a 10 cavernas físicas (2 a mais que no verão!)",
+    "opening_hours": "Inverno (1 dez – 31 mar): diariamente 09:00–17:30 (última retirada/entrada 15:00); inclui filmes digitais + 10 cavernas físicas (mais que as 8 de verão) + ônibus interno",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.mgk.org.cn/",
@@ -64,14 +64,14 @@
     "seasonality": [
       "DESTAQUE EM FEVEREIRO: tarifa cai de 238 para 140 CNY (Ticket A inclui 2 filmes digitais + shuttle) E o número de grutas abertas AUMENTA de 8 para 10 com grupos menores (~15 pessoas)!"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Reservar diretamente no canal oficial em inglês (mgk.org.cn) com passaporte; em fevereiro o bilhete cai para 140 CNY com 10 cavernas abertas e grupos menores",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -106,6 +106,62 @@
       "alt_pt": "Mogao em setembro de 2017.",
       "caption_pt": "Mogao em setembro de 2017.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "GS-001-03",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-09-20-083205_-_Mogao-Grotten.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2015-09-20-083205_-_Mogao-Grotten.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paredão arenítico das Grutas de Mogao sobre o leito seco em Dunhuang",
+      "caption_pt": "Centenas de nichos budistas escavados no conglomerado do desfiladeiro de Dachuan desde o século IV",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-001-04",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-09-20-083542_-_Mogao-Grotten.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2015-09-20-083542_-_Mogao-Grotten.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredores de acesso e pórticos externos das cavernas em Mogao",
+      "caption_pt": "Circulação guiada em grupos reduzidos pelas grutas abertas por turno",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-001-05",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-09-20-100943_-_Mogao-Grotten,_Details_an_Pagode.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/2015-09-20-100943_-_Mogao-Grotten%2C_Details_an_Pagode.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe arquitetônico de pagode e coberturas antigas junto às cavernas",
+      "caption_pt": "Estruturas externas em madeira preservadas na frente de abrigo das grutas",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-001-06",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-09-20-113932_-_Panorama_von_Mogao-Grotten_aus.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2015-09-20-113932_-_Panorama_von_Mogao-Grotten_aus.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estupas funerárias de monges no platô leste diante das Grutas de Mogao",
+      "caption_pt": "Campo de estupas históricas de tijolo e barro no deserto adjacente ao complexo",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -177,6 +233,17 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access",
         "notes"
+      ]
+    },
+    {
+      "title": "Dunhuang Academy / Mogao Caves winter policy (140 CNY, 10 caves, mgk.org.cn)",
+      "url": "https://www.mgk.org.cn/",
+      "publisher": "Dunhuang Academy Official",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

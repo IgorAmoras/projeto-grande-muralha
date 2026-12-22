@@ -36,8 +36,8 @@
     "Jiangxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.2958469,
+    "longitude": 117.1705945,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,22 +60,22 @@
     "environment": "indoor",
     "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; ingressos liberam 5 dias antes em 3 lotes (08:00, 12:00 e 18:00) via mini-programa '畅游景德镇' — sem reserva NÃO entra!"
     ],
     "best_time": "Manhã no Museu da Cerâmica seguida de noite no Museu dos Fornos Imperiais (JX-001, aberto até 22:00!)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JX-813-01",
+      "type": "cover",
+      "author": "沈澄心",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingdezhen_China_Ceramics_Museum_20231020_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Jingdezhen_China_Ceramics_Museum_20231020_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Galerias contemporâneas do Museu da Cerâmica Chinesa de Jingdezhen",
+      "caption_pt": "Acervo nacional cobrindo da cerâmica neolítica às porcelanas imperiais Ming–Qing (famosa escultura Luohan 'Silencioso')",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-813-02",
+      "type": "gallery",
+      "author": "沈澄心",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingdezhen_China_Ceramics_Museum_20231020_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jingdezhen_China_Ceramics_Museum_20231020_02.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vitrines panorâmicas de porcelana histórica no Museu da Cerâmica de Jingdezhen",
+      "caption_pt": "Evolução técnica da pasta, cobalto importado azul-e-branco Yuan e esmaltes policrômicos",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-813-03",
+      "type": "gallery",
+      "author": "沈澄心",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingdezhen_China_Ceramics_Museum_20231020_08.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Jingdezhen_China_Ceramics_Museum_20231020_08.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Expositor de peças imperiais e estatuária cerâmica no complexo de Changjiang",
+      "caption_pt": "Sequência didática de tipologias de fornos de Jingdezhen",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-813-04",
+      "type": "gallery",
+      "author": "沈澄心",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jingdezhen_China_Ceramics_Museum_20231020_11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Jingdezhen_China_Ceramics_Museum_20231020_11.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Salas expositivas iluminadas no edifício atual do Museu da Cerâmica de Jingdezhen",
+      "caption_pt": "Visitável gratuitamente mediante reserva no miniprograma 畅游景德镇 ou passaporte",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jingdezhenzgtcbwg.cn/",
@@ -96,12 +153,23 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 景德镇中国陶瓷博物馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%99%AF%E5%BE%B7%E9%95%87%E4%B8%AD%E5%9B%BD%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Regional Jiangxi (G3-B022). Reserva pelo canal '畅游景德镇' 5 dias antes é obrigatória; confirmar suporte a passaporte para estrangeiros via assistência turística local."
+    "Campanha Expansão Regional Jiangxi (G3-B022). Reserva pelo canal '畅游景德镇' 5 dias antes é obrigatória; confirmar suporte a passaporte para estrangeiros via assistência turística local.",
+    "Coordenada WGS84: way OSM 1292781678 (景德镇中国陶瓷博物馆 na Rua Zijing nº 1: 29.2958469, 117.1705945). Conjunto fotográfico 100% distinto da ficha JX-817."
   ],
   "active": true
 }

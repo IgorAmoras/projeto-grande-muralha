@@ -36,8 +36,8 @@
     "etnobotânica alimentar"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.0398132,
+    "longitude": 102.690951,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno (fev): cogumelos selvagens frescos são de verão (jun–set), mas queijos, flores, ervas de inverno e comida pronta funcionam a pleno vapor em clima agradável."
     ],
     "best_time": "Manhã entre 08:30 e 11:00",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Mercado de Zhuanxin, Kunming",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%AF%86%E6%96%B0%E5%86%9C%E8%B4%B8%E5%B8%82%E5%9C%BA%20%E6%98%86%E6%98%8E&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial (G3-B016). Evitar consumir cogumelos desconhecidos crus ou mal cozidos fora de preparo certificado."
+    "Campanha A China Sensorial (G3-B016). Evitar consumir cogumelos desconhecidos crus ou mal cozidos fora de preparo certificado.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do edifício do Mercado Zhuanxin em Wuhua, Kunming (OSM way/37594906). Sem fotografias elegíveis sob licença livre verificadas no Wikimedia Commons até a data da auditoria."
   ],
   "active": true
 }

@@ -38,8 +38,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.9336965,
+    "longitude": 123.4270251,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 10.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.2,
+    "waiting": 0.3,
+    "total": 4.5
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,12 +97,25 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 沈阳清河半岛温泉度假酒店 (Qinghe Peninsula Resort, Shenyang)",
+      "url": "https://www.openstreetmap.org/way/1457458170",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Nudez é padrão nas áreas de piscina segregadas por sexo; passaporte físico obrigatório para pernoite; gastos internos registrados em pulseira."
+    "Campanha I Manchúria de Inverno (G3-B004). Nudez é padrão nas áreas de piscina segregadas por sexo; passaporte físico obrigatório para pernoite; gastos internos registrados em pulseira.",
+    "Geolocalização (WGS84, OSM way/1457458170): complexo de referência Qinghe Peninsula (沈阳清河半岛温泉度假酒店, Shenbei New District, norte de Shenyang).",
+    "Nenhuma fotografia livre verificada no Wikimedia Commons nesta rodada; images=[].",
+    "Tempo estimado a partir do centro de Shenyang (~35 min por trecho de táxi/Didi até Shenbei): travel 1.2h ida e volta + waiting 0.3h check-in passaporte/pulseira + dur. min 3.0h = 4.5h."
   ],
   "active": true
 }

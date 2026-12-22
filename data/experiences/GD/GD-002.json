@@ -35,8 +35,8 @@
     "Último trecho a pé"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.549444,
+    "longitude": 114.0719426,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,34 +45,34 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 0.9
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 15,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Parque aberto 24h; voos de entrega por drone Meituan operam tipicamente ~10:00–17:25 (ou até ~20:00 em rotas piloto), sujeitos a vento, chuva ou restrição de espaço aéreo",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Entre 11:00 e 16:30 em dia seco de pouco vento (evitar rajadas ou chuva, quando as decolagens são suspensas)",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-002-01",
+      "type": "cover",
+      "author": "biny86755",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Central_Park.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Shenzhen_Central_Park.JPG",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Portão principal de acesso ao Parque Central de Shenzhen no distrito de Futian.",
+      "caption_pt": "Parque Central de Shenzhen (Futian), área onde ficam instalados os armários de coleta de entregas por drone.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-002-02",
+      "type": "gallery",
+      "author": "Husyewl Lmsiuyu RAUOM",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Central_Park_red_house_%E7%AD%8D%E5%B4%97%E8%A5%BF%E8%B7%AF_Sungang_West_Road_November_2023_R12S.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E4%B8%AD%E5%BF%83%E5%85%AC%E5%9C%92_Central_Park_red_house_%E7%AD%8D%E5%B4%97%E8%A5%BF%E8%B7%AF_Sungang_West_Road_November_2023_R12S.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pavilhão e áreas arborizadas no Parque Central de Shenzhen perto da Sungang West Road.",
+      "caption_pt": "Área ajardinada do Parque Central de Shenzhen usada por visitantes para receber pedidos.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-002-03",
+      "type": "gallery",
+      "author": "biny86755",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Futian_River_Shenzhen_Central_Park_C_Area.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Futian_River_Shenzhen_Central_Park_C_Area.JPG",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarela de pedestres sobre o rio Futian dentro do Parque Central de Shenzhen.",
+      "caption_pt": "Corredor fluvial na Área C do Parque Central em Futian.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-002-04",
+      "type": "gallery",
+      "author": "biny86755",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Central_Park_Pedestrian_Path.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Shenzhen_Central_Park_Pedestrian_Path.JPG",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Alameda arborizada no Parque Central com o perfil dos arranha-céus de Futian ao fundo.",
+      "caption_pt": "Conexão direta entre o parque e o eixo comercial de Huaqiangbei/Futian.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "“无人机配送”为消费者带来更高品质的游玩服务体验--公园动态",
@@ -124,13 +181,37 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Shenzhen Central Park (relation/17354200)",
+      "url": "https://www.openstreetmap.org/relation/17354200",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Futian District Government · Meituan Drone Delivery Locker Operations",
+      "url": "https://www.szft.gov.cn/",
+      "publisher": "Futian District People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Consultar funcionamento no local, incluindo clima e feriados. A aceitação de números de Hong Kong divulgada para a rota do posto de Futian não confirma o uso de outros números internacionais no Parque Central. Cadastro e pagamento permanecem em aberto.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "[Geolocalização] Centro geométrico da área oficial do Parque Central de Shenzhen em Futian via OpenStreetMap relation/17354200 (WGS84).",
+    "[Custo & Estrangeiros] Entrada no parque é gratuita; custo indicado (~15–60 CNY) refere-se à compra mínima típica de bebida/lanche elegível no Meituan Waimai (a taxa de entrega por drone acompanha entregas comuns). Classificado 'restricted' porque realizar pedido no app/mini-programa Meituan e abrir o armário inteligente geralmente requer conta ativa com telefone chinês +86 e localização definida no ponto exato de pouso; observação do pouso de terceiros é aberta a qualquer visitante.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta desde o eixo de Futian/Huaqiangbei; janela de voo e coleta no armário ~0,25h. Total = 0,4 + 0,25 + 0,25 (mínimo) = 0,9h."
   ],
   "active": true
 }

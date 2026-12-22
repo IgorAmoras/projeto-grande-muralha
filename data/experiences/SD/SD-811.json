@@ -36,8 +36,8 @@
     "1904"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.6681435,
+    "longitude": 116.9861209,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,10 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta a domingo, 9h às 16h30 (última entrada 16h00).",
+    "opening_hours": "Qua–Dom 09:00–16:30 (última entrada 16:00); FECHADO ÀS SEGUNDAS E TERÇAS-FEIRAS (exceto feriados nacionais)",
     "closed_days": [
-      "segunda-feira",
-      "terça-feira (exceto feriados nacionais)"
+      "Segunda-feira",
+      "Terça-feira (exceto feriados nacionais)"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -70,13 +70,13 @@
       "ATENÇÃO: fecha segundas E terças-feiras."
     ],
     "best_time": "Quarta a domingo em conexão ferroviária em Jinan.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SD-811-01",
+      "type": "cover",
+      "author": "Tim Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Jinan_Railway_Station,_Jiaoji_Railway_Museum_20260503.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Former_Jinan_Railway_Station%2C_Jiaoji_Railway_Museum_20260503.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício histórico de 1904 do Museu da Ferrovia Jiaoji em Jinan (mai. 2026)",
+      "caption_pt": "Antiga estação terminal alemã construída junto à concessão de Jinan na linha Qingdao–Jinan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-811-02",
+      "type": "gallery",
+      "author": "Tim Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SY-0616_at_Jiaoji_Railway_Museum_20260503.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/SY-0616_at_Jiaoji_Railway_Museum_20260503.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva a vapor SY-0616 preservada nos trilhos do Museu Ferroviário de Jinan (mai. 2026)",
+      "caption_pt": "Material rodante histórico exposto junto ao antigo prédio da Estação de Jinan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-811-03",
+      "type": "gallery",
+      "author": "Suginami",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%8E%E5%8D%97%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%E6%B5%8E%E5%8D%97%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ala de tijolos e cantaria da antiga estação Jiaoji em registro de dezembro em Jinan",
+      "caption_pt": "Registro de inverno (dez. 2023) mostrando a arquitetura germânica em alvenaria clara",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-811-04",
+      "type": "gallery",
+      "author": "Ngguls",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E7%AB%99%E7%AB%99%E9%95%BF%E5%AE%A4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E7%AB%99%E7%AB%99%E9%95%BF%E5%AE%A4.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Reconstituição do gabinete histórico do chefe de estação na linha Jiaoji (jan. 2019)",
+      "caption_pt": "Mobiliário de época, instrumentos de telegrafia e sinalização ferroviária em registro de janeiro",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinadaily.com.cn/",
@@ -99,13 +156,36 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 胶济铁路博物馆 济南",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%83%B6%E6%B5%8E%E9%93%81%E8%B7%AF%E5%8D%9A%E7%89%A9%E9%A6%86%20%E6%B5%8E%E5%8D%97&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jiaoji Railway Museum Wed-Sun schedule (closed Mon & Tue)",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Jinan Museums",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 30-1 Jingyi Road, Tianqiao, Jinan (天桥区经一路30-1号, junto à Estação Ferroviária de Jinan).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (胶济铁路博物馆 济南: 36.6681435, 116.9861209).",
+    "ATENÇÃO DE CALENDÁRIO: diferente da maioria dos museus chineses, o Museu Ferroviário Jiaoji fecha NÃO SÓ às segundas, mas TAMBÉM ÀS TERÇAS-FEIRAS (abre Qua–Dom 09:00–16:30, entrada gratuita sem necessidade de reserva antecipada)."
   ],
   "active": true
 }

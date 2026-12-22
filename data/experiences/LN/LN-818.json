@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.9238448,
+    "longitude": 121.6560626,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 1.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-818-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_harbour.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Dalian_harbour.JPG",
+      "author": "Paul Louis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Panorama da zona portuária de Dalian onde se inserem os antigos armazéns históricos",
+      "caption_pt": "Contexto portuário de Donggang/Zhongshan em Dalian (o Armazém nº 15 de 1929 integra a orla remodelada do Porto de Dalian; sem foto exclusiva interna no Commons).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-818-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Crane-booms-in-Dalian-harbour-01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dalian_Liaoning_China_Crane-booms-in-Dalian-harbour-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Guindastes e cais históricos do Porto de Dalian",
+      "caption_pt": "Paisagem industrial marítima do porto histórico de Dalian (Q1703582) junto à Rua Gangwan.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -96,12 +125,45 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 港湾街 (Gangwan Street / Dalian Port Warehouse 15 sector)",
+      "url": "https://www.openstreetmap.org/way/1118501349",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q1703582 — Port of Dalian",
+      "url": "https://www.wikidata.org/wiki/Q1703582",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Port of Dalian",
+      "url": "https://commons.wikimedia.org/wiki/Category:Port_of_Dalian",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002)."
+    "Campanha I Manchúria Industrial (G3-B002).",
+    "Geolocalização representativa do setor portuário imediato (WGS84, OSM way/1118501349): Rua Gangwan (港湾街, Haigun Plaza / Zhongshan), contígua ao Armazém nº 15; polígono amplo do Porto de Dalian em Wikidata Q1703582 (38.916667, 121.683333).",
+    "As 2 fotos ilustram o entorno portuário histórico imediato de Dalian (não há fotos exclusivas do interior cultural do Armazém nº 15 no Commons).",
+    "Tempo estimado via Bonde 201 / Metrô Linha 2 em Dalian: travel 0.4h ida e volta + waiting 0.1h + dur. min 1.0h = 1.5h."
   ],
   "active": true
 }

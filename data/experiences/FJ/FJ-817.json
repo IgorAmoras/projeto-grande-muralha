@@ -35,8 +35,8 @@
     "Hakka"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.6636627,
+    "longitude": 116.9740233,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,27 +52,27 @@
   "cost": {
     "currency": "CNY",
     "minimum": 50,
-    "maximum": 140,
+    "maximum": 98,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
     "opening_hours": "Diurno (~08:00–17:30 nos núcleos diurnos de Hongkeng e Gaobei; vizinha Nanjing executa horário de inverno 08:30–17:00 até 28/fev)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): noites frias e possíveis chuvas na serra de Longyan/Nanjing — levar capa e agasalho leve."
     ],
     "best_time": "Chegar cedo a Gaobei (Chengqilou ~50 CNY) antes dos ônibus de excursão de Xiamen e seguir a Hongkeng (~90 CNY)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-817-01",
+      "type": "cover",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yongding_Hongkeng_2013.10.04_08-48-34.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Yongding_Hongkeng_2013.10.04_08-48-34.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Zhenchenglou no agrupamento de Hongkeng em Yongding, Fujian",
+      "caption_pt": "O célebre 'Príncipe dos Tulous' construído em 1912 com síntese de anel defensivo Hakka e elementos neoclássicos",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-817-02",
+      "type": "gallery",
+      "author": "颐园新居",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengqi_Tulou_20140829.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Chengqi_Tulou_20140829.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Chengqilou no agrupamento de Gaobei em Yongding ('Rei dos Tulous')",
+      "caption_pt": "Edifício circular monumental de quatro anéis concêntricos e 400 quartos em terra batida",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "FJ-817-03",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yongding_Hongkeng_2013.10.03_15-34-18.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yongding_Hongkeng_2013.10.03_15-34-18.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Telhados e entorno rural de Zhenchenglou em Hongkeng",
+      "caption_pt": "Relação entre as habitações circulares de taipa e o vale agrícola de Yongding",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-817-04",
+      "type": "gallery",
+      "author": "Lennartbj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Fujian_Yongding_Hongkeng_Tulou_Zhencheng_Lou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/China_Fujian_Yongding_Hongkeng_Tulou_Zhencheng_Lou.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio interno concêntrico e colunatas de Zhenchenglou (janeiro)",
+      "caption_pt": "Corredores circulares de madeira e salão central vistos em janeiro",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "FJ-817-05",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancestral_hall.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ancestral_hall.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Salão ancestral e colunas neoclássicas internas de Zhenchenglou",
+      "caption_pt": "Eixo cerimonial interno de Zhenchenglou mostrando pórticos de influência ocidental no núcleo Hakka",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +164,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Zhenchenglou (Yongding)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%8C%AF%E6%88%90%E6%A5%BC%20%E6%B0%B8%E5%AE%9A&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Vernácula & Defensiva (G3-B020). Gaobei (~50 CNY) e Hongkeng (~90 CNY) vendem bilhetes por núcleo."
+    "Campanha Arquitetura Vernácula & Defensiva (G3-B020). Gaobei (~50 CNY) e Hongkeng (~90 CNY) vendem bilhetes por núcleo.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 em Zhenchenglou, Hongkeng (OSM relation/5148225); Gaobei Chengqilou em relation/12305267 (24.6634880, 117.0040066). Tarifas verificadas: Gaobei 50 CNY, Hongkeng 90 CNY, combinado de 2 dias 98 CNY. Conjunto fotográfico 100% disjunto de FJ-003."
   ],
   "active": true
 }

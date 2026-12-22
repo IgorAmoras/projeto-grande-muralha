@@ -34,8 +34,8 @@
     "tangshan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.596111,
+    "longitude": 118.179167,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,26 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Parque aberto diariamente (~07:00–19:00); Museu do Terremoto de Tangshan: Ter–Dom 09:00–16:00, segundas fechado",
+    "closed_days": [
+      "Segunda-feira no pavilhão museográfico interno"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã silenciosa entre terça e domingo para ler os muros nominais das 240 mil vítimas e caminhar pelas ruínas da Antiga Fábrica de Locomotivas preservadas de 1976",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 5
   },
   "ratings": {
     "cultural_depth": null,
@@ -77,7 +79,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-005-01",
+      "type": "cover",
+      "author": "E2568",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tangshan_Earthquake_Memorial_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Tangshan_Earthquake_Memorial_Park.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Muro memorial em granito negro com nomes das vítimas do terremoto de Tangshan (1976)",
+      "caption_pt": "Conjunto cívico erguido sobre ruínas preservadas da antiga área industrial de Tangshan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-005-02",
+      "type": "gallery",
+      "author": "E2568",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tangshan_Earthquake_Memorial_Park_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Tangshan_Earthquake_Memorial_Park_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Espelho d'água e alameda memorial no Parque do Terremoto de Tangshan (set. 2024)",
+      "caption_pt": "Integração paisagística contemporânea conectando as paredes de memória às ruínas de 1976",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-005-03",
+      "type": "gallery",
+      "author": "董辰兴",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%94%90%E5%B1%B1%E5%9C%B0%E9%9C%87%E5%8D%9A%E7%89%A9%E9%A6%86_%E5%9C%B0%E5%8A%A8%E4%BB%AA_%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/%E4%B8%AD%E5%9B%BD%E5%94%90%E5%B1%B1%E5%9C%B0%E9%9C%87%E5%8D%9A%E7%89%A9%E9%A6%86_%E5%9C%B0%E5%8A%A8%E4%BB%AA_%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Mural de registro e réplica do sismoscópio histórico de Zhang Heng diante do museu em Tangshan",
+      "caption_pt": "Contextualização científica e histórica da sismologia chinesa e do evento de 28/07/1976",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-005-04",
+      "type": "gallery",
+      "author": "时皓天",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%80%92%E5%A1%8C%E7%9A%84%E7%83%9F%E5%9B%B1_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%E5%80%92%E5%A1%8C%E7%9A%84%E7%83%9F%E5%9B%B1_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Chaminé industrial colapsada mantida in situ no setor das ruínas em fevereiro (fev. 2011)",
+      "caption_pt": "Testemunho físico preservado da antiga planta industrial de material rodante em inverno seco",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "唐山地震博物馆_河北省文物局",
@@ -102,13 +161,35 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q7683147 — Tangshan Earthquake Memorial Park",
+      "url": "https://www.wikidata.org/wiki/Q7683147",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Tangshan Earthquake Museum & Memorial Park free entry, 09:00-16:00 Mon closed",
+      "url": "https://www.visitbeijing.com.cn/",
+      "publisher": "VisitBeijing / Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Yuegezhuang Lu, 19, Lunan. Verificar separadamente o acesso ao parque e ao museu após a renovação. Respeitar áreas de luto e observar os vestígios somente dos espaços sinalizados.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: Wikidata Q7683147 (Parque Memorial do Terremoto de Tangshan)."
   ],
   "active": true
 }

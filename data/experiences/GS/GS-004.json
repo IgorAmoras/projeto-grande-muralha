@@ -55,22 +55,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Novembro a março, 9h–17h, segundo a Academia de Dunhuang.",
+    "opening_hours": "Inverno (1 nov – 31 mar): 09:00–17:00 (sujeito a interrupção de barcos no reservatório de Liujiaxia por gelo ou vento forte — confirmar acesso terrestre alternativo)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã clara em dia sem nevasca após confirmar navegação ou estrada local até Yongjing/Liujiaxia",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Grutas de Bingling em agosto de 2024.",
       "caption_pt": "Grutas de Bingling em agosto de 2024.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "GS-004-02",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Bingling_Temple_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/202609_Bingling_Temple_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Buda monumental sentado de 27 metros esculpido no paredão de arenito de Bingling (jul. 2026)",
+      "caption_pt": "Escultura Tang no desfiladeiro do Alto Rio Amarelo em Yongjing, Gansu",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-004-03",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Bingling_Temple_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/202609_Bingling_Temple_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarelas em níveis e nichos superiores do Templo Bingling (jul. 2026)",
+      "caption_pt": "Escadas metálicas dando acesso às grutas históricas desde os XVI Reinos até Ming",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-004-04",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Bingling_Temple_04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/202609_Bingling_Temple_04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Paredões cárstico-areníticos da garganta sob o reservatório de Liujiaxia (jul. 2026)",
+      "caption_pt": "Geologia acidentada às margens do Rio Amarelo na chegada às cavernas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-004-05",
+      "type": "gallery",
+      "author": "Jonashtand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:202609_Bingling_Temple_07.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/202609_Bingling_Temple_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estupas e formações erosivas de conglomerado vizinhas a Bingling (jul. 2026)",
+      "caption_pt": "Paisagem de pináculos vermelhos no desfiladeiro Jishixia",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -147,6 +203,16 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Dunhuang Academy — Bingling Temple Grottoes winter hours & freeze closure policy",
+      "url": "https://www.dha.ac.cn/",
+      "publisher": "Dunhuang Academy",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
       ]
     }
   ],

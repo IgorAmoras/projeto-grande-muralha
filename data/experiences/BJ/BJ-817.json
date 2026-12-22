@@ -35,8 +35,8 @@
     "reconversão"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.899999,
+    "longitude": 116.467673,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.15,
+    "total": 2.65
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-817-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Korean_Artists_Exhibition_Beijing_02_%2815730976826%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Korean_Artists_Exhibition_Beijing_02_(15730976826).jpg",
+      "author": "Korea.net / Jeon Han",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Interior de galeria expositiva do Today Art Museum em Pequim",
+      "caption_pt": "Espaço expositivo interno do Today Art Museum (08/11/2014)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-817-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%E8%BF%BD%E5%AF%BB%E2%85%A0_%E8%BF%BD%E5%AF%BB%E2%85%A1_%E6%97%A0%E5%B0%BD%E4%B9%8B%E6%97%8B%E2%85%A3%E5%8C%97%E4%BA%AC%E7%AB%99_%E4%BB%8A%E6%97%A5%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BF%BD%E5%AF%BB%E2%85%A0_%E8%BF%BD%E5%AF%BB%E2%85%A1_%E6%97%A0%E5%B0%BD%E4%B9%8B%E6%97%8B%E2%85%A3%E5%8C%97%E4%BA%AC%E7%AB%99_%E4%BB%8A%E6%97%A5%E7%BE%8E%E6%9C%AF%E9%A6%86.jpg",
+      "author": "进阶的无处",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Instalação escultórica contemporânea em cartaz no Today Art Museum em 2024",
+      "caption_pt": "Instalação escultórica exibida no Today Art Museum (17/09/2024)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-817-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Jang_Seo-hee_at_The_Exhibition_of_Three_Korean_Artists_at_Today_Art_Museum_in_Beijing%2C_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jang_Seo-hee_at_The_Exhibition_of_Three_Korean_Artists_at_Today_Art_Museum_in_Beijing,_China.jpg",
+      "author": "Korea.net / Jeon Han",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Abertura de exposição no salão principal do Today Art Museum",
+      "caption_pt": "Ambiente de visitação em exposição no Today Art Museum (08/11/2014)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.todayartmuseum.com/",
@@ -96,13 +139,25 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q7812188",
+      "title": "Today Art Museum (Q7812188) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: Building 4, Pingod Community, 32 Baiziwan Road, Chaoyang (朝阳区百子湾路32号苹果社区4号楼). Ingressos cobrados por exposição (referência 40–80 CNY).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Metrô Linha 7/10 até Shuangjing (双井站) ou Linha 7 até Baiziwan (百子湾站) + caminhada de 10–15 min. Levar passaporte físico.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô + caminhada a partir do centro); waiting=0.15h (bilheteria local/QR); total=2.65h sobre recommended=2h."
   ],
   "active": true
 }

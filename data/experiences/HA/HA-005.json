@@ -55,22 +55,22 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Inverno 08:00–17:00 (última venda 16:30, fechamento completo 18:00)",
+    "opening_hours": "Inverno (nov–mar): diariamente 08:00–17:30 (última entrada ~17:00; iluminação noturna suspensa no inverno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "CRÍTICO EM FEVEREIRO: o famoso passeio noturno iluminado ('Night Tour') fica FECHADO de 1º de novembro até fim de fevereiro — visitação exclusivamente diurna até 17:00!"
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã clara para percorrer primeiro a Colina Oeste (Fengxian Si, onde a luz da manhã entra melhor) e cruzar a ponte para a Colina Leste e Xiangshan",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Buda Vairocana em Fengxian, Longmen, em registro histórico",
       "caption_pt": "Buda Vairocana em Fengxian, Longmen, em registro histórico · 06/01/2001",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-005-02",
+      "type": "gallery",
+      "author": "thierrytutin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4588215465).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/2010_CHINE_%284588215465%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Escarpas calcárias da Colina Oeste com dezenas de nichos das Grutas de Longmen sobre o rio Yi",
+      "caption_pt": "Frente principal das grutas budistas escavadas entre os Wei do Norte e a dinastia Tang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-005-03",
+      "type": "gallery",
+      "author": "thierrytutin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4591388042).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2010_CHINE_%284591388042%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista ampla do grande Vairocana e guardiões no setor Fengxian Si, Longmen",
+      "caption_pt": "Escultura monumental Tang concluída em 675 d.C. sob mecenato da corte imperial",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-005-04",
+      "type": "gallery",
+      "author": "thierrytutin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4591394188).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/2010_CHINE_%284591394188%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Detalhe dos bodhisattvas e reis celestiais ao lado do Buda Vairocana em Fengxian Si",
+      "caption_pt": "Plasticidade anatômica e expressão vigorosa da estatuária clássica Tang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-005-05",
+      "type": "gallery",
+      "author": "thierrytutin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_CHINE_(4590836321).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/2010_CHINE_%284590836321%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarelas escavadas ligando caverna após caverna ao longo do desfiladeiro de Longmen",
+      "caption_pt": "Circulação pedonal no paredão da Colina Oeste em Luoyang",
+      "season": "spring",
       "verified": true
     }
   ],

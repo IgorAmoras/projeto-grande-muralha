@@ -37,8 +37,8 @@
     "fevereiro"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 44.3896452,
+    "longitude": 128.1225774,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,8 +48,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.5,
+    "total": 5.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-825-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xuexiang_7.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Xuexiang_7.jpg",
+      "author": "EditQ",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Casas de madeira cobertas por espessos 'cogumelos' de neve em Xuexiang (dezembro)",
+      "caption_pt": "Aldeia Florestal de Shuangfeng (Snow Town) em pleno inverno (24/12/2023), destino final da travessia pelo Monte Yangcao.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-825-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B9%A1%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/%E9%9B%AA%E4%B9%A1%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Telhados cobertos de neve profunda em janeiro em Xuexiang",
+      "caption_pt": "Registro de 9 de janeiro ilustrando o acúmulo espesso de neve característico da cordilheira Zhangguangcai.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-825-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B9%A1%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E9%9B%AA%E4%B9%A1%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%E5%85%A5%E5%8F%A3_-_panoramio.jpg",
+      "author": "江上清风1961",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Portal nevado do Parque Florestal Nacional de Xuexiang em janeiro",
+      "caption_pt": "Acesso rodoviário e turístico de inverno no entorno da vila de Shuangfeng (registro de 09/01/2010).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-825-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E4%B9%A1%E6%96%87%E5%8C%96%E5%B1%95%E8%A7%88%E9%A6%86_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E9%9B%AA%E4%B9%A1%E6%96%87%E5%8C%96%E5%B1%95%E8%A7%88%E9%A6%86_1.jpg",
+      "author": "EditQ",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Centro de exposições culturais na vila de Xuexiang em dezembro",
+      "caption_pt": "Equipamento cultural interno na área principal de Xuexiang (24/12/2023), útil para aquecimento após a trilha.",
+      "season": "Inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -96,12 +153,45 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 雪谷 / Trilha Xuegu–Xuexiang (node/9527537982)",
+      "url": "https://www.openstreetmap.org/node/9527537982",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 羊草山 Monte Yangcao (node/9527553456)",
+      "url": "https://www.openstreetmap.org/node/9527553456",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:China Snow Town",
+      "url": "https://commons.wikimedia.org/wiki/Category:China_Snow_Town",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Se descer para o lado de Snow Town (Xuexiang), atentar que Xuexiang cobra ingresso próprio separado na saída/entrada sul."
+    "Campanha I Manchúria de Inverno (G3-B004). Se descer para o lado de Snow Town (Xuexiang), atentar que Xuexiang cobra ingresso próprio separado na saída/entrada sul.",
+    "Geolocalização principal (WGS84, OSM node/9527537982): ponto de início/referência da rota Xuegu–Xuexiang em Dongsheng Linchang (Wuchang/Harbin). Pontos auxiliares: cume do Monte Yangcao (OSM node/9527553456: 44.354457, 128.174148) e vila Shuangfeng/Xuexiang no lado de Hailin/Mudanjiang.",
+    "Atenção geográfica crítica: existe outra localidade homônima '东升林场' no norte de Heilongjiang (Yichun, Wikidata Q31856241: 48.50855, 129.30905). A travessia Xuegu–Xuexiang situa-se ao sul (~44.35–44.39 N, ~128.12–128.25 E).",
+    "Travel preservado como null por depender de logística interurbana variável (Harbin, Yabuli ou Mudanjiang); waiting 0.5h controle/shuttle interno + dur. min 5.0h = total 5.5h. Esforço físico 5 em função de travessia de ~15 km em montanha nevada abaixo de -20 °C."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "confucionismo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 18.37309,
+    "longitude": 109.16177,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,7 +57,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Bairro histórico aberto 24h; pavilhões internos da Academia em horário diurno (atenção para eventual folga de segunda-feira)",
+    "opening_hours": "Cidade antiga aberta 24h (lojas/salas ~09:00–22:00); Academia Confucionista sujeita a fechamento de manutenção às segundas",
     "closed_days": [
       "Pavilhões internos da Academia podem fechar às segundas-feiras"
     ],
@@ -68,13 +68,13 @@
       "Fevereiro ensolarado e seco (~24–28 °C); alta estação de escape de inverno em Sanya, mas Yazhou recebe muito menos turismo que as praias."
     ],
     "best_time": "Manhã entre terça e domingo",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HI-814-01",
+      "type": "cover",
+      "author": "木子弓长",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanya_Yazhou_Yacheng_Xuegong_20150101.134646.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sanya_Yazhou_Yacheng_Xuegong_20150101.134646.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal Dacheng e pátio frontal da Academia Confucionista de Yacheng em Sanya (jan. 2015)",
+      "caption_pt": "Registro de janeiro da mais austral academia confucionista histórica conservada na China",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-814-02",
+      "type": "gallery",
+      "author": "木子弓长",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanya_Yazhou_Yacheng_Xuegong_20150101.135016.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sanya_Yazhou_Yacheng_Xuegong_20150101.135016.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal de veneração confucionista no eixo central de Yacheng Xuegong (jan. 2015)",
+      "caption_pt": "Estrutura cerimonial e vigamentos preservados da tradição educativa imperial na fronteira sul",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-814-03",
+      "type": "gallery",
+      "author": "木子弓长",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sanya_Yazhou_Yacheng_Xuegong_20150101.141413.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sanya_Yazhou_Yacheng_Xuegong_20150101.141413.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alas laterais e coberturas cerâmicas da Academia de Yazhou sob céu de inverno (jan. 2015)",
+      "caption_pt": "Testemunho arquitetônico da antiga prefeitura mais meridional do Império Chinês",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ctrip.com/",
@@ -96,12 +139,23 @@
         "visit.closed_days",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — Yacheng Confucian Temple Q133306896",
+      "url": "https://www.wikidata.org/wiki/Q133306896",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Hainan (G3-B027)."
+    "Campanha Expansão Hainan (G3-B027).",
+    "Coordenada WGS84: Academia de Yacheng em Yazhou registrada no Wikidata Q133306896 (18.37309, 109.16177)."
   ],
   "active": true
 }

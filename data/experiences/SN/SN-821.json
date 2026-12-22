@@ -35,8 +35,8 @@
     "epigrafia em bronze"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.49002,
+    "longitude": 107.84141,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,11 +57,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "opening_hours": "Terça a domingo, 09:00–17:00 (última entrada 16:30); fecha segundas (exceto feriados).",
     "closed_days": [
-      "Segunda-feira (exceto feriados)"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-821-01",
+      "type": "cover",
+      "author": "Deadkid dk",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ATa_he%2C_Shaanxi_History_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ta_he%2C_Shaanxi_History_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vaso zoomórfico Ta He em bronze da dinastia Zhou Ocidental oriundo do sítio de Zhouyuan",
+      "caption_pt": "Vaso ritual bronze Ta He da dinastia Zhou Ocidental oriundo de Fufeng/Zhouyuan (exposto em Xi'an; acervo representativo da cultura de Zhouyuan) · foto: Deadkid dk",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-821-02",
+      "type": "gallery",
+      "author": "Deadkid dk",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ADragon_pattern_lei%2C_shaanxi_history_museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Dragon_pattern_lei%2C_shaanxi_history_museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vaso bronze lei decorado com dragões da dinastia Zhou procedente de Zhouyuan",
+      "caption_pt": "Recipiente bronze Zhou Ocidental com decoração de dragões escavado na área de Zhouyuan · foto: Deadkid dk",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-821-03",
+      "type": "gallery",
+      "author": "Deadkid dk",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARi_ji_gong%2C_shaanxi_history_museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Ri_ji_gong%2C_shaanxi_history_museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Recipiente de vinho Ri Ji Gong em bronze da linhagem Zhou",
+      "caption_pt": "Vaso ritual Ri Ji Gong de bronze Zhou Ocidental procedente da bacia de Zhouyuan · foto: Deadkid dk",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-821-04",
+      "type": "gallery",
+      "author": "Deadkid dk",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARi_ji_square_yi%2C_shaanxi_history_museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ri_ji_square_yi%2C_shaanxi_history_museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vaso quadrado Ri Ji Fangyi em bronze Zhou de Zhouyuan",
+      "caption_pt": "Fangyi de bronze ritual Ri Ji procedente da área arqueológica de Zhouyuan · foto: Deadkid dk",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-821-05",
+      "type": "gallery",
+      "author": "Dennis Jarvis",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFlickr_-_archer10_%28Dennis%29_-_DSCN7369BB.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Flickr_-_archer10_%28Dennis%29_-_DSCN7369BB.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vaso bronze ritual Zhou em exposição em Shaanxi",
+      "caption_pt": "Peça cerimonial de bronze da civilização Zhou em Shaanxi · foto: Dennis Jarvis",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -95,12 +166,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Zhouyuan Site (Q198067)",
+      "url": "https://www.wikidata.org/wiki/Q198067",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Entrada gratuita."
+    "Campanha Arqueologia (G3-B009). Entrada gratuita.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q198067 (34.49002, 107.84141 — Sítio de Zhouyuan em Fufeng/Qishan). Nota museológica: não há fotos da fachada do Museu de Zhouyuan no Commons; as 5 imagens retratam bronzes escavados na região de Zhouyuan hoje mantidos no circuito de museus de Shaanxi."
   ],
   "active": true
 }

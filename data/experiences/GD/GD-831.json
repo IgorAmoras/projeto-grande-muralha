@@ -36,8 +36,8 @@
     "Reforma e Abertura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.108585,
+    "longitude": 113.237043,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 1.25
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Ano inteiro; clima ameno em Guangzhou em fevereiro."
     ],
     "best_time": "Fim da tarde em Shamian, entrando para ver a luz natural sobre o átrio da cascata e o chá cantonês tradicional",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-831-01",
+      "type": "cover",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.14.29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.14.29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre modernista do Hotel White Swan vista a partir da Ilha Shamian em Guangzhou",
+      "caption_pt": "Torre modernista do Hotel White Swan (1983) na extremidade sul da Ilha Shamian.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-831-02",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.15.03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.15.03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal e pórtico de acesso ao Hotel White Swan em Shamian",
+      "caption_pt": "Fachada de entrada do histórico hotel-marco da arquitetura chinesa pós-1978.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-831-03",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.15.56.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Guangzhou_Liwan_Baitian%60e_Binguan_2024-09-30_17.15.56.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo lateral e terraços voltados para o encontro fluvial de Bai'etan",
+      "caption_pt": "Volumetria do edifício junto à orla da confluência de Bai'etan.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-831-04",
+      "type": "gallery",
+      "author": "Dzb0715",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gu_Xiang_Shui.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Gu_Xiang_Shui.JPG",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Jardim e cascata interna 'Águas da Terra Natal' no átrio central do Hotel White Swan",
+      "caption_pt": "Átrio monumental com a cascata e pavilhão Lingnan 'Gu Xiang Shui' (Águas da Terra Natal).",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gz.gov.cn/",
@@ -94,12 +151,36 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — White Swan Hotel (Q986382)",
+      "url": "https://www.wikidata.org/wiki/Q986382",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — White Swan Hotel category",
+      "url": "https://commons.wikimedia.org/wiki/Category:White_Swan_Hotel",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Socialista & Modernismo (G3-B011). A entrada às áreas públicas/átrio é tradicionalmente gratuita (restaurantes como Yutang Chunnuan exigem consumo/reserva)."
+    "Campanha Arquitetura Socialista & Modernismo (G3-B011). A entrada às áreas públicas/átrio é tradicionalmente gratuita (restaurantes como Yutang Chunnuan exigem consumo/reserva).",
+    "Coordenadas WGS84 (23.108585, 113.237043 · Wikidata Q986382) apontam diretamente para o edifício do Hotel White Swan (广州白天鹅宾馆) na Ilha Shamian, Liwan, Guangzhou.",
+    "Fotos selecionadas são estritamente exclusivas do Hotel White Swan e do jardim interno 'Águas da Terra Natal' (故乡水), sem duplicar arquivos da ficha da Ilha Shamian (GD-821).",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Guangzhou até Huangsha/Cultural Park e travessia a pé para Shamian + ~0.25h de acesso ao átrio (fila/mesa maior nos salões de dim sum exige reserva no Ano Novo Chinês) + 0.5h mínimo (total >= 1.25h)."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Rocco-Yim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.11722222,
+    "longitude": 113.32138889,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 3.2
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-824-01",
+      "type": "cover",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Guangdong_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Exterior em forma de caixa lacada em balanço estrutural do Museu Provincial de Guangdong em Zhujiang New Town.",
+      "caption_pt": "Nova sede do Museu Provincial de Guangdong projetada por Rocco Design (caixa de tesouros em treliça de aço).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-824-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Sheng_Bowuguan_2012.11.18_09-44-39.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Guangdong_Sheng_Bowuguan_2012.11.18_09-44-39.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada principal e espelho d'água de reflexão do Museu de Guangdong em Tianhe.",
+      "caption_pt": "Esplanada cívica e espelho d'água diante do Museu de Guangdong.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-824-03",
+      "type": "gallery",
+      "author": "そらみみ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Museum_20170915-1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Guangdong_Museum_20170915-1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva lateral mostrando a geometria fechada dos módulos do Museu Provincial de Guangdong.",
+      "caption_pt": "Aberturas geométricas e modulação estrutural da caixa museológica.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-824-04",
+      "type": "gallery",
+      "author": "XiaoGuoQuQ233",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Museum_-_1F(Look_down).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Guangdong_Museum_-_1F%28Look_down%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista interna de cima para baixo do saguão de distribuição no 1º piso do Museu de Guangdong.",
+      "caption_pt": "Grande saguão central conectando as galerias de história Lingnan, porcelanas marítimas e madeira entalhada.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-824-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:53334088348_Guangdong_Museum_(cropped).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/53334088348_Guangdong_Museum_%28cropped%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Detalhe das janelas recortadas na pele geométrica escura do Museu de Guangdong em dezembro.",
+      "caption_pt": "Textura de fachada e iluminação natural controlada nas galerias (dezembro).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gz.gov.cn/",
@@ -98,13 +169,26 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Guangdong Museum (Q5613636)",
+      "url": "https://www.wikidata.org/wiki/Q5613636",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada pelo Portão Oeste com passaporte original no horário agendado (Metrô Linha 3/5 Estação Zhujiang New Town / APM Guangzhou Opera House).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Museu Provincial de Guangdong em Zhujiang New Town (2 Zhujiang East Rd, Tianhe) via Wikidata Q5613636 (WGS84).",
+    "[Reserva & Passaporte] Reserva prévia obrigatória (liberação às 22:00 CST no WeChat oficial); passaporte estrangeiro aceito inserindo exatamente o nome completo como consta no documento, ou mediante apoio da equipe na Entrada Oeste individual (West Gate) portando o passaporte físico.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 3/5 (Zhujiang New Town) ou APM (Guangzhou Opera House); fila de segurança/conferência de passaporte ~0,3h. Total = 0,4 + 0,3 + 2,5 (mínimo) = 3,2h."
   ],
   "active": true
 }

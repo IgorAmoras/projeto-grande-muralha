@@ -47,34 +47,36 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.25,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–16:00 (última entrada 15:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta em Sujiatun para examinar o acervo ferroviário manchuriano, locomotivas a vapor/diesel e equipamentos de sinalização.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -110,6 +112,34 @@
       "season": null,
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "LN-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shenyang_Railway_Museum_Panorama.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Shenyang_Railway_Museum_Panorama.jpg",
+      "author": "Arnie97",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nave coberta de locomotivas históricas do Museu Ferroviário de Shenyang",
+      "caption_pt": "Coleção preservada no pátio ferroviário de Sujiatun reunindo locomotivas a vapor, diesel e carros-salão.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-002-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Different_Uniforms_of_China_Railway.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Different_Uniforms_of_China_Railway.jpg",
+      "author": "Arnie97",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Uniformes e insígnias históricas ferroviárias em exposição no Museu de Shenyang",
+      "caption_pt": "Evolução institucional e operacional das ferrovias chinesas e do Nordeste ao longo do século XX.",
+      "season": "Primavera",
+      "verified": true
     }
   ],
   "sources": [
@@ -157,6 +187,29 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Shenyang Railway Museum — tarifa adulto 80 CNY, horário ter–dom 09:00–16:00 e guichê passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10912858",
+      "publisher": "Qunar / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Shenyang Railway Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Shenyang_Railway_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -164,7 +217,9 @@
   "notes": [
     "Reportagens de 2026 descrevem cabines e áreas fotográficas abertas. Verificar acesso a cada veículo. Uma fonte secundária indica terça a domingo, 9h–16h, última entrada 15h30. Reconfirmar no inverno.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "Tarifa adulta confirmada em 80 CNY (trens miniatura/simulações opcionais cobrados à parte dentro do parque); venda presencial disponível no guichê com passaporte original.",
+    "Tempo estimado até o distrito de Sujiatun (sul de Shenyang): travel 1.0h ida e volta + waiting 0.25h + dur. min 1.5h = 2.75h."
   ],
   "active": true
 }

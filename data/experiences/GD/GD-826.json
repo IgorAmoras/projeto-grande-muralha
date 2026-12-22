@@ -35,8 +35,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.828153088414847,
+    "longitude": 113.65451118225901,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 6.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.2,
+    "waiting": 0.25,
+    "total": 5.45
   },
   "cost": {
     "currency": "CNY",
@@ -65,14 +65,14 @@
     "seasonality": [
       "Ano inteiro"
     ],
-    "best_time": null,
+    "best_time": "Chegar cedo (~09:00) entre quarta e domingo (Memorial Lin Zexu fecha segundas e Museu da Batalha Naval fecha terças!), combinando os dois núcleos de táxi local",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-826-01",
+      "type": "cover",
+      "author": "Mx. Granger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Opium_War_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Opium_War_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Praça frontal e estátua monumental de Lin Zexu diante do Museu da Guerra do Ópio em Humen no inverno.",
+      "caption_pt": "Memorial Lin Zexu e sede urbana do Museu da Guerra do Ópio em Humen (janeiro).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-826-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Opium_War_Museum_11433-Humen_(48754798691).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Opium_War_Museum_11433-Humen_%2848754798691%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Tanques originais preservados onde Lin Zexu dissolveu os carregamentos de ópio em 1839 em Humen.",
+      "caption_pt": "Tanques históricos da queima/dissolução química do ópio com cal viva e sal em junho de 1839.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-826-03",
+      "type": "gallery",
+      "author": "Moody75",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Opium_War_Museum_entrance.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Opium_War_Museum_entrance.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Antigo pórtico de acesso histórico do Museu da Guerra do Ópio em Humen (registro de 1995).",
+      "caption_pt": "Fotografia histórica do antigo acesso museológico em Humen.",
+      "season": "all",
+      "verified": true
+    },
+    {
+      "id": "GD-826-04",
+      "type": "gallery",
+      "author": "Guangzhou Private Tours by Janvi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humen-opium-war-museum-weiyuan-fort-and-humen-bridge.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Humen-opium-war-museum-weiyuan-fort-and-humen-bridge.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Vista aérea do Forte Weiyuan, Museu da Batalha Naval e Ponte Humen sobre o estuário de Bocca Tigris.",
+      "caption_pt": "Posição estratégica de artilharia costeira dos fortes de Bocca Tigris guardando o acesso a Cantão.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-826-05",
+      "type": "gallery",
+      "author": "Jim X",
+      "source_url": "https://commons.wikimedia.org/wiki/File:JX769009-_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/JX769009-_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Casamata em pedra e canhões costeiros preservados no Forte Weiyuan em Humen.",
+      "caption_pt": "Bateria costeira do Forte Weiyuan em Dongguan.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.dg.gov.cn/",
@@ -94,13 +165,25 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Opium War Museum (Q11174401) & Weiyuan Fort (Q11625313)",
+      "url": "https://www.wikidata.org/wiki/Q11174401",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Entrada gratuita em todos os polos mediante reserva real-name no WeChat (鸦片战争博物馆) com passaporte.",
-    "Candidato D-G2-084 promovido em G2-B36. Fácil acesso de trem-bala até a Estação Humen (entre Guangzhou e Shenzhen)."
+    "Candidato D-G2-084 promovido em G2-B36. Fácil acesso de trem-bala até a Estação Humen (entre Guangzhou e Shenzhen).",
+    "[Geolocalização] Sede do Museu da Guerra do Ópio / Tanques de Humen via Wikidata Q11174401 (WGS84); Forte Weiyuan e Museu da Batalha Naval localizam-se a ~5 km na foz em 22.79826, 113.62073 (Wikidata Q11625313) e Forte Shajiao em ~22.76205, 113.66449 (OSM node/13057611594).",
+    "[Tempo] Humen exige trem-bala Guangzhou Sul/Shenzhen Norte até Humen HSR + carro local entre Memorial Lin Zexu e Forte Weiyuan (~2,2h ida e volta + deslocamento interno); checagem gratuita com passaporte ~0,25h. Total = 2,2 + 0,25 + 3,0 (mínimo) = 5,45h."
   ],
   "active": true
 }

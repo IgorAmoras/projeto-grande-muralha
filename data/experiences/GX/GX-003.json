@@ -35,8 +35,8 @@
     "nanning"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.777209,
+    "longitude": 108.397774,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,26 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:15); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil para examinar o grande salão dos tambores de bronze (tonggu) de diferentes tipologias e épocas",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-003-01",
+      "type": "cover",
+      "author": "Cangminzho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4009.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea em forma de tambor de bronze do Museu das Culturas Étnicas de Guangxi",
+      "caption_pt": "Complexo arquitetônico às margens do rio Yong em Nanning inspirado nos tambores históricos de bronze",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-003-02",
+      "type": "gallery",
+      "author": "Cangminzho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4098.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4098.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e cobertura estrutural do Museu das Culturas Étnicas de Guangxi",
+      "caption_pt": "Circulação externa junto às galerias principais em Nanning",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-003-03",
+      "type": "gallery",
+      "author": "Cangminzho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4133.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4133.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão monumental de tambores de bronze (tonggu) históricos em Guangxi",
+      "caption_pt": "Conjunto de tambores de bronze fundidos da antiguidade meridional chinesa",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-003-04",
+      "type": "gallery",
+      "author": "Cangminzho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4134.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86_4134.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Expositores comparativos das minorias étnicas de Guangxi",
+      "caption_pt": "Trajes, instrumentos musicais e engenharia têxtil Zhuang, Yao, Miao e Dong",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-003-05",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A3%AE%E6%96%87%E5%8C%96%E5%B1%95.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86%E5%A3%AE%E6%96%87%E5%8C%96%E5%B1%95.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria temática da cultura Zhuang no Museu de Nanning",
+      "caption_pt": "Painéis e objetos rituais dedicados ao povo Zhuang e à bacia do Zuojiang",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "相约三月三，探访广西民族博物馆的文化宝藏",
@@ -112,13 +185,24 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata Q48886574 — Anthropology Museum of Guangxi",
+      "url": "https://www.wikidata.org/wiki/Q48886574",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acervo documentado não garante exposição de cada peça. Houve demonstração de chá dong e atividade de reprodução de padrões dos tambores em outubro de 2026. Verificar programação de fevereiro, entrada e mediação em inglês.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: Wikidata Q48886574 (Museu de Antropologia/Etnologia de Guangxi em Nanning)."
   ],
   "active": true
 }

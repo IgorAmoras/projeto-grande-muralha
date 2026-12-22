@@ -36,8 +36,8 @@
     "Montanhas Zhongnan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.04633333,
+    "longitude": 108.26467778,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-828-01",
+      "type": "cover",
+      "author": "Zeus1234",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALouguan_Gate.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Louguan_Gate.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico monumental da entrada histórica do complexo taoista de Louguantai em Zhouzhi",
+      "caption_pt": "Entrada histórica do complexo taoista de Louguantai (plataforma Shuojingtai) aos pés dos Qinling · foto: Zeus1234",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-828-02",
+      "type": "gallery",
+      "author": "Zeus1234",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALouguan_Temple.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Louguan_Temple.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Santuário elevado no terraço antigo onde a tradição situa o ensinamento de Laozi",
+      "caption_pt": "Terraço tradicional do Santuário de Louguantai (Shuojingtai) em Zhouzhi · foto: Zeus1234",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-828-03",
+      "type": "gallery",
+      "author": "Zeus1234",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALouguan_Hall.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Louguan_Hall.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão principal de culto taoista em madeira na colina de Louguantai",
+      "caption_pt": "Salão cerimonial de arquitetura taoista em Louguantai · foto: Zeus1234",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-828-04",
+      "type": "gallery",
+      "author": "Jmhullot",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALao_Tze_statue%2C_Louguantai_Temple.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lao_Tze_statue%2C_Louguantai_Temple.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Estátua monumental de Laozi (autor do Daodejing) no recinto de Louguantai",
+      "caption_pt": "Estátua de Laozi associada à tradição da redação do Daodejing em Louguantai · foto: Jmhullot",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-828-05",
+      "type": "gallery",
+      "author": "China2013",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ALouguantai_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Louguantai_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Jardins de bambu e pátios inclinados ao longo da encosta de Louguantai",
+      "caption_pt": "Bosque de bambus e escadarias históricas do complexo taoista de Louguantai · foto: China2013",
+      "season": "verao",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Louguan (Q661163)",
+      "url": "https://www.wikidata.org/wiki/Q661163",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar antes da viagem se algum pavilhão anexo específico passou a exigir bilhete separado."
+    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar antes da viagem se algum pavilhão anexo específico passou a exigir bilhete separado.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q661163 (34.04633333, 108.26467778)."
   ],
   "active": true
 }

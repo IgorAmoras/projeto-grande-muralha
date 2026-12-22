@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.1212005,
+    "longitude": 113.5518353,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro"
     ],
     "best_time": "Tarde em Coloane combinando os estaleiros com a vila histórica de pescadores.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "MO-814-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Lai_Chi_Vun_Shipyard.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lai_Chi_Vun_Shipyard.jpg",
+      "author": "Macau government",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Construção tradicional de casco de junco de madeira nos estaleiros históricos de Lai Chi Vun",
+      "caption_pt": "Registro histórico do ofício tradicional de carpintaria naval em madeira nos antigos estaleiros de Coloane (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Lai_Chi_Vun_Shipyards_entry_03-07-2023.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lai_Chi_Vun_Shipyards_entry_03-07-2023.jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galpões X11–X15 revitalizados dos Estaleiros Navais de Lai Chi Vun em Coloane",
+      "caption_pt": "Acesso principal aos pavilhões industriais de madeira e zinco preservados na orla de Coloane (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-814-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Lai_Chi_Vun_Shipyards_baord_03-07-2023.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lai_Chi_Vun_Shipyards_baord_03-07-2023.jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painéis informativos patrimoniais na entrada dos estaleiros de Lai Chi Vun",
+      "caption_pt": "Mapa e sinalização interpretativa dos lotes industriais navais de Lai Chi Vun em Coloane (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-814-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Lai_Chi_Vun_Shipyards_03-07-2023%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lai_Chi_Vun_Shipyards_03-07-2023(1).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estruturas em estacas e coberturas sobre a maré na baía de Lai Chi Vun",
+      "caption_pt": "Vista lateral dos telheiros navais apoiados sobre estacas de madeira à beira da enseada de Coloane (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.macaotourism.gov.mo/",
@@ -93,6 +150,26 @@
         "summary",
         "cost",
         "visit.opening_hours"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · Estaleiros Navais de Lai Chi Vun (way/1376929190)",
+      "url": "https://www.openstreetmap.org/way/1376929190",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

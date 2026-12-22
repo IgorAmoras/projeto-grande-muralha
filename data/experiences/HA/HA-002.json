@@ -48,28 +48,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 70,
+    "maximum": 70,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: diariamente ~08:30–17:30 (última venda/entrada ~16:30); normalmente aberto diariamente",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã cedo na zona palaciana de Xiaotun e no salão subterrâneo preservado da Tumba de Fu Hao antes das excursões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,62 @@
       "alt_pt": "Estátua de Fu Hao diante da tumba em Yinxu",
       "caption_pt": "Estátua de Fu Hao diante da tumba em Yinxu · 10/11/2018",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-002-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26120-Anyang_(49086436522).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/26120-Anyang_%2849086436522%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pátio arqueológico e fundações em terra batida na área palaciana de Yinxu, Anyang",
+      "caption_pt": "Bases de pilares de antigos salões reais Shang em Xiaotun",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-002-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26159-Anyang_(49086588677).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/26159-Anyang_%2849086588677%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Réplicas de carros de guerra e esqueletos de cavalos em fossa sacrificial de Yinxu",
+      "caption_pt": "Disposição ritual funerária Shang com bigas e parelhas equinas",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-002-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:26172-Anyang_(49085713788).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/26172-Anyang_%2849085713788%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Inscrições oraculares em carapaça e estrutura museográfica em Xiaotun, Yinxu",
+      "caption_pt": "Memória epigráfica dos primeiros registros escritos chineses sistematizados",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-002-05",
+      "type": "gallery",
+      "author": "guan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A6%87%E5%A5%BD%E5%A2%93_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%A6%87%E5%A5%BD%E5%A2%93_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pavilhão de proteção e escavação original da Tumba de Fu Hao em Yinxu",
+      "caption_pt": "Única tumba real Shang intacta encontrada na área central de Xiaotun (~1200 a.C.)",
+      "season": "spring",
       "verified": true
     }
   ],

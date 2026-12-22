@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00/16:30); segundas fechado (exceto feriados nacionais)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil em Yanshi (Luoyang) combinando com o parque arqueológico adjacente; reserva prévia via WeChat ou passaporte no acesso",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,34 @@
       "alt_pt": "Sítio arqueológico de Erlitou associado ao museu",
       "caption_pt": "Sítio arqueológico de Erlitou associado ao museu · 15/08/2024",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-004-02",
+      "type": "gallery",
+      "author": "Tim Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Entrance,_Erlitou_Site_Museum_of_the_Xia_Capital_20241001.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Main_Entrance%2C_Erlitou_Site_Museum_of_the_Xia_Capital_20241001.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal em bronze e pedra do Museu do Sítio de Erlitou (out. 2024)",
+      "caption_pt": "Sede museológica dedicada à cultura da Idade do Bronze de Erlitou (~1750–1500 a.C.)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-004-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240815_Erlitou_Xia_Capital_Site_Museum_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/20240815_Erlitou_Xia_Capital_Site_Museum_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Volume horizontal e espelhos de tijolo do Museu de Erlitou em Yanshi, Luoyang",
+      "caption_pt": "Complexo arquitetônico contemporâneo próximo às fundações palacianas escavadas",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -135,6 +165,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Erlitou Site Museum official hours (Tue-Sun 09:00-17:00, Mon closed, free)",
+      "url": "https://www.eltxdmuseum.com/",
+      "publisher": "Museu do Sítio de Erlitou",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",

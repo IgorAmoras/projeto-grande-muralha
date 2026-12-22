@@ -35,8 +35,8 @@
     "Jilin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.82632,
+    "longitude": 126.55581,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Excelente complemento interno aquecido em fevereiro para a observação matinal de rime ice no rio Songhua (JL-005)."
     ],
     "best_time": "Tarde, após observar o gelo nos galhos pela manhã em JL-005.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-810-01",
+      "type": "cover",
+      "author": "JacobLyu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jilin_Meteorite_20251208.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Jilin_Meteorite_20251208.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fragmento Jilin Nº 1 do meteorito pétreo de 1976 no Museu da Cidade de Jilin",
+      "caption_pt": "Exemplar principal (1.770 kg) da chuva de meteoritos condríticos de março de 1976 exposto em Jilin City (dezembro de 2025)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-810-02",
+      "type": "gallery",
+      "author": "Francesc Fort",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jilin_Meteorite.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Jilin_Meteorite.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Superfície de ablação atmosférica do maior fragmento do meteorito Jilin Nº 1",
+      "caption_pt": "Detalhe da crosta de fusão do maior meteorito pétreo isolado conhecido em exibição museológica",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-810-03",
+      "type": "gallery",
+      "author": "子燮",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%84%8F%E5%BA%B5%E5%A1%91%E5%83%8F.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E9%87%91%E6%84%8F%E5%BA%B5%E5%A1%91%E5%83%8F.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escultura de Jin Yi'an na galeria de arte do Museu da Cidade de Jilin",
+      "caption_pt": "Pavilhão de artes plásticas e caligrafia anexo ao Museu da Cidade de Jilin",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Jilin_(meteorite)",
@@ -94,13 +137,24 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Jilin City Museum — Wikidata Q140494055",
+      "url": "https://www.wikidata.org/wiki/Q140494055",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 100 Jilin Street, distrito de Fengman, Jilin (丰满区吉林大街100号). O pavilhão principal não exige reserva, mas o Pavilhão nº 2 (Meteoritos) exige reserva real-name por horário no WeChat 吉林市博物馆; confirmar registro com passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Museu da Cidade de Jilin (Wikidata Q140494055). No inverno, confirmar horário regular (09:00–16:30, entrada até 16:00) vs extensão noturna sazonal até 21:00; pavilhão do meteorito utiliza controle de reserva."
   ],
   "active": true
 }

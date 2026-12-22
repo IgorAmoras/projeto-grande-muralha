@@ -36,8 +36,8 @@
     "renovacao-2025"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.87423,
+    "longitude": 125.30297,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno: a ausência de folhagem densa nos bosques arborizados da avenida revela inteiramente as fachadas monumentais."
     ],
     "best_time": "Caminhada norte–sul desde o Palácio Geológico (JL-817) pela Avenida Xinmin no fim da manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-816-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_site_of_the_State_Council_of_Puppet_Manchukuo_(20220826165854).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Former_site_of_the_State_Council_of_Puppet_Manchukuo_%2820220826165854%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigo Conselho de Estado de Manchukuo na Avenida Xinmin, Changchun",
+      "caption_pt": "Edifício monumental de estilo coroa imperial na Avenida Xinmin (hoje campus da Universidade de Jilin)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-816-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_site_of_the_State_Council_of_Puppet_Manchukuo_(20230723153148).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Former_site_of_the_State_Council_of_Puppet_Manchukuo_%2820230723153148%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe arquitetônico da torre central do antigo Conselho de Estado",
+      "caption_pt": "Torre axial eclética com cobertura tradicional sobre massa modernista da década de 1930",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-816-03",
+      "type": "gallery",
+      "author": "Iyoo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Puppet_Manchukuo_government%27s_State_Department_%E4%BC%AA%E6%BB%A1%E6%B4%B2%E5%9B%BD%E5%8A%A1%E9%99%A2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/The_Puppet_Manchukuo_government%27s_State_Department_%E4%BC%AA%E6%BB%A1%E6%B4%B2%E5%9B%BD%E5%8A%A1%E9%99%A2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista frontal do edifício do Conselho de Estado na Avenida Xinmin",
+      "caption_pt": "Eixo monumental da antiga capital colonial de Xinjing em Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-816-04",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manchukuo_State_Council_Building_cropped.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Manchukuo_State_Council_Building_cropped.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Perspectiva da fachada simétrica dos Oito Ministérios na Rua Xinmin",
+      "caption_pt": "Exemplo da arquitetura de transição nipo-imperial no eixo urbano de Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-816-05",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2002%E5%B9%B4_%E6%BB%A1%E6%B4%B2%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%97%A7%E5%9D%80_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/2002%E5%B9%B4_%E6%BB%A1%E6%B4%B2%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2%E6%97%A7%E5%9D%80_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Registro de 2002 do antigo prédio do Conselho de Estado de Manchukuo",
+      "caption_pt": "Vista histórica anterior às requalificações recentes do eixo da Avenida Xinmin",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jl.gov.cn/",
@@ -95,12 +166,23 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "Former State Council of Manchukuo — Wikidata Q10885605",
+      "url": "https://www.wikidata.org/wiki/Q10885605",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir reserva específica caso deseje entrar nas salas expositivas internas do antigo Conselho de Estado."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Conferir reserva específica caso deseje entrar nas salas expositivas internas do antigo Conselho de Estado.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 fixada no antigo Conselho de Estado de Manchukuo (Wikidata Q10885605), marco central da Avenida Xinmin (OSM way/41900705: 43.8690154, 125.3016784). Fachadas externas abertas em corredor urbano público."
   ],
   "active": true
 }

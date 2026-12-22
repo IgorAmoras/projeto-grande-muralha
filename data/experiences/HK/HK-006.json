@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Leia a densidade de Quarry Bay a partir do espaço público. Respeite os moradores e a sinalização.",
-  "description": "Complexo residencial de Quarry Bay. Respeitar a privacidade e as restrições de fotografia.",
-  "historical_context": null,
+  "description": "Conjunto de cinco edifícios residenciais privados colados em formato de E em Quarry Bay (Yick Cheong, Yick Fat, Montane, Oceanic e Fook Cheong), cujo pátio interno em U revela a geometria modular extrema da habitação urbana de alta densidade.",
+  "historical_context": "Ergueu-se entre o final dos anos 1960 e 1972 sobre terrenos da antiga refinaria de açúcar Taikoo em Quarry Bay para alojar milhares de famílias operárias em mais de 2.200 unidades compactas, antes de ganhar fama internacional no cinema e impor regras rígidas contra fotos invasivas.",
   "why_visit": "Leia a densidade de Quarry Bay a partir do espaço público. Respeite os moradores e a sinalização.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Enquadramento simétrico do poço de ventilação em U a partir do pátio comercial térreo",
+    "Galeria térrea original com lojas de bairro integradas diretamente sob as torres habitacionais",
+    "Sinalização condominial que evidencia os limites entre atrativo urbano e privacidade residencial"
+  ],
   "categories": [
     "architecture",
     "urbanism"
@@ -31,9 +35,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 0.5,
+    "recommended": 0.75,
+    "deep_dive": 1.25
   },
   "time_hours": {
     "travel": null,
@@ -42,26 +46,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Pátio comercial público aberto durante o dia; proibido acessar andares residenciais, usar drones ou fotografar com fins comerciais",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Acesso regular o ano inteiro pelo pátio térreo em Quarry Bay."
+    ],
+    "best_time": "Manhã em dia útil (09:00–11:30) para evitar filas de fotografia e reduzir incômodo aos moradores.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,6 +87,34 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Monster Building",
       "caption_pt": "Monster Building",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-006-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Yick_Cheong_Building_and_Yick_Fat_Building._Aug._2015.A.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yick_Cheong_Building_and_Yick_Fat_Building._Aug._2015.A.JPG",
+      "author": "Sakaori",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fachada interna em U dos blocos Yick Cheong e Yick Fat em Quarry Bay",
+      "caption_pt": "Sequência vertical de janelas e aparelhos de ar condicionado nos blocos Yick Cheong e Yick Fat (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-006-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yick_Cheong_Building_and_Yick_Fat_Building._Aug._2015.C.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yick_Cheong_Building_and_Yick_Fat_Building._Aug._2015.C.JPG",
+      "author": "Sakaori",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pátio interno e lojas térreas do Monster Building em Quarry Bay",
+      "caption_pt": "Perspectiva ascendente do pátio entre os edifícios residenciais Yick Cheong e Yick Fat (CC BY 3.0).",
       "season": null,
       "verified": true
     }
@@ -105,6 +139,27 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Yick Cheong Building (Monster Building) Visiting Etiquette",
+      "url": "https://www.discoverhongkong.com",
+      "publisher": "Hong Kong Tourism Board",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

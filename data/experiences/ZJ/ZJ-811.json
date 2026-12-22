@@ -36,8 +36,8 @@
     "teares"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.225,
+    "longitude": 120.14722222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Visita tranquila no inverno de Hangzhou, combinável com ZJ-002."
     ],
     "best_time": "Manhã em dia útil.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-811-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/China_Silk_Museum%2C_2017-11-12_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Silk_Museum,_2017-11-12_01.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Complexo principal e praça do Museu Nacional da Seda da China ao sul do Lago Oeste",
+      "caption_pt": "Pavilhões modernizados do Museu Nacional da Seda da China no vale de Yuhuangshan em Hangzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-811-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Fountain_of_China_National_Silk_Museum_20230730.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fountain_of_China_National_Silk_Museum_20230730.jpg",
+      "author": "Nat4Eben",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça da fonte em homenagem à Rota da Seda no pátio do museu",
+      "caption_pt": "Escultura central e pátio ajardinado de acesso ao Museu Nacional da Seda (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-811-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/China_silk_museum_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_silk_museum_01.jpg",
+      "author": "Huandy618",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria externa e circulação entre pavilhões expositivos de seda",
+      "caption_pt": "Pátio arborizado conectando os blocos de tecelagem, tingimento e conservação (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-811-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/China_silk_museum_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_silk_museum_02.jpg",
+      "author": "Huandy618",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edificação expositiva rodeada de jardins botânicos de amoreiras em Hangzhou",
+      "caption_pt": "Inserção paisagística do Museu Nacional da Seda ao lado das amoreiras cultivadas (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinasilkmuseum.com/",
@@ -99,6 +156,26 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata Q569019 — China National Silk Museum",
+      "url": "https://www.wikidata.org/wiki/Q569019",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -106,7 +183,8 @@
   "notes": [
     "Endereço: 73-1 Yuhuangshan Road, Hangzhou (杭州市玉皇山路73-1号).",
     "Reserva online individual abolida em 10/07/2024: entrada direta com passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Galerias externas/arquitetura selecionadas de forma 100% disjunta das peças arqueológicas têxteis usadas em ZJ-825."
   ],
   "active": true
 }

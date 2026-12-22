@@ -36,8 +36,8 @@
     "Guerra-Fria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.1825,
+    "longitude": 116.36361111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,21 +46,21 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.8,
+    "waiting": 0.3,
+    "total": 7.6
   },
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": 0,
+    "maximum": 20,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "09:00-17:00 (terça a domingo; última entrada 16:00)",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": true,
     "reservation_url": null,
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-839-img-01",
+      "type": "cover",
+      "author": "Jagooah",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_China_Aviation_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Entrance_of_the_China_Aviation_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão principal de acesso ao Museu da Aviação da China em Xiaotangshan",
+      "caption_pt": "Entrada principal do Museu da Aviação da China em Xiaotangshan, Changping.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-839-img-02",
+      "type": "gallery",
+      "author": "Shizhao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Aviation_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/China_Aviation_Museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio externo com aeronaves históricas expostas ao ar livre em Xiaotangshan",
+      "caption_pt": "Pista e pátio a céu aberto reunindo aeronaves civis e militares do acervo.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-839-img-03",
+      "type": "gallery",
+      "author": "Ronidong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Aviation_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beijing_Aviation_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fileira de caças Shenyang J-5 estacionados sob céu de inverno no Museu da Aviação",
+      "caption_pt": "Ala de caças Shenyang J-5 em exposição externa no inverno (janeiro de 2019).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-839-img-04",
+      "type": "gallery",
+      "author": "calflier001",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DATANGSHAN_AVIATION_MUSEUM_BEIJING_CHINA_OCT_2012_(8344788965).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/DATANGSHAN_AVIATION_MUSEUM_BEIJING_CHINA_OCT_2012_%288344788965%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Interior do grande hangar escavado na rocha da montanha Datangshan",
+      "caption_pt": "Hangar subterrâneo escavado na montanha Datangshan abrigando caças e bombardeiros históricos.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.visitbeijing.com.cn/",
@@ -99,13 +156,35 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "China Aviation Museum (Q776446) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q776446",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Beijing Aviation Museum.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Beijing_Aviation_Museum.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "NÃO aceita agendamento no mesmo dia nem entrada presencial sem reserva: reservar antecipadamente pelo WeChat oficial 中国航空博物馆 (aceita passaporte estrangeiro).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Parque externo gratuito (0 CNY), enquanto alas internas como o hangar subterrâneo na rocha podem cobrar ingresso separado (~20 CNY). Portar passaporte original; políticas de pré-agendamento para estrangeiros em sítios vinculados à força aérea variam — confirmar antes do deslocamento a Changping.",
+    "Tempo estimado (time_hours): travel=2.8h (ida e volta Metrô Linha Changping até Shahe + ônibus/táxi até Xiaotangshan); waiting=0.3h; total=7.6h sobre recommended=4.5h."
   ],
   "active": true
 }

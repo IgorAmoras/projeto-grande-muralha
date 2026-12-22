@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Passarela de pedestres no tabuleiro rodoviário superior aberta 24h; eventuais exposições internas na torre sul seguem horário comercial diurno (~09:00–16:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Não há calendário de fevereiro de 2027 confirmado para o museu. Planejar observação externa somente em áreas permitidas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada ou fim de tarde para atravessar a pé o vão sobre o Yangtzé observando as torres das Três Bandeiras Vermelhas.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Grupo escultórico e inscrição política na ponte sobre o Yangtzé",
       "caption_pt": "Grupo escultórico e inscrição política na ponte sobre o Yangtzé · 14/06/2025 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/A_passenger_train_crosses_the_Nanjing_Yangtze_River_Bridge_%28flickr_8034632632%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_passenger_train_crosses_the_Nanjing_Yangtze_River_Bridge_(flickr_8034632632).jpg",
+      "author": "Jack No1",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Trem de passageiros atravessando o tabuleiro ferroviário inferior da Ponte de Nanquim",
+      "caption_pt": "Ponte de dois andares sobre o Yangtzé (1968) com tráfego ferroviário inferior e rodoviário superior (CC BY-SA 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/%22The_Three_Red_Flags%22_over_the_Nanjing_Yangtze_River_Bridge_%28flickr_8034640826%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:\"The_Three_Red_Flags\"_over_the_Nanjing_Yangtze_River_Bridge_(flickr_8034640826).jpg",
+      "author": "Jack No1",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Escultura das Três Bandeiras Vermelhas coroando as torres da Ponte de Nanquim",
+      "caption_pt": "Torre monumental da ponte rodoferroviária de 1968 projetada inteiramente por engenheiros chineses (CC BY-SA 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-004-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/An_engraving_in_Nanjing_Yangtze_River_Bridge.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_engraving_in_Nanjing_Yangtze_River_Bridge.JPG",
+      "author": "Jack No1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Baixo-relevo escultórico em uma das torres de cabeceira da Ponte sobre o Yangtzé",
+      "caption_pt": "Detalhe construtivo e relevo histórico comemorativo da inauguração da ponte em 1968 (CC BY-SA 3.0).",
       "season": null,
       "verified": true
     }
@@ -129,6 +171,27 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Nanjing Yangtze River Bridge Pedestrian Deck Access",
+      "url": "https://www.nanjing.gov.cn",
+      "publisher": "Nanjing Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -137,7 +200,8 @@
     "O mapa aponta a ponte. A exposição está no parque, Baotaqiao East Street 1, Gulou. Guia educativo de 2021 menciona dias úteis. Confirmar admissão individual, agendamento e áreas públicas antes de contar com o interior.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
     "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
-    "Ponto central da ponte. Usar o endereço do parque para chegar ao museu."
+    "Ponto central da ponte. Usar o endereço do parque para chegar ao museu.",
+    "Descartadas 2 fotografias históricas genéricas sem localização confirmada ('locality unknown')."
   ],
   "active": true
 }

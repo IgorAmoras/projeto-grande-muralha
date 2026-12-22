@@ -37,8 +37,8 @@
     "mongolia-interior"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 49.2283333,
+    "longitude": 119.7361111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -55,11 +55,11 @@
     "currency": "CNY",
     "minimum": 30,
     "maximum": 120,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Serviço ferroviário diário conforme grade da China Railway (conferir 4183/4184 no 12306 em fev/2027).",
+    "opening_hours": "Trem lento 4184/4181 com partida diária matinal de Hailar (~08:15) rumo a Genhe e Mangui (~20:28); conferir grade ferroviária oficial no app 12306 antes do embarque",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
@@ -67,14 +67,14 @@
     "seasonality": [
       "Fevereiro: paisagem boreal 100% coberta por neve; nevascas pontuais podem gerar ajustes horários."
     ],
-    "best_time": "Trecho diurno Hailar → Genhe em fevereiro, usando trens noturnos Harbin ↔ Hailar como acesso principal.",
-    "availability": "unverified",
+    "best_time": "Embarque no trecho Hailar → Genhe em fevereiro para cruzar rios congelados e floresta boreal da Grande Khingan em -25 °C a -35 °C",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-813-01",
+      "type": "cover",
+      "author": "Sparktour",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4C_in_Hailar.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/China_Railways_DF4C_in_Hailar.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva diesel China Railways DF4C na estação de Hailar, Hulunbuir",
+      "caption_pt": "Tração ferroviária diesel operando na região de Hulunbuir rumo à taiga do norte",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "NM-813-02",
+      "type": "gallery",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:201207_A_YW22B_at_Hailaer_(Hailar)_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/201207_A_YW22B_at_Hailaer_%28Hailar%29_Railway_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Carro de passageiros YW22B estacionado em Hailar",
+      "caption_pt": "Material rodante convencional utilizado nos trens regionais de longa duração da Mongólia Interior",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-813-03",
+      "type": "gallery",
+      "author": "昴星团",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GENHE_Station_Platform.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/GENHE_Station_Platform.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Plataforma ferroviária da Estação de Genhe na floresta da Grande Khingan",
+      "caption_pt": "Parada em Genhe, cidade considerada um dos polos mais frios da China",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-813-04",
+      "type": "gallery",
+      "author": "Charlie fong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gegengol_in_Greater_Khingan_forest2017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gegengol_in_Greater_Khingan_forest2017.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Floresta de bétulas e coníferas da Cordilheira Grande Khingan",
+      "caption_pt": "Paisagem boreal atravessada pela ferrovia florestal entre Genhe e Mangui",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "NM-813-05",
+      "type": "gallery",
+      "author": "Prcshaw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Genhe_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Genhe_Railway_Station.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Fachada externa da Estação Ferroviária de Genhe, Hulunbuir",
+      "caption_pt": "Terminal intermediário estratégico para interromper ou pernoitar na rota Hailar–Mangui",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -95,12 +166,24 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q11150806 — Hailar Railway Station & Q11111000 — Genhe",
+      "url": "https://www.wikidata.org/wiki/Q11150806",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005)."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005).",
+    "Coordenada WGS84 registrada no ponto inicial de embarque: Estação de Hailar (Wikidata Q11150806: 49.2283333, 119.7361111). Referência intermediária: Estação de Genhe (Wikidata Q11111000: 50.7752778, 121.5027778).",
+    "Compra nominal obrigatória com passaporte via China Railway 12306 ou guichê da estação (~63 CNY assento duro integral; trechos parciais ~30 CNY)."
   ],
   "active": true
 }

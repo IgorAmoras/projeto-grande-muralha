@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.15,
+    "total": 3.45
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "Confirmar na recepção se há exigência temporária de documento passaporte para leitura no QR de visitação individual."
+    "Confirmar na recepção se há exigência temporária de documento passaporte para leitura no QR de visitação individual.",
+    "Coordenadas mantidas em null por ausência no Wikidata e no OSM Nominatim (localização documentada em Zhangjiang Hi-Tech Park, Zuchongzhi Rd Lane 2288, Edifício 1 Unisoc — conferir pino no Amap). Visitantes individuais (até 10 pessoas) NÃO precisam de agendamento prévio: cadastro por QR Code na recepção; estrangeiros devem ligar antes (021-20360600) para validar ingresso no parque tecnológico com passaporte.",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta Metrô Linha 2 Guanglan Rd / Jinke Rd em Zhangjiang); waiting=0.15h; total=3.45h sobre recommended=2h."
   ],
   "images": [],
   "sources": [
@@ -99,6 +101,18 @@
         "opening_hours",
         "description",
         "foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Shanghai Integrated Circuit Science and Technology Museum — visitor guidelines",
+      "url": "https://www.shicmuseum.com/",
+      "publisher": "SHIC Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "reservation",
+        "foreign_access",
+        "hours"
       ]
     }
   ],

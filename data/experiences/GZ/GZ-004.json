@@ -57,20 +57,20 @@
     "environment": "indoor",
     "opening_hours": "Inverno (dez–fev) 09:00–16:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (dez–fev): tarifa baixa de 100 CNY + 38 CNY ônibus/seguro; temperatura interna constante de 10–16 °C protege do frio úmido de Guizhou."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar antes das 15h30 (corte às 16h30 no inverno); interior constante a 10–16 °C protege do frio úmido externo",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "season": "Inverno",
       "verified": true,
       "id": "GZ-004-01"
+    },
+    {
+      "id": "GZ-004-02",
+      "type": "gallery",
+      "author": "Esiymbro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Zhijin_Cave_2019_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Inside_Zhijin_Cave_2019_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grande salão subterrâneo iluminado na Caverna de Zhijin (fev. 2019)",
+      "caption_pt": "Registro efetivo de fevereiro mostrando a escala monumental das câmaras cársticas em Guizhou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GZ-004-03",
+      "type": "gallery",
+      "author": "Esiymbro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhijin_Cave_Entrance_2019_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Zhijin_Cave_Entrance_2019_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acesso e pórtico natural de entrada da Caverna de Zhijin (fev. 2019)",
+      "caption_pt": "Início do circuito subterrâneo de inverno em Bijie",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GZ-004-04",
+      "type": "gallery",
+      "author": "Esiymbro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_Zhijin_Cave_2019_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Inside_Zhijin_Cave_2019_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espeleotema Árvore da Chuva Prateada (Silver Rain Tree) na Caverna de Zhijin (fev. 2019)",
+      "caption_pt": "Formação carbonática delicada depositada por gotejamento contínuo no salão interno",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GZ-004-05",
+      "type": "gallery",
+      "author": "Esiymbro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zhijin_Cave_2019_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Zhijin_Cave_2019_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Colunas e cortinas calcárias no percurso interno da Caverna de Zhijin (fev. 2019)",
+      "caption_pt": "Superposição de estalactites e estalagmites em ambiente de inverno com clima interno ameno",
+      "season": "winter",
+      "verified": true
     }
   ],
   "sources": [
@@ -137,6 +193,16 @@
         "cost",
         "visit.opening_hours",
         "notes"
+      ]
+    },
+    {
+      "title": "Zhijin Cave National Geopark — operação de inverno e tarifas sazonais",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Bijie",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
       ]
     }
   ],

@@ -36,8 +36,8 @@
     "campus"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.53694,
+    "longitude": 114.35638,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-813-01",
+      "type": "cover",
+      "author": "Howchou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AOld_law_school_building_of_whu.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Old_law_school_building_of_whu.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício histórico da antiga Faculdade de Direito da Universidade de Wuhan com telhado verde",
+      "caption_pt": "Antiga Faculdade de Direito do conjunto histórico republicano da Universidade de Wuhan (04/01/2012) · foto: Howchou",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-813-02",
+      "type": "gallery",
+      "author": "Howchou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AStudent_club_of_whu.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Student_club_of_whu.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo clube estudantil histórico da década de 1930 na Colina Luojia, Wuhan",
+      "caption_pt": "Clube Estudantil histórico do campus da Universidade de Wuhan no inverno (04/01/2012) · foto: Howchou",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-813-03",
+      "type": "gallery",
+      "author": "Howchou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWhu_student_government.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Whu_student_government.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Sede histórica do centro acadêmico e sociedade de debates no campus da Universidade de Wuhan",
+      "caption_pt": "Edifício republicano da antiga liga estudantil e debate da Universidade de Wuhan (04/01/2012) · foto: Howchou",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-813-04",
+      "type": "gallery",
+      "author": "me (w:User:pfctdayelise)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_University_-_arch.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Wuhan_University_-_arch.JPG",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Arco de pedra entre edifícios históricos dos alojamentos na Universidade de Wuhan",
+      "caption_pt": "Arco de ligação entre antigos alojamentos estudantis da década de 1930 (fevereiro de 2005) · foto: pfctdayelise",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-813-05",
+      "type": "gallery",
+      "author": "me (w:User:pfctdayelise)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_University_-_roof_tiles.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Wuhan_University_-_roof_tiles.JPG",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Detalhe das telhas vidradas azul-esverdeadas e beirais chineses em edifício moderno da Universidade de Wuhan",
+      "caption_pt": "Telhado esmaltado e híbrido sino-ocidental dos pavilhões republicanos de Luojia (fevereiro de 2005) · foto: pfctdayelise",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.wuhan.gov.cn/",
@@ -95,6 +166,16 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata: Early architecture of Wuhan University (Q11124590)",
+      "url": "https://www.wikidata.org/wiki/Q11124590",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -102,7 +183,10 @@
   "notes": [
     "A Universidade de Wuhan aboliu a reserva prévia obrigatória para visitantes comuns: entrada gratuita a pé pelos portões Luojia (珞珈门) ou Hongyi (弘毅门); estrangeiros apresentam passaporte original na triagem manual.",
     "Salas de aula, laboratórios, interior da biblioteca e dormitórios não são abertos ao público.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q11124590 (30.53694, 114.35638).",
+    "Atenção prática ao controle de entrada no campus fora da floração: verificar na semana da viagem se a universidade exige cadastro QR prévio para visitantes externos mesmo em fevereiro/início de março (portões aceitam passaporte com registro).",
+    "Conjunto completo de 5 fotos obtidas no inverno (janeiro e fevereiro)."
   ],
   "active": true
 }

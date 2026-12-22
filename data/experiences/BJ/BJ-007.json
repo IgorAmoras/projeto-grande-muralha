@@ -35,8 +35,8 @@
     "Morse"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.890031,
+    "longitude": 116.379397,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.25,
+    "total": 2.65
   },
   "cost": {
     "currency": "CNY",
@@ -59,20 +59,20 @@
     "environment": "indoor",
     "opening_hours": null,
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Somente mediante agendamento institucional/grupal prévio confirmado por telefone.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -104,13 +104,38 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q10902453",
+      "title": "Beijing Telecommunications Museum (Q10902453) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%80%9A%E4%BF%A1%E7%94%B5%E4%BF%A1%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "title": "北京通信电信博物馆 — Wikipedia (zh)",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Luomashi 9, Xicheng. A unidade da China Unicom é distinta do museu nacional na Xueyuan Road. Ligar antes para 66198899 em Pequim e confirmar visita individual, identificação e demonstrações.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "ALERTA DE ACESSO (auditoria dez/2026): esta unidade em Luomashi Dajie 9 (Xicheng, China Unicom) NÃO opera com entrada avulsa para visitantes individuais (不面向社会散客自由开放); o acesso exige agendamento direcionado/grupal ou autorização prévia com a Sociedade de Comunicações de Pequim / operadora.",
+    "Não confundir com o Museu de Telecomunicações da China (中国电信博物馆, Xueyuan Road 42, Haidian), que funciona em regime aberto gratuito de terça a domingo (09h–17h) com documento original.",
+    "Sem fotografias livres no Wikimedia Commons até a auditoria de 2026-12-21.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 4/7 Caishikou a partir do centro); waiting=0.25h (credenciamento em recepção corporativa caso aprovado); total=2.65h sobre recommended=2h."
   ],
   "active": true
 }

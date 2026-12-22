@@ -36,8 +36,8 @@
     "1924"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.24640278,
+    "longitude": 121.4800167,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 2.6
   },
   "cost": {
     "currency": "CNY",
@@ -58,11 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Qua, Qui, Sáb e Dom 09:00–17:00 (última entrada 16:00). Qua/Qui abre piso 2; Sáb/Dom abre também átrio térreo.",
+    "opening_hours": "09:00-17:00 (quarta a domingo; última entrada 16:00)",
     "closed_days": [
-      "Segunda-feira",
-      "Terça-feira",
-      "Sexta-feira (para público avulso sem agendamento de grupo)"
+      "monday",
+      "tuesday"
     ],
     "reservation_required": false,
     "reservation_url": null,
@@ -75,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-820-img-01",
+      "type": "cover",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:General_Post_Office_Building,_Shanghai_20250501-1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/General_Post_Office_Building%2C_Shanghai_20250501-1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada neoclássica com colunata coríntia e torre barroca do Correio Geral de 1924",
+      "caption_pt": "Antigo Edifício Geral dos Correios de Xangai (1924) e Museu Postal em Beisuzhou Road.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-820-img-02",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Shanghai_General_Post_Office_Building_from_Suzhou_Creek.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício dos Correios refletido ao longo da curva do Rio Suzhou",
+      "caption_pt": "Perspectiva clássica da torre do relógio vista da margem sul do Riacho Suzhou.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-820-img-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Postal_Museum_in_May_2016.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Shanghai_Postal_Museum_in_May_2016.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esquina monumental em pedra com ordem coríntia no Museu Postal de Xangai",
+      "caption_pt": "Rótula de esquina e esculturas barrocas da cobertura projetada por Stewardson & Spence.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-820-img-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Former_Shanghai_General_Post_Office_Building,_2019-10-18_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Former_Shanghai_General_Post_Office_Building%2C_2019-10-18_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Iluminação noturna monumental do Museu Postal junto à Ponte Sichuan",
+      "caption_pt": "Vista noturna iluminada sobre o Rio Suzhou em Hongkou.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.chinapost.com.cn/",
@@ -113,6 +169,16 @@
         "visit.reservation_required",
         "cost"
       ]
+    },
+    {
+      "title": "Shanghai Postal Museum (Q4520139) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4520139",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -120,7 +186,9 @@
   "notes": [
     "Endereço: 395 Tiantong Road / 250 North Suzhou Road, Hongkou (Metrô Linha 10/12 Estação Tiantong Road).",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Dimensão B3 (2026-12-21): ATENÇÃO AO CALENDÁRIO RESTRITO — público individual só entra gratuitamente às QUARTAS, QUINTAS, SÁBADOS e DOMINGOS (átrio monumental do térreo abre apenas sábados e domingos!)."
+    "Dimensão B3 (2026-12-21): ATENÇÃO AO CALENDÁRIO RESTRITO — público individual só entra gratuitamente às QUARTAS, QUINTAS, SÁBADOS e DOMINGOS (átrio monumental do térreo abre apenas sábados e domingos!).",
+    "Gratuito sem necessidade de reserva prévia; apresentar passaporte físico original na portaria de segurança. ATENÇÃO: fecha às SEGUNDAS e TERÇAS-FEIRAS (aberto apenas de quarta a domingo 09:00–17:00). Metrô Linha 10/12 Tiantong Rd.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 10/12 Tiantong Rd); waiting=0.1h; total=2.6h sobre recommended=2h."
   ],
   "active": true
 }

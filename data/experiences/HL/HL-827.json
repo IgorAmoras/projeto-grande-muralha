@@ -37,8 +37,8 @@
     "silencio"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 48.13472,
+    "longitude": 129.18748,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 6.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 4.75
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-827-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xiangshui_Creek,_Wuying_National_Forest_Park,_Heilongjiang,_China_(6_September_2016).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Xiangshui_Creek%2C_Wuying_National_Forest_Park%2C_Heilongjiang%2C_China_%286_September_2016%29.jpg",
+      "author": "William L. Farr",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Riacho Xiangshui na reserva de pinheiros-coreanos do Parque Florestal de Wuying",
+      "caption_pt": "Floresta primária de pinheiro-coreano (Pinus koraiensis) no Pequeno Khingan, que no inverno é percorrida sobre trilhas nevadas.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,12 +110,34 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q28927786 — Wuying National Forest Park",
+      "url": "https://www.wikidata.org/wiki/Q28927786",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — File:Xiangshui Creek, Wuying National Forest Park...",
+      "url": "https://commons.wikimedia.org/wiki/File:Xiangshui_Creek,_Wuying_National_Forest_Park,_Heilongjiang,_China_(6_September_2016).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Faixa de custo aproximada para entrada de inverno + traslado interno."
+    "Campanha I Manchúria de Inverno (G3-B004). Faixa de custo aproximada para entrada de inverno + traslado interno.",
+    "Geolocalização (WGS84, Wikidata Q28927786): Parque Florestal Nacional de Wuying (五营国家森林公园), Yichun, Pequeno Khingan.",
+    "Tempo estimado a partir do centro urbano/estação de Yichun (~65 km por trecho): travel 2.0h ida e volta + waiting 0.25h entrada/shuttle + dur. min 2.5h = 4.75h."
   ],
   "active": true
 }

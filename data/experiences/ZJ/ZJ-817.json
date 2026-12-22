@@ -35,8 +35,8 @@
     "Hangzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.3236223,
+    "longitude": 120.3582137,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,8 @@
     "seasonal_value": null
   },
   "notes": [
-    "ALERTA DE SAZONALIDADE: em fevereiro as universidades chinesas frequentemente estão em recesso de inverno (hanjia) e com controle de acesso ao campus; confirmar previamente pelo telefone oficial (+86-571-86876589)."
+    "ALERTA DE SAZONALIDADE: em fevereiro as universidades chinesas frequentemente estão em recesso de inverno (hanjia) e com controle de acesso ao campus; confirmar previamente pelo telefone oficial (+86-571-86876589).",
+    "Coordenada representativa do campus principal da Universidade China Jiliang em Xiasha (OSM relation/9347260), que abriga o museu. Sem fotografias específicas do acervo metrológico na Commons."
   ],
   "images": [],
   "sources": [
@@ -99,6 +100,16 @@
         "cost",
         "opening_hours",
         "closed_days"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 中国计量大学 (relation/9347260)",
+      "url": "https://www.openstreetmap.org/relation/9347260",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

@@ -37,8 +37,8 @@
     "Sichuan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.0916428,
+    "longitude": 103.3090379,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 4.0,
+    "waiting": 0.25,
+    "total": 6.75
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-815-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_1.jpg",
+      "author": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panda-gigante na Reserva Natural Nacional de Wolong (Sichuan)",
+      "caption_pt": "Exemplar na base montanhosa de Wolong/Gengda (~1.700 m de altitude), onde as temperaturas frias mantêm alta atividade diurna.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-815-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_2.jpg",
+      "author": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panda-gigante em recinto aberto naturalizado na reserva de Wolong",
+      "caption_pt": "Ambiente florestal serrano de Wolong Shenshuping, distinto da base urbana de Chengdu (SC-010).",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-815-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260907_Pandas_at_Wolong_National_Nature_Reserve_image_10.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/20260907_Pandas_at_Wolong_National_Nature_Reserve_image_10.jpg",
+      "author": "TarnishedPath",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panda-gigante descansando em habitat de altitude em Wolong",
+      "caption_pt": "Vegetação e relevo encaixado do vale de Gengda na borda leste de Aba.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-815-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pandas!!_(GIANT_PANDA-WOLONG-SICHUAN-CHINA)_(2150600169).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Pandas%21%21_%28GIANT_PANDA-WOLONG-SICHUAN-CHINA%29_%282150600169%29.jpg",
+      "author": "Chi King",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Panda-gigante em dezembro na neve de Wolong (2007)",
+      "caption_pt": "Registro de 25 de dezembro em Wolong ilustrando comportamento ativo em terreno nevado de inverno.",
+      "season": "Inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -95,13 +152,45 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 耿达镇 (Gengda Town, Wenchuan — Shenshuping Panda Base district)",
+      "url": "https://www.openstreetmap.org/relation/2166914",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q1464658 — Wolong National Nature Reserve",
+      "url": "https://www.wikidata.org/wiki/Q1464658",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Pandas at Wolong National Nature Reserve",
+      "url": "https://commons.wikimedia.org/wiki/Category:Wolong_National_Nature_Reserve",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa adulta ~85–90 CNY; cerca de 2h de carro/ônibus desde Chengdu pela rodovia de Dujiangyan/Yingxiu.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Geolocalização em nível de vila/município (WGS84, OSM relation/2166914): 耿达镇 (Gengda Town, Wenchuan, onde fica a Base Shenshuping a ~1.700 m; reserva ampla Wolong Q1464658). Excluídas imagens de zoológico em Washington DC capturadas erroneamente em busca anterior.",
+    "Tempo estimado em bate-volta rodoviário desde Chengdu (via Dujiangyan/Yingxiu ~2h por trecho): travel 4.0h ida e volta + waiting 0.25h + dur. min 2.5h = 6.75h."
   ],
   "active": true
 }

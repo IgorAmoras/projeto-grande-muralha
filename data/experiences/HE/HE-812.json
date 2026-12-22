@@ -38,8 +38,8 @@
     "xiongan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.055749,
+    "longitude": 116.15323,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Ano inteiro"
     ],
     "best_time": "Bate-volta diurno saindo de Pequim Oeste ou combinando com chegada/saída pelo Aeroporto Daxing.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-812-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:324056_at_Xiong%27an_HSR_Station_(20250217110118).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/324056_at_Xiong%27an_HSR_Station_%2820250217110118%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada elíptica monumental da Estação Ferroviária de Xiong'an em fevereiro de 2025",
+      "caption_pt": "Registro exato de meados de fevereiro mostrando a arquitetura em forma de gota d'água na planície de Hebei",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-812-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Platforms_of_Xiongan_Railway_Station_(20201227141036).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Platforms_of_Xiongan_Railway_Station_%2820201227141036%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cobertura de plataformas com grandes vãos iluminados e integração solar em Xiong'an (dez. 2020)",
+      "caption_pt": "Infraestrutura ferroviária equipada com painéis fotovoltaicos de teto em larga escala",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-812-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CR400AF-2050%40IQP_(20201227140933).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/CR400AF-2050%40IQP_%2820201227140933%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem de alta velocidade Fuxing CR400AF chegando pela linha Pequim–Xiong'an em dezembro",
+      "caption_pt": "Conexão de ~50 minutos ligando Pequim Oeste ao novo polo urbano de Hebei",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-812-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:324059_at_Xiong%27an_Railway_Station_South_Square_(20250217110317).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/324059_at_Xiong%27an_Railway_Station_South_Square_%2820250217110317%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça sul de transferência intermodal na Estação de Xiong'an em fevereiro de 2025",
+      "caption_pt": "Integração rodoviária e urbana recente da Zona de Nova Área de Xiong'an",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.xiongan.gov.cn/",
@@ -95,12 +152,23 @@
         "summary",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q58075669 — Xiong'an Railway Station",
+      "url": "https://www.wikidata.org/wiki/Q58075669",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-203 promovido em G2-B37. Custo estimado refere-se às passagens de trem-bala ida e volta desde Pequim (~80–120 CNY total); acesso à estação e áreas urbanas é gratuito."
+    "Candidato D-G2-203 promovido em G2-B37. Custo estimado refere-se às passagens de trem-bala ida e volta desde Pequim (~80–120 CNY total); acesso à estação e áreas urbanas é gratuito.",
+    "Coordenada WGS84: Wikidata Q58075669 (Estação de Xiong'an: 39.055749, 116.15323). Todas as fotos documentam condições reais de inverno (dezembro e 17 de fevereiro!)."
   ],
   "active": true
 }

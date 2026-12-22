@@ -36,8 +36,8 @@
     "transporte urbano"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 27.838836,
+    "longitude": 113.151682,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro; bate-volta ferroviário rápido a partir de Changsha pela linha interurbana Changzhutan."
     ],
     "best_time": "Combinar em Zhuzhou com visita ao Centro China Power Valley da CRRC (HN-814)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HN-817-01",
+      "type": "cover",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Veículo articulado autônomo de trânsito rápido sem trilhos (ART / Zhigui) operando em Zhuzhou (mar. 2019)",
+      "caption_pt": "Composição elétrica de 3 módulos conduzida por visão computacional sobre faixas ópticas pintadas no asfalto (registro de início de março)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-817-02",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alinhamento óptico de pista exclusiva e estação elevada leve do sistema ART em Zhuzhou",
+      "caption_pt": "Solução híbrida desenvolvida pela CRRC Zhuzhou entre VLT ferroviário e ônibus articulado com direção nas múltiplas rodas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-817-03",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cabine frontal bidirecional e sistema de câmeras/sensores de rastreamento de faixa do Zhigui",
+      "caption_pt": "Engenharia de controle de trajetória articulada acoplada a marcação viária contínua",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-817-04",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/%E6%A0%AA%E6%B4%B2%E6%99%BA%E8%BD%A8_5.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Articulação modular e plataforma acessível da linha piloto ART em Zhuzhou",
+      "caption_pt": "Infraestrutura urbana sem catenária contínua ou assentamento de trilhos metálicos pesados",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.voc.com.cn/",
@@ -94,12 +151,23 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 株洲站 (eixo ART Zhuzhou)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%A0%AA%E6%B4%B2%E7%AB%99&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China das Máquinas & Ferroviária (G3-B021). Tarifa de transporte coletivo padrão ~2 CNY por trecho."
+    "Campanha A China das Máquinas & Ferroviária (G3-B021). Tarifa de transporte coletivo padrão ~2 CNY por trecho.",
+    "Coordenada WGS84 no nó modal central da rede junto à Estação de Zhuzhou (OSM Nominatim: 27.8388360, 113.1516820). Fotos de 03/03/2019 ilustram com precisão o início de março em Zhuzhou."
   ],
   "active": true
 }

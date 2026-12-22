@@ -36,8 +36,8 @@
     "Pingyao"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.2851212,
+    "longitude": 112.2709188,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno (fev): temperaturas frias abaixo de zero em Shanxi, frequentes nevadas fotogênicas; o espetáculo teatral 'Encore Pingyao' (238 CNY) costuma fechar às segundas e em datas específicas de manutenção."
     ],
     "best_time": "Manhã em Shuanglin + tarde em Zhenguo usando Didi/táxi a partir da cidade velha",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-816-01",
+      "type": "cover",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Zhenguo_Si_2013.08.26_15-26-20.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pingyao_Zhenguo_Si_2013.08.26_15-26-20.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Salão dos Dez Mil Budas (Wanfo Dian, 963 d.C.) no Templo Zhenguo nos arredores de Pingyao",
+      "caption_pt": "Terceiro edifício de madeira mais antigo preservado na China (dinastia Han do Norte, cinco dinastias)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-816-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Shuanglin_Si_2013.08.26_08-49-25.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pingyao_Shuanglin_Si_2013.08.26_08-49-25.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio principal e beirais do Templo Shuanglin nos arredores de Pingyao",
+      "caption_pt": "Complexo célebre por mais de duas mil esculturas em argila pintada Ming–Qing",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-816-03",
+      "type": "gallery",
+      "author": "Shakti",
+      "source_url": "https://commons.wikimedia.org/wiki/File:D%C3%A9esse_de_la_mis%C3%A9ricorde_aux_mille_bras.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/D%C3%A9esse_de_la_mis%C3%A9ricorde_aux_mille_bras.jpg",
+      "license": "CC BY-SA 1.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/1.0",
+      "alt_pt": "Escultura em argila policromada de Guanyin dos Mil Braços no Templo Shuanglin",
+      "caption_pt": "Obra-prima escultórica Ming suspensa e policromada do Salão dos Mil Budas em Shuanglin",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-816-04",
+      "type": "gallery",
+      "author": "Patrick20242023",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%87%E5%9B%BD%E5%AF%BA%E5%A4%A9%E7%8E%8B%E6%AE%BF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/%E9%95%87%E5%9B%BD%E5%AF%BA%E5%A4%A9%E7%8E%8B%E6%AE%BF.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão dos Reis Celestes e pátio de entrada do Templo Zhenguo",
+      "caption_pt": "Eixo frontal que conduz ao pavilhão Wanfo de 963 d.C. em Zhenguo",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-816-05",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hall_of_Buddha_in_Shuanglin_Temple.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hall_of_Buddha_in_Shuanglin_Temple.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Grupo estatuário em argila colorida preservado nos salões laterais de Shuanglin",
+      "caption_pt": "Expressividade dramática da tradição escultórica de argila de Shanxi",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.pygc.com/",
@@ -94,12 +165,24 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 镇国寺 平遥 & Wikidata Q837991 双林寺",
+      "url": "https://www.openstreetmap.org/way/338573555",
+      "publisher": "OpenStreetMap / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Antiga & Descobertas (G3-B020). Shuanglin (~28–35 CNY) e Zhenguo (~20–25 CNY) são cobrados separadamente do combo interno das ruas de Pingyao (125 CNY)."
+    "Campanha Arquitetura Antiga & Descobertas (G3-B020). Shuanglin (~28–35 CNY) e Zhenguo (~20–25 CNY) são cobrados separadamente do combo interno das ruas de Pingyao (125 CNY).",
+    "Coordenada WGS84 registrada no Templo Zhenguo: way OSM 338573555 (37.2851212, 112.2709188, nordeste de Pingyao); Templo Shuanglin fica ao sudoeste (Wikidata Q837991: 37.1708333, 112.125).",
+    "ALERTA CONSERVAÇÃO 2026–2028: o Salão Qianfo (千佛殿) do Templo Shuanglin encontra-se em intervenção/fechamento parcial programado entre julho de 2026 e setembro de 2028 — verificar quais salões estão acessíveis durante fevereiro de 2027."
   ],
   "active": true
 }

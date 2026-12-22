@@ -36,8 +36,8 @@
     "cyberpunk"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.5583878,
+    "longitude": 106.6660429,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "No inverno de fevereiro o céu escurece mais cedo (~18h30–19h), encurtando a espera pela hora azul."
     ],
     "best_time": "Chegar entre 18h30 e 19h30 para a hora azul e o acendimento das luzes.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-812-01",
+      "type": "cover",
+      "author": "夜的贵阳",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD%E6%96%87%E5%8C%96%E8%89%BA%E6%9C%AF%E4%B8%AD%E5%BF%83.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Centro de Arte de Huaguoyuan ('Casa Branca') iluminado junto ao lago em Guiyang",
+      "caption_pt": "Edificação eclética monumental que concentra a silhueta urbana noturna do megacomplexo Huaguoyuan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GZ-812-02",
+      "type": "gallery",
+      "author": "NAN LIU",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torres residenciais de altíssima densidade no megaprojeto urbano de Huaguoyuan",
+      "caption_pt": "Escala vertical de um dos maiores complexos habitacionais contemporâneos da China",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GZ-812-03",
+      "type": "gallery",
+      "author": "NAN LIU",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E8%B4%B5%E9%98%B3%E8%8A%B1%E6%9E%9C%E5%9B%AD1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva de torres gêmeas e vias elevadas de Huaguoyuan em Guiyang",
+      "caption_pt": "Urbanismo vertical intensivo inserido diretamente sobre antigo assentamento suburbano",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GZ-812-04",
+      "type": "gallery",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E6%9E%9C%E5%9B%AD%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_-_Huaguoyuan_Wetland_Park_-_2015.07_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E8%8A%B1%E6%9E%9C%E5%9B%AD%E6%B9%BF%E5%9C%B0%E5%85%AC%E5%9B%AD_-_Huaguoyuan_Wetland_Park_-_2015.07_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Parque úmido central cercado por arranha-céus no núcleo de Huaguoyuan",
+      "caption_pt": "Espelho d'água de circulação pública entre o setor residencial e o Centro de Arte",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-812-05",
+      "type": "gallery",
+      "author": "Baycrest",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huaguoyuan_Wetland_Park.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Huaguoyuan_Wetland_Park.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Encontro entre o calçadão do parque úmido e a base comercial de Huaguoyuan",
+      "caption_pt": "Caminhada urbana gratuita acessível a pé no fim de tarde",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.people.com.cn/",
@@ -94,13 +165,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 花果园 贵阳",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%8A%B1%E6%9E%9C%E5%9B%AD%20%E8%B4%B5%E9%98%B3&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "O interior da 'Casa Branca' em geral não é aberto ao público comum; o foco da experiência é o urbanismo noturno externo, o lago e as passarelas. Metrô Linha 3, Estação Huaguoyuan (花果园站).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: complexo Huaguoyuan no OSM way/696117677 (26.5583878, 106.6660429)."
   ],
   "active": true
 }

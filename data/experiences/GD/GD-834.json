@@ -36,8 +36,8 @@
     "Guangdong"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.3764959,
+    "longitude": 112.5745413,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 8
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 3.0,
+    "waiting": 0.5,
+    "total": 7.0
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Inverno (fev): clima excelente e pouco calor; atenção para passes anuais com restrição eventual durante a semana do Ano Novo Chinês."
     ],
     "best_time": "Chegar cedo a Zilicun e Majianglong de carro local/aplicativo entre núcleos rurais",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-834-01",
+      "type": "cover",
+      "author": "Stefan Fussan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zili_Village_Yunhuan_Lou_0005.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Zili_Village_Yunhuan_Lou_0005.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Torres fortificadas Yunhuan Lou e Yangxian em meio aos campos de Zilicun, Kaiping",
+      "caption_pt": "Conjunto de diaolou em Zilicun combinando engenharia defensiva em concreto e arquitetura eclética.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-834-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:18372-Kaiping_(44417516495).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/18372-Kaiping_%2844417516495%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pavilhão e residência ajardinada em Liyuan Garden (立园), em Kaiping",
+      "caption_pt": "Jardim Liyuan, complexo residencial e paisagístico de diáspora chinesa nos anos 1920–1930.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-834-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250830_Fangshi_Denglou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/20250830_Fangshi_Denglou.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre de vigia Fangshi Denglou erguida em Kaiping com lanterna e mirante elevado",
+      "caption_pt": "Fangshi Denglou (方氏灯楼), torre comunal de vigia e iluminação construída pelos clãs locais.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-834-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250830_Chickens_in_Majianglong.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/20250830_Chickens_in_Majianglong.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Viela rural sombreada na aldeia histórica de Majianglong cercada por bambuzais",
+      "caption_pt": "Cotidiano rural e tecido habitacional tradicional entre as torres da aldeia de Majianglong.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-834-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260219_Quan_Lu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/20260219_Quan_Lu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Residência fortificada Quan Lu em Jinjiangli fotografada em meados de fevereiro",
+      "caption_pt": "Torre residencial Quan Lu (泉庐) em Jinjiangli sob luz de meados de fevereiro em Guangdong.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.jiangmen.gov.cn/",
@@ -94,12 +165,45 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — Zilicun Diaolou and Villages (way/838161569)",
+      "url": "https://www.openstreetmap.org/way/838161569",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata — Liyuan Garden (Q17030987) e Kaiping Diaolou (Q16303641)",
+      "url": "https://www.wikidata.org/wiki/Q17030987",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Kaiping Diaolou category",
+      "url": "https://commons.wikimedia.org/wiki/Category:Kaiping_Diaolou",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha O Desconhecido Desconhecido (G3-B020). Trem de Guangzhou Sul até Kaiping Sul facilita a base; táxi/carro é essencial para conectar Zilicun e Majianglong."
+    "Campanha O Desconhecido Desconhecido (G3-B020). Trem de Guangzhou Sul até Kaiping Sul facilita a base; táxi/carro é essencial para conectar Zilicun e Majianglong.",
+    "Coordenadas WGS84 principais (22.3764959, 112.5745413 · OpenStreetMap way/838161569) representam o núcleo histórico de Zilicun (自力村碉楼与村落), em Tangkou, Kaiping. Núcleos irmãos do circuito UNESCO documentados: Jardim Liyuan (22.352799, 112.559189 · Wikidata Q17030987), Aldeia Majianglong (22.287158, 112.563071 · OSM way/860536515) e Jinjiangli (22.261814, 112.520782 · Wikidata Q16303641).",
+    "time_hours: estimativa editorial para ida e volta de Guangzhou Sul até Kaiping Sul por trem rápido (~1h cada trecho) mais táxi local conectando Zilicun, Liyuan e Majianglong (~1h adicional, soma ~3.0h) + ~0.5h de bilheterias entre núcleos + 3.5h mínimo em campo (total >= 7.0h)."
   ],
   "active": true
 }

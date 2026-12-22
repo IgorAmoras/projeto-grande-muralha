@@ -38,8 +38,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.350136,
+    "longitude": 106.005973,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Em fevereiro, verificar previsão de neve ou gelo: condições severas de congelamento podem fechar temporariamente as passarelas elevadas das grutas."
     ],
     "best_time": "Meio da manhã ao início da tarde em dia seco de inverno.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-811-01",
+      "type": "cover",
+      "author": "颐园居",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maiji_Mountain_Grottoes_20260929.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Maiji_Mountain_Grottoes_20260929.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escarpa vertiginosa das Grutas de Maijishan coberta de passarelas em Tianshui (set. 2026)",
+      "caption_pt": "Domo de conglomerado vermelho abrigando quase 200 grutas escavadas desde o século IV",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-811-02",
+      "type": "gallery",
+      "author": "颐园居",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maiji_Mountain_Grotto_20260929.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Maiji_Mountain_Grotto_20260929.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarelas metálicas suspensas dando acesso aos nichos elevados de Maijishan (set. 2026)",
+      "caption_pt": "Engenharia contemporânea de acesso sobre precipícios substituindo antigas escadas em madeira",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-811-03",
+      "type": "gallery",
+      "author": "颐园居",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buddhist_cave_sculptures_of_Maijishan_Grottoes_20260929.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Buddhist_cave_sculptures_of_Maijishan_Grottoes_20260929.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esculturas em argila pintada protegidas por nichos escavados em Maijishan (set. 2026)",
+      "caption_pt": "Refinamento expressivo e sorrisos arcaicos da estatuária dos Wei do Norte e do Oeste",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-811-04",
+      "type": "gallery",
+      "author": "颐园居",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buddhist_statues_of_Maijishan_Grottoes_20260929.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Buddhist_statues_of_Maijishan_Grottoes_20260929.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto policromado de bodhisattvas em argila sobre parede de Maijishan (set. 2026)",
+      "caption_pt": "Preservação excepcional de modelagem em estuque e pigmentos originais",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Maijishan_Grottoes",
@@ -96,13 +153,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q1885375 — Maijishan Grottoes",
+      "url": "https://www.wikidata.org/wiki/Q1885375",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Custo combinado de referência: Bilhete Tipo A com passarelas (80 CNY) + ônibus interno obrigatório de 3 km em subida (30 CNY) = 110 CNY. Grutas especiais de proteção máxima cobram taxa adicional separada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q1885375 (Grutas de Maijishan, Tianshui)."
   ],
   "active": true
 }

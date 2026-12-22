@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 55,
+    "maximum": 70,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (dez–fev): 08:30–18:00 (bilheteria e última entrada às 16:30); alta temporada (mar–nov) 70 CNY.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
-      "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
+      "Tarifa reduzida de inverno confirmada pelo museu entre dezembro e fevereiro (55 CNY adulto; sobe para 70 CNY em março, afetando dias 01–05/03/2027)."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã entre 09:00 e 12:00 para percorrer o museu subterrâneo com piso de vidro sobre os fossos e o museu arqueológico antes das 16:30.",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +78,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-005-01",
+      "type": "cover",
+      "author": "曲浩田",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%99%B5.jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/%E6%B1%89%E9%98%B3%E9%99%B5.jpeg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Entardecer invernal sobre o tumulo piramidal de Han Yangling em Xianyang",
+      "caption_pt": "Mamoa do Mausoléu do Imperador Jing de Han (Han Yangling) no inverno de dezembro (2013) · foto: 曲浩田",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-005-02",
+      "type": "gallery",
+      "author": "申威隆",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%99%B5%E5%85%B5%E9%A9%AC%E4%BF%91.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/%E6%B1%89%E9%98%B3%E9%99%B5%E5%85%B5%E9%A9%AC%E4%BF%91.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estatuetas cerâmicas nuas articuladas da dinastia Han Ocidental escavadas em Yangling",
+      "caption_pt": "Figurinhas funerárias nus de cerâmica (que originalmente vestiam trajes de seda) em Han Yangling (fev/2010) · foto: 申威隆",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-005-03",
+      "type": "gallery",
+      "author": "Bairuilong",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHan_Yangling_sydsida.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Han_Yangling_sydsida.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Face sul do túmulo de terra batida do Imperador Jing em Xianyang",
+      "caption_pt": "Vista meridional da pirâmide funerária de Han Yangling (2014) · foto: Bairuilong",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-005-04",
+      "type": "gallery",
+      "author": "Bairuilong",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AUtgr%C3%A4ving_Han_Yangling_2.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Utgr%C3%A4ving_Han_Yangling_2.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fosso subterrâneo climatizado com passarelas de vidro em Han Yangling",
+      "caption_pt": "Galerias arqueológicas subterrâneas in situ sob piso transparente em Han Yangling (2014) · foto: Bairuilong",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-005-05",
+      "type": "gallery",
+      "author": "David Stanley from Nanaimo, Canada",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHan_Yangling_Mausoleum_%2848820814388%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Han_Yangling_Mausoleum_%2848820814388%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarelas suspensas iluminadas sobre os depósitos animais e carros de Han",
+      "caption_pt": "Visão do fosso protegido com animais domésticos e séquito funerário Han (2019) · foto: David Stanley",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "西咸新区“发现历史·文博寻宝线”发布-陕西省西咸新区开发建设管理委员会",
@@ -131,6 +202,18 @@
         "coordinates"
       ],
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "汉景帝阳陵博物院官方票价及冬季开放时间（12-2月淡季55元/3-11月70元，08:30-18:00）",
+      "url": "https://www.hylmuseum.cn/",
+      "publisher": "Museu Han Yangling",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -138,7 +221,8 @@
   "notes": [
     "O aviso de 2026 para o Festival do Meio Outono indicou compra nominal pelo WeChat 汉景帝阳陵博物院. Conferir tarifa de inverno, exigência de reserva, passaporte e conexão de volta.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado."
+    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado.",
+    "Sazonalidade financeira exata na janela da viagem: 55 CNY até 28/02/2027 (baixa temporada dez–fev) e 70 CNY a partir de 01/03/2027 (mar–nov). Venda/reserva aceita passaporte via plataformas OTA como Trip.com/Ctrip ou verificação no guichê."
   ],
   "active": true
 }

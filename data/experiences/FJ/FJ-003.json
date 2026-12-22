@@ -33,8 +33,8 @@
     "田螺坑土楼群"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.5872,
+    "longitude": 117.055,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 60,
+    "maximum": 115,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente ~08:00–21:00 (bilheterias e ônibus internos diurnos até fim de tarde)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar cedo (~08:30) ao mirante superior antes da neblina e dos ônibus de excursão; fim de tarde com luz lateral",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Conjunto de cinco tulou de Tianluokeng",
       "caption_pt": "Conjunto de cinco tulou de Tianluokeng · 29/08/2014",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "FJ-003-02",
+      "type": "gallery",
+      "author": "Gisling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Earth_buildings-Tianluokeng.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Earth_buildings-Tianluokeng.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Conjunto clássico dos cinco tulous de Tianluokeng em Nanjing",
+      "caption_pt": "Aglomerado Hakka de quatro edifícios circulares em torno de um núcleo quadrado em terra batida",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-003-03",
+      "type": "gallery",
+      "author": "Apana4u",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fujian_Tulou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Fujian_Tulou.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio interno e galerias concêntricas de madeira em tulou de Fujian",
+      "caption_pt": "Anéis de circulação interna em madeira e cobertura cerâmica voltados ao pátio comunitário",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-003-04",
+      "type": "gallery",
+      "author": "Christopher Harriot from Penang, Malaysia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China%27s_800_year_old_apartments_the_USA_thought_were_nuclear_reactors_(40597667173).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/China%27s_800_year_old_apartments_the_USA_thought_were_nuclear_reactors_%2840597667173%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista panorâmica do mirante superior sobre Tianluokeng",
+      "caption_pt": "Relação topográfica dos telhados concêntricos com os terraços agrícolas do vale de Shuyang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "FJ-003-05",
+      "type": "gallery",
+      "author": "Scott Edmunds",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Circular_rooftop_(17452330442).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Circular_rooftop_%2817452330442%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Geometria radial do telhado cerâmico em tulou circular",
+      "caption_pt": "Organização estrutural em anéis concêntricos para habitação defensiva coletiva",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -146,6 +202,16 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Tianluokeng Tulou Cluster — Wikidata Q7800231",
+      "url": "https://www.wikidata.org/wiki/Q7800231",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -153,7 +219,8 @@
   "notes": [
     "Acesso à área não implica autorização para entrar em moradias ou subir a pisos privados. Verificar transporte na região de Shuyang, retorno, obras no caminho para Taxia e composição do bilhete.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata em Tianluokeng (Wikidata Q7800231). Tarifa de circuito/ingresso ~60–100 CNY + ~15 CNY shuttle obrigatório dependendo da rota selecionada; fotos 100% disjuntas de FJ-817."
   ],
   "active": true
 }

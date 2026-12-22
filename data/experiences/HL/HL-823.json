@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7497738,
+    "longitude": 126.6315591,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-823-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museum_of_Harbin_Institute_of_Technology.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Museum_of_Harbin_Institute_of_Technology.jpg",
+      "author": "Kolchak1923",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada do Museu Histórico do Instituto de Tecnologia de Harbin (HIT) na Rua Gongsi nº 59",
+      "caption_pt": "Antigo edifício Art Nouveau de 1906 (ex-Consulado Geral da Rússia em Nangang) que abriga o acervo histórico da HIT.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://museum.hit.edu.cn/",
@@ -100,12 +115,46 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 公司街 (Gongsi Street, Nangang, Harbin)",
+      "url": "https://www.openstreetmap.org/way/101929664",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q109412959 — Harbin Institute of Technology Museum",
+      "url": "https://www.wikidata.org/wiki/Q109412959",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "images"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — File:Museum of Harbin Institute of Technology.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Museum_of_Harbin_Institute_of_Technology.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Complementa HL-004 (Museu Espacial do HIT). Tel. oficial: +86-451-86281516."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Complementa HL-004 (Museu Espacial do HIT). Tel. oficial: +86-451-86281516.",
+    "Geolocalização (WGS84, OSM way/101929664 公司街 / Wikidata Q109412959): Rua Gongsi nº 59, Nangang — prédio histórico Art Nouveau de 1906 distinto do campus principal e do Museu Aeroespacial (HL-004).",
+    "Sobreposição catalográfica preservada com HL-833 (mantendo acervo fotográfico estritamente separado entre as duas fichas). Reserva feita separadamente do ingresso ao campus principal via WeChat oficial da HIT com suporte a passaporte.",
+    "Tempo estimado a partir do centro de Daoli/Harbin via Linha 1 do metrô + caminhada em Nangang (travel 0.5h ida e volta + waiting 0.25h portaria + dur. min 1.5h = 2.25h)."
   ],
   "active": true
 }

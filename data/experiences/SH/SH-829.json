@@ -36,8 +36,8 @@
     "Huangpu"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2429694,
+    "longitude": 121.4843,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.1,
+    "total": 2.6
   },
   "cost": {
     "currency": "CNY",
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Quarta a domingo, 11h às 18h (em certas mostras estende até 20h; última entrada 30 min antes). Terça-feira reservada a membros/atividades.",
+    "opening_hours": "Quarta a domingo 11:00-18:00/19:00 (conforme mostra; terças frequentemente reservadas a programas; fecha segundas)",
     "closed_days": [
       "segunda-feira",
       "terça-feira (dia de membros)"
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-829-img-01",
+      "type": "cover",
+      "author": "Rockbund Art Museum",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RAM_building.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/RAM_building.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fachada histórica Art Déco de 1932 do Museu de Arte Rockbund na Rua Huqiu",
+      "caption_pt": "Antigo edifício da Royal Asiatic Society (1932), atual sede do Rockbund Art Museum (RAM).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-829-img-02",
+      "type": "gallery",
+      "author": "Jpbowen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rockbund_Art_Museum,_Shanghai.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rockbund_Art_Museum%2C_Shanghai.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista de rua da fachada restaurada do Rockbund Art Museum em Waitanyuan",
+      "caption_pt": "Entrada do RAM na Rua Huqiu nº 20, núcleo histórico de Waitanyuan.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-829-img-03",
+      "type": "gallery",
+      "author": "Jpbowen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inside_the_Rockbund_Art_Museum,_Shanghai.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Inside_the_Rockbund_Art_Museum%2C_Shanghai.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escadaria interna e átrio de galerias do Rockbund Art Museum",
+      "caption_pt": "Circulação vertical remodelada por David Chipperfield no interior do prédio de 1932.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-829-img-04",
+      "type": "gallery",
+      "author": "Legolas1024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bagua_Window_of_the_NCBRAS.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Bagua_Window_of_the_NCBRAS.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Janela octogonal tradicional chinesa (Bagua) preservada na fachada do prédio",
+      "caption_pt": "Detalhe síncrono chinês-Art Déco (janela Bagua) na antiga Royal Asiatic Society.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.rockbundartmuseum.org/",
@@ -99,13 +156,37 @@
         "visit.closed_days",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Rockbund Art Museum (Q16924994) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16924994",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Rockbund Art Museum — free admission policy",
+      "url": "https://www.rockbundartmuseum.org/",
+      "publisher": "Rockbund Art Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "hours",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 20 Huqiu Road, Huangpu (Metrô Linha 2/10 Estação East Nanjing Road, ~8 min a pé). Reserva gratuita recomendada via WeChat 上海外滩美术馆RAM ou site oficial.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Entrada gratuita para todas as exposições (programa institucional gratuito); recomenda-se reserva de horário via miniprograma oficial RAM com passaporte ou consulta na recepção. Metrô Linha 2/10 East Nanjing Rd.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta East Nanjing Rd); waiting=0.1h; total=2.6h sobre recommended=2h."
   ],
   "active": true
 }

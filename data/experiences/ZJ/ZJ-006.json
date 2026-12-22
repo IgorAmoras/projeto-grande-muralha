@@ -51,28 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 110,
+    "maximum": 190,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
     "opening_hours": "Inverno segundo o operador, Dongzha 07h–17h30 e Xizha 09h–22h. Interiores seguem programação própria.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar horários das casas e trechos noturnos para o Festival da Primavera de 2027. O setor oeste fica aberto além do horário dos interiores."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar no meio da tarde para percorrer Xizha antes do pôr do sol e ficar para as luzes nos canais à noite (combinado Dongzha + Xizha 190 CNY exige entrada matinal).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "alt_pt": "Canal de Wuzhen",
       "caption_pt": "Canal de Wuzhen · 13/09/2009 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-006-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wuzhen_in_winter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuzhen_in_winter.jpg",
+      "author": "Evilbish",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Canais invernais de Wuzhen cercados por casas antigas em madeira",
+      "caption_pt": "Cena de inverno na vila aquática de Wuzhen ilustrando a paisagem de canais entre dezembro e fevereiro (CC BY-SA 3.0).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "ZJ-006-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/20090913_Wuzhen_5129.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090913_Wuzhen_5129.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arco de ponte de pedra e fachadas palafíticas sobre o canal de Wuzhen",
+      "caption_pt": "Arquitetura ribeirinha em pedra e madeira espelhada nas águas calmas de Wuzhen (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-006-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bridge_in_Wuzhen_03.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bridge_in_Wuzhen_03.JPG",
+      "author": "Immanuel Giel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte em arco ligando margens comerciais tradicionais em Wuzhen",
+      "caption_pt": "Travessia em arco alto permitindo a passagem de barcos a remo em Wuzhen (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-006-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Wuzhen_Town_011.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuzhen_Town_011.JPG",
+      "author": "Huandy618",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredores cobertos e residências históricas às margens dos canais em Tongxiang",
+      "caption_pt": "Conjunto residencial tradicional Jiangnan na área cênica de Wuzhen (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -128,6 +184,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Wuzhen Tourism Official — Ticket Tiers (Dongzha 110 / Xizha 150 / Combo 190 CNY)",
+      "url": "https://www.wuzhen.com.cn",
+      "publisher": "Wuzhen Tourism",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

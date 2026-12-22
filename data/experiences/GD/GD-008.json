@@ -44,9 +44,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.2,
+    "total": 1.6
   },
   "cost": {
     "currency": "CNY",
@@ -66,14 +66,14 @@
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta às 09:00 pelo Portão Oeste (nº 374 Beijing Rd), evitando segundas-feiras fechadas",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -109,6 +109,62 @@
       "season": null,
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "id": "GD-008-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250222_Site_of_Nanyue_Kingdom_Palace_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/20250222_Site_of_Nanyue_Kingdom_Palace_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Canal hidráulico em pedra tortuoso preservado do antigo jardim palaciano do Reino de Nanyue em fevereiro.",
+      "caption_pt": "Canal serpentino e lago artificial do jardim real de Nanyue (engenharia hidráulica do século II a.C., foto de fevereiro).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-008-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250222_Site_of_Nanhan_Kingdom_Palace_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/20250222_Site_of_Nanhan_Kingdom_Palace_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estratigrafia arqueológica com fundações do palácio do Reino Han do Sul sobrepostas às camadas Nanyue.",
+      "caption_pt": "Vestígios estratificados de múltiplos períodos dinásticos no centro urbano de Guangzhou (fevereiro de 2025).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-008-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231004_Yuewang_Jing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/20231004_Yuewang_Jing.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Poço antigo em tijolos escavado no sítio arqueológico do Palácio de Nanyue.",
+      "caption_pt": "O Poço Yuewang (越王井) preservado in situ nas escavações palacianas.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-008-06",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231004_Wadang_with_%E8%90%AC%E6%AD%B2_written_on_it_in_the_Nanyue_King_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/20231004_Wadang_with_%E8%90%AC%E6%AD%B2_written_on_it_in_the_Nanyue_King_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Telha de beiral wadang com caracteres 'Wansui' (萬歲) recuperada no sítio do Palácio de Nanyue.",
+      "caption_pt": "Detalhe epigráfico em telha cerâmica 'Wansui' exibida no museu.",
+      "season": "autumn",
+      "verified": true
     }
   ],
   "sources": [
@@ -170,6 +226,18 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Nanyue King Museum Official · Palace Exhibition West Gate Notice & Hours",
+      "url": "https://www.nywmuseum.org.cn/",
+      "publisher": "Museum of the Nanyue King",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -177,7 +245,9 @@
   "notes": [
     "Reserva gratuita pelo WeChat 南越王博物院, menu 王宫展区. O museu prevê QR para visitantes de fora da China continental. Metrô Gongyuanqian, saída F. Entrada leste em 中山四路316号 e saída oeste em 北京路374号. Confirmar programação das 9h30 e acesso às galerias. Sede distinta da tumba.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
-    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente."
+    "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
+    "[Operação Atualizada] Portal oficial do Museu do Rei de Nanyue informa que o Pavilhão do Jardim Palaciano e o Portão Leste encontram-se temporariamente fechados para ajustes de expografia, mantendo abertos o Pavilhão do Palácio Nanhan, ruínas ao ar livre e edifício expositivo com entrada/saída unificadas pelo Portão Oeste (374 Beijing Rd). Entrada gratuita com reserva prévia pelo WeChat usando passaporte + validação presencial com passaporte físico.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 1/2 (Estação Gongyuanqian ou Peasant Movement Institute) em Yuexiu; conferência na portaria oeste ~0,2h. Total = 0,4 + 0,2 + 1,0 (mínimo) = 1,6h."
   ],
   "active": true
 }

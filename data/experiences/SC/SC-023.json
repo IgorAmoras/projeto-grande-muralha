@@ -41,37 +41,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 3.0,
+    "deep_dive": 6.0
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.4,
+    "total": 1.9
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 30,
+    "maximum": 200,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Casas locais típicas ~11:00–14:30 e ~17:00–22:00 (hotpot noturno frequentemente até a madrugada)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Almoço antecipado (11:15) ou jantar cedo (17:15) para evitar filas de 1–2 h em casas populares de Chengdu em fevereiro.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "caption_pt": "Mapo tofu",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-023-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huiguorou_made_from_Neijiang_local_pork_at_Daqian_Restaurant,_Beidadi_(20251011111845).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Huiguorou_made_from_Neijiang_local_pork_at_Daqian_Restaurant%2C_Beidadi_%2820251011111845%29.jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Huiguorou (porco duas vezes cozido) servido em restaurante tradicional de Sichuan",
+      "caption_pt": "Um dos pilares técnicos da culinária sichuanesa, combinando fervura inicial, selagem em banha e Pixian doubanjiang.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-023-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dandanmian_in_Chengdu_(20180218142856).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Dandanmian_in_Chengdu_%2820180218142856%29.jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tigela de Dandanmian em Chengdu (registro de fevereiro de 2018)",
+      "caption_pt": "Clássico de rua de Chengdu (registro exato de 18/02/2018) com óleo de pimenta, ya cai em conserva e pasta de gergelim.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-023-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shuizhuniurou.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Shuizhuniurou.jpg",
+      "author": "Liu Nan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Shuizhu Niurou (carne escaldada em caldo ardente de pimenta e pimenta-de-sichuan)",
+      "caption_pt": "Prato icônico do equilíbrio 'mala' (dormência cítrica de huajiao + picância aromática, registro de 08/02/2019).",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-023-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%BA%BB%E8%BE%A3%E7%81%AB%E9%94%85%E6%B1%A4_Sichuan_Hotpot_(1648194463).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E9%BA%BB%E8%BE%A3%E7%81%AB%E9%94%85%E6%B1%A4_Sichuan_Hotpot_%281648194463%29.jpg",
+      "author": "Alpha from Melbourne, Australia",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Caldeirão de Hotpot Mala tradicional de Sichuan",
+      "caption_pt": "Ritual social invernal perfeito para as noites frias e úmidas de fevereiro na bacia de Sichuan.",
+      "season": "Outono",
+      "verified": true
     }
   ],
   "sources": [
@@ -106,10 +162,35 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q691365 — Sichuan cuisine",
+      "url": "https://www.wikidata.org/wiki/Q691365",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context",
+        "images"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Cuisine of Sichuan",
+      "url": "https://commons.wikimedia.org/wiki/Category:Cuisine_of_Sichuan",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Coordenadas preservadas como null por tratar-se de tradição gastronômica difusa em todo o estado/cidade (referência complementar física em SC-024 em Pidu).",
+    "Faixa de gasto editorial por refeição (30 CNY em lanches/macarrão de rua até ~200 CNY em hotpot ou refeição completa em dupla/trio).",
+    "Tempo: travel=null por ocorrer distribuído ao longo de várias refeições na cidade; waiting=0.4h para filas típicas em horários comerciais + dur. min 1.5h = total 1.9h."
+  ],
   "active": true
 }

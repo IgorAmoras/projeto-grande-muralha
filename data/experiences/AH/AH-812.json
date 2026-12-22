@@ -36,8 +36,8 @@
     "historia-da-ciencia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.839072,
+    "longitude": 117.2642075,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,10 +58,10 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Seg/Qua/Sex 14:00–17:30 (última entrada 17:00); Sáb/Dom 09:30–17:30.",
+    "opening_hours": "Seg/Qua/Sex 14:00–17:30 e Sáb/Dom 09:30–17:30 (última entrada 17:00); FECHADO ÀS TERÇAS E QUINTAS-FEIRAS; requer autorização de ingresso no campus Leste da USTC",
     "closed_days": [
-      "terça-feira",
-      "quinta-feira"
+      "Terça-feira",
+      "Quinta-feira"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.ustc.edu.cn/",
@@ -70,13 +70,13 @@
       "Ano inteiro (conferir funcionamento nas férias universitárias de inverno em fevereiro)."
     ],
     "best_time": "Visitar apenas com convite/anfitrião acadêmico pré-combinado (+86-551-63607293).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "AH-812-01",
+      "type": "cover",
+      "author": "Zhou Guanhuai",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guo_Moruo%27s_Desk_When_He_Was_the_President_of_the_University_of_Science_and_Technology_of_China.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Guo_Moruo%27s_Desk_When_He_Was_the_President_of_the_University_of_Science_and_Technology_of_China.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Mesa histórica de trabalho de Guo Moruo no Museu da História da USTC em dezembro de 2025",
+      "caption_pt": "Acervo recente (17/12/2025) retratando o primeiro reitor da USTC durante a fundação em 1958",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "AH-812-02",
+      "type": "gallery",
+      "author": "Leiem",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_University_of_Science_and_Technology_of_China_(180405).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Gate_of_University_of_Science_and_Technology_of_China_%28180405%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal histórico do Campus Leste da Universidade de Ciência e Tecnologia da China em Hefei",
+      "caption_pt": "Sede receptora após a realocação estratégica de Pequim para Hefei em 1970",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-812-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231124_Zhongguo_Kexue_Jishu_Daxue.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/20231124_Zhongguo_Kexue_Jishu_Daxue.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifícios acadêmicos históricos no Campus Leste da USTC (nov. 2023)",
+      "caption_pt": "Instituição berço da pesquisa quântica de Pan Jianwei e física teórica de ponta na China",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "AH-812-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231124_Shuishang_Baogaoting.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/20231124_Shuishang_Baogaoting.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Auditório sobre a água no campus universitário da USTC em Hefei (nov. 2023)",
+      "caption_pt": "Marco arquitetônico universitário ligado a conferências científicas da instituição",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ustc.edu.cn/",
@@ -99,12 +156,35 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 中国科学技术大学 东校区 合肥",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6%20%E4%B8%9C%E6%A0%A1%E5%8C%BA%20%E5%90%88%E8%82%A5&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "USTC History Museum official schedule (Mon/Wed/Fri 14:00-17:30, Sat-Sun 09:30-17:30, Tue/Thu closed)",
+      "url": "https://www.ustc.edu.cn/",
+      "publisher": "USTC Official",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-184 promovido em G2-B39. Classificado como restricted: campus não permite entrada espontânea de turistas sem anfitrião interno."
+    "Candidato D-G2-184 promovido em G2-B39. Classificado como restricted: campus não permite entrada espontânea de turistas sem anfitrião interno.",
+    "Coordenada WGS84 no Campus Leste da USTC (way OSM 262614785: 31.839072, 117.2642075).",
+    "HORÁRIO INCOMUM CONFIRMADO: aberto apenas Seg/Qua/Sex à tarde (14:00–17:30) e Sáb/Dom o dia todo (09:30–17:30) — FECHA ÀS TERÇAS E QUINTAS! Tel. 0551-63607293; acesso ao campus para estrangeiros requer autorização/registro prévio."
   ],
   "active": true
 }

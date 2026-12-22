@@ -38,8 +38,8 @@
     "IA"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.775,
+    "longitude": 113.93908333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.4,
+    "waiting": 0.4,
+    "total": 4.3
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-810-01",
+      "type": "cover",
+      "author": "I am smiling",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shenzhen_Science_%26_Technology_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Shenzhen_Science_%26_Technology_Museum.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Exterior metálico curvo projetado por Zaha Hadid Architects do novo Museu de Ciência e Tecnologia de Shenzhen em Guangming.",
+      "caption_pt": "Volume futurista da nova sede em Guangming — um dos principais museus de ciência inaugurados na década.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-810-02",
+      "type": "gallery",
+      "author": "GuoaMeni KammueDu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E5%8D%80_Guangming_%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%B8%E6%8A%80%E8%A1%93%E9%A4%A8_Shenzhen_Science_%26_Technology_Museum_name_sign_n_gray_facade_May_2025_R12S.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%85%89%E6%98%8E%E5%8D%80_Guangming_%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%B8%E6%8A%80%E8%A1%93%E9%A4%A8_Shenzhen_Science_%26_Technology_Museum_name_sign_n_gray_facade_May_2025_R12S.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada metálica cinza e totem de identificação do Museu de Ciência e Tecnologia de Shenzhen em Guangming.",
+      "caption_pt": "Revestimento em aço inoxidável e acessos públicos em Guangming.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-810-03",
+      "type": "gallery",
+      "author": "Lhzss8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E4%B8%9C%E4%BE%A7.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E4%B8%9C%E4%BE%A7.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Elevação leste e passarela de acesso ao Museu de Ciência e Tecnologia de Shenzhen.",
+      "caption_pt": "Conexão elevada com a estação de metrô Guangming (Linha 6) no lado leste do edifício.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-810-04",
+      "type": "gallery",
+      "author": "Lhzss8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E5%A4%A7%E5%8E%85.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E6%B7%B1%E5%9C%B3%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%A6%86%E5%A4%A7%E5%8E%85.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio monumental multipiso no interior do novo Museu de Ciência e Tecnologia de Shenzhen.",
+      "caption_pt": "Grande átrio central distribuindo galerias permanentes de computação, robótica e cosmos.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Shenzhen_Science_%26_Technology_Museum",
@@ -97,6 +154,16 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata · Shenzhen Science & Technology Museum (Q134578940)",
+      "url": "https://www.wikidata.org/wiki/Q134578940",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +171,9 @@
   "notes": [
     "Endereço: Guanghui Avenue nº 8, distrito de Guangming (光明区光辉大道8号). Metrô Linha 6 até Guangming Station (光明站, saídas C ou D), acesso direto pela passarela do 2º piso.",
     "Ingressos de referência (2025–2026): 50 CNY (salas permanentes) e ~30 CNY adicionais para cinemas 4D/efeitos especiais (áreas públicas dos pisos 1–2 gratuitas). Reserva real-name pelo miniprograma WeChat 深圳科学技术馆 (vagas liberadas diariamente às 20h para o 6º dia seguinte); aceita passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "[Geolocalização] Ponto exato da nova sede em Guangming (Zaha Hadid Architects) via Wikidata Q134578940 (WGS84).",
+    "[Tempo] Localizado no extremo noroeste de Shenzhen (~1,4h ida e volta via Metrô Linha 6 até Guangming, saídas C/D ligadas por passarela); fila de segurança e validação de ingresso/passaporte ~0,4h. Total = 1,4 + 0,4 + 2,5 (mínimo) = 4,3h."
   ],
   "active": true
 }

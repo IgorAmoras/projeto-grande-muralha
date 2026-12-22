@@ -33,8 +33,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7498911,
+    "longitude": 126.6282889,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -43,9 +43,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -55,7 +55,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
+    "opening_hours": "Em situação intermitente de suspensão/reforma do prédio interno; quando operou normalmente: ter–dom 09:00–11:00 e 14:00–16:00 (fechado segundas e quintas à tarde). Área externa/Praça Zhan Tianyou com locomotivas visível de fora.",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
@@ -66,9 +66,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -100,13 +100,26 @@
         "notes",
         "visit.availability"
       ]
+    },
+    {
+      "title": "OpenStreetMap — China Railway Harbin Group Complex (way/338084024)",
+      "url": "https://www.openstreetmap.org/way/338084024",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Conflito documental. Em agosto de 2023 a operadora informou fechamento por exigências de segurança. O guia provincial de janeiro de 2024 lista 9h–17h sem comprovar reabertura ao público individual. Exigir confirmação antes de se deslocar.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenadas WGS84 (45.7498911, 126.6282889 · OSM way/338084024) referem-se ao complexo histórico da Administração Ferroviária (51 Xidazhi St / 112 Youzheng St / Clube CER na 86 Xidazhi St, OSM way/101929649 à beira da 邮政街 em 45.750041, 126.626693).",
+    "Auditoria fotográfica na Wikimedia Commons e operacional encontrou 0 fotos verificáveis do museu e relatos recentes de fechamento prolongado para público avulso; verificar reabertura presencial em fev/2027 antes de se deslocar.",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Harbin (estação 铁路局 Linha 1) + ~0.25h de checagem na portaria + 1.0h mínimo caso reaberto (total >= 1.75h)."
   ],
   "active": true
 }

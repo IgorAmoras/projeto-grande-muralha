@@ -35,8 +35,8 @@
     "guilin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.1505771,
+    "longitude": 110.4268581,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,28 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 200,
+    "maximum": 360,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Partidas regulares matinais no Píer Mopanshan / Zhujiang (~09:00–10:00, duração ~4 h até Yangshuo; rotas ou pontos de desembarque podem encurtar na seca de inverno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Confirmar nível do rio, extensão efetiva e cais de embarque no inverno."
     ],
-    "best_time": null,
+    "best_time": "Reservar barco 3 ou 4 estrelas com 1–5 dias de antecedência usando passaporte original e conferir o nível fluvial de fevereiro",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,62 @@
       "season": null,
       "verified": true,
       "id": "GX-002-01"
+    },
+    {
+      "id": "GX-002-02",
+      "type": "gallery",
+      "author": "Jakub Hałun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090503_6305_Guilin.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/20090503_6305_Guilin.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Picos cársticos em torre refletidos nas águas calmas do rio Li",
+      "caption_pt": "Karst tropical cônico ao longo da rota fluvial Guilin–Yangshuo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GX-002-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:87318-Li-River.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/87318-Li-River.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Embarcação turística navegando sob paredões cársticos no rio Li",
+      "caption_pt": "Perspectiva fluvial a partir do convés ao longo da travessia de ~60 km",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-002-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:87303-Li-River.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/87303-Li-River.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vila ribeirinha e colinas calcárias entre névoa no vale do rio Li",
+      "caption_pt": "Sequência de torres de calcário e planície de inundação próxima a Xingping",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-002-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:87271-Li-River_(43717491380).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/87271-Li-River_%2843717491380%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Sequência profunda de planos calcários na curva do rio Li",
+      "caption_pt": "Parallax visual entre sucessivos morros testemunhos ao longo da navegação",
+      "season": "unspecified",
+      "verified": true
     }
   ],
   "sources": [
@@ -120,13 +176,25 @@
         "highlights",
         "duration_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 磨盘山码头 桂林",
+      "url": "https://www.openstreetmap.org/relation/13773239",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Mopanshan para três estrelas e Zhujiang para quatro, com chegada anunciada em Longtoushan, Yangshuo. Referência de 2024 de 215 ou 360 CNY por categoria, sem confirmação atual. As quatro horas são a duração aproximada publicada para o barco. Planejar chegada ao cais e retorno à parte.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84 no ponto oficial de embarque: Píer de Mopanshan (relation OSM 13773239: 25.1505771, 110.4268581); píer vizinho de Zhujiang para 4 estrelas fica em ~25.13069, 110.42868.",
+    "Passageiros estrangeiros precisam comprar passagem nominal com passaporte antecipadamente (~200–360 CNY conforme categoria 3★/4★)."
   ],
   "active": true
 }

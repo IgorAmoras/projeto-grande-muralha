@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.4192613,
+    "longitude": 94.8821541,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro; altitude de 2.780 m e inverno muito frio e seco no planalto de Qaidam."
     ],
     "best_time": "Manhã ou início da tarde ao transitar por Golmud no eixo Xining–Lhasa.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 将军楼公园 格尔木",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%B0%86%E5%86%9B%E6%A5%BC%E5%85%AC%E5%9B%AD%20%E6%A0%BC%E5%B0%94%E6%9C%A8&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-237 promovido em G2-B39."
+    "Candidato D-G2-237 promovido em G2-B39.",
+    "Coordenada WGS84: Parque do Edifício do General em Golmud no OSM way/192946304 (36.4192613, 94.8821541). Nenhuma fotografia verificável no Wikimedia Commons."
   ],
   "active": true
 }

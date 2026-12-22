@@ -51,26 +51,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 55,
+    "maximum": 55,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): Portão Principal ~06:00–17:00 (última venda 16:00); Portão Leste 08:30–15:30; teleférico costuma suspender operação no inverno",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Subir logo após a abertura levando grampos de tração para degraus gelados entre a Torre da Barreira e a Torre Leste das Cinco Janelas",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "season": "Verão",
       "verified": true,
       "id": "HE-001-01"
+    },
+    {
+      "id": "HE-001-02",
+      "type": "gallery",
+      "author": "Jakub Hałun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8125.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/20090529_Great_Wall_8125.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Crista fortificada e torres de vigia consecutivas da Grande Muralha em Jinshanling",
+      "caption_pt": "Segmento Ming restaurado em Luanping conservando alvenaria autêntica de tijolos gravados",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-001-03",
+      "type": "gallery",
+      "author": "Jakub Hałun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8136.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/20090529_Great_Wall_8136.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Encosta íngreme com escadaria militar sinuosa ao longo da linha de cumeada em Jinshanling",
+      "caption_pt": "Adaptação topográfica das fortificações do século XVI sob o comando de Qi Jiguang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-001-04",
+      "type": "gallery",
+      "author": "Jakub Hałun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8152.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/20090529_Great_Wall_8152.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Trecho semi-arruinado entre torres de tijolo e pedra em Jinshanling",
+      "caption_pt": "Transição progressiva entre setores consolidados e seções selvagens não reconstruídas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-001-05",
+      "type": "gallery",
+      "author": "Jakub Hałun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/20090529_Great_Wall_8185.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Ameias contínuas e passarela de guarda acompanhando as serras de Yanshan",
+      "caption_pt": "Arquitetura tática de observação e comunicação por sinais entre guarnições",
+      "season": "spring",
+      "verified": true
     }
   ],
   "sources": [
@@ -125,6 +181,17 @@
       "source_type": "reference",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Jinshanling Great Wall winter schedule (06:00-17:00, 55 CNY, East Gate 15:30 cutoff)",
+      "url": "https://www.tixclubs.com/",
+      "publisher": "Jinshanling / Sohu Travel",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
       ]
     }
   ],

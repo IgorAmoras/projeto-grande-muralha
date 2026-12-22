@@ -36,8 +36,8 @@
     "WWF"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.4913241,
+    "longitude": 114.0362087,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-813-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Mai_Po_Marshes_view_2016.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mai_Po_Marshes_view_2016.JPG",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Áreas alagadas e antigos viveiros de maré da Reserva Natural de Mai Po",
+      "caption_pt": "Paisagem pantanosa de Mai Po Marshes nos Novos Territórios, sítio Ramsar gerido pelo WWF-Hong Kong (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-813-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mai_Po_With_Shenzhen_Backdrop_%285780250959%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mai_Po_With_Shenzhen_Backdrop_(5780250959).jpg",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Manguezais e brejos de Mai Po com o horizonte de arranha-céus de Shenzhen ao fundo",
+      "caption_pt": "Contraste entre as áreas úmidas protegidas de Mai Po e a fronteira urbana de Shenzhen (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-813-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/MaiPo2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MaiPo2.jpg",
+      "author": "山民主義",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarela de observação entre os tanques de maré gei wai em Mai Po",
+      "caption_pt": "Trilha suspensa sobre as lagoas ecológicas usadas para observação de aves migratórias (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-813-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Mai_Po_Marshes_Plaque.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mai_Po_Marshes_Plaque.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco informativo oficial da Reserva Natural e Sítio Ramsar de Mai Po",
+      "caption_pt": "Placa institucional de reconhecimento ambiental da Reserva Natural de Mai Po (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.wwf.org.hk/en/wetlands/booking/",
@@ -94,6 +151,26 @@
         "visit.opening_hours",
         "visit.reservation_required",
         "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 米埔自然護理區 Mai Po Nature Reserve (way/121115691)",
+      "url": "https://www.openstreetmap.org/way/121115691",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

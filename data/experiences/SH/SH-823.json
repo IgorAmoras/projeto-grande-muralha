@@ -36,8 +36,8 @@
     "maquete"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.233368,
+    "longitude": 121.47048,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.2,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-823-img-01",
+      "type": "cover",
+      "author": "Daniel Case",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Urban_Planning_Exhibition_Center_from_across_Middle_Xizang_Road.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shanghai_Urban_Planning_Exhibition_Center_from_across_Middle_Xizang_Road.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada com treliça metálica em coroamento branco do Centro de Planejamento Urbano na Praça do Povo",
+      "caption_pt": "Centro de Exposições de Planejamento Urbano de Xangai (SUPEC) junto à Av. Renmin nº 100.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-823-img-02",
+      "type": "gallery",
+      "author": "Mätes II.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Urban_Planning_Exhibition_Center_at_night_2012-04-05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Shanghai_Urban_Planning_Exhibition_Center_at_night_2012-04-05.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada envidraçada iluminada à noite na Praça do Povo",
+      "caption_pt": "Vista noturna do Centro de Planejamento Urbano em Huangpu.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-823-img-03",
+      "type": "gallery",
+      "author": "Daniel Case",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atrium_of_Shanghai_Urban_Planning_Exhibition_Center.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Atrium_of_Shanghai_Urban_Planning_Exhibition_Center.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Escultura suspensa giratória de Lujiazui no átrio central do museu",
+      "caption_pt": "Átrio central do pavilhão de planejamento com instalação cinética dos arranha-céus de Pudong.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-823-img-04",
+      "type": "gallery",
+      "author": "Daniel Case",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scale_model_of_2020_Shanghai_at_Urban_Planning_Exhibition_Center.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Scale_model_of_2020_Shanghai_at_Urban_Planning_Exhibition_Center.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Maquete física gigante da região metropolitana de Xangai no SUPEC",
+      "caption_pt": "Grande modelo físico em escala da metrópole de Xangai no 3º pavimento.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.supec.org.cn/",
@@ -99,13 +156,25 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Shanghai Urban Planning Exhibition Center (Q713922) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q713922",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 100 Renmin Avenue, Huangpu (Metrô Linhas 1/2/8 People's Square). Reserva até 7 dias antes pelo WeChat 上海城市规划展示馆 (aceita passaporte; cancelar até 15h30 se não puder ir para evitar bloqueio por 2 faltas).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Gratuito mediante reserva/registro nominal usando passaporte (miniprograma ou balcão de cadastro presencial com passaporte físico original). Metrô Linha 1/2/8 People's Square.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta Praça do Povo); waiting=0.2h; total=3.1h sobre recommended=2.5h."
   ],
   "active": true
 }

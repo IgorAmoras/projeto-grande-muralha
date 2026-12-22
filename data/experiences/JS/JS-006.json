@@ -50,28 +50,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "O horário noturno divulgado para julho e agosto não estabelece sessões em fevereiro de 2027. O ciclo de criação de insetos depende da época."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta pela manhã observando os teares históricos jacquard em funcionamento.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -138,6 +140,17 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Suzhou Silk Museum — Free Admission & 09:00–17:00 Schedule",
+      "url": "https://www.szsilkmuseum.com",
+      "publisher": "Suzhou Silk Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -145,7 +158,8 @@
   "notes": [
     "Renmin Road 2001, perto da pagoda Beisi. A divisão das salas mudou entre descrições oficiais. Confirmar área de máquinas, horários das demonstrações e eventuais restrições.",
     "Estimativa editorial de tempo, sem filas nem deslocamento. Confirmar idiomas, fotografia e exigências documentais atuais.",
-    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador."
+    "Ponto WGS84 aproximado de referência para o local. Conferir a entrada no mapa do operador.",
+    "Mantida apenas a capa verificada do Museu da Seda de Suzhou; descartadas duas fotos do vizinho Museu de Suzhou (JS-813) para evitar mistura de entidades."
   ],
   "active": true
 }

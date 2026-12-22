@@ -35,8 +35,8 @@
     "Qianmen"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.89841,
+    "longitude": 116.39414,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,14 +45,14 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": 0,
+    "maximum": 20,
     "verified_at": "2026-12-21"
   },
   "visit": {
@@ -63,18 +63,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta pela manhã, evitando picos de controle de segurança na Praça Tiananmen.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-006-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/China_Railway_Museum%2C_Zhengyangmen_%2820220415175928%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railway_Museum,_Zhengyangmen_(20220415175928).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica da antiga Estação Leste de Zhengyangmen, hoje Museu Ferroviário",
+      "caption_pt": "Edifício histórico da antiga Estação Leste de Zhengyangmen (15/04/2022)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-006-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/20251026_China_Railway_Museum%2C_Zhengyangmen.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251026_China_Railway_Museum,_Zhengyangmen.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista de rua do Museu Ferroviário de Zhengyangmen em outubro de 2025",
+      "caption_pt": "Museu Ferroviário Zhengyangmen em Qianmen (26/10/2025)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-006-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Beijing_Railway_Museum_interior.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_Railway_Museum_interior.jpg",
+      "author": "Reinhard Dietrich",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Salão expositivo interno com maquetes ferroviárias na unidade Zhengyangmen",
+      "caption_pt": "Galeria expositiva interna da unidade Zhengyangmen (07/2013)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "China Railway Museum (Zhengyangmen Branch)",
@@ -108,13 +151,25 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q11123621",
+      "title": "China Railway Museum Zhengyangmen Hall (Q11123621) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Qianmen 2. Em 2024 constavam gratuidade e reserva nominal. A notícia de 2025 antecipa a última entrada em meia hora. Confirmar aceitação do passaporte e acesso ao entorno da praça.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Entrada geral gratuita; simuladores/atrações internas especiais podem cobrar taxa à parte (até ~20 CNY). Levar passaporte físico para registro manual caso o miniprograma WeChat apresente restrição e para os controles de segurança do eixo Qianmen/Tiananmen.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta metrô Linha 2/8 Qianmen a partir do centro); waiting=0.3h (controle de segurança no perímetro de Tiananmen/Qianmen + registro de passaporte); total=2.2h sobre recommended=1.5h."
   ],
   "active": true
 }

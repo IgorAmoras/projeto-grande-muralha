@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Atravesse o porto no ritmo de uma linha histórica de passageiros.",
-  "description": "Travessia histórica entre Kowloon e a ilha de Hong Kong.",
-  "historical_context": null,
+  "description": "Travessia marítima histórica por balsa de duplo comando ligando o Píer de Tsim Sha Tsui ao Píer 7 de Central em cerca de 9 a 10 minutos, preservando cascos simétricos pintados em verde e branco e bancos de madeira com encosto reversível.",
+  "historical_context": "Iniciada em 1880 com o serviço de barcos a vapor de Dorabjee Naorojee e incorporada como Star Ferry Company em 1898, a frota manteve o desenho simétrico de dupla proa para atracar sem manobra de giro mesmo após a abertura dos túneis submarinos rodoviários e metroviários sob o porto.",
   "why_visit": "Atravesse o porto no ritmo de uma linha histórica de passageiros.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Bancos de madeira com encosto basculante no convés superior adaptado às duas direções",
+    "Operação mecânica de atracação com rampas retráteis e cabos manuais nos píeres",
+    "Perspectiva rente à superfície d'água das fachadas de Central e Kowloon durante a travessia"
+  ],
   "categories": [
     "transport",
     "daily",
@@ -32,9 +36,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 0.25,
+    "recommended": 0.5,
+    "deep_dive": 1.0
   },
   "time_hours": {
     "travel": null,
@@ -43,26 +47,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": 4,
+    "minimum": 4.0,
     "maximum": 6.5,
-    "verified_at": "2026-12-20"
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Linha Tsim Sha Tsui – Central: diariamente 06:30–23:30 (intervalos de 6 a 12 min)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Opera o ano inteiro; no domingo 07/02/2027 sofre interrupção temporária à noite durante os fogos do Ano-Novo Lunar."
+    ],
+    "best_time": "Entardecer ou noite no convés superior (HK$ 5,00 em dias úteis / HK$ 6,50 em fins de semana e feriados).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +88,34 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt_pt": "Star Ferry",
       "caption_pt": "Star Ferry",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+      "author": "Baycrest",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Píer histórico da Star Ferry em Tsim Sha Tsui",
+      "caption_pt": "Terminal de embarque da Star Ferry em Tsim Sha Tsui com vista sobre o porto de Victoria (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Star_Ferry_to_Hong_Kong_Island_%282886568028%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Star_Ferry_to_Hong_Kong_Island_(2886568028).jpg",
+      "author": "cogdogblog",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Travessia de balsa Star Ferry rumo à Ilha de Hong Kong",
+      "caption_pt": "Balsa da Star Ferry cruzando o canal rumo aos edifícios da Ilha de Hong Kong (CC0).",
       "season": null,
       "verified": true
     }
@@ -117,12 +151,35 @@
       "supports": [
         "cost"
       ]
+    },
+    {
+      "title": "The Star Ferry — Franchised Ferry Services Timetable & Fares",
+      "url": "https://www.starferry.com.hk",
+      "publisher": "The Star Ferry Company",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-20",
   "notes": [
-    "Uma travessia adulta Central ↔ Tsim Sha Tsui. Varia por dia e convés. Revalidar tarifa em 2027."
+    "Uma travessia adulta Central ↔ Tsim Sha Tsui. Varia por dia e convés. Revalidar tarifa em 2027.",
+    "Tarifas oficiais de adulto (Central–TST): seg–sex inferior HK$ 4,00 / superior HK$ 5,00; sáb/dom/feriados inferior HK$ 5,60 / superior HK$ 6,50 (pagamento por Octopus, cartão contactless ou ficha)."
   ],
   "active": true
 }

@@ -38,8 +38,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 44.816528,
+    "longitude": 129.061911,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.25,
+    "total": 3.25
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-815-01",
+      "type": "cover",
+      "author": "雫曌",
+      "source_url": "https://commons.wikimedia.org/wiki/File:QJ-6924_at_Hengdaohezi_Locomotive_Depot_(Jul_2026).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/QJ-6924_at_Hengdaohezi_Locomotive_Depot_%28Jul_2026%29.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Locomotiva a vapor QJ-6924 estacionada diante das baias em leque do depósito de Hengdaohezi",
+      "caption_pt": "Locomotiva a vapor chinesa QJ-6924 alinhada ao histórico depósito em leque de 1903 da Ferrovia Oriental Chinesa.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-815-02",
+      "type": "gallery",
+      "author": "玉米",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DF4D-0482_at_Hengdaohezi_Railway_Station_(Dec_2025).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/DF4D-0482_at_Hengdaohezi_Railway_Station_%28Dec_2025%29.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Locomotiva diesel DF4D-0482 na neve da Estação Hengdaohezi em dezembro de 2025",
+      "caption_pt": "Operação ferroviária de inverno em dezembro sob neve espessa em Hengdaohezi.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-815-03",
+      "type": "gallery",
+      "author": "TowerCard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hengdaohezi_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Hengdaohezi_Railway_Station.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo edifício de passageiros estilo russo da Estação Hengdaohezi sob neve em janeiro",
+      "caption_pt": "Estação histórica de Hengdaohezi sob neve no inverno manchuriano.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-815-04",
+      "type": "gallery",
+      "author": "TowerCard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%81%93%E6%B2%B3%E5%AD%90%E8%80%81%E6%9C%BA%E8%BD%A6%E5%BA%93%E8%83%8C%E9%9D%A2_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%E6%A8%AA%E9%81%93%E6%B2%B3%E5%AD%90%E8%80%81%E6%9C%BA%E8%BD%A6%E5%BA%93%E8%83%8C%E9%9D%A2_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Parte posterior arqueada de tijolo e alvenaria da rotunda ferroviária de Hengdaohezi na neve",
+      "caption_pt": "Fachada externa radial das quinze baias de manutenção do depósito na neve em janeiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-815-05",
+      "type": "gallery",
+      "author": "TowerCard",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%A8%AA%E9%81%93%E6%B2%B3%E5%AD%90%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E8%80%81%E5%BB%BA%E7%AD%91_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E6%A8%AA%E9%81%93%E6%B2%B3%E5%AD%90%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E8%80%81%E5%BB%BA%E7%AD%91_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Casas residenciais e edifícios russos de pedra e madeira em Hengdaohezi no inverno",
+      "caption_pt": "Vila ferroviária histórica preservada em torno do depósito de Hengdaohezi em janeiro.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -99,12 +170,26 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikimedia Commons — Geotagged photo at Hengdaohezi Locomotive Depot & Station (Q11121687)",
+      "url": "https://commons.wikimedia.org/wiki/File:QJ-6924_at_Hengdaohezi_Locomotive_Depot_(Jul_2026).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Combina facilmente no mesmo dia com a Igreja Ortodoxa e casario russo da vila de Hengdaohezi."
+    "Campanha I Manchúria Industrial (G3-B002). Combina facilmente no mesmo dia com a Igreja Ortodoxa e casario russo da vila de Hengdaohezi.",
+    "Coordenadas WGS84 (44.816528, 129.061911) extraídas de geotag verificado na Wikimedia Commons diretamente no Depósito Circular de Locomotivas de Hengdaohezi (1903); a estação histórica adjacente fica em 44.812552, 129.066342 (Wikidata Q11121687).",
+    "Inclui imagens reais de inverno (dezembro de 2025 e janeiro de 2011) retratando a neve nas instalações da Ferrovia Oriental Chinesa.",
+    "time_hours: estimativa editorial considerando ~1.5h de deslocamento a partir de Mudanjiang ou combinação com estação Hengdaohezi Leste + ~0.25h de bilheteria/portão + 1.5h mínimo entre depósito em leque e casario russo (total >= 3.25h)."
   ],
   "active": true
 }

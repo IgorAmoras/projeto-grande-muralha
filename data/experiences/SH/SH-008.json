@@ -34,8 +34,8 @@
     "上海当代艺术博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2031,
+    "longitude": 121.4938,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -44,9 +44,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.1,
+    "total": 3.8
   },
   "cost": {
     "currency": "CNY",
@@ -58,22 +58,22 @@
     "environment": "indoor",
     "opening_hours": "11h às 19h, entrada até 18h.",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Tarde de dia útil (terça a sexta, 13:00–17:00), podendo estender até o anoitecer às 19:00 junto ao Huangpu; combinável com SH-009 até 28/02/2027.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -108,6 +108,34 @@
       "alt_pt": "Espaço interno da Power Station of Art",
       "caption_pt": "Espaço interno da Power Station of Art · 29/08/2020",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SH-008-img-03",
+      "type": "gallery",
+      "author": "Wyanhache",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_chimney_of_the_Power_Station_of_Art.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/The_chimney_of_the_Power_Station_of_Art.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Chaminé termômetro industrial de 165 metros da Power Station of Art em Huangpu",
+      "caption_pt": "Icônica chaminé termômetro de 165 m preservada da antiga usina termelétrica de Nanshi.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-008-img-04",
+      "type": "gallery",
+      "author": "Stevenliuyi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exhibition_at_Power_Station_of_Art.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Exhibition_at_Power_Station_of_Art.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria expositiva com obras de arte contemporânea na Power Station of Art",
+      "caption_pt": "Espaço expositivo de grande vão nos pavimentos superiores da antiga usina.",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -145,6 +173,28 @@
         "description",
         "notes"
       ]
+    },
+    {
+      "title": "Power Station of Art (Q7236419) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7236419",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Power Station of Art — portal oficial",
+      "url": "https://www.powerstationofart.com/",
+      "publisher": "Power Station of Art",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -153,7 +203,9 @@
     "Miaojiang Road 678. Linhas 4 ou 8 até South Xizang Road, saída 2 e cerca de 15 minutos a pé. A entrada geral gratuita exclui mostras pagas. A biblioteca divulgou reserva separada pelo WeChat da PSA ou por e-mail. Conferir horários próprios.",
     "Ao combinar com SH-009, incluir o ingresso dessa mostra no orçamento mesmo quando o seletor omitir o item filho.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Entrada geral ao edifício e biblioteca gratuita sem reserva; exposições temporárias principais (como grandes mostras internacionais) cobram tipicamente a partir de 60 CNY na bilheteria presencial com passaporte (ter–dom 11:00–19:00, fecha seg). Em 02/2027 abriga também SH-009 (Liu Jiakun até 28/02/2027).",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 4/8 South Xizang Rd); waiting=0.1h; total=3.8h sobre recommended=3h."
   ],
   "active": true
 }

@@ -49,9 +49,9 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
@@ -65,14 +65,14 @@
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
+    "best_time": "Chegar logo após 09:00 de quinta a terça (FECHADO ÀS QUARTAS-FEIRAS em vez de segundas!); atenção ao prazo de 5 dias de abertura de vagas às 08:00 no WeChat.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-010-01",
+      "type": "cover",
+      "author": "Ghrkya",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%99%95%E8%A5%BF%E7%9C%81%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/%E9%99%95%E8%A5%BF%E7%9C%81%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada frontal contemporânea em estilo Tang do Museu Arqueológico de Shaanxi em Chang'an",
+      "caption_pt": "Fachada principal do Museu Arqueológico de Shaanxi em Xi'an (2023) · foto: Ghrkya",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-010-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFigurine_of_the_foreign_Hu%2C_Warring_States_period%2C_Shaanxi_Provincial_Institute_of_Archaeology.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Figurine_of_the_foreign_Hu%2C_Warring_States_period%2C_Shaanxi_Provincial_Institute_of_Archaeology.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estatueta rara de estrangeiro Hu dos Estados Combatentes do acervo do Instituto Arqueológico de Shaanxi",
+      "caption_pt": "Estatueta Hu dos Estados Combatentes procedente das escavações de Shaanxi · foto: Huangdan2060",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-010-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AStone_armour%2C_Warring_States_period%2C_Shaanxi_Institute_of_Cultural_Relics_and_Archaeology_Research.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Stone_armour%2C_Warring_States_period%2C_Shaanxi_Institute_of_Cultural_Relics_and_Archaeology_Research.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Armadura de lamelas calcárias perfuradas e interligadas por fios do acervo arqueológico de Shaanxi",
+      "caption_pt": "Armadura cerimonial em placas líticas reconstituída pelo Instituto Arqueológico de Shaanxi · foto: Huangdan2060",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-010-04",
+      "type": "gallery",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%99%95%E8%A5%BF%E6%A6%86%E6%9E%97%E7%9F%B3%E5%B3%81%E9%81%97%E5%9D%80-%E4%BA%BA%E5%B0%84%E9%A9%AC%E7%9F%B3%E9%9B%95-%E9%BE%99%E5%B1%B1%E6%99%9A%E6%9C%9F%E8%87%B3%E5%A4%8F%E6%97%A9%E6%9C%9F-%E9%99%95%E8%A5%BF%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%E9%99%95%E8%A5%BF%E6%A6%86%E6%9E%97%E7%9F%B3%E5%B3%81%E9%81%97%E5%9D%80-%E4%BA%BA%E5%B0%84%E9%A9%AC%E7%9F%B3%E9%9B%95-%E9%BE%99%E5%B1%B1%E6%99%9A%E6%9C%9F%E8%87%B3%E5%A4%8F%E6%97%A9%E6%9C%9F-%E9%99%95%E8%A5%BF%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relevo pré-histórico de arqueiro e animal do sítio de Shimao (c. 2000 a.C.) exposto no Museu Arqueológico de Shaanxi",
+      "caption_pt": "Relevo lítico do sítio de Shimao (~4.000 anos) em exposição no Museu Arqueológico de Shaanxi (2023) · foto: Kcx36",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-010-05",
+      "type": "gallery",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E8%A5%BF%E6%9F%9E%E9%AB%98%E9%80%9F%E5%87%BA%E5%9C%9F-%E9%9D%92%E9%93%9C%E6%88%88-%E8%A5%BF%E5%91%A8%EF%BC%88%E5%89%8D1046-%E5%89%8D771%EF%BC%89-%E9%99%95%E8%A5%BF%E7%9C%81%E8%80%83%E5%8F%A4%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%88%E9%99%95%E8%A5%BF%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86%EF%BC%89%E8%97%8F_2024-10-31.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/%E8%A5%BF%E6%9F%9E%E9%AB%98%E9%80%9F%E5%87%BA%E5%9C%9F-%E9%9D%92%E9%93%9C%E6%88%88-%E8%A5%BF%E5%91%A8%EF%BC%88%E5%89%8D1046-%E5%89%8D771%EF%BC%89-%E9%99%95%E8%A5%BF%E7%9C%81%E8%80%83%E5%8F%A4%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%88%E9%99%95%E8%A5%BF%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86%EF%BC%89%E8%97%8F_2024-10-31.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alabarda ge de bronze da dinastia Zhou Ocidental exposta no Museu Arqueológico de Shaanxi",
+      "caption_pt": "Alabarda ge em bronze do período Zhou Ocidental escavada no corredor Xi-Zuo e conservada no Museu Arqueológico de Shaanxi (2024) · foto: Kcx36",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "陕西考古博物馆4月底向公众开放 共享文化遗产的保护成果（传承之光）",
@@ -135,6 +206,18 @@
         "coordinates"
       ],
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "陕西考古博物馆官方预约规则（免费开放、周三闭馆、提前5天早8点放票、暂不接受线下预约）",
+      "url": "https://pcticket.shxkgy.cn/museum/",
+      "publisher": "Museu Arqueológico de Shaanxi",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -142,7 +225,9 @@
   "notes": [
     "Linha 2 até Weiqunan e ônibus 738 até 文苑路南口. O fluxo divulgado usa identidade chinesa. Confirmar procedimento com passaporte pelo 029-89251666 antes de ir. Guichê manual até 16h.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado."
+    "Ponto de referência aproximado do bem (Wikidata P625, WGS84). Conferir a entrada em separado.",
+    "Entrada gratuita, porém regras oficiais priorizam reserva prévia pelo WeChat (sem garantia de cota presencial sem agendamento); estrangeiros devem ligar com antecedência para +86 029-89251666 ou tentar o posto manual com passaporte conforme disponibilidade do dia.",
+    "Não reutilizar a imagem de relevo do sítio de Shimao (人射马石雕.jpg) em SN-820, onde serão usadas fotos exclusivas."
   ],
   "active": true
 }

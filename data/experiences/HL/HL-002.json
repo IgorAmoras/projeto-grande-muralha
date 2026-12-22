@@ -35,8 +35,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.785,
+    "longitude": 126.61859722222222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,32 +45,34 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Passarela da Ponte Binzhou e Parque da CER: acesso ao ar livre diário; Pavilhão Memorial (中东铁路印象馆): ter–dom 09:00–16:00 (fechado às segundas, entrada gratuita com documento).",
+    "closed_days": [
+      "Segunda-feira (apenas no pavilhão coberto; passarela aberta)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Meio da tarde para entrar no Pavilhão CER antes das 16:00 e atravessar a Ponte Binzhou congelada sobre o Songhua ao entardecer.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +94,76 @@
       "season": "Inverno",
       "verified": true,
       "id": "HL-002-01"
+    },
+    {
+      "id": "HL-002-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Eastern_Railway_Park_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chinese_Eastern_Railway_Park_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Parque da Ferrovia Oriental Chinesa em Harbin coberto de neve em dezembro",
+      "caption_pt": "Parque temático da antiga Ferrovia Oriental Chinesa sob neve na margem do Songhua em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-002-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Eastern_Railway_Park_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chinese_Eastern_Railway_Park_3.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Trilhos preservados na neve no Parque da Ferrovia Oriental Chinesa em Harbin",
+      "caption_pt": "Eixo ferroviário preservado junto às margens congeladas do Rio Songhua em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-002-04",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E5%8D%B0%E8%B1%A1%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%E4%B8%AD%E4%B8%9C%E9%93%81%E8%B7%AF%E5%8D%B0%E8%B1%A1%E9%A6%86.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada neoclássica russa do Pavilhão de Impressão da Ferrovia Oriental Chinesa na neve",
+      "caption_pt": "Pavilhão Memorial da Ferrovia Oriental Chinesa (中东铁路印象馆) em dezembro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-002-05",
+      "type": "gallery",
+      "author": "Thyristorchopper",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Binzhou_Railway_Bridge.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Binzhou_Railway_Bridge.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Vãos em treliça de aço da antiga Ponte Ferroviária Binzhou sobre o Rio Songhua",
+      "caption_pt": "Estrutura metálica rebitada da antiga Ponte Binzhou cruzando o Rio Songhua.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-002-06",
+      "type": "gallery",
+      "author": "Caliva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbin_Old_Binzhou_Railway_Bridge_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Harbin_Old_Binzhou_Railway_Bridge_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tabuleiro convertido em passarela para pedestres sobre as treliças da Ponte Binzhou",
+      "caption_pt": "Detalhe das treliças da ponte histórica de 1901 transformada em travessia de pedestres.",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -137,13 +209,46 @@
       "supports": [
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata — Binzhou Railway Bridge (Q15934729)",
+      "url": "https://www.wikidata.org/wiki/Q15934729",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap — 中东铁路印象馆 (node/14353489801)",
+      "url": "https://www.openstreetmap.org/node/14353489801",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Chinese Eastern Railway Park",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chinese_Eastern_Railway_Park",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "A gratuidade anunciada na inauguração não confirma a regra atual. Verificar separadamente pavilhão e passarela no inverno. Não usar o endereço do rodapé do museu municipal como entrada deste núcleo.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenadas WGS84 principais (45.785, 126.61859722 · Wikidata Q15934729) apontam para a Ponte Ferroviária Binzhou sobre o Rio Songhua. O núcleo museológico parceiro (中东铁路印象馆) fica na cabeceira sul junto ao Parque Stalin (45.7806924, 126.6209360 · OSM node/14353489801).",
+    "Fontes secundárias apontam acesso gratuito tanto à passarela ferroviária quanto ao pavilhão expositivo (ter–dom 09:00–16:00, registro com documento na porta); confirmar horário especial nos dias de Ano Novo Chinês em fev/2027.",
+    "time_hours: estimativa editorial considerando ~0.5h ida e volta desde o centro de Daoli + ~0.25h de checagem no pavilhão + 1.0h mínimo (total >= 1.75h)."
   ],
   "active": true
 }

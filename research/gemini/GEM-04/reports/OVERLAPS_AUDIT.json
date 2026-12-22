@@ -1,0 +1,230 @@
+{
+  "exact_zh_duplicates": {
+    "中国电影博物馆": [
+      [
+        "BJ-811",
+        "Museu Nacional do Cinema da China",
+        "BJ"
+      ],
+      [
+        "BJ-876",
+        "Museu Nacional do Cinema da China em Pequim (CNFM — Arquitetura, Câmeras e IMAX Noturno)",
+        "BJ"
+      ]
+    ],
+    "北京白云观": [
+      [
+        "BJ-816",
+        "Templo da Nuvem Branca (Baiyunguan)",
+        "BJ"
+      ],
+      [
+        "BJ-875",
+        "Templo Nuvem Branca de Pequim (Sede Histórica da Escola Quanzhen)",
+        "BJ"
+      ]
+    ],
+    "泉州海外交通史博物馆": [
+      [
+        "FJ-001",
+        "Museu Marítimo de Quanzhou e navio da baía",
+        "FJ"
+      ],
+      [
+        "FJ-818",
+        "Museu de História do Tráfego Marítimo de Quanzhou (Casco Song e Estelas Multilíngues)",
+        "FJ"
+      ]
+    ],
+    "柳州工业博物馆": [
+      [
+        "GX-004",
+        "Museu Industrial de Liuzhou",
+        "GX"
+      ],
+      [
+        "GX-815",
+        "Museu Industrial de Liuzhou (Antiga Fábrica Têxtil N° 1 e Locomotivas de Guangxi)",
+        "GX"
+      ]
+    ],
+    "宁夏博物馆": [
+      [
+        "NX-810",
+        "Museu de Ningxia (Rota da Seda, Reino Tangute Xia Ocidental e Cultura Hui)",
+        "NX"
+      ],
+      [
+        "NX-813",
+        "Museu de Ningxia em Yinchuan (Túmulos Han, Arte Xia Ocidental e Rota das Estepes)",
+        "NX"
+      ]
+    ],
+    "天津滨海图书馆": [
+      [
+        "TJ-810",
+        "Biblioteca de Binhai em Tianjin",
+        "TJ"
+      ],
+      [
+        "TJ-818",
+        "Biblioteca Pública de Binhai em Tianjin ('O Olho de Binhai' — MVRDV)",
+        "TJ"
+      ]
+    ],
+    "中国港口博物馆": [
+      [
+        "ZJ-008",
+        "Museu dos Portos da China",
+        "ZJ"
+      ],
+      [
+        "ZJ-826",
+        "Museu dos Portos da China em Ningbo (Beilun — Engenharia Portuária e Rota Marítima)",
+        "ZJ"
+      ]
+    ],
+    "中国丝绸博物馆": [
+      [
+        "ZJ-811",
+        "Museu Nacional da Seda da China",
+        "ZJ"
+      ],
+      [
+        "ZJ-825",
+        "Museu Nacional da Seda da China em Hangzhou (Teares Han–Tang e Restauração Têxtil)",
+        "ZJ"
+      ]
+    ]
+  },
+  "exact_en_duplicates": {
+    "white cloud temple (baiyunguan)": [
+      [
+        "BJ-816",
+        "Templo da Nuvem Branca (Baiyunguan)",
+        "BJ"
+      ],
+      [
+        "BJ-875",
+        "Templo Nuvem Branca de Pequim (Sede Histórica da Escola Quanzhen)",
+        "BJ"
+      ]
+    ],
+    "liuzhou industrial museum": [
+      [
+        "GX-004",
+        "Museu Industrial de Liuzhou",
+        "GX"
+      ],
+      [
+        "GX-815",
+        "Museu Industrial de Liuzhou (Antiga Fábrica Têxtil N° 1 e Locomotivas de Guangxi)",
+        "GX"
+      ]
+    ],
+    "ancient building complex in the wudang mountains": [
+      [
+        "HB-005",
+        "Arquitetura taoista das montanhas Wudang",
+        "HB"
+      ],
+      [
+        "HB-827",
+        "Complexo Arquitetônico Taoísta de Wudangshan (Zixiao, Nanyan e Pico Dourado Taihegong)",
+        "HB"
+      ]
+    ],
+    "zhalong national nature reserve (winter red-crowned cranes)": [
+      [
+        "HL-813",
+        "Reserva Natural de Zhalong · Grous-da-Manchúria na Neve",
+        "HL"
+      ],
+      [
+        "HL-832",
+        "Reserva Nacional de Zhalong em Fevereiro: Grous-de-Coroa-Vermelha na Neve (Qiqihar)",
+        "HL"
+      ]
+    ]
+  },
+  "same_region_zh_substrings": [
+    {
+      "region_id": "HB",
+      "a": {
+        "id": "HB-005",
+        "zh": "武当山古建筑群",
+        "pt": "Arquitetura taoista das montanhas Wudang"
+      },
+      "b": {
+        "id": "HB-827",
+        "zh": "武当山古建筑群（紫霄宫·南岩宫·太和宫金顶）",
+        "pt": "Complexo Arquitetônico Taoísta de Wudangshan (Zixiao, Nanyan e Pico Dourado Taihegong)"
+      }
+    },
+    {
+      "region_id": "JX",
+      "a": {
+        "id": "JX-813",
+        "zh": "景德镇中国陶瓷博物馆",
+        "pt": "Museu da Cerâmica Chinesa de Jingdezhen"
+      },
+      "b": {
+        "id": "JX-817",
+        "zh": "景德镇中国陶瓷博物馆与古窑民俗博览区",
+        "pt": "Museu da Cerâmica Chinesa e Área Folclórica dos Fornos Antigos de Jingdezhen"
+      }
+    },
+    {
+      "region_id": "LN",
+      "a": {
+        "id": "LN-010",
+        "zh": "抗美援朝纪念馆",
+        "pt": "Memorial da Guerra da Coreia em Dandong"
+      },
+      "b": {
+        "id": "LN-825",
+        "zh": "丹东抗美援朝纪念馆",
+        "pt": "Memorial da Guerra da Coreia em Dandong (Museu 'Resistir aos EUA e Ajudar a Coreia' e Panorama 360°)"
+      }
+    },
+    {
+      "region_id": "NX",
+      "a": {
+        "id": "NX-002",
+        "zh": "贺兰山岩画",
+        "pt": "Petróglifos de Helankou e museu de arte rupestre"
+      },
+      "b": {
+        "id": "NX-814",
+        "zh": "贺兰山岩画景区",
+        "pt": "Arte Rupestre da Montanha Helan (Cânion Helankou e Escavações Neolíticas-Nômades)"
+      }
+    },
+    {
+      "region_id": "TJ",
+      "a": {
+        "id": "TJ-002",
+        "zh": "国家海洋博物馆",
+        "pt": "Museu Marítimo Nacional da China"
+      },
+      "b": {
+        "id": "TJ-817",
+        "zh": "天津国家海洋博物馆",
+        "pt": "Museu Marítimo Nacional da China em Tianjin (Arquitetura Brutalista Costeira e Oceanografia)"
+      }
+    },
+    {
+      "region_id": "ZJ",
+      "a": {
+        "id": "ZJ-007",
+        "zh": "天一阁博物院",
+        "pt": "Pavilhão Tianyi · biblioteca da família Fan"
+      },
+      "b": {
+        "id": "ZJ-824",
+        "zh": "宁波天一阁博物院",
+        "pt": "Pavilhão Tianyi em Ningbo (A Biblioteca Privada Contínua Mais Antiga da China)"
+      }
+    }
+  ]
+}

@@ -38,8 +38,8 @@
     "Liwan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.10341,
+    "longitude": 113.23524,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.25,
+    "total": 3.35
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-812-01",
+      "type": "cover",
+      "author": "YikyuenG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center,_Liwan_District,_Guangzhou.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center%2C_Liwan_District%2C_Guangzhou.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista noturna iluminada do Centro de Arte da Grande Baía de Bai'etan às margens do Rio das Pérolas em Liwan.",
+      "caption_pt": "Complexo em cantiléver de Bai'etan reunindo os museus de Arte, Patrimônio Imaterial e Literatura de Guangdong.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-812-02",
+      "type": "gallery",
+      "author": "YikyuenG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bai%27e_Tan_Road_S._and_The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center,_Liwan_District,_Guangzhou-0.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bai%27e_Tan_Road_S._and_The_Bai%E2%80%99e_Tan_Greater_Bay_Area_Art_Center%2C_Liwan_District%2C_Guangzhou-0.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Avenida Bai'etan Sul e fachada frontal do Centro de Arte da Grande Baía em Liwan, Guangzhou.",
+      "caption_pt": "Escala urbana do complexo cultural à beira do Rio das Pérolas (janeiro de 2026).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-812-03",
+      "type": "gallery",
+      "author": "中少",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bai%27etan_Greater_Bay_Area_Art_Center_Interior_20240815-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bai%27etan_Greater_Bay_Area_Art_Center_Interior_20240815-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão interno de pé-direito amplo e forro escultórico no Centro de Arte de Bai'etan.",
+      "caption_pt": "Circulação interna integrando as alas de arte contemporânea e exposições regionais.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GD-812-04",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangdong_Sheng_Feiwuzhi_Wenhuayichan_Guan_2024-06-16_16.04.00.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Guangdong_Sheng_Feiwuzhi_Wenhuayichan_Guan_2024-06-16_16.04.00.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada da ala do Museu do Patrimônio Cultural Imaterial de Guangdong dentro do complexo de Bai'etan.",
+      "caption_pt": "Ala dedicada ao patrimônio cultural imaterial cantones e chaoshan no conjunto de Bai'etan.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gdmoa.org/",
@@ -101,6 +158,16 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata · Bai'etan Greater Bay Area Art Center (Q122801045)",
+      "url": "https://www.wikidata.org/wiki/Q122801045",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -108,7 +175,9 @@
   "notes": [
     "Endereço: 19 Bai'etan South Road, distrito de Liwan (荔湾区白鹅潭南路19号). Metrô Linhas 1 ou 11 até Fangcun Station (芳村站, saída B1).",
     "Exposições permanentes gratuitas com reserva por museu e faixa horária (miniprograma WeChat 白鹅潭大湾区艺术中心预约, liberado 7 dias antes às 18h). Há cota presencial de emergência no balcão de atendimento mediante documento original/passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Centro de Arte da Grande Baía de Bai'etan em Liwan, Guangzhou via Wikidata Q122801045 (WGS84).",
+    "[Tempo] Deslocamento de ~0,6h ida e volta via Metrô Linha 1/11 (Estação Fangcun) desde o centro de Guangzhou; segurança e validação de ingresso/passaporte nos três museus ~0,25h. Total = 0,6 + 0,25 + 2,5 (mínimo) = 3,35h."
   ],
   "active": true
 }

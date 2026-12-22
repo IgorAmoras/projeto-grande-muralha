@@ -36,8 +36,8 @@
     "Manchúria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.8418277,
+    "longitude": 123.8849138,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.2,
+    "total": 3.7
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-828-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%B2%97%E8%A7%82%E6%99%AF%E5%8F%B0.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%E4%B8%9C%E5%B2%97%E8%A7%82%E6%99%AF%E5%8F%B0.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Mirante Donggang sobre a borda da Mina a Céu Aberto Ocidental de Fushun",
+      "caption_pt": "Plataforma de observação direta sobre a gigantesca cava carbonífera/xisto de ~6,6 km de extensão (foto distinta da usada em LN-006).",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.fushun.gov.cn/",
@@ -107,12 +122,45 @@
         "visit.opening_hours",
         "seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 西露天矿 (Fushun West Open-Pit Mine)",
+      "url": "https://www.openstreetmap.org/way/637088340",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q109347836 — Fushun West Open-pit Mine",
+      "url": "https://www.wikidata.org/wiki/Q109347836",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — 东岗观景台 (Fushun West Mine observation deck)",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%B2%97%E8%A7%82%E6%99%AF%E5%8F%B0.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria Industrial (G3-B030). Não viajar sem confirmação telefônica prévia em fevereiro."
+    "Campanha Manchúria Industrial (G3-B030). Não viajar sem confirmação telefônica prévia em fevereiro.",
+    "Geolocalização (WGS84, OSM way/637088340 / Wikidata Q109347836): cava da Mina a Céu Aberto Ocidental de Fushun (西露天矿). Mantida imagem exclusiva 东岗观景台.jpg sem repetir Fushun_West_Open-pit_Mine.jpg de LN-006.",
+    "Confirmar abertura telefônica (+86 24-52512425) antes do deslocamento em fevereiro devido ao histórico de fechamentos sazonais/manutenção.",
+    "Tempo estimado a partir de Shenyang (~50 min por trecho até Wanghua/Fushun): travel 2.0h ida e volta + waiting 0.2h + dur. min 1.5h = 3.7h."
   ],
   "active": true
 }

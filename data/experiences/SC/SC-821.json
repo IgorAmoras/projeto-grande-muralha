@@ -36,8 +36,8 @@
     "sichuan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.26734,
+    "longitude": 103.81761,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,8 +47,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.6,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-821-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-03-01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Shibanxi-03-01.jpg",
+      "author": "MBxd1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Locomotiva a vapor ZL 14-7 nº 03 na ferrovia de bitola estreita de Jiayang/Bashi",
+      "caption_pt": "Tração a vapor de 762 mm operando na linha histórica mineira em Qianwei (900x600 px — maior resolução livre in loco no Commons).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-10-01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Shibanxi-10-01.jpg",
+      "author": "MBxd1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Locomotiva a vapor C2 nº 10 na Ferrovia de Carvão de Jiayang (Bashi Railway)",
+      "caption_pt": "Registro histórico de operação na serra de Qianwei (descartadas fotos do pavilhão estático em Pequim).",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-07-01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shibanxi-07-01.jpg",
+      "author": "MBxd1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Composição a vapor C2 nº 07 em movimento pela Ferrovia Bashi",
+      "caption_pt": "Bitola estreita construída originalmente para transporte carbonífero em região montanhosa sem rodovia.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shibanxi-07-02.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Shibanxi-07-02.jpg",
+      "author": "MBxd1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe da locomotiva C2 nº 07 e vagões de passageiros na linha Jiayang–Bagou",
+      "caption_pt": "Operação invernal produz intensa pluma branca de vapor sob ar frio de fevereiro.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,12 +152,48 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q803209 — Jiayang Coal Railway",
+      "url": "https://www.wikidata.org/wiki/Q803209",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Jiayang Coal Railway",
+      "url": "https://commons.wikimedia.org/wiki/Category:Jiayang_Coal_Railway",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Ferrovia Bashi / Jiayang — operação de inverno em fev, ~80–160 CNY e compra com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q803209",
+      "publisher": "Trip / smzdm / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005). Há vagões locais de moradores separados dos trens turísticos panorâmicos a vapor; faixa estimada de 80–160 CNY para o bilhete turístico de ida e volta."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Há vagões locais de moradores separados dos trens turísticos panorâmicos a vapor; faixa estimada de 80–160 CNY para o bilhete turístico de ida e volta.",
+    "Geolocalização (WGS84, Wikidata Q803209): Ferrovia de Carvão de Jiayang / Linha Bashi em Qianwei (29.26734, 103.81761).",
+    "Imagens in loco Shibanxi-* têm largura máxima 900 px no Commons e foram aprovadas por autenticidade na ferrovia real (rejeitadas fotos de maquete em Pequim e gráfico não relacionado).",
+    "Operação invernal de fevereiro confirmada (saída turística de Yuejin ~10:30, bilhete ida ~80 CNY / ida e volta ~160 CNY aceitando passaporte na bilheteria presencial ou plataformas); travel=null pois varia entre saída desde Leshan (~1h) ou Chengdu (~2,5h)."
   ],
   "active": true
 }

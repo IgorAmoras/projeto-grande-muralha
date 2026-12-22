@@ -36,8 +36,8 @@
     "museologia"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.013218,
+    "longitude": 120.864809,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -64,18 +64,18 @@
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; jardim silencioso no inverno ao longo do canal Haohe."
     ],
-    "best_time": "Manhã combinada a pé com o Museu do Ábaco da China (JS-819)",
-    "availability": "unverified",
+    "best_time": "Terça a sexta pela manhã percorrendo o jardim botânico original de 1905 antes de seguir para o Museu do Ábaco a poucos minutos.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-826-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Nantong_Museum_-_historical_building_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nantong_Museum_-_historical_building_1.jpg",
+      "author": "Peter Potrowl",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pavilhão histórico em tijolos da fundação de Zhang Jian (1905) no Museu de Nantong",
+      "caption_pt": "Primeiro museu público concebido por chineses (1905) integrando edificações históricas e jardim científico em Nantong (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-826-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/The_North_Building_of_Nantong_Museum_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_North_Building_of_Nantong_Museum_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício Norte original preservado no recinto histórico do Museu de Nantong",
+      "caption_pt": "Pavilhão arquitetônico dos primórdios da museologia chinesa moderna à beira do canal Haohe (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-826-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Map_of_Nantong_Museum_in_1914.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Map_of_Nantong_Museum_in_1914.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Mapa cartográfico histórico de 1914 retratando o plano jardim-museu de Zhang Jian",
+      "caption_pt": "Planta levantada em 1914 mostrando a integração entre pavilhões de história natural, jardim e coleções históricas (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-826-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/A_Kite_in_Nantong_Museum_2013-01.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Kite_in_Nantong_Museum_2013-01.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pipa tradicional entalhada e sonorizada de Nantong (banyao) exposta no museu",
+      "caption_pt": "Peça emblemática do artesanato aerodinâmico de Nantong preservada no museu fundador (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://nt.bendibao.com/",
@@ -95,6 +152,26 @@
         "cost",
         "visit.opening_hours",
         "visit.reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q3329740 — Nantong Museum",
+      "url": "https://www.wikidata.org/wiki/Q3329740",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

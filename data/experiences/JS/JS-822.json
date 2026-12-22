@@ -36,8 +36,8 @@
     "Dinastia Song"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.296,
+    "longitude": 120.619,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Ano inteiro; pátio muito tranquilo e arborizado o ano todo."
     ],
     "best_time": "Manhã silenciosa antes de visitar o Jardim do Mestre das Redes ou Canglangting ao lado",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-822-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Suzhou_Confucian_Temple_19_2012-03.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou_Confucian_Temple_19_2012-03.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada frontal do Salão Dacheng no Templo Confuciano que abriga o Museu das Estelas de Suzhou",
+      "caption_pt": "Pavilhão principal de madeira preservado no antigo Wenmiao de Suzhou onde se exibem as quatro grandes estelas Song (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-822-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/20090926_Suzhou_Confucius_Temple_5972.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090926_Suzhou_Confucius_Temple_5972.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio arborizado e ala de estelas epigráficas no Museu das Estelas de Suzhou",
+      "caption_pt": "Conjunto de estelas em pedra gravada expostas ao longo das galerias históricas de Wenmiao (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-822-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/20090926_Suzhou_Confucius_Temple_5974.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090926_Suzhou_Confucius_Temple_5974.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estela histórica protegida sob os beirais de madeira do antigo templo confuciano",
+      "caption_pt": "Monumento epigráfico medieval entre centenas de placas históricas preservadas em Suzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-822-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Suzhou_Wenmiao_2015.04.23_15-49-42.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzhou_Wenmiao_2015.04.23_15-49-42.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco de proteção nacional do conjunto patrimonial do Templo Confuciano de Suzhou",
+      "caption_pt": "Placa patrimonial do complexo milenar que preserva o mapa pétreo Pingjiangtu (1229) e o mapa astronômico Tianwentu (1247) (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.sz-trip.com/",
@@ -108,6 +165,26 @@
         "visit.reservation_required",
         "visit.opening_hours",
         "cost"
+      ]
+    },
+    {
+      "title": "Wikidata Q4807033 — Suzhou Confucian Temple",
+      "url": "https://www.wikidata.org/wiki/Q4807033",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

@@ -36,8 +36,8 @@
     "Shaoxing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.92901,
+    "longitude": 120.49601,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro fresco com bambuzais verdes e menor volume de excursões do que na primavera/outono."
     ],
     "best_time": "Manhã calma em dia útil, seguido à tarde pelo bairro antigo e casa natal de Lu Xun em Shaoxing",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-828-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Lanting%2C_2021-04-17_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanting,_2021-04-17_01.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão Imperial de Estelas e bosque de bambus de Lanting em Shaoxing",
+      "caption_pt": "Sítio memorial onde Wang Xizhi compôs o célebre Prefácio ao Pavilhão das Orquídeas em 353 d.C. (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-828-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Lanting%2C_2021-04-17_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanting,_2021-04-17_02.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Córrego sinuoso Liu Shang onde taças de vinho flutuavam no ritual literário poético",
+      "caption_pt": "Riacho histórico utilizado para o jogo poético das taças flutuantes em Lanting (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-828-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Lanting%2C_2021-04-17_06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanting,_2021-04-17_06.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estela monumental da caligrafia imperial de Lanting",
+      "caption_pt": "Pavilhão abrigando a grande lápide imperial da caligrafia de Lanting em Shaoxing (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-828-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/SongRenZong_Lanting.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SongRenZong_Lanting.JPG",
+      "author": "Gisling",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Lápide histórica de caligrafia de Lanting da era do Imperador Song Renzong",
+      "caption_pt": "Estela histórica da tradicão epigráfica de Lanting conservada em Shaoxing (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zjol.com.cn/",
@@ -93,6 +150,26 @@
         "visit.reservation_required",
         "cost",
         "visit.opening_hours"
+      ]
+    },
+    {
+      "title": "Wikidata Q3373102 — Lanting",
+      "url": "https://www.wikidata.org/wiki/Q3373102",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

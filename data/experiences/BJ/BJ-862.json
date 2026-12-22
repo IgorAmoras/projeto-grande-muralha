@@ -35,8 +35,8 @@
     "EV"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.7217039,
+    "longitude": 116.5341423,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.2,
+    "waiting": 0.35,
+    "total": 4.55
   },
   "cost": {
     "currency": "CNY",
@@ -61,7 +61,7 @@
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "https://www.xiaomiev.com/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "year_round",
       "winter_good"
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,9 +82,26 @@
     "seasonal_value": null
   },
   "notes": [
-    "Requer inscrição nominal prévia no aplicativo oficial Xiaomi EV (titular maior de 18 anos; idosos acima de 65 e gestantes têm restrição às áreas de oficina). A aceitação de passaporte estrangeiro no formulário do aplicativo precisa ser validada antes da viagem."
+    "Requer inscrição nominal prévia no aplicativo oficial Xiaomi EV (titular maior de 18 anos; idosos acima de 65 e gestantes têm restrição às áreas de oficina). A aceitação de passaporte estrangeiro no formulário do aplicativo precisa ser validada antes da viagem.",
+    "Auditoria de acesso estrangeiro: reclassificado como 'restricted' — o aplicativo oficial Xiaomi Auto exige carteira de identidade chinesa (身份证) e número +86 para inscrição nas visitas públicas; estrangeiros precisam de contato local, convite corporativo ou operador autorizado em Yizhuang.",
+    "Tempo estimado (time_hours): travel=2.2h (ida e volta Metrô Linha Yizhuang + táxi em Majuqiao); waiting=0.35h (credenciamento industrial); total=4.55h sobre recommended=2h."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-862-img-01",
+      "type": "cover",
+      "author": "World Intellectual Property Organization",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WIPO_Director_General_Visits_Xiaomi_EV_Plant_in_Beijing_(53990684257).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/WIPO_Director_General_Visits_Xiaomi_EV_Plant_in_Beijing_%2853990684257%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Linha automatizada dentro da Superfábrica de Veículos Elétricos da Xiaomi em Pequim",
+      "caption_pt": "Interior da planta industrial de veículos elétricos da Xiaomi em Pequim (setembro de 2024).",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xiaomiev.com/",
@@ -96,6 +113,26 @@
         "cost",
         "reservation_required",
         "description"
+      ]
+    },
+    {
+      "title": "Xiaomi Auto Plant — OpenStreetMap Way 1207626103",
+      "url": "https://www.openstreetmap.org/way/1207626103",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "WIPO Director General Visits Xiaomi EV Plant in Beijing.jpg — Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:WIPO_Director_General_Visits_Xiaomi_EV_Plant_in_Beijing_(53990684257).jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

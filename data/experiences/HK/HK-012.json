@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Compare a paisagem religiosa de Ngong Ping com a vida pesqueira de Tai O.",
-  "description": "Inclui Ngong Ping 360, Tian Tan Buddha, Mosteiro de Po Lin e vila de pescadores Tai O. Priorizar singularidade cultural e geográfica.",
-  "historical_context": null,
+  "description": "Travessia aérea pelo teleférico Ngong Ping 360 até o platô montanhoso do Mosteiro de Po Lin e do Buda gigante Tian Tan em Lantau, frequentemente combinada no mesmo eixo oeste da ilha com a vila pesqueira sobre palafitas de Tai O.",
+  "historical_context": "Fundado em 1906 como pequeno eremitério zen na encosta isolada de Ngong Ping, o Mosteiro de Po Lin ganhou projeção internacional em dezembro de 1993 com a inauguração da estátua monumental de bronze de 34 metros de Tian Tan Buddha, conectada por teleférico de 5,7 km a partir de Tung Chung em 2006.",
   "why_visit": "Compare a paisagem religiosa de Ngong Ping com a vida pesqueira de Tai O.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Subida de 268 degraus até a plataforma da estátua de bronze do Buda Tian Tan (34 m)",
+    "Salões budistas e relicário do Mosteiro de Po Lin (fundado em 1906)",
+    "Travessia panorâmica de 5,7 km do teleférico Ngong Ping 360 sobre o aeroporto e montanhas",
+    "Vila pesqueira histórica de Tai O com casas sobre palafitas (pang uk) e canais de maré"
+  ],
   "categories": [
     "buddhism",
     "nature",
@@ -33,9 +38,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.5,
+    "recommended": 5.5,
+    "deep_dive": 8.0
   },
   "time_hours": {
     "travel": null,
@@ -44,26 +49,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 400,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Mosteiro Po Lin 08:00–18:00; Tian Tan Buddha 10:00–17:30; Teleférico Ngong Ping 360 seg–sex 10:00–18:00 / sáb-dom-feriados 09:00–18:30; Tai O aberto 24h",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Fevereiro pode apresentar neblina densa no platô de Ngong Ping e filas grandes na semana do Ano-Novo Lunar (06–12/02/2027); confirmar cronograma de manutenção do teleférico antes do dia escolhido."
+    ],
+    "best_time": "Manhã cedo em dia útil fora do feriado de Ano-Novo Chinês, descendo de ônibus 21 a Tai O no meio da tarde.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +90,34 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "alt_pt": "Buda de Tian Tan",
       "caption_pt": "Buda de Tian Tan",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-012-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Great_Buddha_of_Po_Lin.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Buddha_of_Po_Lin.jpg",
+      "author": "LASZLO ILYES",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Escadaria de acesso e grande estátua de bronze de Tian Tan Buddha",
+      "caption_pt": "Escadaria monumental que leva aos pés da estátua do Buda gigante em Ngong Ping, Ilha de Lantau (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-012-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Po_Lin_Monastery_in_Ngong_Ping_and_Tian_Tan_Buddha%2C_Hong_Kong_%286993918101%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Po_Lin_Monastery_in_Ngong_Ping_and_Tian_Tan_Buddha,_Hong_Kong_(6993918101).jpg",
+      "author": "Michal Osmenda from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Mosteiro de Po Lin ao pé das montanhas e do Buda Tian Tan em Lantau",
+      "caption_pt": "Conjunto do Mosteiro de Po Lin e Tian Tan Buddha inserido no platô montanhoso de Ngong Ping (CC BY 2.0).",
       "season": null,
       "verified": true
     }
@@ -108,10 +143,34 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Ngong Ping 360 & Po Lin Monastery Visiting Information",
+      "url": "https://www.np360.com.hk",
+      "publisher": "Ngong Ping 360 / Po Lin",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Acesso a Buda, Mosteiro e vila de Tai O é gratuito por ônibus New Lantao (HK$ ~10–35); teleférico Ngong Ping 360 ida e volta custa cerca de HK$ 270–395+ conforme cabine Standard ou Crystal."
+  ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "paisagem-industrial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.2107832,
+    "longitude": 114.8973739,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,7 +52,7 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 40,
+    "minimum": 35,
     "maximum": 45,
     "verified_at": "2026-12-21"
   },
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-822-01",
+      "type": "cover",
+      "author": "Caizzz",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHuangshi_National_Mine_Park.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Huangshi_National_Mine_Park.png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Megacava em degraus da antiga Mina de Ferro de Daye no Parque Nacional das Minas de Huangshi",
+      "caption_pt": "Cratera escalonada da Mina de Ferro de Daye, principal marco do Parque Nacional das Minas de Huangshi · foto: Caizzz",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.huangshi.gov.cn/",
@@ -94,12 +109,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 大冶铁矿博物馆 (way/1504352851)",
+      "url": "https://www.openstreetmap.org/way/1504352851",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-117 promovido em G2-B39. Ingresso adulto 40–45 CNY; meia 20 CNY."
+    "Candidato D-G2-117 promovido em G2-B39. Ingresso adulto 40–45 CNY; meia 20 CNY.",
+    "Coordenadas WGS84 ancoradas diretamente no edifício do 大冶铁矿博物馆 dentro do parque em Tieshan (OSM way/1504352851: 30.2107832, 114.8973739).",
+    "Ingresso adulto regular ~35–45 CNY; atrações opcionais internas (trenzinho panorâmico e galerias subterrâneas) têm cobrança separada no parque."
   ],
   "active": true
 }

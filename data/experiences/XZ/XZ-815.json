@@ -36,8 +36,8 @@
     "Tibet Travel Permit"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.67670889,
+    "longitude": 91.04699111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,13 +52,13 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 50,
-    "maximum": 65,
-    "verified_at": "2026-12-21"
+    "minimum": 60,
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno: geralmente manhã até meio da tarde (~09:00–16:00) via agência credenciada",
+    "opening_hours": "Inverno (nov–mar): ~09:00–16:00 (templo não coberto pela isenção Winter Tour Tibet)",
     "closed_days": [
       "Fechamento anual típico para emissão de vistos/TTP estrangeiros entre fim de fevereiro e março"
     ],
@@ -69,13 +69,13 @@
       "Janeiro–meados de fevereiro tem baixa lotação e possível isenção doméstica parcial; final de fevereiro–março sofre fechamento regulatório recorrente a estrangeiros."
     ],
     "best_time": "Primeiras semanas de fevereiro caso o Tibet Travel Permit ainda esteja aberto para o calendário anual de Ano Novo Tibetano (Losar)",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-815-01",
+      "type": "cover",
+      "author": "Gerd Eichmann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lhasa-Drepung-32-Klostergebaeude-2014-gje.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lhasa-Drepung-32-Klostergebaeude-2014-gje.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cidade monástica branca de Drepung escalonada na encosta rochosa a oeste de Lhasa",
+      "caption_pt": "Maior mosteiro histórico Gelugpa do mundo em área edificada sobre terreno montanhoso",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-815-02",
+      "type": "gallery",
+      "author": "GrandCeres",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gate_of_Drepung_Temple.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gate_of_Drepung_Temple.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pórtico tradicional em pedra e madeira na chegada ao setor principal de Drepung (ago. 2024)",
+      "caption_pt": "Transição da trilha de subida para os grandes salões de assembleia",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-815-03",
+      "type": "gallery",
+      "author": "Gerd Eichmann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lhasa-Drepung-40-Tuermchen-2014-gje.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Lhasa-Drepung-40-Tuermchen-2014-gje.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Coberturas douradas e emblemas dhvaja sobre os salões internos de Drepung",
+      "caption_pt": "Detalhe arquitetônico dos telhados cerimoniais contrastando com as muralhas brancas",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-815-04",
+      "type": "gallery",
+      "author": "Maris Burbergs",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drepung_monastery_view.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Drepung_monastery_view.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Panorama das vielas estreitas e capelas brancas de Drepung no início de novembro (nov. 2013)",
+      "caption_pt": "Registro outonal-invernal com céu límpido de baixa temporada",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-815-05",
+      "type": "gallery",
+      "author": "Catherine Poh Huay Tan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catherine_Poh_Huay_Tan,_Drepung_Monastery,_Tibet.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Catherine_Poh_Huay_Tan%2C_Drepung_Monastery%2C_Tibet.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Complexo monástico inserido no sopé árido do vale do rio Kyichu",
+      "caption_pt": "Escala topográfica que exige ritmo lento na subida a ~3.800 m de altitude",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.tibetway.com/",
@@ -96,12 +167,34 @@
         "seasonality",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "Wikidata — Drepung Monastery Q241937",
+      "url": "https://www.wikidata.org/wiki/Q241937",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Drepung Monastery — horário de inverno 09:00–16:00 e ingresso 60 CNY",
+      "url": "https://www.tibetway.com/",
+      "publisher": "TibetWay Reference",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Tibete (G3-B027). Estrangeiros não podem fazer viagem independente no Tibete em nenhuma hipótese."
+    "Campanha Expansão Tibete (G3-B027). Estrangeiros não podem fazer viagem independente no Tibete em nenhuma hipótese.",
+    "Coordenada WGS84: Mosteiro Drepung no Wikidata Q241937 (29.67670889, 91.04699111)."
   ],
   "active": true
 }

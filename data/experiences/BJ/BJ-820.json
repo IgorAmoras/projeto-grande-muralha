@@ -36,8 +36,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.005,
+    "longitude": 116.39244,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.3,
+    "total": 5.0
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-820-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/China_Science_and_Technology_Museum_%2820210403155720%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Science_and_Technology_Museum_(20210403155720).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada externa do Museu de Ciência e Tecnologia da China no Parque Olímpico de Pequim",
+      "caption_pt": "Sede do Museu de Ciência e Tecnologia da China em Chaoyang (03/04/2021)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/China_Science_and_Technology_Museum_exterior_%28east%29_20171110151456.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Science_and_Technology_Museum_exterior_(east)_20171110151456.jpg",
+      "author": "XiaYZ2023",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada leste do Museu de Ciência e Tecnologia da China",
+      "caption_pt": "Fachada leste no Parque Olímpico (10/11/2017)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/China_Science_and_Technology_Museum_main_hall_14_Aug_2010.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Science_and_Technology_Museum_main_hall_14_Aug_2010.jpg",
+      "author": "Jason Quinn",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Átrio central interno e galerias escalonadas do Museu de Ciência e Tecnologia",
+      "caption_pt": "Átrio central interno (14/08/2010)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-820-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Chang%27e-5_mockup_at_CSTM_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chang'e-5_mockup_at_CSTM_01.jpg",
+      "author": "Shujianyang",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete em escala real da sonda lunar Chang'e-5 exposta no Museu de Ciência e Tecnologia",
+      "caption_pt": "Maquete em escala real da missão lunar Chang'e-5 (23/06/2023)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.cstm.org.cn/",
@@ -100,6 +157,16 @@
         "visit.reservation_required",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q1074292",
+      "title": "China Science and Technology Museum (Q1074292) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -107,7 +174,9 @@
   "notes": [
     "Endereço: 5 Beichen East Road, Chaoyang (北辰东路5号); entrada pelo Portão Oeste e saída pelo Portão Leste. Metrô Linha 8 até Olympic Park ou South Gate of Forest Park.",
     "Ingresso salão principal: 30 CNY (+30 CNY por cinema de efeitos especiais opcional). Reserva até 7 dias antes às 18h em cstm.org.cn ou WeChat; aceita passaporte estrangeiro.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Metrô Linhas 8/15 até Olympic Green ou South Gate of Forest Park (~10 min a pé). Reservar com passaporte (护照) até 7 dias antes; Trip.com pode servir de alternativa caso o miniprograma exija telefone local.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta metrô Linha 8 a partir do centro); waiting=0.3h (segurança e escaneamento de passaporte); total=5.0h sobre recommended=4h."
   ],
   "active": true
 }

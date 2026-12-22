@@ -36,8 +36,8 @@
     "opera"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.2622435,
+    "longitude": 108.9454735,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-814-01",
+      "type": "cover",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA2020_%281%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA2020_%281%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica restaurada do Teatro Yisushe no centro de Xi'an",
+      "caption_pt": "Fachada iluminada do Teatro Yisushe (fundado em 1912) no quarteirão cultural em Xi'an (2020) · foto: ScareCriterion12",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-814-02",
+      "type": "gallery",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA2020_%282%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA2020_%282%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada cênica e letreiro histórico da Sociedade Yisushe à noite em Xi'an",
+      "caption_pt": "Pórtico de entrada noturno do Teatro da Ópera Qinqiang Yisushe (2020) · foto: ScareCriterion12",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-814-03",
+      "type": "gallery",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%E6%98%93%E4%BF%97%E7%A4%BE%E5%89%A7%E5%9C%BA_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista diurna do edifício tradicional do Teatro Yisushe em Xi'an",
+      "caption_pt": "Arquitetura em tijolo tradicional do Teatro Yisushe em luz diurna (2023) · foto: Kcx36",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-814-04",
+      "type": "gallery",
+      "author": "tfkt12",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AYisuQing.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/YisuQing.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Apresentação tradicional de ópera Qinqiang com figurino cênico no Teatro Yisushe em Xi'an",
+      "caption_pt": "Performance ao vivo da ópera Qinqiang no palco histórico da Yisushe em Xi'an · foto: tfkt12",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.klook.com/",
@@ -96,13 +153,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 案板街 Anban Street (way/245280129 — via de acesso imediato do Teatro Yisushe)",
+      "url": "https://www.openstreetmap.org/way/245280129",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 282 Xiyi Road, distrito de Xincheng (新城区西一路282号). Metrô Linha 2 ou 6, Estação Bell Tower (钟楼站 saída D).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "PRECISÃO GEOGRÁFICA (nível de via): rejeitado falso positivo em Hefei/Anhui para '易俗社'; coordenadas WGS84 (34.2622435, 108.9454735) ancoram-se na rua 案板街 (OSM way/245280129), quarteirão imediato do teatro Yisushe e do Museu de Ópera Qinqiang."
   ],
   "active": true
 }

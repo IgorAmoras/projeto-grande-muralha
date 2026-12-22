@@ -36,8 +36,8 @@
     "changchun"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.78277777777778,
+    "longitude": 125.45833333333333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno (dez–fev): floresta totalmente nevada e pistas ativas (prova principal da Vasaloppet ocorre no início de janeiro)."
     ],
     "best_time": "Manhã ensolarada de fevereiro chegando cedo pela linha ligeira de trem urbano de Changchun.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-821-01",
+      "type": "cover",
+      "author": "Cscen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%E5%87%80%E6%9C%88%E6%BD%AD.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Superfície do reservatório florestal de Jingyuetan em Changchun",
+      "caption_pt": "Espelho d'água artificial cercado por reflorestamento de coníferas em Jingyuetan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "JL-821-02",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Mata de coníferas e orla do Parque Florestal Nacional Jingyuetan",
+      "caption_pt": "Cinturão florestal urbano no sudeste de Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-821-03",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio_(1).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio_%281%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Passarela e margem arborizada de Jingyuetan",
+      "caption_pt": "Circuito cênico de caminhada e esqui nórdico no inverno",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-821-04",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio_(2).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/%E5%87%80%E6%9C%88%E6%BD%AD_jing_yue_tan_-_panoramio_%282%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Panorâmica do lago Jingyuetan a partir da barragem",
+      "caption_pt": "Corpo d'água principal do reservatório histórico de Changchun",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ijingyuetan.com/",
@@ -95,12 +152,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Jingyuetan National Forest Park — Wikidata Q14219794",
+      "url": "https://www.wikidata.org/wiki/Q14219794",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria de Inverno (G3-B004). Ingresso do parque 30 CNY; esqui opcional ~120–140 CNY por 3 horas com equipamento."
+    "Campanha I Manchúria de Inverno (G3-B004). Ingresso do parque 30 CNY; esqui opcional ~120–140 CNY por 3 horas com equipamento.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata de Jingyuetan em Changchun (Wikidata Q14219794); rejeitada imagem homônima de lago em campus universitário de Xangai."
   ],
   "active": true
 }

@@ -49,30 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "09h–17h, última entrada às 16h30.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última retirada de ingresso e entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Terça, salvo feriados legais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "A proposta de exposição dos 30 anos passou por avaliação em 2026. Confirmar montagem, datas e exceções de fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã para ler com calma as tábuas administrativas e censos fiscais de Wu Oriental (~220–280 d.C.) em Zoumalou",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "alt_pt": "Saída do Museu Jiandu de Changsha",
       "caption_pt": "Saída do Museu Jiandu de Changsha · 06/02/2017 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-003-02",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changsha_Jiandu_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Changsha_Jiandu_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Corpo arquitetônico do Museu Jiandu de Changsha em frente ao lago cívico",
+      "caption_pt": "Instituição especializada nos dezenas de milhares de lâminas de bambu e madeira de Zoumalou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HN-003-03",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_%26_Wooden_Tablets_for_Military_%26_Geographical_Purposes,_Wu_State,_Three_Kingdoms_(10114420933).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Bamboo_Slips_%26_Wooden_Tablets_for_Military_%26_Geographical_Purposes%2C_Wu_State%2C_Three_Kingdoms_%2810114420933%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Lâminas de bambu e tábuas administrativas militares do Reino de Wu no Museu Jiandu",
+      "caption_pt": "Registros burocráticos originais dos Três Reinos preservados em antigos poços de Changsha",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-003-04",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_%26_Wooden_Tablets_for_Official_Ranks_%26_Chronology,_Wu_State,_Three_Kingdoms_(10114302625).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bamboo_Slips_%26_Wooden_Tablets_for_Official_Ranks_%26_Chronology%2C_Wu_State%2C_Three_Kingdoms_%2810114302625%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Lâminas de inventário hierárquico e cronologia oficial do Estado de Wu",
+      "caption_pt": "Documentação primária sobre impostos, logística e cargos civis no século III d.C.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HN-003-05",
+      "type": "gallery",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_Slips_%26_Wooden_Tablets_for_Household_Registration,_Wu_State,_Three_Kingdoms_(10114334836).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bamboo_Slips_%26_Wooden_Tablets_for_Household_Registration%2C_Wu_State%2C_Three_Kingdoms_%2810114334836%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Tábuas censitárias e fiscais familiares escavadas em Zoumalou, Changsha",
+      "caption_pt": "Evidência documental direta da demografia e governança regional durante os Três Reinos",
+      "season": "summer",
       "verified": true
     }
   ],

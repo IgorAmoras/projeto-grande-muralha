@@ -36,8 +36,8 @@
     "Binhai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.016,
+    "longitude": 117.68117,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h30 às 20h; segunda-feira, 14h às 20h (manhã de segunda fechada para manutenção interna).",
-    "closed_days": [],
+    "opening_hours": "Ter–Dom 09:30–20:00 (segundas fechado pela manhã, abertura parcial 14:00–20:00 em períodos regulares — confirmar horário de inverno no feriado)",
+    "closed_days": [
+      "Segunda-feira pela manhã (manutenção)"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Espaço interno adequado ao inverno de fevereiro de 2027; em feriados nacionais (Festival da Primavera), confirmar horários reduzidos e eventual controle de lotação."
     ],
-    "best_time": "Manhã de terça a sexta, evitando multidões de fim de semana.",
-    "availability": "unverified",
+    "best_time": "Final da tarde para ver o átrio iluminado de dentro para fora antes da leitura noturna",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-810-01",
+      "type": "cover",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tianjin_Binhai_Library_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Átrio central em degraus brancos da Biblioteca de Binhai (MVRDV), Tianjin",
+      "caption_pt": "Escadarias sinuosas e o 'Olho' esférico no átrio principal da Biblioteca de Binhai",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-810-02",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Tianjin_Binhai_Library_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Níveis escalonados e circulação de visitantes na Biblioteca de Binhai",
+      "caption_pt": "Terraceamento topográfico branco desenhado pelo estúdio MVRDV em Binhai",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-810-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tianjin_Binhai_Library_3.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Esfera central luminosa e perspectiva lateral do átrio da Biblioteca de Binhai",
+      "caption_pt": "Auditório esférico suspenso ao centro do hall público",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-810-04",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Tianjin_Binhai_Library_4.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Passarela superior e ângulo diagonal das estantes cenográficas em Binhai",
+      "caption_pt": "Circulação interna entre o térreo e as galerias superiores de leitura",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-810-05",
+      "type": "gallery",
+      "author": "Suginami",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianjin-BinhaiXinqu_Library.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Tianjin-BinhaiXinqu_Library.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista ampla da curva de entrada da Biblioteca de Binhai",
+      "caption_pt": "Enquadramento amplo das prateleiras e iluminação artificial do átrio",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Tianjin_Binhai_Library",
@@ -94,6 +167,16 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q47088811 — Tianjin Binhai Library",
+      "url": "https://www.wikidata.org/wiki/Q47088811",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -101,7 +184,8 @@
   "notes": [
     "Regra fotográfica rígida na segurança de entrada: câmeras profissionais (DSLR/mirrorless), tripés, bastões de selfie e bolsas grandes costumam ser proibidos no átrio (permitido apenas celular; guarda-volumes disponível na entrada).",
     "Acesso por metrô Linha 9 de Tianjin até Civic Plaza (市民广场站) ou TEDA (泰达站), seguido de curto trajeto de táxi/ônibus até o Centro Cultural de Binhai.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à limitação de rede sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à limitação de rede sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q47088811 (Biblioteca de Binhai em Tianjin). Conjunto fotográfico 100% distinto da ficha TJ-818."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Shanghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.234903,
+    "longitude": 121.466761,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 3.05
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-822-img-01",
+      "type": "cover",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Grand_Theatre_20250501.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Grand_Theatre_20250501.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada Art Déco de László Hudec do Grand Cinema de Xangai",
+      "caption_pt": "Fachada restaurada de 1933 do Grand Cinema (Da Guangming) na Nanjing West Road (maio de 2025).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-822-img-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240120_Night_view_of_the_Grand_Theatre.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/20240120_Night_view_of_the_Grand_Theatre.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Iluminação noturna da torre de vidro Art Déco do Grand Cinema em janeiro",
+      "caption_pt": "Luminária vertical de vidro e letreiro luminoso do Grand Cinema no inverno (janeiro de 2024).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-822-img-03",
+      "type": "gallery",
+      "author": "Shwangtianyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Theatre-20240106.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Grand_Theatre-20240106.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva de rua do Grand Cinema próximo à Praça do Povo em janeiro",
+      "caption_pt": "Inserção urbana na esquina com a Rua Huanghe no centro histórico de Puxi.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-822-img-04",
+      "type": "gallery",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%A7%E5%85%89%E6%98%8E%E7%94%B5%E5%BD%B1%E9%99%A2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E4%B8%8A%E6%B5%B7%E5%A4%A7%E5%85%89%E6%98%8E%E7%94%B5%E5%BD%B1%E9%99%A2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marquise curva histórica sobre a entrada principal do Grand Cinema",
+      "caption_pt": "Conjunto completo da marquise horizontal e torre vertical desenhada por Hudec.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.shhuangpu.gov.cn/",
@@ -94,13 +151,25 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "Grand Theatre Shanghai (Q10933595) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10933595",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 216 West Nanjing Road, Huangpu (Metrô Linhas 1/2/8 Estação People's Square).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Ingressos tipicamente 40–120 CNY conforme sala/formato; compra presencial assistida na bilheteria aceita passaporte/dinheiro/Alipay (metrô Linha 1/2/8 People's Square).",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta centro / People's Square); waiting=0.15h; total=3.05h sobre recommended=2.5h."
   ],
   "active": true
 }

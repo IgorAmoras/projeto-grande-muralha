@@ -36,8 +36,8 @@
     "Shanghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.196575,
+    "longitude": 121.477489,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.7,
+    "waiting": 0.1,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
@@ -60,7 +60,7 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h15).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
     "reservation_required": false,
     "reservation_url": "https://www.expo-museum.cn/",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-827-img-01",
+      "type": "cover",
+      "author": "Brookqi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghaishibohuibowuguan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Shanghaishibohuibowuguan.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada escultural com treliça em nuvem de vidro no Museu Mundial das Exposições Universais",
+      "caption_pt": "Complexo 'Nuvem da Alegria' do Museu Mundial das Exposições (World Expo Museum) em Huangpu.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-827-img-02",
+      "type": "gallery",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expo_Museum_Shanghai,_main_gate_and_flags.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Expo_Museum_Shanghai%2C_main_gate_and_flags.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal e mastros de bandeiras diante do World Expo Museum em 2025",
+      "caption_pt": "Entrada oficial na Mengzi Rd 818 próximo à estação World Expo Museum (Linha 13).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-827-img-03",
+      "type": "gallery",
+      "author": "纳瓦拉的亨利",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Collections_from_Expo_2010,_Expo_Museum_-_2025.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Collections_from_Expo_2010%2C_Expo_Museum_-_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acervo histórico de pavilhões da Expo 2010 exposto nas vitrines do museu",
+      "caption_pt": "Objetos históricos das Exposições Universais de 1851 à Expo Xangai 2010.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-827-img-04",
+      "type": "gallery",
+      "author": "Shwangtianyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Eastern_Airlines_Expo_Aircraft.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/China_Eastern_Airlines_Expo_Aircraft.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquete aeronáutica comemorativa da Expo 2010 em exposição",
+      "caption_pt": "Peça temática do transporte aéreo ligado à Expo Xangai 2010.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.expo-museum.cn/",
@@ -98,13 +155,36 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "World Expo Museum (Q16858547) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16858547",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "World Expo Museum — official site",
+      "url": "https://www.expo-museum.cn/",
+      "publisher": "World Expo Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 818 Mengzi Road, Huangpu (Metrô Linha 13 World Expo Museum saída 2). Visitantes individuais entram gratuitamente com passaporte sem reserva prévia.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Exposições permanentes gratuitas sem reserva prévia (mostras especiais temporárias podem cobrar à parte); portar passaporte físico original. Metrô Linha 13 World Expo Museum.",
+    "Tempo estimado (time_hours): travel=0.7h (ida e volta Metrô Linha 13); waiting=0.1h; total=3.3h sobre recommended=2.5h."
   ],
   "active": true
 }

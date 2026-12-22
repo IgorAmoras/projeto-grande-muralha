@@ -36,8 +36,8 @@
     "engenharia-civil"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.54095,
+    "longitude": 114.05195,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.5,
+    "total": 1.5
   },
   "cost": {
     "currency": "CNY",
@@ -67,13 +67,13 @@
       "Ano inteiro"
     ],
     "best_time": "Integrar naturalmente no deslocamento Shenzhen ↔ Hong Kong West Kowloon.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-829-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251023_Futian_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/20251023_Futian_Railway_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Acesso urbano e entrada da Estação Ferroviária Subterrânea de Futian em Shenzhen",
+      "caption_pt": "Acesso em superfície à estação subterrânea de alta velocidade de Futian, no centro financeiro de Shenzhen.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-829-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Concourse_of_Futian_Railway_Station_(20160811081523).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Concourse_of_Futian_Railway_Station_%2820160811081523%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Amplo saguão subterrâneo de distribuição da Estação de Futian",
+      "caption_pt": "Saguão subterrâneo de transferência integrando metrô e ferrovia de alta velocidade sob Futian.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-829-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20190605_Panorama_of_Platform_7-8_of_Futian_Railway_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/20190605_Panorama_of_Platform_7-8_of_Futian_Railway_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica das plataformas subterrâneas 7 e 8 com portas de vidro na Estação de Futian",
+      "caption_pt": "Plataformas subterrâneas isoladas por portas de segurança no nível mais profundo da estação.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-829-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CRH380A-0251@FTI_(20180927161407).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/CRH380A-0251%40FTI_%2820180927161407%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Composição de alta velocidade CRH380A-0251 parada na plataforma de Futian rumo a Hong Kong",
+      "caption_pt": "Trem-bala CRH380A posicionado na Estação de Futian operando o corredor XRL até Hong Kong West Kowloon.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Futian_railway_station",
@@ -93,12 +150,35 @@
         "summary",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata — Futian railway station (Q986721)",
+      "url": "https://www.wikidata.org/wiki/Q986721",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Futian Railway Station images",
+      "url": "https://commons.wikimedia.org/wiki/Category:Futian_Railway_Station",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-068 promovido em G2-B38. Acesso gratuito aos saguões B1; passagem XRL Futian–Hong Kong West Kowloon ~68 CNY."
+    "Candidato D-G2-068 promovido em G2-B38. Acesso gratuito aos saguões B1; passagem XRL Futian–Hong Kong West Kowloon ~68 CNY.",
+    "Coordenadas WGS84 (22.54095, 114.05195 · Wikidata Q986721) referentes à Estação Ferroviária Subterrânea de Futian, no subsolo de Futian, Shenzhen.",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Shenzhen (Linhas 2/3/11) até Futian + ~0.5h para inspeção de segurança, guichê/bilhete e eventuais procedimentos ferroviários XRL + 0.5h mínimo no complexo (total >= 1.5h)."
   ],
   "active": true
 }

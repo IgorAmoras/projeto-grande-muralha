@@ -35,8 +35,8 @@
     "Neolitico"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.2740167,
+    "longitude": 109.0479754,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-812-01",
+      "type": "cover",
+      "author": "Dirrival (Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABanpo_Museus.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Banpo_Museus.JPG",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Entrada e fachada do Museu Neolítico de Banpo em Xi'an",
+      "caption_pt": "Sede expositiva do Museu Arqueológico de Banpo em Xi'an (Cultura Yangshao) · foto: Dirrival",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "SN-812-02",
+      "type": "gallery",
+      "author": "Rosemania",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABanpo_bowl.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Banpo_bowl.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Tigela neolítica de cerâmica pintada com motivo de rosto humano e peixes escavada em Banpo",
+      "caption_pt": "Cerâmica pintada Yangshao com motivo rosto humano e peixes procedente de Banpo (c. 4800–4300 a.C.) · foto: Rosemania",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-812-03",
+      "type": "gallery",
+      "author": "Doctoroftcm",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ARed_Pottery_Vase_with_a_Pointed_Bottom.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Red_Pottery_Vase_with_a_Pointed_Bottom.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Ânfora neolítica de cerâmica vermelha com fundo pontiagudo para equilíbrio em água da cultura Yangshao",
+      "caption_pt": "Ânfora ping (小口尖底瓶) hidraulicamente equilibrada da Cultura Yangshao · foto: Doctoroftcm",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bpmuseum.com/",
@@ -94,13 +137,25 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 半坡博物馆 Banpo Museum (way/838033005)",
+      "url": "https://www.openstreetmap.org/way/838033005",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Acesso fácil pelo Metrô de Xi'an Linha 1 (Estação Banpo / 半坡站); estrangeiros compram ingresso com passaporte.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas diretamente no polígono do Museu de Banpo (OSM way/838033005: 34.2740167, 109.0479754). Atenção à transição sazonal da viagem: 40 CNY até 28/02/2027 (baixa temporada) e 55 CNY a partir de 01/03/2027.",
+    "Nota sobre acervo: a tigela icônica de Banpo possui peça original exibida em Pequim no Museu Nacional (e réplica/contexto estratigráfico em Xi'an)."
   ],
   "active": true
 }

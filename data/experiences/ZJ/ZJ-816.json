@@ -36,8 +36,8 @@
     "torre de vidro"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.26161111,
+    "longitude": 120.30825,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,13 +70,13 @@
       "winter_good"
     ],
     "best_time": "Terça a sexta pela manhã",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -87,7 +87,64 @@
   "notes": [
     "As galerias permanentes são gratuitas e dispensam agendamento prévio na operação cotidiana; a subida ao topo do pagode tem taxa separada de 20 CNY adquirida no balcão interno."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-816-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E5%8D%9A%E7%89%A9%E9%A6%86%2C_2022-10-22_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:中国水利博物馆,_2022-10-22_02.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre em espiral envidraçada do Museu Nacional da Água da China sobre espelho d'água",
+      "caption_pt": "Edifício de 128 m concebido sobre lago artificial em Xiaoshan integrando torre panorâmica e galerias hidráulicas (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-816-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E5%8D%9A%E7%89%A9%E9%A6%86%2C_2022-10-22_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:中国水利博物馆,_2022-10-22_01.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte de acesso sobre o lago espelhado do Museu Nacional da Água",
+      "caption_pt": "Passarela axial levando à base da cúpula expositiva em Xiaoshan, Hangzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-816-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E5%8D%9A%E7%89%A9%E9%A6%86%2C_2022-10-22_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:中国水利博物馆,_2022-10-22_03.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Base circular de salas expositivas dedicadas à hidrologia e barragens chinesas",
+      "caption_pt": "Corpo expositivo inferior abrigando modelos de comportas, canais e grandes barragens (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-816-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%88%A9%E5%8D%9A%E7%89%A9%E9%A6%86%2C_2022-10-22_05.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:中国水利博物馆,_2022-10-22_05.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista do jardim hidráulico externo e vertedouros didáticos em Xiaoshan",
+      "caption_pt": "Parque hidráulico externo adjacente ao Museu Nacional da Água da China (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://hz.bendibao.com/",
@@ -99,6 +156,26 @@
         "cost",
         "opening_hours",
         "reservation_required"
+      ]
+    },
+    {
+      "title": "Wikidata Q114804762 — National Water Museum of China",
+      "url": "https://www.wikidata.org/wiki/Q114804762",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

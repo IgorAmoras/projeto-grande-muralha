@@ -34,8 +34,8 @@
     "敦煌灯会"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.1388047,
+    "longitude": 94.666375,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -56,22 +56,22 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Mercado Noturno Shazhou funciona diariamente ~17:00–00:00 (menor movimento no inverno de fevereiro; lanternas de Ano-Novo Chinês concentram-se entre véspera e o 15º dia lunar)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Período anunciado de 01/01 a 20/03/2027 em 03 e 11/12. Nota de 16/12 menciona fim de março sem dia exato. Fevereiro está nos dois anúncios. Não contar com prorrogação."
     ],
-    "best_time": null,
+    "best_time": "Entre 19:30 e 21:30 durante a primeira quinzena lunar de fevereiro de 2027 para lanternas noturnas e pratos locais de Dunhuang",
     "availability": "seasonal",
     "event_date": "2027-01-01"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -79,7 +79,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-006-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dunhuang_Night_Market_(20230916214410).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dunhuang_Night_Market_%2820230916214410%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corredor central iluminado do Mercado Noturno Shazhou em Dunhuang (set. 2023)",
+      "caption_pt": "Barracas de gastronomia de Gansu e artesanato noturno na área pedestre de Dunhuang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-006-02",
+      "type": "gallery",
+      "author": "Laika ac from UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_Market_(23945381986).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Night_Market_%2823945381986%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Artesanato e caligrafias luminosas sob toldos do mercado noturno de Dunhuang",
+      "caption_pt": "Comércio noturno popular para caminhada após as visitas diurnas no oásis",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-006-03",
+      "type": "gallery",
+      "author": "fab to pix",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Light_and_Flesh_(2685630291).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Light_and_Flesh_%282685630291%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Espetos grelhados de carneiro no carvão sob fumaça no Mercado Noturno de Dunhuang",
+      "caption_pt": "Culinária de espetinhos e temperos da Rota da Seda servida à noite",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "2027敦煌灯会月底启幕 千余盏花灯映亮丝路夜 - 甘肃文旅 - 丝绸之路（敦煌）国际文化博览会",
@@ -117,6 +160,16 @@
         "description",
         "cost"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 沙洲夜市 敦煌",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B2%99%E6%B4%B2%E5%A4%9C%E5%B8%82%20%E6%95%A6%E7%85%8C&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -124,7 +177,8 @@
   "notes": [
     "Entrada livre anunciada, consumo e produtos à parte. Reconfirmar horários diários e programação de apresentações.",
     "Durações são estimativas editoriais de visita. Conferir orientações locais, idiomas e audioguia antes da ida.",
-    "A data estruturada indica o início do período anunciado. Ver sazonalidade para o intervalo."
+    "A data estruturada indica o início do período anunciado. Ver sazonalidade para o intervalo.",
+    "Coordenada WGS84: way OSM 1308137781 (沙洲夜市 em Dunhuang: 40.1388047, 94.6663750)."
   ],
   "active": true
 }

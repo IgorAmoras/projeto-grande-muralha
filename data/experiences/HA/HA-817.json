@@ -35,8 +35,8 @@
     "Luoyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.9238889,
+    "longitude": 112.3652778,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,12 +52,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 40,
-    "maximum": 40,
-    "verified_at": "2026-12-21"
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Diariamente 08:00–17:30",
+    "opening_hours": "Diariamente 08:00–17:30 (última entrada 16:30); no inverno fluxo regular controlado sem as descargas monumentais de sedimentos do verão",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
@@ -66,13 +66,13 @@
       "CRÍTICO EM FEVEREIRO: estação seca ('kushuiqi') — NÃO ocorrem descargas gigantescas de jatos de lama (só vistas em jun–jul na janela anual de Diaoshui Diaosha); tarifa cai para 40 CNY."
     ],
     "best_time": "Manhã clara em dia útil partindo de Luoyang",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-817-01",
+      "type": "cover",
+      "author": "Herontronic",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PANO_20181003_165711.vr.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/PANO_20181003_165711.vr.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista panorâmica do coroamento e reservatório da Barragem de Xiaolangdi no Rio Amarelo",
+      "caption_pt": "Grande barragem de terra e enrocamento controlando cheias e assoreamento a montante da planície de Henan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-817-02",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Xiaolangdi_Dam_Scenic_Area.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estruturas hidráulicas e vertedouros na garganta rochosa de Xiaolangdi (Luoyang)",
+      "caption_pt": "Infraestrutura de descarga e regulação de vazão do Rio Amarelo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-817-03",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area_-_10323821034.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Xiaolangdi_Dam_Scenic_Area_-_10323821034.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Canal de descarga e obras de dissipação energética na base da barragem",
+      "caption_pt": "Engenharia hidráulica de grande porte dimensionada contra o elevado teor de silte do Rio Amarelo",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-817-04",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area_-_10323856846.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Xiaolangdi_Dam_Scenic_Area_-_10323856846.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Bacia de amortecimento e vista lateral da barragem de Xiaolangdi",
+      "caption_pt": "Complexo hidráulico estratégico da bacia média-inferior do Rio Amarelo",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +150,24 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q1458809 — Xiaolangdi Dam",
+      "url": "https://www.wikidata.org/wiki/Q1458809",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Infraestrutura Hidráulica (G3-B018). Transparência sazonal essencial: não esperar os famosos jatos amarelos de lavagem de silte em fevereiro."
+    "Campanha Infraestrutura Hidráulica (G3-B018). Transparência sazonal essencial: não esperar os famosos jatos amarelos de lavagem de silte em fevereiro.",
+    "Coordenada WGS84: Wikidata Q1458809 (Barragem de Xiaolangdi: 34.9238889, 112.3652778).",
+    "Ingresso entre 40 CNY (tarifa de inverno/online) e 60 CNY (bilheteria regular; transporte interno por carrinho pago à parte). Fevereiro não possui a operação anual de lavagem de sedimentos (jun–jul)."
   ],
   "active": true
 }

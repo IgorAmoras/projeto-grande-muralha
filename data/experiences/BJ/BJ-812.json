@@ -38,8 +38,8 @@
     "manuscritos"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.94283,
+    "longitude": 116.31742,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,9 +48,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.25,
+    "total": 3.85
   },
   "cost": {
     "currency": "CNY",
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-812-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/North_wing_of_the_National_Library_of_China_%2820230318082607%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_wing_of_the_National_Library_of_China_(20230318082607).jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea em vidro e aço da Sede Norte da Biblioteca Nacional da China",
+      "caption_pt": "Sede Norte da Biblioteca Nacional da China em Haidian (18/03/2023)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-812-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/National_Library_of_China_-_Beijing_-_2013_%2816359392581%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Library_of_China_-_Beijing_-_2013_(16359392581).jpg",
+      "author": "IQRemix from Canada",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Complexo principal da Biblioteca Nacional da China em Pequim",
+      "caption_pt": "Vista externa do complexo principal em Haidian (12/05/2013)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-812-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/National_Library_Beijing_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Library_Beijing_China.jpg",
+      "author": "Shanghai.Dennis",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Edifício histórico de 1931 da Biblioteca Nacional na Rua Wenjin",
+      "caption_pt": "Edifício histórico de 1931 (atual filial de Livros Antigos em Wenjin St, 15/10/2008)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.nlc.cn/",
@@ -102,6 +145,16 @@
         "visit.foreign_visitor_access",
         "notes"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q732353",
+      "title": "National Library of China (Q732353) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -110,7 +163,8 @@
     "Reserva real-name gratuita via WeChat (国家图书馆服务号) ou telefone (010-88545426 / 4006006988). Aceita passaporte estrangeiro; levar passaporte original para verificação no canal manual.",
     "Acesso direto pela estação National Library (国家图书馆站) das Linhas 4, 9 e 16 do metrô de Pequim.",
     "Exposições temporárias especiais no Museu de Livros Clássicos podem ocasionalmente cobrar ingresso separado; conferir programação de fevereiro de 2027.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linhas 4/9/16 até National Library a partir do centro); waiting=0.25h (registro de passaporte no canal manual e segurança); total=3.85h sobre recommended=3h."
   ],
   "active": true
 }

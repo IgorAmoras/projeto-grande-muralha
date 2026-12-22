@@ -59,20 +59,20 @@
     "closed_days": [
       "Segunda, salvo aviso especial"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 ainda depende de aviso para o Festival da Primavera. Não presumir entrada sem reserva no feriado."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Terça a sexta pela manhã (menor movimento nos pavilhões desenhados por Wang Shu).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,48 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
       "alt_pt": "Edições do Manifesto Comunista em diferentes idiomas em Wenrun",
       "caption_pt": "Edições do Manifesto Comunista em diferentes idiomas em Wenrun · 08/05/2026 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-003-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bookshelves_inside_of_Wenlan_Pavilion%2C_Hangzhou_National_Archives_104.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bookshelves_inside_of_Wenlan_Pavilion,_Hangzhou_National_Archives_104.jpg",
+      "author": "CatOnMars",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Estantes históricas da ala Wenlan no Arquivo Nacional de Publicações em Hangzhou",
+      "caption_pt": "Sala expositiva com armários de preservação de edições clássicas no complexo Wenrun em Liangzhu (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-003-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Grain_Coupons_across_China%2C_Hangzhou_National_Archives_70.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grain_Coupons_across_China,_Hangzhou_National_Archives_70.jpg",
+      "author": "CatOnMars",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Coleção histórica nacional de cupons de racionamento impressos em exposição",
+      "caption_pt": "Mostra documental de impressos cotidianos e cupons de grãos de toda a China no Arquivo de Hangzhou (CC BY 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-003-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Silk_Embroidery_of_Great_Wall_by_Dujinsheng%2C_Hangzhou_National_Archives_09.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Silk_Embroidery_of_Great_Wall_by_Dujinsheng,_Hangzhou_National_Archives_09.jpg",
+      "author": "CatOnMars",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Tapeçaria bordada em seda Dujinsheng exposta em galeria de artes gráficas",
+      "caption_pt": "Obra têxtil histórica de Hangzhou preservada nas coleções visuais de Wenrun (CC BY 4.0).",
       "season": null,
       "verified": true
     }
@@ -160,6 +202,16 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

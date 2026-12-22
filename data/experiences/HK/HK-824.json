@@ -35,8 +35,8 @@
     "controle térmico passivo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.27944444,
+    "longitude": 114.16361111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Ano inteiro; caminhada rápida combinada com Hong Kong Park e Prefeitura."
     ],
     "best_time": "Manhã ensolarada para observar o corte exato das sombras nos nichos recuados da fachada",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-824-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/The_Murray_Drop_off_area_2018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Murray_Drop_off_area_2018.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arcos estruturais monumentais da base do Edifício Murray em Cotton Tree Drive",
+      "caption_pt": "Embasamento de arcos altos com fachada recuada a 45° contra insolação no Edifício Murray de 1969 (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Murray_Lobby_2018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Murray_Lobby_2018.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior reabilitado do saguão térreo de The Murray preservando estrutura original",
+      "caption_pt": "Átrio público sob a torre brutalista de Ron Phillips adaptada por Foster + Partners (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Murray_Murray_Lane_2018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Murray_Murray_Lane_2018.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria lateral e pódio térreo iluminado sob os arcos do Edifício Murray",
+      "caption_pt": "Espaço público coberto junto às colunas basais em pedra e concreto do Edifício Murray (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-824-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Murray_Garden_Lounge_2018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Murray_Garden_Lounge_2018.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Terraço ajardinado ligado ao histórico parque arbóreo do Edifício Murray",
+      "caption_pt": "Área ajardinada junto à antiga árvore Cassia javanica preservada no terreno de The Murray (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.heritage.gov.hk/",
@@ -92,6 +149,26 @@
         "summary",
         "historical_context",
         "description"
+      ]
+    },
+    {
+      "title": "Wikidata Q115968895 — The Murray, Hong Kong",
+      "url": "https://www.wikidata.org/wiki/Q115968895",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

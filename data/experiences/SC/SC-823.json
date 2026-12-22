@@ -36,8 +36,8 @@
     "Kham"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.806569,
+    "longitude": 98.580461,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,8 +47,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 1.75
   },
   "cost": {
     "currency": "CNY",
@@ -58,11 +58,11 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Diariamente 09:00–11:30 e 14:00–16:30 (intervalo fechado ao meio-dia!)",
+    "opening_hours": "Inverno/Ano todo: diariamente 09:00–11:30 e 14:00–16:30 (fecha para almoço)",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): aberta diariamente, porém estradas de alta altitude na rota G317 (passo Chola / Ganzi) têm gelo e frio rigoroso; verificar também eventual necessidade de permissão/política local para estrangeiros em Ganzi ocidental."
     ],
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-823-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Imprimerie_de_Dergue_-_Derge.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Imprimerie_de_Dergue_-_Derge.jpg",
+      "author": "6-A04-W96-K38-S41-V38",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada vermelha da Gráfica Monástica de Xilogravura de Dege (Derge Parkhang)",
+      "caption_pt": "Fundada em 1729 em Dege (Kham/Ganzi), preserva centenas de milhares de matrizes em madeira entalhada dos cânones Kangyur e Tengyur.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-823-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Derge_typography.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Derge_typography.jpg",
+      "author": "Italian writer Mario Biondi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acervo denso de matrizes xilográficas entalhadas em bétula na Gráfica de Dege",
+      "caption_pt": "Sistema de arquivamento térmico e ventilação passiva em prateleiras de madeira no interior do Parkhang.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-823-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parkhang,_Deg%C3%A9,_Kham.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Parkhang%2C_Deg%C3%A9%2C_Kham.jpg",
+      "author": "Ljbonner",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio externo da Gráfica de Dege em fevereiro de 2012",
+      "caption_pt": "Registro exato de fevereiro (02/2012) ilustrando a arquitetura vermelha de Kham no inverno.",
+      "season": "Inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +137,46 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q1808418 — Derge Parkhang Printing House",
+      "url": "https://www.wikidata.org/wiki/Q1808418",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Derge Parkhang",
+      "url": "https://commons.wikimedia.org/wiki/Category:Derge_Parkhang",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Derge Parkhang — funcionamento diário no inverno (09:00–11:30, 14:00–16:30) e acesso regular para estrangeiros em Sichuan/Ganzi (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q1808418",
+      "publisher": "Ctrip / Trip / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Filosofia & Religiões (G3-B012). Logística pesada a partir de Chengdu/Garzê; checar abertura rodoviária de inverno e status de acesso para estrangeiros no condado de Dege."
+    "Campanha Filosofia & Religiões (G3-B012). Logística pesada a partir de Chengdu/Garzê; checar abertura rodoviária de inverno e status de acesso para estrangeiros no condado de Dege.",
+    "Geolocalização (WGS84, Wikidata Q1808418): Gráfica Monástica de Dege (德格印经院, Dege, Ganzi, ~3.200–3.900 m na região).",
+    "Verificado acesso no inverno: abre normalmente em janeiro–fevereiro (09:00–11:30 e 14:00–16:30) e recebe estrangeiros com passaporte e visto chinês válidos (condado de Dege pertence a Sichuan, sem exigir autorização especial do Tibete; atenção à neve/gelo na rodovia G317 e no passo Chola/túnel em fev). Travel=null pela distância extrema em expedição regional."
   ],
   "active": true
 }

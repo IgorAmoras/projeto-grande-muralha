@@ -35,8 +35,8 @@
     "Guangzhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.09813,
+    "longitude": 113.37755,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.75,
+    "waiting": 0.25,
+    "total": 2.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-835-01",
+      "type": "cover",
+      "author": "Tim Wu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance,_Guangzhou_Metro_Museum_20241116-A.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Entrance%2C_Guangzhou_Metro_Museum_20241116-A.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal do Museu do Metrô de Guangzhou em Wanshengwei",
+      "caption_pt": "Acesso ao Museu do Metrô de Guangzhou junto à estação de integração Wanshengwei.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-835-02",
+      "type": "gallery",
+      "author": "PQ77wd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cave-likely_stair_in_Guangzhou_Metro_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Cave-likely_stair_in_Guangzhou_Metro_Museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Modelo geológico mostrando cavernas cársticas enfrentadas na escavação de túneis em Guangzhou",
+      "caption_pt": "Instalação didática explicando riscos geotécnicos e cavidades cársticas sob o solo de Guangzhou.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-835-03",
+      "type": "gallery",
+      "author": "中少",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Metro_Museum_20230721-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Guangzhou_Metro_Museum_20230721-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria interna de história da engenharia metroviária em Guangzhou",
+      "caption_pt": "Salão expositivo interno com evolução de linhas, sinalização e arquitetura de estações.",
+      "season": "year_round",
+      "verified": true
+    },
+    {
+      "id": "GD-835-04",
+      "type": "gallery",
+      "author": "中少",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Metro_Museum_20230721-04.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Guangzhou_Metro_Museum_20230721-04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Modelos de trens e subsistemas ferroviários no Museu do Metrô de Guangzhou",
+      "caption_pt": "Painéis e maquetes técnicas sobre material rodante e construção subterrânea.",
+      "season": "year_round",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.haizhu.gov.cn/",
@@ -96,12 +153,35 @@
         "visit.reservation_required",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — Guangzhou Metro Museum (Q38247611)",
+      "url": "https://www.wikidata.org/wiki/Q38247611",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "entity_verification"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Guangzhou Metro Museum category",
+      "url": "https://commons.wikimedia.org/wiki/Category:Guangzhou_Metro_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Técnicas (G3-B028). Visitantes estrangeiros devem confirmar previamente pelo atendimento se a reserva em WeChat aceita passaporte sem auxílio local."
+    "Campanha Museus Especializados & Técnicas (G3-B028). Visitantes estrangeiros devem confirmar previamente pelo atendimento se a reserva em WeChat aceita passaporte sem auxílio local.",
+    "Coordenadas WGS84 (23.09813, 113.37755 · Wikidata Q38247611) apontam diretamente para o Museu do Metrô de Guangzhou junto à estação Wanshengwei (Haizhu).",
+    "time_hours: estimativa editorial considerando ~0.75h de metrô ida e volta desde o centro de Guangzhou até Wanshengwei (Saída A) + ~0.25h de checagem de reserva/bilhete + 1.5h mínimo nas galerias de tunelamento (total >= 2.5h)."
   ],
   "active": true
 }

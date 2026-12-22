@@ -36,8 +36,8 @@
     "dinossauros"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.93625,
+    "longitude": 116.327778,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.2,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
@@ -64,7 +64,7 @@
     ],
     "reservation_required": true,
     "reservation_url": "https://www.paleozoo.cn/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Museu interno adequado ao inverno; confirmar horários no Festival da Primavera de 2027."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-815-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Paleozoological_Museum_of_China.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paleozoological_Museum_of_China.jpg",
+      "author": "Shizhao",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Fachada externa do Museu Paleozoológico da China em Xicheng",
+      "caption_pt": "Fachada do Museu Paleozoológico da China (IVPP / CAS, 2007)",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "BJ-815-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/CenterGallery-FirstFloor-PaleozoologicalMuseumOfChina-May23-08.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CenterGallery-FirstFloor-PaleozoologicalMuseumOfChina-May23-08.jpg",
+      "author": "User:Captmondo",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Galeria central do primeiro andar com esqueletos de dinossauros montados no IVPP",
+      "caption_pt": "Galeria central do térreo com esqueletos montados (23/05/2008)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-815-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Archaeornithomimus_at_the_IVPP.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Archaeornithomimus_at_the_IVPP.jpg",
+      "author": "BleachedRice",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esqueleto fóssil de Archaeornithomimus montado no Museu Paleozoológico",
+      "caption_pt": "Espécime fóssil de Archaeornithomimus no acervo do IVPP (11/07/2017)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.paleozoo.cn/",
@@ -99,6 +142,16 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q846592",
+      "title": "Paleozoological Museum of China (Q846592) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -106,7 +159,9 @@
   "notes": [
     "Endereço: 142 Xizhimenwai Street, Xicheng (西城区西直门外大街142号). Metrô Linha 4 até Beijing Zoo (动物园站, saída D), 400 m a oeste.",
     "Ingresso adulto: 20 CNY (cinema 3D opcional 20–30 CNY). Reserva via conta oficial WeChat 中国古动物馆; verificar aceitação de passaporte na reserva online ou na entrada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Passaporte estrangeiro aceito no sistema de reserva real-name (WeChat oficial ou plataformas internacionais como Trip.com/Klook); apresentar passaporte físico original na entrada.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta metrô Linha 4 até Beijing Zoo saída D + 400 m a pé); waiting=0.2h (controle de reserva/passaporte); total=3.3h sobre recommended=2.5h. Fica ao lado de BJ-829 (Planetário)."
   ],
   "active": true
 }

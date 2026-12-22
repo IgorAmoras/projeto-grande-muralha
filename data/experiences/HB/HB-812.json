@@ -36,8 +36,8 @@
     "Wuhan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.559234,
+    "longitude": 114.2627746,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-812-01",
+      "type": "cover",
+      "author": "Towerman",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%80%A01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%E6%B1%89%E9%98%B3%E9%80%A01.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Escultura monumental alusiva ao histórico fuzil 'Hanyangzao' no parque industrial de Hanyang",
+      "caption_pt": "Escultura 'Primeiro Fuzil da China' no Parque Criativo Hanyangzao em pleno fevereiro (10/02/2013) · foto: Towerman",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-812-02",
+      "type": "gallery",
+      "author": "Towerman",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%89%E9%98%B3%E9%80%A02.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E6%B1%89%E9%98%B3%E9%80%A02.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe da instalação memorial do Arsenal de Hanyang em Wuhan no inverno",
+      "caption_pt": "Monumento de patrimônio industrial militar em Hanyangzao no dia 10 de fevereiro (2013) · foto: Towerman",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-812-03",
+      "type": "gallery",
+      "author": "Amarespeco",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHangyangzao_WUM.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hangyangzao_WUM.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fuzis históricos produzidos pelo Arsenal de Hanyang ('Hanyangzao') expostos em museu de Wuhan",
+      "caption_pt": "Exemplares originais do fuzil Tipo 88 'Hanyangzao' fabricado pelo Arsenal de Hanyang · foto: Amarespeco",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-812-04",
+      "type": "gallery",
+      "author": "fllee",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E6%B1%89%E9%98%B3%E5%85%B5%E5%B7%A5%E5%8E%82%E5%88%B6%E9%80%A0%E7%9A%84%E5%90%8E%E8%86%9B%E7%81%AB%E7%82%AE_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%E7%90%B4%E5%8F%B0%E5%A4%A7%E9%81%93_%E6%B1%89%E9%98%B3%E5%85%B5%E5%B7%A5%E5%8E%82%E5%88%B6%E9%80%A0%E7%9A%84%E5%90%8E%E8%86%9B%E7%81%AB%E7%82%AE_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Canhão de retrocarga histórico fabricado pelo Arsenal de Hanyang exposto em Wuhan",
+      "caption_pt": "Peça de artilharia de retrocarga fabricada no Arsenal de Hanyang (08/02/2009) · foto: fllee",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Hanyang_Arsenal",
@@ -93,13 +150,25 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 汉阳造广告创意园 (way/967195310)",
+      "url": "https://www.openstreetmap.org/way/967195310",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 1 Guibei Road, distrito de Hanyang, Wuhan (汉阳区龟北路1号). Gratuito e sem reserva.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas no 汉阳造广告创意园 (OSM way/967195310: 30.5592340, 114.2627746, setor cultural preservado ao pé da Colina da Tartaruga; o antigo endereço histórico completo Q5651453 consta a 30.5397, 114.2119).",
+    "Rejeições fotográficas GEM-04: excluídas fotos de armas no Museu Militar de Pequim (Rifles_9885...). Selecionadas 4 imagens de Wuhan, incluindo 3 tiradas em fevereiro."
   ],
   "active": true
 }

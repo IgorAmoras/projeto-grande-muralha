@@ -56,9 +56,9 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 09h–20h30, última entrada 19h30 segundo o guia de serviço. Reconfirmar extensão.",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Segunda-feira, salvo feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.chnmus.net/ch/service/index.html",
@@ -66,14 +66,14 @@
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar na abertura (09:00) com reserva antecipada garantida; dedicar meio dia inteiro às flautas de osso de Jiahu (~8.000 anos), bronzes de Xinzheng e jade",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,62 @@
       "alt_pt": "Museu de Henan em Zhengzhou, registro de 2008",
       "caption_pt": "Museu de Henan em Zhengzhou, registro de 2008 · 02/07/2008",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HA-010-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20210220_Henan_Museum_-_main_hall_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/20210220_Henan_Museum_-_main_hall_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo piramidal principal do Museu de Henan em Zhengzhou (fev. 2021)",
+      "caption_pt": "Arquitetura inspirada em antigos observatórios solares da planície central (registro de inverno)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HA-010-03",
+      "type": "gallery",
+      "author": "Gary Todd",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Henan_Provincial_Museum_Ceiling.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Henan_Provincial_Museum_Ceiling.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Claraboia e estrutura piramidal interna do átrio do Museu de Henan",
+      "caption_pt": "Iluminação zenital no saguão de distribuição para as galerias cronológicas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-010-04",
+      "type": "gallery",
+      "author": "Nishino Asuka",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Henan_Museum_in_November_2024.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Henan_Museum_in_November_2024.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio frontal do Museu de Henan em registro de novembro de 2024",
+      "caption_pt": "Edifício reaberto após ampla renovação sísmica e museográfica",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-010-05",
+      "type": "gallery",
+      "author": "Kcx36",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8D%97%E6%B7%85%E5%B7%9D%E4%B8%8B%E5%AF%BA%E6%A5%9A%E5%A2%93-%E9%84%AC%E5%AD%90%E5%80%97%E6%B5%B4%E7%BC%B6-%E6%98%A5%E7%A7%8B-%E6%B2%B3%E5%8D%97%E5%8D%9A%E7%89%A9%E9%99%A2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%E6%B2%B3%E5%8D%97%E6%B7%85%E5%B7%9D%E4%B8%8B%E5%AF%BA%E6%A5%9A%E5%A2%93-%E9%84%AC%E5%AD%90%E5%80%97%E6%B5%B4%E7%BC%B6-%E6%98%A5%E7%A7%8B-%E6%B2%B3%E5%8D%97%E5%8D%9A%E7%89%A9%E9%99%A2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Recipiente de bronze Chunqiu (tumbas Chu de Xiasi, Xichuan) no Museu de Henan",
+      "caption_pt": "Metalurgia de fundição por cera perdida no acervo clássico de bronze de Zhengzhou",
+      "season": "summer",
       "verified": true
     }
   ],

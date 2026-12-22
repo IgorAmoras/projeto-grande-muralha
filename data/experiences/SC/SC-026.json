@@ -32,39 +32,39 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.5,
+    "recommended": 5.0,
+    "deep_dive": 6.5
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.4,
+    "total": 3.9
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 60,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (16/dez–31/mar): parque ~09:00–16:30; ATENÇÃO: Teleférico de Huanglong frequentemente FECHADO/EM REVISÃO no inverno (16/dez–31/mar)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Verificar acesso, clima e funcionamento de inverno."
     ],
-    "best_time": null,
+    "best_time": "Visitar somente em dia de tempo estável e após checar se há caminhada integral (~4,2–4,5 km de subida entre 3.100 e 3.576 m!) sem o teleférico em fevereiro.",
     "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,6 +85,48 @@
       "alt_pt": "Huanglong",
       "caption_pt": "Huanglong",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-026-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden-Sand-Field_Huanglong_Sichuan_China.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Golden-Sand-Field_Huanglong_Sichuan_China.jpg",
+      "author": "Kounosu",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lajedo de travertino calcítico 'Golden Sand Field' no Vale de Huanglong",
+      "caption_pt": "Formação extensa de depósitos carbonáticos moldados pela água de degelo no vale alpino.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "SC-026-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%89%E8%89%B3%E6%B1%A0_-_Beauty-Competing_Pond_-_2011.10_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/%E4%BA%89%E8%89%B3%E6%B1%A0_-_Beauty-Competing_Pond_-_2011.10_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Terraços calcários escalonados em Huanglong",
+      "caption_pt": "Piscinas naturais de travertino a mais de 3.200 m de altitude em Songpan.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-026-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E6%B5%81_-_Clear_Stream_-_2011.10_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%B8%85%E6%B5%81_-_Clear_Stream_-_2011.10_-_panoramio.jpg",
+      "author": "rheins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Corredeiras rasas sobre depósitos de carbonato em Huanglong",
+      "caption_pt": "Substrato calcário esbranquiçado — parte das lagoas superiores seca parcialmente no inverno, exigindo expectativa realista em fevereiro.",
+      "season": "Outono",
       "verified": true
     }
   ],
@@ -109,10 +151,37 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Huanglong Scenic Area — tarifa inverno 60 CNY e paralisação sazonal de teleférico/shuttle em dez–mar (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q751598",
+      "publisher": "scol.com.cn / thepaper.cn / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access",
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Huanglong",
+      "url": "https://commons.wikimedia.org/wiki/Category:Huanglong",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "ALERTA CRÍTICO PARA FEVEREIRO: Tarifa de inverno = 60 CNY (16/dez–31/mar); contudo, o teleférico e ônibus interno do cume costumam ficar parados na baixa temporada invernal — exigir subida a pé (~4,5 km com forte desnível acima de 3.550 m, justificando esforço físico 5).",
+    "Adicionalmente, no inverno parte das bacias de travertino fica mais seca/gelada do que no outono. Mantido travel=null por depender da base em Chuanzhusi/Songpan vs trem Huanglongjiuzhai."
+  ],
   "active": true
 }

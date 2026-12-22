@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 15,
+    "maximum": 115,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: diariamente 08:30–17:30 (acesso de subida controlado por cota diária e encerrado antes do anoitecer)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Primeiro turno da abertura (08:30) para obter cota de subida às passarelas (limite diário ~2.475 visitantes) sem fila no paredão",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Galerias do Templo Suspenso na rocha, setembro de 2019.",
       "caption_pt": "Galerias do Templo Suspenso na rocha, setembro de 2019.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-003-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Xuankong_Si_(110136).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/20250604_Xuankong_Si_%28110136%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto do Templo Suspenso engastado no paredão vertical do Monte Hengshan (jun. 2025)",
+      "caption_pt": "Perspectiva de conjunto mostrando pavilhões de madeira apoiados em vigas encaixadas na rocha",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-003-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Xuankong_Si_(122059).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/20250604_Xuankong_Si_%28122059%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarelas estreitas de madeira suspensas sobre o desfiladeiro de Hunyuan (jun. 2025)",
+      "caption_pt": "Sistema de travamento em vigas horizontais engastadas na fenda calcária",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-003-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Xuankong_Si_(123737).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/20250604_Xuankong_Si_%28123737%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escoras inferiores e balanços estruturais do Templo Suspenso",
+      "caption_pt": "Detalhe construtivo das vigas de apoio e escoras verticais sob os salões",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-003-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250604_Heng_Shan_seen_from_the_Hanging_Temple.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/20250604_Heng_Shan_seen_from_the_Hanging_Temple.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Garganta rochosa do Monte Hengshan vista das passarelas superiores de Xuankong Si",
+      "caption_pt": "Relação topográfica e proteção do maciço contra sol excessivo e precipitação direta",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -175,7 +231,8 @@
   "notes": [
     "O aviso de 2025 recomenda cautela na subida para pessoas com 100 kg ou mais, a partir de 70 anos ou com determinadas condições de saúde. Não menciona veto automático por peso. Em abril de 2026 o ingresso do parque era 15 CNY e a subida 100 CNY adicionais. Desde outubro o aviso local orienta estrangeiros a reservar a subida no Trip.com. Revalidar condições, identificação e disponibilidade no inverno.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Composição do custo: 15 CNY ingresso base do parque inferior + 100 CNY taxa de subida às passarelas suspensas (total 115 CNY para subir)."
   ],
   "active": true
 }

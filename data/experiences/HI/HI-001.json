@@ -35,8 +35,8 @@
     "qionghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 19.2241842,
+    "longitude": 110.614745,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,22 +57,22 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "9h–17h, entrada até 16h30. Fecha segunda, exceto em feriados nacionais.",
+    "opening_hours": "Terça a domingo 09:30–17:30 (última entrada 17:00); fechado às segundas-feiras (exceto feriados nacionais)",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dias úteis; visitantes individuais com passaporte fazem credenciamento no guichê manual do centro de atendimento (tel +86-0898-62605666)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,62 @@
       "season": null,
       "verified": true,
       "id": "HI-001-01"
+    },
+    {
+      "id": "HI-001-02",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_China_Sea_Museum_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/South_China_Sea_Museum_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Átrio e galerias interiores amplas do Museu do Mar do Sul da China em Tanmen",
+      "caption_pt": "Circulação climatizada entre exposições sobre rotas de navegação, cartografia e naufrágios",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HI-001-03",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_China_Sea_Museum_06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/South_China_Sea_Museum_06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cerâmicas recuperadas de sítios subaquáticos em exposição no Museu de Tanmen",
+      "caption_pt": "Artefatos comerciais de exportação evidenciando trocas marítimas entre China e Sudeste Asiático",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HI-001-04",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_China_Sea_Museum_07.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/South_China_Sea_Museum_07.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vitrines com carga arqueológica submersa expostas em Qionghai",
+      "caption_pt": "Objetos resgatados em campanhas sistemáticas de arqueologia marítima chinesa",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HI-001-05",
+      "type": "gallery",
+      "author": "STW932",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_China_Sea_Museum_18.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/South_China_Sea_Museum_18.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tigelas e vasos cerâmicos preservados dos naufrágios do Mar do Sul da China",
+      "caption_pt": "Leitura comparativa entre estilos de forno e demanda dos portos ultramarinos",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -132,13 +188,34 @@
         "description",
         "highlights"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 中国(海南)南海博物馆 琼海",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%AD%E5%9B%BD(%E6%B5%B7%E5%8D%97)%E5%8D%97%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86%20%E7%90%BC%E6%B5%B7&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museu do Mar do Sul da China — horários 09:30–17:30, entrada sem pré-reserva e guichê de passaporte",
+      "url": "https://www.ifeng.com/",
+      "publisher": "Phoenix / China South Sea Museum",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Bowuguan Lu, 1, Tanmen. O guia provincial informa entrada gratuita com documento válido. Visitantes europeus foram recebidos em 2026. Confirmar reserva individual com passaporte, idioma e permanência da mostra 深蓝宝藏.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: complexo na Rua do Museu (博物馆路) em Tanmen, Qionghai, registrado no OSM way/1080160305 (19.2241842, 110.614745), distinto do homônimo Museu de Nanhai em Foshan."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "1924"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.0886919,
+    "longitude": 113.4194552,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.25,
+    "total": 3.55
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-814-01",
+      "type": "cover",
+      "author": "Zhou Manying",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Front_gate_of_Whampoa_Military_Academy.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Front_gate_of_Whampoa_Military_Academy.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico histórico de entrada do Memorial da Antiga Academia Militar de Whampoa na Ilha Changzhou.",
+      "caption_pt": "Portão icônico de entrada da Academia Militar de Whampoa (1924), restaurado na Ilha Changzhou.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-814-02",
+      "type": "gallery",
+      "author": "慕尼黑啤酒",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_Whampoa_Military_Academy.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Site_of_Whampoa_Military_Academy.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal e pátio frontal do edifício-sede da Academia Militar de Whampoa.",
+      "caption_pt": "Edifício principal da academia militar fundada por Sun Yat-sen e treinada por quadros nacionalistas e comunistas.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-814-03",
+      "type": "gallery",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huangpu_academy_courtyard_2011_12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Huangpu_academy_courtyard_2011_12.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio interno retangular com galeria de madeira de dois pavimentos na Academia de Whampoa em dezembro.",
+      "caption_pt": "Pátio central da sede reconstruída em madeira e alvenaria na Ilha Changzhou.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-814-04",
+      "type": "gallery",
+      "author": "Rolfmueller",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huangpu_academy_colonnades_2011_12.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Huangpu_academy_colonnades_2011_12.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Varanda de pilares de madeira dando acesso aos dormitórios históricos de cadetes de Whampoa.",
+      "caption_pt": "Corredor interno conectando as salas históricas e alojamentos reconstruídos.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-814-05",
+      "type": "gallery",
+      "author": "Bookish Worm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eight_of_the_Ten_Marshals_of_the_PRC_exhibit_at_the_Whampoa_Military_Academy_Memorial_Hall_(2026).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Eight_of_the_Ten_Marshals_of_the_PRC_exhibit_at_the_Whampoa_Military_Academy_Memorial_Hall_%282026%29.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Painel expositivo biográfico no Memorial da Academia Militar de Whampoa sobre futuros marechais formados ou ligados à academia.",
+      "caption_pt": "Exposição histórica detalhando os quadros militares ligados a Whampoa (janeiro de 2026).",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.gzhpjx.com/",
@@ -97,6 +168,16 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Site of Whampoa Military Academy (way/422551795)",
+      "url": "https://www.openstreetmap.org/way/422551795",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -104,7 +185,10 @@
   "notes": [
     "Gratuito; reserva nominal obrigatória por faixa horária até 7 dias antes via WeChat 黄埔军校旧址纪念馆票务预约 ou 辛亥黄埔参观预约; não aceita entrada sem reserva. Levar passaporte original.",
     "Proibição absoluta de drones/aeromodelos devido à zona de gestão militar adjacente.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Área exata do Memorial da Academia Militar de Whampoa (170 Junxiao Rd, Ilha Changzhou, Huangpu) via OpenStreetMap way/422551795 (Wikidata Q11177237 possui ponto menos preciso a 23.0893, 113.420286).",
+    "[Reserva & Passaporte] Reserva prévia nominal aceita passaporte no WeChat oficial ('辛亥黄埔参观预约'), com validação presencial do passaporte físico original no Centro de Atendimento ao Visitante.",
+    "[Tempo] Ilha Changzhou exige metrô Linha 7 (Estação Changzhou) + ônibus/táxi ou balsa desde o Píer Yuzhu (~1,3h ida e volta desde o centro de Guangzhou); conferência de reserva/passaporte ~0,25h. Total = 1,3 + 0,25 + 2,0 (mínimo) = 3,55h."
   ],
   "active": true
 }

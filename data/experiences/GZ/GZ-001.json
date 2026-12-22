@@ -50,26 +50,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 140,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "09:30–17:00",
+    "opening_hours": "Diariamente 08:30–18:00 (última venda/entrada e último ônibus interno 16:30); mirante gratuito, ônibus/pacotes pagos (50–140 CNY)",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dia claro; reservar com passaporte via WeChat (中国天眼景区), guardar eletrônicos na entrada (zona de silêncio EM de 5 km) e portar dinheiro físico",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "season": "Verão",
       "verified": true,
       "id": "GZ-001-01"
+    },
+    {
+      "id": "GZ-001-02",
+      "type": "gallery",
+      "author": "罗放",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FAST_under_construction,_took_from_rim..jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/FAST_under_construction%2C_took_from_rim..jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Registro histórico de agosto de 2015 da construção do refletor do FAST em Pingtang",
+      "caption_pt": "Foto histórica da fase de montagem (ago. 2015) a partir da borda da depressão cárstica, anterior à inauguração",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-001-03",
+      "type": "gallery",
+      "author": "罗放",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottom_view_from_one_of_FAST%27s_six_support_towers.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bottom_view_from_one_of_FAST%27s_six_support_towers.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista histórica inferior de uma das seis torres de sustentação dos cabos do FAST (ago. 2015)",
+      "caption_pt": "Registro construtivo de 2015 mostrando a escala estrutural de suporte da cabine receptora suspensa",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-001-04",
+      "type": "gallery",
+      "author": "Shujianyang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FAST_at_NMC_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/FAST_at_NMC_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Modelo em escala da cabine receptora suspensa do radiotelescópio FAST exposto em museu",
+      "caption_pt": "Referência comparativa em escala reduzida da cabine de foco acionada por seis cabos em malha fechada",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GZ-001-05",
+      "type": "gallery",
+      "author": "Absolute Cosmos",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FAST_Radio_Telescope_(captured_from_video).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/FAST_Radio_Telescope_%28captured_from_video%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Vista aérea da bacia parabólica ativa de 500 metros do FAST cercada por cones cársticos",
+      "caption_pt": "Inserção na paisagem de carste de Guizhou que atua como blindagem natural contra interferência eletromagnética",
+      "season": "winter",
+      "verified": true
     }
   ],
   "sources": [
@@ -157,6 +213,17 @@
         "cost",
         "visit.opening_hours",
         "notes"
+      ]
+    },
+    {
+      "title": "Guia FAST Pingtang 2026 — horários, reserva por passaporte e zona de silêncio EM",
+      "url": "https://www.ctrip.com/",
+      "publisher": "Ctrip / Guizhou FAST Park",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

@@ -37,8 +37,8 @@
     "restauração"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.2851,
+    "longitude": 114.222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -75,9 +75,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-810-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hong_Kong_Film_Archive02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Film_Archive02.jpg",
+      "author": "Cara Chow (Charlotte1125)",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Edifício envidraçado do Arquivo de Cinema de Hong Kong em Sai Wan Ho",
+      "caption_pt": "Fachada do Arquivo de Cinema de Hong Kong na orla de Sai Wan Ho (CC BY-SA 2.5).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-810-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/HK_Quarry_Bay_Lei_King_Road_%E6%B8%AF%E5%B3%B6%E6%9D%B1%E6%B8%B8%E6%B3%B3%E6%B1%A0_Island_East_Sports_Centre_n_HKFilm_Archive_a.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Quarry_Bay_Lei_King_Road_港島東游泳池_Island_East_Sports_Centre_n_HKFilm_Archive_a.jpg",
+      "author": "KRTaikoo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Complexo do Arquivo de Cinema ao lado do Island East Sports Centre em Lei King Road",
+      "caption_pt": "Inserção urbana do Arquivo de Cinema de Hong Kong em Lei King Road, Sai Wan Ho (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-810-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/HK_Movie_Star_Linda_Lin_Dai_Home_1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Movie_Star_Linda_Lin_Dai_Home_1.JPG",
+      "author": "ChangSamyue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Acervo expositivo e mobiliário ligado à atriz Linda Lin Dai no HKFA",
+      "caption_pt": "Objetos históricos e ambientação exibidos no Arquivo de Cinema de Hong Kong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-810-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/HK_Movie_Star_Linda_Lin_Dai_Jade.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_Movie_Star_Linda_Lin_Dai_Jade.JPG",
+      "author": "ChangSamyue",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Peças de acervo pessoal preservadas em exposição do Arquivo de Cinema de Hong Kong",
+      "caption_pt": "Artefatos do patrimônio cinematográfico clássico de Hong Kong em exibição no HKFA (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.filmarchive.gov.hk/en/web/hkfa/2026/25a-fa-exhib/pe-event-2026-25a-fa-exhib.html",
@@ -101,6 +158,26 @@
         "visit.closed_days",
         "visit.seasonality",
         "visit.availability"
+      ]
+    },
+    {
+      "title": "Wikidata Q756683 — Hong Kong Film Archive",
+      "url": "https://www.wikidata.org/wiki/Q756683",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

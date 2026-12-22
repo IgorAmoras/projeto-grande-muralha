@@ -36,8 +36,8 @@
     "hidráulica antiga"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.5989333,
+    "longitude": 110.6898333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,22 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Diariamente ~08:30–17:00",
+    "opening_hours": "Inverno: diariamente 08:30–17:00 (passeio de barco no canal sujeito ao nível mínimo de água na estiagem de inverno)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): vazão menor torna toda a alvenaria submersa dos partidores e comportas bem mais legível."
     ],
-    "best_time": "Manhã clara em fevereiro partindo de trem de Guilin até Xing'an Norte",
-    "availability": "unverified",
+    "best_time": "Manhã para examinar a barragem triangular em 'bico de arado' (Huazui) e o vertedouro divisor entre o rio Xiang e o rio Li",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-813-01",
+      "type": "cover",
+      "author": "Farm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lingqu_Canal.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Lingqu_Canal.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Trecho histórico e ponte de pedra sobre o Canal Lingqu em Xing'an, Guangxi",
+      "caption_pt": "Canal hidráulico construído em 214 a.C. conectando as bacias do Yangtzé e do Rio das Pérolas",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-813-02",
+      "type": "gallery",
+      "author": "TONY LU",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/GDSC_%E5%B2%AD%E5%8D%97%E7%A7%91%E6%8A%80%E7%BA%B5%E6%A8%AA_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Estrutura hidráulica de divisão de fluxo do Canal Lingqu em Xing'an",
+      "caption_pt": "Obra de engenharia hidráulica antiga da dinastia Qin preservada ao sul de Guilin",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +123,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "zhwiki / Wikidata Q966140 — 灵渠",
+      "url": "https://www.wikidata.org/wiki/Q966140",
+      "publisher": "Wikidata / zhwiki",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Infraestrutura Hidráulica (G3-B018). Visita a pé cobre perfeitamente os mecanismos hidráulicos sem necessidade do pacote de barco (~125 CNY)."
+    "Campanha Infraestrutura Hidráulica (G3-B018). Visita a pé cobre perfeitamente os mecanismos hidráulicos sem necessidade do pacote de barco (~125 CNY).",
+    "Coordenada WGS84: Wikipedia chinesa 灵渠 (25.5989333, 110.6898333 — barragem Huazui / ponto central histórico do canal em Xing'an; Wikidata Q966140 aponta ~3 km ao noroeste)."
   ],
   "active": true
 }

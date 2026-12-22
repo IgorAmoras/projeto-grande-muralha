@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 125,
+    "maximum": 125,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno: diariamente 08:00–17:30; incluído no passe combinado de 22 monumentos de Pingyao (validade de 3 dias; exige reserva gratuita de entrada na cidade murada)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Primeiro horário da manhã antes dos grupos turísticos para analisar o livro de códigos de segurança bancária nos pátios da rua Oeste",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Sede da Rishengchang em Pingyao em setembro de 2016.",
       "caption_pt": "Sede da Rishengchang em Pingyao em setembro de 2016.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-005-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-52-13.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-52-13.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada histórica da Casa de Remessas Rishengchang na rua Oeste de Pingyao",
+      "caption_pt": "Sede do primeiro banco de compensação por letras de câmbio da China (fundado em 1823)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-005-03",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-53-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-53-01.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Balcão de recepção de câmbio e gradeamento de segurança em madeira na Rishengchang",
+      "caption_pt": "Posto histórico de conferência de saques interprovinciais na época Qing",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-005-04",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-04-36.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-04-36.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio interno iluminado ao entardecer na sede da Rishengchang em Pingyao",
+      "caption_pt": "Pátios sucessivos em tijolo cinza ligando o atendimento ao cofre e alojamentos",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-005-05",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-08-40.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-08-40.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Aposentos e escritórios de contabilidade da rede nacional Rishengchang",
+      "caption_pt": "Salas administrativas de onde eram controladas dezenas de filiais pelo império",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -163,7 +219,8 @@
   "notes": [
     "Pesquisar também a variante 日升昌. Confirmar se o passe de Pingyao inclui o museu, o controle de ingresso e o horário específico da Rua Oeste.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Conjunto fotográfico 100% distinto da ficha SX-818. Ingresso combinado oficial de Pingyao (125 CNY, 22 monumentos, válido por 3 dias; não há ingresso avulso apenas para a Rishengchang)."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "fermentação"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.3144198,
+    "longitude": 109.4042693,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Manhãs diárias a partir das 06:30 (pico intenso entre 08:00 e 10:00)",
+    "opening_hours": "Mercado diurno ativo diariamente ~06:00–19:00; pico gastronômico matinal do bairro Qingyun concentra-se entre 06:30 e 11:30",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Ano inteiro; temperaturas suaves de inverno em Guangxi."
     ],
-    "best_time": "Chegar entre 08:00 e 09:30",
-    "availability": "unverified",
+    "best_time": "07:30–10:00 para encontrar as barracas matinais frescas e escolher luosifen em lojas vizinhas de Liuzhou",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-812-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fengzhang_Luosifen_Restaurant,_Liuzhou_(20190420185154).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Fengzhang_Luosifen_Restaurant%2C_Liuzhou_%2820190420185154%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Loja tradicional de luosifen no centro urbano de Liuzhou",
+      "caption_pt": "Ponto comercial típico dedicado à sopa de macarrão de arroz e caracol em Liuzhou",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GX-812-02",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Luosifen_at_Guangya,_Liuzhou_(20190420141814).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Luosifen_at_Guangya%2C_Liuzhou_%2820190420141814%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tigela de luosifen servida em Liuzhou com brotos de bambu fermentados e pele de tofu frita",
+      "caption_pt": "Caldo aromático de osso e caracol com acompanhamentos crocantes e ácidos típicos de Guangxi",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GX-812-03",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Components_of_instant_Luosifen_(20200710184923).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Components_of_instant_Luosifen_%2820200710184923%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ingredientes característicos da cadeia de fermentados do luosifen de Liuzhou",
+      "caption_pt": "Pacotes de broto de bambu azedo, amendoim, fungo negro e feijão-vagem em conserva",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GX-812-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Railway_Market_in_Liuzhou_(20190421113216).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Railway_Market_in_Liuzhou_%2820190421113216%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Mercado urbano popular a céu aberto nas ruas de Liuzhou",
+      "caption_pt": "Comércio local de produtos frescos e comida de rua em Liuzhou",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.36kr.com/",
@@ -94,12 +151,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 青云菜市 柳州",
+      "url": "https://www.openstreetmap.org/way/1355899376",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial (G3-B016). Cheiro forte de broto de bambu fermentado ('suansun') faz parte intrínseca da experiência local."
+    "Campanha A China Sensorial (G3-B016). Cheiro forte de broto de bambu fermentado ('suansun') faz parte intrínseca da experiência local.",
+    "Coordenada WGS84: way OSM 1355899376 (青云菜市 / Mercado Qingyun em Chengzhong, Liuzhou). Rejeitadas 9 fotos de automóveis e registros de luosifen fora de Guangxi (Pequim)."
   ],
   "active": true
 }

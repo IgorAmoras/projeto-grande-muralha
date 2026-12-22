@@ -37,8 +37,8 @@
     "Tang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.737231,
+    "longitude": 112.378697,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Montanha fria e sujeita a neve/gelo em fevereiro — verificar condições da estrada panorâmica no dia; ônibus local nº 1 sai do Portão Norte de Jinci (SX-810) por 4 CNY."
     ],
     "best_time": "Manhã em dia claro, combinando no mesmo dia com o Templo Jinci (SX-810).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-813-01",
+      "type": "cover",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiyuan_2009_681.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Taiyuan_2009_681.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escarpas rochosas e grutas escavadas na encosta de Tianlongshan, Taiyuan",
+      "caption_pt": "Conjunto rupestre dos séculos VI–VIII em montanha a sudoeste de Taiyuan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SX-813-02",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiyuan_2009_669.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Taiyuan_2009_669.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nichos rupestres severamente mutilados nas grutas históricas de Tianlongshan",
+      "caption_pt": "Testemunho físico dos cortes e saques sofridos pelo conjunto na década de 1920",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SX-813-03",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiyuan_2009_675.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Taiyuan_2009_675.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Esculturas monumentais ainda remanescentes na parede rochosa de Tianlongshan",
+      "caption_pt": "Detalhes da plasticidade Tang na pedra arenítica da montanha",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SX-813-04",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiyuan_2009_660.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Taiyuan_2009_660.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo de Buda sentado com ausência da cabeça saqueada na gruta de Tianlongshan",
+      "caption_pt": "Contexto direto da iniciativa de restituição e reconstrução digital 3D exibida no museu local",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SX-813-05",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiyuan_2009_666.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Taiyuan_2009_666.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Relevo lateral de bodhisattva sobrevivente nas grutas de Tianlongshan",
+      "caption_pt": "Refinamento escultórico das dinastias Wei do Leste, Qi do Norte e Tang",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -95,13 +166,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q2431144 — Tianlongshan Grottoes",
+      "url": "https://www.wikidata.org/wiki/Q2431144",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso adulto ~50 CNY + ônibus local desde o estacionamento P3 do Portão Norte de Jinci (4 CNY).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q2431144 (Grutas de Tianlongshan em Taiyuan)."
   ],
   "active": true
 }

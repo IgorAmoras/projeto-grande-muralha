@@ -35,8 +35,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 41.8067829,
+    "longitude": 123.4857069,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 1.7
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -96,12 +96,35 @@
         "visit.opening_hours",
         "visit.closed_days"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 二战盟军战俘营旧址 (Mukden POW Camp Site)",
+      "url": "https://www.openstreetmap.org/way/1182521522",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q5912291 — Mukden Incident Allied POW Camp",
+      "url": "https://www.wikidata.org/wiki/Q5912291",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte para registro."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte para registro.",
+    "Geolocalização (WGS84, OSM way/1182521522 / Wikidata Q5912291): antigo Campo de Prisioneiros Aliados de Mukden (Dadong, Shenyang).",
+    "Nenhuma fotografia livre >=1000px verificada no Wikimedia Commons nesta rodada (excluídas imagens pequenas <600px sem URL de licença na zhwiki); images=[].",
+    "Tempo estimado via Metrô Linha 1/10 em Dadong (combinável com LN-817): travel 0.5h ida e volta + waiting 0.2h registro com passaporte + dur. min 1.0h = 1.7h."
   ],
   "active": true
 }

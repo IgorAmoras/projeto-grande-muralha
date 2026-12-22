@@ -36,8 +36,8 @@
     "Nanquim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.02189722,
+    "longitude": 118.79038056,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,21 +60,21 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 09:00–22:00 (última entrada por volta de 21:00–21:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
-    "best_time": "Fim da tarde estendendo até a noite (após 19:00 fica menos lotado que a rua externa Fuzimiao)",
-    "availability": "unverified",
+    "best_time": "Fim de tarde (16:00–19:30) permitindo percorrer o subsolo expositivo tranquilo antes do movimento noturno de Qinhuai.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
   "notes": [
     "Diferenciar o silêncio interno do subsolo do tumulto turístico da área de Fuzimiao ao redor: ir depois das 18:30 melhora muito a experiência arquitetônica."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "JS-821-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/China_Imperial_Examination_Museum_20180929.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Imperial_Examination_Museum_20180929.jpg",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada e praça espelhada da entrada subterrânea do Museu dos Exames Imperiais",
+      "caption_pt": "Museu em rampa descendente sob a praça do antigo complexo Jiangnan Gongyuan em Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%22Longmen%22_%28Dragon_Gate%29_Paifang_in_front_of_Jiangnan_Examination_Hall.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:\"Longmen\"_(Dragon_Gate)_Paifang_in_front_of_Jiangnan_Examination_Hall.jpg",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico cerimonial 'Portão do Dragão' (Longmen) preservado na antiga Sala de Exames de Jiangnan",
+      "caption_pt": "Pórtico simbólico histórico transposto pelos candidatos aprovados no maior centro de exames imperiais da China (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/%22Longmen%22_%28Dragon_Gate%29_Paifang_in_front_of_Jiangnan_Examination_Hall_2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:\"Longmen\"_(Dragon_Gate)_Paifang_in_front_of_Jiangnan_Examination_Hall_2.jpg",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva frontal dos arcos históricos de Longmen junto ao Museu Keju",
+      "caption_pt": "Reconstituição arquitetônica da antiga alameda de entrada aos gabinetes individuais de exame imperial (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/CNJS-025-124.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CNJS-025-124.jpg",
+      "author": "湮竹殘灰",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tecido histórico de moradias Qinhuai contíguo ao setor monumental do Gongyuan",
+      "caption_pt": "Vias tradicionais adjacentes ao Museu dos Exames Imperiais em Qinhuai, Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.kjbwg.com/",
@@ -97,6 +154,26 @@
         "cost",
         "opening_hours",
         "description"
+      ]
+    },
+    {
+      "title": "Wikidata Q6191673 — Jiangnan Examination Hall",
+      "url": "https://www.wikidata.org/wiki/Q6191673",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

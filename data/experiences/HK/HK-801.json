@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -109,6 +109,20 @@
       "alt_pt": "Exterior da Biblioteca Wu Chung no United College da CUHK",
       "caption_pt": "Biblioteca Wu Chung no United College da CUHK · 18/01/2014 (inverno)",
       "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HK-801-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Chinese_University_of_Hong_Kong_%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_University_of_Hong_Kong_香港中文大學.JPG",
+      "author": "Citobun",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifícios de concreto modernista em encosta no campus da CUHK em Sha Tin",
+      "caption_pt": "Perspectiva dos pavilhões acadêmicos e escadarias escalonadas no campus da Universidade Chinesa de Hong Kong (CC BY-SA 3.0).",
+      "season": null,
       "verified": true
     }
   ],
@@ -158,6 +172,26 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "CUHK Visitor Registration Rules",
+      "url": "https://www.cuhk.edu.hk",
+      "publisher": "CUHK",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -167,7 +201,8 @@
     "Transporte interno: os ônibus gratuitos da universidade são restritos a estudantes e funcionários; visitantes devem caminhar ou utilizar o micro-ônibus pago do campus (referência de 7 HKD por trecho em Octopus ou dinheiro, revalidar em 2027). Acesso por MTR East Rail Line até University Station.",
     "Fotografia: manter respeito à rotina acadêmica, não fotografar estudantes em salas ou dormitórios e não entrar em edifícios sinalizados como restritos. Se o acesso ao campus estiver temporariamente fechado, há alternativas brutalistas em espaço público urbano em Hong Kong (documentadas no relatório GEM-01).",
     "Coordenadas WGS84 correspondem ao ponto de câmera junto ao Science Centre registrado no Commons; campus extenso com múltiplos edifícios em encosta.",
-    "Durações estimadas para exploração a pé de 5 a 8 edifícios brutalistas do campus, sem deslocamento de MTR."
+    "Durações estimadas para exploração a pé de 5 a 8 edifícios brutalistas do campus, sem deslocamento de MTR.",
+    "Descartadas imagens da HKBU e da OUHK retornadas erroneamente na busca automática para manter correspondência estrita com a CUHK."
   ],
   "active": true
 }

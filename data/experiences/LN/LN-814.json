@@ -35,8 +35,8 @@
     "acesso-restrito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.83133333,
+    "longitude": 121.28591667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.25,
+    "total": 4.25
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-814-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%A0%A1%E5%A1%81%E6%97%A5%E6%9C%AC%E8%BB%8D%E7%88%86%E7%A0%B4%E8%B7%A11.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E5%8C%97%E5%A0%A1%E5%A1%81%E6%97%A5%E6%9C%AC%E8%BB%8D%E7%88%86%E7%A0%B4%E8%B7%A11.JPG",
+      "author": "立志堂",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Bunker em concreto do Forte Norte de Dongjiguanshan com danos da Guerra Russo-Japonesa",
+      "caption_pt": "Fortificação russa de 1900 em Port Arthur (Lüshun) marcada pelos combates de cerco de 1904–1905.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "LN-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E9%B6%8F%E5%86%A0%E5%B1%B1%E5%8C%97%E5%A0%A1%E5%A1%811.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%E6%9D%B1%E9%B6%8F%E5%86%A0%E5%B1%B1%E5%8C%97%E5%A0%A1%E5%A1%811.JPG",
+      "author": "立志堂",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Inscrição memorial no Forte Norte de Dongjiguanshan em Lüshun",
+      "caption_pt": "Marco histórico nas trincheiras e casamatas subterrâneas de Lüshunkou.",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.travelchinaguide.com/",
@@ -94,13 +123,37 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q135578819 — Dongjiguanshan North Battery (Lüshun)",
+      "url": "https://www.wikidata.org/wiki/Q135578819",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — East Jiguan Mountain North Battery files",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dongjiguanshan_North_Battery",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Forte Norte de Dongjiguanshan ~25–30 CNY (passaporte físico obrigatório para estrangeiros).",
-    "Candidato D-G2-206 promovido em G2-B36. Classificado como restricted devido às restrições militares ativas na península de Lüshun."
+    "Candidato D-G2-206 promovido em G2-B36. Classificado como restricted devido às restrições militares ativas na península de Lüshun.",
+    "Geolocalização (WGS84, Wikidata Q135578819): Forte Norte de Dongjiguanshan em Lüshunkou, Dalian.",
+    "Mantido foreign_visitor_access='restricted' pela zona militar histórica de Lüshun (alguns pontos militares da península vetam estrangeiros ou exigem controle rigoroso de passaporte; confirmar liberação no Centro de Visitantes antes do deslocamento).",
+    "Tempo estimado desde o centro de Dalian (Metrô Linha 12 + táxi em Lüshun): travel 2.0h ida e volta + waiting 0.25h + dur. min 2.0h = 4.25h."
   ],
   "active": true
 }

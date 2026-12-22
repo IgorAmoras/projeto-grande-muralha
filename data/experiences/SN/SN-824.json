@@ -35,8 +35,8 @@
     "Hulatang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.2712543,
+    "longitude": 108.9293726,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-824-01",
+      "type": "cover",
+      "author": "Liuxingy",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E8%8E%B2%E6%B9%96_%E6%B4%92%E9%87%91%E6%A1%A5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/%E8%8E%B2%E6%B9%96_%E6%B4%92%E9%87%91%E6%A1%A5.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Rua gastronômica tradicional de Sajinqiao no distrito de Lianhu em Xi'an",
+      "caption_pt": "Rua popular de Sajinqiao (Xi'an), eixo autêntico dos cafés da manhã muçulmanos Shaanxi · foto: Liuxingy",
+      "season": "verao",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +108,24 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 洒金桥 Sajinqiao (node/9591769833 — acesso norte do mercado de rua)",
+      "url": "https://www.openstreetmap.org/node/9591769833",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial (G3-B016). Chegar cedo é essencial: muitas barracas fecham assim que vendem a fornada matinal."
+    "Campanha A China Sensorial (G3-B016). Chegar cedo é essencial: muitas barracas fecham assim que vendem a fornada matinal.",
+    "Coordenadas WGS84 ancoradas na boca norte de Sajinqiao junto à estação homônima (OSM node/9591769833: 34.2712543, 108.9293726).",
+    "Rejeições fotográficas GEM-04: excluídas 4 fotografias internas de plataformas e saguões de metrô retornadas por busca homônima, preservando unicamente a vista autêntica da rua Sajinqiao."
   ],
   "active": true
 }

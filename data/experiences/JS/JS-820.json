@@ -35,8 +35,8 @@
     "Zhenjiang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.10485278,
+    "longitude": 119.47438056,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,21 +59,21 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 09:00–17:00 (última entrada 16:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "year_round",
       "winter_good"
     ],
-    "best_time": "Manhã durante o funcionamento das linhas da fábrica Hengshun",
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil para acompanhar o pátio aberto de fermentação em jarros cerâmicos na planta da Hengshun.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,9 +83,53 @@
   },
   "notes": [
     "Fica em Dantu District (Zhenjiang), fora do centro antigo; fácil combinação de táxi no mesmo dia que o Memorial Mao Yisheng.",
-    "Dimensão B3 (2026-12-21): Tarifa adulta de referência 30 CNY (opções com oficina artesanal de vinagre disponíveis à parte); aberto diariamente 09:00–17:00."
+    "Dimensão B3 (2026-12-21): Tarifa adulta de referência 30 CNY (opções com oficina artesanal de vinagre disponíveis à parte); aberto diariamente 09:00–17:00.",
+    "Descartada foto tirada em restaurante de Tianjin sem relação direta com a unidade fabril-museológica de Zhenjiang."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "JS-820-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/%E6%81%92%E9%A1%BA%E9%86%8B%E5%8E%82_-_panoramio.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:恒顺醋厂_-_panoramio.jpg",
+      "author": "天王星",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Complexo histórico da destilaria Hengshun que abriga o Museu da Cultura do Vinagre em Zhenjiang",
+      "caption_pt": "Instalações industriais de fermentação de vinagre preto aromático em Dantu, Zhenjiang (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Chinkiang_vinegar.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinkiang_vinegar.jpg",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Garrafa clássica do vinagre negro aromático de arroz glutinoso de Zhenjiang (Chinkiang)",
+      "caption_pt": "Produto icônico da fermentação tradicional em estado sólido de Zhenjiang (CC0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Label_of_a_bottle_of_Chinkiang_vinegar.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Label_of_a_bottle_of_Chinkiang_vinegar.jpg",
+      "author": "Wastrel Way",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Rótulo comercial detalhando a composição tradicional do vinagre de Zhenjiang",
+      "caption_pt": "Especificação dos ingredientes clássicos (água, arroz glutinoso, farelo de trigo, açúcar e sal) da receita regional (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hengshun.cn/",
@@ -108,6 +152,26 @@
       "supports": [
         "cost",
         "visit.opening_hours"
+      ]
+    },
+    {
+      "title": "Wikidata Q106440978 — China Vinegar Culture Museum",
+      "url": "https://www.wikidata.org/wiki/Q106440978",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

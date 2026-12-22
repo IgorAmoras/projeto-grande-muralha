@@ -35,8 +35,8 @@
     "história política"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 36.627871,
+    "longitude": 109.4160059,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,7 +59,7 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 08:00–18:00 (última entrada 17:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-826-01",
+      "type": "cover",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Conjunto histórico de cavernas-residência yaodong no Sítio Revolucionário de Zaoyuan em Yan'an",
+      "caption_pt": "Complexo histórico de Zaoyuan (Jardim das Tâmaras) em Yan'an em novembro (2025) · foto: H2v5o68z",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-826-02",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Cavernas tradicionais escavadas em loesse com arcos de madeira treliçada em Zaoyuan",
+      "caption_pt": "Habitações-caverna yaodong preservadas do antigo Secretariado Central em Zaoyuan (2025) · foto: H2v5o68z",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-826-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_3.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pátio arborizado diante das grutas administrativas de Zaoyuan",
+      "caption_pt": "Jardins e edificações térreas históricas do sítio de Zaoyuan em Yan'an (2025) · foto: H2v5o68z",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-826-04",
+      "type": "gallery",
+      "author": "源義信",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2023-10-09_%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_Zaoyuan_Revolutionary_Site_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/2023-10-09_%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_Zaoyuan_Revolutionary_Site_02.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Pavilhão de reuniões e arquivos históricos do parque Zaoyuan em Yan'an",
+      "caption_pt": "Edifício de conferências e exposições de Zaoyuan (2023) · foto: 源義信",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "SN-826-05",
+      "type": "gallery",
+      "author": "源義信",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2023-10-09_%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_Zaoyuan_Revolutionary_Site_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/2023-10-09_%E6%9E%A3%E5%9B%AD%E9%9D%A9%E5%91%BD%E6%97%A7%E5%9D%80_Zaoyuan_Revolutionary_Site_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Escultura comemorativa no eixo central de Zaoyuan, Yan'an",
+      "caption_pt": "Conjunto monumental de esculturas dos Cinco Secretários em Zaoyuan (2023) · foto: 源義信",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +164,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 枣园革命旧址 (relation/19473281)",
+      "url": "https://www.openstreetmap.org/relation/19473281",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia do Poder (G3-B020). Complementar ao SN-008 (Memorial de Yan'an, cujo horário invernal vai de nov a mar das 08:00 às 16:00)."
+    "Campanha Arqueologia do Poder (G3-B020). Complementar ao SN-008 (Memorial de Yan'an, cujo horário invernal vai de nov a mar das 08:00 às 16:00).",
+    "Coordenadas WGS84 ancoradas diretamente no parque histórico 枣园革命旧址 (OSM relation/19473281: 36.6278710, 109.4160059); conjunto fotográfico distinto de SN-008."
   ],
   "active": true
 }

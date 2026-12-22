@@ -33,8 +33,8 @@
     "韶山毛泽东同志纪念馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 27.9084167,
+    "longitude": 112.4865139,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ala Biográfica: Ter–Dom 09:00–16:00 (segundas fechado); Ala Temática e Residência Natal: diariamente ~08:00/09:00–16:00 (controle 15:50)",
+    "closed_days": [
+      "Segunda-feira na Ala Biográfica (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "A exposição da Longa Marcha de 2026 não tem continuidade confirmada para fevereiro de 2027."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã cedo com reserva oficial gratuita antecipada (até 6 dias antes); conferir regra de ônibus interno turístico em Shaoshan",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +93,34 @@
       "alt_pt": "Memorial de Shaoshan antes da reforma da exposição",
       "caption_pt": "Memorial de Shaoshan antes da reforma da exposição · 17/10/2012 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-006-02",
+      "type": "gallery",
+      "author": "Kaiqu Liu / Cheng Yunxian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_Square_20210319.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mao_Zedong_Square_20210319.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça monumental com estátua em bronze diante do complexo memorial de Shaoshan",
+      "caption_pt": "Espaço cívico central integrado ao Memorial e Residência Natal em Shaoshan, Hunan",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HN-006-03",
+      "type": "gallery",
+      "author": "Kungming2",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaoshan_Mao_Zedong_Memorial_Museum_-_Shenzhou_10_Reentry_Module.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Shaoshan_Mao_Zedong_Memorial_Museum_-_Shenzhou_10_Reentry_Module.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Cápsula de reentrada Shenzhou-10 exibida na ala especial do Memorial em Shaoshan (set. 2026)",
+      "caption_pt": "Artefato espacial histórico doado ao acervo expositivo comemorativo em Shaoshan",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -137,13 +167,35 @@
       "supports": [
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q15920738 — Mao Zedong Memorial Museum, Shaoshan",
+      "url": "https://www.wikidata.org/wiki/Q15920738",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shaoshan Mao Zedong Memorial official booking & schedule",
+      "url": "https://www.ssmzd.com/",
+      "publisher": "Shaoshan Memorial Administration",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
   "notes": [
     "A casa natal e a escola de Nan’an integram o conjunto histórico. Confirmar reservas e deslocamentos específicos. O pijama foi documentado em 2021, sujeito a rodízio.",
-    "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte."
+    "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte.",
+    "Coordenada WGS84: Wikidata Q15920738 (Memorial de Mao Zedong em Shaoshan)."
   ],
   "active": true
 }

@@ -31,14 +31,14 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.0,
+    "recommended": 3.5,
+    "deep_dive": 5.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.3,
+    "total": 2.9
   },
   "cost": {
     "currency": "CNY",
@@ -54,14 +54,14 @@
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "INDISPONÍVEL na janela 07/02/2027–05/03/2027: fechamento total anunciado para reforma geral (综合提升工程) de 05/12/2025 até previsão de 30/04/2027. Buscar peças itinerantes no Museu de Chengdu (SC-003) e Museu de Sichuan (SC-004).",
     "availability": "unavailable",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +82,62 @@
       "alt_pt": "Museu de Jinsha",
       "caption_pt": "Museu de Jinsha",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E9%98%B3%E7%A5%9E%E9%B8%9F%E9%87%91%E7%AE%94%E7%89%87,_2017-09-17.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E5%A4%AA%E9%98%B3%E7%A5%9E%E9%B8%9F%E9%87%91%E7%AE%94%E7%89%87%2C_2017-09-17.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Disco de folha de ouro 'Pássaros Imortais do Sol' do sítio Jinsha",
+      "caption_pt": "Peça emblemática de ouro (~94% de pureza, 0,02 cm de espessura) da transição Shang–Zhou exibida no acervo de Jinsha.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%A4%AA%E9%98%B3%E7%A5%9E%E9%B8%9F_2018.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80%E5%A4%AA%E9%98%B3%E7%A5%9E%E9%B8%9F_2018.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Detalhe de exposição do disco de ouro dos Pássaros Imortais do Sol",
+      "caption_pt": "Ornamento solar com doze raios giratórios e quatro aves em voo — emblema oficial do patrimônio cultural chinês.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-002-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jinsha_Site_Museum_35553-Chengdu_(49068201396).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jinsha_Site_Museum_35553-Chengdu_%2849068201396%29.jpg",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pavilhão de escavações do Sítio Arqueológico de Jinsha em Chengdu",
+      "caption_pt": "Cobertura estrutural sobre o campo de sacrifícios ao ar livre antes da reforma iniciada em dezembro de 2025.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-002-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jinsha_Burial_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Jinsha_Burial_1.jpg",
+      "author": "Gary Todd",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Depósito arqueológico in situ em exposição no Sítio de Jinsha",
+      "caption_pt": "Vestígios estratigráficos do antigo centro político de Shu (sécs. XII–VII a.C.).",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -128,13 +184,37 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Comunicado de fechamento para engenharia de renovação (05/12/2025–30/04/2027) — Chengdu Jinsha Site Museum / mídia oficial SC",
+      "url": "https://www.wikidata.org/wiki/Q6202634",
+      "publisher": "Jinsha Site Museum / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.availability",
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Jinsha site",
+      "url": "https://commons.wikimedia.org/wiki/Category:Jinsha_site",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Revalidar a reabertura em fonte oficial.",
-    "Dimensão B5 (2026-12-21): Ingresso 70 CNY adulto; aceita passaporte na reserva 7–14 dias antes ou atendimento presencial no guichê de serviço."
+    "Dimensão B5 (2026-12-21): Ingresso 70 CNY adulto; aceita passaporte na reserva 7–14 dias antes ou atendimento presencial no guichê de serviço.",
+    "ALERTA CRÍTICO PARA FEV–MAR/2027: Aviso oficial do Museu de Jinsha confirma fechamento completo de 05/12/2025 a 30/04/2027 (previsão) para reforma do sítio, conservação de marfins/ouro/lacas e nova expografia; disponibilidade mantida como 'unavailable'.",
+    "Alternativa na viagem: parte das peças de Jinsha foi destacada para exposições temporárias/itinerantes no Museu de Sichuan (SC-004), Museu de Chengdu (SC-003) e Sanxingdui (SC-001).",
+    "Tempo estimado de referência dentro de Chengdu via Metrô Linha 7 (Estação Jinsha Site Museum): travel 0.6h ida e volta + waiting 0.3h + dur. min 2.0h = 2.9h."
   ],
   "active": true
 }

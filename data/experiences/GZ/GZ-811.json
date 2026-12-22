@@ -36,8 +36,8 @@
     "1935"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 27.69138889,
+    "longitude": 106.91611111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,24 +58,24 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Horário regular: 8h30 às 21h (última entrada 20h30); ATENÇÃO NO INVERNO (1 dez – 31 mar): abertura noturna suspensa (opera em horário diurno, salvo feriados como o Festival da Primavera).",
+    "opening_hours": "Inverno (1 dez – 31 mar): Ter–Dom 08:30–17:00 (última entrada 16:30; sem abertura noturna no inverno)",
     "closed_days": [
       "segunda-feira, exceto feriados nacionais e férias escolares"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Durante fevereiro e março vigora o horário de inverno sem abertura noturna regular (exceto durante o Festival da Primavera, 05–13/02/2027)."
     ],
-    "best_time": "Manhã em dia útil; bate-volta viável por trem-bala desde Guiyang ou Chongqing.",
-    "availability": "unverified",
+    "best_time": "Chegar pela manhã; visitantes estrangeiros sem WeChat nacional realizam cadastro com passaporte no balcão de atendimento (+86-851-28229870)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-811-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Site_of_Zunyi_Conference_(20180220101816).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Site_of_Zunyi_Conference_%2820180220101816%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada do edifício histórico da Conferência de Zunyi em fevereiro (20/02/2018)",
+      "caption_pt": "Registro em fevereiro da antiga residência de estilo misto onde ocorreu a reunião ampliada do Politburo de jan. 1935",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GZ-811-02",
+      "type": "gallery",
+      "author": "小小新手",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ZunyiMeeting.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/ZunyiMeeting.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Placa histórica e fachada de tijolos e arco do Sítio da Conferência de Zunyi",
+      "caption_pt": "Acesso principal ao pavilhão preservado em Honghuagang, Zunyi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-811-03",
+      "type": "gallery",
+      "author": "涔水影人",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E4%BB%A3%E4%BC%9F%E4%BA%BA%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B4%9B%E8%B5%B7%E7%9A%84%E5%9C%B0%E6%96%B9_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E4%B8%80%E4%BB%A3%E4%BC%9F%E4%BA%BA%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%B4%9B%E8%B5%B7%E7%9A%84%E5%9C%B0%E6%96%B9_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ala lateral e varanda de madeira do complexo da Conferência de Zunyi",
+      "caption_pt": "Arquitetura republicana de dois pavimentos em transição estilística sino-ocidental",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-811-04",
+      "type": "gallery",
+      "author": "Augusthaiho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8F%82%E8%B0%8B%E4%BA%BA%E5%91%98%E4%BD%8F%E5%AE%A47011.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/%E5%8F%82%E8%B0%8B%E4%BA%BA%E5%91%98%E4%BD%8F%E5%AE%A47011.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Reconstituição dos aposentos da equipe de estado-maior no Museu da Conferência de Zunyi",
+      "caption_pt": "Sala preservada ilustrando a logística militar da Longa Marcha em 1935",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GZ-811-05",
+      "type": "gallery",
+      "author": "LittleCuteSuit",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_Otto_Braun_(Li_De)%27s_Quarters_in_the_Zunyi_Conference_Museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Photograph_of_Otto_Braun_%28Li_De%29%27s_Quarters_in_the_Zunyi_Conference_Museum.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Aposento preservado atribuído ao conselheiro Otto Braun (Li De) em Zunyi",
+      "caption_pt": "Peça-chave para leitura historiográfica das disputas estratégicas e ruptura com o Comintern",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zunyihy.cn/",
@@ -98,13 +169,34 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata — Site of the Zunyi Conference Q15931369",
+      "url": "https://www.wikidata.org/wiki/Q15931369",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Memorial da Conferência de Zunyi — horário de inverno e registro por passaporte",
+      "url": "https://www.ifeng.com/",
+      "publisher": "Phoenix News / Zunyi Museum",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Gratuito; reserva nominal pelo WeChat oficial 遵义会议纪念馆 ou Meituan (confirmar registro presencial com passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: edifício histórico no Wikidata Q15931369 (27.69138889, 106.91611111)."
   ],
   "active": true
 }

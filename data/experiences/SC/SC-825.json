@@ -36,8 +36,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.904588,
+    "longitude": 103.558414,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 7.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.3,
+    "total": 5.8
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-825-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E4%B8%89%E6%B8%85%E6%AE%BF.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E4%B8%89%E6%B8%85%E6%AE%BF.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão Sanqing na Caverna Tianshi (Montanha Frontal do Monte Qingcheng)",
+      "caption_pt": "Núcleo taoísta histórico na Montanha Frontal onde se conserva arquitetura tradicional da Escola Tianshi.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-825-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E5%A4%A9%E5%B8%88%E6%AE%BF.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%A4%A9%E5%B8%88%E6%B4%9E-%E5%A4%A9%E5%B8%88%E6%AE%BF.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão do Mestre Celestial (Tianshi Hall) encravado sob penhascos florestais",
+      "caption_pt": "Santuário sob rocha de arenito envolto por vegetação sempre-verde em Dujiangyan.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-825-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4-%E5%9B%BD%E4%BF%9D%E7%A2%91-%E7%AE%80%E4%BB%8B.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/%E9%9D%92%E5%9F%8E%E5%B1%B1%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4-%E5%9B%BD%E4%BF%9D%E7%A2%91-%E7%AE%80%E4%BB%8B.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Marco de patrimônio nacional do Conjunto Arquitetônico Antigo de Qingchengshan",
+      "caption_pt": "Documentação patrimonial in situ integrando o conjunto Jianfu–Tianshi–Shangqing (fotos 100% distintas de SC-017).",
+      "season": "Primavera",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.djy517.com/",
@@ -94,12 +137,36 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q21017439 — Tianshi Cave, Mount Qingcheng",
+      "url": "https://www.wikidata.org/wiki/Q21017439",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Tianshi Cave (Mount Qingcheng)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Tianshi_Cave_(Mount_Qingcheng)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024)."
+    "Campanha Taoísmo & Bibliotecas (G3-B024).",
+    "Geolocalização (WGS84, Wikidata Q21017439): templo central da Caverna Tianshi (天师洞) na Montanha Frontal do Monte Qingcheng (~650 m ao sul do ponto amplo de SC-017, mantendo galerias fotográficas separadas).",
+    "Atenção invernal: verificar status do teleférico na semana de fev/2027 (histórico de manutenção de curto prazo no inverno); escadarias de pedra úmidas justificam esforço físico 4.",
+    "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Qingchengshan + ônibus): travel 2.0h ida e volta + waiting 0.3h + dur. min 3.5h = 5.8h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Ano Novo Lunar"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.13906,
+    "longitude": 120.4931,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno (jan–fev): época máxima da atmosfera tradicional de ano novo chinês ('Nianwei') em Zhejiang com embutidos pendurados e lanternas no canal."
     ],
     "best_time": "Chegar às 15:30 para ver a luz de fim de tarde e ficar após as 18:00 quando as lanternas acendem",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-820-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Anchang.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anchang.JPG",
+      "author": "Sh1019",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Canal comercial e arcadas cobertas tradicionais da vila aquática de Anchang em Shaoxing",
+      "caption_pt": "Corredores cobertos de madeira estendidos ao longo do canal principal da antiga Anchang (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anchang_Town_%2861724297%29.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anchang_Town_(61724297).jpeg",
+      "author": "Minxin Chen",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pontes de pedra e fachadas de inverno à beira do canal em Anchang",
+      "caption_pt": "Paisagem fluvial matinal registrada em janeiro na vila não comercializada de Anchang (CC BY 3.0).",
+      "season": "Janeiro (inverno)",
+      "verified": true
+    },
+    {
+      "id": "ZJ-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Anchang_Town_%2861727079%29.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anchang_Town_(61727079).jpeg",
+      "author": "Minxin Chen",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Cozinha cotidiana de madrugada às margens do canal em janeiro de 2013",
+      "caption_pt": "Vida local no amanhecer de inverno preparando café da manhã junto à beira da água em Anchang (CC BY 3.0).",
+      "season": "Janeiro (inverno)",
+      "verified": true
+    },
+    {
+      "id": "ZJ-820-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Anchang_Town_%2881143791%29.jpeg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anchang_Town_(81143791).jpeg",
+      "author": "Minxin Chen",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Enfiada de casas tradicionais e barcos estacionados no canal de Anchang",
+      "caption_pt": "Arquitetura ribeirinha preservada de Keqiao sem cercamentos turísticos pesados (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,6 +150,26 @@
         "cost",
         "visit.opening_hours",
         "visit.seasonality"
+      ]
+    },
+    {
+      "title": "Wikidata Q10946879 — Anchang Ancient Town",
+      "url": "https://www.wikidata.org/wiki/Q10946879",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

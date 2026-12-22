@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Compare a memória da cidade murada com o parque que hoje ocupa o terreno.",
-  "description": "História da antiga cidade murada e parque atual. Distinguir fotografias históricas da realidade atual.",
-  "historical_context": null,
+  "description": "Parque municipal e sítio histórico inaugurado em 1995 exatamente sobre o terreno da antiga Cidade Murada de Kowloon, preservando o Yamen administrativo da dinastia Qing, vestígios escavados das muralhas originais e uma maquete urbana em corte da megacidade demolida.",
+  "historical_context": "Guarnição costeira fortificada construída em 1847 e mantida fora do arrendamento britânico dos Novos Territórios em 1898, a cidade murada tornou-se um enclave sem jurisdição efetiva no pós-guerra onde cerca de 35 mil a 50 mil pessoas viviam em 2,6 hectares até a demolição bilateral entre 1993 e 1994.",
   "why_visit": "Compare a memória da cidade murada com o parque que hoje ocupa o terreno.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Edifício original do Yamen de 1847 preservado como único remanescente arquitetônico inteiro",
+    "Maquete em bronze em corte revelando o interior dos becos verticais e infraestrutura do enclave",
+    "Pedras de fundação expostas do Portão Sul e placas de nome em pedra Qing originais",
+    "Contraste interpretativo entre o paisagismo Jiangnan atual e a fotografia histórica de 1987"
+  ],
   "categories": [
     "politics",
     "urbanism",
@@ -32,9 +37,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
   },
   "time_hours": {
     "travel": null,
@@ -43,26 +48,30 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Parque diariamente 06:30–23:00; salas expositivas internas e Yamen 10:00–18:00 (fechadas às quartas-feiras)",
+    "closed_days": [
+      "quarta-feira (salas expositivas do Yamen; parque aberto diariamente)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Clima ameno e seco de fevereiro em Hong Kong favorece a leitura detalhada dos painéis arqueológicos ao ar livre."
+    ],
+    "best_time": "Quinta a terça (evitar quarta-feira para entrar nas exposições internas do Yamen).",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,6 +91,48 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "alt_pt": "Kowloon Walled City Park",
       "caption_pt": "Kowloon Walled City Park",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-007-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Kowloon_Walled_City_Park_%E4%B9%9D%E9%BE%8D%E5%AF%A8%E5%9F%8E_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_九龍寨城_01.jpg",
+      "author": "CPJoseph",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Pavilhões em estilo clássico Qing no Kowloon Walled City Park",
+      "caption_pt": "Jardins internos e arquitetura reconstruída no Kowloon Walled City Park em Kowloon City (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-007-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hong_Kong_street_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_street_01.jpg",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Caminho arborizado e muro tradicional no Kowloon Walled City Park",
+      "caption_pt": "Passagem coberta e vegetação nos jardins históricos do Kowloon Walled City Park (CC0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-007-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kowloon_Walled_City_Park_Enterance_2012.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kowloon_Walled_City_Park_Enterance_2012.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Entrada sul do Kowloon Walled City Park com vestígios de portão histórico",
+      "caption_pt": "Portão de acesso ao Kowloon Walled City Park preservando o sítio da antiga cidadela (CC BY 3.0).",
       "season": null,
       "verified": true
     }
@@ -106,6 +157,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Kowloon Walled City Park — Opening Hours & Exhibition Galleries",
+      "url": "https://www.lcsd.gov.hk/en/parks/kwcp/",
+      "publisher": "LCSD Hong Kong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

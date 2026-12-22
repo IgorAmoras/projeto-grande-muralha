@@ -36,8 +36,8 @@
     "ferias-inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9133647,
+    "longitude": 116.5513497,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.3,
+    "waiting": 0.3,
+    "total": 3.6
   },
   "cost": {
     "currency": "CNY",
@@ -76,9 +76,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -86,7 +86,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-859-img-01",
+      "type": "cover",
+      "author": "JULIANISME",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Media_Museum_of_CUC.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Media_Museum_of_CUC.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício 49 que abriga o Museu da Mídia da Universidade de Comunicação da China",
+      "caption_pt": "Museu da Mídia dentro do campus da Communication University of China (CUC) em Chaoyang.",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://mediamuseum.cuc.edu.cn/",
@@ -101,12 +116,36 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Media Museum of CUC — OpenStreetMap Node 5094444413",
+      "url": "https://www.openstreetmap.org/node/5094444413",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Media Museum of Communication University of China — visiting guidelines",
+      "url": "http://mediamuseum.cuc.edu.cn/",
+      "publisher": "Communication University of China",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "foreign_access",
+        "reservation"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-009 promovido em G2-B38. Classificado como restricted devido ao controle de campus para visitantes externos e fechamento nas férias de inverno."
+    "Candidato D-G2-009 promovido em G2-B38. Classificado como restricted devido ao controle de campus para visitantes externos e fechamento nas férias de inverno.",
+    "Risco crítico para fevereiro de 2027: fecha aos fins de semana, feriados nacionais E durante as férias universitárias de inverno (寒假, que frequentemente abrangem até fins de fevereiro). Encaixar apenas em dia útil entre o fim de fev e 05/03/2027, confirmando regras vigentes de ingresso de estrangeiros no portão do campus (+86-10-65783703).",
+    "Tempo estimado (time_hours): travel=1.3h (ida e volta Metrô Linha 1/Batong até Chuanmei Daxue); waiting=0.3h; total=3.6h sobre recommended=2.0h."
   ],
   "active": true
 }

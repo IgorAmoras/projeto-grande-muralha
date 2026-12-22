@@ -36,8 +36,8 @@
     "Liang-Sicheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.144402,
+    "longitude": 114.5767633,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Horário de inverno (08:30–17:00) vigente em fevereiro–março; cidade antiga de Zhengding tem também quatro pagodes históricos (bilhete combinado ~80 CNY)."
     ],
     "best_time": "Manhã em dia útil a partir de Pequim ou Shijiazhuang.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-810-01",
+      "type": "cover",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%AD%A3%E5%AE%9A%E9%9A%86%E5%85%B4%E5%AF%BA%E6%91%A9%E5%B0%BC%E6%AE%BF2026.3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E6%AD%A3%E5%AE%9A%E9%9A%86%E5%85%B4%E5%AF%BA%E6%91%A9%E5%B0%BC%E6%AE%BF2026.3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão Moni (Monidian, 1052 d.C.) em planta cruciforme no Templo Longxing de Zhengding (mar. 2026)",
+      "caption_pt": "Arquitetura única da dinastia Song com quatro alpendres frontais em arco estudada por Liang Sicheng",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-810-02",
+      "type": "gallery",
+      "author": "E2568",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longxing_Temple,_Zhengding_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Longxing_Temple%2C_Zhengding_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pavilhão da Grande Compaixão que abriga a Guanyin de bronze de 21,3 metros em Zhengding",
+      "caption_pt": "Maior estátua antiga de bronze fundido de pé preservada na China (971 d.C., Song do Norte)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-810-03",
+      "type": "gallery",
+      "author": "User:Zeus1234",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Longxing_Temple_4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Longxing_Temple_4.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Eixo cerimonial ladeado por pavilhões de estelas históricas Sui–Qing no Templo Longxing",
+      "caption_pt": "Conjunto monástico intacto desde o século X nos arredores de Shijiazhuang",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-810-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250118_Longxing_Temple_-_Paifang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/20250118_Longxing_Temple_-_Paifang.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arco cerimonial frontal do Templo Longxing em janeiro de 2025",
+      "caption_pt": "Registro real de inverno seco em Zhengding (18/01/2025)",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -105,6 +162,16 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 隆兴寺 正定",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%9A%86%E5%85%B4%E5%AF%BA%20%E6%AD%A3%E5%AE%9A&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -112,7 +179,8 @@
   "notes": [
     "Ingresso presencial 50 CNY (descontos online a partir de ~38 CNY; combo dos 4 templos de Zhengding ~80 CNY).",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Dimensão B5 (2026-12-21): Tarifa adulta padrão 50 CNY (meia estudante 25 CNY); inverno 08:30–17:00."
+    "Dimensão B5 (2026-12-21): Tarifa adulta padrão 50 CNY (meia estudante 25 CNY); inverno 08:30–17:00.",
+    "Coordenada WGS84: way OSM 569095378 (正定隆兴寺: 38.1444020, 114.5767633)."
   ],
   "active": true
 }

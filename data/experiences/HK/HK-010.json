@@ -13,11 +13,15 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Escolha o andar de cima e acompanhe a vida das ruas depois que escurecer.",
-  "description": "Andar superior à noite.",
-  "historical_context": null,
+  "description": "Rede histórica de bondes elétricos de dois andares (Ding Ding) em operação contínua pelo corredor norte da Ilha de Hong Kong, ideal para observar a transformação bairro a bairro a partir dos assentos frontais do piso superior à noite.",
+  "historical_context": "Inaugurada em 1904 sobre bitola estreita de 1.067 mm ao longo da linha litorânea original do porto, a Hong Kong Tramways opera hoje a única frota do mundo composta integralmente por bondes de dois andares, mantendo depósitos históricos como o de Whitty Street.",
   "why_visit": "Escolha o andar de cima e acompanhe a vida das ruas depois que escurecer.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Assentos panorâmicos dianteiros no andar superior rente às marquises e letreiros da rua",
+    "Sistema histórico de trilhos em bitola de 1.067 mm com desvios e chaves aéreas de energia",
+    "Percurso completo ligando Kennedy Town, Sheung Wan, Central, Wan Chai, Causeway Bay e Shau Kei Wan"
+  ],
   "categories": [
     "transport",
     "night",
@@ -27,14 +31,14 @@
     "transport"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.2880229,
+    "longitude": 114.1365372,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 0.75,
+    "recommended": 1.5,
+    "deep_dive": 2.5
   },
   "time_hours": {
     "travel": null,
@@ -43,26 +47,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 3.3,
+    "maximum": 3.3,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente das ~05:30 às 00:00 (frequência de poucos minutos na maior parte do dia)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Opera o ano inteiro com tarifa única adulto de HK$ 3,30 (reajustada em maio de 2025) paga exclusivamente na saída pela porta dianteira."
+    ],
+    "best_time": "Noite após 20:00 entre Western Market e Causeway Bay/North Point para observar fachadas iluminadas do piso superior.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,6 +90,62 @@
       "caption_pt": "Bondes Ding Ding",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "HK-010-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hong_Kong_Tramways_Double_Decker_Tram_%28Ank_Kumar%29_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_Double_Decker_Tram_(Ank_Kumar)_02.jpg",
+      "author": "Ank Kumar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Bonde de dois andares da Hong Kong Tramways em corredor urbano",
+      "caption_pt": "Bonde elétrico de dois andares operando nas vias centrais da Ilha de Hong Kong (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-010-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Hong_Kong_Tramways_Double_Decker_Tram_%28Ank_Kumar%29_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_Double_Decker_Tram_(Ank_Kumar)_01.jpg",
+      "author": "Ank Kumar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Circulação de bondes Ding Ding entre pedestres e letreiros de rua",
+      "caption_pt": "Composição dupla de bondes Ding Ding percorrendo o eixo comercial da Ilha de Hong Kong (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-010-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hong_Kong_Tramways_Double_Decker_Tram_%28Ank_Kumar%29_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_Double_Decker_Tram_(Ank_Kumar)_03.jpg",
+      "author": "Ank Kumar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Bonde tradicional verde-escuro circulando na faixa central da avenida",
+      "caption_pt": "Exemplar clássico da frota de dois andares da Hong Kong Tramways em operação cotidiana (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-010-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Overhead_Power_Switch_Hong_Kong_Tramways.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Overhead_Power_Switch_Hong_Kong_Tramways.jpg",
+      "author": "Ubahnverleih",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Detalhe de chave aérea da rede elétrica dos bondes na interseção para Happy Valley",
+      "caption_pt": "Mecanismo aéreo de mudança de trilho e alimentação elétrica na bifurcação da Percival Street para Happy Valley (CC0).",
+      "season": null,
+      "verified": true
     }
   ],
   "sources": [
@@ -97,10 +159,44 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap · 屈地街電車廠 Whitty Street Tram Depot (way/343405532)",
+      "url": "https://www.openstreetmap.org/way/343405532",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Hong Kong Tramways — Service Hours & Adult Fare HK$3.30",
+      "url": "https://www.hktramways.com",
+      "publisher": "Hong Kong Tramways",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Ponto geográfico ancorado no depósito operacional Whitty Street Tram Depot (OSM way/343405532) no extremo oeste da linha principal; embarque recomendado em qualquer parada da Des Voeux Road Central (ex.: 22.285136, 114.155075).",
+    "Embarque sempre pela porta traseira e pagamento na descida pela porta dianteira (Octopus, QR ou moeda exata de HK$ 3,30 — sem troco)."
+  ],
   "active": true
 }

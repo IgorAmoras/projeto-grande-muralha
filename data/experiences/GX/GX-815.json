@@ -35,8 +35,8 @@
     "patrimônio industrial"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.32323,
+    "longitude": 109.4248,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Fevereiro ameno (~12–18 °C) no sul de Guangxi; programação confortável em contraste com o inverno rigoroso do norte."
     ],
     "best_time": "Manhã em dia útil entre terça e sexta",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-815-01",
+      "type": "cover",
+      "author": "Changzhensky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_DF4B_1787_20180114.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/China_Railways_DF4B_1787_20180114.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Locomotiva diesel China Railways DF4B 1787 no pátio ferroviário do Museu Industrial de Liuzhou (jan. 2018)",
+      "caption_pt": "Acervo ferroviário externo de inverno no complexo fabril preservado em Liuzhou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GX-815-02",
+      "type": "gallery",
+      "author": "Changzhensky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Railways_SY_1504_20180114_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/China_Railways_SY_1504_20180114_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Rodeiros e biela da locomotiva a vapor SY 1504 no Museu Industrial de Liuzhou (jan. 2018)",
+      "caption_pt": "Detalhe mecânico das válvulas e bielas motrizes expostas no parque",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.liuzhou.gov.cn/",
@@ -96,12 +125,23 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q98074402 — Liuzhou Industrial Museum",
+      "url": "https://www.wikidata.org/wiki/Q98074402",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Guangxi (G3-B027). Confirmar no guichê suporte presencial para passaporte caso o mini-programa exija identidade chinesa."
+    "Campanha Expansão Guangxi (G3-B027). Confirmar no guichê suporte presencial para passaporte caso o mini-programa exija identidade chinesa.",
+    "Coordenada WGS84: Wikidata Q98074402 (Museu Industrial de Liuzhou). Conjunto fotográfico 100% distinto da ficha GX-004."
   ],
   "active": true
 }

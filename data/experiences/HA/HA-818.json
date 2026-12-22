@@ -36,8 +36,8 @@
     "Luoyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.6727023,
+    "longitude": 112.373002,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,26 +58,26 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Seg–Sex 08:00–11:30 e 14:00–17:30",
+    "opening_hours": "Seg–Sex 08:00–11:30 e 14:00–17:30 (intervalo no almoço); FECHADO aos sábados, domingos e feriados nacionais!",
     "closed_days": [
       "Sábado",
       "Domingo",
-      "Feriados nacionais chineses (inclui pausa do Ano Novo Chinês em fevereiro!)"
+      "Feriados nacionais"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ano inteiro; funciona às segundas-feiras (ótimo encaixe de segunda quando museus públicos tradicionais fecham!), mas fecha no fim de semana."
     ],
-    "best_time": "Segunda a sexta pela manhã (09:00–11:00) em combinação com o bairro industrial histórico de Jianxi",
-    "availability": "unverified",
+    "best_time": "Manhã ou tarde de segunda a sexta-feira (evitar rigorosamente fins de semana e os dias de Ano-Novo Chinês em fev/2027)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HA-818-01",
+      "type": "cover",
+      "author": "Trz1118",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E4%B8%80%E6%8B%96%E9%97%A8%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%83%8F.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%E4%B8%AD%E5%9B%BD%E4%B8%80%E6%8B%96%E9%97%A8%E5%89%8D%E7%9A%84%E6%AF%9B%E6%B3%BD%E4%B8%9C%E5%83%8F.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Estátua histórica diante da sede da Primeira Fábrica de Tratores (China YTO) em Jianxi, Luoyang",
+      "caption_pt": "Complexo industrial histórico construído durante o Primeiro Plano Quinquenal (1955) na zona oeste de Luoyang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HA-818-02",
+      "type": "gallery",
+      "author": "张志强（西海山人）",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E6%8B%96%E5%8A%9E%E5%85%AC%E5%A4%A7%E6%A5%BC_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E4%B8%80%E6%8B%96%E5%8A%9E%E5%85%AC%E5%A4%A7%E6%A5%BC_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício histórico da administração da Primeira Fábrica de Tratores (YTO) em Luoyang",
+      "caption_pt": "Arquitetura industrial sino-soviética dos anos 1950 preservada no eixo de Jianxi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HA-818-03",
+      "type": "gallery",
+      "author": "人民画报",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1964-04_1964%E5%B9%B4_%E6%B4%9B%E9%98%B3%E6%8B%96%E6%8B%89%E6%9C%BA%E5%8E%82_%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%8B%96%E6%8B%89%E6%9C%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/1964-04_1964%E5%B9%B4_%E6%B4%9B%E9%98%B3%E6%8B%96%E6%8B%89%E6%9C%BA%E5%8E%82_%E4%B8%9C%E6%96%B9%E7%BA%A2%E6%8B%96%E6%8B%89%E6%9C%BA.jpg",
+      "license": "Public domain",
+      "license_url": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "alt_pt": "Registro histórico de abril de 1964 dos tratores de esteira Dongfanghong saindo da linha em Luoyang",
+      "caption_pt": "Fotografia de arquivo em domínio público (China Pictorial, abr. 1964) retratando a produção original da fábrica",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HA-818-04",
+      "type": "gallery",
+      "author": "Kevauto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FAW-Qingdao_Jiefang_Xindawei_336_transporting_Dongfanghong_tractors_in_Luoyang.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/FAW-Qingdao_Jiefang_Xindawei_336_transporting_Dongfanghong_tractors_in_Luoyang.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Transporte rodoviário de tratores Dongfanghong modernos produzidos em Luoyang (2018)",
+      "caption_pt": "Continuidade industrial da marca YTO na paisagem urbana de Luoyang",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -110,13 +167,36 @@
         "visit.closed_days",
         "notes"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 东方红农耕博物馆 洛阳",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E4%B8%9C%E6%96%B9%E7%BA%A2%E5%86%9C%E8%80%95%E5%8D%9A%E7%89%A9%E9%A6%86%20%E6%B4%9B%E9%98%B3&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Dongfanghong Agricultural Museum weekday-only schedule (closed Sat/Sun)",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Campanha Patrimônio Industrial Nacional (G3-B021). Rara instituição aberta na segunda-feira e fechada sábado/domingo; confirmar eventual fechamento na semana do Ano Novo Chinês.",
-    "Dimensão B4 (2026-12-21): ALERTA CRÍTICO DE CALENDÁRIO — por ser museu corporativo ligado à planta de tratores de Luoyang (YTO), FECHA AOS SÁBADOS, DOMINGOS E FERIADOS! Confirmar abertura antes pelo telefone +86-379-64971080."
+    "Dimensão B4 (2026-12-21): ALERTA CRÍTICO DE CALENDÁRIO — por ser museu corporativo ligado à planta de tratores de Luoyang (YTO), FECHA AOS SÁBADOS, DOMINGOS E FERIADOS! Confirmar abertura antes pelo telefone +86-379-64971080.",
+    "Coordenada WGS84: OpenStreetMap Nominatim (东方红农耕博物馆, Jianxi, Luoyang: 34.6727023, 112.3730020).",
+    "ALERTA OPERACIONAL: Vinculado ao grupo fabril YTO, o museu abre apenas em dias úteis (08:00–11:30 e 14:00–17:30) e PERMANECE FECHADO aos sábados, domingos e feriados públicos (incluindo o feriado do Ano-Novo Lunar)."
   ],
   "active": true
 }

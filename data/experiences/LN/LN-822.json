@@ -37,8 +37,8 @@
     "fronteira"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.1162,
+    "longitude": 124.3893,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.3,
+    "waiting": 0.25,
+    "total": 1.55
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "LN-822-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dandong_Short_Bridge.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Dandong_Short_Bridge.JPG",
+      "author": "ZHart",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ponte Quebrada do Rio Yalu terminando abruptamente sobre o rio fronteiriço em Dandong",
+      "caption_pt": "Trecho metálico de 1911 preservado até metade do rio após os bombardeios de novembro de 1950 na Guerra da Coreia.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-822-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:CNY_in_Dandong_(8470940932).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/CNY_in_Dandong_%288470940932%29.jpg",
+      "author": "Azchael from Maichingen, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Plataforma final da Ponte Quebrada e skyline de Dandong em fevereiro (Ano-Novo Lunar)",
+      "caption_pt": "Registro exato de fevereiro (12/02/2013) capturando a atmosfera invernal na fronteira com Sinuiju.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "LN-822-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dandong_Bruecke.JPG",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Dandong_Bruecke.JPG",
+      "author": "The original uploader was Ragnar19 at German Wikipedia.",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Estrutura rebitada em treliça de aço da antiga ponte ferroviária de 1911",
+      "caption_pt": "Acesso pedestre pago (30 CNY) até a extremidade interrompida sobre o rio Yalu.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "LN-822-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_Friendship_Bridge_link_to_North_Korea.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/New_Friendship_Bridge_link_to_North_Korea.jpg",
+      "author": "Michael Day",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Ponte da Amizade Sino-Coreana paralela à Ponte Quebrada em Dandong",
+      "caption_pt": "Ligação rodoferroviária ativa lado a lado com o tabuleiro destruído na guerra.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "LN-822-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Destroyed_old_bridge_to_North_Korea.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Destroyed_old_bridge_to_North_Korea.jpg",
+      "author": "Michael Day",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista para a margem norte-coreana (Sinuiju) a partir do extremo da Ponte Quebrada",
+      "caption_pt": "Perspectiva direta sobre a fronteira internacional sobre o rio Yalu.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -96,12 +167,35 @@
         "visit.opening_hours",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "Wikidata Q11174479 — Yalu River Broken Bridge",
+      "url": "https://www.wikidata.org/wiki/Q11174479",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Yalu River Broken Bridge",
+      "url": "https://commons.wikimedia.org/wiki/Category:Yalu_River_Broken_Bridge",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros devem comprar na bilheteria presencial com passaporte físico ou via Trip.com/Klook."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Estrangeiros devem comprar na bilheteria presencial com passaporte físico ou via Trip.com/Klook.",
+    "Geolocalização (WGS84, Wikidata Q11174479): Ponte Quebrada do Rio Yalu (鸭绿江断桥, Dandong).",
+    "Tempo estimado no centro ribeirinho de Dandong (combinando facilmente com LN-010/LN-825): travel 0.3h ida e volta + waiting 0.25h guichê manual passaporte + dur. min 1.0h = 1.55h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "cultura cantonesa"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.84389,
+    "longitude": 113.24797,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.5,
+    "total": 3.0
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,25 @@
         "description",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Chinese Wikipedia / Wikidata — Subdistrito de Daliang, Shunde (Q4865162)",
+      "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%89%AF%E8%A1%97%E9%81%93",
+      "publisher": "Wikipedia",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial (G3-B016). Exige gosto por miúdos suínos e atenção ao cozimento completo antes do consumo."
+    "Campanha A China Sensorial (G3-B016). Exige gosto por miúdos suínos e atenção ao cozimento completo antes do consumo.",
+    "Coordenadas WGS84 (22.84389, 113.24797 · zhwiki/Wikidata Q4865162) são um ponto representativo em nível de subdistrito para Daliang (大良街道), em Shunde, Foshan, pois o ritual de zhuzazhou (猪杂粥) ocorre em múltiplas casas familiares/barracas dispersas entre Daliang e Ronggui (escolher a barraca específica antes da ida noturna).",
+    "Auditoria fotográfica na Wikimedia Commons encontrou 0 fotografias verificáveis específicas de zhuzazhou de Shunde; imagens permanecem pendentes.",
+    "time_hours: estimativa editorial para deslocamento ida e volta de metrô/táxi a partir do centro de Guangzhou até Shunde (~1.5h) + espera de entrega fresca/fila de madrugada (~0.5h) + 1.0h mínimo de refeição (total >= 3.0h)."
   ],
   "active": true
 }

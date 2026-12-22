@@ -36,8 +36,8 @@
     "Ming"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.87361111,
+    "longitude": 121.53583333,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Fevereiro ameno/úmido no litoral de Zhejiang; ideal para explorar tanto as galerias internas quanto os pátios silenciosos."
     ],
     "best_time": "Terça a sexta-feira logo às 08:30 para caminhar quase sozinho pelo jardim frontal e pelo lago Tianyi",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-824-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ming_Dynasty_wood_carving_books_in_Tian_Yi_Chamber_colllection.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ming_Dynasty_wood_carving_books_in_Tian_Yi_Chamber_colllection.JPG",
+      "author": "Gisling",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Edição xilogravada Ming do Livro de Han preservada no acervo do Pavilhão Tianyi",
+      "caption_pt": "Livro raro em blocos gravados da dinastia Ming conservado na biblioteca Tianyige em Ningbo (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-824-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Entrance_of_Tianyige_Library.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Tianyige_Library.jpg",
+      "author": "Endworld Shi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Pórtico interno histórico da torre-biblioteca Baoshulou em Tianyige",
+      "caption_pt": "Acesso direto ao edifício Baoshulou construído por Fan Qin no século XVI em Ningbo (CC BY-SA 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-824-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/A_rock_garden_inside_Tianyi_Chamber.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_rock_garden_inside_Tianyi_Chamber.JPG",
+      "author": "Maeshima hiroki",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Jardim de pedras e pátio contíguo aos depósitos históricos do Pavilhão Tianyi",
+      "caption_pt": "Composição de rochas de jardim chinês no recinto interno da biblioteca Tianyige (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-824-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ningbo_Tianyige_2013.07.28_06-48-46.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianyige_2013.07.28_06-48-46.jpg",
+      "author": "Zhangzhugang",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Placa de tombamento nacional histórico da biblioteca Pavilhão Tianyi",
+      "caption_pt": "Marco de patrimônio nacional protegido no recinto de Tianyi em Ningbo (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.nbtour.com/",
@@ -96,12 +153,33 @@
         "visit.closed_days",
         "cost"
       ]
+    },
+    {
+      "title": "Wikidata Q2066117 — Tianyi Pavilion",
+      "url": "https://www.wikidata.org/wiki/Q2066117",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024)."
+    "Campanha Taoísmo & Bibliotecas (G3-B024).",
+    "Acervo fotográfico mantido 100% disjunto de ZJ-007."
   ],
   "active": true
 }

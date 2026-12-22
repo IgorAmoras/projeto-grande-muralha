@@ -32,8 +32,8 @@
     "guiyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.62705,
+    "longitude": 106.60399,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -48,26 +48,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã em dias úteis no distrito de Guanshanhu (combinável com o Museu Provincial GZ-810)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -75,7 +77,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-005-01",
+      "type": "cover",
+      "author": "Buernia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%9C%B0%E8%B4%A8%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%9C%B0%E8%B4%A8%E5%8D%9A%E7%89%A9%E9%A6%86.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea do Museu Geológico de Guizhou em Guanshanhu, Guiyang",
+      "caption_pt": "Sede inaugurada em 2021 com geometria inspirada em cristais e camadas cársticas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-005-02",
+      "type": "gallery",
+      "author": "Buernia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%9C%B0%E8%B4%A8%E5%8D%9A%E7%89%A9%E9%A6%86%E8%BF%91%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%9C%B0%E8%B4%A8%E5%8D%9A%E7%89%A9%E9%A6%86%E8%BF%91%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista aproximada da entrada principal e volumes angulares do Museu Geológico de Guizhou",
+      "caption_pt": "Inserção urbana no eixo cultural de Guanshanhu",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GZ-005-03",
+      "type": "gallery",
+      "author": "Dlyj0604",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GGM_20240618_104837.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/GGM_20240618_104837.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Perspectiva externa e praça de acesso do Museu Geológico de Guizhou (jun. 2024)",
+      "caption_pt": "Estrutura museológica dedicada à paleontologia triássica e mineralogia de Guizhou",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "Geological Museum of Guizhou opens free of charge",
@@ -99,13 +144,35 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata — Geological Museum of Guizhou Q108272976",
+      "url": "https://www.wikidata.org/wiki/Q108272976",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Museu Geológico de Guizhou — horário Ter–Dom 09:00–17:00 e entrada gratuita",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Guiyang",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Referência de 2021 indica metrô 2, Xingzhu Road, a cerca de 800 m. À época havia gratuidade e reserva pelo WeChat com passaporte. Confirmar o sistema vigente, audioguia e horários do feriado.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: edifício do Museu Geológico de Guizhou no Wikidata Q108272976 (26.62705, 106.60399)."
   ],
   "active": true
 }

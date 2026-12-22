@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.8893995,
+    "longitude": 125.3786526,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-814-01",
+      "type": "cover",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A1%B0%E8%B4%A5%E7%9A%84%E8%80%81%E5%9B%BD%E4%BC%81-%E9%95%BF%E6%98%A5%E6%8B%96%E6%8B%89%E6%9C%BA%E5%8E%82_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/%E8%A1%B0%E8%B4%A5%E7%9A%84%E8%80%81%E5%9B%BD%E4%BC%81-%E9%95%BF%E6%98%A5%E6%8B%96%E6%8B%89%E6%9C%BA%E5%8E%82_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Antigo complexo fabril da Fábrica de Tratores de Changchun antes da reconversão em Changtuo 1958",
+      "caption_pt": "Registro histórico de 2013 das instalações originais da fábrica socialista de tratores antes da revitalização cultural",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.changchun.gov.cn/",
@@ -94,12 +109,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Changtuo 1958 (antiga Fábrica de Tratores de Changchun)",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%95%BF%E6%8B%961958%20%E9%95%BF%E6%98%A5&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002)."
+    "Campanha I Manchúria Industrial (G3-B002).",
+    "GEM-04 (2026-12-21): Coordenada WGS84 do polígono Changtuo 1958 em Erdao, Changchun (OSM way/457658236). Única foto CC encontrada retrata o estado industrial de 2013 anterior ao parque cultural; áreas abertas externas operam diariamente enquanto o museu interno demanda checagem pontual."
   ],
   "active": true
 }

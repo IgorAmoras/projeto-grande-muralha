@@ -36,8 +36,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.4701819,
+    "longitude": 75.9999599,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -53,27 +53,27 @@
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": null,
-    "verified_at": "2026-12-21"
+    "maximum": 30,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
     "opening_hours": "Diurno (geralmente reabertura organizada das 10:00 às 20:00 horário de Pequim; confirmar trechos abertos)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): muito menos movimento em Kashgar, frio seco ensolarado (-5 a +5 °C)."
     ],
     "best_time": "Luz lateral da tarde para fotografar as camadas de taipa da escarpa",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XJ-817-01",
+      "type": "cover",
+      "author": "MasaneMiyaPA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250525%E5%96%80%E4%BB%80%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/20250525%E5%96%80%E4%BB%80%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista recente do núcleo reconstruído de casas em adobe escalonadas sobre a escarpa de Gaotai (mai. 2025)",
+      "caption_pt": "Arquitetura vernácula empilhada sobre falésia de loesse em Kashgar após consolidação sísmica",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-817-02",
+      "type": "gallery",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%8B%86%E9%99%A4%E4%B8%AD%E7%9A%84%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85_-_To_be_Demolished_Gaotai_Ancient_Homes_-_2015.04_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E6%8B%86%E9%99%A4%E4%B8%AD%E7%9A%84%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85_-_To_be_Demolished_Gaotai_Ancient_Homes_-_2015.04_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Registro histórico de abril de 2015 das antigas moradias em barro de Gaotai antes das intervenções de requalificação",
+      "caption_pt": "Documento visual do estado original pré-reforma das fachadas em terra crua e passagens superiores",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XJ-817-03",
+      "type": "gallery",
+      "author": "Eric Feng",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%96%80%E4%BB%80%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85%E6%97%81%E7%9A%84%E4%B8%9D%E8%B7%AF%E5%A1%91%E5%83%8F2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%E5%96%80%E4%BB%80%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85%E6%97%81%E7%9A%84%E4%B8%9D%E8%B7%AF%E5%A1%91%E5%83%8F2.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Entorno urbano imediato junto ao pé da escarpa histórica de Gaotai em Kashgar",
+      "caption_pt": "Transição entre a antiga via periférica do oásis e o bairro elevado",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85",
@@ -94,12 +137,34 @@
         "historical_context",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 高台民居 喀什",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E9%AB%98%E5%8F%B0%E6%B0%91%E5%B1%85%20%E5%96%80%E4%BB%80&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Guia Gaotai Ancient Homes — entrada gratuita na rua e cobrança apenas de oficinas/setores internos",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar Kashgar",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Cultura Urbana & Rota da Seda (G3-B013). Verificar na entrada os setores já reabertos após obras recentes de consolidação da encosta."
+    "Campanha Cultura Urbana & Rota da Seda (G3-B013). Verificar na entrada os setores já reabertos após obras recentes de consolidação da encosta.",
+    "Coordenada WGS84: bairro histórico de Gaotai no OSM way/1279200488 (39.4701819, 75.9999599). Imagens totalmente disjuntas de XJ-811."
   ],
   "active": true
 }

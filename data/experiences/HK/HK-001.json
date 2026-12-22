@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Suba com luz e fique até as janelas dos prédios substituírem o desenho das encostas.",
-  "description": "Peak Tram, Sky Terrace 428 e Lugard Road. Vista do entardecer.",
-  "historical_context": null,
+  "description": "Principal mirante de Hong Kong sobre a cidade vertical e o Victoria Harbour, acessível pelo histórico funicular Peak Tram ou por ônibus até o Victoria Gap (396 m), seguido pelo circuito circular plano da Lugard Road e pela subida opcional ao topo da Peak Tower (Sky Terrace 428).",
+  "historical_context": "Ocupado como refúgio climático de verão pelo governador britânico a partir da década de 1860 e ligado pelo funicular Peak Tram em 1888 para substituir liteiras manuais, o topo foi legalmente segregado para residentes europeus entre 1904 e 1946 pela Peak District Reservation Ordinance.",
   "why_visit": "Suba com luz e fique até as janelas dos prédios substituírem o desenho das encostas.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Caminhada circular plana pela Lugard Road em passarela suspensa sobre a encosta norte",
+    "Mirantes gratuitos de Lions Pavilion e do terraço do shopping Peak Galleria",
+    "Plataforma paga Sky Terrace 428 com panorama de 360 graus sobre ilha e Kowloon",
+    "Transição visual do fim da tarde para o acendimento das torres financeiras de Central"
+  ],
   "categories": [
     "urbanism",
     "night",
@@ -33,9 +38,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 3.0,
+    "deep_dive": 4.5
   },
   "time_hours": {
     "travel": null,
@@ -44,26 +49,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 182,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Trilhas públicas e Peak Galleria 24h; Sky Terrace 428 diariamente 08:30–22:00 (Peak Tram 07:30–23:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Clima seco de fevereiro favorece visibilidade noturna, embora neblina súbita possa encobrir o cume de 552 m; leve agasalho pelo vento."
+    ],
+    "best_time": "Chegar por volta das 16:30 para percorrer a Lugard Road com luz e permanecer até após o anoitecer.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -99,6 +106,20 @@
       "caption_pt": "Pôr do sol em Lugard Road",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "HK-001-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyline_Restitch_-_Dec_2007.jpg",
+      "author": "Diliff",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Panorama amplo de Hong Kong e Victoria Harbour a partir do Victoria Peak",
+      "caption_pt": "Panorama de Hong Kong e Victoria Harbour fotografado da trilha ao redor do Victoria Peak em dezembro (CC BY 3.0).",
+      "season": "Dezembro (inverno seco em Hong Kong)",
+      "verified": true
     }
   ],
   "sources": [
@@ -122,10 +143,45 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Opening Hours & Admission Tickets — The Peak",
+      "url": "https://www.thepeak.com.hk",
+      "publisher": "The Peak Hong Kong",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Victoria Peak Trail & Sky Terrace 428",
+      "url": "https://www.hk-victoria-peak.com",
+      "publisher": "HK Victoria Peak Guide",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "duration_hours"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Tarifas oficiais de Sky Terrace 428: HK$ 80 adulto avulso; combo com Peak Tram ida e volta HK$ 182; acesso por ônibus 15 ou trilha é gratuito até os mirantes abertos."
+  ],
   "active": true
 }

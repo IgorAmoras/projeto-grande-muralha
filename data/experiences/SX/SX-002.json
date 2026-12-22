@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 40,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): diariamente 08:30–17:00 (última venda e entrada 17:00); verão ~08:00–18:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada para observar o Salão Daxiong e os sutras/esculturas Liao–Jin do Salão Bojia antes das excursões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -106,6 +106,48 @@
       "alt_pt": "Mosteiro Huayan na cidade de Datong, junho de 2013.",
       "caption_pt": "Mosteiro Huayan na cidade de Datong, junho de 2013.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SX-002-03",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Datong_Huayan_Si_2013.08.29_08-25-29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Datong_Huayan_Si_2013.08.29_08-25-29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio principal e beirais do Salão Daxiong no Mosteiro Huayan em Datong",
+      "caption_pt": "Arquitetura monumental Liao–Jin em escala ampla no Mosteiro Superior e Inferior",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-002-04",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Datong_Huayan_Si_2013.08.29_10-11-46.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Datong_Huayan_Si_2013.08.29_10-11-46.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Estruturas de madeira e telhados cerâmicos do Mosteiro Huayan",
+      "caption_pt": "Eixo longitudinal dos salões históricos no centro murado de Datong",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-002-05",
+      "type": "gallery",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Datong_Huayansi_chiwen_(2)_January_1985.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Datong_Huayansi_chiwen_%282%29_January_1985.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ornamento de cumeeira chiwen vidrado no Mosteiro Huayan em janeiro de 1985",
+      "caption_pt": "Registro histórico de janeiro de 1985 (BabelStone) mostrando detalhes da cobertura tradicional antes da ampliação moderna do complexo",
+      "season": "winter",
       "verified": true
     }
   ],
@@ -171,6 +213,17 @@
       "supports": [
         "coordinates.system"
       ]
+    },
+    {
+      "title": "Datong Huayan Temple winter ticket (40 CNY) & opening hours",
+      "url": "https://www.sxwlw.com/",
+      "publisher": "Shanxi Cultural Tourism / Datong",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -178,7 +231,8 @@
   "notes": [
     "Endereço 下寺坡街459号. O município citou 40 CNY e 8h30–17h no inverno 2025–26. Revalidar valores, salas acessíveis e aceitação de passaporte.",
     "Durações são estimativas editoriais de visita. Conferir regras de fotografia, idiomas e audioguia antes da ida.",
-    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente."
+    "Ponto aproximado do bem indicado por Wikidata P625 em WGS84. Localizar a entrada separadamente.",
+    "Tarifa oficial de baixa temporada (1 nov – 31 mar): 40 CNY adulto (alta temporada ~50–80 CNY); inclui os conjuntos Superior e Inferior e a biblioteca giratória da dinastia Liao."
   ],
   "active": true
 }

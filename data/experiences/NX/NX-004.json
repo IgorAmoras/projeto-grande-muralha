@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 80,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 28 fev): diariamente 09:00–17:30 (última entrada/bilheteria 16:30); balsas de pele de ovelha e atrações radicais suspensas no inverno",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação específica. Rever o calendário do Ano-Novo Lunar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Meio da manhã ensolarado em fevereiro; observar as grades de palha (草方格) na contenção das dunas ao longo da ferrovia Baotou–Lanzhou",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Área desértica de Shapotou em outubro de 2017, vista da estação de observação. Acesso à estação não confirmado.",
       "caption_pt": "Área desértica de Shapotou em outubro de 2017, vista da estação de observação. Acesso à estação não confirmado.",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "NX-004-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260809_Shapotou_Scenic_Area_(Desert_Area)_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/20260809_Shapotou_Scenic_Area_%28Desert_Area%29_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Dunas do deserto de Tengger na área desértica de Shapotou, Zhongwei (ago. 2026)",
+      "caption_pt": "Transição entre o cordão de dunas móveis e as faixas de estabilização ecológica",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-004-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260809_Shapotou_Scenic_Area_(Desert_Area)_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/20260809_Shapotou_Scenic_Area_%28Desert_Area%29_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Infraestrutura de visitação e cristas de areia no setor desértico de Shapotou (ago. 2026)",
+      "caption_pt": "Vista recente da paisagem árida na borda sudeste do Deserto de Tengger",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-004-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20260809_Shapotou_Yellow_River_Glass_Bridge.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/20260809_Shapotou_Yellow_River_Glass_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Passarela envidraçada de travessia sobre o Rio Amarelo em Shapotou (ago. 2026)",
+      "caption_pt": "Encontro imediato entre o cânion fluvial e a frente de areias desérticas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NX-004-05",
+      "type": "gallery",
+      "author": "mayanming",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B2%99%E5%9D%A1%E5%A4%B4%E9%BB%84%E6%B2%B3%E5%A4%A7%E8%BD%AC%E5%BC%AF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%B2%99%E5%9D%A1%E5%A4%B4%E9%BB%84%E6%B2%B3%E5%A4%A7%E8%BD%AC%E5%BC%AF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Grande meandro do Rio Amarelo contornando a escarpa arenosa de Shapotou",
+      "caption_pt": "Curva fluvial histórica onde o deserto encontra o corredor irrigado de Zhongwei",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -146,6 +202,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Shapotou Scenic Area — operação de inverno (nov–fev), isenções sazonais e ônibus interno",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Ningxia Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

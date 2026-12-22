@@ -35,8 +35,8 @@
     "Daowai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7855132,
+    "longitude": 126.6435066,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 1.05
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-831-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Chinese_Baroque_2.jpg",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica do quarteirão Chinês-Barroco na Rua Jingyu (Daowai, Harbin)",
+      "caption_pt": "Ambiência comercial da Rua Jingyu onde a confeitaria Laodingfeng (fundada em 1911) vende doces e binggao consumidos ao ar livre.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "HL-831-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_4.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Chinese_Baroque_4.jpg",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura comercial mista do início do século XX em Daowai",
+      "caption_pt": "Edificações comerciais restauradas no entorno imediato da Laodingfeng histórica em Daowai.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "HL-831-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_5.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Chinese_Baroque_5.jpg",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ornamentação de fachada no distrito Chinês-Barroco de Daowai",
+      "caption_pt": "Detalhes de estuque e comércio tradicional em Daowai (acervo fotográfico independente da ficha HL-006).",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +136,35 @@
         "description",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 靖宇街 (Jingyu Street, Chinese-Baroque District, Daowai)",
+      "url": "https://www.openstreetmap.org/way/263490210",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Chinese Baroque District Daowai files",
+      "url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_2.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Sensorial & Manchúria de Inverno (G3-B016). Combina no mesmo quarteirão de Daowai com Zhangbaopu e Hongguang Wonton."
+    "Campanha A China Sensorial & Manchúria de Inverno (G3-B016). Combina no mesmo quarteirão de Daowai com Zhangbaopu e Hongguang Wonton.",
+    "Geolocalização (WGS84, OSM way/263490210): âncora comercial na Rua Jingyu (靖宇街), coração do distrito Chinês-Barroco de Daowai onde fica a loja histórica da Laodingfeng. Rejeitada coordenada da fábrica industrial moderna no distrito de Hulan (OSM way/675631485: 45.90374, 126.54096).",
+    "Imagens contextualizam o quarteirão histórico da loja em Daowai e são 100% distintas das usadas em HL-006.",
+    "Tempo estimado dentro do circuito central de Daoli/Daowai (travel 0.4h + waiting 0.15h balcão + dur. min 0.5h = 1.05h)."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Tianjin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.1317289,
+    "longitude": 117.1999437,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Ponte pública aberta 24h; iluminação cênica tipicamente 18:00–22:00",
+    "opening_hours": "Ponte pública acessível 24h; iluminação arquitetônica noturna acesa aproximadamente 18:30–22:30 (ápice 19:30–21:30)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,14 +66,14 @@
     "seasonality": [
       "Inverno (fev): vento frio ao longo do rio Haihe; placas de gelo na superfície d'água aumentam o contraste dos reflexos."
     ],
-    "best_time": "Entre 18:15 e 21:00 percorrendo a margem do Haihe até Century Clock e o bairro histórico",
-    "availability": "unverified",
+    "best_time": "Entre 19:00 e 21:00 para observar os reflexos da ponte basculante de aço e das antigas concessões às margens do rio Haihe",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-815-01",
+      "type": "cover",
+      "author": "kele_jb1984",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E7%82%AB%E5%BD%A9%E6%B4%A5%E9%97%A896%E8%A7%A3%E6%94%BE%E6%A1%A5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%E7%82%AB%E5%BD%A9%E6%B4%A5%E9%97%A896%E8%A7%A3%E6%94%BE%E6%A1%A5.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Iluminação noturna da Ponte da Libertação (Jiefang) sobre o rio Haihe, Tianjin",
+      "caption_pt": "Arcos e treliças metálicas da ponte de 1927 iluminadas sobre o rio Haihe",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-815-02",
+      "type": "gallery",
+      "author": "TJArchi-Studio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A7%A3%E6%94%BE%E6%A1%A5%E5%A4%9C%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E8%A7%A3%E6%94%BE%E6%A1%A5%E5%A4%9C%E6%99%AF.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista noturna oblíqua da Ponte da Libertação junto à Estação de Tianjin",
+      "caption_pt": "Reflexo das luzes na estrutura rebitada ao cair da noite",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-815-03",
+      "type": "gallery",
+      "author": "Bjoertvedt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:French_Concession_International_Bridge_1927_IMG_4573_Jiefang_Bridge.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/French_Concession_International_Bridge_1927_IMG_4573_Jiefang_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe estrutural das treliças rebitadas e torres da Ponte da Libertação",
+      "caption_pt": "Sistema basculante Scherzer inaugurado em 1927 entre as antigas concessões francesas e a estação ferroviária",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-815-04",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_Jiefang_Bridge,_Tianjin.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/2019_Jiefang_Bridge%2C_Tianjin.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte da Libertação vista à luz do dia com o skyline moderno ao fundo",
+      "caption_pt": "Contraste entre a ponte metálica do início do século XX e a arquitetura contemporânea do Haihe",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-815-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Haihe_Cultural_Square_21781-Tianjin_(49063947912).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Haihe_Cultural_Square_21781-Tianjin_%2849063947912%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passeio cívico e edifícios das margens do Haihe próximos à Ponte da Libertação",
+      "caption_pt": "Calçadão urbano que conecta a ponte às antigas sedes financeiras ribeirinhas",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q15910497 — Jiefang Bridge",
+      "url": "https://www.wikidata.org/wiki/Q15910497",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha China Noturna (G3-B014). Entrada gratuita 24h por tratar-se de via pública urbana."
+    "Campanha China Noturna (G3-B014). Entrada gratuita 24h por tratar-se de via pública urbana.",
+    "Coordenada WGS84: Wikidata Q15910497 (Jiefang Bridge, Tianjin)."
   ],
   "active": true
 }

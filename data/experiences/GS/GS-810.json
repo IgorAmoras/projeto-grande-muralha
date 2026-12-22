@@ -38,8 +38,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.352172,
+    "longitude": 93.863826,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -60,7 +60,7 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Baixa temporada de inverno (1º nov a 31 mar): referência 9h às 17h30.",
+    "opening_hours": "Inverno (1 nov – 31 mar): diariamente 09:00–17:30/18:00 (ônibus interno de 50 CNY obrigatório pela distância entre o Forte Xiaofangpan, Grande Muralha Han e Hecangcheng)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -69,13 +69,13 @@
       "Inverno rigoroso e extremamente seco no deserto de Gobi em fevereiro (-10 °C a -20 °C com vento); quase sem multidões. Em anos anteriores Dunhuang ofereceu isenção sazonal do ingresso base no inverno, mantendo a taxa obrigatória do ônibus interno (50 CNY) — reconfirmar campanha de inverno 2026/2027."
     ],
     "best_time": "Final da manhã ao início da tarde em fevereiro para evitar o frio extremo do amanhecer e do pôr do sol.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GS-810-01",
+      "type": "cover",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dunhuang.yumenguan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Dunhuang.yumenguan.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Forte quadrado de terra batida Xiaofangpan (Passo de Yumen) no deserto a noroeste de Dunhuang",
+      "caption_pt": "Posto alfandegário e guarnição estratégica da dinastia Han na saída norte do Corredor de Hexi",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GS-810-02",
+      "type": "gallery",
+      "author": "Bairuilong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanmuren.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Hanmuren.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vestígios lineares da Grande Muralha Han construída em camadas alternadas de barro e junco",
+      "caption_pt": "Técnica de engenharia construtiva sem pedra ou tijolos cozidos em região hiperárida",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GS-810-03",
+      "type": "gallery",
+      "author": "jun jin luo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adventure_tours_(Urumqi,_Xinjiang_China)_(11).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Adventure_tours_%28Urumqi%2C_Xinjiang_China%29_%2811%29.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Muro preservado de taipa e caniços da fronteira Han próximo a Yumen em novembro (nov. 2004)",
+      "caption_pt": "Registro real de temporada fria no deserto de Gobi a oeste de Dunhuang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GS-810-04",
+      "type": "gallery",
+      "author": "Bairuilong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Info_Yumenguan.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Info_Yumenguan.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Painel informativo arqueológico no complexo do Passo de Yumen (Porta de Jade)",
+      "caption_pt": "Contextualização histórica do eixo fronteiriço oeste da dinastia Han",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Yumen_Pass",
@@ -96,6 +153,16 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q1324562 — Yumen Pass",
+      "url": "https://www.wikidata.org/wiki/Q1324562",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +170,8 @@
   "notes": [
     "Localizado a cerca de 90 km a noroeste de Dunhuang (~1h30 por estrada); no inverno não há ônibus regular frequente, exigindo carro contratado/compartilhado ou linha turística direta.",
     "Custos de referência: ingresso base de baixa temporada 40 CNY (pode ser isento em campanhas municipais de inverno) + ônibus interno obrigatório entre os três sítios 50 CNY (total 50 a 90 CNY).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q1324562 (Yumen Pass / Xiaofangpancheng: 40.352172, 93.863826). Adicionar ~50 CNY obrigatórios do ônibus interno aos 40 CNY do ingresso base."
   ],
   "active": true
 }

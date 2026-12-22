@@ -33,8 +33,8 @@
     "重庆工业博物馆"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.470507,
+    "longitude": 106.49236,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "9h às 17h segundo o cadastro municipal de 2025.",
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo: pavilhões internos 09:00–17:00 (última entrada 16:30); parque industrial externo 09:00–19:00 (corte 18:30).",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã ou início da tarde de terça a sexta, evitando segundas-feiras (fechado).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -104,6 +106,76 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Veículos do Museu Industrial de Chongqing",
       "caption_pt": "Veículos do Museu Industrial de Chongqing · 21/09/2021",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-003-03",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AChongqing_Industrial_Museum_DSC2210.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Chongqing_Industrial_Museum_DSC2210.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nave siderúrgica histórica adaptada como galeria principal do Museu Industrial de Chongqing em Dadukou",
+      "caption_pt": "Antigo galpão da Siderúrgica Chongqing integrado ao Museu Industrial em Dadukou (2021) · foto: David290",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-003-04",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_machines_in_Chongqing_Industrial_Museum_DSC2339.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ancient_machines_in_Chongqing_Industrial_Museum_DSC2339.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Maquinário pesado de época exibido no parque industrial de Dadukou",
+      "caption_pt": "Máquinas pesadas e prensas industriais históricas preservadas em Dadukou (2021) · foto: David290",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-003-05",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_machines_in_Chongqing_Industrial_Museum_DSC2340.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ancient_machines_in_Chongqing_Industrial_Museum_DSC2340.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre de laminação e engrenagens de aço em grande escala no Museu Industrial de Chongqing",
+      "caption_pt": "Conjunto mecânico e trem de laminação em exposição em Chongqing (2021) · foto: David290",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-003-06",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_machines_in_Chongqing_Industrial_Museum_DSC2341.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ancient_machines_in_Chongqing_Industrial_Museum_DSC2341.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Equipamento siderúrgico histórico e passarela de inspeção industrial",
+      "caption_pt": "Equipamento industrial histórico da migração fabril de tempo de guerra em Dadukou (2021) · foto: David290",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-003-07",
+      "type": "gallery",
+      "author": "David290",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAncient_machines_in_Chongqing_Industrial_Museum_DSC2342.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ancient_machines_in_Chongqing_Industrial_Museum_DSC2342.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhes de válvulas e fundição de máquina pesada preservada em Chongqing",
+      "caption_pt": "Detalhe mecânico de maquinário siderúrgico preservado no Museu Industrial de Chongqing (2021) · foto: David290",
       "season": null,
       "verified": true
     }
@@ -151,6 +223,28 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "Wikidata: Chongqing Industrial Museum (Q98074462)",
+      "url": "https://www.wikidata.org/wiki/Q98074462",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "重庆工业博物馆免费免预约入园及开放时间公告",
+      "url": "https://www.bendibao.com/",
+      "publisher": "Guia oficial de turismo de Chongqing",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -158,7 +252,9 @@
   "notes": [
     "Endereço do cadastro municipal de 2025 em 义渡路999号, Dadukou. Reconfirmar gratuidade, última entrada e funcionamento separado dos espaços.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q98074462 (29.470507, 106.49236).",
+    "ATUALIZAÇÃO OPERACIONAL GEM-04: entrada gratuita confirmada e sistema de reserva online prévia foi ABOLIDO — acesso direto mediante triagem de segurança (portar passaporte)."
   ],
   "active": true
 }

@@ -13,11 +13,16 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Observe como os jardins enquadram a arquitetura religiosa em meio à cidade.",
-  "description": "Arquitetura religiosa, jardins e contraste urbano.",
-  "historical_context": null,
+  "description": "Conjunto budista de freiras em estilo clássico da dinastia Tang construído inteiramente em madeira encaixada sem pregos, integrado por passarela ao Jardim Nan Lian de 3,5 hectares com lagos, pontes vermelhas e pavilhões cercados por torres residenciais em Diamond Hill.",
+  "historical_context": "Fundado originalmente em 1934 como retiro monástico rural em Diamond Hill, o Chi Lin Nunnery foi totalmente reconstruído em 1998 segundo princípios estruturais Tang de carpintaria encaixada (dougong) e complementado em 2006 pelo Jardim Público Nan Lian inspirado no antigo jardim Jiangshouju de Shanxi.",
   "why_visit": "Observe como os jardins enquadram a arquitetura religiosa em meio à cidade.",
   "personal_relevance": null,
-  "highlights": [],
+  "highlights": [
+    "Pavilhão da Perfeição Dourada octogonal erguido em madeira de cipreste-amarelo sobre o lago",
+    "Sistema de encaixes tradicionais Tang (dougong) sem parafusos ou pregos nos pátios do Chi Lin",
+    "Contraste imediato entre telhados chineses em cerâmica escura e as torres de Diamond Hill",
+    "Galeria permanente de maquetes de arquitetura tradicional chinesa em madeira e pedras naturais"
+  ],
   "categories": [
     "architecture",
     "buddhism",
@@ -32,9 +37,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 3.5
   },
   "time_hours": {
     "travel": null,
@@ -43,26 +48,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Nan Lian Garden diariamente 07:00–21:00; Chi Lin Nunnery diariamente 09:00–16:30",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "Aberto o ano inteiro; clima seco e ameno de fevereiro em Hong Kong é ideal. Fotografia proibida dentro dos salões de culto do Chi Lin."
+    ],
+    "best_time": "Manhã entre 09:00 e 11:30 em dia de semana para visitar ambos com silêncio.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +90,48 @@
       "alt_pt": "Jardim Nan Lian",
       "caption_pt": "Jardim Nan Lian",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-013-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/HK_WTS_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E5%8D%97%E8%93%AE%E5%9C%92%E6%B1%A0_Nan_Lian_Garden_n_%E5%BF%97%E8%93%AE_Chi_Lin_Nunnery_December_2020_SS2_11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WTS_鑽石山_Diamond_Hill_南蓮園池_Nan_Lian_Garden_n_志蓮_Chi_Lin_Nunnery_December_2020_SS2_11.jpg",
+      "author": "Domust Jellifrea",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio de lótus e arquitetura em madeira Tang do Chi Lin Nunnery",
+      "caption_pt": "Eixo cerimonial com tanque de lótus e telhados em estilo dinastia Tang no Chi Lin Nunnery em dezembro (CC BY-SA 4.0).",
+      "season": "Dezembro",
+      "verified": true
+    },
+    {
+      "id": "HK-013-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/HK_WTS_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E5%8D%97%E8%93%AE%E5%9C%92%E6%B1%A0_Nan_Lian_Garden_n_%E5%BF%97%E8%93%AE_Chi_Lin_Nunnery_December_2020_SS2_18.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WTS_鑽石山_Diamond_Hill_南蓮園池_Nan_Lian_Garden_n_志蓮_Chi_Lin_Nunnery_December_2020_SS2_18.jpg",
+      "author": "Domust Jellifrea",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão da Perfeição Dourada e jardim paisagístico Nan Lian",
+      "caption_pt": "Pavilhão dourado e ponte em madeira no lago do Nan Lian Garden em Diamond Hill (CC BY-SA 4.0).",
+      "season": "Dezembro",
+      "verified": true
+    },
+    {
+      "id": "HK-013-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/HK_WTS_%E9%91%BD%E7%9F%B3%E5%B1%B1_Diamond_Hill_%E5%8D%97%E8%93%AE%E5%9C%92%E6%B1%A0_Nan_Lian_Garden_n_%E5%BF%97%E8%93%AE_Chi_Lin_Nunnery_December_2020_SS2_23.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WTS_鑽石山_Diamond_Hill_南蓮園池_Nan_Lian_Garden_n_志蓮_Chi_Lin_Nunnery_December_2020_SS2_23.jpg",
+      "author": "Domust Jellifrea",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões tradicionais contrastando com as torres residenciais de Diamond Hill",
+      "caption_pt": "Enquadramento dos edifícios religiosos Tang diante das torres urbanas ao fundo em dezembro (CC BY-SA 4.0).",
+      "season": "Dezembro",
       "verified": true
     }
   ],
@@ -106,6 +155,28 @@
       "accessed_at": "2026-12-20",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Nan Lian Garden & Chi Lin Nunnery Visiting Hours",
+      "url": "https://www.nanliangarden.org",
+      "publisher": "Nan Lian Garden",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

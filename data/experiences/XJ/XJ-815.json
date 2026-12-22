@@ -35,8 +35,8 @@
     "monumento"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.8813115,
+    "longitude": 87.6135648,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,28 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": "2026-12-21"
+    "minimum": 0,
+    "maximum": 30,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diurno (geralmente ~09:30–18:30 horário de Pequim; confirmar no inverno)",
+    "opening_hours": "Inverno: diariamente 09:30–21:00 (parque ecológico externo gratuito; atividades internas pontuais cobradas à parte)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): temperaturas frequentemente abaixo de -10 °C e escadarias cobertas de neve em Urumqi."
     ],
     "best_time": "Manhã ensolarada de inverno para vista limpa rumo aos picos Bogda dos Tien Shan",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XJ-815-01",
+      "type": "cover",
+      "author": "HaziiDozen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%A4%A7%E4%BD%9B.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%A4%A7%E4%BD%9B.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Grande Buda dourado sentado na encosta da Montanha Hongguang em Urumqi",
+      "caption_pt": "Escultura monumental ao ar livre inaugurada no polo urbano norte de Urumqi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-815-02",
+      "type": "gallery",
+      "author": "HaziiDozen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%A4%A7%E4%BD%9B%E8%BF%9C%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%A4%A7%E4%BD%9B%E8%BF%9C%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista ampla do conjunto de Hongguangshan com o Buda ao fundo da esplanada",
+      "caption_pt": "Escala urbana e áreas verdes reflorestadas sobre antigas encostas áridas",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-815-03",
+      "type": "gallery",
+      "author": "HaziiDozen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%B1%B1%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E5%B1%B1%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portal monumental de acesso ao complexo do Grande Buda em Hongguangshan",
+      "caption_pt": "Entrada principal da zona ecológica e cultural",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-815-04",
+      "type": "gallery",
+      "author": "HaziiDozen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E9%92%9F%E6%A5%BC.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1%E9%92%9F%E6%A5%BC.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre do Sino no recinto do Templo Dafosi em Hongguangshan",
+      "caption_pt": "Arquitetura contemporânea em estilo tradicional han dentro do complexo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XJ-815-05",
+      "type": "gallery",
+      "author": "HaziiDozen",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E7%BA%A2%E5%85%89%E5%B1%B1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão e escadaria axial levando ao setor superior de Hongguangshan",
+      "caption_pt": "Eixo cerimonial voltado para a cordilheira de Bogda em dias limpos",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -92,12 +163,34 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 红光山 大佛寺 乌鲁木齐",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%BA%A2%E5%85%89%E5%B1%B1%20%E5%A4%A7%E4%BD%9B%E5%AF%BA%20%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Parque Hongguangshan Urumqi — acesso gratuito externo e horário de inverno 09:30–21:00",
+      "url": "https://www.youletour.com/",
+      "publisher": "Youletour Urumqi",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Filosofia & Religiões (G3-B012). Valor exato de taxa de entrada ao parque/templo a reconfirmar na bilheteria local."
+    "Campanha Filosofia & Religiões (G3-B012). Valor exato de taxa de entrada ao parque/templo a reconfirmar na bilheteria local.",
+    "Coordenada WGS84: templo do Grande Buda no OSM node/13974028901 (43.8813115, 87.6135648)."
   ],
   "active": true
 }

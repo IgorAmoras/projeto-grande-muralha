@@ -36,8 +36,8 @@
     "mosteiro tibetano"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.7914979,
+    "longitude": 110.3077531,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,22 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Baixa temporada (inverno) 08:30–17:00 (última entrada 16:00)",
+    "opening_hours": "Inverno: diariamente 08:30–17:00 (última entrada ~16:00–16:30); verão 08:00–18:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): temperaturas frias na serra Daqing, degraus frequentemente com neve/gelo (recomenda-se caminhar a pé desde a portaria em vez de ônibus e usar calçado antiderrapante)."
     ],
-    "best_time": "Manhã clara combinada com retorno à Baotou no fim da tarde",
-    "availability": "unverified",
+    "best_time": "Manhã ensolarada de inverno com sol baixo incidindo sobre os pavilhões brancos escalonados na encosta das montanhas Daqing",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-816-01",
+      "type": "cover",
+      "author": "霧島聖",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%B8%9F%E7%9E%B0%E4%BA%94%E5%BD%93%E5%8F%AC.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E9%B8%9F%E7%9E%B0%E4%BA%94%E5%BD%93%E5%8F%AC.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista aérea dos pavilhões em estilo tibetano do Mosteiro Wudangzhao nas montanhas Daqing",
+      "caption_pt": "Conjunto monástico Gelug encaixado em anfiteatro rochoso a nordeste de Baotou",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-816-02",
+      "type": "gallery",
+      "author": "天王星",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%B4%E5%B1%B1%E8%97%8F%E4%BC%A0%E4%BD%9B%E6%95%99%E5%9C%A3%E5%9C%B0_%E4%BA%94%E5%BD%93%E5%8F%AC_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/%E9%98%B4%E5%B1%B1%E8%97%8F%E4%BC%A0%E4%BD%9B%E6%95%99%E5%9C%A3%E5%9C%B0_%E4%BA%94%E5%BD%93%E5%8F%AC_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pavilhões brancos escalonados de Wudangzhao sobre o vale de Yinshan",
+      "caption_pt": "Arquitetura monástica tibetana preservada na Mongólia Interior desde o século XVIII",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-816-03",
+      "type": "gallery",
+      "author": "天王星",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%BD%93%E5%8F%AC%E6%95%96%E5%8C%85%E5%B1%B1%E9%A1%B6%E5%B3%B0_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/%E4%BA%94%E5%BD%93%E5%8F%AC%E6%95%96%E5%8C%85%E5%B1%B1%E9%A1%B6%E5%B3%B0_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cume e ovoo sagrado acima do complexo de Wudangzhao",
+      "caption_pt": "Relação ritual entre o mosteiro budista tibetano e as montanhas das estepes",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-816-04",
+      "type": "gallery",
+      "author": "天王星",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%9A%84%E6%AE%BF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E6%96%B0%E7%9A%84%E6%AE%BF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada de salão monástico com cobertura plana e beirais decorados",
+      "caption_pt": "Arquitetura em alvenaria caiada com influências de Lhasa no norte da China",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-816-05",
+      "type": "gallery",
+      "author": "天王星",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%BD%93%E5%8F%AC%E7%9A%84%E6%9D%BE%E6%A0%91_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/%E4%BA%94%E5%BD%93%E5%8F%AC%E7%9A%84%E6%9D%BE%E6%A0%91_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pinheiros de montanha entre os pátios do Mosteiro Wudangzhao",
+      "caption_pt": "Paisagem serrana árida que cerca o complexo em Shiguai, Baotou",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 五当召 包头",
+      "url": "https://www.openstreetmap.org/way/538683907",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Filosofia & Religiões (G3-B012). Ingresso ~60 CNY (mais ~10 CNY se optar por transporte interno opcional)."
+    "Campanha Filosofia & Religiões (G3-B012). Ingresso ~60 CNY (mais ~10 CNY se optar por transporte interno opcional).",
+    "Coordenada WGS84: way OSM 538683907 (五当召, distrito de Shiguai, Baotou)."
   ],
   "active": true
 }

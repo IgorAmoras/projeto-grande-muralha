@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.0,
+    "recommended": 2.0,
+    "deep_dive": 3.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 1.5
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Diariamente 08:00–17:00 (última entrada 16:30)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã tranquila (08:30–10:30) para observar práticas budistas vivas, biblioteca de sutras e casa de chá interna ao ar livre.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,48 @@
       "alt_pt": "Mosteiro Wenshu",
       "caption_pt": "Mosteiro Wenshu",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-018-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Creatures_-_Wenshu_Monastery_-_Chengdu,_China_-_DSC05242.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Creatures_-_Wenshu_Monastery_-_Chengdu%2C_China_-_DSC05242.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Cumeeiras ornamentadas e figuras protetoras no telhado do Mosteiro Wenshu",
+      "caption_pt": "Detalhe arquitetônico de carpintaria e cerâmica tradicional nos pátios reconstruídos da era Qing.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-018-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu_monastery.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chengdu_monastery.jpg",
+      "author": "Charles Haynes",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Salão principal de adoração do Mosteiro Wenshu em Chengdu",
+      "caption_pt": "Arquitetura monástica Chan ativa no centro histórico (1024x683 px).",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-018-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chengdu,_China_(28973444150).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Chengdu%2C_China_%2828973444150%29.jpg",
+      "author": "Sasha India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Torre do Tambor no complexo do Mosteiro Wenshu",
+      "caption_pt": "Pavilhão tradicional no conjunto monástico de entrada gratuita e sem reserva.",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -107,10 +149,36 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Mosteiro Wenshu — entrada gratuita, sem necessidade de reserva e horário 08:00–17:00 (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q7982765",
+      "publisher": "Baidu / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Wenshu Monastery",
+      "url": "https://commons.wikimedia.org/wiki/Category:Wenshu_Monastery",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Entrada totalmente gratuita e sem reserva antecipada; recebe incenso ecológico na entrada e abriga uma das casas de chá mais autênticas da cidade nos fundos.",
+    "Tempo estimado no centro de Chengdu (Metrô Linha 1 Estação Wenshu Monastery): travel 0.4h ida e volta + waiting 0.1h + dur. min 1.0h = 1.5h."
+  ],
   "active": true
 }

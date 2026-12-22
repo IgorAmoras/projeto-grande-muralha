@@ -36,8 +36,8 @@
     "Jiangxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 28.047195,
+    "longitude": 117.032408,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro ameno e úmido no vale do Rio Luxi; névoa frequente realçando os penhascos danxia vizinhos."
     ],
     "best_time": "Manhã inteira conectando Shangqing e Tianshifu aos mirantes danxia sem pressa de balsa cheia",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JX-815-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianshi_Fu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Tianshi_Fu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Complexo taoísta da Mansão dos Mestres Celestiais (Tianshifu) em Shangqing, Monte Longhushan (fev. 2024)",
+      "caption_pt": "Sede histórica da escola Zhengyi fundada por Zhang Daoling, fotografada em fevereiro (05/02/2024)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-815-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240206_Sidi_Men.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/20240206_Sidi_Men.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Salão Sanxing e Portão Sidi na Mansão dos Mestres Celestiais em fevereiro de 2024",
+      "caption_pt": "Registro de inverno mostrando a arquitetura palaciana Ming–Qing da linhagem taoísta",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-815-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bell_in_the_Celestial_Master%E2%80%99s_Mansion.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Bell_in_the_Celestial_Master%E2%80%99s_Mansion.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sino monumental histórico transferido do Templo Dashangqing para o pátio de Tianshifu (fev. 2024)",
+      "caption_pt": "Peça litúrgica em bronze preservada no conjunto de Shangqing, Yingtan",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-815-04",
+      "type": "gallery",
+      "author": "Longhumountain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Interior_Scenery_of_Tianfu_Palace_in_Longhushan_Mountain.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/The_Interior_Scenery_of_Tianfu_Palace_in_Longhushan_Mountain.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio interno ajardinado no complexo de Tianshifu sob encostas de Danxia em Longhushan",
+      "caption_pt": "Relação entre arquitetura monástica palaciana e paisagem cênica do rio Luxi",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ctrip.com/",
@@ -94,12 +151,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 嗣汉天师府 龙虎山",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%97%A3%E6%B1%89%E5%A4%A9%E5%B8%88%E5%BA%9C%20%E9%BE%99%E8%99%8E%E5%B1%B1&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar no ato da compra se o ingresso contempla apenas área cênica+ônibus ou inclui balsa de bambu no Rio Luxi."
+    "Campanha Taoísmo & Bibliotecas (G3-B024). Confirmar no ato da compra se o ingresso contempla apenas área cênica+ônibus ou inclui balsa de bambu no Rio Luxi.",
+    "Coordenada WGS84: way OSM 461704514 (嗣汉天师府, Longhushan: 28.047195, 117.032408). Fotos [0]-[2] foram capturadas em 05–06/02/2024."
   ],
   "active": true
 }

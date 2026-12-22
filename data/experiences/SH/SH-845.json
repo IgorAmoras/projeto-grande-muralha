@@ -35,8 +35,8 @@
     "Xangai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2400992,
+    "longitude": 121.4824114,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,20 +45,22 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 2.55
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 100,
-    "maximum": 350,
+    "minimum": 120,
+    "maximum": 380,
     "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
     "opening_hours": "Noites conforme calendário de shows (sessões principais tipicamente a partir de 19:30)",
-    "closed_days": [],
+    "closed_days": [
+      "monday"
+    ],
     "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
@@ -70,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +82,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-845-img-01",
+      "type": "cover",
+      "author": "Antigng",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%94%B9%E5%BB%BA%E5%90%8E%E7%9A%84%E7%BE%8E%E4%BC%A6%E5%A4%A7%E6%A5%BC.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%E6%94%B9%E5%BB%BA%E5%90%8E%E7%9A%84%E7%BE%8E%E4%BC%A6%E5%A4%A7%E6%A5%BC.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica do Edifício Meilun (139 East Nanjing Rd) sede do Jazz at Lincoln Center Shanghai",
+      "caption_pt": "Edifício Meilun / Bund Central (139 East Nanjing Rd), prédio que abriga o Jazz at Lincoln Center Shanghai.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-845-img-02",
+      "type": "gallery",
+      "author": "Shwangtianyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bright_Bakery_at_139_East_Nanjing_Road-20220828.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Bright_Bakery_at_139_East_Nanjing_Road-20220828.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portaria de rua do complexo 139 East Nanjing Rd no entorno do Bund",
+      "caption_pt": "Nível de rua no conjunto arquitetônico do 139 East Nanjing Rd (0 fotos do palco interno no Commons).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.thepaper.cn/",
@@ -93,12 +124,35 @@
         "visit.opening_hours",
         "cost"
       ]
+    },
+    {
+      "title": "Jazz at Lincoln Center Shanghai — OpenStreetMap Node 7659990685",
+      "url": "https://www.openstreetmap.org/node/7659990685",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jazz at Lincoln Center — Shanghai schedule",
+      "url": "https://jazz.org/",
+      "publisher": "Jazz at Lincoln Center",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Música & Submundo Cultural (G3-B013). Verificar calendário oficial durante o recesso do Ano Novo Lunar de fevereiro."
+    "Campanha Música & Submundo Cultural (G3-B013). Verificar calendário oficial durante o recesso do Ano Novo Lunar de fevereiro.",
+    "Ter–qui e dom a partir ~19:30; sex–sáb dois sets (19:30 e 21:30); fecha segundas; ingressos ~120–380 CNY (drinks/consumação à parte). No Wikimedia Commons há apenas fotos da fachada do edifício-sede (Meilun Building), sem fotos internas do clube.",
+    "Tempo estimado (time_hours): travel=0.4h (ida e volta Metrô East Nanjing Rd); waiting=0.15h; total=2.55h sobre recommended=2h."
   ],
   "active": true
 }

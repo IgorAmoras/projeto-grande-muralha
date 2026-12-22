@@ -37,8 +37,8 @@
     "Heilongjiang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 48.7059647,
+    "longitude": 126.239649,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 7
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.0,
+    "waiting": 0.5,
+    "total": 5.5
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-812-01",
+      "type": "cover",
+      "author": "Huanokinhejo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_%E9%9D%92%E5%B1%B1%E5%A4%A7%E6%A1%A5.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_%E9%9D%92%E5%B1%B1%E5%A4%A7%E6%A1%A5.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte Qingshan cruzando os lagos represados por lava em Wudalianchi no verão",
+      "caption_pt": "Cadeia lacustre formada por derrames vulcânicos no Geoparque Mundial de Wudalianchi (foto de verão).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-812-02",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_%E6%B2%B3%E9%81%93_Channel_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_%E6%B2%B3%E9%81%93_Channel_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Canal natural conectando dois dos cinco lagos vulcânicos de Wudalianchi",
+      "caption_pt": "Hidrografia entre fluxos basálticos preservados em Wudalianchi (registro de verão).",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HL-812-03",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_wu_da_lian_chi_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/%E4%BA%94%E5%A4%A7%E8%BF%9E%E6%B1%A0_wu_da_lian_chi_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lagoa vulcânica cercada por formação basáltica no parque geológico de Wudalianchi",
+      "caption_pt": "Margens vulcânicas e espelho d'água dos cinco lagos interconectados (foto de verão).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Wudalianchi_Volcanic_Field",
@@ -94,13 +137,37 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "OpenStreetMap — Wudalianchi Global Geopark (way/675093116)",
+      "url": "https://www.openstreetmap.org/way/675093116",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Wudalianchi",
+      "url": "https://commons.wikimedia.org/wiki/Category:Wudalianchi",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifas variam por atração interna (Laoheishan, Wenbo, Longmen Stone Village) ou bilhete combinado; verificar descontos de inverno de 2027.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Coordenadas WGS84 (48.7059647, 126.239649 · OSM way/675093116) marcam o Geoparque Mundial de Wudalianchi, ao norte de Heilongjiang.",
+    "Operação em fevereiro: lagos permanecem congelados e passeios aquáticos fecham; contudo, as trilhas nevadas de Laoheishan, campos de basalto vulcânico e as nascentes não congelantes de Wenbo operam (ônibus/vans internos à parte; confirmar descontos provinciais de entrada em baixa temporada).",
+    "Fotos verificadas encontradas na Commons são de verão; registros invernais específicos de Wudalianchi permanecem pendentes.",
+    "time_hours: estimativa editorial para deslocamento local em Wudalianchi entre base urbana e setores vulcânicos (~2.0h) + bilheteria/transporte interno (~0.5h) + 3.0h mínimo (total >= 5.5h)."
   ],
   "active": true
 }

@@ -35,8 +35,8 @@
     "Pequim"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.90075,
+    "longitude": 116.38875,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.25,
+    "total": 2.85
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,9 +84,68 @@
     "seasonal_value": null
   },
   "notes": [
-    "Entrada gratuita mediante reserva nominal (passaporte necessário por estar nas proximidades imediatas do perímetro de Tiananmen; linha de informação +86-10-66081385)."
+    "Entrada gratuita mediante reserva nominal (passaporte necessário por estar nas proximidades imediatas do perímetro de Tiananmen; linha de informação +86-10-66081385).",
+    "Reserva via WeChat selecionando 'Passaporte' (护照) + apresentação do passaporte físico na entrada; Metrô Linha 2 Qianmen (Saídas C/D, 5–10 min). Alerta março 2027: rua vizinha ao Grande Salão do Povo, sujeita a bloqueios nas Duas Sessões (~04–05/03). Imagens de moedas no Commons abaixo de 1000 px foram descartadas.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 2 Qianmen); waiting=0.25h; total=2.85h sobre recommended=2h."
   ],
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-863-img-01",
+      "type": "cover",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Numismatic_Museum_(20230423131153).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/China_Numismatic_Museum_%2820230423131153%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada neoclássica histórica do Museu da Numismática da China em Xijiaominxiang",
+      "caption_pt": "Antigo edifício bancário da década de 1920 na rua financeira de Xijiaominxiang, sede do Museu da Numismática.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-863-img-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Numismatic_Museum_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/China_Numismatic_Museum_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista frontal da colunata e frontão do Museu da Numismática da China",
+      "caption_pt": "Fachada da antiga sede bancária republicana restaurada junto à Praça Tiananmen.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-863-img-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Numismatic_Museum_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/China_Numismatic_Museum_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Corpo lateral e entrada de visitantes do Museu da Numismática",
+      "caption_pt": "Alçado lateral do conjunto bancário histórico próximo à estação Qianmen.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-863-img-04",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_Numismatic_Museum_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/China_Numismatic_Museum_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe arquitetônico da fachada de pedra do Museu da Numismática da China",
+      "caption_pt": "Alvenaria e detalhamento neoclássico do banco histórico em Xijiaominxiang.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.cnm.com.cn/",
@@ -98,6 +157,16 @@
         "cost",
         "opening_hours",
         "reservation_required"
+      ]
+    },
+    {
+      "title": "China Numismatic Museum (Q10874154) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10874154",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

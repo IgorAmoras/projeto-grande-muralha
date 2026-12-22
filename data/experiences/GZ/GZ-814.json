@@ -35,8 +35,8 @@
     "Guizhou"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.8520923,
+    "longitude": 104.2366206,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,12 +52,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 0,
-    "maximum": 40,
-    "verified_at": "2026-12-21"
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Acesso diurno às passarelas periféricas e parques úmidos durante todo o dia (melhor amanhecer e entardecer)",
+    "opening_hours": "Reserva aberta 24h (acesso gratuito pelos mirantes e passarelas; passeios de barco suspensos no núcleo central de conservação)",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -66,13 +66,13 @@
       "Fevereiro é pleno período de invernada (nov–mar); manhãs próximas ou abaixo de 0 °C na altitude exigem agasalho corta-vento."
     ],
     "best_time": "Amanhecer em dias claros (07:30–10:00) ou pôr do sol em Suohuangcang / Jiangjiawan",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GZ-814-01",
+      "type": "cover",
+      "author": "Nihongarden",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caohai_lake.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Caohai_lake.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espelho d'água cárstico e vegetação alagada na Reserva Natural de Caohai em Weining",
+      "caption_pt": "Lago de altitude a ~2.200 m que recebe bandos hibernantes de grous-de-pescoço-preto entre novembro e março",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.guizhoulky.cn/",
@@ -93,12 +108,34 @@
         "seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 草海 威宁 贵州",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%8D%89%E6%B5%B7%20%E5%A8%81%E5%AE%81%20%E8%B4%B5%E5%B7%9E&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Guia Caohai Weining — área pública gratuita e proteção de inverno",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com Weining",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Fauna Selvagem de Inverno (G3-B025). Manter distância silenciosa e nunca usar drones perto de áreas de alimentação."
+    "Campanha Fauna Selvagem de Inverno (G3-B025). Manter distância silenciosa e nunca usar drones perto de áreas de alimentação.",
+    "Coordenada WGS84: polígono lacustre de Caohai no OSM way/424868580 (26.8520923, 104.2366206)."
   ],
   "active": true
 }

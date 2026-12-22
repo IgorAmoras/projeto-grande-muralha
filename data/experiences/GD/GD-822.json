@@ -36,8 +36,8 @@
     "lanternas"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 23.14287,
+    "longitude": 113.26026,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.3,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": "2027-01-15"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-822-01",
+      "type": "cover",
+      "author": "Tiger@西北",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E8%B6%8A%E7%A7%80%E5%85%AC%E5%9B%AD_-_2007%E6%98%A5%E8%8A%82%E8%8A%B1%E7%8C%AA_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%E5%B9%BF%E5%B7%9E%E8%B6%8A%E7%A7%80%E5%85%AC%E5%9B%AD_-_2007%E6%98%A5%E8%8A%82%E8%8A%B1%E7%8C%AA_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Instalação temática de Festival da Primavera no Parque Yuexiu em fevereiro.",
+      "caption_pt": "Ambientação sazonal de Festival da Primavera no Parque Yuexiu em fevereiro (edição anterior; sem fotos específicas da montagem de 2027).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-822-02",
+      "type": "gallery",
+      "author": "Cygz",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yuexiu_Park_Main_Gate_20260518.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yuexiu_Park_Main_Gate_20260518.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal de acesso ao Parque Yuexiu junto à estação de metrô homônima.",
+      "caption_pt": "Entrada principal do Parque Yuexiu em Guangzhou (maio de 2026).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-822-03",
+      "type": "gallery",
+      "author": "Huangdan2060",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Museum_01.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Guangzhou_Museum_01.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Torre Zhenhai no topo da Colina Yuexiu dentro do Parque Yuexiu.",
+      "caption_pt": "Torre Zhenhai (século XIV), trecho que permanece com acesso gratuito mesmo durante o cercamento pago das lanternas.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-822-04",
+      "type": "gallery",
+      "author": "中少",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yuexiu_Park_20220114-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Yuexiu_Park_20220114-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alameda de inverno e pórtico em pedra dentro do Parque Yuexiu em janeiro.",
+      "caption_pt": "Percurso interno arborizado de inverno no Parque Yuexiu.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-822-05",
+      "type": "gallery",
+      "author": "Eduardo M. C.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yuexiu_Park,_Guangzhou_(5928988370).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Yuexiu_Park%2C_Guangzhou_%285928988370%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Lago iluminado ao anoitecer junto à antiga muralha Ming dentro do Parque Yuexiu.",
+      "caption_pt": "Beira do lago à noite no Parque Yuexiu, área onde costumam ficar grandes lanternas flutuantes.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -95,13 +166,26 @@
         "visit.availability",
         "visit.event_date"
       ]
+    },
+    {
+      "title": "Wikidata · Yuexiu Hill / Park (Q7209907)",
+      "url": "https://www.wikidata.org/wiki/Q7209907",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linha 2, Estação Yuexiu Park (越秀公园站). Ingresso integral 40 CNY; meia 20 CNY.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Parque Yuexiu / Colina Yuexiu via Wikidata Q7209907 (WGS84).",
+    "[Calendário 2027 Verificado] Edição de 2027 oficialmente confirmada de 15/01/2027 a 21/02/2027 (encerra no dia seguinte ao Festival das Lanternas!). Ingresso inteiro 40 CNY apenas para a zona cercada das lanternas; a estátua das Cinco Cabras, a Torre Zhenhai e o Monumento Sun Yat-sen permanecem livres de tarifa.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 2 (Estação Yuexiu Park Saída B1) desde o centro de Guangzhou; fila de bilheteria e entrada noturna ~0,3h. Total = 0,4 + 0,3 + 1,5 (mínimo) = 2,2h."
   ],
   "active": true
 }

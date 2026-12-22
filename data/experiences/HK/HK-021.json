@@ -13,8 +13,8 @@
   "base_city_id": "hong-kong",
   "parent_id": null,
   "summary": "Comece pelo ritual do chá e compare as texturas dos bolinhos servidos em pequenas cestas.",
-  "description": "Incluir dim sum, yum cha, har gow, siu mai, char siu bao, egg tart, pineapple bun, chá com leite, wonton, arroz de panela de barro, ganso assado, pé de galinha, tofu fermentado e ovo centenário.",
-  "historical_context": null,
+  "description": "Imersão na cultura gastronômica cotidiana de Hong Kong abrangendo casas clássicas de yum cha e dim sum em cestas de bambu, lanchonetes híbridas locais (cha chaan teng), assados cantoneses (siu mei) e padarias de pastelaria folhada.",
+  "historical_context": "Sintetizada ao longo do século XX a partir das casas de chá cantonesas de Guangzhou e da culinária popular do pós-guerra britânico-chinês, a mesa de Hong Kong codificou rituais próprios como o café-da-manhã com chá (yum cha), a invenção do milk tea coado em meia de seda e os cha chaan teng de serviço ultrarrápido.",
   "why_visit": "Comece pelo ritual do chá e compare as texturas dos bolinhos servidos em pequenas cestas.",
   "personal_relevance": null,
   "highlights": [
@@ -46,9 +46,9 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 3.0,
+    "deep_dive": 5.0
   },
   "time_hours": {
     "travel": null,
@@ -57,26 +57,28 @@
   },
   "cost": {
     "currency": "HKD",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 40,
+    "maximum": 250,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Casas de dim sum funcionam tipicamente 06:30/07:30–15:00 (ou 22:00 em restaurantes); cha chaan teng ~07:00–22:00+",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
-    "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "foreign_visitor_access": "allowed",
+    "seasonality": [
+      "ATENÇÃO FEV/2027: entre 06 e 09/02/2027 (início do Ano-Novo Chinês) vários restaurantes familiares fecham ou aplicam taxa festiva de serviço (+10% a +20%)."
+    ],
+    "best_time": "Manhã entre 08:30 e 10:30 para yum cha autêntico, ou meio da tarde (14:30–17:00) para chá da tarde em cha chaan teng fora da hora de pico.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -98,6 +100,48 @@
       "caption_pt": "Dim sum em Hong Kong",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "HK-021-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Dim-sum-HK.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dim-sum-HK.JPG",
+      "author": "mailer_diablo",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cestas tradicionais de bambu servidas em casa de dim sum em Hong Kong",
+      "caption_pt": "Seleção de cestas de dim sum no vapor servidas no ritual de yum cha em Hong Kong (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-021-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dim_Sum_Breakfast.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dim_Sum_Breakfast.jpg",
+      "author": "afterdog",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Mesa matinal de dim sum com bule de chá em Hong Kong",
+      "caption_pt": "Café da manhã tradicional com diversas porções de dim sum em Hong Kong (CC0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-021-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Mixed_dim_sum_in_Dim_Sum_Shop.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mixed_dim_sum_in_Dim_Sum_Shop.jpg",
+      "author": "Peachyeung316",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Variedade de bolinhos no vapor em loja tradicional de dim sum em Hong Kong",
+      "caption_pt": "Cestas combinadas de siu mai, har gow e pães cozidos no vapor em Hong Kong (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
     }
   ],
   "sources": [
@@ -111,10 +155,34 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Hong Kong Dim Sum & Cha Chaan Teng Culinary Heritage",
+      "url": "https://www.discoverhongkong.com",
+      "publisher": "HKTB",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost",
+        "historical_context"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B027)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Experiência temática distribuída por toda a cidade (não possui ponto geográfico único; coordenadas preservadas como null). Foto de restaurante na Malásia foi descartada."
+  ],
   "active": true
 }

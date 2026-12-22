@@ -51,28 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Área cultural e ruas abertas diariamente 24h; mercado criativo de rua ativo principalmente sex–dom à noite (~16:00–22:00); museus internos em horário diurno",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Sexta, sábado ou domingo à noite para percorrer as bancas de ceramistas jovens sob as chaminés de tijolo da antiga Fábrica Yuzhou",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "alt_pt": "Área industrial transformada em distrito cultural de Taoxichuan",
       "caption_pt": "Área industrial transformada em distrito cultural de Taoxichuan · 19/10/2024",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "JX-002-02",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%BE%B7%E9%95%87%E9%99%B6%E6%BA%AA%E5%B7%9D.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/%E6%99%AF%E5%BE%B7%E9%95%87%E9%99%B6%E6%BA%AA%E5%B7%9D.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antiga fachada fabril de tijolo e chaminés iluminadas na avenida artística de Taoxichuan",
+      "caption_pt": "Complexo da Fábrica Estatal de Porcelana Yuzhou transformado em distrito criativo em Jingdezhen",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-002-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E6%BA%AA%E5%B7%9D_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E9%99%B6%E6%BA%AA%E5%B7%9D_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio central e galpões restaurados ao entardecer em Taoxichuan",
+      "caption_pt": "Ateliês, galerias de cerâmica contemporânea e espaços públicos noturnos",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-002-04",
+      "type": "gallery",
+      "author": "Simon Wade",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taoxichuan_chimney_20241019_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Taoxichuan_chimney_20241019_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Chaminé industrial histórica preservada entre galpões renovados em Taoxichuan (out. 2024)",
+      "caption_pt": "Símbolo vertical da era das grandes fábricas estatais de porcelana do século XX",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JX-002-05",
+      "type": "gallery",
+      "author": "Simon Wade",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taoxichuan_factory_20241019.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Taoxichuan_factory_20241019.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antigos pavilhões fabris em alvenaria denteada de dente-de-serra em Jingdezhen (out. 2024)",
+      "caption_pt": "Reaproveitamento arquitetônico com iluminação natural industrial preservada",
+      "season": "autumn",
       "verified": true
     }
   ],

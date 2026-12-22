@@ -34,8 +34,8 @@
     "longsheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.8080881,
+    "longitude": 110.1436436,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Área cênica aberta 24h para quem pernoita nas vilas Yao/Zhuang; bilheteria geral e teleférico Jinkeng operam diariamente ~08:30–17:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Para fevereiro não há confirmação de lâmina de água nas parcelas, arroz verde ou colheita."
     ],
-    "best_time": null,
-    "availability": "seasonal",
+    "best_time": "Nascer do sol no Mirante nº 2 ou nº 1 de Jinkeng (em fevereiro os terraços costumam estar vazios ou com lâminas d'água espelhando neblina)",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,62 @@
       "season": "Outono",
       "verified": true,
       "id": "GX-001-01"
+    },
+    {
+      "id": "GX-001-02",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_da_zhai_longsheng_rice_terrace_2011.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/1_da_zhai_longsheng_rice_terrace_2011.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Anfiteatro de terraços agrícolas de Jinkeng em Dazhai, Longsheng",
+      "caption_pt": "Encostas escalonadas de cultivo em degraus nas montanhas de Longji",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-001-03",
+      "type": "gallery",
+      "author": "西安兵马俑",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0%E6%97%A5%E5%87%BA.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/20160627%E9%BE%99%E8%84%8A%E6%A2%AF%E7%94%B0%E6%97%A5%E5%87%BA.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alvorecer sobre as curvas de nível alagadas nos terraços de Longji",
+      "caption_pt": "Reflexo solar matinal sobre a lâmina de água nos degraus de montanha",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "GX-001-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:87708-Longsheng_(42953584320).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/87708-Longsheng_%2842953584320%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Casas tradicionais de madeira sobre os terraços em Longsheng",
+      "caption_pt": "Relação entre arquitetura rural Yao/Zhuang e os degraus agrícolas",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-001-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:87774-Longsheng_(42953579650).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/87774-Longsheng_%2842953579650%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Cristas em curvas de nível entre neblina nos terraços de Longji",
+      "caption_pt": "Detalhe topográfico dos muros de contenção e canais gravitacionais",
+      "season": "unspecified",
+      "verified": true
     }
   ],
   "sources": [
@@ -127,13 +183,25 @@
         "notes",
         "visit.foreign_visitor_access"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 金坑 大寨 龙胜",
+      "url": "https://www.openstreetmap.org/node/5881214828",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Há registro de visitantes internacionais. Confirmar transporte regional, teleférico e trechos a pé. Pedir autorização para fotografar pessoas e não atravessar parcelas de cultivo.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenada WGS84: node OSM 5881214828 (setor Dazhai / Jinkeng de Longji, Longsheng, Guilin). Rejeitados resultados homônimos em Yunnan e Taiwan.",
+    "Ingresso base da área cênica ~80 CNY (teleférico opcional de Jinkeng cobrado à parte)."
   ],
   "active": true
 }

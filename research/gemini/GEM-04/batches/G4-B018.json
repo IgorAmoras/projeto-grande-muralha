@@ -1,0 +1,1206 @@
+{
+  "batch_id": "G4-B018",
+  "region": "LN",
+  "updates": [
+    {
+      "id": "LN-001",
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 0.8,
+        "waiting": 0.25,
+        "total": 3.05
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã de terça a sexta (09:00–12:30) no polo industrial de Tiexi, combinando com Parque 1905 (LN-810) e Hongmei (LN-816); apresentar passaporte no balcão manual caso o sistema online exija ID chinês.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-001-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling_of_China_Industrial_Museum_in_Shenyang.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ceiling_of_China_Industrial_Museum_in_Shenyang.jpg",
+          "author": "Pauloleong2002",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Cobertura metálica e treliças originais da antiga fundição de Shenyang no Museu da Indústria",
+          "caption_pt": "Infraestrutura fabril preservada (vãos e pontes rolantes) da era industrial pesada do Nordeste.",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Entrada gratuita confirmada (horário até 31/03/2027: ter–dom 09:00–16:30, entrada até 16:00, fechado às segundas); atendimento/registro presencial com passaporte disponível para estrangeiros.",
+        "Tempo estimado via Metrô de Shenyang (Tiexi Industrial Corridor / Weigong North Rd): travel 0.8h ida e volta + waiting 0.25h balcão manual + dur. min 2.0h = 3.05h."
+      ],
+      "sources": [
+        {
+          "title": "Museu da Indústria da China (Tiexi) — gratuidade, horário 09:00–16:00/16:30 e assistência presencial com passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q10873446",
+          "publisher": "cmes.org / Ctrip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.foreign_visitor_access",
+            "visit.reservation_required"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:China Industrial Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:China_Industrial_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-002",
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.0,
+        "waiting": 0.25,
+        "total": 2.75
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 80,
+        "maximum": 80,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo 09:00–16:00 (última entrada 15:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã de terça a sexta em Sujiatun para examinar o acervo ferroviário manchuriano, locomotivas a vapor/diesel e equipamentos de sinalização.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-002-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shenyang_Railway_Museum_Panorama.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Shenyang_Railway_Museum_Panorama.jpg",
+          "author": "Arnie97",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Nave coberta de locomotivas históricas do Museu Ferroviário de Shenyang",
+          "caption_pt": "Coleção preservada no pátio ferroviário de Sujiatun reunindo locomotivas a vapor, diesel e carros-salão.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-002-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Different_Uniforms_of_China_Railway.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Different_Uniforms_of_China_Railway.jpg",
+          "author": "Arnie97",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Uniformes e insígnias históricas ferroviárias em exposição no Museu de Shenyang",
+          "caption_pt": "Evolução institucional e operacional das ferrovias chinesas e do Nordeste ao longo do século XX.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa adulta confirmada em 80 CNY (trens miniatura/simulações opcionais cobrados à parte dentro do parque); venda presencial disponível no guichê com passaporte original.",
+        "Tempo estimado até o distrito de Sujiatun (sul de Shenyang): travel 1.0h ida e volta + waiting 0.25h + dur. min 1.5h = 2.75h."
+      ],
+      "sources": [
+        {
+          "title": "Shenyang Railway Museum — tarifa adulto 80 CNY, horário ter–dom 09:00–16:00 e guichê passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q10912858",
+          "publisher": "Qunar / Trip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Shenyang Railway Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Shenyang_Railway_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-003",
+      "coordinates": {
+        "latitude": 41.832222,
+        "longitude": 123.460361,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 5
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.25,
+        "total": 1.85
+      },
+      "visit": {
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã de terça a sexta após reserva online com passaporte, reservando atenção emocional para a densidade do memorial de 1931.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-003-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg",
+          "author": "陳炬燵",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Monumento monumental em forma de calendário no Museu de 18 de Setembro (dez/2009)",
+          "caption_pt": "Registro de dezembro marcando a entrada histórica do memorial (18 de setembro de 1931).",
+          "season": "Inverno",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q10878634): Museu Histórico de 18 de Setembro em Dadong, Shenyang (não duplicada a imagem LN-003-01 já existente).",
+        "Esforço emocional 5: memorial de guerra, ocupação militar e crimes contra civis em 1931–1945.",
+        "Acesso estrangeiro confirmado ('allowed'): reserva gratuita no WeChat oficial aceita passaporte (exige original na passagem presencial).",
+        "Tempo estimado via Metrô Linha 10/carro em Shenyang Norte: travel 0.6h ida e volta + waiting 0.25h + dur. min 1.0h = 1.85h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q10878634 — 9.18 Historical Museum (Shenyang)",
+          "url": "https://www.wikidata.org/wiki/Q10878634",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Museu de 18 de Setembro — gratuidade, horário 09:00–16:30 e suporte a passaporte na reserva (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q10878634",
+          "publisher": "Bendibao / Trip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.reservation_required"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Mukden Incident Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Mukden_Incident_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-004",
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.3,
+        "total": 2.2
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 50,
+        "maximum": 50,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Chegar na abertura (09:00) em fevereiro para combinar a pé com a Mansão do Marechal Zhang (LN-813/LN-826) no centro histórico de Shenyang.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-004-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dazheng_Hall_070314.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Dazheng_Hall_070314.jpg",
+          "author": "Wilson44691",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Salão Dazheng (Grande Administração) octogonal no Palácio Imperial de Shenyang",
+          "caption_pt": "Pavilhão octogonal de influência manchu-mongol-han construído no início da dinastia Qing em Mukden.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "LN-004-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mukden_Palace_in_Shenyang.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Mukden_Palace_in_Shenyang.jpg",
+          "author": "Ecabal",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada em madeira laqueada do Salão Dazheng no Palácio de Mukden",
+          "caption_pt": "Arquitetura manchu primitiva anterior à tomada de Pequim (1644).",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "LN-004-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shenyang_Imperial_Palace_rooftop's_close-up.JPG",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Shenyang_Imperial_Palace_rooftop%27s_close-up.JPG",
+          "author": "Krastek",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Detalhes de telhado cerâmico vidrado no Palácio Imperial de Shenyang",
+          "caption_pt": "Ornamentação policromada com bordas azuis característica dos edifícios Qing em Shenyang.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-004-05",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E7%80%8B%E9%99%BD%E6%B8%85%E6%95%85%E5%AE%AE_Shengyang_Qing_Palace_-_panoramio.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E7%80%8B%E9%99%BD%E6%B8%85%E6%95%85%E5%AE%AE_Shengyang_Qing_Palace_-_panoramio.jpg",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "license_url": "https://creativecommons.org/licenses/by/3.0",
+          "alt_pt": "Pátios centrais e pavilhões imperiais do Palácio de Mukden",
+          "caption_pt": "Eixo simétrico palaciano no centro antigo de Shenyang.",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Tarifa adulta regular confirmada em 50 CNY (área palaciana principal); NÃO há venda presencial no portão — compra antecipada obrigatória (até 7 dias antes) aceitando passaporte nos canais oficiais ou OTAs autorizadas.",
+        "Nenhuma foto de inverno coberta de neve específica do Palácio de Shenyang localizada no Commons nesta rodada.",
+        "Tempo estimado via Metrô Linha 1 Estação Zhongjie: travel 0.4h ida e volta + waiting 0.3h triagem nominal + dur. min 1.5h = 2.2h."
+      ],
+      "sources": [
+        {
+          "title": "Shenyang Imperial Palace — tarifa 50 CNY, reserva online obrigatória sem guichê e suporte a passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q792760",
+          "publisher": "sypm.org.cn / Baidu / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Mukden Palace",
+          "url": "https://commons.wikimedia.org/wiki/Category:Mukden_Palace",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-005",
+      "coordinates": {
+        "latitude": 41.1211872,
+        "longitude": 122.9818566,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 1.6,
+        "waiting": 0.25,
+        "total": 3.35
+      },
+      "images": [
+        {
+          "id": "LN-005-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_03.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/202512_Ansteel_Museum_03.jpg",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Fachada e área expositiva do Museu da Siderúrgica Ansteel em Anshan (dezembro)",
+          "caption_pt": "Registro de inverno (27/12/2025) na histórica sede siderúrgica que originou a 'Carta de Angang'.",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "LN-005-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_09.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/202512_Ansteel_Museum_09.jpg",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Acervo histórico de produção de aço e alto-forno na Ansteel",
+          "caption_pt": "Documentação técnica da siderurgia pesada construída desde a época de Showa Steel Works e reconstrução pós-1949.",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "LN-005-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_13.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/202512_Ansteel_Museum_13.jpg",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Maquetes industriais e painéis organizacionais no Museu Ansteel",
+          "caption_pt": "Modelos operacionais de processos siderúrgicos e gestão fabril participativa ('Carta de Ansteel').",
+          "season": "Inverno",
+          "verified": true
+        },
+        {
+          "id": "LN-005-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:202512_Ansteel_Museum_18.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/202512_Ansteel_Museum_18.jpg",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Galeria industrial interna do Museu Ansteel em Anshan (dez/2025)",
+          "caption_pt": "Equipamentos históricos e linha cronológica da metalurgia do Nordeste chinês.",
+          "season": "Inverno",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/814509871): 鞍钢集团博物馆 (Museu Ansteel, Tiexi, Anshan; prédio administrativo principal próximo em way/1561960968).",
+        "Esforço cognitivo 5 pela relevância rara na interseção entre engenharia metalúrgica e teoria organizacional industrial ('Carta de Angang' — dois papéis/uma participação/três uniões).",
+        "Tempo estimado a partir de Shenyang em bate-volta de trem rápido (~35 min até Anshan Oeste + táxi): travel 1.6h ida e volta + waiting 0.25h + dur. min 1.5h = 3.35h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 鞍钢集团博物馆 (Ansteel Museum, Anshan)",
+          "url": "https://www.openstreetmap.org/way/814509871",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Ansteel Museum (Dec 2025 series)",
+          "url": "https://commons.wikimedia.org/wiki/Category:Ansteel_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-006",
+      "coordinates": {
+        "latitude": 41.8350402,
+        "longitude": 123.8529869,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.25,
+        "total": 3.25
+      },
+      "visit": {
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã em Fushun após confirmar abertura telefônica prévia (+86 24-52512425), combinando com LN-828 e LN-819.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-006-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+          "author": "Gcycaas",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Locomotiva/carro elétrico histórico 102-4 da ferrovia mineira de Fushun",
+          "caption_pt": "Material rodante preservado da malha elétrica da bacia carbonífera de Fushun (mantida galeria separada de LN-828).",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/1005595926): 抚顺煤矿博物馆 (Museu do Carvão de Fushun, distrito de Wanghua). Mirante da cava oeste próximo em OSM way/637088340 (ver também LN-828).",
+        "Atenção operacional: confirmar funcionamento prévio pelo telefone +86 24-52512425 pois relatos indicam janelas de manutenção esporádicas; estrangeiros compram ingresso (~30 CNY) na bilheteria presencial com passaporte.",
+        "Tempo estimado a partir de Shenyang (~50 min por trecho até Wanghua/Fushun): travel 2.0h ida e volta + waiting 0.25h + dur. min 1.0h = 3.25h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 抚顺煤矿博物馆 (Fushun Coal Mine Museum)",
+          "url": "https://www.openstreetmap.org/way/1005595926",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Museu do Carvão de Fushun — tarifa ~30 CNY, bilheteria com passaporte e telefone +86 24-52512425 (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/1005595926",
+          "publisher": "Trip / Tianqi / OSM",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.foreign_visitor_access",
+            "visit.reservation_required",
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Fushun Coal Mine Museum files",
+          "url": "https://commons.wikimedia.org/wiki/File:Fushun_Coal_Mine_Electric_Car_102-4.jpg",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-007",
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.15,
+        "total": 0.65
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo ~08:30–16:00 (confirmar funcionamento atual do ateliê em Wanghua antes de deslocar)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados)"
+        ],
+        "best_time": "Somente incluir se já estiver em Wanghua (Fushun) visitando o Museu do Carvão (LN-006).",
+        "availability": "unverified"
+      },
+      "notes": [
+        "Coordenadas preservadas como null: confirmou-se que o endereço fica na região de Yaodi / Guchengzi no distrito de Wanghua (Wanghua District, próximo a LN-006), NÃO em Xinfu (node/244079972 descartado) nem no jardim de infância homônimo em Shaanxi.",
+        "Nenhuma fotografia livre inequívoca do Museu de Azeviche e Âmbar de Fushun no Commons nesta rodada (excluídos artefatos de Shaanxi/Reino Unido); images=[].",
+        "Travel=null pela incerteza de abertura e dependência da visita ao polo de Wanghua (LN-006)."
+      ],
+      "sources": [
+        {
+          "title": "Museu de Azeviche e Âmbar de Fushun — localização em Wanghua/Guchengzi Yaodi e horário ~08:30–16:00 (consulta 2026-12-21)",
+          "url": "https://www.openstreetmap.org/way/1005595926",
+          "publisher": "Trip / Ctrip",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.opening_hours",
+            "visit.closed_days",
+            "notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-008",
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 5
+      },
+      "time_hours": {
+        "travel": 2.0,
+        "waiting": 0.25,
+        "total": 3.25
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Inverno (01/nov–31/mar): terça a domingo 09:00–16:00 (última entrada 15:30)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": false,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Chegar pela manhã (09:00–12:00) em Lüshun para unir com cautela ao Forte Dongjiguanshan (LN-814 — conferir acesso estrangeiro neste último).",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-008-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:L%C3%BCshunkouPrison-EntranceGate.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/L%C3%BCshunkouPrison-EntranceGate.jpg",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Portão principal do antigo Complexo Prisional Russo-Japonês de Lüshun",
+          "caption_pt": "Entrada da prisão construída pelo Império Russo em 1902 e ampliada pelo Japão após 1905.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-008-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Constructure_of_Lvshun_Prison.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Constructure_of_Lvshun_Prison.jpg",
+          "author": "unsonique",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Contraste entre a ala cinzenta russa (1902) e a ampliação japonesa em tijolo vermelho",
+          "caption_pt": "Leitura construtiva direta das duas fases arquitetônicas coloniais dentro do complexo carcerário.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-008-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E6%97%85%E9%A0%86%E7%9B%A3%E7%8D%84%E8%88%8A%E5%9D%80%EF%BC%88%E4%B8%AD%EF%BC%89_01.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%E6%97%85%E9%A0%86%E7%9B%A3%E7%8D%84%E8%88%8A%E5%9D%80%EF%BC%88%E4%B8%AD%EF%BC%89_01.jpg",
+          "author": "阴阳权政",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Bloco de celas e oficinas preservadas na Prisão de Lüshun",
+          "caption_pt": "Edificações históricas onde estiveram detidos presos políticos e combatentes anticoloniais da Ásia Oriental.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "LN-008-05",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E7%9E%AD%E6%9C%9B%E4%BA%AD.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E7%9E%AD%E6%9C%9B%E4%BA%AD.jpg",
+          "author": "图样图森破",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Torre de vigilância e muro perimetral da Prisão Russo-Japonesa de Lüshun",
+          "caption_pt": "Elemento de controle panóptico e vigilância penitenciária do início do século XX.",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Entrada gratuita (0 CNY) com horário de inverno verificado: 09:00–16:00 (corte às 15:30, fecha às segundas). Portadores de passaporte estrangeiro NÃO precisam de reserva online prévia: entrada por registro presencial com passaporte original no portão.",
+        "Esforço emocional 5: celas punitivas, câmara de execução e museu de história carcerária/imperialismo.",
+        "Tempo estimado a partir do centro de Dalian (Metrô Linha 12 até Lüshun ~1h por trecho + táxi/ônibus): travel 2.0h ida e volta + waiting 0.25h + dur. min 1.0h = 3.25h."
+      ],
+      "sources": [
+        {
+          "title": "Museu da Antiga Prisão de Lüshun — horário inverno 09:00–16:00, gratuidade e entrada presencial com passaporte sem reserva (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q718499",
+          "publisher": "lnrbxmt.com / Qunar / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Lushun Russo-Japanese Prison Museum",
+          "url": "https://commons.wikimedia.org/wiki/Category:Lushun_Russo-Japanese_Prison_Museum",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-009",
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 1
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.15,
+        "total": 1.75
+      },
+      "visit": {
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã ou tarde de terça a sexta no centro-sul de Dalian (nº 16 Zhongxia Rd, Xigang).",
+        "availability": "unverified"
+      },
+      "notes": [
+        "Coordenadas preservadas como null: confirmou-se endereço oficial no nº 16 da Zhongxia Road (仲夏路16号), Distrito de Xigang, Dalian — descartados falsos positivos do Nominatim (Museu de Jacarandá em Ganjingzi way/888866419 e ponto em Zhongshan node/12525717001).",
+        "Gratuito com opção de agendamento via WeChat oficial / Meituan ou consulta presencial com passaporte; 0 fotos específicas livres na Wikimedia Commons (excluído museu de Baguazhang de Pequim).",
+        "Tempo estimado no núcleo urbano de Dalian (Distrito Xigang): travel 0.6h ida e volta + waiting 0.15h + dur. min 1.0h = 1.75h."
+      ],
+      "sources": [
+        {
+          "title": "Dalian Wushu Culture Museum — endereço nº 16 Zhongxia Rd (Xigang), gratuidade e reserva (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q10912854",
+          "publisher": "dlwswhbwg.com / Baidu",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "visit.reservation_required",
+            "visit.foreign_visitor_access",
+            "notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-010",
+      "effort": {
+        "physical": 3,
+        "cognitive": 4,
+        "emotional": 4
+      },
+      "time_hours": {
+        "travel": 0.5,
+        "waiting": 0.25,
+        "total": 2.25
+      },
+      "cost": {
+        "currency": "CNY",
+        "minimum": 0,
+        "maximum": 0,
+        "verified_at": "2026-12-21"
+      },
+      "visit": {
+        "opening_hours": "Terça a domingo 09:00–16:30 (última entrada 16:00)",
+        "closed_days": [
+          "Segunda-feira (exceto feriados nacionais)"
+        ],
+        "reservation_required": true,
+        "foreign_visitor_access": "allowed",
+        "best_time": "Manhã de terça a sexta em Dandong combinada com a Ponte Quebrada do Rio Yalu (LN-822); apresentar passaporte no Centro de Atendimento caso o WeChat exija ID chinês.",
+        "availability": "unverified"
+      },
+      "images": [
+        {
+          "id": "LN-010-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Memorial_Hall_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+          "author": "红烧腰果",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Novo edifício principal do Memorial da Guerra da Coreia em Dandong",
+          "caption_pt": "Fachada monumental contemporânea sobre o monte Yinghua, acima do centro de Dandong.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "LN-010-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Tower_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Memorial_Tower_to_Resist_U.S._Aggression_and_Aid_Korea.jpg",
+          "author": "红烧腰果",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0",
+          "alt_pt": "Torre memorial da Guerra de Resistência aos EUA e Ajuda à Coreia em Dandong",
+          "caption_pt": "Obelisco comemorativo na esplanada frontal do complexo museológico.",
+          "season": "Verão",
+          "verified": true
+        },
+        {
+          "id": "LN-010-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14228176748).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korean_War_Museum_and_Memorial_of_Dandong_%2814228176748%29.jpg",
+          "author": "Azchael from Maichingen, Germany",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Esculturas e salão memorial do complexo em Dandong",
+          "caption_pt": "Conjunto memorial em honra aos voluntários chineses da Guerra da Coreia (1950–1953) — acervo separado de LN-825.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-010-05",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Korean_War_Museum_and_Memorial_of_Dandong_(14228264190).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Korean_War_Museum_and_Memorial_of_Dandong_%2814228264190%29.jpg",
+          "author": "Azchael from Maichingen, Germany",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "alt_pt": "Equipamentos militares preservados na área externa do Memorial de Dandong",
+          "caption_pt": "Artilharia e blindados expostos na área aberta do parque memorial.",
+          "season": "Primavera",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Entrada gratuita com reserva nominal prévia no WeChat 抗美援朝纪念馆 (visitantes com passaporte contam com assistência presencial no balcão de serviço). Mantida separação estrita de fotos em relação à ficha pareada LN-825.",
+        "Tempo estimado dentro de Dandong (desde a estação ferroviária/centro até o monte Yinghua): travel 0.5h ida e volta + waiting 0.25h + dur. min 1.5h = 2.25h."
+      ],
+      "sources": [
+        {
+          "title": "Memorial da Guerra da Coreia em Dandong — gratuidade, horário ter–dom 09:00–16:30 e auxílio presencial passaporte (consulta 2026-12-21)",
+          "url": "https://www.wikidata.org/wiki/Q6815505",
+          "publisher": "Qunar / Trip / Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "cost",
+            "visit.opening_hours",
+            "visit.closed_days",
+            "visit.reservation_required",
+            "visit.foreign_visitor_access"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Memorial of the War to Resist U.S. Aggression and Aid Korea",
+          "url": "https://commons.wikimedia.org/wiki/Category:Memorial_of_the_War_to_Resist_U.S._Aggression_and_Aid_Korea",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-810",
+      "coordinates": {
+        "latitude": 41.8104986,
+        "longitude": 123.3776495,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.6,
+        "waiting": 0.1,
+        "total": 1.7
+      },
+      "notes": [
+        "Geolocalização (WGS84, OSM node/13470768930): eixo Praça da Cultura Industrial Pesada / Parque Criativo 1905 na Av. Xinghua Norte nº 8, Tiexi (próximo à Saída C da Linha 9 do metrô e via Xinghua North OSM way/67144462).",
+        "Nenhuma fotografia livre dos galpões internos da antiga Fábrica Shenyang Zhongxing / 1905 no Commons (evitado usar fotos apenas da bilheteria do metrô como retrato do parque cultural).",
+        "Tempo estimado via Metrô Linha 9 até Heavy Industries Cultural Square: travel 0.6h ida e volta + waiting 0.1h + dur. min 1.0h = 1.7h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 重型文化广场 / Parque Criativo 1905 (Tiexi, Shenyang)",
+          "url": "https://www.openstreetmap.org/node/13470768930",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-811",
+      "coordinates": {
+        "latitude": 41.3343868,
+        "longitude": 119.5298245,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 3,
+        "cognitive": 5,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": null,
+        "waiting": 0.25,
+        "total": 2.25
+      },
+      "images": [
+        {
+          "id": "LN-811-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Hongshan_Jade_Burial_Objects.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hongshan_Jade_Burial_Objects.jpg",
+          "author": "Gary Lee Todd, Ph.D.",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "alt_pt": "Artefatos funerários em jade da Cultura Hongshan (Museu Provincial de Liaoning)",
+          "caption_pt": "Objetos rituais neolíticos em jade (~3500 a.C.) representativos da tradição de Niuheliang (exibidos na galeria de pré-história em Shenyang; mantidos distintos de LN-824).",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-811-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Neolithic_pottery_pregnant_woman,_Hongshan_Culture,_Liaoning,_1982.JPG",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Neolithic_pottery_pregnant_woman%2C_Hongshan_Culture%2C_Liaoning%2C_1982.JPG",
+          "author": "Prof. Gary Lee Todd",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Estatueta feminina em terracota da Cultura Hongshan escavada em Liaoning (1982)",
+          "caption_pt": "Peça ritual neolítica (~3500 a.C.) associada aos cultos de fertilidade do complexo Hongshan.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "LN-811-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shuiquan_Village,_Songzhangzi_Town,_Lingyuan_(20220824110534).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Shuiquan_Village%2C_Songzhangzi_Town%2C_Lingyuan_%2820220824110534%29.jpg",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Paisagem rural de Lingyuan na aproximação ao Sítio Arqueológico de Niuheliang",
+          "caption_pt": "Relevo ondulado das colinas de Liaoxi entre Chaoyang e Lingyuan onde se distribui o parque arqueológico.",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM way/1035290812 / zhwiki Q7041693): Museu e Parque Arqueológico de Niuheliang (牛河梁遗址博物馆, Jianping/Lingyuan, oeste de Liaoning).",
+        "Travel preservado como null porque o acesso combina trem rápido até Niuheliang/Chaoyang + táxi local em deslocamento intermunicipal extenso. As peças arqueológicas retratadas pertencem a acervos museológicos regionais (sem repetição com LN-824)."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 牛河梁遗址博物馆 (Niuheliang Archaeological Museum)",
+          "url": "https://www.openstreetmap.org/way/1035290812",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikidata Q7041693 — Niuheliang Site",
+          "url": "https://www.wikidata.org/wiki/Q7041693",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "historical_context"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Niuheliang & Hongshan Culture files",
+          "url": "https://commons.wikimedia.org/wiki/Category:Hongshan_culture",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-812",
+      "coordinates": {
+        "latitude": 38.9118874,
+        "longitude": 121.6946276,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 1,
+        "cognitive": 3,
+        "emotional": 2
+      },
+      "time_hours": {
+        "travel": 0.3,
+        "waiting": 0.3,
+        "total": 1.6
+      },
+      "images": [
+        {
+          "id": "LN-812-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dairen_tram.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Dairen_tram.jpg",
+          "author": "Kiselev d",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Bonde histórico de carroceria de madeira da década de 1930 em operação em Dalian",
+          "caption_pt": "Composição clássica DL3000 preservada na Linha 201 operando diariamente entre Xinggong St, Estação de Dalian e Haizhiyun.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "LN-812-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:DL2000_%26_DL7000.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/DL2000_%26_DL7000.jpg",
+          "author": "user:unsonique（本人/myself/moi-même）",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Bonde histórico DL2000 (frente arredondada) cruzando carro moderno DL7000 na Linha 201",
+          "caption_pt": "Convivência singular em Dalian entre veículos históricos preservados e VLT moderno na mesma bitola urbana.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "LN-812-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo.jpg",
+          "author": "Kentaro Iemoto from Tokyo, Japan",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Detalhe frontal de bonde tradicional circulando pelas avenidas de Dalian",
+          "caption_pt": "Herança ferroviária urbana mantida em funcionamento ininterrupto desde 1909.",
+          "season": "Outono",
+          "verified": true
+        },
+        {
+          "id": "LN-812-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo_(1).jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dalian_Tram_-_Flickr_-_Kentaro_Iemoto%40Tokyo_%281%29.jpg",
+          "author": "Kentaro Iemoto from Tokyo, Japan",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "alt_pt": "Bonde tradicional na malha de trilhos centrais de Dalian",
+          "caption_pt": "Transporte urbano autêntico a 1–2 CNY por viagem (carros históricos de madeira intercalados às composições modernas).",
+          "season": "Outono",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, OSM node/7605250410): terminal leste Haizhiyun Park (海之韵公园) da Linha 201; parada oeste principal em Xinggong Street (OSM node/10751370390: 38.916012, 121.583575).",
+        "Tempo estimado no centro de Dalian: travel 0.3h até parada central (Estação Dalian/Praça Minzhu) + waiting 0.3h espera opcional para coincidir com um carro de madeira antigo + dur. min 1.0h = 1.6h."
+      ],
+      "sources": [
+        {
+          "title": "OpenStreetMap — 海之韵公园 (Haizhiyun Park Tram Terminus, Dalian Line 201)",
+          "url": "https://www.openstreetmap.org/node/7605250410",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "OpenStreetMap — 兴工街 (Xinggong Street Terminus, Line 201)",
+          "url": "https://www.openstreetmap.org/node/10751370390",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "notes"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Trams in Dalian",
+          "url": "https://commons.wikimedia.org/wiki/Category:Trams_in_Dalian",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "LN-813",
+      "coordinates": {
+        "latitude": 41.7926,
+        "longitude": 123.45187,
+        "system": "WGS84"
+      },
+      "effort": {
+        "physical": 2,
+        "cognitive": 4,
+        "emotional": 3
+      },
+      "time_hours": {
+        "travel": 0.4,
+        "waiting": 0.25,
+        "total": 2.65
+      },
+      "images": [
+        {
+          "id": "LN-813-01",
+          "type": "cover",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C.jpg",
+          "author": "阴阳权政",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Fachada principal da Mansão do Marechal Zhang (Zhang Xueliang) em Shenyang",
+          "caption_pt": "Quartel-general e residência da camarilha de Fengtian (Zhang Zuolin e Zhang Xueliang) ao sul do Palácio Imperial.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-813-02",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E6%AD%A3%E5%8E%852019.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E6%AD%A3%E5%8E%852019.jpg",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Pátio tradicional em tijolo e salão formal chinês da Mansão Zhang",
+          "caption_pt": "Ala tradicional de três pátios de onde foram conduzidas decisões políticas centrais da Manchúria entre 1916 e 1931.",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-813-03",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2019.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2019.jpg",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "alt_pt": "Edifício Grande Azul (Daqinglou) em estilo eclético na Mansão Zhang",
+          "caption_pt": "Prédio administrativo central onde ocorreu o episódio histórico envolvendo Yang Yuting e Chang Yinhuai (acervo mantido distinto de LN-826).",
+          "season": "Primavera",
+          "verified": true
+        },
+        {
+          "id": "LN-813-04",
+          "type": "gallery",
+          "local_path": null,
+          "source_url": "https://commons.wikimedia.org/wiki/File:The_Frontier_Bank.jpg",
+          "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/The_Frontier_Bank.jpg",
+          "author": "阴阳权政",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "alt_pt": "Antigo Banco da Fronteira (Frontier Bank), sede do Museu Financeiro de Shenyang",
+          "caption_pt": "Banco privado dos Zhang em 1930 preservado com cofres, balcões e exposição numismática incluído no bilhete combinado de 48 CNY.",
+          "season": "Verão",
+          "verified": true
+        }
+      ],
+      "notes": [
+        "Geolocalização (WGS84, Wikidata Q11138922 / OSM way/89705199): Mansão do Marechal Zhang (张学良旧居 / 大帅府) em Shenhe, Shenyang. Ficha pareada com LN-826 (mantendo galerias fotográficas 100% separadas).",
+        "Tempo estimado via Metrô Linha 1 Estação Huaiyuanmen/Zhongjie: travel 0.4h ida e volta + waiting 0.25h + dur. min 2.0h = 2.65h."
+      ],
+      "sources": [
+        {
+          "title": "Wikidata Q11138922 — Marshal Zhang's Mansion",
+          "url": "https://www.wikidata.org/wiki/Q11138922",
+          "publisher": "Wikidata",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates",
+            "historical_context"
+          ]
+        },
+        {
+          "title": "OpenStreetMap — 张氏帅府 (way/89705199)",
+          "url": "https://www.openstreetmap.org/way/89705199",
+          "publisher": "OpenStreetMap",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "coordinates"
+          ]
+        },
+        {
+          "title": "Wikimedia Commons — Category:Marshal Zhang's Mansion",
+          "url": "https://commons.wikimedia.org/wiki/Category:Marshal_Zhang%27s_Mansion",
+          "publisher": "Wikimedia Commons",
+          "source_type": "reference",
+          "accessed_at": "2026-12-21",
+          "supports": [
+            "images"
+          ]
+        }
+      ]
+    }
+  ]
+}

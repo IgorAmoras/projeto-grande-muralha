@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 44.3901045,
+    "longitude": 131.1498638,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,8 +47,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 1.25
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-820-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suifenhe_Railway_Great_White_House.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Suifenhe_Railway_Great_White_House.jpg",
+      "author": "Baycrest",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Antigo edifício ferroviário russo ('Grande Casa Branca') em Suifenhe",
+      "caption_pt": "Edifício ferroviário histórico de 1902 na fronteira sino-russa da antiga Estrada de Ferro Oriental Chinesa em Suifenhe.",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-820-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%D0%9A%D0%92%D0%96%D0%94.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%D0%9F%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%B8_%D0%9A%D0%92%D0%96%D0%94.jpg",
+      "author": "Gcycaas",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão Memorial da Estrada de Ferro Oriental Chinesa em Suifenhe",
+      "caption_pt": "Antiga sala de espera de 1902 que hoje abriga o Museu Memorial da Estrada de Ferro Oriental Chinesa (中东铁路记忆馆).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-820-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Suifenhe_railway_station_1.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Old_Suifenhe_railway_station_1.jpg",
+      "author": "Prcshaw",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada histórica da antiga estação ferroviária de Suifenhe",
+      "caption_pt": "Conjunto arquitetônico ferroviário de 1902 próximo à fronteira com Pogranichny (Rússia).",
+      "season": "Verão",
+      "verified": true
+    },
+    {
+      "id": "HL-820-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Suifenhe_railway_station_2.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Old_Suifenhe_railway_station_2.jpg",
+      "author": "Prcshaw",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe da fachada da antiga estação fronteiriça de Suifenhe",
+      "caption_pt": "Alvenaria e aberturas em estilo russo da estação histórica de Suifenhe (antiga Pogranichnaya).",
+      "season": "Verão",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,12 +152,45 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 中东铁路记忆馆 (Suifenhe Chinese Eastern Railway Memory Museum)",
+      "url": "https://www.openstreetmap.org/node/11252078751",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q11607000 — Suifenhe Railway Station",
+      "url": "https://www.wikidata.org/wiki/Q11607000",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Suifenhe Railway Station",
+      "url": "https://commons.wikimedia.org/wiki/Category:Suifenhe_Railway_Station",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte na fronteira/estação de Suifenhe."
+    "Campanha I Manchúria Histórica e Política (G3-B003). Portar passaporte na fronteira/estação de Suifenhe.",
+    "Geolocalização (WGS84, OSM node/11252078751): edifício histórico do 中东铁路记忆馆 (antiga sala de espera de 1902 em Huayuan Rd, Suifenhe). A estação ferroviária contemporânea principal fica a ~1,9 km NW (Wikidata Q11607000: 44.404167, 131.129167).",
+    "Rejeitada imagem File:Suifenhe Railway Station 01.jpg (baixa resolução 640x480 e sem URL explícita de licença).",
+    "Tempo estimado sem travel (null pois depende da chegada regional em Suifenhe; waiting 0.25h entrada/controle; total 1.25h com base na duração mínima 1.0h)."
   ],
   "active": true
 }

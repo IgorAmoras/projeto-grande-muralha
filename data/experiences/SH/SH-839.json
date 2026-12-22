@@ -35,8 +35,8 @@
     "Ilha Changxing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.3562226,
+    "longitude": 121.7494996,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,9 +45,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.6,
+    "waiting": 0.4,
+    "total": 6.0
   },
   "cost": {
     "currency": "CNY",
@@ -70,9 +70,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,9 @@
     "seasonal_value": null
   },
   "notes": [
-    "ATENÇÃO OPERACIONAL: a visitação individual avulsa na portaria NÃO é permitida e não há venda direta de ingressos ao público comum; grupos autorizados de turismo industrial (~200–300 CNY) costumam exigir verificação de nacionalidade chinesa ou autorização especial de defesa/empresa."
+    "ATENÇÃO OPERACIONAL: a visitação individual avulsa na portaria NÃO é permitida e não há venda direta de ingressos ao público comum; grupos autorizados de turismo industrial (~200–300 CNY) costumam exigir verificação de nacionalidade chinesa ou autorização especial de defesa/empresa.",
+    "Base naval e industrial ativa de alta segurança na Ilha Changxing: NÃO admite visitantes estrangeiros avulsos; ingresso apenas em excursões/delegações industriais pré-autorizadas com envio antecipado de passaporte e proibição de fotografia fora de pontos liberados. Sem fotos disponíveis no Commons para a sede de Changxing.",
+    "Tempo estimado (time_hours): travel=2.6h (ida e volta até Ilha Changxing via túnel do Yangtze); waiting=0.4h (triagem militar/industrial); total=6.0h sobre recommended=3h."
   ],
   "images": [],
   "sources": [
@@ -95,6 +97,26 @@
         "foreign_visitor_access",
         "reservation_required",
         "cost"
+      ]
+    },
+    {
+      "title": "Jiangnan Shipyard Exhibition Hall — OpenStreetMap Way 145733433",
+      "url": "https://www.openstreetmap.org/way/145733433",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jiangnan Shipyard Museum (Q11133909) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11133909",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
       ]
     }
   ],

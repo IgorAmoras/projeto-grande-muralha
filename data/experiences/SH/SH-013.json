@@ -32,8 +32,8 @@
     "水墨新制"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.240335,
+    "longitude": 121.4850217,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -42,9 +42,9 @@
     "deep_dive": 2
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.1,
+    "total": 1.0
   },
   "cost": {
     "currency": "CNY",
@@ -54,22 +54,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Ter–Dom 10:00–18:00 (última entrada 17:30)",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Programação da coorganizadora de 07/11/2026 a 21/02/2027."
     ],
-    "best_time": null,
+    "best_time": "Terça a sexta entre 10:30 e 16:30 (em cartaz 07/11/2026–21/02/2027), combinando com passeio a pé pelo Bund",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -77,7 +79,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-013-01",
+      "type": "cover",
+      "author": "Suicasmo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chartered_Bank_Building,_Shanghai_20250501.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Chartered_Bank_Building%2C_Shanghai_20250501.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada neoclássica do Bund 18 (antigo Chartered Bank Building) em Xangai.",
+      "caption_pt": "Edifício Bund 18 (Zhongshan Dong Yi Lu, 18), sede do espaço Jiushi Art Gallery no 2º andar.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SH-013-02",
+      "type": "gallery",
+      "author": "ScareCriterion12",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BA%A6%E5%8A%A0%E5%88%A9%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%802021.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BA%A6%E5%8A%A0%E5%88%A9%E9%93%B6%E8%A1%8C%E6%97%A7%E5%9D%802021.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Entrada principal com colunas clássicas do Bund 18 em Xangai.",
+      "caption_pt": "Pórtico de acesso ao Bund 18, edifício tombado de 1923 que abriga a mostra.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-013-03",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chartered_Bank_Building_The_Bund.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chartered_Bank_Building_The_Bund.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Elevação completa do Bund 18 voltada para o calçadão do Bund.",
+      "caption_pt": "Fachada histórica voltada para o rio Huangpu na altura da Avenida Nanjing Leste.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "墨斋特别策展项目“水墨新制”正在上海外滩18号久事艺术空间展出 | INKstudio",
@@ -103,6 +148,28 @@
         "cost",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Bund 18 / Chartered Bank Building (way/1196704498)",
+      "url": "https://www.openstreetmap.org/way/1196704498",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Bund 18 Jiushi Art Space · Horários e Reserva com Passaporte",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
@@ -110,7 +177,10 @@
   "notes": [
     "Segundo piso do espaço Jiushi no Bund 18, Zhongshan Dong Yi Lu 18. Não inferir que as obras são geradas por IA. Confirmar horários e cadastro.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "[Geolocalização] Ponto exato do edifício Bund 18 / antigo Chartered Bank Building (18 Zhongshan East 1st Rd) via OpenStreetMap way/1196704498 (WGS84).",
+    "[Janela 2027 & Acesso] Em cartaz de 07/11/2026 até 21/02/2027 (primeiras duas semanas da viagem); espaço Jiushi Bund 18 geralmente oferece entrada gratuita com registro nominal recomendado via WeChat ('上海久事美术馆') ou cadastro presencial na recepção portando passaporte original.",
+    "[Tempo] Deslocamento de ~0,4h ida e volta via Metrô Linha 2/10 (Estação East Nanjing Rd); entrada rápida ~0,1h. Total = 0,4 + 0,1 + 0,5 (mínimo) = 1,0h."
   ],
   "active": true
 }

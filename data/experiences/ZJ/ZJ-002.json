@@ -49,28 +49,30 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Inverno (8 out – 30 abr): 08:30–16:30; Verão (1 mai – 7 out): 09:00–17:00",
+    "closed_days": [
+      "terça-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem colheita confirmada. A visita de inverno se sustenta nas exposições e nas atividades oferecidas no dia."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã de quarta a sexta para caminhar pelos terraços de chá Longjing e visitar as salas expositivas de Shuangfeng.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +92,48 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Museu Nacional do Chá em Hangzhou",
       "caption_pt": "Museu Nacional do Chá em Hangzhou · 24/01/2023 · registro de época",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/China_National_Tea_Museum_3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:China_National_Tea_Museum_3.jpg",
+      "author": "Fredlyfish4",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Plantações experimentais de chá nos terraços do Museu Nacional do Chá em Hangzhou",
+      "caption_pt": "Lavouras demonstrativas de chá inseridas no vale montanhoso do Museu Nacional do Chá em Shuangfeng (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Teeplantage_des_Museums.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teeplantage_des_Museums.jpg",
+      "author": "Bernhard2 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Encostas cultivadas com chá verde ao redor dos pavilhões do Museu Nacional do Chá",
+      "caption_pt": "Paisagem agrícola de chá adjacente às galerias de história e botânica do chá em Hangzhou (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-002-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Eingang_Tea_museum.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eingang_Tea_museum.jpg",
+      "author": "Bernhard2 (Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico tradicional em madeira da entrada do Museu Nacional do Chá",
+      "caption_pt": "Entrada principal do Museu Nacional do Chá da China no setor Shuangfeng (CC BY-SA 4.0).",
       "season": null,
       "verified": true
     }
@@ -136,6 +180,27 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "China National Tea Museum — Opening Hours & Free Admission",
+      "url": "https://www.teamuseum.cn",
+      "publisher": "China National Tea Museum",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "cost"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

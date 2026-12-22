@@ -36,8 +36,8 @@
     "Huaiyang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.394304,
+    "longitude": 119.412928,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fins de semana e Festival da Primavera têm filas intensas — chegar antes das 07h30 em dia útil."
     ],
     "best_time": "Terça a sexta-feira às 07h00.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-815-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Fu_Chun_Tea_House_buns.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fu_Chun_Tea_House_buns.JPG",
+      "author": "Gisling",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Trio clássico de pães ao vapor do chá matinal de Yangzhou (sanding bao, bolo mil-folhas e shaomai esmeralda)",
+      "caption_pt": "Seleção icônica do ritual matinal Huaiyang registrada na clássica casa de chá coirmã Fuchun em Yangzhou (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-815-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Braised_Shredded_Chicken_with_Ham_and_Dried_Tofu_2011-04.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Braised_Shredded_Chicken_with_Ham_and_Dried_Tofu_2011-04.JPG",
+      "author": "猫猫的日记本",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Tofu seco fatiado fino ao caldo de galinha e presunto (da zhu gansi) da escola Huaiyang",
+      "caption_pt": "Prato técnico clássico da cozinha Huaiyang exigindo cortes milimétricos exibido no Museu Huaiyang de Yangzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-815-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%E6%89%AC%E5%B7%9E%E5%AF%8C%E6%98%A5%E8%8C%B6%E7%A4%BE%E6%B1%A4%E5%8C%85.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:扬州富春茶社汤包.JPG",
+      "author": "Gisling",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Baozi de caldo quente servido com canudo em casa de chá tradicional de Yangzhou",
+      "caption_pt": "Xiehuang tangbao característico da tradição matinal dos antigos negociantes de sal de Yangzhou (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ctrip.com/",
@@ -94,13 +137,45 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "Wikidata Q8051051 — Yechun (Yangzhou)",
+      "url": "https://www.wikidata.org/wiki/Q8051051",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · 趣园茶社 Quyuan Teahouse (way/1332620575)",
+      "url": "https://www.openstreetmap.org/way/1332620575",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "notes"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Combina na mesma estadia em Yangzhou com o Museu do Grande Canal da China (JS-008).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada principal ancorada na clássica Casa de Chá Yechun (32.394304, 119.412928); a Quyuan Teahouse situa-se em 32.4104059, 119.4215608 (way/1332620575)."
   ],
   "active": true
 }

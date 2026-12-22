@@ -36,8 +36,8 @@
     "arquitetura"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.10551,
+    "longitude": 117.78944,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
       "Segunda-feira (exceto feriados nacionais)"
     ],
@@ -68,14 +68,14 @@
     "seasonality": [
       "Fevereiro em Binhai apresenta vento costeiro cortante do lado externo (~-3 °C) com interior vasto e bem aquecido."
     ],
-    "best_time": "Manhã inteira em dia útil (09:30–14:00) seguida à tarde pela Biblioteca de Binhai",
-    "availability": "unverified",
+    "best_time": "Manhã de dia útil para observar os volumes arquitetônicos em balanço projetando-se sobre a baía de Bohai e percorrer as galerias oceânicas",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "TJ-817-01",
+      "type": "cover",
+      "author": "Amazingloong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_20211002.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/National_Maritime_Museum_of_China_20211002.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada brutalista em balanço do Museu Marítimo Nacional da China sobre o mar em Binhai",
+      "caption_pt": "Quatro corpos monumentais em consola voltados à baía de Bohai em Tianjin",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "TJ-817-02",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/National_Maritime_Museum_of_China_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Saguão de entrada amplo e estruturas metálicas aparentes em Binhai",
+      "caption_pt": "Espaço de acolhimento sob a cobertura de grande vão do edifício",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-817-03",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/National_Maritime_Museum_of_China_2.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Galeria de circulação interna com vistas para o espelho marinho",
+      "caption_pt": "Eixo longitudinal de visitação ligando os pavilhões temáticos",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-817-04",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_13.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/National_Maritime_Museum_of_China_13.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Setor de engenharia naval contemporânea e exploração submarina",
+      "caption_pt": "Instrumentos e modelos tecnológicos em grande escala nas alas modernas",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "TJ-817-05",
+      "type": "gallery",
+      "author": "H2v5o68z",
+      "source_url": "https://commons.wikimedia.org/wiki/File:National_Maritime_Museum_of_China_14.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/National_Maritime_Museum_of_China_14.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pavilhão de oceanografia moderna e tecnologia marítima",
+      "caption_pt": "Sala dedicada à pesquisa costeira e sistemas oceânicos",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -96,12 +167,23 @@
         "cost",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q10926046 — National Maritime Museum of China",
+      "url": "https://www.wikidata.org/wiki/Q10926046",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Museus Especializados & Arquitetura (G3-B028). Banhai fica a ~1h de Tianjin centro pelo metrô/trem regional; confirmar apoio a passaporte na reserva via WeChat."
+    "Campanha Museus Especializados & Arquitetura (G3-B028). Banhai fica a ~1h de Tianjin centro pelo metrô/trem regional; confirmar apoio a passaporte na reserva via WeChat.",
+    "Coordenada WGS84: Wikidata Q10926046 (Museu Marítimo Nacional da China). Conjunto fotográfico 100% distinto da ficha TJ-002."
   ],
   "active": true
 }

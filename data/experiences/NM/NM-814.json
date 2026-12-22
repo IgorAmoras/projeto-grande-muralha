@@ -36,8 +36,8 @@
     "Grande Khingan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 47.120858,
+    "longitude": 120.3879963,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,22 +58,22 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Temporada de inverno aberta diariamente (nov–abr); checar acesso a pontos elevados de neve profunda",
+    "opening_hours": "Inverno: 08:30–16:30 (ônibus internos e trilhas sujeitos a nevascas severas; confirmar condições viárias em Arxan antes de partir)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): auge absoluto do contraste nevoeiro-térmico/sincelo e bosques nevados; alguns mirantes altos de cratera podem fechar se houver acúmulo extremo de neve."
     ],
-    "best_time": "Amanhecer (06:30–08:30) à beira do Rio Sem Gelo durante a evaporação máxima no frio",
-    "availability": "unverified",
+    "best_time": "Manhã muito fria (-25 °C) ao longo do trecho geotérmico do 'Rio Sem Gelo' para observar névoa térmica densa e geada nas árvores",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-814-01",
+      "type": "cover",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1%E5%A4%A9%E6%B1%A0_%E5%85%A8%E6%99%AF.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%A4%A9%E6%B1%A0_%E5%85%A8%E6%99%AF.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama da caldeira vulcânica Lago Tianchi no Parque Florestal de Arxan",
+      "caption_pt": "Cratera vulcânica no geoparque de Arxan, Grande Khingan, Mongólia Interior",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-814-02",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1_%E7%8E%AB%E7%91%B0%E5%B3%B0_(5).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%E9%98%BF%E5%B0%94%E5%B1%B1_%E7%8E%AB%E7%91%B0%E5%B3%B0_%285%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Formações vulcânicas avermelhadas no setor Rose Peak de Arxan",
+      "caption_pt": "Afloramentos de rocha vulcânica erodida próximos à cidade termal de Arxan",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-814-03",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%BA%94%E9%87%8C%E6%B3%89.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%E9%98%BF%E5%B0%94%E5%B1%B1_%E4%BA%94%E9%87%8C%E6%B3%89.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Nascente de água mineral fria Wuliquan em Arxan",
+      "caption_pt": "Fonte termomineral de origem vulcânica no extremo nordeste da Mongólia Interior",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-814-04",
+      "type": "gallery",
+      "author": "維基小霸王",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/%E9%98%BF%E5%B0%94%E5%B1%B1_%E5%B8%82%E5%8C%BA_%E6%B2%B3%E6%B5%81_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Curso d'água de Arxan alimentado por fontes termais no vale",
+      "caption_pt": "Leito fluvial na bacia vulcânica de Arxan (base para observar trechos descongelados no inverno)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "NM-814-05",
+      "type": "gallery",
+      "author": "S7w4j9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arxan_railway_station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Arxan_railway_station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pequena estação ferroviária histórica de Arxan",
+      "caption_pt": "Estação de madeira e alvenaria construída em 1937 que dá acesso ao polo turístico de Arxan",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.people.com.cn/",
@@ -94,12 +165,24 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 阿尔山国家森林公园",
+      "url": "https://www.openstreetmap.org/relation/21238480",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010) + extensão Manchúria/Khingan. Tarifa de baixa temporada ~140 CNY (mais ~105 CNY ônibus interno quando aplicável; rio aberto gratuito fora de portaria principal)."
+    "Campanha XI Paisagens Extraterrestres (G3-B010) + extensão Manchúria/Khingan. Tarifa de baixa temporada ~140 CNY (mais ~105 CNY ônibus interno quando aplicável; rio aberto gratuito fora de portaria principal).",
+    "Coordenada WGS84: relation OSM 21238480 (阿尔山国家森林公园). Rejeitadas 5 fotografias homônimas da 'Capela de Arxan' em Mesía (Espanha).",
+    "Inverno pode oferecer tarifas reduzidas (~130–140 CNY com ônibus interno, chegando a ~245 CNY na alta temporada); confirmar funcionamento dos ônibus internos após nevascas."
   ],
   "active": true
 }

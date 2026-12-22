@@ -35,8 +35,8 @@
     "harbin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7855132,
+    "longitude": 126.6435066,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -45,32 +45,32 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.0,
+    "total": 1.25
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Ruas históricas abertas 24h; comércios, pátios restaurados e casas de chá costumam operar ~09:00–21:00.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Fim de tarde de inverno até o acendimento das lanternas para percorrer a Rua Jingyu e os pátios sem pressa.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -78,7 +78,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-006-01",
+      "type": "cover",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chinese_Baroque_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachadas restauradas do bairro Barroco Chinês em Daowai com relevos ocidentais e simbologia chinesa",
+      "caption_pt": "Conjunto arquitetônico sino-ocidental de Daowai datado do início do século XX.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-006-02",
+      "type": "gallery",
+      "author": "Mmuayy13",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_Street_Harbin.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Chinese_Baroque_Street_Harbin.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Rua do Barroco Chinês decorada com lanternas vermelhas e neve em janeiro de 2025",
+      "caption_pt": "Atmosfera de inverno (janeiro) no quarteirão Barroco Chinês com neve e lanternas.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HL-006-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chinese_Baroque_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe de frontão barroco adornado com ornamentos florais e auspiciosos chineses em Daowai",
+      "caption_pt": "Hibridismo ornamental combinando estuque barroco na fachada de rua e pátios siheyuan internos.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-006-04",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_6.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Chinese_Baroque_6.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Eixo comercial restaurado em Daowai com arcadas e fachadas de tijolo aparente",
+      "caption_pt": "Alinhamento histórico de antigas casas comerciais chinesas em Fujiadian / Daowai.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HL-006-05",
+      "type": "gallery",
+      "author": "JacobLyu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bank_of_Communications_Harbin_Branch_20260418.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bank_of_Communications_Harbin_Branch_20260418.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Antiga filial do Banco das Comunicações no perímetro histórico de Daowai",
+      "caption_pt": "Edifício histórico do Bank of Communications integrando o corredor arquitetônico de Daowai.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "中国最大“中华巴洛克”建筑群再现恢宏-黑龙江省人民政府",
@@ -112,13 +183,36 @@
       "supports": [
         "description"
       ]
+    },
+    {
+      "title": "OpenStreetMap — Jingyu Street, Chinese Baroque Block (way/263490210)",
+      "url": "https://www.openstreetmap.org/way/263490210",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Chinese Baroque",
+      "url": "https://commons.wikimedia.org/wiki/Category:Chinese_Baroque",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Respeitar limites residenciais e pedir autorização para fotografar pessoas. Confirmar antes quais pátios estão abertos e se haverá iluminação noturna.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "Coordenadas WGS84 (45.7855132, 126.6435066 · OSM way/263490210) marcam a Rua Jingyu no Bairro Histórico do Barroco Chinês em Daowai, Harbin (com acesso direto pelo Metrô Linha 3 estação 中华巴洛克街区站).",
+    "Passeio urbano em via pública gratuita e sem necessidade de reserva; pátios privados e restaurantes individuais funcionam comercialmente.",
+    "time_hours: estimativa editorial considerando ~0.5h de metrô em Harbin + 0.0h de fila nas ruas + 0.75h mínimo de percurso (total >= 1.25h)."
   ],
   "active": true
 }

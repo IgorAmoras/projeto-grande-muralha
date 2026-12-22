@@ -33,8 +33,8 @@
     "changchun"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.8672895,
+    "longitude": 125.2925904,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -49,26 +49,26 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 2,
+    "maximum": 118,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Linha regular G54: diariamente ~05:05–21:30; Trem Cultural Retrô (文旅专列): saídas temáticas programadas (~1h circuito Changying ↔ Xi'an Rd)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Fim de tarde ou dia útil fora do pico para fotografar o trecho arborizado da Rua Nanyang / Hongqi; confirmar horários da saída retrô separadamente",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -76,7 +76,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-004-01",
+      "type": "cover",
+      "author": "Belinsky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trams_in_Changchun_900_series_(3).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Trams_in_Changchun_900_series_%283%29.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Bonde elétrico série 900 da linha histórica de Changchun no terminal Gongnong Dalu",
+      "caption_pt": "Carro motor 903 no terminal da Rua Gongnong atendendo o eixo tradicional da Linha 54",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-004-02",
+      "type": "gallery",
+      "author": "Belinsky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trams_in_Changchun_900_series_(2).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Trams_in_Changchun_900_series_%282%29.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Interior histórico do bonde série 900 em Changchun",
+      "caption_pt": "Salão interno e bancos longitudinais de madeira/metal do bonde tradicional de Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-004-03",
+      "type": "gallery",
+      "author": "Belinsky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trams_in_Changchun_900_series_(4).JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Trams_in_Changchun_900_series_%284%29.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Detalhe da placa numérica 903 na carroceria do bonde",
+      "caption_pt": "Numeração e pintura clássica da frota histórica de bondes de Changchun",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-004-04",
+      "type": "gallery",
+      "author": "16KEANO",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SY-YG16.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/SY-YG16.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Composição da série 900 em operação urbana em Changchun",
+      "caption_pt": "Bonde urbano circulando no corredor arborizado da Rua Hongqi no inverno (dezembro de 2012)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-004-05",
+      "type": "gallery",
+      "author": "wanghongliu",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E6%98%A5%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6_Changchun_tram_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E9%95%BF%E6%98%A5%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6_Changchun_tram_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Bonde tradicional de Changchun circulando sob trilhos arborizados",
+      "caption_pt": "Bonde clássico de Changchun no trecho histórico da Rua Hongqi",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "长春市54路有轨电车文旅专列开行",
@@ -120,13 +191,35 @@
       "supports": [
         "why_visit"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Rua Hongqi (corredor Linha 54), Changchun",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%BA%A2%E6%97%97%E8%A1%97%20%E9%95%BF%E6%98%A5&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Operação Linha 54 e Trem Cultural — Consolidação 2026",
+      "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E6%98%A5%E6%9C%89%E8%BD%A8%E7%94%B5%E8%BD%A6",
+      "publisher": "Wikipedia / Portal de Transporte",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "A operação especial usava o miniprograma WeChat 54路文化专列 para compra e seleção de assentos. Conferir horários, idioma da narração, aceitação de passaporte e composição disponível. Serviço comum e edição turística têm condições diferentes.",
-    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar."
+    "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 representativa do corredor Hongqi St / terminal da Linha 54 (OSM node/3026992552). Tarifa regular G54 = 2 CNY sem reserva; bonde turístico retrô ('54路文化专列') custa ~88–118 CNY e exige reserva via WeChat (acesso de passaporte ao mini-programa temático não confirmado)."
   ],
   "active": true
 }

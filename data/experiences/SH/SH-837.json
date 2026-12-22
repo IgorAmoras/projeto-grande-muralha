@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2090222,
+    "longitude": 121.4578501,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.0,
+    "total": 3.1
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-837-img-01",
+      "type": "cover",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Lane_of_Cit%C3%A9_Bourgogne.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Main_Lane_of_Cit%C3%A9_Bourgogne.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Travessa principal de tijolos residenciais Shikumen em Bugaoli (Cité Bourgogne)",
+      "caption_pt": "Eixo residencial tradicional de Bugaoli (1930) no inverno de janeiro (2014).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-837-img-02",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Shikumen_Door_in_Cit%C3%A9_Bourgogne.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/A_Shikumen_Door_in_Cit%C3%A9_Bourgogne.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portal emoldurado em pedra (Shikumen) com madeira envernizada em Bugaoli",
+      "caption_pt": "Detalhe tipológico de portal em pedra (Shikumen) na Rua Jianguo Oeste.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-837-img-03",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Gateway_of_JianyeLi.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Main_Gateway_of_JianyeLi.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pórtico principal restaurado do conjunto Shikumen de Jianyeli em Xuhui",
+      "caption_pt": "Arco de entrada de Jianyeli (1930–1938), restaurado em contraste com Xintiandi comercial.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-837-img-04",
+      "type": "gallery",
+      "author": "Livelikerw",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gable_of_a_Buling_in_Jianye_Li.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gable_of_a_Buling_in_Jianye_Li.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Empena escalonada de tijolos (Matouqiang) em fileira Shikumen de Jianyeli",
+      "caption_pt": "Parede corta-fogo tradicional de Jiangnan incorporada às vilas Shikumen em Xuhui.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Cit%C3%A9_Bourgogne",
@@ -94,12 +151,34 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Bugaoli / Cité Bourgogne — OpenStreetMap Way 488963050",
+      "url": "https://www.openstreetmap.org/way/488963050",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jianyeli — OpenStreetMap Way 493698006",
+      "url": "https://www.openstreetmap.org/way/493698006",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-040 promovido em G2-B40."
+    "Candidato D-G2-040 promovido em G2-B40.",
+    "Coordenada principal em Bugaoli / Cité Bourgogne (way/488963050: 31.209022, 121.457850; conjunto Jianyeli a ~1 km a oeste em way/493698006: 31.205608, 121.447203). Bugaoli é bairro residencial vivo — respeitar privacidade de moradores ao fotografar.",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 9 Dapuqiao/Jiashan Rd); waiting=0.0h; total=3.1h sobre recommended=2.5h."
   ],
   "active": true
 }

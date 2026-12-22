@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 140,
+    "maximum": 140,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Inverno (1 nov – 31 mar): diariamente 08:00–17:00 (última entrada Templo e Mansão 16:30; Floresta/Cemitério de Confúcio 17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Começar às 08:00 pelo Templo de Confúcio (especialmente o Salão Dacheng e pavilhão de estelas), seguir para a Mansão Kong e concluir na Floresta de Confúcio antes das 16:30",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -91,6 +91,62 @@
       "alt_pt": "Salão Dacheng no templo de Confúcio, Qufu",
       "caption_pt": "Salão Dacheng no templo de Confúcio, Qufu · 10/2008",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-007-02",
+      "type": "gallery",
+      "author": "三猎",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%AD%94%E5%BA%99_%E5%AD%94%E6%9E%97_%E5%AD%94%E5%BA%9C.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/%E5%AD%94%E5%BA%99_%E5%AD%94%E6%9E%97_%E5%AD%94%E5%BA%9C.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico imperial e alamedas centrais do complexo Sanko (Templo, Mansão e Floresta de Confúcio) em março de 2017",
+      "caption_pt": "Registro exato do início de março mostrando ciprestes seculares e arquitetura ritual Ming–Qing em Qufu",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "SD-007-03",
+      "type": "gallery",
+      "author": "Kyle Magnuson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_(5)_(17220440421).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_%285%29_%2817220440421%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Eixo sucessivo de portais cerimoniais e estelas no Templo de Confúcio em Qufu",
+      "caption_pt": "Conjunto palaciano em escala imperial dedicado ao filósofo Confúcio desde a dinastia Han",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-007-04",
+      "type": "gallery",
+      "author": "Kyle Magnuson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_(6)_(16600804883).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_%286%29_%2816600804883%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pavilhão Kuiwenge (biblioteca imperial Ming) e pátio das estelas no Templo de Confúcio",
+      "caption_pt": "Estrutura monumental em madeira abrigando editais de imperadores Song a Qing",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SD-007-05",
+      "type": "gallery",
+      "author": "Kyle Magnuson",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_(14)_(17033232678).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Temple_and_Cemetery_of_Confucius_and_the_Kong_Family_Mansion_in_Qufu_%2814%29_%2817033232678%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Túmulos históricos e ciprestes centenários na Floresta de Confúcio (Konglin)",
+      "caption_pt": "Necrópole familiar contínua da linhagem Kong por mais de 2.400 anos ao norte de Qufu",
+      "season": "summer",
       "verified": true
     }
   ],
@@ -145,6 +201,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Shandong Gov — Qufu Sankong winter schedule & 140 CNY combined ticket",
+      "url": "https://www.shandong.gov.cn/",
+      "publisher": "Shandong Provincial Gov / Qunar",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -152,7 +219,8 @@
   "notes": [
     "O marcador identifica o templo. Conferir entradas, deslocamento ao cemitério, combinações de bilhetes e últimas admissões de cada setor.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência do templo. Confirmar a entrada separadamente."
+    "Referência do templo. Confirmar a entrada separadamente.",
+    "Bilhete combinado oficial 'Sankong' (Templo + Mansão + Floresta): 140 CNY (válido por 7 dias, 1 acesso por sítio; avulsos: Templo 80, Mansão 60, Floresta 10 CNY)."
   ],
   "active": true
 }

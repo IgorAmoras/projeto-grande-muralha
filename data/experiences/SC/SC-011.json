@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 3.0,
+    "recommended": 4.5,
+    "deep_dive": 6.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.8,
+    "waiting": 0.3,
+    "total": 5.1
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 80,
+    "maximum": 80,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (01/dez–28/fev): 08:00–17:30 (última venda/entrada ~17:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã ensolarada em fevereiro para observar a dinâmica hidráulica no Dique Boca de Peixe (Yuzui), Vertedouro Feishayan e Corte Baopingkou; combinar no mesmo dia ou no seguinte com Qingcheng (SC-017/SC-825).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,34 @@
       "alt_pt": "Sistema de irrigação de Dujiangyan",
       "caption_pt": "Sistema de irrigação de Dujiangyan",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-011-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dujiang_Weir.jpg",
+      "author": "星星",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama completo da engenharia hidráulica de Dujiangyan no rio Min",
+      "caption_pt": "Vista aérea mostrando a divisão de vazão e sedimentos entre o canal interno (Neijiang) e o externo (Waijiang) sem barramento fixo.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-011-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%B1%BC%E5%98%B4.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E9%83%BD%E6%B1%9F%E5%A0%B0%E9%B1%BC%E5%98%B4.jpg",
+      "author": "星星",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espigão divisor Yuzui (Boca de Peixe) no sistema de Dujiangyan",
+      "caption_pt": "Estrutura hidrodinâmica concebida por Li Bing (256 a.C.) para partição proporcional automática de fluxo e controle de cheias.",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -107,10 +135,37 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "Dujiangyan Scenic Area — tarifa 80 CNY, horário de inverno dez–fev 08:00–17:30 e canal manual com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q619091",
+      "publisher": "djy517.com / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Dujiangyan Irrigation System",
+      "url": "https://commons.wikimedia.org/wiki/Category:Dujiangyan_Irrigation_System",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Esforço cognitivo 5: obra-prima milenar de hidráulica não-barrada (controle proporcional de vazão 40/60 entre estiagem e cheia, escoamento secundário de sedimentos em Feishayan e limitação geométrica de Baopingkou).",
+    "Acesso estrangeiro confirmado via canal manual com passaporte original no guichê/portaria; entrada 80 CNY.",
+    "Tempo estimado a partir de Chengdu (trem interurbano Xipu -> Estação Lidui Park ~30 min + caminhada): travel 1.8h ida e volta + waiting 0.3h guichê passaporte + dur. min 3.0h = 5.1h."
+  ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.837909,
+    "longitude": 113.250126,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.6,
+    "waiting": 0.2,
+    "total": 4.3
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-813-01",
+      "type": "cover",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.03.07.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.03.07.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões clássicos de estilo Lingnan refletidos no espelho d'água do Jardim Qinghui em Shunde.",
+      "caption_pt": "Jardim Qinghui (Shunde, Foshan), um dos quatro grandes jardins clássicos históricos de Guangdong.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-813-02",
+      "type": "gallery",
+      "author": "古海岸遗址",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.12.39.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Foshan_Shunde_Qinghui_Yuan_2024-05-11_16.12.39.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vitrais coloridos 'Manzhou' tradicionais e corredor coberto do Jardim Qinghui em Shunde.",
+      "caption_pt": "Janelas de vidro colorido importado de estilo Lingnan (满洲窗) preservadas no Jardim Qinghui.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-813-03",
+      "type": "gallery",
+      "author": "EditQ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qinghui_Garden_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Qinghui_Garden_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico histórico de acesso e arquitetura Lingnan do Jardim Qinghui em março.",
+      "caption_pt": "Entrada do conjunto residencial e paisagístico Qinghui em Daliang, Shunde (março de 2023).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-813-04",
+      "type": "gallery",
+      "author": "Lau Hau Yatyue Tiger",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E8%8F%AF%E8%93%8B%E8%B7%AF_Huagai_Road_Pedestrian_Street_%E9%A3%9F%E5%93%81_snack_nut_food_shop_January_2024_R12S_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E8%8F%AF%E8%93%8B%E8%B7%AF_Huagai_Road_Pedestrian_Street_%E9%A3%9F%E5%93%81_snack_nut_food_shop_January_2024_R12S_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Comércio tradicional de doces e especialidades de Shunde no calçadão da Rua Huagai no inverno.",
+      "caption_pt": "Rua de pedestres Huagai colada ao Jardim Qinghui, centro histórico da gastronomia de Shunde.",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Qinghui_Garden",
@@ -96,13 +153,25 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata · Qinghui Garden (Q13649239)",
+      "url": "https://www.wikidata.org/wiki/Q13649239",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô de Foshan Linha 3: estação Shunde OCT Harbour Plus (Museu da Gastronomia, gratuito) e estação Daliang Zhonglou (Jardim Qinghui, 15 CNY).",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "[Geolocalização] Ponto exato do Jardim Qinghui (23 Qinghui Rd, Daliang, Shunde, Foshan) via Wikidata Q13649239 (WGS84; o Museu da Gastronomia de Shunde fica na área central de Daliang próximo ao Parque Shunfengshan, sem entrada própria no Wikidata/OSM).",
+    "[Tempo] Deslocamento de ~1,6h ida e volta via Metrô Foshan Linha 3 (Estação Daliang Zhonglou) a partir de Guangzhou Sul/centro; fila de bilheteria (~15 CNY) e passaporte ~0,2h. Total = 1,6 + 0,2 + 2,5 (mínimo) = 4,3h."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "túneis"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.232531,
+    "longitude": 116.864039,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 2.6,
+    "waiting": 0.15,
+    "total": 5.25
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -95,13 +95,26 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q15928303",
+      "title": "Jiaozhuanghu Tunnel Warfare Site Memorial (Q15928303) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 38 Jinianguan Road, Jiaozhuanghu, Longwantun, Shunyi (顺义区龙湾屯镇焦庄户村纪念馆路38号). Metrô Linha 15 até Fengbo (俸伯站) + ônibus Shun 31.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Localização rural em Shunyi (~60 km a nordeste do centro de Pequim): transporte público exige metrô + ônibus regional/Shun 31 com sinalização apenas em chinês; táxi/Didi ou carro fretado reduz bastante o tempo.",
+    "Sem fotografias livres no Wikimedia Commons até a auditoria de 2026-12-21.",
+    "Tempo estimado (time_hours): travel=2.6h (ida e volta estimado via táxi/carro ou metrô+ônibus a partir do centro de Pequim); waiting=0.15h (registro de passaporte); total=5.25h sobre recommended=2.5h."
   ],
   "active": true
 }

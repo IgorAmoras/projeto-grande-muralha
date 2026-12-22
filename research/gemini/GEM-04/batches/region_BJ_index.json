@@ -1,0 +1,3846 @@
+[
+  {
+    "id": "BJ-001",
+    "name": {
+      "pt": "Cidade Proibida e Museu do Palácio",
+      "zh": "故宫博物院",
+      "en": "The Palace Museum",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 5,
+      "deep_dive": 7
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 40,
+      "maximum": 40,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Novembro a março, 8h30–16h30. Última entrada às 15h30 conforme o museu.",
+    "closed_days": [
+      "Segunda-feira, salvo exceções do calendário"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://bookingticket.dpm.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 4,
+    "summary": "Percorra o eixo imperial e depois saia dele para ver o que a corte colecionava, encomendava e fabricava."
+  },
+  {
+    "id": "BJ-002",
+    "name": {
+      "pt": "Galeria dos Relógios e o autômato calígrafo",
+      "zh": "钟表馆",
+      "en": "Gallery of Clocks",
+      "pinyin": null
+    },
+    "entity_type": "gallery",
+    "city_id": "beijing",
+    "parent_id": "BJ-001",
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.5,
+      "recommended": 1,
+      "deep_dive": 1.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 10,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 5,
+    "summary": "Uma pessoa molha o pincel em tinta. O boneco ajoelhado escreve oito caracteres. A pista para reconstruir o gesto está dentro do relógio."
+  },
+  {
+    "id": "BJ-003",
+    "name": {
+      "pt": "Observatório Antigo de Pequim",
+      "zh": "北京古观象台",
+      "en": "Beijing Ancient Observatory",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 39.906261,
+      "longitude": 116.428538,
+      "system": "WGS84"
+    },
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": 0.75,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": "Qua–Seg 09:00–16:30 (última entrada 16:00)",
+    "closed_days": [
+      "Terça-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.bjp.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 5,
+    "summary": "Suba para examinar oito instrumentos Qing e volte ao pátio para comparar a geometria dos instrumentos com a de um relógio de sol."
+  },
+  {
+    "id": "BJ-004",
+    "name": {
+      "pt": "Museu Chinês da Impressão",
+      "zh": "中国印刷博物馆",
+      "en": "China Printing Museum",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Desça ao salão das máquinas e volte à exposição digital com uma pergunta sobre como representar milhares de caracteres chineses."
+  },
+  {
+    "id": "BJ-005",
+    "name": {
+      "pt": "Museu Ferroviário da China · Dongjiao",
+      "zh": "中国铁道博物馆东郊展馆",
+      "en": "China Railway Museum, Dongjiao Branch",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 1,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 3,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 20,
+      "maximum": 20,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "9h–16h, venda até 15h30. Guia de 2024 indica extensão até 17h30 em fins de semana e feriados.",
+    "closed_days": [
+      "Segunda-feira, salvo exceções do calendário"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Oito linhas de exposição permitem comparar tração a vapor, diesel e elétrica na escala de uma locomotiva real."
+  },
+  {
+    "id": "BJ-006",
+    "name": {
+      "pt": "Museu Ferroviário da China · Zhengyangmen",
+      "zh": "中国铁道博物馆正阳门展馆",
+      "en": "China Railway Museum, Zhengyangmen Branch",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.75,
+      "recommended": 1.5,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "9h–17h. Última entrada às 16h segundo a reabertura de 2025, às 16h30 no guia de 2024.",
+    "closed_days": [
+      "Segunda-feira, salvo exceções do calendário"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Na antiga estação a sudeste da Praça Tiananmen, leia a história da ferrovia como mudança na própria capital."
+  },
+  {
+    "id": "BJ-007",
+    "name": {
+      "pt": "Museu de Telecomunicações de Pequim · China Unicom",
+      "zh": "北京通信电信博物馆",
+      "en": null,
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.75,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Uma rede pode ser lida em três escalas aqui. Um mapa da dinastia Qing, uma mensagem em Morse e o circuito que completa uma ligação."
+  },
+  {
+    "id": "BJ-008",
+    "name": {
+      "pt": "Museu de Arquitetura Antiga e Altar da Agricultura",
+      "zh": "北京古代建筑博物馆",
+      "en": "Beijing Ancient Architecture Museum",
+      "pinyin": null
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": null
+    },
+    "opening_hours": null,
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 3,
+    "summary": "Estude uma técnica de construção dentro de um complexo em que é possível procurá-la logo depois, nos edifícios de um antigo altar imperial."
+  },
+  {
+    "id": "BJ-801",
+    "name": {
+      "pt": "Parque Industrial Shougang e Alto-Forno nº 3",
+      "en": "Shougang Park and No. 3 Blast Furnace",
+      "zh": "首钢园与三高炉",
+      "pinyin": "Shǒugāngyuán yǔ Sān Gāolú"
+    },
+    "entity_type": "industrial_site",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 39.91805,
+      "longitude": 116.149108,
+      "system": "WGS84"
+    },
+    "images_count": 2,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 4,
+      "deep_dive": 6
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 58,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Parque industrial aberto gratuitamente; iluminação noturna ativa 18:00–22:00 (ápice total 19:00–21:00)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Meio da tarde até o início da noite, combinando leitura técnica dos altos-fornos à luz do dia com a iluminação noturna.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 3,
+    "summary": "A antiga siderúrgica estatal de Pequim em Shijingshan reconverte altos-fornos, torres de resfriamento, silos e dutos metálicos em parque urbano, museu industrial e infraestrutura olímpica."
+  },
+  {
+    "id": "BJ-802",
+    "name": {
+      "pt": "Distrito de Arte 798 e Antiga Fábrica Eletrônica 718",
+      "en": "798 Art Zone and Former Joint Factory 718",
+      "zh": "798艺术区与原718联合厂",
+      "pinyin": "Qījiǔbā Yìshùqū yǔ Yuán Qīyībā Liánhéchǎng"
+    },
+    "entity_type": "cultural_district",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 39.989057,
+      "longitude": 116.48793,
+      "system": "WGS84"
+    },
+    "images_count": 2,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3.5,
+      "deep_dive": 5.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 100,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ruas e áreas externas do distrito abertas diariamente sem ingresso; galerias e o UCCA funcionam tipicamente de terça a domingo, 10h às 18h ou 19h (muitas galerias fecham às segundas).",
+    "closed_days": [
+      "segunda-feira (maioria das galerias e UCCA; ruas externas permanecem abertas)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã, quando as ruas externas e galerias estão menos cheias e é possível fotografar a arquitetura industrial sem multidões.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Complexo industrial de eletrônica militar dos anos 1950 projetado com engenheiros da Alemanha Oriental na tradição funcionalista Bauhaus, onde tetos em dente de serra e slogans maoistas coexistem com galerias contemporâneas."
+  },
+  {
+    "id": "BJ-810",
+    "name": {
+      "pt": "Museu Militar da Revolução Popular Chinesa",
+      "en": "Military Museum of the Chinese People's Revolution",
+      "zh": "中国人民革命军事博物馆",
+      "pinyin": "Zhōngguó Rénmín Gémìng Jūnshì Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 4,
+      "deep_dive": 6
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada às 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.jb.mil.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Primeiro turno da manhã em dia útil, para percorrer o salão principal sem multidões.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Um dos Dez Grandes Edifícios de 1959 em Pequim reúne aeronaves, blindados, mísseis da Guerra Fria e acervos da história militar chinesa sob arquitetura monumental socialista."
+  },
+  {
+    "id": "BJ-811",
+    "name": {
+      "pt": "Museu Nacional do Cinema da China",
+      "en": "China National Film Museum",
+      "zh": "中国电影博物馆",
+      "pinyin": "Zhōngguó Diànyǐng Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Baixa temporada (1º nov a 31 mar): terça a sexta e domingo, 9h às 17h (última entrada 16h); sábados e feriados, 9h às 19h (última entrada 18h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã, evitando picos de fim de semana.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Maior museu nacional dedicado ao cinema na China, em Chaoyang, reunindo um século de história cinematográfica, câmeras, som, efeitos especiais, animação e salas de projeção."
+  },
+  {
+    "id": "BJ-812",
+    "name": {
+      "pt": "Biblioteca Nacional da China e Museu Nacional de Livros Clássicos",
+      "en": "National Library of China and National Museum of Classic Books",
+      "zh": "中国国家图书馆与国家典籍博物馆",
+      "pinyin": "Zhōngguó Guójiā Túshūguǎn yǔ Guójiā Diǎnjí Bówùguǎn"
+    },
+    "entity_type": "library",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Museu Nacional de Livros Clássicos: terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.nlc.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "A maior biblioteca da Ásia abriga, entre a monumental Sede Norte contemporânea e o Museu Nacional de Livros Clássicos, acervos de ossos oraculares, manuscritos de Dunhuang e edições raras imperiais."
+  },
+  {
+    "id": "BJ-813",
+    "name": {
+      "pt": "Templo de Confúcio e Academia Imperial Guozijian de Pequim",
+      "en": "Beijing Confucius Temple and Imperial College Museum (Guozijian)",
+      "zh": "北京孔庙和国子监博物馆",
+      "pinyin": "Běijīng Kǒngmiào hé Guózǐjiān Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (venda e última entrada às 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.kmgzj.com/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã de dia útil, quando os pátios de estelas estão silenciosos.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Sede do sistema imperial de exames e ensino estatal em Pequim, preservando 198 estelas com os nomes de 51.624 aprovados (jinshi) das dinastias Yuan, Ming e Qing."
+  },
+  {
+    "id": "BJ-814",
+    "name": {
+      "pt": "Feira do Templo de Ditan · Festival da Primavera",
+      "en": "Ditan Park Spring Festival Temple Fair",
+      "zh": "地坛春节文化庙会",
+      "pinyin": "Dìtán Chūnjié Wénhuà Miàohuì"
+    },
+    "entity_type": "event",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Referência da edição anterior (2026): 8h30 às 17h durante os 7 dias do evento (1º ao 7º dia do Ano-Novo Lunar).",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã cedo (8h30–10h30) nos dias 2 a 5 do Ano-Novo Lunar para evitar pico extremo de multidão.",
+    "availability": "seasonal",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "A mais tradicional feira de Ano-Novo Lunar de Pequim, realizada no Altar da Terra (Ditan), combinando rituais históricos reconstituídos, mercados populares, ópera e gastronomia de rua no inverno."
+  },
+  {
+    "id": "BJ-815",
+    "name": {
+      "pt": "Museu Paleozoológico da China (IVPP / Academia Chinesa de Ciências)",
+      "en": "Paleozoological Museum of China (IVPP)",
+      "zh": "中国古动物馆",
+      "pinyin": "Zhōngguó Gǔdòngwùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 20,
+      "maximum": 20,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.paleozoo.cn/",
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta pela manhã, evitando excursões escolares.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu de pesquisa do Instituto de Paleontologia de Vertebrados e Paleoantropologia (IVPP) em Pequim, exibindo dinossauros emplumados, o primeiro dinossauro montado na China (Lufengosaurus) e a história evolutiva dos vertebrados."
+  },
+  {
+    "id": "BJ-816",
+    "name": {
+      "pt": "Templo da Nuvem Branca (Baiyunguan)",
+      "en": "White Cloud Temple (Baiyunguan)",
+      "zh": "北京白云观",
+      "pinyin": "Běijīng Báiyúnguàn"
+    },
+    "entity_type": "religious_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 1.5,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 10,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Referência diária 8h30 às 16h30 (última entrada 16h).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã em dia útil para observar os rituais com tranquilidade.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Sede histórica do taoismo Quanzhen no norte da China e da Associação Taoista da China, preservando pátios Ming e Qing, rituais ativos e tradições populares de Ano-Novo Lunar em Xicheng."
+  },
+  {
+    "id": "BJ-817",
+    "name": {
+      "pt": "Today Art Museum · Antiga Casa de Caldeiras da Cervejaria de Pequim",
+      "en": "Today Art Museum (Former Beijing Brewery Boiler House)",
+      "zh": "今日美术馆",
+      "pinyin": "Jīnrì Měishùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 40,
+      "maximum": 80,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 10h às 18h (última entrada 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.todayartmuseum.com/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta à tarde.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Primeiro museu privado sem fins lucrativos de arte contemporânea da China (2002), instalado na antiga casa de caldeiras industrial da Cervejaria de Pequim com reforma minimalista de Wang Hui."
+  },
+  {
+    "id": "BJ-818",
+    "name": {
+      "pt": "Museu de Arte do Tijolo Vermelho (Red Brick Art Museum)",
+      "en": "Red Brick Art Museum",
+      "zh": "红砖美术馆",
+      "pinyin": "Hóngzhuān Měishùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 120,
+      "maximum": 150,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (1º out a 30 abr): terça a domingo, 10h às 17h30 (última entrada 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.redbrickartmuseum.org/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã ou início da tarde de terça a sexta em dia ensolarado.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Projetado pelo arquiteto Dong Yugan (Universidade de Pequim) usando tijolos vermelhos inteiros sem corte, funde galerias de arte contemporânea a um jardim chinês clássico de pátios, espelhos d'água e labirintos de alvenaria."
+  },
+  {
+    "id": "BJ-819",
+    "name": {
+      "pt": "Memorial da Guerra de Túneis de Jiaozhuanghu (Shunyi)",
+      "en": "Jiaozhuanghu Tunnel Warfare Site Memorial",
+      "zh": "焦庄户地道战遗址纪念馆",
+      "pinyin": "Jiāozhuānghù Dìdàozhàn Yízhǐ Jìniànguǎn"
+    },
+    "entity_type": "memorial",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Rede preservada de túneis subterrâneos de guerrilha escavados por camponeses em Shunyi a partir de 1943, permitindo percorrer galerias originais, armadilhas, postos de observação e sistemas de ventilação."
+  },
+  {
+    "id": "BJ-820",
+    "name": {
+      "pt": "Museu de Ciência e Tecnologia da China (Pequim)",
+      "en": "China Science and Technology Museum",
+      "zh": "中国科学技术馆",
+      "pinyin": "Zhōngguó Kēxué Jìshùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 4,
+      "deep_dive": 6
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 60,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h30 às 17h (venda até 16h, entrada até 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais",
+      "véspera e 1º e 2º dias do Ano-Novo Lunar (5, 6 e 7 de fevereiro de 2027)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.cstm.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta na abertura (9h30), entrando pelo Portão Oeste.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "O museu nacional de ciência da China, no Parque Olímpico de Pequim, combina uma galeria de excelência sobre engenharia e ciência da China Antiga ('Glória da China') com seções de automação, robótica, energia e exploração espacial."
+  },
+  {
+    "id": "BJ-821",
+    "name": {
+      "pt": "Memorial Zhan Tianyou · Museu Ferroviário da China em Badaling",
+      "en": "Zhan Tianyou Memorial Hall (China Railway Museum Badaling Branch)",
+      "zh": "中国铁道博物馆詹天佑纪念馆",
+      "pinyin": "Zhōngguó Tiědào Bówùguǎn Zhān Tiānyòu Jìniànguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 1.5,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 20,
+      "maximum": 20,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 16h30 (venda e entrada até 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Construído diretamente sobre o túnel histórico de Badaling da Ferrovia Pequim–Zhangjiakou (1909), celebra o engenheiro Zhan Tianyou e a engenhosa linha em zigue-zague ('人') que venceu a serra de Juyongguan."
+  },
+  {
+    "id": "BJ-822",
+    "name": {
+      "pt": "Teatro Zhengyici (1688) e Guilda Huguang · Palcos Históricos de Ópera de Pequim e Kunqu",
+      "en": "Zhengyici Peking Opera Theatre (1688) and Huguang Guild Hall",
+      "zh": "正乙祠戏楼与湖广会馆",
+      "pinyin": "Zhèngyǐcí Xìlóu yǔ Húguǎng Huìguǎn"
+    },
+    "entity_type": "theater",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 280,
+      "maximum": 880,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Zhengyici: acesso vinculado a espetáculos noturnos (tipicamente 19h30); Huguang: museu diurno 9h–16h/17h (fechado segundas) e espetáculos noturnos às 19h30–20h.",
+    "closed_days": [
+      "segunda-feira (museu diurno de Huguang; conferir agenda de Zhengyici)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Noite (19h30) em Zhengyici para assistir a ópera Kunqu ou Ópera de Pequim.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Os dois palcos históricos de madeira mais emblemáticos de Pequim — Zhengyici (1688, o mais antigo teatro fechado de madeira preservado na China) e a Guilda Huguang (1807) — com encenações vivas de ópera Kunqu e Ópera de Pequim."
+  },
+  {
+    "id": "BJ-823",
+    "name": {
+      "pt": "Mercado de Antiguidades e Mercado Noturno de Panjiayuan",
+      "en": "Panjiayuan Antique and Flea Market (Night & Early-Morning Ghost Market)",
+      "zh": "北京潘家园旧货市场",
+      "pinyin": "Běijīng Pānjiāyuán Jiùhuò Shìchǎng"
+    },
+    "entity_type": "market",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Aberto 365 dias: lojas internas 8h30–18h; mercados noturnos qua/sex (10h–23h) e sáb (14h–23h); barracas matinais sáb/dom a partir das 6h.",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Sexta ou sábado à noite (18h–22h) ou sábado cedo (6h30–9h30).",
+    "availability": "confirmed",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "O maior mercado popular de antiguidades, livros usados, objetos da era Mao, câmeras analógicas e artesanato da China, aberto 365 dias com mercados noturnos (qua/sex/sáb até 23h) e feira matinal de fim de semana às 6h."
+  },
+  {
+    "id": "BJ-824",
+    "name": {
+      "pt": "Museu dos Jardins da China em Pequim",
+      "en": "Museum of Chinese Gardens and Landscape Architecture",
+      "zh": "中国园林博物馆",
+      "pinyin": "Zhōngguó Yuánlín Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 15h30; áreas internas fecham 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Primeiro museu nacional dedicado à teoria, hidráulica, filosofia espacial e engenharia dos jardins clássicos chineses, com reconstituições em escala real de jardins de Suzhou, Yangzhou e Lingnan no interior climatizado."
+  },
+  {
+    "id": "BJ-825",
+    "name": {
+      "pt": "Museu Nacional de Arte da China (NAMOC)",
+      "en": "National Art Museum of China (NAMOC)",
+      "zh": "中国美术馆",
+      "pinyin": "Zhōngguó Měishùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.namoc.org/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Principal museu nacional de arte moderna e contemporânea chinesa, sediado em edifício de 1962–1963 que combina telhado tradicional amarelo com monumentalidade cívica socialista."
+  },
+  {
+    "id": "BJ-826",
+    "name": {
+      "pt": "Museu de Arte da Universidade Tsinghua",
+      "en": "Tsinghua University Art Museum",
+      "zh": "清华大学艺术博物馆",
+      "pinyin": "Qīnghuá Dàxué Yìshù Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 50,
+      "maximum": 80,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.artmuseum.tsinghua.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu universitário projetado por Mario Botta (inaugurado em 2016), referência em história do design, arte, ciência e exposições curadas de padrão internacional em Pequim."
+  },
+  {
+    "id": "BJ-827",
+    "name": {
+      "pt": "Museu Nacional da China",
+      "en": "National Museum of China",
+      "zh": "中国国家博物馆",
+      "pinyin": "Zhōngguó Guójiā Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3,
+      "recommended": 5,
+      "deep_dive": 8
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.chnmuseum.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Abertura às 9h em dia útil (terça a quinta).",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Maior museu histórico e enciclopédico da China, situado no lado leste da Praça Tiananmen em edifício monumental de 1959 ampliado em 2011, reunindo 'China Antiga' e 'O Caminho do Rejuvenescimento'."
+  },
+  {
+    "id": "BJ-828",
+    "name": {
+      "pt": "Centro de Exposições de Pequim e Restaurante Moscou (Lao Mo)",
+      "en": "Beijing Exhibition Center and Moscow Restaurant",
+      "zh": "北京展览馆与莫斯科餐厅",
+      "pinyin": "Běijīng Zhǎnlǎnguǎn yǔ Mòsīkē Cāntīng"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 200,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Complexo e áreas públicas normalmente terça a domingo, 10h às 18h (exposições temporárias variam); Restaurante Moscou opera almoço e jantar.",
+    "closed_days": [
+      "segunda-feira para galerias expositivas regulares"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde seguido de jantar no Restaurante Moscou.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Marco da arquitetura classicista stalinista soviética em Pequim (1954), coroado por uma estrela vermelha de 2,5 m e ladeado pelo histórico Restaurante Moscou ('Lao Mo')."
+  },
+  {
+    "id": "BJ-829",
+    "name": {
+      "pt": "Planetário de Pequim",
+      "en": "Beijing Planetarium",
+      "zh": "北京天文馆",
+      "pinyin": "Běijīng Tiānwénguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 45,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Segunda e quarta a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "terça-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.bjp.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "best_time": "Segunda-feira pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Primeiro planetário de grande porte da China (Pavilhão A de 1957 em modernismo socialista, somado ao Pavilhão B contemporâneo), com cúpulas de projeção, meteoritos e história da instrumentação astronômica."
+  },
+  {
+    "id": "BJ-830",
+    "name": {
+      "pt": "Ponte Marco Polo (Lugou), Fortaleza Wanping e Museu da Guerra de Resistência",
+      "en": "Marco Polo Bridge, Wanping Fortress and Museum of the War of Chinese People's Resistance Against Japanese Aggression",
+      "zh": "卢沟桥、宛平城与中国人民抗日战争纪念馆",
+      "pinyin": "Lúgōuqiáo, Wǎnpíngchéng yǔ Zhōngguó Rénmín Kàngrì Zhànzhēng Jìniànguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 20,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Museu da Guerra de Resistência: 9h às 16h30 (última entrada 16h); Ponte Lugou no inverno (1 nov – 31 mar): 8h às 19h (museu da ponte 8h às 17h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais e datas comemorativas"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.1937china.com/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Conjunto histórico-militar em Fengtai unindo a ponte em arco de pedra da dinastia Jin (1189–1192) celebrada por Marco Polo, a cidadela murada Ming de Wanping (1640) e o principal museu nacional da Guerra Sino-Japonesa (1937–1945)."
+  },
+  {
+    "id": "BJ-831",
+    "name": {
+      "pt": "Universidade de Pequim · Lago Weiming e Museu Sackler",
+      "en": "Peking University · Weiming Lake and Sackler Museum",
+      "zh": "北京大学（未名湖与赛克勒考古与艺术博物馆）",
+      "pinyin": "Běijīng Dàxué (Wèimínghú yǔ Sàikèlè Bówùguǎn)"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Aberto ao público geralmente em fins de semana, feriados nacionais e férias de inverno/verão (confirmar janela exata por e-mail).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.pku.edu.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã em fim de semana ou período de férias de inverno.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Campus histórico da Universidade de Pequim nos antigos jardins imperiais Qing de Yanyuan, berço do Movimento de 4 de Maio e lar do Museu de Arqueologia e Arte Arthur M. Sackler."
+  },
+  {
+    "id": "BJ-832",
+    "name": {
+      "pt": "Templo Yonghegong (Palácio da Harmonia e da Paz)",
+      "en": "Yonghe Temple (Lama Temple)",
+      "zh": "雍和宫",
+      "pinyin": "Yōnghégōng"
+    },
+    "entity_type": "religious_site",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 25,
+      "maximum": 25,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno/primavera (1 nov – 31 mar): 9h às 16h30 (última entrada 16h); Verão/outono (1 abr – 31 out): 9h às 17h (última entrada 16h30).",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Segunda-feira pela manhã (aproveitando que os museus de Pequim fecham às segundas).",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Antigo palácio do príncipe Yongzheng convertido em 1744 no mais importante mosteiro do budismo tibetano Gelug em Pequim, famoso pelo Buda Maitreya de 26 m esculpido em um único tronco de sândalo."
+  },
+  {
+    "id": "BJ-833",
+    "name": {
+      "pt": "Circuito de Música Independente de Pequim · School Bar e DDC (Dusk Dawn Club)",
+      "en": "Beijing Independent Music Livehouses · School Bar and DDC",
+      "zh": "北京独立音乐现场：School酒吧与DDC黄昏黎明俱乐部",
+      "pinyin": "Běijīng Dúlì Yīnyuè Xiànchǎng: School Jiǔbā yǔ DDC"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 80,
+      "maximum": 200,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Noites com shows normalmente das 20h às 23h30+ (confirmar programação semanal na ShowStart/WeChat).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Sexta ou sábado à noite, ou noites temáticas durante a semana.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Dois pilares vivos da cena underground e independente de Pequim: o lendário School Bar (punk, pós-punk e rock de garagem no Wudaoying Hutong) e o DDC (indie, jazz experimental e world music em sua nova sede em Chaoyang)."
+  },
+  {
+    "id": "BJ-834",
+    "name": {
+      "pt": "Centro Nacional de Artes Cênicas (NCPA · 'O Ovo Gigante')",
+      "en": "National Centre for the Performing Arts (NCPA)",
+      "zh": "国家大剧院",
+      "pinyin": "Guójiā Dàjùyuàn"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 40,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Visitação diurna: terça a domingo, 9h às 17h (última entrada 16h30); espetáculos noturnos conforme programação.",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.chncpa.org/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã para visita arquitetônica ou noite para concerto/ópera + fotografia externa do espelho d'água iluminado.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Casca elipsoidal monumental de titânio e vidro projetada por Paul Andreu (2007) flutuando sobre um espelho d'água artificial ao lado do Grande Salão do Povo, abrigando a Ópera, a Sala de Concertos e o Teatro Nacional."
+  },
+  {
+    "id": "BJ-835",
+    "name": {
+      "pt": "Museu da Água Encanada de Pequim (Antiga Estação Dongzhimen, 1908)",
+      "en": "Beijing Tap Water Museum",
+      "zh": "北京自来水博物馆",
+      "pinyin": "Běijīng Zìláishuǐ Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 1.5,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Qua–Dom 09:00–16:00 (última entrada 15:30)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Quarta a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Museu de infraestrutura urbana e engenharia hidráulica instalado na primeira estação de tratamento de água de Pequim (fundada em 1908 no fim da dinastia Qing), preservando a casa de bombas original a vapor, válvulas históricas e tubulações de ferro fundido."
+  },
+  {
+    "id": "BJ-836",
+    "name": {
+      "pt": "Pista de Gelo Natural de Inverno de Shichahai (Qianhai e Houhai)",
+      "en": "Shichahai Winter Natural Ice Rink (Qianhai & Houhai)",
+      "zh": "北京什刹海冰场（前海与后海）",
+      "pinyin": "Běijīng Shíchàhǎi Bīngchǎng"
+    },
+    "entity_type": "event",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 100,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Qianhai: diariamente 8h00 às 21h00 (inclui sessão noturna); Houhai: diariamente 8h00 às 17h00 (sujeito às condições climáticas de gelo).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde em Qianhai para pegar o acendimento das luzes sobre o gelo.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Clássico ritual de inverno do cotidiano pequinês sobre os lagos históricos congelados de Qianhai e Houhai, em meio aos hutongs e torres do Tambor e do Sino, com trenós de gelo, bicicletas no gelo e patinação de velocidade."
+  },
+  {
+    "id": "BJ-837",
+    "name": {
+      "pt": "Centro de Arte Fotográfica Three Shadows (Caochangdi)",
+      "en": "Three Shadows Photography Art Centre",
+      "zh": "三影堂摄影艺术中心",
+      "pinyin": "Sānyǐngtáng Shèyǐng Yìshù Zhōngxīn"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (15 nov – 15 mar): quarta a domingo, 10h às 17h; Verão (16 mar – 14 nov): 10h às 18h.",
+    "closed_days": [
+      "segunda-feira",
+      "terça-feira"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.threeshadows.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Quarta a sexta à tarde, combinando com o Museu de Arte Tijolo Vermelho (BJ-818) ou Caochangdi.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Primeiro centro independente dedicado exclusivamente à fotografia contemporânea e à arte baseada em imagem na China (fundado em 2007 por RongRong & inri), sediado em complexo minimalista de tijolos cinzentos projetado por Ai Weiwei em Caochangdi."
+  },
+  {
+    "id": "BJ-838",
+    "name": {
+      "pt": "Livraria 24 Horas Sanlian Taofen (Sede Meishuguan)",
+      "en": "Sanlian Taofen 24-Hour Bookstore (Meishuguan Flagship)",
+      "zh": "北京三联韬奋书店（美术馆总店）",
+      "pinyin": "Sānlián Tāofèn Shūdiàn (Měishùguǎn Zǒngdiàn)"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 1.5,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 100,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Operação tradicional 24 horas (verificar eventuais pausas breves de balanço anual ou Ano-Novo Lunar).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Noite (após 21h) para experimentar a atmosfera de leitura noturna.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "A mais emblemática livraria intelectual e de humanidades de Pequim (fundada pela editora SDX Joint Publishing), famosa por pioneirismo no modelo 24 horas ('a luz noturna da cidade') a poucos passos do Museu Nacional de Arte (NAMOC)."
+  },
+  {
+    "id": "BJ-839",
+    "name": {
+      "pt": "Museu da Aviação da China (Hangar Subterrâneo de Xiaotangshan)",
+      "en": "China Aviation Museum (Xiaotangshan)",
+      "zh": "中国航空博物馆",
+      "pinyin": "Zhōngguó Hángkōng Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3,
+      "recommended": 4.5,
+      "deep_dive": 6
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã (deslocamento de ~1h–1h30 desde o centro de Pequim).",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Maior museu aeronáutico da Ásia, instalado em uma antiga base aérea militar em Xiaotangshan (Changping), incluindo um monumental hangar-caverna subterrâneo à prova de bombas da Guerra Fria repleto de caças, bombardeiros e protótipos chineses e soviéticos."
+  },
+  {
+    "id": "BJ-840",
+    "name": {
+      "pt": "Museu do Automóvel de Pequim",
+      "en": "Beijing Auto Museum",
+      "zh": "北京汽车博物馆",
+      "pinyin": "Běijīng Qìchē Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu temático de engenharia automotiva e sistemas mecânicos em Fengtai (Pequim), estruturado em três grandes eixos ('Criação', 'Progresso' e 'Futuro') com modelos em corte de trens de força, carros clássicos chineses (Hongqi, Dongfeng) e seções sobre eletrificação e direção autônoma."
+  },
+  {
+    "id": "BJ-841",
+    "name": {
+      "pt": "Museu Aeroespacial da China (Academia de Veículos de Lançamento, Donggaodi)",
+      "en": "China Aerospace Museum (CALT, Fengtai)",
+      "zh": "中国航天博物馆",
+      "pinyin": "Zhōngguó Hángtiān Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 50,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "best_time": "Terça a sexta pela manhã, após confirmação prévia de acesso para passaporte.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Principal museu dedicado ao programa de foguetes Longa Marcha, satélites e voos espaciais tripulados da China, localizado dentro do complexo histórico da Academia Chinesa de Tecnologia de Veículos de Lançamento (CALT) em Donggaodi (Fengtai)."
+  },
+  {
+    "id": "BJ-842",
+    "name": {
+      "pt": "Cinemateca Nacional da China · Cinema de Arte Xiaoxitian",
+      "en": "China Film Archive Art Cinema (Xiaoxitian)",
+      "zh": "中国电影资料馆艺术影院（小西天店）",
+      "pinyin": "Zhōngguó Diànyǐng Zīliàoguǎn Yìshù Yǐngyuàn"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 40,
+      "maximum": 80,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Conforme sessões na grade de Taopiaopiao / app China Film Archive (Xiaoxitian e Baiziwan); retirar bilhete em máquina local 30–40 min antes.",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.cfa.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Noite de dia útil ou matinê de fim de semana.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 3,
+    "summary": "Sede cinematográfica da Cinemateca Nacional da China em Xiaoxitian (Haidian), o principal templo cinéfilo de Pequim para exibições em 35 mm, clássicos chineses restaurados, cinema experimental, retrospectivas de autor e debates com cineastas."
+  },
+  {
+    "id": "BJ-843",
+    "name": {
+      "pt": "Feira de Templo do Festival da Primavera de Longtan (Pequim)",
+      "en": "Beijing Longtan Spring Festival Temple Fair",
+      "zh": "北京龙潭春节文化庙会",
+      "pinyin": "Běijīng Lóngtán Chūnjié Miàohuì"
+    },
+    "entity_type": "event",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Tipicamente 8h30 às 17h00 durante os dias 1 a 7 do Ano-Novo Lunar (confirmar edital 2027 do distrito de Dongcheng).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã cedo (8h30–10h30) para evitar o pico de lotação do meio-dia.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Uma das mais tradicionais feiras de Ano-Novo Lunar de Pequim (em Dongcheng, ao lado do Parque do Templo do Céu), celebrada nos primeiros sete dias do calendário lunar com artes marciais populares, jogos tradicionais, xadrez chinês, teatro de rua e gastronomia popular."
+  },
+  {
+    "id": "BJ-844",
+    "name": {
+      "pt": "Pavilhão de Exposições de Planejamento Urbano de Pequim",
+      "en": "Beijing Planning Exhibition Hall",
+      "zh": "北京市规划展览馆",
+      "pinyin": "Běijīng Shì Guīhuà Zhǎnlǎnguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h.",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Terça a sexta pela manhã, combinando com BJ-006 e BJ-827.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu gratuito dedicado à história e ao futuro do urbanismo de Pequim (junto à porta Qianmen), destacando-se pela colossal maquete arquitetônica em escala 1:750 de toda a área urbana da capital sobre um piso de vidro transitável e pelo relevo em bronze da Pequim antiga."
+  },
+  {
+    "id": "BJ-845",
+    "name": {
+      "pt": "Museu de História do Partido Comunista da China",
+      "en": "Museum of the Communist Party of China",
+      "zh": "中国共产党历史展览馆",
+      "pinyin": "Zhōngguó Gòngchǎndǎng Lìshǐ Zhǎnlǎnguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3,
+      "recommended": 4.5,
+      "deep_dive": 7
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.cpcmuseum.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Monumental museu inaugurado em 2021 no Parque Olímpico de Pequim (147 mil m²), apresentando em ordem cronológica completa (1921–presente) a narrativa histórica oficial do PCC, desde manuscritos originais e reconstruções da Longa Marcha até a era da reforma, da tecnologia e da política contemporânea."
+  },
+  {
+    "id": "BJ-846",
+    "name": {
+      "pt": "Biblioteca Municipal de Pequim (Snøhetta · Estante Robótica de 7,15 Milhões de Livros)",
+      "en": "Beijing Library (Sub-Center Tongzhou by Snøhetta)",
+      "zh": "北京城市图书馆（通州副中心）",
+      "pinyin": "Běijīng Chéngshì Túshūguǎn"
+    },
+    "entity_type": "cultural_space",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Prédio principal: terça a domingo, 10h00 às 20h00; Biblioteca 24h: aberta 24 horas todos os dias.",
+    "closed_days": [
+      "segunda-feira para o prédio principal (exceto feriados)"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.clcn.net.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta à tarde, ficando até o pôr do sol para ver a iluminação interna das colunas de ginkgo através da fachada de vidro.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Obra-prima arquitetônica premiada da Snøhetta inaugurada em dezembro de 2023 no Subcentro Urbano de Pequim (Tongzhou), combinando o maior salão de leitura climatizado contínuo do mundo (sob colunas em copa de ginkgo) e a maior estante subterrânea robótica unitária da China (7,15 milhões de volumes)."
+  },
+  {
+    "id": "BJ-847",
+    "name": {
+      "pt": "Museu Nacional de Artes e Ofícios e Patrimônio Imaterial da China",
+      "en": "China National Arts and Crafts Museum & China Intangible Cultural Heritage Museum",
+      "zh": "中国工艺美术馆（中国非物质文化遗产馆）",
+      "pinyin": "Zhōngguó Gōngyì Měishùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.gmfyg.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Grande museu nacional inaugurado em 2022 no Eixo Central Norte (Parque Olímpico de Pequim), dedicado à alta engenharia artesanal e ao patrimônio imaterial das 56 etnias da China: entalhe monumental em jade, laca, porcelana, marcenaria sem pregos, instrumentos musicais guqin e marionetes."
+  },
+  {
+    "id": "BJ-848",
+    "name": {
+      "pt": "Museu da Capital de Pequim (Capital Museum)",
+      "en": "Capital Museum, Beijing",
+      "zh": "首都博物馆",
+      "pinyin": "Shǒudū Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 4,
+      "deep_dive": 6
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Quarta a segunda-feira, 9h às 17h (última entrada 16h).",
+    "closed_days": [
+      "terça-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.capitalmuseum.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Segunda-feira pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Grande museu urbano e arqueológico da história de Pequim (arquitetura monumental de Jean-Marie Duthilleul e Cui Kai, 2006), cobrindo 3.000 anos de urbanismo da capital (Yan, Liao, Jin, Yuan, Ming, Qing) — gratuito, SEM reserva e ABERTO às segundas-feiras."
+  },
+  {
+    "id": "BJ-849",
+    "name": {
+      "pt": "Museu Geológico da China (Fundado em 1916 · Xisi, Pequim)",
+      "en": "Geological Museum of China",
+      "zh": "中国地质博物馆",
+      "pinyin": "Zhōngguó Dìzhì Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 15,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–16:30 (última entrada 16:00; férias de inverno/feriados podem manter aberto às segundas conforme aviso)",
+    "closed_days": [
+      "Segunda-feira (exceto férias/feriados conforme aviso anual)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.gmc.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Museu científico mais antigo da China em operação contínua (fundado em 1916 em Pequim), abrigando mais de 200 mil espécimes entre minerais cristalinos gigantes (estibinita, fluorita, cinábrio), meteoritos, gemas e o célebre fóssil de dinossauro emplumado Sinosauropteryx."
+  },
+  {
+    "id": "BJ-850",
+    "name": {
+      "pt": "Museu Lu Xun de Pequim e Casa-Pátio de Fuchengmen",
+      "en": "Beijing Lu Xun Museum",
+      "zh": "北京鲁迅博物馆",
+      "pinyin": "Běijīng Lǔ Xùn Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.luxunmuseum.com.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Terça a sexta pela manhã.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Casa-pátio original onde Lu Xun — fundador da literatura moderna chinesa — viveu entre 1924 e 1926 (e escreveu 'Ervas Daninhas'), integrada a um museu literário rigoroso com manuscritos originais, xilogravuras e biblioteca pessoal, gratuito e sem reserva em Xicheng."
+  },
+  {
+    "id": "BJ-851",
+    "name": {
+      "pt": "Templo do Céu · Geometria Cosmológica, Acústica e Engenharia de Madeira Ming",
+      "en": "Temple of Heaven (Tiantan)",
+      "zh": "北京天坛公园",
+      "pinyin": "Běijīng Tiāntán Gōngyuán"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 3.5,
+      "deep_dive": 5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 28,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (1 nov – 31 mar): Parque 6h30–22h00; monumentos internos (Salão da Oração, Muro do Eco, Altar Circular) 8h00–17h00 (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira apenas para os monumentos internos (parque externo abre normalmente)"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar entre 7h30 e 8h30 de terça a sexta-feira.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Obra-prima máxima da cosmologia arquitetônica imperial chinesa (1420, UNESCO), traduzindo em geometria pura ('céu redondo, terra quadrada'), números múltiplos de nove, carpintaria sem pregos (Salão da Oração) e fenômenos acústicos (Muro do Eco e Pedra do Centro Celestial) o ritual estatal de conexão entre o imperador e o cosmos."
+  },
+  {
+    "id": "BJ-852",
+    "name": {
+      "pt": "Palácio de Verão (Yiheyuan) no Inverno · Lago Kunming Congelado e Engenharia Hidráulica Qing",
+      "en": "Summer Palace (Yiheyuan) in Winter",
+      "zh": "北京颐和园（冬季昆明湖）",
+      "pinyin": "Běijīng Yíhéyuán"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3,
+      "recommended": 4.5,
+      "deep_dive": 6.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 20,
+      "maximum": 50,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (1 nov – 31 mar): Parque 6h30–19h00 (última entrada 18h00); pátios internos e museu 8h30–17h00 (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira apenas para os pátios internos (parque externo abre normalmente)"
+    ],
+    "reservation_required": false,
+    "reservation_url": "https://www.summerpalace.net.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã clara ou fim de tarde na Ponte dos Dezessete Arcos.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Obra-prima do paisagismo imperial e da engenharia hidráulica da dinastia Qing (UNESCO) — cujo Lago Kunming artificial de 2,2 km² também funcionou como reservatório estratégico de água de Pequim — oferecendo no inverno a travessia do lago congelado, baixa lotação e tarifa reduzida."
+  },
+  {
+    "id": "BJ-853",
+    "name": {
+      "pt": "Museu dos Sinos Antigos no Templo do Grande Sino (Sino Yongle de 46,5 t)",
+      "en": "Big Bell Temple Ancient Bell Museum (Dazhongsi)",
+      "zh": "北京大钟寺古钟博物馆",
+      "pinyin": "Běijīng Dàzhōngsì Gǔzhōng Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h30).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Quarta-feira às 9h00 (entrada gratuita aos 200 primeiros) ou qualquer manhã útil.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu especializado em acústica, metalurgia de fundição e história ritual dos sinos na China, instalado no Templo Juesheng (1733, Haidian) em torno do colossal Sino Yongle (fundido em 1420 com 46,5 toneladas de bronze e 230 mil caracteres budistas gravados em relevo)."
+  },
+  {
+    "id": "BJ-854",
+    "name": {
+      "pt": "Estação Ferroviária de Pequim (1959 · Arquitetura Monumental)",
+      "en": "Beijing Railway Station (1959)",
+      "zh": "北京站",
+      "pinyin": "Běijīng Zhàn"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 39.90222,
+      "longitude": 116.42111,
+      "system": "WGS84"
+    },
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.5,
+      "recommended": 1.0,
+      "deep_dive": 1.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Praça externa 24h; estação em operação contínua",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Um dos Dez Grandes Edifícios de 1959, projetado por Yang Tingbao e Chen Deng'ao, fundindo realismo socialista com telhados duplos imperiais e torres de relógio gêmeas em operação ferroviária contínua."
+  },
+  {
+    "id": "BJ-855",
+    "name": {
+      "pt": "Museu do Palácio Cultural das Nacionalidades (1959)",
+      "en": "Museum of the Cultural Palace of Nationalities",
+      "zh": "民族文化宫博物馆",
+      "pinyin": "Mínzú Wénhuàgōng Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "09:00–16:30 (última entrada 16:00); conferir abertura às segundas-feiras antes da visita",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Outro dos Dez Grandes Edifícios de 1959 na Avenida Chang'an Oeste, abrigando coleções etnográficas e históricas das 56 nacionalidades da China com entrada gratuita sem reserva para visitantes individuais."
+  },
+  {
+    "id": "BJ-856",
+    "name": {
+      "pt": "Museu de Arte em Pedra de Pequim (Templo Wuta / Pagode do Trono de Diamante, 1473)",
+      "en": "Beijing Stone Carving Art Museum (Wuta Temple / Zhenjue Temple)",
+      "zh": "北京石刻艺术博物馆（五塔寺）",
+      "pinyin": "Běijīng Shíkè Yìshù Bówùguǎn (Wǔtǎsì)"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.0,
+      "deep_dive": 3.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 20,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:30); fechado às segundas",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu ao ar livre silencioso em Haidian centrado no mais antigo pagode estilo Trono de Diamante da China (1473, inspirado em Bodh Gaya) e em mais de 2.600 estelas históricas, incluindo lápides bilíngues latim-chinês de astrônomos jesuítas da corte imperial."
+  },
+  {
+    "id": "BJ-857",
+    "name": {
+      "pt": "Sítio Paleolítico do Homem de Pequim em Zhoukoudian (Patrimônio UNESCO)",
+      "en": "Zhoukoudian Peking Man Site",
+      "zh": "周口店北京人遗址",
+      "pinyin": "Zhōukǒudiàn Běijīngrén Yízhǐ"
+    },
+    "entity_type": "archaeological_site",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": true,
+    "coords": {
+      "latitude": 39.68333,
+      "longitude": 115.91667,
+      "system": "WGS84"
+    },
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.5,
+      "recommended": 3.5,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 30,
+      "maximum": 30,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (11/10–31/03): ter–dom 09:00–16:00 (última entrada 15:30); verão: 09:00–16:30; fechado às segundas",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": null,
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Sítio arqueológico UNESCO na Montanha Longgu (Fangshan, 50 km a sudoeste de Pequim) onde foram descobertos os fósseis do Homo erectus pekinensis (~700.000–200.000 anos) e evidências antigas do uso controlado do fogo."
+  },
+  {
+    "id": "BJ-858",
+    "name": {
+      "pt": "Museu da Grande Muralha da China em Badaling (Nova Sede Reaberta em Outubro de 2026)",
+      "en": "China Great Wall Museum (Badaling — Reopened Oct 2026)",
+      "zh": "中国长城博物馆",
+      "pinyin": "Zhōngguó Chángchéng Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Quarta a segunda, 09:00–17:00 (última entrada 16:30).",
+    "closed_days": [
+      "terça-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Segunda-feira de manhã (quando outros museus de Pequim estão fechados), combinando com o trem suburbano S2 ou trem-bala Pequim Norte → Badaling.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu nacional dedicado à engenharia militar, logística de fronteira e arqueologia da Grande Muralha da China, totalmente reconstruído e reaberto em 24 de outubro de 2026 em Badaling com entrada gratuita sem reserva e abertura às segundas-feiras (fecha às terças)."
+  },
+  {
+    "id": "BJ-859",
+    "name": {
+      "pt": "Museu da Mídia da Universidade de Comunicação da China (CUC)",
+      "en": "Media Museum of Communication University of China",
+      "zh": "中国传媒大学传媒博物馆",
+      "pinyin": "Zhōngguó Chuánméi Dàxué Chuánméi Bówùguǎn"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.0,
+      "deep_dive": 3.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Segunda a sexta, 09:00–16:30 (última entrada 16:00); fechado fins de semana, feriados e férias universitárias.",
+    "closed_days": [
+      "sábado",
+      "domingo",
+      "feriados nacionais",
+      "férias acadêmicas de inverno/verão"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://mediamuseum.cuc.edu.cn",
+    "foreign_visitor_access": "restricted",
+    "best_time": "Dia útil após o reinício do semestre letivo (final de fevereiro/início de março de 2027), confirmando antes pelo +86-10-65783703.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu universitário técnico em Pequim (Chaoyang) dedicado à história do rádio, televisão, cinema, transmissão analógica/digital e equipamentos de estúdio na China — com atenção crítica ao fechamento nas férias universitárias de inverno."
+  },
+  {
+    "id": "BJ-860",
+    "name": {
+      "pt": "Centro Nacional de Exposições Agrícolas · Museu da Agricultura da China (1959)",
+      "en": "National Agricultural Exhibition Center / China Agricultural Museum (1959)",
+      "zh": "全国农业展览馆（中国农业博物馆）",
+      "pinyin": "Quánguó Nóngyè Zhǎnlǎnguǎn"
+    },
+    "entity_type": "architectural_complex",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 3.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Terça a domingo, 09:00–16:30 (última entrada 16:00).",
+    "closed_days": [
+      "segunda-feira, exceto feriados nacionais"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã de dia útil em Chaoyang.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Um dos Dez Grandes Edifícios de 1959 em Chaoyang (Pequim), operando como complexo monumental de pavilhões de telhados verdes em estilo jardim e sede do Museu da Agricultura da China (desde 1986), dedicado à história milenar da engenharia hidráulica e agrária chinesa."
+  },
+  {
+    "id": "BJ-861",
+    "name": {
+      "pt": "Túmulos Ming · Palácio Subterrâneo de Dingling (27 m de Profundidade)",
+      "en": "Ming Tombs — Dingling Underground Palace",
+      "zh": "明十三陵定陵",
+      "pinyin": "Míng Shísānlíng Dìnglíng"
+    },
+    "entity_type": "archaeological_site",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 2.0,
+      "recommended": 3.0,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 40,
+      "maximum": 60,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Inverno (01/11–31/03): diariamente 08:30–17:00 (última entrada ~16:30).",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã de inverno combinando com o Caminho Sagrado e Changling.",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Único dos treze túmulos imperiais Ming em Changping (Pequim) escavado integralmente (1956–1958), permitindo descer 27 metros até as cinco câmaras monumentais de pedra abobadada sem pilares do Imperador Wanli (1563–1620)."
+  },
+  {
+    "id": "BJ-862",
+    "name": {
+      "pt": "Superfábrica de Veículos Elétricos da Xiaomi (Yizhuang)",
+      "zh": "小米汽车超级工厂",
+      "en": "Xiaomi EV Super Factory",
+      "pinyin": "Xiaomi Qiche Chaoji Gongchang"
+    },
+    "entity_type": "activity",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Sessões programadas em dias úteis e fins de semana conforme calendário do App",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": "https://www.xiaomiev.com/",
+    "foreign_visitor_access": "unknown",
+    "best_time": "Agendar com semanas de antecedência pelo sistema de sorteio do aplicativo",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Planta automatizada em Pequim E-Town com tours públicos gratuitos por oficinas de megafundição (hypercasting), estamparia, soldagem robótica e montagem de baterias."
+  },
+  {
+    "id": "BJ-863",
+    "name": {
+      "pt": "Museu da Numismática da China (Pequim)",
+      "zh": "中国钱币博物馆",
+      "en": "China Numismatic Museum",
+      "pinyin": "Zhongguo Qianbi Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–17:00",
+    "closed_days": [
+      "Segunda-feira"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã em dia útil",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu nacional do Banco Popular da China no antigo edifício bancário da rua Xijiaominxiang, documentando moedas em forma de faca/pá, cédulas Jiaozi Song e história monetária."
+  },
+  {
+    "id": "BJ-864",
+    "name": {
+      "pt": "Robot World & Loja 4S de Robótica Incorporada (Pequim Yizhuang)",
+      "zh": "机器人大世界（北京亦庄）",
+      "en": "Robot World & Embodied AI 4S Store (Beijing E-Town)",
+      "pinyin": "Jiqiren Dashijie (Beijing Yizhuang)"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": null,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Conforme agenda oficial de sessões via mini-programa WeChat 机器人大世界",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Reservar janela com antecedência no canal WeChat e checar compatibilidade com passaporte",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Vitrine permanente da robótica humanoide, industrial e de inteligência incorporada em Pequim Yizhuang, com demonstrações ao vivo e restaurante/café operado por robôs."
+  },
+  {
+    "id": "BJ-865",
+    "name": {
+      "pt": "Centro de Demonstração de Inovação de Zhongguancun",
+      "zh": "中关村国家自主创新示范区展示中心",
+      "en": "Zhongguancun National Innovation Demonstration Zone Exhibition Center",
+      "pinyin": "Zhongguancun Guojia Zizhu Chuangxin Shifanqu Zhanshi Zhongxin"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Mediante aprovação de agendamento institucional em dias úteis",
+    "closed_days": [],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "best_time": "Apenas via contato institucional ou delegação pré-aprovada",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Vitrine institucional de alta tecnologia de Pequim (Haidian) com grandes modelos de linguagem, chips, robôs humanoides e protótipos aeroespaciais; acesso restrito a grupos agendados."
+  },
+  {
+    "id": "BJ-866",
+    "name": {
+      "pt": "Museu de Ciência da Universidade Tsinghua",
+      "zh": "清华大学科学博物馆",
+      "en": "Tsinghua University Science Museum",
+      "pinyin": "Qinghua Daxue Kexue Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Qua–Dom 09:30–16:00 (confirmar calendário de férias de inverno da Tsinghua)",
+    "closed_days": [
+      "Segunda-feira",
+      "Terça-feira",
+      "Possíveis fechamentos parciais em férias acadêmicas"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "best_time": "Exige aprovação prévia do passe de acesso ao campus da Tsinghua",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu universitário dedicado à história dos instrumentos científicos chineses e ocidentais, máquinas mecânicas de cálculo, cronômetros e pesquisa científica moderna em Tsinghua."
+  },
+  {
+    "id": "BJ-867",
+    "name": {
+      "pt": "Grande Salão do Povo (Pequim · 1959)",
+      "zh": "人民大会堂",
+      "en": "Great Hall of the People",
+      "pinyin": "Renmin Dahuitang"
+    },
+    "entity_type": "monument",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.5,
+      "recommended": 1.5,
+      "deep_dive": 2.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": null,
+      "maximum": null,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Fechado à visitação avulsa na maior parte dos dias; acesso interno restrito a sessões/grupos autorizados ou datas específicas divulgadas",
+    "closed_days": [
+      "Datas com sessões políticas (incluindo preparativos das Duas Sessões em início de março!)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "restricted",
+    "best_time": "Contemplação arquitetônica externa a partir da Praça Tiananmen (com reserva da praça) fora de fins de fevereiro/início de março",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Obra emblemática dos 'Dez Grandes Edifícios' de 1959 na lateral oeste da Praça Tiananmen, combinando colunatas clássicas monumentais e o auditório de 10.000 lugares com teto acústico estelar."
+  },
+  {
+    "id": "BJ-868",
+    "name": {
+      "pt": "Edifício dos Telégrafos de Pequim (1958 · Torre do Relógio de Chang'an)",
+      "zh": "北京电报大楼",
+      "en": "Beijing Telegraph Building (1958)",
+      "pinyin": "Beijing Dianbao Dalou"
+    },
+    "entity_type": "architecture",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.25,
+      "recommended": 0.5,
+      "deep_dive": 1
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Observação externa contínua; sinos da torre entre 07:00 e 22:00 às horas cheias",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar alguns minutos antes da hora cheia (ex.: 18:00 ou 20:00) para ouvir o carrilhão da torre",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Marco da infraestrutura de comunicações do 1º Plano Quinquenal (1958) na Av. Chang'an Oeste, famoso pela torre de relógio de 73,37 m construída com engenharia da Alemanha Oriental."
+  },
+  {
+    "id": "BJ-869",
+    "name": {
+      "pt": "Estádio dos Trabalhadores de Pequim (Gongti · 1959 / 2023)",
+      "zh": "北京工人体育场",
+      "en": "Workers' Stadium (Gongti)",
+      "pinyin": "Beijing Gongren Tiyuchang"
+    },
+    "entity_type": "architecture",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 0.5,
+      "recommended": 1,
+      "deep_dive": 1.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": null,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Esplanada externa aberta diariamente; interior acessível mediante jogos ou eventos programados",
+    "closed_days": [],
+    "reservation_required": null,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde caminhando pelo anel externo e arredores de Sanlitun",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Um dos 'Dez Grandes Edifícios' de 1959 erguido em 11 meses e meio sobre um brejo de juncos para os 1º Jogos Nacionais; reconstruído em 2023 preservando sua silhueta elíptica de colunatas."
+  },
+  {
+    "id": "BJ-870",
+    "name": {
+      "pt": "Treino Experimental de Sanda e Combate Moderno Chinês para Estrangeiros (Pequim)",
+      "zh": "北京现代散打与综合搏击馆短期体验",
+      "en": "Beijing Sanda & Modern Combat Gym Drop-in Experience",
+      "pinyin": "Beijing Sanda Boji Tiyan"
+    },
+    "entity_type": "activity",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2,
+      "deep_dive": 3
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 80,
+      "maximum": 400,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Aulas noturnas em dias úteis e horários diurnos aos fins de semana (agendamento prévio de sessão)",
+    "closed_days": [
+      "Possíveis fechamentos de 3 a 7 dias no feriado do Ano Novo Chinês (fev/2027)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Agendar sessão avulsa 1 semana antes por WeChat ou plataformas locais (Dianping / The Beijinger)",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Experiência participativa voltada a praticante de Muay Thai: academias contemporâneas em Chaoyang (Sanlitun / Guomao / Wangjing) oferecem aulas avulsas ('drop-in') ou particulares de Sanda chinês e sparring técnico com instrutores bilíngues."
+  },
+  {
+    "id": "BJ-871",
+    "name": {
+      "pt": "Café da Manhã Muçulmano de Niujie e Rotas de Comida de Rua em Menkuang Hutong",
+      "zh": "北京牛街清真早点与门框胡同美食",
+      "en": "Beijing Niujie Hui Breakfast & Menkuang Hutong",
+      "pinyin": "Beijing Niujie Qingzhen Zaodian"
+    },
+    "entity_type": "market",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 15,
+      "maximum": 140,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Barracas de café da manhã fortes entre 06:30 e 10:00; restaurantes de panela de cobre até a noite",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Chegar às 07:30–08:30 para o café da manhã de rua sem enfrentar horas de fila",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Enclave islâmico Hui histórico em Xicheng concentrando pães de gergelim recém-assados, doces de arroz glutinoso Baiji, shabu-shabu em panela de cobre no inverno e fermentados extremos da antiga culinária popular de Pequim."
+  },
+  {
+    "id": "BJ-872",
+    "name": {
+      "pt": "Museu dos Cientistas da China (Centro Nacional de Difusão Científica · Pequim)",
+      "zh": "中国科学家博物馆",
+      "en": "China Scientists Museum",
+      "pinyin": "Zhongguo Kexuejia Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:30–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.mmcs.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "best_time": "Manhã em dia útil mediante reserva nominal prévia",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu nacional inaugurado recentemente dentro do Centro Nacional de Comunicação Científica e Tecnológica (Parque Olímpico) dedicado a manuscritos, cadernos de laboratório e trajetória institucional de cientistas, físicos e engenheiros chineses modernos."
+  },
+  {
+    "id": "BJ-873",
+    "name": {
+      "pt": "Museu Aeroespacial da Universidade Beihang (Campus Xueyuan Rd · Pequim)",
+      "zh": "北京航空航天博物馆",
+      "en": "Beijing Air and Space Museum (Beihang University)",
+      "pinyin": "Beijing Hangkong Hangtian Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Seg–Sáb 09:00–16:30 (fecha AOS DOMINGOS, diferente dos demais museus!)",
+    "closed_days": [
+      "Domingo",
+      "Verificar férias escolares universitárias em fev"
+    ],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "unknown",
+    "best_time": "Segunda-feira pela manhã quando quase todos os museus públicos de Pequim estão fechados",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Acervo histórico de engenharia aeronáutica e propulsão de Beihang (1985) com mais de 300 modelos, aeronaves reais da Guerra Fria (como o interceptor Chengdu J-7 / caças soviéticos e Northrop Black Widow P-61!) e motores a jato seccionados."
+  },
+  {
+    "id": "BJ-874",
+    "name": {
+      "pt": "Museu Nacional de História Natural da China (Tianqiao · Pequim)",
+      "zh": "国家自然博物馆（北京自然博物馆）",
+      "en": "National Natural History Museum of China",
+      "pinyin": "Guojia Ziran Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://www.nnhm.org.cn/",
+    "foreign_visitor_access": "unknown",
+    "best_time": "Reservar exatamente às 11:00 para janela de dia útil pela manhã",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Único museu nacional abrangente de história natural biológica na China, ao lado do Parque do Templo do Céu — paleontologia de vertebrados, evolução botânica e coleção anatômica preservada gratuitamente mediante disputa de reserva."
+  },
+  {
+    "id": "BJ-875",
+    "name": {
+      "pt": "Templo Nuvem Branca de Pequim (Sede Histórica da Escola Quanzhen)",
+      "zh": "北京白云观",
+      "en": "White Cloud Temple (Baiyunguan)",
+      "pinyin": "Beijing Baiyunguan"
+    },
+    "entity_type": "religion",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 10,
+      "maximum": 10,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Diariamente 08:30–16:30 (última entrada 16:00; horários especiais no Festival da Primavera)",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã em dia útil após o pico festivo lunar ou durante a feira matinal se buscar etnografia religiosa viva",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 2,
+    "summary": "Templo-matriz vivo da ordem taoísta Quanzhen em Xicheng, ligado à linhagem de Qiu Chuji e ao funcionamento cotidiano do taoísmo monástico urbano — com bilheteria acessível mediante passaporte."
+  },
+  {
+    "id": "BJ-876",
+    "name": {
+      "pt": "Museu Nacional do Cinema da China em Pequim (CNFM — Arquitetura, Câmeras e IMAX Noturno)",
+      "zh": "中国电影博物馆",
+      "en": "China National Film Museum (CNFM, Beijing)",
+      "pinyin": "Zhongguo Dianying Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 3.0,
+      "recommended": 5.0,
+      "deep_dive": 7.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 60,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Sex 09:00–17:00 (entra até 16:30); Sáb–Dom 09:00–20:30 (pisos 2–4 encerram 17:00, piso 1 segue até 20:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
+    "reservation_url": "http://www.cnfm.org.cn/",
+    "foreign_visitor_access": "allowed",
+    "best_time": "Dia útil de manhã com reserva via passaporte, ou fim de semana se quiser combinar museu + sessão noturna no complexo",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Maior museu nacional dedicado inteiramente ao cinema em Chaoyang (Pequim): mais de 20 galerias sobre história cinematográfica chinesa desde 1905, câmeras/projetores mecânicos de película, estúdios de efeitos práticos e programação noturna nos fins de semana."
+  },
+  {
+    "id": "BJ-877",
+    "name": {
+      "pt": "Museu Nacional dos Correios e Selos da China em Pequim (Redes Postais e Epistolografia)",
+      "zh": "中国邮政邮票博物馆",
+      "en": "China National Postal and Stamp Museum (Beijing)",
+      "pinyin": "Zhongguo Youzheng Youpiao Bowuguan"
+    },
+    "entity_type": "museum",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 2.5,
+      "deep_dive": 4.0
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 0,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Ter–Dom 09:00–16:00 (última entrada entre 15:00 e 15:30)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados; sujeito a pausas eventuais de montagem de exposição)"
+    ],
+    "reservation_required": true,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Manhã entre terça e sexta-feira com confirmação telefônica prévia (010-65213816)",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Museu nacional dedicado à história dos sistemas de correio imperial, estações de muda a cavalo ('yizhan'), rotas de telégrafo-correio e coleções completas de selos da China Qing, Republicana, Zonas Liberadas e RPC."
+  },
+  {
+    "id": "BJ-878",
+    "name": {
+      "pt": "fRUITYSPACE Beijing (Loja de Discos Experimentais de Dia e Clube Subterrâneo à Noite)",
+      "zh": "北京fRUITYSPACE",
+      "en": "fRUITYSPACE Beijing (Music & Underground Club)",
+      "pinyin": "Beijing fRUITYSPACE"
+    },
+    "entity_type": "music",
+    "city_id": "beijing",
+    "parent_id": null,
+    "has_coords": false,
+    "coords": null,
+    "images_count": 0,
+    "duration_hours": {
+      "minimum": 1.5,
+      "recommended": 3.0,
+      "deep_dive": 4.5
+    },
+    "time_hours": {
+      "travel": null,
+      "waiting": null,
+      "total": null
+    },
+    "cost": {
+      "currency": "CNY",
+      "minimum": 0,
+      "maximum": 150,
+      "verified_at": "2026-12-21"
+    },
+    "opening_hours": "Espaço diurno/discos ~11:00–19:00; shows e noites experimentais normalmente a partir de ~20:00–20:30 conforme programação",
+    "closed_days": [],
+    "reservation_required": false,
+    "reservation_url": null,
+    "foreign_visitor_access": "allowed",
+    "best_time": "Fim de tarde na Sanlian Taofen + discos no fRUITYSPACE e show experimental noturno se houver programação no calendário semanal",
+    "availability": "unverified",
+    "effort": {
+      "physical": null,
+      "cognitive": null,
+      "emotional": null
+    },
+    "highlights_count": 3,
+    "has_historical_context": true,
+    "sources_count": 1,
+    "summary": "Espaço cultural independente e subsolo musical em frente à livraria Sanlian Taofen em Dongcheng — operando como café e loja de discos experimentais/noise durante o dia e palco underground de música eletrônica e avant-garde à noite."
+  }
+]

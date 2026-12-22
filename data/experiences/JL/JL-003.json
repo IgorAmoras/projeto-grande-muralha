@@ -35,8 +35,8 @@
     "changchun"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.86138,
+    "longitude": 125.28638,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -61,18 +61,18 @@
     "closed_days": [
       "Segunda-feira (exceto feriados)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "unknown",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ou início da tarde em dia útil para percorrer estúdios, laboratórios ópticos e acervo sonoro",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-003-01",
+      "type": "cover",
+      "author": "Antolavoasio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%BD%B1%E5%A4%A7%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E9%95%BF%E5%BD%B1%E5%A4%A7%E9%97%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal do antigo Estúdio de Cinema de Changchun",
+      "caption_pt": "Fachada histórica de entrada do Changchun Film Studio Museum na Rua Hongqi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-003-02",
+      "type": "gallery",
+      "author": "Antolavoasio",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%95%BF%E5%BD%B1%E7%94%B5%E5%BD%B1%E9%99%A2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%E9%95%BF%E5%BD%B1%E7%94%B5%E5%BD%B1%E9%99%A2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Cinema do complexo Changchun Film Studio",
+      "caption_pt": "Antigo edifício de exibição e complexo cultural anexo ao museu do estúdio",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-003-03",
+      "type": "gallery",
+      "author": "Francesc Fort",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changchun_Film_Studio_-_statue.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Changchun_Film_Studio_-_statue.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura do logotipo oficial do Estúdio de Cinema de Changchun",
+      "caption_pt": "Emblema escultórico clássico dos estúdios de Changchun no pátio do complexo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-003-04",
+      "type": "gallery",
+      "author": "Francesc Fort",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cinema_del_Changchun_Film_Studio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Cinema_del_Changchun_Film_Studio.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista lateral do cinema e edifício do estúdio de Changchun",
+      "caption_pt": "Arquitetura modernista do complexo cinematográfico fundado em 1945/1955",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-003-05",
+      "type": "gallery",
+      "author": "Francesc Fort",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dong_Cunrui_-_Changchun_Film_Studio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Dong_Cunrui_-_Changchun_Film_Studio.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura comemorativa do filme Dong Cunrui no Changchun Film Studio",
+      "caption_pt": "Homenagem estatuária a uma das produções clássicas históricas rodadas no estúdio",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "山河为卷 时空密码—跟着文博游吉林（0001—0005）",
@@ -138,6 +209,26 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Changchun Film Studio — Wikidata Q5071736",
+      "url": "https://www.wikidata.org/wiki/Q5071736",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Changchun Film Studio Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Changchun_Film_Studio_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -146,7 +237,8 @@
     "Conferir acesso ao laboratório e ao estúdio, política de fotos e mediação em inglês. O complexo inclui cinema e sala de concertos, sem garantia de apresentação ou entrada conjunta.",
     "Durações são estimativas editoriais, sem filas ou deslocamentos. Revalidar funcionamento em fevereiro de 2027, inclusive no feriado lunar.",
     "Gem-03 Dimensão B: tarifa de balcão ~90 CNY e museu fechado às segundas-feiras em Changchun.",
-    "Dimensão B4 (2026-12-21): Tarifa adulta de referência ~90 CNY (descontos estudantis ~45–60 CNY); vizinho imediato do shopping coberto temático 'Zhe Youshan' ('这有山') útil para pausa térmica após -15 °C externos em Changchun."
+    "Dimensão B4 (2026-12-21): Tarifa adulta de referência ~90 CNY (descontos estudantis ~45–60 CNY); vizinho imediato do shopping coberto temático 'Zhe Youshan' ('这有山') útil para pausa térmica após -15 °C externos em Changchun.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do complexo Changchun Film Studio (Wikidata Q5071736) na Rua Hongqi."
   ],
   "active": true
 }

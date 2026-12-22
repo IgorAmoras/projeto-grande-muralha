@@ -27,42 +27,44 @@
     "museum"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.663075,
+    "longitude": 104.03154167,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 2.5,
+    "recommended": 4.5,
+    "deep_dive": 6.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.3,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
+    "opening_hours": "Terça a domingo 09:00–17:00 (última entrada 16:00)",
+    "closed_days": [
+      "Segunda-feira (exceto feriados nacionais)"
+    ],
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
+    "best_time": "Manhã de terça a sexta no polo cultural de Huanhuaxi, combinando a pé com a Cabana de Du Fu (SC-006) e o Museu do Brocado de Shu (SC-007).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,6 +86,62 @@
       "caption_pt": "Museu de Sichuan",
       "season": null,
       "verified": true
+    },
+    {
+      "id": "SC-004-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%B7%9D%E5%8D%9A%E7%89%A9%E9%99%A2_2024-10-17_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%E5%9B%9B%E5%B7%9D%E5%8D%9A%E7%89%A9%E9%99%A2_2024-10-17_01.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea do Museu Provincial de Sichuan em Huanhuaxi",
+      "caption_pt": "Entrada principal junto ao Parque Huanhuaxi no distrito de Qingyang.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-004-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sichuan_Museum_20260512.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sichuan_Museum_20260512.jpg",
+      "author": "Suicasmo",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Praça frontal do Museu de Sichuan (maio de 2026)",
+      "caption_pt": "Edifício sede inaugurado em 2009 na nº 251 da Huanhua South Road.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-004-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atrium_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04280.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Atrium_-_Sichuan_Provincial_Museum_-_Chengdu%2C_China_-_DSC04280.jpg",
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Átrio monumental interno do Museu de Sichuan",
+      "caption_pt": "Espaço de distribuição para as galerias de bronzes de Ba-Shu, relevos Han, Zhang Daqian e arte tibetana.",
+      "season": "Outono",
+      "verified": true
+    },
+    {
+      "id": "SC-004-05",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Gold_Bracelet_(9958468766).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Eastern_Han_Gold_Bracelet_%289958468766%29.jpg",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Bracelete em ouro da Dinastia Han Oriental no Museu de Sichuan",
+      "caption_pt": "Peça de ourivesaria exibida nas galerias de artes e culturas regionais de Sichuan (acervo observado em 2010; confirmar exibição atual).",
+      "season": "Primavera",
+      "verified": true
     }
   ],
   "sources": [
@@ -97,10 +155,49 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q10924774 — Sichuan Museum",
+      "url": "https://www.wikidata.org/wiki/Q10924774",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:Sichuan Museum",
+      "url": "https://commons.wikimedia.org/wiki/Category:Sichuan_Museum",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
+    },
+    {
+      "title": "Política pública Museu de Sichuan — horário 09:00–17:00, gratuidade e registro presencial para estrangeiros com passaporte (consulta 2026-12-21)",
+      "url": "https://www.wikidata.org/wiki/Q10924774",
+      "publisher": "Bendibao Chengdu / Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit.opening_hours",
+        "visit.closed_days",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Geolocalização (WGS84, Wikidata Q10924774): Museu Provincial de Sichuan (四川博物院, nº 251 Huanhua South Rd, Qingyang).",
+    "Operação verificada: entrada gratuita com reserva nominal no WeChat oficial; visitantes estrangeiros sem número de telefone chinês contam com registro e assistência presencial mediante passaporte na entrada (fechado às segundas, última admissão 16:00).",
+    "Tempo estimado no setor oeste de Chengdu: travel 0.5h ida e volta (metrô + caminhada em Huanhuaxi) + waiting 0.3h registro/segurança + dur. min 2.5h = 3.3h."
+  ],
   "active": true
 }

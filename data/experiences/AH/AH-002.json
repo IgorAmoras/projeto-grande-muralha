@@ -34,8 +34,8 @@
     "宏村"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.0036111,
+    "longitude": 117.9816667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 104,
+    "maximum": 104,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Inverno (dez–fev): 08:00–17:00 (bilhete adulto 104 CNY válido por 3 dias consecutivos com entradas múltiplas)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Chegar entre 07:00 e 08:00 ou pernoitar na vila para fotografar os espelhos do Lago Sul e o Lago da Lua antes da chegada das excursões",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,48 @@
       "alt_pt": "Lago da Lua em Hongcun",
       "caption_pt": "Lago da Lua em Hongcun · 22/10/2022",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "AH-002-02",
+      "type": "gallery",
+      "author": "Giovanni Boccardi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_Villages_in_Southern_Anhui_%E2%80%93_Xidi_and_Hongcun-114149.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Ancient_Villages_in_Southern_Anhui_%E2%80%93_Xidi_and_Hongcun-114149.jpg",
+      "license": "CC BY-SA 3.0 igo",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+      "alt_pt": "Paredes brancas e telhados em cabeça-de-cavalo refletidos no Lago Sul em Hongcun",
+      "caption_pt": "Sistema hidráulico comunitário projetado no início do século XV em formato simbólico de búfalo",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "AH-002-03",
+      "type": "gallery",
+      "author": "Chi King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(188684777).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/500px_photo_%28188684777%29.jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Lago da Lua (Yuezhao) cercado por solares mercantis tradicionais Huizhou em Hongcun",
+      "caption_pt": "Reservatório central de água potável, combate a incêndios e regulação microclimática da aldeia",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "AH-002-04",
+      "type": "gallery",
+      "author": "Chi King",
+      "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(188684781).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/500px_photo_%28188684781%29.jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Ponte arqueada em pedra atravessando o Lago Sul diante das montanhas de Yixian",
+      "caption_pt": "Eixo principal de chegada à aldeia preservada Patrimônio Mundial da UNESCO",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -118,6 +160,27 @@
         "highlights",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q4008 — Hongcun",
+      "url": "https://www.wikidata.org/wiki/Q4008",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Hongcun winter opening hours (08:00-17:00) & 104 CNY 3-day ticket",
+      "url": "https://www.qunar.com/",
+      "publisher": "Qunar / Yixian Tourism",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -125,7 +188,8 @@
   "notes": [
     "Manter a visita nas vias e espaços autorizados. Confirmar entrada nos edifícios, bilhete da vila e transporte desde o condado de Yi. A neve não é pressuposto da visita.",
     "Durações estimadas para exploração, sem transporte nem filas.",
-    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas."
+    "Revalidar condições para fevereiro de 2027, inclusive feriados, documento estrangeiro, idiomas e regras fotográficas.",
+    "Coordenada WGS84: Wikidata Q4008 (Hongcun, Yixian: 30.0036111, 117.9816667)."
   ],
   "active": true
 }

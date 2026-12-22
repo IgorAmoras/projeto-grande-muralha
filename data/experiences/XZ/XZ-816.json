@@ -35,8 +35,8 @@
     "Tibete"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.69679306,
+    "longitude": 91.13274694,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -52,12 +52,12 @@
   "cost": {
     "currency": "CNY",
     "minimum": 50,
-    "maximum": 60,
-    "verified_at": "2026-12-21"
+    "maximum": 50,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Debates vespertinos tipicamente seg–sáb (~15:00–17:00) mediante TTP e guia",
+    "opening_hours": "Inverno: ~09:00–17:00 (corte ~16:00); debates filosóficos 15:00–16:30/17:00 seg–sáb (sem debate aos domingos; no inverno exames ou neve podem suspender)",
     "closed_days": [
       "Domingos (para sessão de debates) e período anual de suspensão do TTP (geralmente fim fev–mar)"
     ],
@@ -68,13 +68,13 @@
       "Início de fevereiro costuma ser acessível se não coincidir com o início do bloqueio regulatório de primavera."
     ],
     "best_time": "À tarde (~15:00) entre segunda e sábado exclusivamente na primeira quinzena de fevereiro caso o TTP esteja liberado",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-816-01",
+      "type": "cover",
+      "author": "Antoine Taveneaux",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sera_Monastery4.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Sera_Monastery4.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio murado e grandes fachadas vermelhas e ocres do Mosteiro Sera em Lhasa",
+      "caption_pt": "Um dos três grandes mosteiros universitários da escola Gelugpa no Tibete",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "XZ-816-02",
+      "type": "gallery",
+      "author": "cattan2011",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sera_Monastery,_Tibet.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sera_Monastery%2C_Tibet.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Jardim sombreado dos debates filosóficos e telhados do Mosteiro Sera",
+      "caption_pt": "Local onde monges praticam dialética gestual todas as tardes exceto domingos",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-816-03",
+      "type": "gallery",
+      "author": "cattan2011",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sera_Monastery_in_2017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Sera_Monastery_in_2017.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Eixo principal e colégios monásticos preservados no setor norte de Lhasa",
+      "caption_pt": "Arquitetura acadêmica tibetana voltada ao estudo lógico-epistemológico",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-816-04",
+      "type": "gallery",
+      "author": "cattan2011",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sera_Monastery_passage_in_2017.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Sera_Monastery_passage_in_2017.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Corredores calcários entre residências monásticas e capelas de Sera",
+      "caption_pt": "Circulação interna tranquila antes do horário dos debates às 15h00",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "XZ-816-05",
+      "type": "gallery",
+      "author": "RThiele",
+      "source_url": "https://commons.wikimedia.org/wiki/File:348Sandbild_im_Sera_Kloster.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/348Sandbild_im_Sera_Kloster.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Mandala cerimonial desenhada em areia colorida no interior do Mosteiro Sera",
+      "caption_pt": "Arte ritual efêmera ligada às práticas filosóficas e meditativas do colégio",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qnly.com/",
@@ -95,12 +166,34 @@
         "visit.foreign_visitor_access",
         "seasonality"
       ]
+    },
+    {
+      "title": "Wikidata — Sera Monastery Q124848",
+      "url": "https://www.wikidata.org/wiki/Q124848",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Sera Monastery — debates às 15:00 (exceto domingo) e tarifa de 50 CNY",
+      "url": "https://www.smzdm.com/",
+      "publisher": "SMZDM / Lhasa Travel Guide",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "cost",
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Tibete (G3-B027)."
+    "Campanha Expansão Tibete (G3-B027).",
+    "Coordenada WGS84: Mosteiro Sera no Wikidata Q124848 (29.69679306, 91.13274694)."
   ],
   "active": true
 }

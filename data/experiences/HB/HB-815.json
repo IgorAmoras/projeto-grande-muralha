@@ -36,8 +36,8 @@
     "Wuhan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5498188,
+    "longitude": 114.3051442,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-815-01",
+      "type": "cover",
+      "author": "ZhengZhou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHot_Dry_Noodles.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hot_Dry_Noodles.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tigela de Re Gan Mian, macarrão seco quente com pasta de gergelim típico de Wuhan",
+      "caption_pt": "Re Gan Mian (热干面), prato símbolo do 'guozao' (café da manhã de rua) em Wuhan · foto: ZhengZhou",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-815-02",
+      "type": "gallery",
+      "author": "Azload",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A3_wuhan_local_food.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/3_wuhan_local_food.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Trio clássico do café da manhã de Wuhan com reganmian, mianwo e nuomiji",
+      "caption_pt": "Trio matinal clássico de Wuhan: reganmian, rosquinha frita mianwo e nuomiji · foto: Azload",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-815-03",
+      "type": "gallery",
+      "author": "Auongkinghe",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%B2%9C%E9%B1%BC%E7%B3%8A%E6%B1%A4%E7%B2%89%E8%B1%86%E7%9A%AE%E5%A5%97%E9%A4%90_20251018.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/%E9%B2%9C%E9%B1%BC%E7%B3%8A%E6%B1%A4%E7%B2%89%E8%B1%86%E7%9A%AE%E5%A5%97%E9%A4%90_20251018.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caldo espesso de peixe xianyu hutangfen servido com sanxian doupi em Wuhan",
+      "caption_pt": "Combinado tradicional de hutangfen (caldo espesso de peixe com pimenta) e doupi recheado em Wuhan (2025) · foto: Auongkinghe",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-815-04",
+      "type": "gallery",
+      "author": "Auongkinghe",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%86%8A%E5%A4%AA%E5%A9%86%E7%B2%AE%E9%81%93%E8%A1%97%E5%BA%97_20251004_072615.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%E7%86%8A%E5%A4%AA%E5%A9%86%E7%B2%AE%E9%81%93%E8%A1%97%E5%BA%97_20251004_072615.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada de casa tradicional de café da manhã matinal na rua Liangdao Street em Wuchang",
+      "caption_pt": "Casa de 'guozao' aberta às 07h26 na rua gastronômica Liangdao Street, Wuchang (2025) · foto: Auongkinghe",
+      "season": "outono",
+      "verified": true
+    },
+    {
+      "id": "HB-815-05",
+      "type": "gallery",
+      "author": "Auongkinghe",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%86%8A%E5%A4%AA%E5%A9%86%E5%BA%97%E5%86%85_20251011_1214.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%E7%86%8A%E5%A4%AA%E5%A9%86%E5%BA%97%E5%86%85_20251011_1214.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ambiente interno popular de casa matinal de dumplings e macarrão na Liangdao Street",
+      "caption_pt": "Interior de loja tradicional de massa e caldo matinal na Liangdao Street em Wuhan (2025) · foto: Auongkinghe",
+      "season": "outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.wuhan.gov.cn/",
@@ -95,13 +166,26 @@
         "visit.opening_hours",
         "highlights"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 粮道街 Liangdao Street (way/740776416) e 山海关路 (way/177794593)",
+      "url": "https://www.openstreetmap.org/way/740776416",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Liangdao Street combina facilmente a pé com Tanhualin e a Ponte do Yangtzé (HB-810); Shanhaiguan Road combina com a orla de Hankou e as antigas concessões.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada principal ancorada no eixo gastronômico da Liangdao Street em Wuchang (粮道街, OSM way/740776416: 30.5498188, 114.3051442); o segundo polo complementar em Hankou, Shanhaiguan Road (山海关路, OSM way/177794593), localiza-se em 30.6052793, 114.3038101.",
+    "Rejeições fotográficas GEM-04: excluídas fotos de reganmian de Shashi e Xinyang (Henan) em favor das 5 imagens autênticas de Wuhan e da própria Liangdao Street."
   ],
   "active": true
 }

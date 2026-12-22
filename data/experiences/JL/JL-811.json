@@ -38,8 +38,8 @@
     "inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 42.006,
+    "longitude": 128.057,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-811-01",
+      "type": "cover",
+      "author": "Farm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baekdu_Mountain_Winter.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Baekdu_Mountain_Winter.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Encosta nevada do Monte Changbai / Paektu no rigor do inverno de Jilin",
+      "caption_pt": "Condições típicas de inverno na zona subalpina e cratera de Changbaishan (dezembro de 2009)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-811-02",
+      "type": "gallery",
+      "author": "Sinopitt",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tianchi_Lake_Panorama.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tianchi_Lake_Panorama.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Panorama da caldeira vulcânica do Lago Celestial (Tianchi) no Monte Changbai",
+      "caption_pt": "Vista ampla do lago de cratera na fronteira China–Coreia (outubro, fora do período de congelamento integral)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JL-811-03",
+      "type": "gallery",
+      "author": "Mark Scott Johnson from Sydney, Australia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Paektu7.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Mount_Paektu7.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Teleférico e crista vulcânica na região do Lago Celestial",
+      "caption_pt": "Infraestrutura de acesso em encosta vulcânica de alta altitude (vista de verão)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-811-04",
+      "type": "gallery",
+      "author": "Laika ac from USA",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Laika_ac_Mt._Paekdu_(7998657081).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Laika_ac_Mt._Paekdu_%287998657081%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Borda vulcânica e falésias da caldeira de Tianchi no Monte Changbai",
+      "caption_pt": "Afloramentos piroclásticos e desnível escarpado da cratera Tianchi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-811-05",
+      "type": "gallery",
+      "author": "Dcpeets",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Changbaishan_Tianchi_from_western_rim.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Changbaishan_Tianchi_from_western_rim.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lago Tianchi observado a partir da borda oeste da cratera",
+      "caption_pt": "Vista do espelho lacustre de origem vulcânica no maciço de Changbaishan",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Heaven_Lake",
@@ -95,13 +166,24 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Heaven Lake (Changbaishan Tianchi) — Wikidata Q714023",
+      "url": "https://www.wikidata.org/wiki/Q714023",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Custos Vertente Norte: ingresso 105 CNY + ônibus ecológico 85 CNY + van 4x4 até o cume de Tianchi 80 CNY = 270 CNY (se o cume fechar por clima, o trecho de 80 CNY não é cobrado/é reembolsado). Vertente Sul fecha no inverno.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 no Lago Tianchi (Wikidata Q714023); o acesso pela Encosta Norte parte do centro de visitantes de Erdaobaihe (~270 CNY somando ingresso, ônibus ecológico e van 4x4 ao cume, cota liberada 7 dias antes às 18:00 no WeChat '长白山', sujeito a fechamento diário por vento forte ou nevasca em fevereiro)."
   ],
   "active": true
 }

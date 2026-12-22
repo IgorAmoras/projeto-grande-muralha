@@ -37,8 +37,8 @@
     "Panzhihua"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 26.52433,
+    "longitude": 101.73193,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 4.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.15,
+    "total": 2.75
   },
   "cost": {
     "currency": "CNY",
@@ -74,9 +74,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SC-812-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada monumental do Museu da Construção da Terceira Frente em Panzhihua (janeiro)",
+      "caption_pt": "Registro recente de inverno (14/01/2026) mostrando o sol seco de inverno característico de Panzhihua no extremo sul de Sichuan.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "SC-812-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Third_Line_Construction_Museum_of_China_in_Panzhihua_(20231001134440).jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/The_Third_Line_Construction_Museum_of_China_in_Panzhihua_%2820231001134440%29.jpg",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Praça e volumes arquitetônicos do Museu da Terceira Frente em Panzhihua",
+      "caption_pt": "Acervo industrial-estratégico dedicado à interiorização siderúrgica, ferroviária e energética da China (1964–1980).",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Third_Front_(China)",
@@ -96,13 +125,37 @@
         "summary",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata Q98074560 — Third Line Construction Museum of China (Panzhihua)",
+      "url": "https://www.wikidata.org/wiki/Q98074560",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates",
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Third Line Construction Museum files",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%94%80%E6%9E%9D%E8%8A%B1%E4%B8%AD%E5%9B%BD%E4%B8%89%E7%BA%BF%E5%BB%BA%E8%AE%BE%E5%8D%9A%E7%89%A9%E9%A6%86_2026-01-14_01.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: 77 Sanxian Avenue, Panzhihua, Sichuan (攀枝花市三线大道77号). Gratuito mediante registro com documento/passaporte na entrada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição HTTPS sob VPN corporativa.",
+    "Geolocalização (WGS84, Wikidata Q98074560): Museu da Construção da Terceira Frente da China em Panzhihua (77 Sanxian Avenue, Panzhihua).",
+    "Gratuito e sem reserva prévia (apresentação de documento/passaporte na entrada); fechado às segundas exceto feriados.",
+    "Tempo estimado dentro de Panzhihua (desde o centro ou estação Panzhihua Sul ~30 min por trecho): travel 0.6h ida e volta + waiting 0.15h + dur. min 2.0h = 2.75h."
   ],
   "active": true
 }

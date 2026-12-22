@@ -37,8 +37,8 @@
     "Guangxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.8169481,
+    "longitude": 108.3159186,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,22 +59,24 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": "Quarteirão aberto 24h; museus internos e lojas ~9h/10h–22h; casas tradicionais de Laoyoufen próximas operam até tarde (Shuji na Qixing Rd funciona 24h).",
-    "closed_days": [],
+    "opening_hours": "Quarteirão histórico aberto 24h; museus e antigas residências internas operam Ter–Dom ~09:00–17:00",
+    "closed_days": [
+      "Segunda-feira nas casas-museu internas"
+    ],
     "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Temperatura confortável (12–22 °C) em fevereiro em Nanning; feiras e iluminação festiva durante o Ano-Novo Lunar."
     ],
-    "best_time": "Fim de tarde e noite (17h–22h).",
-    "availability": "unverified",
+    "best_time": "Final de tarde entrando pela noite para ver as arcadas iluminadas e jantar laoyoufen no centro histórico de Nanning",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +84,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GX-811-01",
+      "type": "cover",
+      "author": "重庆轨交18",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alameda histórica de tijolos e madeira restaurada em Sanjie Liangxiang, Nanning",
+      "caption_pt": "Arquitetura comercial tradicional do bairro preservado no centro antigo de Nanning",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "GX-811-02",
+      "type": "gallery",
+      "author": "MspreilsCN",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Travessa de pedestres e casario tradicional em Sanjie Liangxiang (fev. 2026)",
+      "caption_pt": "Registro recente de fevereiro de 2026 mostrando a ambiência real de inverno em Nanning",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -95,13 +126,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 三街两巷 南宁",
+      "url": "https://www.openstreetmap.org/way/908428559",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Metrô Linhas 1/2 Estação Chaoyang Square (朝阳广场站). Casas tradicionais de Laoyoufen recomendadas na área: Wanguo (1945), Fuji (Zhongshan/Minzhu Rd) e Shuji (Qixing Rd, 24h).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: way OSM 908428559 (三街两巷 em Xingning, Nanning)."
   ],
   "active": true
 }

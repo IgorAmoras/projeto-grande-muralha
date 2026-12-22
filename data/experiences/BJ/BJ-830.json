@@ -36,8 +36,8 @@
     "1937"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.850815,
+    "longitude": 116.219896,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.2,
+    "waiting": 0.25,
+    "total": 4.95
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-830-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Lugou_Bridge_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lugou_Bridge_1.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Vista externa dos arcos de pedra da Ponte Marco Polo (Lugou) em Pequim",
+      "caption_pt": "Ponte Marco Polo / Lugou (1189–1192) sobre o rio Yongding (14/09/2025)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-830-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Lugou-Bridge-lions-3594.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lugou-Bridge-lions-3594.jpg",
+      "author": "User:Vmenkov",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Leões de pedra esculpidos no guarda-corpo da Ponte Lugou com a Fortaleza Wanping ao fundo",
+      "caption_pt": "Leões esculpidos da Ponte Lugou diante da Fortaleza Wanping (20/08/2008)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-830-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Wanping_Castle_10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wanping_Castle_10.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Muralha e portão da Fortaleza Ming de Wanping",
+      "caption_pt": "Muralha histórica da Fortaleza Wanping (14/09/2025)",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "BJ-830-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Memorial_Hall_of_the_Chinese_People%27s_War_of_Resistance_Against_Japanese_Aggression_1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_of_the_Chinese_People%27s_War_of_Resistance_Against_Japanese_Aggression_1.jpg",
+      "author": "H2v5o68z",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Fachada principal do Museu da Guerra de Resistência do Povo Chinês contra a Agressão Japonesa",
+      "caption_pt": "Museu da Guerra de Resistência em Wanping (14/09/2025)",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.1937china.com/",
@@ -98,13 +155,25 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q700376",
+      "title": "Museum of the War of Chinese People's Resistance Against Japanese Aggression (Q700376) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Museu da Guerra de Resistência é gratuito e dispensa reserva prévia para indivíduos (apresentar passaporte na segurança); apenas o Salão do Diorama (半景画厅) pede reserva gratuita. A área da Ponte Lugou cobra ingresso separado (~20 CNY; confirmar valor vigente no local).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84 no Museu da Guerra de Resistência em Wanping (Q700376); Ponte Lugou em 39.849039, 116.212886 (Q1060121) e Fortaleza Wanping em 39.85, 116.22 (Q1538571). Metrô Linha 16 até Wanpingcheng.",
+    "Tempo estimado (time_hours): travel=1.2h (ida e volta metrô Linha 16 até Wanpingcheng a partir do centro); waiting=0.25h (registro de passaporte no museu + bilheteria da ponte); total=4.95h sobre recommended=3.5h."
   ],
   "active": true
 }

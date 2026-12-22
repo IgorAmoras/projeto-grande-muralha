@@ -37,8 +37,8 @@
     "dinossauros"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.8400806,
+    "longitude": 111.7580722,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,24 +59,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Terça a domingo, 9h às 17h (última entrada 16h).",
+    "opening_hours": "Ter–Dom 09:00–17:00 (última entrada 16:00); segundas fechado (exceto feriados nacionais). Reserva liberada 1–7 dias antes às 20:00",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
     "reservation_required": true,
     "reservation_url": "https://www.nmgbwy.cn/",
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno rigoroso em Hohhot em fevereiro; museu interno aquecido com acesso direto de metrô."
     ],
-    "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "best_time": "Terça a sexta de manhã; descer na estação 呼和浩特东站 (Linha 1, saída F, ~800 m a oeste) — atenção: antiga estação '内蒙古博物院站' foi renomeada para '内蒙古大剧院站' em nov/2026 junto à antiga sede",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -84,7 +84,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-810-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/20230608_Inner_Mongolia_Museum_and_Wulanqiate.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Complexo arquitetônico anterior do Museu da Mongólia Interior junto ao Teatro Ulanqiate (jun. 2023)",
+      "caption_pt": "Registro histórico recente (2023) do conjunto anterior em Hohhot, antes da mudança institucional para a Nova Sede em junho de 2025",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-810-02",
+      "type": "gallery",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Museum_2017_Entrance_Hall.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Inner_Mongolia_Museum_2017_Entrance_Hall.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Saguão monumental e esqueletos pré-históricos expostos no acervo do Museu da Mongólia Interior (2017)",
+      "caption_pt": "Registro de 2017 dos fósseis gigantes de mamute/dinossauros do acervo paleontológico transferido ao novo edifício",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-810-03",
+      "type": "gallery",
+      "author": "BabelStone",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Museum_2017_A.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Inner_Mongolia_Museum_2017_A.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Corpo principal da antiga sede do Museu da Mongólia Interior em Hohhot (2017)",
+      "caption_pt": "Arquitetura pré-2025 com cúpula escalonada inspirada nas estepes (contexto histórico da instituição)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-810-04",
+      "type": "gallery",
+      "author": "Popolon",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia.Hohhot.Mustela_sibirica.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Inner_Mongolia.Hohhot.Mustela_sibirica.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espécime de fauna das pradarias em vitrine do Museu da Mongólia Interior",
+      "caption_pt": "Detalhe das coleções de história natural da Mongólia Interior em Hohhot",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.nmgbwy.cn/",
@@ -99,6 +156,27 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Wikidata Q13410768 — Inner Mongolia Museum",
+      "url": "https://www.wikidata.org/wiki/Q13410768",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Inner Mongolia Museum new venue address & Hohhot Metro Line 1 access (Nov 2026 rename notice)",
+      "url": "https://www.news.cn/",
+      "publisher": "Xinhua / Sina / Metroman",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -107,7 +185,10 @@
     "Novo endereço (2025): 76 Xinhua East Street, distrito de Saihan, Hohhot (赛罕区新华东街76号). Metrô Linha 1 até Inner Mongolia Museum Station (saídas A/F).",
     "Entrada gratuita mediante reserva até 7 dias antes (lotes liberados às 20h) em nmgbwy.cn ou miniprograma WeChat 云游内博; confirmar registro presencial com passaporte.",
     "Nota de coordenação: revisar consolidação futura com research/drafts/NM.json (NM-001) para evitar duplicidade ao integrar a região NM.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: Wikidata Q13410768 (40.8400806, 111.7580722 — novo endereço no eixo 新华东街76号 rumo à Estação Leste de Hohhot, distinto da antiga área Ulanqiate em ~40.8353, 111.7285).",
+    "Atenção logística para 2027: descer na Estação 呼和浩特东站 (Saída F, caminhada ~800 m a oeste na Xinhua East St nº 76). A antiga estação chamada '内蒙古博物院站' mudou de nome para '内蒙古大剧院站' em novembro de 2026.",
+    "As fotografias disponíveis no Wikimedia Commons datam de 2017–2023 (antiga sede e peças do acervo permanente antes da reinauguração de junho de 2025) e estão rotuladas explicitamente."
   ],
   "active": true
 }

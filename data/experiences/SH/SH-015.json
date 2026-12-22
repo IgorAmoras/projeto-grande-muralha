@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.5,
+    "total": 3.6
   },
   "cost": {
     "currency": "CNY",
@@ -58,22 +58,22 @@
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Luzes tipicamente ~17:00-22:00 (em dias de pico pode iniciar bilheteria a partir das 14:00; fechado na véspera do Ano-Novo em 05/02/2027)",
     "closed_days": [],
     "reservation_required": null,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Início anunciado em 15/01/2027 por 38 dias. Contagem inclusiva sugere 21/02 como último dia, a confirmar."
     ],
-    "best_time": null,
+    "best_time": "Noite de segunda a quinta-feira (evitando sextas, fins de semana e a semana de pico logo após 06/02) com chegada ~17:00 para ver o acendimento crepuscular.",
     "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,62 @@
       "alt_pt": "Lanternas da festa de Yuyuan em Xangai em 2026",
       "caption_pt": "Edição anterior de Yuyuan, fotografada em 19/02/2026.",
       "season": "Inverno de 2026",
+      "verified": true
+    },
+    {
+      "id": "SH-015-img-02",
+      "type": "gallery",
+      "author": "Augusthaiho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%AB%E5%9B%AD%E7%81%AF%E4%BC%9A04039.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E8%B1%AB%E5%9B%AD%E7%81%AF%E4%BC%9A04039.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte dos Nove Ângulos iluminada durante o Festival das Lanternas de Yuyuan no inverno",
+      "caption_pt": "Instalações luminosas na Ponte dos Nove Ângulos durante o Festival das Lanternas do Ano-Novo Chinês.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-015-img-03",
+      "type": "gallery",
+      "author": "Augusthaiho",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B1%AB%E5%9B%AD%E5%BA%99%E4%BC%9A04037.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%E8%B1%AB%E5%9B%AD%E5%BA%99%E4%BC%9A04037.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto monumental de lanternas iluminando a feira tradicional de Yuyuan à noite",
+      "caption_pt": "Pavilhões tradicionais e esculturas luminosas refletidas no espelho d'água em fevereiro.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-015-img-04",
+      "type": "gallery",
+      "author": "Marek Śliwecki",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arquitetura tradicional iluminada no bazar histórico de Yuyuan em fevereiro",
+      "caption_pt": "Noite de inverno no conjunto comercial histórico vizinho ao Jardim Yu (fevereiro de 2026).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-015-img-05",
+      "type": "gallery",
+      "author": "Chainwit.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-Apr_Shanghai_Yu_Yuan_Garden_%E8%B1%AB%E5%9B%AD_-_img_20.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/2024-Apr_Shanghai_Yu_Yuan_Garden_%E8%B1%AB%E5%9B%AD_-_img_20.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Pavilhão clássico e rochas ornamentais Taihu no interior do Jardim Yuyuan",
+      "caption_pt": "Arquitetura paisagística Ming preservada no núcleo do Jardim Yuyuan.",
+      "season": "spring",
       "verified": true
     }
   ],
@@ -121,13 +177,25 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Yuyuan Lantern Festival — visitor & 2027 dates reference",
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai_Traditional_Buildings_at_Yuyuan_Bazaar.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Estimativa editorial de permanência. Revalidar horários por núcleo, bilhetes, identificação, filas e bloqueios. Não confundir acesso à festa com ingresso no jardim.",
-    "Referência de câmera WGS84 em 2026, sem garantia de acesso ao mesmo ponto."
+    "Referência de câmera WGS84 em 2026, sem garantia de acesso ao mesmo ponto.",
+    "Janela 2027: em 2027 o Ano-Novo Lunar ocorre em 06/02 e o Festival das Lanternas (Yuanxiao) em 20/02/2027 — edição de 2027 prevista por tradição de 3–5 semanas nesse intervalo (calendário específico de cobrança por dias ainda não publicado para 2027). Ruas externas/BFC ficam abertas gratuitamente; zona folclórica central exige ingresso nominal com passaporte nos dias de pico (Trip.com ou canais locais).",
+    "Tempo estimado (time_hours): travel=0.6h (ida e volta Metrô Linha 10/14 Yuyuan); waiting=0.5h (controle de fluxo sazonal); total=3.6h sobre recommended=2.5h."
   ],
   "active": true
 }

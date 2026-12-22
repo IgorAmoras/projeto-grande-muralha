@@ -35,8 +35,8 @@
     "hidráulica costeira"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 25.40887639,
+    "longitude": 118.97963762,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Inverno (fev): clima ameno em Fujian; nível baixo facilita observar os degraus hidráulicos da alvenaria Song."
     ],
     "best_time": "Manhã ou fim de tarde combinada com deslocamento no corredor ferroviário costeiro Fuzhou–Quanzhou–Xiamen",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-816-01",
+      "type": "cover",
+      "author": "Fanglongzong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Putian_Mulan_Bei_20150314.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Putian_Mulan_Bei_20150314.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Açude-vertedouro medieval de Mulanbei sobre o Rio Mulan em Putian (março)",
+      "caption_pt": "Estrutura granítica do século XI com 33 comportas reguladoras de água doce e contenção de maré salgada",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "FJ-816-02",
+      "type": "gallery",
+      "author": "Fanglongzong",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Putian_Mulan_Bei_20150314-01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Putian_Mulan_Bei_20150314-01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama da barragem hidráulica de Mulanbei em Putian",
+      "caption_pt": "Vista longitudinal do barramento construído na Dinastia Song do Norte para irrigação da planície de Putian",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "FJ-816-03",
+      "type": "gallery",
+      "author": "湖畔老",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Muk-lang-po.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Muk-lang-po.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Detalhes dos pilares divisores e soleira de pedra do açude de Mulanbei",
+      "caption_pt": "Corte hidráulico de cantaria que resiste às enchentes sazonais desde 1083",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "FJ-816-04",
+      "type": "gallery",
+      "author": "湖畔老",
+      "source_url": "https://commons.wikimedia.org/wiki/File:On_Muk-lang-po.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/On_Muk-lang-po.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Passarela superior e canais derivadores de Mulanbei em Putian",
+      "caption_pt": "Sistema gravitacional de distribuição agrícola alimentado pelo reservatório a montante",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://gs.ctrip.com/",
@@ -93,12 +150,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Mulanbei — Wikidata Q11092859",
+      "url": "https://www.wikidata.org/wiki/Q11092859",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Infraestrutura Hidráulica (G3-B018). Acesso gratuito direto sem ingressos para a estrutura da barragem."
+    "Campanha Infraestrutura Hidráulica (G3-B018). Acesso gratuito direto sem ingressos para a estrutura da barragem.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata de Mulanbei (Wikidata Q11092859)."
   ],
   "active": true
 }

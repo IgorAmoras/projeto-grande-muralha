@@ -35,8 +35,8 @@
     "Tianjin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.0282318,
+    "longitude": 117.1286011,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -51,28 +51,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": 0,
-    "maximum": null,
-    "verified_at": "2026-12-21"
+    "minimum": 60,
+    "maximum": 60,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Diariamente ~08:00–16:30 (confirmar horários específicos de áreas internas no inverno)",
+    "opening_hours": "Diariamente 09:00–16:30 (última venda e entrada 16:00)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): frio rural aberto nos arredores de Tianjin; combinar em bate-volta de manhã."
     ],
-    "best_time": "Manhã a partir do centro de Tianjin antes de retornar para programação cultural da tarde",
-    "availability": "unverified",
+    "best_time": "Manhã em dias úteis no vilarejo de Xiaonanhe (Xiqing) para combinar o memorial de Huo Yuanjia e o jardim Jingwu sem excursões escolares",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,12 +93,36 @@
         "visit.opening_hours",
         "historical_context"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 霍元甲纪念馆 天津",
+      "url": "https://www.openstreetmap.org/way/550215377",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Jingwu Gate & Huo Yuanjia Memorial opening hours & tickets",
+      "url": "https://www.trip.com/",
+      "publisher": "Trip.com / Tianjin Municipal Tourism references",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha A China Marcial (G3-B015). A casa histórica costuma ter acesso gratuito; checar taxa eventual em novos pavilhões adjuntos."
+    "Campanha A China Marcial (G3-B015). A casa histórica costuma ter acesso gratuito; checar taxa eventual em novos pavilhões adjuntos.",
+    "Coordenada WGS84: way OSM 550215377 (霍元甲纪念馆 em Jingwu, Xiqing, Tianjin).",
+    "Nenhuma fotografia verificada com licença aberta localizada no Wikimedia Commons até esta auditoria (0 imagens).",
+    "Ingresso adulto padrão ~60 CNY na bilheteria (descontos sazonais ou online em plataformas chinesas); acesso presencial com passaporte."
   ],
   "active": true
 }

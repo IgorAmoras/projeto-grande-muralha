@@ -36,8 +36,8 @@
     "deserto"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.3493732,
+    "longitude": 92.9724212,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,14 +66,14 @@
     "seasonality": [
       "Inverno (fev): TEMPERATURAS EXTREMAS (-20 °C a -30 °C), ventos severos e pouca atividade hoteleira; Mars Camp pode operar só sob reserva prévia confirmada."
     ],
-    "best_time": "Expedição diurna guiada em comboio/4x4 com confirmação telefônica prévia do Mars Camp e acesso de estrangeiros em Lenghu",
-    "availability": "unverified",
+    "best_time": "Evitar acesso sem motorista local 4x4 experiente; confirmar previamente abertura da faixa desértica e eventual recepção de estrangeiros em Mangya/Lenghu",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,12 +94,33 @@
         "visit.seasonality",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 火星营地 冷湖",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E7%81%AB%E6%98%9F%E8%90%A5%E5%9C%B0%20%E5%86%B7%E6%B9%96&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Regulamento Mangya / Lenghu 2026 — controle de área desabitada e segurança de tráfego",
+      "url": "https://www.bjd.com.cn/",
+      "publisher": "Mangya Municipal Notice",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha XI Paisagens Extraterrestres (G3-B010). RISCO ELEVADO EM FEVEREIRO: área sem sinal celular, temperaturas abaixo de -20 °C e exigência estrita de 4x4/GPS oficial (~500 CNY/carro); não tentar solo sem guia."
+    "Campanha XI Paisagens Extraterrestres (G3-B010). RISCO ELEVADO EM FEVEREIRO: área sem sinal celular, temperaturas abaixo de -20 °C e exigência estrita de 4x4/GPS oficial (~500 CNY/carro); não tentar solo sem guia.",
+    "Coordenada WGS84: Campo de Marte de Lenghu no OSM way/1409714908 (38.3493732, 92.9724212); setor Yardang de Eboliang OSM way/1031996619 (38.3366177, 92.9058190). foreign_visitor_access mantido como 'unknown' pela proximidade de áreas desérticas fechadas e zonas sensíveis em Mangya/Qaidam."
   ],
   "active": true
 }

@@ -38,8 +38,8 @@
     "Tibet Travel Permit"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.65305556,
+    "longitude": 91.13222222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Sujeito às mesmas regras de Tibet Travel Permit e eventuais restrições de fevereiro/março descritas em XZ-810."
     ],
     "best_time": "Manhã cedo para acompanhar a peregrinação matinal no Barkhor e visitar o templo antes do fechamento turístico.",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "XZ-811-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20140509_Jokhang_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/20140509_Jokhang_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada cerimonial e cobertura dourada do Templo Jokhang no centro antigo de Lhasa",
+      "caption_pt": "Santuário mais venerado do budismo tibetano fundado no século VII",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-811-02",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20140509_Jokhang_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/20140509_Jokhang_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Rodas de oração e peregrinos em prostração na praça em frente ao Templo Jokhang",
+      "caption_pt": "Dinâmica viva do circuito Barkhor que circunda o núcleo do templo",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "XZ-811-03",
+      "type": "gallery",
+      "author": "Yasunori Koide",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2005_Jokhang_Temple_Tibet.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/2005_Jokhang_Temple_Tibet.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Luz matinal sobre os telhados dourados e mastros rituais de Jokhang",
+      "caption_pt": "Presença urbana central na cidade velha de Lhasa",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "XZ-811-04",
+      "type": "gallery",
+      "author": "ignat",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Around-Jokhang4.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Around-Jokhang4.JPG",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "alt_pt": "Circuito histórico Barkhor em dezembro ao redor dos muros de Jokhang (dez. 2006)",
+      "caption_pt": "Registro efetivo de inverno nas vielas comerciais e devocionais de Lhasa",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "XZ-811-05",
+      "type": "gallery",
+      "author": "Luca Galuzzi ( Lucag )",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_elderly_Tibetan_women_holding_a_prayer_wheel_on_Lhasa,_Barkhor.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/An_elderly_Tibetan_women_holding_a_prayer_wheel_on_Lhasa%2C_Barkhor.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "alt_pt": "Peregrina realizando circunvolução kora com roda de oração no circuito Barkhor",
+      "caption_pt": "Experiência humana e devocional contínua ao longo do perímetro do templo",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Jokhang",
@@ -96,13 +167,24 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata — Jokhang Q735914",
+      "url": "https://www.wikidata.org/wiki/Q735914",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Sujeito a Tibet Travel Permit (入藏函) e acompanhamento por guia licenciado; verificar se o ingresso do Jokhang (referência ~85 CNY fora de isenções) está incluído na campanha de inverno.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenada WGS84: Templo Jokhang no Wikidata Q735914 (29.65305556, 91.13222222); Barkhor Q808281 (29.65032, 91.13314). Nota: templos religiosos NÃO integram a isenção de ingressos 'Winter Tour Tibet'."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Chan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.24277778,
+    "longitude": 120.09666667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "REGRA RIGOROSA: mesmo sendo gratuito desde dez/2025, NÃO aceita agendamento no próprio dia — reservar de 1 a 7 dias antes (vagas abrem às 8h00) no miniprograma 杭州灵隐飞来峰 usando passaporte."
     ],
     "best_time": "Turno da manhã às 7h30 em dia útil (menos filas e névoa matinal no vale).",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-813-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/20231124_Lingyin_Temple_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231124_Lingyin_Temple_01.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhão principal do Mosteiro Lingyin entre cedros centenários em Hangzhou",
+      "caption_pt": "Templo budista Lingyin nos vales arborizados a oeste do Lago Oeste (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-813-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/20231124_Lingyin_Temple_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20231124_Lingyin_Temple_02.jpg",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pavilhões cerimoniais e cobertura em telhas amarelas do complexo Lingyin",
+      "caption_pt": "Eixo arquitetônico principal do Mosteiro Lingyin reconstruído no início do século XX (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-813-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Feilaifeng.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Feilaifeng.JPG",
+      "author": "Gisling",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Esculturas rupestres budistas entalhadas no calcário do Pico Voador (Feilai Feng)",
+      "caption_pt": "Baixos-relevos medievais da dinastia Song esculpidos diretamente na rocha ao longo do córrego em Feilai Feng (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-813-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/1910%E5%B9%B4%E7%81%B5%E9%9A%90%E5%AF%BA%E9%87%8D%E4%BF%AE%E5%89%8D%E7%85%A7%E7%89%87.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1910年灵隐寺重修前照片.png",
+      "author": "CatOnMars",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "REGISTRO HISTÓRICO (1910): Mosteiro Lingyin antes da restauração republicana",
+      "caption_pt": "Fotografia histórica de 1910 documentando a fachada do templo antes da reconstrução moderna (CC BY-SA 4.0).",
+      "season": "Arquivo histórico 1910",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hangzhou.com.cn/",
@@ -95,6 +152,36 @@
         "visit.opening_hours",
         "visit.reservation_required",
         "visit.foreign_visitor_access"
+      ]
+    },
+    {
+      "title": "Wikidata Q1070228 — Lingyin Temple",
+      "url": "https://www.wikidata.org/wiki/Q1070228",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q1401634 — Feilaifeng Grottoes (30.241944, 120.097778)",
+      "url": "https://www.wikidata.org/wiki/Q1401634",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

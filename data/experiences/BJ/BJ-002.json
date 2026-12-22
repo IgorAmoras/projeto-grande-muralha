@@ -36,8 +36,8 @@
     "Oito caracteres"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.91823,
+    "longitude": 116.39284,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 1.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0,
+    "waiting": 0.15,
+    "total": 1.15
   },
   "cost": {
     "currency": "CNY",
@@ -58,22 +58,24 @@
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": null,
-    "closed_days": [],
-    "reservation_required": null,
-    "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "opening_hours": "Novembro a março: 08h30–16h30 (última entrada específica na Galeria dos Relógios às 15h40).",
+    "closed_days": [
+      "Segunda-feira, salvo exceções do calendário"
+    ],
+    "reservation_required": true,
+    "reservation_url": "https://bookingticket.dpm.org.cn/",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Revalidar funcionamento e acesso no Festival da Primavera de 2027."
     ],
-    "best_time": null,
+    "best_time": "Logo após percorrer o eixo central (manhã), antes do encerramento de entrada às 15h40 no inverno.",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +83,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-002-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%E5%8C%97%E4%BA%AC%E6%95%85%E5%AE%AB8.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E6%95%85%E5%AE%AB8.JPG",
+      "author": "蒋亦炯",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Interior do Salão Fengxiandian que abriga a Galeria dos Relógios na Cidade Proibida",
+      "caption_pt": "Interior de Fengxiandian (奉先殿), sede da Galeria dos Relógios",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-002-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/20090528_Beijing_Forbidden_City_water_clock_7939.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20090528_Beijing_Forbidden_City_water_clock_7939.jpg",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Clepsidra de bronze da dinastia Qing exposta na Galeria dos Relógios",
+      "caption_pt": "Relógio hidráulico (clepsidra) Qing exposto em Fengxiandian",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-002-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Antique_balloon_clock%2C_Forbidden_City%2C_Beijing%2C_China_%281386774402%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antique_balloon_clock,_Forbidden_City,_Beijing,_China_(1386774402).jpg",
+      "author": "Cory Doctorow from London, UK",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Relógio mecânico em forma de balão do acervo da Galeria dos Relógios da Cidade Proibida",
+      "caption_pt": "Relógio-autômato ornamental da coleção imperial Qing",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "钟表馆 - 故宫博物院",
@@ -135,13 +180,25 @@
         "cost",
         "visit"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q15905695",
+      "title": "Hall of Ancestral Worship (Fengxiandian, Q15905695) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Suplemento de 10 CNY sobre BJ-001. A duração está dentro da visita ao palácio. O agregador desconsidera filhos quando o pai é selecionado, portanto some manualmente o suplemento. Verificar sala, sessão e exposição do objeto.",
-    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial."
+    "Durações são estimativas editoriais, sem deslocamento ou espera. Confirmar fotografias, idioma da mediação e funcionamento especial.",
+    "Coordenada WGS84 em Fengxiandian (奉先殿, Q15905695), pavilhão que abriga a Galeria dos Relógios dentro de BJ-001.",
+    "Tempo estimado (time_hours): travel=0h (subexperiência interna a BJ-001, sem deslocamento externo adicional); waiting=0.15h (controle de ingresso adicional de 10 CNY na entrada de Fengxiandian); total=1.15h sobre recommended=1h."
   ],
   "active": true
 }

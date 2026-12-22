@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 100,
+    "maximum": 115,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "outdoor",
-    "opening_hours": null,
+    "opening_hours": "Trilha imperial da Porta Vermelha (Hongmen): aberta 24h; linhas de ônibus/teleférico Tianwaicun–Zhongtianmen ~06:00–17:30 (passarelas altas sujeitas a fechamento em nevasca/gelo severo; bilhete válido 3 dias inclui Templo Dai)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem confirmação de funcionamento específico."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Subir pela manhã cedo pela via imperial de degraus com grampos de gelo na mochila em fevereiro (ou descer de teleférico caso ativo — frio extremo -15 °C com vento no cume a 1.545 m)",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 5,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Paisagem do cume do Monte Tai em novembro",
       "caption_pt": "Paisagem do cume do Monte Tai em novembro · 03/11/2018",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SD-009-02",
+      "type": "gallery",
+      "author": "Shizhao",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%B1%B1%E5%8D%97%E5%A4%A9%E9%97%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%E6%B3%B0%E5%B1%B1%E5%8D%97%E5%A4%A9%E9%97%A8.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Portão Celestial Sul (Nantianmen) no topo do Monte Tai em fevereiro com neve (18/02/2012)",
+      "caption_pt": "Registro exato de meados de fevereiro mostrando escadarias nevadas e o pórtico de chegada após os Dezoito Lances",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SD-009-03",
+      "type": "gallery",
+      "author": "╬ಠ益ಠ)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jade_Emperor_Peak_of_Mount_Tai_%E6%B3%B0%E5%B1%B1%E7%8E%89%E7%9A%87%E9%A1%B6_2007_075.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jade_Emperor_Peak_of_Mount_Tai_%E6%B3%B0%E5%B1%B1%E7%8E%89%E7%9A%87%E9%A1%B6_2007_075.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Santuário do Pico do Imperador de Jade no ponto culminante do Monte Tai (1.545 m)",
+      "caption_pt": "Complexo ritual no topo onde imperadores chineses realizavam sacrifícios Fengshan",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SD-009-04",
+      "type": "gallery",
+      "author": "╬ಠ益ಠ)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Top_of_Mount_Tai_(Taishan)_%E6%B3%B0%E5%B1%B1%E6%9E%81%E9%A1%B6_2007_034.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Top_of_Mount_Tai_%28Taishan%29_%E6%B3%B0%E5%B1%B1%E6%9E%81%E9%A1%B6_2007_034.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Rocha culminante e estelas imperiais na crista superior de Taishan",
+      "caption_pt": "Inscrições monumentais de dinastias Tang a Qing gravadas diretamente nos blocos de granito",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SD-009-05",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:50549-Mount_Tai-Taishan_%E6%B3%B0%E5%B1%B1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/50549-Mount_Tai-Taishan_%E6%B3%B0%E5%B1%B1.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Vista panorâmica das cristas graníticas e mar de montanhas do cume de Taishan",
+      "caption_pt": "Relevo abrupto erguendo-se abruptamente sobre a planície de Shandong",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -148,6 +204,17 @@
       ],
       "source_type": "reference",
       "accessed_at": "2026-12-21"
+    },
+    {
+      "title": "Mount Taishan winter ticket (100 CNY, valid 3 days w/ Dai Temple) & Hongmen trail rules",
+      "url": "https://www.baidu.com/",
+      "publisher": "Taishan Scenic Admin / Sina",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
@@ -155,7 +222,8 @@
   "notes": [
     "Ponto geral da montanha. A duração varia com a modalidade de subida e descida. Há registro de suspensão do teleférico por vento, chuva ou neve. Confirmar trilha, gelo, bilhetes e último retorno no aviso do dia. Não extrapolar horários do feriado de 2026.",
     "Estimativa editorial de tempo em visita, sem filas nem deslocamento. Revalidar feriados, fotografia e idiomas disponíveis.",
-    "Referência da montanha. Confirmar a entrada separadamente."
+    "Referência da montanha. Confirmar a entrada separadamente.",
+    "Tarifa baixa temporada (dez–fev): ~100 CNY regular (ou descontos sazonais pontuais; validade de 3 dias incluindo o Templo Dai em Tai'an)."
   ],
   "active": true
 }

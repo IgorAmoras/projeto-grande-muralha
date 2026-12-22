@@ -35,8 +35,8 @@
     "Liang Sicheng"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.1388889,
+    "longitude": 114.5666667,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -66,13 +66,13 @@
       "Inverno seco e frio em Hebei com pátio praticamente vazio entre terça e sexta."
     ],
     "best_time": "Combinado a pé no mesmo dia após a visita matinal ao Templo Longxing (`HE-810`)",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-816-01",
+      "type": "cover",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250118_Bell_Tower_of_Kaiyuan_Temple_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/20250118_Bell_Tower_of_Kaiyuan_Temple_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Campanário de madeira (Zhonglou) do período Tang–Cinco Dinastias no Templo Kaiyuan em Zhengding (jan. 2025)",
+      "caption_pt": "Registro real de janeiro mostrando a estrutura arcaica de consolas robustas e pagode Xumi de tijolos (636 d.C.)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-816-02",
+      "type": "gallery",
+      "author": "E2568",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kaiyuan_Temple_1.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Pagode quadrado Xumi da dinastia Tang e torre do sino em Zhengding",
+      "caption_pt": "Composição espacial assimétrica única preservando a disposição anterior à simetria Song clássica",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-816-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250118_Bixi_in_Kaiyuan_Temple_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/20250118_Bixi_in_Kaiyuan_Temple_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura monumental de tartaruga Bixi da dinastia Tang/Cinco Dinastias no Templo Kaiyuan (jan. 2025)",
+      "caption_pt": "Maior base monolítica de estela Bixi conhecida (~107 toneladas) escavada no centro de Zhengding",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-816-04",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250118_Kaiyuan_Temple,_Zhengding_05.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/20250118_Kaiyuan_Temple%2C_Zhengding_05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Panorama invernal do pátio arqueológico aberto no Templo Kaiyuan em Zhengding (jan. 2025)",
+      "caption_pt": "Fundações expostas das camadas urbanas Tang a Ming reveladas em escavação recente",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hebeicits.cn/",
@@ -93,12 +150,23 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q21694389 — Zhengding Kaiyuan Temple",
+      "url": "https://www.wikidata.org/wiki/Q21694389",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arquitetura Histórica (G3-B032)."
+    "Campanha Arquitetura Histórica (G3-B032).",
+    "Coordenada WGS84: Wikidata Q21694389 (Templo Kaiyuan de Zhengding). Maioria das fotos tirada em 18/01/2025 retratando com precisão a atmosfera de inverno."
   ],
   "active": true
 }

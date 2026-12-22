@@ -37,8 +37,8 @@
     "lanternas"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 32.0194287,
+    "longitude": 118.7897433,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": "2026-12-17"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JS-812-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lanterns_in_Nanjing_Fuzimiao.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lanterns_in_Nanjing_Fuzimiao.jpg",
+      "author": "Jack No1",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Lanternas monumentais iluminadas diante do Templo de Confúcio no Festival de Qinhuai",
+      "caption_pt": "Instalação luminosa noturna tradicional do Festival das Lanternas de Qinhuai na área de Fuzimiao em Nanquim (CC BY-SA 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-812-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nanjing_FuziMiao_DaZhaobi3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nanjing_FuziMiao_DaZhaobi3.jpg",
+      "author": "Kenneth Lu from Sunnyvale, CA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Grande muro-biombo dos Dois Dragões iluminado às margens do rio Qinhuai à noite",
+      "caption_pt": "Fuzimiao e reflexos de iluminação festiva noturna ao longo do rio Qinhuai (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-812-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Qinhuai_River_Night.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Qinhuai_River_Night.jpg",
+      "author": "SQFP",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Barcos iluminados navegando no rio Qinhuai durante o espetáculo noturno",
+      "caption_pt": "Canal urbano de Qinhuai cercado por pavilhões tradicionais acesos à noite em Nanquim (CC BY 2.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "JS-812-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%E7%A7%A6%E6%B7%AE%E7%81%AF%E4%BC%9A_%E5%8D%97%E6%B0%91%E5%8D%9A.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:秦淮灯会_南民博.jpg",
+      "author": "白色瑰宝",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Conjunto artesanal de lanternas clássicas do patrimônio imaterial de Qinhuai",
+      "caption_pt": "Lanternas tradicionais chinesas confeccionadas pelos mestres do patrimônio imaterial de Nanquim (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -96,13 +153,34 @@
         "visit.availability",
         "visit.event_date"
       ]
+    },
+    {
+      "title": "OpenStreetMap · 白鹭洲公园 Parque Bailuzhou (way/88807020)",
+      "url": "https://www.openstreetmap.org/way/88807020",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Jiangsu)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ruas de Fuzimiao gratuitas (em dias de pico de feriado pode haver controle de fluxo/reserva gratuita); Parque Bailuzhou ~88–100 CNY; barco noturno no Rio Qinhuai ~120 CNY.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Ponto geográfico ancorado no Parque Bailuzhou (OSM way/88807020), núcleo pago das grandes lanternas sobre a água; o núcleo aberto contíguo em Fuzimiao situa-se em 32.0204106, 118.7827931 (way/590937998)."
   ],
   "active": true
 }

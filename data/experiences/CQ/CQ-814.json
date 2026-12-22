@@ -37,8 +37,8 @@
     "UNESCO"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.433863,
+    "longitude": 107.80128,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 4,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "CQ-814-01",
+      "type": "cover",
+      "author": "RoyalCathayan",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_Natural_Bridges.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Three_Natural_Bridges.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Arco cárstico colossal sobre o desfiladeiro e a pousada histórica de Tianfu nas Três Pontes Naturais de Wulong",
+      "caption_pt": "Fundo do vale cárstico sob as Três Pontes Naturais de Wulong em fevereiro (13/02/2015) · foto: RoyalCathayan",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "CQ-814-02",
+      "type": "gallery",
+      "author": "Gaius Cornelius",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_Natural_Bridges_-_Black_Dragon_Bridge.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Three_Natural_Bridges_-_Black_Dragon_Bridge.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Paredão vertical e abóbada profunda da Ponte do Dragão Negro (Heilongqiao) em Wulong",
+      "caption_pt": "Vão monumental e cachoeiras parietais da Ponte do Dragão Negro (黑龙桥) em Wulong · foto: Gaius Cornelius",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-814-03",
+      "type": "gallery",
+      "author": "rheins",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%B0%8F%E5%A4%A9%E7%94%9F%E6%A1%A5_-_Small_Nature_Bridge_-_2015.04_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%E5%B0%8F%E5%A4%A9%E7%94%9F%E6%A1%A5_-_Small_Nature_Bridge_-_2015.04_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Passarela de pedra atravessando a dolina de calcário sob a Pequena Ponte Natural",
+      "caption_pt": "Trilha em lajeado no interior da dolina cárstica de Wulong · foto: rheins",
+      "season": "primavera",
+      "verified": true
+    },
+    {
+      "id": "CQ-814-04",
+      "type": "gallery",
+      "author": "Gaius Cornelius",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_Natural_Bridges_-_Sky_Dragon_Bridge_-_building.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Three_Natural_Bridges_-_Sky_Dragon_Bridge_-_building.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio tradicional de alvenaria e madeira sob o vão da Ponte do Dragão Celestial em Wulong",
+      "caption_pt": "Estalagem histórica (Tianfu Guanyi) encaixada na base do arco Tianlongqiao · foto: Gaius Cornelius",
+      "season": "verao",
+      "verified": true
+    },
+    {
+      "id": "CQ-814-05",
+      "type": "gallery",
+      "author": "Gaius Cornelius",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AThree_Natural_Bridges_-_Spring.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Three_Natural_Bridges_-_Spring.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Nascente cárstica vertendo da parede calcária nas Três Pontes Naturais",
+      "caption_pt": "Surgência cárstica ativa moldando o desfiladeiro de calcário em Wulong · foto: Gaius Cornelius",
+      "season": "verao",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -95,13 +166,25 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata: Wulong Karst / Three Natural Bridges (Q7797661)",
+      "url": "https://www.wikidata.org/wiki/Q7797661",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Combo adulto de baixa temporada (ingresso + ônibus de transferência + elevador) ~125–155 CNY; reserva via WeChat 武隆景区 ou plataformas.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q7797661 (29.433863, 107.80128).",
+    "Passaporte estrangeiro validado na leitura direta dos portões / troca por bilhete no centro turístico; foto de capa capturada exatamente em 13 de fevereiro."
   ],
   "active": true
 }

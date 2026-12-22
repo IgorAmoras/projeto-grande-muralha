@@ -36,8 +36,8 @@
     "Manchúria"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 45.7497738,
+    "longitude": 126.6315591,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.25,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-833-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%A4%A7%E7%9B%B4%E8%A1%97%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%A1%97_-_panoramio.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E8%A5%BF%E5%A4%A7%E7%9B%B4%E8%A1%97%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%A1%97_-_panoramio.jpg",
+      "author": "TowerCard",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cruzamento histórico da Rua Xidazhi com a Rua Gongsi (Nangang, Harbin)",
+      "caption_pt": "Entorno imediato da sede externa histórica do Museu da HIT (nº 59 da Rua Gongsi), mantendo foto distinta da usada em HL-823.",
+      "season": "Inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.hit.edu.cn/",
@@ -97,12 +112,45 @@
         "visit.foreign_visitor_access",
         "cost"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 公司街 (Gongsi Street, Nangang, Harbin)",
+      "url": "https://www.openstreetmap.org/way/101929664",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikidata Q109412959 — Harbin Institute of Technology Museum",
+      "url": "https://www.wikidata.org/wiki/Q109412959",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — File:西大直街与公司街 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%A4%A7%E7%9B%B4%E8%A1%97%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%A1%97_-_panoramio.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Manchúria & Engenharia (G3-B030). Lembrar que o Museu Histórico (Rua Gongsi) exige reserva separada da entrada de campus do Museu Aeroespacial (`HL-004`)."
+    "Campanha Manchúria & Engenharia (G3-B030). Lembrar que o Museu Histórico (Rua Gongsi) exige reserva separada da entrada de campus do Museu Aeroespacial (`HL-004`).",
+    "Geolocalização (WGS84, OSM way/101929664 公司街 / Wikidata Q109412959): Rua Gongsi nº 59, Nangang (entorno imediato da esquina com Xidazhi Street). Sobreposição catalográfica preservada com HL-823, sem repetição de URL de imagem.",
+    "Foto registrada em 08/03/2008 no cruzamento imediato (1024x685 px, menor arquivo aceitável na rodada para evitar duplicação com HL-823).",
+    "Tempo estimado via metrô/caminhada a partir do eixo central de Harbin (travel 0.5h ida e volta + waiting 0.25h portaria com passaporte + dur. min 1.5h = 2.25h)."
   ],
   "active": true
 }

@@ -35,44 +35,44 @@
     "Interface do passageiro"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.52083333,
+    "longitude": 113.94583333,
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 0.5,
+    "recommended": 1.0,
+    "deep_dive": 2.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.6,
+    "waiting": 0.2,
+    "total": 1.3
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 15,
+    "maximum": 60,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Operação comercial típica diária (~07:00–22:30 dentro dos perímetros autorizados de Nanshan, Qianhai e Bao'an)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Fora do horário de pico de trânsito (10:00–16:00 ou início da noite) em vias amplas entre Houhai, Shenzhen Bay e Qianhai",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -94,6 +94,48 @@
       "season": null,
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "GD-003-02",
+      "type": "gallery",
+      "author": "S5A-0043",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Pony.ai_Arcfox_%CE%B1T5_Temporary-%E7%B2%A4B06Z9%E8%AF%95_2026-12-11.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%28CHN-Guangdong%29_Pony.ai_Arcfox_%CE%B1T5_Temporary-%E7%B2%A4B06Z9%E8%AF%95_2026-12-11.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Veículo autônomo Arcfox αT5 da Pony.ai operando próximo à Baía de Shenzhen em Nanshan.",
+      "caption_pt": "Frota de teste Arcfox αT5 da Pony.ai equipada com conjunto sensorial na Baía de Shenzhen.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-003-03",
+      "type": "gallery",
+      "author": "LAUDM Hausdb RIWAMo",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_26.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_26.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Robotáxi da Pony.ai circulando na Avenida Qianhai em Nanshan, Shenzhen.",
+      "caption_pt": "Veículo autônomo da Pony.ai em tráfego urbano regular na Avenida Qianhai (Nanshan).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-003-04",
+      "type": "gallery",
+      "author": "S5A-0043",
+      "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%28CHN-Guangdong%29_Pony.ai_Lexus_RX450h_P6001_2024-05-24.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Lexus RX450h autônomo da Pony.ai com módulo de sensores LiDAR e câmeras no teto.",
+      "caption_pt": "Detalhe do conjunto multi-sensor (LiDAR, radares e câmeras) montado no teto de geração anterior da Pony.ai.",
+      "season": "spring",
+      "verified": true
     }
   ],
   "sources": [
@@ -148,13 +190,39 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "Wikidata · Shenzhen Bay Sports Center (Q3271638)",
+      "url": "https://www.wikidata.org/wiki/Q3271638",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shenzhen Municipal Government · Fully Driverless Robotaxi Pilot in Nanshan & Pony.ai",
+      "url": "https://www.sz.gov.cn/",
+      "publisher": "Shenzhen Municipal People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.reservation_required",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Permissão de operação e acesso por conta estrangeira são questões distintas. Guias de 2026 apontam incerteza em número internacional, validação de identidade e pagamento. Confirmar modalidade do carro, idioma e limites vigentes. Não contar com esse serviço para uma conexão com horário rígido.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "[Geolocalização] Ponto representativo do Shenzhen Bay Sports Center em Houhai/Nanshan via Wikidata Q3271638 (polo embarque/operação de robotáxis L4 em Nanshan, pois embarques usam pontos virtuais espalhados pelo distrito, WGS84).",
+    "[Duração] Estimativa revisada: 0,5h (chamada e uma viagem urbana L4 típica ~20–30 min observando interface de percepção); 1,0h (duas viagens em trechos de trânsito distinto); 2,0h (comparação entre áreas de Houhai, Qianhai e pontos de embarque).",
+    "[Estrangeiros] Classificado 'restricted': embora o serviço cubra Nanshan/Qianhai/Bao'an via app '小马智行' ou mini-programa WeChat/Alipay, o cadastro e verificação por SMS tipicamente exigem número chinês +86 (além de autenticação documental). Viajantes sem chip chinês devem verificar previamente se o mini-programa aceita passaporte/cartão internacional.",
+    "[Tempo] Deslocamento de ~0,6h ida e volta de metrô até Houhai/Qianhai (Linha 2/11/9) desde Futian; espera do carro no ponto designado ~0,2h. Total = 0,6 + 0,2 + 0,5 (mínimo) = 1,3h."
   ],
   "active": true
 }

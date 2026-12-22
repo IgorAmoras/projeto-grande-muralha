@@ -49,28 +49,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 2,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Praça/mirante externo ao nível da rua aberto 24h gratuitamente; operação do monotrilho CRT Linha 2 por volta das 06:30–23:00.",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 sem calendário confirmado nas fontes consultadas."
     ],
-    "best_time": null,
+    "best_time": "Manhã em dia útil antes das 10:00 (ou embarcar na Linha 2 do CRT como passageiro por 2 CNY para sentir a travessia por dentro do edifício residencial).",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -90,6 +90,76 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "alt_pt": "Estação de Liziba em Chongqing",
       "caption_pt": "Estação de Liziba em Chongqing · 28/05/2019",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-002-02",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250521_Liziba_Zhan_%28174010%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/20250521_Liziba_Zhan_%28174010%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Trem monotrilho da Linha 2 emergindo diretamente do bloco residencial na Estação Liziba",
+      "caption_pt": "Monotrilho CRT Linha 2 atravessando o edifício misto de Liziba (maio de 2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-002-03",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A20250521_Liziba_Zhan_%28174006%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/20250521_Liziba_Zhan_%28174006%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Viga estrutural elevada e pórtico de entrada do monotrilho no prédio de Liziba",
+      "caption_pt": "Inserção estrutural independente entre os pilares da estação e os andares residenciais em Liziba (2025) · foto: Yumeto",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-002-04",
+      "type": "gallery",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A201908_Museum_at_Liziba_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/201908_Museum_at_Liziba_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Área expositiva técnica e cultural instalada no saguão da Estação Liziba",
+      "caption_pt": "Saguão expositivo da Estação Liziba explicando isolamento acústico e gabarito urbano · foto: MNXANL",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-002-05",
+      "type": "gallery",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A201908_People_Spotting_Trains_at_Liziba_Station.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/201908_People_Spotting_Trains_at_Liziba_Station.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Plataforma de observação lotada de visitantes apontando câmeras para a passagem do monotrilho",
+      "caption_pt": "Mirante de rua em frente ao prédio da Estação Liziba com circulação intensa de visitantes · foto: MNXANL",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "CQ-002-06",
+      "type": "gallery",
+      "author": "MNXANL",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A201908_Eastern_Concourse_of_Liziba_Station_%281%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/201908_Eastern_Concourse_of_Liziba_Station_%281%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Mezanino leste e escadas rolantes conectando os patamares íngremes da encosta de Liziba",
+      "caption_pt": "Circulação vertical e mezanino interno da Estação Liziba em encosta · foto: MNXANL",
       "season": null,
       "verified": true
     }
@@ -135,6 +205,17 @@
       "accessed_at": "2026-12-21",
       "supports": [
         "coordinates"
+      ]
+    },
+    {
+      "title": "Chongqing Rail Transit (CRT) Line 2 operational fares & Liziba public viewing platform",
+      "url": "https://www.cqmetro.cn/",
+      "publisher": "Chongqing Rail Transit",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost",
+        "visit"
       ]
     }
   ],

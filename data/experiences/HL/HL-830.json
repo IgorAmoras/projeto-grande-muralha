@@ -36,8 +36,8 @@
     "sazonal-inverno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 47.726952,
+    "longitude": 128.91983,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 24.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.0,
+    "waiting": 1.0,
+    "total": 7.0
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,36 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HL-830-01",
+      "type": "cover",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:DF4D-0482_pulls_Tourist_Train_at_Hulan_Station_20250203.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/DF4D-0482_pulls_Tourist_Train_at_Hulan_Station_20250203.jpg",
+      "author": "高坂千一久",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Locomotiva DF4D-0482 rebocando trem turístico na linha para Yichun em fevereiro",
+      "caption_pt": "Registro exato de fevereiro (03/02/2025) de composição turística operada pela China Railway Harbin no corredor Hulan–Yichun.",
+      "season": "Inverno",
+      "verified": true
+    },
+    {
+      "id": "HL-830-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:DF11-0414_at_Yichun_Railway_Station,_Heilongjiang_20251005.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/DF11-0414_at_Yichun_Railway_Station%2C_Heilongjiang_20251005.jpg",
+      "author": "0612",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Locomotiva diesel DF11-0414 na Estação Ferroviária de Yichun",
+      "caption_pt": "Terminal ferroviário de Yichun que recebe os trens turísticos e regulares vindos de Harbin rumo ao Pequeno Khingan.",
+      "season": "Outono",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -94,12 +123,34 @@
         "visit.opening_hours",
         "visit.seasonality"
       ]
+    },
+    {
+      "title": "Wikidata Q28408922 — Yichun Railway Station (Heilongjiang)",
+      "url": "https://www.wikidata.org/wiki/Q28408922",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Lindu / Yichun Tourist Train & Station Files",
+      "url": "https://commons.wikimedia.org/wiki/File:DF4D-0482_pulls_Tourist_Train_at_Hulan_Station_20250203.jpg",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha VI Ferrovias Panorâmicas (G3-B005). Como envolve venda por pacote turístico sazonal (e não apenas bilhete avulso 12306), manter custo null e acesso a estrangeiros unknown até cotação da temporada 2026/2027."
+    "Campanha VI Ferrovias Panorâmicas (G3-B005). Como envolve venda por pacote turístico sazonal (e não apenas bilhete avulso 12306), manter custo null e acesso a estrangeiros unknown até cotação da temporada 2026/2027.",
+    "Geolocalização do terminal de destino (WGS84, Wikidata Q28408922): Estação Ferroviária de Yichun (47.726952, 128.91983). O embarque principal ocorre na Estação de Harbin (Q1059254: 45.758458, 126.623897).",
+    "Convenção de tempo: travel=0.0 evita dupla contagem com o trajeto ferroviário já medido em duration_hours; waiting=1.0h cobre recepção/embarque de pacote turístico + dur. min 6.0h = 7.0h."
   ],
   "active": true
 }

@@ -50,28 +50,28 @@
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 128,
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Cidade antiga aberta gratuitamente 24h para passeio urbano; casas-museu internas (como Casa Natal de Shen Congwen) operam diariamente ~08:00–18:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Temporada do espetáculo, abertura de interiores e programação noturna em fevereiro de 2027 a confirmar."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Amanhecer com neblina leve sobre o rio Tuojiang (quando as ruelas silenciam) e final de tarde observando as lanternas refletidas na água",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -92,6 +92,62 @@
       "alt_pt": "Vista histórica do núcleo antigo de Fenghuang",
       "caption_pt": "Vista histórica do núcleo antigo de Fenghuang · 2009 · registro de época",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "HN-010-02",
+      "type": "gallery",
+      "author": "Chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_fenghuang_2018.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/1_fenghuang_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Ponte antiga de madeira e casas sobre palafitas ao entardecer no rio Tuojiang, Fenghuang",
+      "caption_pt": "Arquitetura ribeirinha preservada no oeste de Hunan, cenário literário de Shen Congwen",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-010-03",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_fenghuang_ancient_town_hunan_china.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/1_fenghuang_ancient_town_hunan_china.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Reflexos noturnos das lanternas e casario tradicional ao longo do rio Tuojiang",
+      "caption_pt": "Paisagem noturna nas margens antigas da cidade histórica de Fenghuang",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-010-04",
+      "type": "gallery",
+      "author": "chensiyuan",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1_fenghuang_ancient_town_hunan_china_2.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/1_fenghuang_ancient_town_hunan_china_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sequência contínua de varandas suspensas diaojiaolou na curva fluvial de Fenghuang",
+      "caption_pt": "Relação estrutural das habitações tradicionais com a cheia sazonal do rio",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HN-010-05",
+      "type": "gallery",
+      "author": "Lianguanlun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canal_alleyway_Fenghuang_ancient_town_Hunan.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Canal_alleyway_Fenghuang_ancient_town_Hunan.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Beco pavimentado em lajes de pedra azul entre muros antigos de Fenghuang (out. 2024)",
+      "caption_pt": "Malha estreita de circulação interna fora do eixo principal de bares",
+      "season": "autumn",
       "verified": true
     }
   ],
@@ -145,7 +201,8 @@
     "A duração cobre observação urbana. Verificar ingresso da casa e eventual apresentação à parte. Distinguir performance preparada para visitantes das práticas comunitárias.",
     "Duração proposta para exploração, sem filas e deslocamentos. Revalidar regras de fotografia, idiomas e acesso com passaporte.",
     "Ponto WGS84 aproximado de referência para o condado, sem precisão para o núcleo histórico.",
-    "O catálogo provincial de 2025 listava a casa de Shen Congwen a 20 CNY e o pacote de oito atrações com passeio de barco a 128 CNY. Referências históricas para opcionais."
+    "O catálogo provincial de 2025 listava a casa de Shen Congwen a 20 CNY e o pacote de oito atrações com passeio de barco a 128 CNY. Referências históricas para opcionais.",
+    "Acesso livre às ruas históricas e margens do rio Tuojiang (0 CNY); passe opcional pago (~128 CNY) apenas para entrar nas residências históricas e passeio de barco."
   ],
   "active": true
 }

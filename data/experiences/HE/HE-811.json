@@ -35,8 +35,8 @@
     "1949"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 38.3395375,
+    "longitude": 113.9385002,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -59,22 +59,22 @@
     "environment": "mixed",
     "opening_hours": "Terça a domingo, 9h00 às 17h00 (última entrada 16h30).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "Segunda-feira no salão museográfico (confirmar feriados)"
     ],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Bate-volta rodoviário (~1h30) a partir de Shijiazhuang; clima frio e seco em fevereiro."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-811-01",
+      "type": "cover",
+      "author": "ping lin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingshan,_Shijiazhuang,_Hebei,_China_-_panoramio_(14).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pingshan%2C_Shijiazhuang%2C_Hebei%2C_China_-_panoramio_%2814%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Complexo histórico de Xibaipo às margens do reservatório em Pingshan em janeiro (jan. 2015)",
+      "caption_pt": "Cenário invernal de janeiro na região rural dos Taihang onde operou o comando do PCC em 1948–1949",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-811-02",
+      "type": "gallery",
+      "author": "ping lin",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingshan,_Shijiazhuang,_Hebei,_China_-_panoramio_(18).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pingshan%2C_Shijiazhuang%2C_Hebei%2C_China_-_panoramio_%2818%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátios de casas tradicionais reconstruídas no antigo quartel-general de Xibaipo (jan. 2015)",
+      "caption_pt": "Salas onde se planejaram as campanhas finais de 1948–1949 e a transição governamental para Pequim",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HE-811-03",
+      "type": "gallery",
+      "author": "Ffffnm",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chaus_3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Chaus_3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Escultura cívica e praça memorial do complexo de Xibaipo em Pingshan",
+      "caption_pt": "Núcleo interpretativo junto ao antigo vilarejo reconstruído após o represamento de 1958",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "HE-811-04",
+      "type": "gallery",
+      "author": "N509FZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:6843_at_Xibaipo_(20240609091644).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/6843_at_Xibaipo_%2820240609091644%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Transporte de acesso turístico ao memorial em Xibaipo (jun. 2024)",
+      "caption_pt": "Integração logística em Pingshan, Shijiazhuang",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -97,13 +154,24 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 西柏坡纪念馆",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E8%A5%BF%E6%9F%8F%E5%9D%A1%E7%BA%AA%E5%BF%B5%E9%A6%86&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Gratuito mediante reserva nominal pelo WeChat 西柏坡纪念馆; confirmar registro de passaporte na entrada.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenada WGS84: way OSM 857080488 (西柏坡纪念馆, Pingshan: 38.3395375, 113.9385002). Acesso com passaporte mediante registro na entrada."
   ],
   "active": true
 }

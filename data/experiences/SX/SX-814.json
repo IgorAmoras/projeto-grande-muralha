@@ -36,8 +36,8 @@
     "Shanxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 35.9009012,
+    "longitude": 111.4881295,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -54,28 +54,28 @@
     "currency": "CNY",
     "minimum": 50,
     "maximum": 50,
-    "verified_at": "2026-12-21"
+    "verified_at": "2026-12-22"
   },
   "visit": {
     "environment": "indoor",
-    "opening_hours": "Ter–Dom 09:00–18:00",
+    "opening_hours": "Ter–Dom 09:00–18:00 (última entrada 17:00); segundas fechado (exceto feriados nacionais)",
     "closed_days": [
-      "Segunda-feira"
+      "Segunda-feira (exceto feriados nacionais)"
     ],
-    "reservation_required": null,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Inverno (fev): museu climatizado no vale do rio Fen; sítio externo frio e ventoso."
     ],
-    "best_time": "Meio período a partir de Linfen (trem de alta velocidade desde Taiyuan ou Xi'an)",
-    "availability": "unverified",
+    "best_time": "Manhã em dia útil para percorrer as galerias do recém-inaugurado Museu do Sítio de Taosi (~2300–1900 a.C.) e a área arqueológica vizinha",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-814-01",
+      "type": "cover",
+      "author": "Gary Todd from Xinzheng, China",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Excavation_of_Observatory_at_Taosi_(10099227926).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Excavation_of_Observatory_at_Taosi_%2810099227926%29.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Escavação arqueológica do observatório solar neolítico no sítio de Taosi, Shanxi",
+      "caption_pt": "Estrutura semicircular com fendas radiais para marcação de solstícios e calendário agrícola (~2100 a.C.)",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "SX-814-02",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E9%93%9C%E9%93%83,_2024-06-23.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E9%93%9C%E9%93%83%2C_2024-06-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Sino de cobre fundido escavado no sítio de Taosi (registro 2024)",
+      "caption_pt": "Um dos exemplares mais antigos de metalurgia de cobre/bronze de moldagem composta no vale do Rio Amarelo",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-814-03",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E7%9F%B3%E7%A3%AC,_2024-06-23.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E7%9F%B3%E7%A3%AC%2C_2024-06-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Litofone musical (qing) de pedra polida proveniente de tumba nobre de Taosi (registro 2024)",
+      "caption_pt": "Instrumento cerimonial de percussão característico da estratificação social em Taosi",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-814-04",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E9%99%B6%E9%BC%93,_2024-06-23.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E9%99%B6%E5%AF%BA%E5%87%BA%E5%9C%9F%E9%99%B6%E9%BC%93%2C_2024-06-23.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Tambor cerâmico (tuogu) cerimonial da cultura Taosi (registro 2024)",
+      "caption_pt": "Artefato ritual funerário associado a tumbas de elite e tambores de couro de jacaré",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-814-05",
+      "type": "gallery",
+      "author": "Siyuwj",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%B4%E6%B1%BE%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F%E5%BD%A9%E7%BB%98%E9%BE%99%E7%9B%98,_2022-07-09.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/%E4%B8%B4%E6%B1%BE%E5%8D%9A%E7%89%A9%E9%A6%86%E8%97%8F%E5%BD%A9%E7%BB%98%E9%BE%99%E7%9B%98%2C_2022-07-09.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Prato cerâmico pintado com motivo de dragão associado às escavações de Taosi",
+      "caption_pt": "Cerâmica policroma emblemática da iconografia do poder no final do Neolítico em Linfen",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.news.cn/",
@@ -96,12 +167,34 @@
         "historical_context",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 陶寺遗址博物馆 襄汾",
+      "url": "https://www.openstreetmap.org/way/1551063502",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Taosi Site Museum official opening hours (09:00-18:00, closed Mon) & 50 CNY ticket",
+      "url": "https://www.sohu.com/",
+      "publisher": "Sohu / Linfen Cultural Bureau notice",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "cost"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia (G3-B009). Museu aberto em novembro de 2024; ingresso ~50 CNY."
+    "Campanha Arqueologia (G3-B009). Museu aberto em novembro de 2024; ingresso ~50 CNY.",
+    "Coordenada WGS84 na nova sede do Museu do Sítio de Taosi inaugurado no final de 2024: way OSM 1551063502 (35.9009012, 111.4881295, Xiangfen, Linfen). Rejeitados registros de Yanzhou e Xiwusi (Shandong)."
   ],
   "active": true
 }

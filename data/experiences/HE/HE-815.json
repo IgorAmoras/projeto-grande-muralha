@@ -36,8 +36,8 @@
     "acesso restrito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.3953271,
+    "longitude": 117.5779214,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -58,7 +58,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Apenas em programas autorizados / grupos de divulgação científica pré-aprovados",
+    "opening_hours": "Estação científica operacional da CAS fechada a visitas espontâneas; visitas diurnas ocasionais apenas com pré-agendamento mínimo de 1 semana por e-mail institucional — ESTRANGEIROS EXIGEM AUTORIZAÇÃO PRÉVIA FORMAL",
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": "http://www.xinglong-naoc.cn/",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HE-815-01",
+      "type": "cover",
+      "author": "Wang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Star_Trail_(254221623).jpeg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Star_Trail_%28254221623%29.jpeg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Rastro estelar e cúpulas astronômicas no Observatório de Xinglong (NAOC) em Yanshan",
+      "caption_pt": "Principal base óptica astronômica da Academia Chinesa de Ciências na serra de Yanshan (~960 m)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "HE-815-02",
+      "type": "gallery",
+      "author": "zhanyoun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:216%E6%9C%9B%E8%BF%9C%E9%95%9C_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/216%E6%9C%9B%E8%BF%9C%E9%95%9C_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cúpula do telescópio refletor de 2,16 metros na Estação de Xinglong, Hebei",
+      "caption_pt": "Grande instrumento óptico chinês operado junto ao espectrógrafo multi-fibra LAMOST",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "HE-815-03",
+      "type": "gallery",
+      "author": "zhanyoun",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%AE%A2%E6%88%BF_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%E5%AE%A2%E6%88%BF_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Edifício de apoio técnico e alojamento de pesquisadores no complexo de Xinglong",
+      "caption_pt": "Infraestrutura científica isolada sujeita a controle rigoroso de iluminação noturna (proibido flash/lanternas)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "http://www.xinglong-naoc.cn/",
@@ -94,12 +137,35 @@
         "visit.reservation_required",
         "description"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 兴隆观测站",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E5%85%B4%E9%9A%86%E8%A7%82%E6%B5%8B%E7%AB%99&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "NAOC Xinglong Station official visitor & strict foreign prior-approval rules",
+      "url": "https://www.xinglong-naoc.cn/",
+      "publisher": "NAOC Xinglong Observatory",
+      "source_type": "official",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha História da Ciência (G3-B017). REGRA OFICIAL EXATA: grupos com qualquer visitante não-chinês precisam notificar e obter autorização expressa antecipada — visita espontânea na porta é recusada."
+    "Campanha História da Ciência (G3-B017). REGRA OFICIAL EXATA: grupos com qualquer visitante não-chinês precisam notificar e obter autorização expressa antecipada — visita espontânea na porta é recusada.",
+    "Coordenada WGS84: way OSM 991980066 (兴隆观测站中心楼, NAOC: 40.3953271, 117.5779214).",
+    "Acesso RESTRITO (restricted): normas oficiais de Xinglong (xinglong-naoc.cn) determinam que visitantes não chineses precisam de comunicação e aprovação prévia formal das autoridades competentes (visitantes estrangeiros sem aprovação antecipada são barrados na portaria)."
   ],
   "active": true
 }

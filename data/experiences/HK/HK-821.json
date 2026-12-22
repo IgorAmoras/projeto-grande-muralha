@@ -36,8 +36,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.283354,
+    "longitude": 114.151862,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Ano inteiro"
     ],
     "best_time": "Tarde (13:00–18:00) com todos os estúdios abertos, combinando com Tai Kwun nas proximidades.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-821-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Granite_steps_of_the_Central_School_2014.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Granite_steps_of_the_Central_School_2014.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Degraus originais de granito da Central School de 1889 integrados ao complexo PMQ",
+      "caption_pt": "Escadaria histórica de granito preservada da antiga Central School na base do complexo modernista PMQ (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-821-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Entrance_of_the_former_Central_School_201407.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_former_Central_School_201407.jpg",
+      "author": "Wing1990hk",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pórtico histórico preservado e blocos modernistas de 1951 ao fundo no PMQ",
+      "caption_pt": "Transição entre as fundações escolares do século XIX e os blocos habitacionais de 1951 em Central (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-821-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Granite_steps_and_rubble_retaining_wall.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Granite_steps_and_rubble_retaining_wall.jpg",
+      "author": "Gloriouschan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muro de arrimo em alvenaria histórica escavado no sítio arqueológico do PMQ",
+      "caption_pt": "Fundação em alvenaria de pedra exposta na área interpretativa do PMQ em Aberdeen Street (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-821-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Display_board_in_at_the_heritage_spot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Display_board_in_at_the_heritage_spot.jpg",
+      "author": "Gloriouschan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galeria subterrânea com vestígios arqueológicos da antiga escola de Sun Yat-sen",
+      "caption_pt": "Painéis interpretativos das escavações da Central School no piso patrimonial do PMQ (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.pmq.org.hk/",
@@ -93,6 +150,26 @@
         "summary",
         "cost",
         "visit.opening_hours"
+      ]
+    },
+    {
+      "title": "Wikidata Q16922815 — PMQ",
+      "url": "https://www.wikidata.org/wiki/Q16922815",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

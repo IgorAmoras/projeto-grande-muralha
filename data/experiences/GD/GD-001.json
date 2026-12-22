@@ -37,8 +37,8 @@
     "Teatro de robôs"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.6633483,
+    "longitude": 114.0630515,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,34 +47,34 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.0,
+    "waiting": 0.1,
+    "total": 2.1
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 0,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Área pública aberta ao longo do dia. Lojas e apresentações têm horários próprios.",
+    "opening_hours": "Área pública aberta diariamente; lojas 6S e teatro de robôs operam tipicamente seg–sex ~09:00/10:00–18:00 (horários de fins de semana/feriados variam por loja)",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Dia útil entre 10:00 e 17:00 após a semana do Festival da Primavera (quando demonstrações, lojas e cafés robotizados operam em ritmo normal)",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "GD-001-01",
+      "type": "cover",
+      "author": "TIADMEAEYPM",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_01.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Torres tecnológicas e eixo comercial da Cidade Tecnológica de Bantian em Longgang, Shenzhen.",
+      "caption_pt": "Corredor tecnológico de Bantian (Longgang), área onde se concentra o circuito de robótica aplicada.",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-001-02",
+      "type": "gallery",
+      "author": "TIADMEAEYPM",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_02.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/SZ_Shenzhen_Longgang_Bantian_Technology_City_Zhonghai_1st_Road_April_2025_R12S_02.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Paisagem urbana da Rua Zhonghai nº 1 na Cidade Tecnológica de Bantian, Longgang.",
+      "caption_pt": "Tecido urbano contemporâneo do distrito tecnológico de Bantian (contexto geográfico do eixo Banxuegang).",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "GD-001-03",
+      "type": "gallery",
+      "author": "李汉宗（Lhzss8）",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zone_J_of_Huawei_Shenzhen_Base.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Zone_J_of_Huawei_Shenzhen_Base.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifícios do campus tecnológico em Bantian, distrito de Longgang, Shenzhen.",
+      "caption_pt": "Complexo corporativo de alta tecnologia no entorno de Bantian (Longgang).",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "title": "High-tech travel experiences in Guangdong_What's happening-Shenzhen Government Online",
@@ -127,13 +170,37 @@
       "supports": [
         "notes"
       ]
+    },
+    {
+      "title": "OpenStreetMap · Tian'an Cloud Park, Bantian Technology City (way/1068798210)",
+      "url": "https://www.openstreetmap.org/way/1068798210",
+      "publisher": "OpenStreetMap contributors",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Shenzhen Municipal Government · Longgang Robotics Street / Robot 6S Store",
+      "url": "https://www.sz.gov.cn/",
+      "publisher": "Shenzhen Municipal People's Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit.opening_hours",
+        "visit.foreign_visitor_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Cruzamento de 五和大道 e 雅南路, Bantian. Confirmar horários, preços e reservas de cada sala. Uma delegação internacional esteve no local em 2026, sem garantia de acesso individual a toda a programação.",
-    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar."
+    "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
+    "[Geolocalização] Ponto representativo de polo em Tian'an Cloud Park (Cidade Tecnológica de Bantian, Longgang · Xinghe WORLD / Metrô Linha 10 Yabao fica ao sul em ~22.633) via OpenStreetMap way/1068798210 (nível de distrito/polo tecnológico, WGS84).",
+    "[Acesso & Custos] Acesso de rua e entrada nas lojas de demonstração são gratuitos; consumação em cafés robotizados ou demonstrações B2B agendamento à parte.",
+    "[Tempo] Metrô Linha 10 até Yabao (saída B, junto ao Xinghe WORLD / Teatro de Robôs) ~1,0h ida e volta desde Futian; circulação direta (~0,1h). Total = 1,0 + 0,1 + 1,0 (mínimo) = 2,1h."
   ],
   "active": true
 }

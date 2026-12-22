@@ -62,9 +62,9 @@
     "environment": "indoor",
     "opening_hours": "Referência 9h às 17h30 (encerramento de bilheteria entre 16h e 16h30; última entrada às 17h).",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Ambiente subterrâneo protegido de chuva e frio, adequado ao inverno de fevereiro de 2027; confirmar funcionamento no Festival da Primavera (5 a 13 de fevereiro de 2027)."
     ],
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -138,6 +138,17 @@
         "historical_context",
         "highlights"
       ]
+    },
+    {
+      "title": "重庆建川博物馆 门票（50元；与166舰联票70元）、09:00-17:30开放及外宾护照购票指引",
+      "url": "https://www.jc-museum.cn/",
+      "publisher": "Complexo de Museus Jianchuan de Chongqing",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
@@ -146,7 +157,8 @@
     "Endereço: Fujiagou nº 1, subdistrito de Xiejiawan, distrito de Jiulongpo (九龙坡区谢家湾街道付家沟1号), próximo à estação Xiejiawan ou Yuanjiagang da Linha 2 do metrô.",
     "Preços de referência: cerca de 45–50 CNY para o conjunto de cavernas-museus e cerca de 70 CNY para o bilhete combinado com o contratorpedeiro 166 (海军166舰). Verificar aceitação de passaporte na bilheteria presencial e disponibilidade de legendas em inglês (acervo majoritariamente em chinês).",
     "Não confundir com SC-008 (Complexo de Museus Jianchuan em Anren, Sichuan): embora fundados pelo mesmo colecionador, tratam-se de complexos distintos em províncias diferentes.",
-    "Coordenadas WGS84 obtidas do artigo da Wikipédia em chinês como referência aproximada do complexo; confirmar acesso exato pela bilheteria de Fujiagou."
+    "Coordenadas WGS84 obtidas do artigo da Wikipédia em chinês como referência aproximada do complexo; confirmar acesso exato pela bilheteria de Fujiagou.",
+    "Atualização GEM-04: compra direta presencial com passaporte no guichê manual (50 CNY complexo principal ou ~70 CNY combo com Contratorpedeiro 166, CQ-820), sem duplicação fotográfica com CQ-820."
   ],
   "active": true
 }

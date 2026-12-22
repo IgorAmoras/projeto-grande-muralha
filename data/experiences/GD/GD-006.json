@@ -48,9 +48,9 @@
     "deep_dive": 6
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 1.5,
+    "waiting": 0.2,
+    "total": 3.2
   },
   "cost": {
     "currency": "CNY",
@@ -62,20 +62,20 @@
     "environment": "mixed",
     "opening_hours": "Diariamente 08:30–18:00 (última entrada 17:30). Shows de dança do leão e artes marciais no Salão Huang Feihong tipicamente às 10:00, 14:15 e 15:30 (suspensos em caso de chuva).",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
+    "best_time": "Chegar por volta das 09:30 para assistir ao show das 10:00 de dança do leão e artes marciais no Salão Huang Feihong antes do calor/lotação do meio-dia",
     "availability": "unverified",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 1
   },
   "ratings": {
     "cultural_depth": null,
@@ -111,6 +111,76 @@
       "season": null,
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "GD-006-03",
+      "type": "gallery",
+      "author": "Hexocat",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E5%B1%B1%E7%A5%96%E5%BA%99%E7%9A%84%E9%86%92%E7%8B%AE%E8%A1%A8%E6%BC%94_(Lion_Dance_at_Foshan_Ancestral_Temple).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/%E4%BD%9B%E5%B1%B1%E7%A5%96%E5%BA%99%E7%9A%84%E9%86%92%E7%8B%AE%E8%A1%A8%E6%BC%94_%28Lion_Dance_at_Foshan_Ancestral_Temple%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Apresentação acrobática de dança do leão sobre estacas elevadas no pátio do Templo Ancestral de Foshan em janeiro.",
+      "caption_pt": "Dança do leão sobre mastros altos (高桩醒狮) durante a temporada festiva de inverno no Templo Ancestral.",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "GD-006-04",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251122_Foshan_Shi_Zumiao_Bowuguan_(142420).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/20251122_Foshan_Shi_Zumiao_Bowuguan_%28142420%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio histórico e pavilhões principais do Museu do Templo Ancestral de Foshan.",
+      "caption_pt": "Eixo histórico dos pavilhões taoístas de Zumiao (novembro de 2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-006-05",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251122_Foshan_Shi_Zumiao_Bowuguan_(132626).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/20251122_Foshan_Shi_Zumiao_Bowuguan_%28132626%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe das cumeeiras ornamentadas com cerâmica policromada de Shiwan nos telhados do Templo Ancestral.",
+      "caption_pt": "Frisos cerâmicos narrativos tradicionais de Shiwan coroando os telhados do complexo.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-006-06",
+      "type": "gallery",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20251122_Yaowang_Temple_cloud%E2%80%93dragon_column.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/20251122_Yaowang_Temple_cloud%E2%80%93dragon_column.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Coluna de pedra esculpida com dragões entre nuvens no complexo do Templo Ancestral de Foshan.",
+      "caption_pt": "Escultura arquitetônica em pedra do conjunto histórico de Zumiao.",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "GD-006-07",
+      "type": "gallery",
+      "author": "Eduardo M. C.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_Performance,_Ancestral_Temple,_Foshan_(5928567421).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dragon_Performance%2C_Ancestral_Temple%2C_Foshan_%285928567421%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Apresentação tradicional de dragão e tambores marciais diante dos visitantes em Foshan.",
+      "caption_pt": "Tradição viva de artes marciais sulistas e percussão no Salão Huang Feihong.",
+      "season": "summer",
+      "verified": true
     }
   ],
   "sources": [
@@ -181,6 +251,19 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "Foshan Bendibao · Horários, shows de leão e tarifas do Templo Ancestral (20 CNY)",
+      "url": "https://fs.bendibao.com/",
+      "publisher": "Foshan Bendibao",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "cost.minimum",
+        "cost.maximum",
+        "visit.opening_hours",
+        "visit.reservation_required"
+      ]
     }
   ],
   "research_status": "partial",
@@ -189,7 +272,9 @@
     "Reportagem do verão de 2026 indicava ingresso comum de 20 CNY e três sessões no pátio do memorial. Conferir o calendário de inverno, condições com chuva e acesso às salas. A visita inclui os dois memoriais na estimativa. Não há aula de luta confirmada.",
     "Durações são estimativas editoriais de visita. Confirmar passaporte, mediação em inglês e regras para fotografar.",
     "Referência aproximada do complexo em WGS84 (Wikidata, P625). Confirmar portaria separadamente.",
-    "Dimensão B5 (2026-12-21): Tarifa adulta 20 CNY (inclui Salão Yip Man/Ye Wen e Memorial Wong Fei-hung sem cobrança adicional); metrô Guangfo Linha 'Zumiao' saída D."
+    "Dimensão B5 (2026-12-21): Tarifa adulta 20 CNY (inclui Salão Yip Man/Ye Wen e Memorial Wong Fei-hung sem cobrança adicional); metrô Guangfo Linha 'Zumiao' saída D.",
+    "[Operação & Bilhete] Ingresso adulto 20 CNY (dispensa reserva antecipada complexa; compra na bilheteria com passaporte ou via WeChat/OTA). Shows marciais e de dança do leão suspensos em dias de chuva.",
+    "[Tempo] Deslocamento de ~1,5h ida e volta via Linha Guangfo do metrô (Estação Zumiao Saída D) a partir do centro de Guangzhou; compra de bilhete e controle na entrada ~0,2h. Total = 1,5 + 0,2 + 1,5 (mínimo) = 3,2h."
   ],
   "active": true
 }

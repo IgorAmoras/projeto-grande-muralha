@@ -35,8 +35,8 @@
     "wenchang"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 19.6526881,
+    "longitude": 110.9375928,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -68,13 +68,13 @@
       "Ano inteiro; clima tropical ameno em Hainan durante o inverno (fev–mar)."
     ],
     "best_time": "Checar calendário de lançamentos de Wenchang com antecedência (se houver lançamento, reservar hospedagem em Longlou cedo).",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HI-811-01",
+      "type": "cover",
+      "author": "中国新闻社",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_March_5_rollout_01.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Long_March_5_rollout_01.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Saída do foguete pesado Longa Marcha 5 do Edifício 501 em direção à plataforma em Wenchang",
+      "caption_pt": "Operação vertical de integração no complexo vizinho ao Centro de Ciência Espacial de Longlou",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-811-02",
+      "type": "gallery",
+      "author": "中国新闻社",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_March_5_rollout_02.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Long_March_5_rollout_02.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Transporte sobre trilhos da plataforma móvel com foguete Longa Marcha 5 em Wenchang",
+      "caption_pt": "Infraestrutura aeroespacial costeira responsável pelas missões pesadas chinesas",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-811-03",
+      "type": "gallery",
+      "author": "中国新闻社",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_March_5_rollout_04.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Long_March_5_rollout_04.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Vista do veículo lançador em trânsito contra as palmeiras tropicais de Longlou",
+      "caption_pt": "Contraste singular entre engenharia pesada de lançamento e paisagem costeira de Hainan",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "HI-811-04",
+      "type": "gallery",
+      "author": "中国新闻社",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chang%27e_7_arrive_at_Wenchang_Space_Launch_Center_04.png",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chang%27e_7_arrive_at_Wenchang_Space_Launch_Center_04.png",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Operação logística da missão lunar Chang'e 7 chegando ao Espaçoporto de Wenchang (abr. 2026)",
+      "caption_pt": "Documentação oficial recente da atividade contínua do porto espacial acessível via centro de divulgação",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,12 +152,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "OSM / Nominatim — 文昌航天科普中心",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%96%87%E6%98%8C%E8%88%AA%E5%A4%A9%E7%A7%91%E6%99%AE%E4%B8%AD%E5%BF%83&format=jsonv2&limit=3",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Alternativa aeroespacial aberta a estrangeiros em contraste com Xichang (SC-819); áreas internas das torres de lançamento seguem restritas."
+    "Alternativa aeroespacial aberta a estrangeiros em contraste com Xichang (SC-819); áreas internas das torres de lançamento seguem restritas.",
+    "Coordenada WGS84: edifício do Centro de Ciência Espacial de Wenchang no OSM way/1444792495 (19.6526881, 110.9375928). Marcado 'seasonal' pelo risco de bloqueios operacionais em dias de lançamento."
   ],
   "active": true
 }

@@ -37,8 +37,8 @@
     "taoismo"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.8989,
+    "longitude": 116.338,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 2.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 2.2
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,50 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-816-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Baiyunguan.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baiyunguan.jpg",
+      "author": "高晶",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Portão principal triplo em alvenaria do Templo da Nuvem Branca em Pequim",
+      "caption_pt": "Portão Shanmen do Templo da Nuvem Branca (30/08/2019)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-816-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/WhiteCloudpic1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WhiteCloudpic1.jpg",
+      "author": "Gene Zhang",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pórtico paifang de entrada do Templo da Nuvem Branca",
+      "caption_pt": "Pórtico paifang frontal em Xicheng (20/04/2006)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-816-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Baiyun-guan_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baiyun-guan_01.jpg",
+      "author": "Leeluv",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Pátio interno e pavilhão taoista no Templo da Nuvem Branca",
+      "caption_pt": "Pátio monástico e pavilhão de culto taoista Quanzhen (14/06/2011)",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/White_Cloud_Temple",
@@ -95,6 +138,16 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q804054",
+      "title": "White Cloud Temple (Q804054) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -102,7 +155,10 @@
   "notes": [
     "Endereço: Baiyunguan Street, fora de Xibianmen, distrito de Xicheng (西城区白云观街). Ingresso de referência: 10 CNY.",
     "Respeitar as normas religiosas: não fotografar o interior dos altares nem monges sem permissão.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "ATENÇÃO DE CATÁLOGO: BJ-816 e BJ-875 referem-se à mesma instituição (北京白云观); evitar dupla contagem de tempo/custo.",
+    "Durante o Festival da Primavera (em 2027, 06–24/02 corresponde do 1º ao 19º dia lunar), há grandes filas devocionais e possíveis ajustes dinâmicos de entrada/horário.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linha 1/7 até Muxidi ou Baiyunlu + caminhada); waiting=0.2h em dias comuns (maior nos picos do Ano-Novo Lunar); total=2.2h sobre recommended=1.5h."
   ],
   "active": true
 }

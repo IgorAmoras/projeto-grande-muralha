@@ -37,8 +37,8 @@
     "jilin"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 43.71944444,
+    "longitude": 126.68611111,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JL-812-01",
+      "type": "cover",
+      "author": "Jacky Lee",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fengman_Dam.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fengman_Dam.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Barragem hidrelétrica de Fengman sobre o Rio Songhua em março",
+      "caption_pt": "Estrutura da Usina Hidrelétrica de Fengman no Rio Songhua (março de 2009, início do degelo)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JL-812-02",
+      "type": "gallery",
+      "author": "Your friend",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fengman,_Jilin,_China_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Fengman%2C_Jilin%2C_China_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Complexo da barragem e vertedouro em Fengman, Jilin",
+      "caption_pt": "Entorno técnico da barragem de gravidade na área de Fengman",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "JL-812-03",
+      "type": "gallery",
+      "author": "huorensishi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%8A%B1%E6%B1%9F%E6%99%AF%E5%8C%BADSCF0068_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E6%99%AF%E5%8C%BADSCF0068_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Paisagem fluvial na área cênica de Fengman junto ao lago represado",
+      "caption_pt": "Reservatório do Lago Songhua a montante da barragem de Fengman",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "JL-812-04",
+      "type": "gallery",
+      "author": "huorensishi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E8%8A%B1%E6%B1%9F%E6%B1%9F%E6%B0%B4DSCF0073_-_panoramio.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/%E6%9D%BE%E8%8A%B1%E6%B1%9F%E6%B1%9F%E6%B0%B4DSCF0073_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Descarga de água livre de gelo a jusante no Rio Songhua",
+      "caption_pt": "Fluxo fluvial regulado pela barragem de Fengman que mantém o rio descongelado no inverno",
+      "season": "autumn",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.xinhuanet.com/",
@@ -95,12 +152,23 @@
         "historical_context",
         "highlights"
       ]
+    },
+    {
+      "title": "Fengman Dam — Wikidata Q1404702",
+      "url": "https://www.wikidata.org/wiki/Q1404702",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha I Manchúria Industrial (G3-B002). Confirmar regras de acesso a áreas de visitação da usina ativa para portadores de passaporte estrangeiro."
+    "Campanha I Manchúria Industrial (G3-B002). Confirmar regras de acesso a áreas de visitação da usina ativa para portadores de passaporte estrangeiro.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 na Barragem de Fengman (Wikidata Q1404702). Registros operacionais recentes indicam o Museu Hidrelétrico de Fengman em ajuste ou suspensão temporária ('闭馆调整或暂停营业状态'); manter acesso interno como não confirmado enquanto a orla da barragem e lago permanecem observáveis."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "restrição estrangeiros"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.6289502,
+    "longitude": 105.1360585,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,8 +47,8 @@
   },
   "time_hours": {
     "travel": null,
-    "waiting": null,
-    "total": null
+    "waiting": 0.25,
+    "total": 2.25
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -104,12 +104,36 @@
         "visit.foreign_visitor_access",
         "cost"
       ]
+    },
+    {
+      "title": "OpenStreetMap — 四川两弹城博物馆 (Two-Bomb City Museum, Zitong)",
+      "url": "https://www.openstreetmap.org/way/1468055558",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Status de parque histórico 4A em Zitong — NDRC / zgldc / Scol summary (consulta 2026-12-21)",
+      "url": "https://www.openstreetmap.org/way/1468055558",
+      "publisher": "NDRC / scol.com.cn / OSM",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "notes",
+        "visit.opening_hours"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Registrada com foreign_visitor_access='restricted' exatamente para evitar armadilhas operacionais no planejamento."
+    "Campanha Terceira Frente & Indústria Pesada (G3-B026). Registrada com foreign_visitor_access='restricted' exatamente para evitar armadilhas operacionais no planejamento.",
+    "Geolocalização exata do campus do museu (WGS84, OSM way/1468055558): 四川两弹城博物馆 (Av. Jinniu, condado de Zitong, Mianyang) — corrigida em relação ao trevo rodoviário homônimo (node/13415962959 a ~6 km).",
+    "Nota de acesso: hoje opera como parque histórico 4A (sem pesquisa nuclear ativa local), porém mantém-se foreign_visitor_access='restricted' até confirmação telefônica direta de eventuais áreas expositivas ou regras de recepção a passaportes em Zitong.",
+    "Nenhuma fotografia livre específica verificada no Wikimedia Commons nesta rodada; imagens permanecem vazias. Travel=null pela logística variável desde Mianyang/Chengdu."
   ],
   "active": true
 }

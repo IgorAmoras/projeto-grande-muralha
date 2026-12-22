@@ -32,37 +32,37 @@
     "system": "WGS84"
   },
   "duration_hours": {
-    "minimum": null,
-    "recommended": null,
-    "deep_dive": null
+    "minimum": 1.5,
+    "recommended": 2.5,
+    "deep_dive": 4.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.15,
+    "total": 2.05
   },
   "cost": {
     "currency": "CNY",
-    "minimum": null,
-    "maximum": null,
-    "verified_at": null
+    "minimum": 0,
+    "maximum": 40,
+    "verified_at": "2026-12-21"
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": null,
+    "opening_hours": "Parque (inverno) ~06:30–22:00; Casa de Chá Heming ~08:30–22:00",
     "closed_days": [],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Início ou meio da tarde em fevereiro (entre 13:30 e 16:30) para chá gaiwan na Heming, mercado informal de casamentos e memorial histórico aos bombardeios e ferrovia de 1911.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,6 +83,48 @@
       "alt_pt": "People's Park e Casa de Chá Heming",
       "caption_pt": "People's Park e Casa de Chá Heming",
       "season": null,
+      "verified": true
+    },
+    {
+      "id": "SC-020-02",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E9%B9%A4%E9%B8%A3.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E9%B9%A4%E9%B8%A3.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Placa histórica da Casa de Chá Heming no People's Park de Chengdu",
+      "caption_pt": "Casa de chá centenária (1923) à beira do lago no Parque do Povo, núcleo da sociabilidade diurna em bambu.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-020-03",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E5%A4%A7%E8%BD%B0%E7%82%B8%E7%BA%AA%E5%BF%B5%E5%A2%99.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Muro memorial dos bombardeios de Chengdu (1938–1944) no People's Park",
+      "caption_pt": "Sítio histórico integrado ao parque recordando a resistência civil na Segunda Guerra.",
+      "season": "Primavera",
+      "verified": true
+    },
+    {
+      "id": "SC-020-04",
+      "type": "gallery",
+      "local_path": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E4%B8%80%E5%8F%B7%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E6%88%90%E9%83%BD%E4%B8%80%E5%8F%B7%E9%98%B2%E7%A9%BA%E6%B4%9E.jpg",
+      "author": "Kcx36",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Abrigo antiaéreo nº 1 preservado no Parque do Povo de Chengdu",
+      "caption_pt": "Infraestrutura defensiva civil da década de 1930–40 mantida no subsolo do parque (nota-se também o Monumento dos Mártires da Ferrovia Baolu de 1911).",
+      "season": "Primavera",
       "verified": true
     }
   ],
@@ -107,10 +149,33 @@
       "supports": [
         "coordinates"
       ]
+    },
+    {
+      "title": "People's Park Chengdu & Heming Teahouse — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7165601",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "historical_context"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — Category:People's Park (Chengdu)",
+      "url": "https://commons.wikimedia.org/wiki/Category:People%27s_Park_(Chengdu)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": null,
-  "notes": [],
+  "notes": [
+    "Parque de acesso livre gratuito (0 CNY); consumação típica de chá gaiwan na Casa de Chá Heming ~20–40 CNY opcional (documentado na faixa 0–40 CNY).",
+    "Tempo estimado no centro (Metrô Linha 2 Estação People's Park): travel 0.4h ida e volta + waiting 0.15h escolha de mesa/pedido + dur. min 1.5h = 2.05h."
+  ],
   "active": true
 }

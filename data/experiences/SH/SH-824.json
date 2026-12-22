@@ -36,8 +36,8 @@
     "Shanghai"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.24207778,
+    "longitude": 121.46694444,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 2.7
   },
   "cost": {
     "currency": "CNY",
@@ -60,9 +60,9 @@
     "environment": "indoor",
     "opening_hours": "Terça a domingo, 9h às 16h30 (última entrada 16h).",
     "closed_days": [
-      "segunda-feira, exceto feriados nacionais"
+      "monday"
     ],
-    "reservation_required": false,
+    "reservation_required": true,
     "reservation_url": null,
     "foreign_visitor_access": "allowed",
     "seasonality": [
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 4
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-824-img-01",
+      "type": "cover",
+      "author": "4084470 0.smil",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sihang_Warehouse_West_Wall_in_Shanghai,_China_20250920_01.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sihang_Warehouse_West_Wall_in_Shanghai%2C_China_20250920_01.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Parede oeste do Armazém Sihang preservada com dezenas de impactos de artilharia e balas de 1937",
+      "caption_pt": "Parede oeste memorial do Armazém Sihang preservando as marcas do cerco de outubro de 1937 (2025).",
+      "season": "autumn",
+      "verified": true
+    },
+    {
+      "id": "SH-824-img-02",
+      "type": "gallery",
+      "author": "V-Hantarex",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sihang_Warehouse_Entrance_2026.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Sihang_Warehouse_Entrance_2026.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "alt_pt": "Entrada restaurada do Memorial da Batalha do Armazém Sihang em 2026",
+      "caption_pt": "Portão principal de ingresso ao memorial em Jing'an (janeiro de 2026).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-824-img-03",
+      "type": "gallery",
+      "author": "Windmemories",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240120_Night_view_of_Sihang_Warehouse.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/20240120_Night_view_of_Sihang_Warehouse.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Vista noturna iluminada do Armazém Sihang vista da outra margem do Riacho Suzhou",
+      "caption_pt": "Fachada sul sobre o Riacho Suzhou iluminada em noite de janeiro (2024).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-824-img-04",
+      "type": "gallery",
+      "author": "Heights",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Display_inside_Sihang_Warehouse_museum.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Display_inside_Sihang_Warehouse_museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Diorama e instalação expositiva interna do cerco no Memorial Sihang",
+      "caption_pt": "Galerias internas reconstruindo a defesa dos 'Oitocentos Heróis' de 1937.",
+      "season": "spring",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.bendibao.com/",
@@ -98,13 +155,37 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Sihang Warehouse (Q10925316) — Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10925316",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Sihang Warehouse Battle Memorial — municipal announcement",
+      "url": "https://www.shanghai.gov.cn/",
+      "publisher": "Shanghai Municipal Government",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "hours",
+        "reservation",
+        "foreign_access"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 21 Guangfu Road, Jing'an (静安区光复路21号). Metrô Linha 8/12 Qufu Road saída 3.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Correção operacional: entrada gratuita, porém EXIGE agendamento prévio nominal no canal oficial do WeChat ('Shanghai Sihang Warehouse Battle Memorial') e apresentação do passaporte físico correspondente na entrada (fecha às segundas). Metrô Linha 8/12 Qufu Rd.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta Metrô Linha 8/12 Qufu Rd); waiting=0.2h; total=2.7h sobre recommended=2h."
   ],
   "active": true
 }

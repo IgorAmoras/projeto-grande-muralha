@@ -35,8 +35,8 @@
     "Gelug"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 40.798769,
+    "longitude": 111.647916,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -57,7 +57,7 @@
   },
   "visit": {
     "environment": "mixed",
-    "opening_hours": "Inverno: ~08:30–17:30 (última venda e entrada às 17:00)",
+    "opening_hours": "Inverno: diariamente ~08:30–17:30 (última entrada ~17:00); verão ~08:00–18:00",
     "closed_days": [],
     "reservation_required": false,
     "reservation_url": null,
@@ -65,14 +65,14 @@
     "seasonality": [
       "Fevereiro muito frio em Hohhot (-12 a -2 °C), porém sem grandes multidões e com contraste fotográfico marcante entre paredes vermelhas e neve."
     ],
-    "best_time": "Manhã clara (09:00–11:30) combinada a pé com a cidade antiga vizinha e o Templo das Cinco Torres",
-    "availability": "unverified",
+    "best_time": "Manhã para observar o Buda de Prata, os dragões esculpidos nas colunas e os afrescos Ming antes dos grupos turísticos",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -80,7 +80,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "NM-818-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20230608_Da_Ju.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/20230608_Da_Ju.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada principal do Templo Dazhao Wuliang em Yuquan, Hohhot",
+      "caption_pt": "Portal e salão principal do templo Gelug fundado na dinastia Ming (1579–1580)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "NM-818-02",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_(54070606887).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dazhao_Temple_%2854070606887%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Telhados dourados e beirais tibeto-chineses do Templo Dazhao",
+      "caption_pt": "Ornamentos de cobertura sino-tibetanos e rodas do dharma no complexo",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-818-03",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_(54070608152).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Dazhao_Temple_%2854070608152%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Pátio interno e salões laterais do Templo Dazhao Wuliang",
+      "caption_pt": "Circulação entre os pavilhões de oração e galerias históricas de Hohhot",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-818-04",
+      "type": "gallery",
+      "author": "xiquinhosilva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dazhao_Temple_(54070610157).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Dazhao_Temple_%2854070610157%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Arco cerimonial e entorno histórico da praça do Templo Dazhao",
+      "caption_pt": "Inserção urbana na área antiga de Yuquan, próxima a lojas rituais e ao Templo das Cinco Torres",
+      "season": "unspecified",
+      "verified": true
+    },
+    {
+      "id": "NM-818-05",
+      "type": "gallery",
+      "author": "Baomi",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coins_and_Banknotes_Inserted_into_a_Root.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Coins_and_Banknotes_Inserted_into_a_Root.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Oferendas populares e ex-votos junto a raiz ritual no Templo Dazhao",
+      "caption_pt": "Detalhe devocional observado por peregrinos no pátio do templo",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.ctrip.com/",
@@ -93,12 +164,23 @@
         "cost",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q1179294 — Dazhao Temple",
+      "url": "https://www.wikidata.org/wiki/Q1179294",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Expansão Mongólia Interior (G3-B027)."
+    "Campanha Expansão Mongólia Interior (G3-B027).",
+    "Coordenada WGS84: Wikidata Q1179294 (Templo Dazhao em Hohhot)."
   ],
   "active": true
 }

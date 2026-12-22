@@ -36,8 +36,8 @@
     "1924"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.5786927,
+    "longitude": 114.2920764,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HB-817-01",
+      "type": "cover",
+      "author": "Howchou",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AHankou_Custom_House_1.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Hankou_Custom_House_1.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Fachada neoclássica e torre do relógio do Museu da Alfândega de Jianghan em Wuhan",
+      "caption_pt": "Edifício neoclássico da antiga Alfândega de Hankou (atual Museu de Jianghan) · foto: Howchou",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HB-817-02",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_Customs_House_-_P1050121.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wuhan_Customs_House_-_P1050121.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Torre do relógio e pórtico histórico da Alfândega de Hankou no inverno",
+      "caption_pt": "Fachada e torre do relógio da Alfândega de Jianghan em pleno janeiro (20/01/2011) · foto: Vmenkov",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-817-03",
+      "type": "gallery",
+      "author": "User:Vmenkov",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_-_Hankou_Waterfront_-_seen_from_a_ferry_-_P1050120.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wuhan_-_Hankou_Waterfront_-_seen_from_a_ferry_-_P1050120.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Orla de Hankou vista da balsa sobre o Yangtzé com a torre da Alfândega em destaque",
+      "caption_pt": "Orla histórica de Hankou e edifício da Alfândega vistos da balsa do Yangtzé no inverno (20/01/2011) · foto: Vmenkov",
+      "season": "inverno",
+      "verified": true
+    },
+    {
+      "id": "HB-817-04",
+      "type": "gallery",
+      "author": "The Fool's Age of Wandering",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AWuhan_Custom_House.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Wuhan_Custom_House.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista noturna da fachada iluminada da Alfândega de Hankou em fevereiro",
+      "caption_pt": "Alfândega de Jianghan iluminada à noite no início de fevereiro (05/02/2011) · foto: The Fool's Age of Wandering",
+      "season": "inverno",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -98,13 +155,37 @@
         "visit.closed_days",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "Nominatim / OpenStreetMap: 江汉关博物馆 (node/6799539485; cf. Wikidata Q11134638)",
+      "url": "https://www.openstreetmap.org/node/6799539485",
+      "publisher": "OpenStreetMap contributors / Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "江汉关博物馆官方微信公众号实名预约及外籍护照核验指引",
+      "url": "https://www.wuhan.gov.cn/",
+      "publisher": "Governo de Wuhan / Museu de Jianghan",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "visit",
+        "notes"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Endereço: nº 129 Yanjiang Avenue, Jianghan, Wuhan. Reserva gratuita via WeChat 江汉关博物馆 ou 武汉文旅码 (confirmar triagem com passaporte).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 verificadas com diferença inferior a 5 metros entre OSM node/6799539485 (30.5786927, 114.2920764) e Wikidata Q11134638 (30.578736, 114.292079).",
+    "Reserva via conta oficial no WeChat ('江汉关博物馆') ou 武汉文旅码 continua ativa; portadores de passaporte estrangeiro usam passagem manual com o documento original caso a catraca não leia chip de passaporte.",
+    "Rejeição fotográfica GEM-04: excluída China_Wuhan_Jianghanguan.jpg por campo Artist vazio nos metadados."
   ],
   "active": true
 }

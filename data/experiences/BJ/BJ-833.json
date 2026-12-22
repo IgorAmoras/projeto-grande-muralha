@@ -36,8 +36,8 @@
     "indie"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.9470524,
+    "longitude": 116.4069562,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 4
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.5,
+    "waiting": 0.2,
+    "total": 3.7
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -93,6 +93,16 @@
         "summary",
         "description"
       ]
+    },
+    {
+      "title": "School Bar (Wudaoying Hutong 53) — OpenStreetMap Node 5468196621",
+      "url": "https://www.openstreetmap.org/node/5468196621",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -100,7 +110,10 @@
   "notes": [
     "ALERTA DE ENDEREÇO: o antigo DDC de Shanlao Hutong fechou em 2020; o endereço ativo desde 2022 é 39 Shenlu Street B1, Chaoyang (朝阳区神路街39号地下一层). School Bar permanece em 53 Wudaoying Hutong, Dongcheng (东城区五道营胡同53号院内).",
     "Ingressos tipicamente 80–180 CNY via ShowStart (秀动) ou na porta.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Sem entrada específica georreferenciada no Wikidata/Wikipedia nem fotografias livres específicas de School Bar/DDC no Wikimedia Commons até 2026-12-21.",
+    "Tempo estimado (time_hours): travel=0.5h (ida e volta metrô Linhas 2/5 Yonghegong para School Bar ou Linha 6 Dongdaqiao para DDC); waiting=0.2h (bilheteria na porta / entrada); total=3.7h sobre recommended=3h.",
+    "Coordenadas WGS84 (node/5468196621 via Nominatim/OpenStreetMap) referem-se especificamente ao School Bar (五道营胡同53号, próximo ao Templo Lama / Andingmen). O DDC (Dusk Dawn Club) opera em endereço distinto no distrito de Chaoyang (Ritan Park / Shenlu St); conferir localização atualizada antes do show."
   ],
   "active": true
 }

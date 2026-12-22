@@ -36,8 +36,8 @@
     "teatro"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 24.9361031,
+    "longitude": 118.5891549,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -62,18 +62,18 @@
     "closed_days": [],
     "reservation_required": true,
     "reservation_url": null,
-    "foreign_visitor_access": "allowed",
+    "foreign_visitor_access": "restricted",
     "seasonality": [
       "Sessões extras costumam ser abertas durante o Festival da Primavera (05–13/02/2027), com altíssima procura."
     ],
     "best_time": "Reservar no teatro oficial às quintas-feiras às 10h00, quando abrem os lotes da semana seguinte.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,22 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "FJ-812-01",
+      "type": "cover",
+      "author": "ruanj2008",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%87%B8%E7%B5%B2%E5%82%80%E5%84%A1_%EC%A4%91%EA%B5%AD_%EC%A4%84%EC%9D%B8%ED%98%95.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/%E6%87%B8%E7%B5%B2%E5%82%80%E5%84%A1_%EC%A4%91%EA%B5%AD_%EC%A4%84%EC%9D%B8%ED%98%95.jpg",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt_pt": "Marionete chinesa de fios (tixian mu'ou)",
+      "caption_pt": "Exemplo ilustrativo da tradição chinesa de teatro de marionetes de fios; não há foto pública do teatro de Quanzhou no Commons",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -95,13 +110,24 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "title": "OpenStreetMap Nominatim — Teatro de Marionetes de Quanzhou",
+      "url": "https://nominatim.openstreetmap.org/search?q=%E6%B3%89%E5%B7%9E%E6%9C%A8%E5%81%B6%E5%89%A7%E9%99%A2&format=jsonv2&limit=2",
+      "publisher": "OpenStreetMap / Nominatim",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Teatro oficial: 355 Quanshan Road, Fengze (丰泽区泉山路355号); ingressos 20/30/50/80 CNY liberados normalmente às quintas-feiras às 10h via miniprograma oficial WeChat (esgotam rapidamente). Alternativas comerciais diárias na Kaiyuan Shengshi Plaza (próximo ao Portão Oeste do Templo Kaiyuan).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "GEM-04 (2026-12-21): Coordenada WGS84 exata do Teatro de Marionetes de Quanzhou na Rua Quanshan (OSM way/1552337205). IMPORTANTE: bilheteria oficial via WeChat ('泉州市木偶剧团') exige celular chinês e verificação local sem venda regular na porta; visitantes estrangeiros sem conta continental costumam recorrer a apresentações independentes na Rua Oeste (OTA/Klook)."
   ],
   "active": true
 }

@@ -36,8 +36,8 @@
     "Jiangnan"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 30.1608488,
+    "longitude": 120.104499,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -69,13 +69,13 @@
       "Dias úteis (ter–sex): entrada gratuita sem reserva; fins de semana e feriados: exige reserva online no WeChat 浙江省博物馆 (com totens de apoio na entrada)."
     ],
     "best_time": "Terça a sexta pela manhã.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 5,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "ZJ-814-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%E6%B5%99%E5%8D%9A%E4%B9%8B%E6%B1%9F%2C_2023-09-26_06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:浙博之江,_2023-09-26_06.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada contemporânea monumental do Museu Provincial de Zhejiang na nova sede Zhijiang",
+      "caption_pt": "Novo complexo cultural em Zhuantang (Zhijiang) inaugurado em 2023 para abrigar o acervo principal do museu provincial (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-814-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/%E6%B5%99%E5%8D%9A%E4%B9%8B%E6%B1%9F%2C_2023-09-26_21.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:浙博之江,_2023-09-26_21.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Galerias internas e iluminação arquitetônica da sede Zhijiang",
+      "caption_pt": "Circulação expositiva de grande escala na nova sede do Museu Provincial de Zhejiang (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-814-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/%E6%B5%99%E5%8D%9A%E4%B9%8B%E6%B1%9F%2C_2023-09-26_23.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:浙博之江,_2023-09-26_23.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Espaços públicos integrados do Centro Cultural de Zhijiang",
+      "caption_pt": "Praça externa e volume de pedra clara da ala principal em Zhijiang (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "ZJ-814-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%E6%B5%99%E5%8D%9A%E4%B9%8B%E6%B1%9F%2C_2023-09-26_08.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:浙博之江,_2023-09-26_08.jpg",
+      "author": "Siyuwj",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio vertical e fachadas envidraçadas no interior da sede Zhijiang",
+      "caption_pt": "Detalhe arquitetônico interno do bloco expositivo inaugurado em 2023 (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.zjmuseum.com.cn/",
@@ -110,6 +167,26 @@
         "visit.opening_hours",
         "notes"
       ]
+    },
+    {
+      "title": "OpenStreetMap · 之江文化中心 (way/966351856)",
+      "url": "https://www.openstreetmap.org/way/966351856",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Zhejiang)",
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
@@ -117,7 +194,8 @@
   "notes": [
     "Metrô de Hangzhou Linha 6 até a área de Zhijiang Cultural Center. Levar passaporte original.",
     "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
-    "Gem-03 Dimensão B: política atual dispensa reserva antecipada de terça a sexta (entrada com documento fisico), mantendo obrigatoriedade de reserva via WeChat aos fins de semana e feriados."
+    "Gem-03 Dimensão B: política atual dispensa reserva antecipada de terça a sexta (entrada com documento fisico), mantendo obrigatoriedade de reserva via WeChat aos fins de semana e feriados.",
+    "Descartadas imagens não relacionadas de folclore de Taiwan (Neimen Songjiang) durante validação."
   ],
   "active": true
 }

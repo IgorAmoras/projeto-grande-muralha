@@ -36,8 +36,8 @@
     "Espaços de guarda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.1950261,
+    "longitude": 113.5382174,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -62,20 +62,20 @@
     "closed_days": [
       "Primeira segunda-feira do mês, salvo feriado"
     ],
-    "reservation_required": null,
+    "reservation_required": false,
     "reservation_url": null,
-    "foreign_visitor_access": "unknown",
+    "foreign_visitor_access": "allowed",
     "seasonality": [
       "Fevereiro de 2027 · confirmar exceções do Festival da Primavera e eventuais mudanças de acesso."
     ],
-    "best_time": null,
-    "availability": "unverified",
+    "best_time": "Manhã ou fim da tarde (10:30–18:00), evitando a 1ª segunda-feira do mês.",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -97,6 +97,62 @@
       "season": null,
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "MO-005-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_entry_22-08-2023.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_entry_22-08-2023.jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pórtico frontal e guarita gradeada da casa de penhores Tak Seng On",
+      "caption_pt": "Entrada original da Casa de Penhores Tak Seng On na Rua de Camilo Pessanha, preservada pelo Instituto Cultural (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-005-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023%281%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023(1).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Balcão elevado de atendimento e divisórias internas da antiga casa de penhores",
+      "caption_pt": "Reconstituição do espaço de atendimento ao cliente com o balcão alto característico de Tak Seng On (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-005-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023%2810%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023(10).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre-cofre em tijolo fortificado para guarda de bens penhorados",
+      "caption_pt": "Interior da torre-forte fortificada construída para proteger penhores contra roubos e incêndios (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "MO-005-05",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023%2811%29.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Heritage_Exhibition_of_a_Traditional_Pawnshop_Business_exhibition_22-08-2023(11).jpg",
+      "author": "LN9267",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Instrumentos de contabilidade, balanças e livros de registro de Tak Seng On",
+      "caption_pt": "Acervo documental de contabilidade comercial e registros históricos preservados em exibição (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
     }
   ],
   "sources": [
@@ -124,6 +180,26 @@
         "historical_context",
         "description",
         "highlights"
+      ]
+    },
+    {
+      "title": "OpenStreetMap · Tak Seng Casa de Penhores (way/779129909)",
+      "url": "https://www.openstreetmap.org/way/779129909",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B029)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
       ]
     }
   ],

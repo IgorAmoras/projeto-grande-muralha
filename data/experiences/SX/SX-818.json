@@ -36,8 +36,8 @@
     "Shanxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 37.2044444,
+    "longitude": 112.1772222,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Inverno seco e frio em Pingyao; início de fevereiro traz celebrações tradicionais do 'Ano Chinês de Pingyao' (`SX-812`) com grande movimento até meados do mês."
     ],
     "best_time": "Manhã em dia útil aproveitando o mesmo bilhete unificado de 3 dias junto aos templos e muralhas de Pingyao",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SX-818-01",
+      "type": "cover",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-53-19.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Pingyao_Rishengchang_Jiuzhi_2013.08.25_06-53-19.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Salão de atendimento comercial e placas históricas na Casa Bancária Rishengchang em Pingyao",
+      "caption_pt": "Arquitetura mercantil Qing do sistema piaohao (bancos de remessas) preservado na rua Oeste",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-818-02",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-05-06.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-05-06.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Galeria envidraçada e passarela interna entre os pátios da Rishengchang",
+      "caption_pt": "Organização espacial entre atendimento ao cliente, controle contábil e segurança",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-818-03",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-06-03.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-06-03.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Cofres e câmara de custódia histórica no fundo da sede da Rishengchang",
+      "caption_pt": "Sala de guarda de prata e validação física contra falsificações nas letras de câmbio",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-818-04",
+      "type": "gallery",
+      "author": "Zhangzhugang",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-11-53.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pingyao_Rishengchang_Jiuzhi_2013.08.25_19-11-53.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Reconstituição de aposentos de mercadores e diretoria no pátio posterior",
+      "caption_pt": "Mobiliário tradicional e espaços de hospedagem dos viajantes e correspondentes financeiros",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SX-818-05",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pingyao_2009_622.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Pingyao_2009_622.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe da fachada de rua da Rishengchang em Pingyao",
+      "caption_pt": "Sobrado histórico da antiga rua financeira do norte da China",
+      "season": "unspecified",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.qunar.com/",
@@ -94,12 +165,23 @@
         "visit.opening_hours",
         "description"
       ]
+    },
+    {
+      "title": "Wikidata Q2154709 — Rishengchang",
+      "url": "https://www.wikidata.org/wiki/Q2154709",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Arqueologia do Poder & Museus Especializados (G3-B029)."
+    "Campanha Arqueologia do Poder & Museus Especializados (G3-B029).",
+    "Coordenada WGS84: Wikidata Q2154709 (Rishengchang em Pingyao). Conjunto fotográfico 100% distinto da ficha SX-005."
   ],
   "active": true
 }

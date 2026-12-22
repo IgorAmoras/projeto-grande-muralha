@@ -37,8 +37,8 @@
     "gratuito"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 22.37712232,
+    "longitude": 114.18540501,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,13 +71,13 @@
       "Mostra especial dos 25 anos do HKFA confirmada em cartaz até 29/03/2027."
     ],
     "best_time": "Segunda-feira (ótimo uso de dia em que muitos museus fecham) durante fevereiro–março de 2027.",
-    "availability": "unverified",
+    "availability": "confirmed",
     "event_date": "2027-03-29"
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 4,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -85,7 +85,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "HK-822-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKHM_沙田_Shatin_香港文化博物館_HK_Heritage_Museum_September_2019_IX2_01.jpg",
+      "author": "IoaWIB HRNGVW fueaiu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Fachada e pátio de entrada do Museu do Patrimônio de Hong Kong em Sha Tin",
+      "caption_pt": "Complexo principal em estilo pátio tradicional siheyuan reinterpretado do Museu do Patrimônio em Sha Tin (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-822-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKHM_沙田_Shatin_香港文化博物館_HK_Heritage_Museum_September_2019_IX2_03.jpg",
+      "author": "IoaWIB HRNGVW fueaiu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Alas expositivas simétricas voltadas à praça central do museu em Sha Tin",
+      "caption_pt": "Arquitetura do Museu do Patrimônio de Hong Kong ao longo da Man Lam Road em Sha Tin (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-822-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/HKHM_Pixar_25_Years_of_Animation_Exhibition_2011.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKHM_Pixar_25_Years_of_Animation_Exhibition_2011.jpg",
+      "author": "Wpcpey",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Átrio amplo durante exposição temporária no Museu do Patrimônio de Hong Kong",
+      "caption_pt": "Circulação no átrio principal de exposições do Hong Kong Heritage Museum (CC BY 3.0).",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "HK-822-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HKHM_沙田_Shatin_香港文化博物館_HK_Heritage_Museum_September_2019_IX2_02.jpg",
+      "author": "IoaWIB HRNGVW fueaiu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Detalhe da cobertura cerâmica e galerias perimetrais do Museu do Patrimônio",
+      "caption_pt": "Composição arquitetônica das galerias laterais do Museu do Patrimônio de Hong Kong (CC BY-SA 4.0).",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.filmarchive.gov.hk/",
@@ -100,12 +157,33 @@
         "visit.closed_days",
         "visit.event_date"
       ]
+    },
+    {
+      "title": "Wikidata Q5894671 — Hong Kong Heritage Museum",
+      "url": "https://www.wikidata.org/wiki/Q5894671",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/Main_Page",
+      "title": "Wikimedia Commons — acervo fotográfico e licenças verificadas (Lote G4-B028)",
+      "publisher": "Wikimedia Commons",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "images"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-046 promovido em G2-B40. event_date registra a data limite confirmada da mostra dos 25 anos do HKFA (2027-03-29)."
+    "Candidato D-G2-046 promovido em G2-B40. event_date registra a data limite confirmada da mostra dos 25 anos do HKFA (2027-03-29).",
+    "As galerias permanentes (incluindo Bruce Lee e Ópera Cantonesa) e a mostra especial de 25 anos do HKFA seguem regra padrão gratuita LCSD; eventuais exposições temáticas internacionais pontuais podem cobrar ingresso separado."
   ],
   "active": true
 }

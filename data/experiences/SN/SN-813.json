@@ -36,8 +36,8 @@
     "Rota-da-Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.4399,
+    "longitude": 107.905,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 4,
+    "emotional": 3
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-813-01",
+      "type": "cover",
+      "author": "Peter Potrowl",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFamen_temple_16.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Famen_temple_16.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Pátio do templo histórico e pagode antigo no complexo do Templo Famen em Shaanxi",
+      "caption_pt": "Arquitetura monástica e pagode histórico do Templo Famen em Fufeng (Shaanxi) · foto: Peter Potrowl",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-813-02",
+      "type": "gallery",
+      "author": "Peter Potrowl",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFamen_temple_17.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Famen_temple_17.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Eixo monumental moderno da Namaste Dagoba no Parque Cultural de Famen",
+      "caption_pt": "Pavilhão moderno Namaste Dagoba onde repousa o relicário em dias selecionados · foto: Peter Potrowl",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-813-03",
+      "type": "gallery",
+      "author": "Peter Potrowl",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFamen_temple_18.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Famen_temple_18.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "alt_pt": "Vista vertical do Pagode octogonal da Dinastia Ming sobre a cripta subterrânea Tang em Famen",
+      "caption_pt": "Pagode octogonal restaurado sobre a cripta imperial Tang no Templo Famen · foto: Peter Potrowl",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-813-04",
+      "type": "gallery",
+      "author": "G41rn8",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AFamen_Si_2006_6-49.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Famen_Si_2006_6-49.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Edifício do Museu dos Tesouros Subterrâneos da Dinastia Tang no Templo Famen",
+      "caption_pt": "Museu do Templo Famen que guarda os objetos rituais em ouro, prata, seda e vidro Tang escavados em 1987 · foto: G41rn8",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.trip.com/",
@@ -94,13 +151,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata: Famen Temple (Q614916)",
+      "url": "https://www.wikidata.org/wiki/Q614916",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Tarifa do complexo cultural: 58 CNY (baixa, dez–fev) / 78 CNY (alta, mar–nov); ônibus interno opcional 20 CNY ida e volta.",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Coordenadas WGS84 adicionadas via Wikidata Q614916 (34.4399, 107.905). Transição tarifária durante a viagem: 58 CNY até 28/02/2027 e 78 CNY a partir de 01/03/2027."
   ],
   "active": true
 }

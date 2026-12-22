@@ -36,8 +36,8 @@
     "Jiangxi"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 29.18373,
+    "longitude": 116.00793,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -67,13 +67,13 @@
       "Fevereiro concentra máxima densidade de aves pouco antes da partida migratória rumo à Sibéria em março; clima úmido e ventoso exige corta-vento."
     ],
     "best_time": "Amanhecer (06:30–09:00) ou fim de tarde (16:00–18:00) nas plataformas de Dahuchi e Shizishan",
-    "availability": "unverified",
+    "availability": "seasonal",
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 3,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "JX-816-01",
+      "type": "cover",
+      "author": "Yumeto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240209_Zhushi_Hu.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/20240209_Zhushi_Hu.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Lago Zhushi nas terras alagadiças secas de Wucheng, Yongxiu em fevereiro de 2024 (09/02/2024)",
+      "caption_pt": "Registro real da véspera de Ano-Novo Chinês em fevereiro mostrando a paisagem rasa de inverno em Wucheng",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-816-02",
+      "type": "gallery",
+      "author": "liuzr99",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%84%B1%E9%98%B3%E6%B9%96%E6%9E%AF%E6%B0%B4%E6%9C%9F%E7%9A%84%E6%B9%96%E6%BB%A9_(11540320376).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%E9%84%B1%E9%98%B3%E6%B9%96%E6%9E%AF%E6%B0%B4%E6%9C%9F%E7%9A%84%E6%B9%96%E6%BB%A9_%2811540320376%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Lamaçais expostos durante a estação seca de dezembro no Lago Poyang em Wucheng",
+      "caption_pt": "Recuo hidrológico anual de mais de 10 metros revelando a famosa 'estrada submersa' de Chi'an",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-816-03",
+      "type": "gallery",
+      "author": "liuzr99",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%84%B1%E9%98%B3%E6%B9%96%E5%80%99%E9%B8%9F_(11601942255).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E9%84%B1%E9%98%B3%E6%B9%96%E5%80%99%E9%B8%9F_%2811601942255%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Grous e aves aquáticas invernantes nos bancos de areia e pastos secos de Wucheng (dez. 2013)",
+      "caption_pt": "Observação ornitológica de grande proximidade nos canais protegidos da reserva",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "JX-816-04",
+      "type": "gallery",
+      "author": "liuzr99",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E9%84%B1%E9%98%B3%E6%B9%96%E5%80%99%E9%B8%9F_(11601942655).jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%E9%84%B1%E9%98%B3%E6%B9%96%E5%80%99%E9%B8%9F_%2811601942655%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Grupamento migratório em dezembro nas áreas úmidas protegidas de Wucheng, Yongxiu",
+      "caption_pt": "Janela ecológica crítica entre dezembro e fevereiro antes da migração primaveril",
+      "season": "winter",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.forestry.gov.cn/",
@@ -105,12 +162,23 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Wikidata Q10919384 — Wucheng, Yongxiu",
+      "url": "https://www.wikidata.org/wiki/Q10919384",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-22",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Campanha Fauna Selvagem de Inverno (G3-B025). Uso de drones é estritamente proibido para não perturbar bandos migratórios."
+    "Campanha Fauna Selvagem de Inverno (G3-B025). Uso de drones é estritamente proibido para não perturbar bandos migratórios.",
+    "Coordenada WGS84: Wikidata Q10919384 (Vila histórica de Wucheng, Yongxiu: 29.18373, 116.00793). Conjunto fotográfico 100% distinto da ficha JX-811."
   ],
   "active": true
 }

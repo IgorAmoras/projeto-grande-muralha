@@ -38,8 +38,8 @@
     "Rota da Seda"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 34.26338562,
+    "longitude": 108.93665579,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -73,9 +73,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -83,7 +83,78 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SN-810-01",
+      "type": "cover",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2015-09-23-135801_-_Xian%2C_Moschee_in_chinesischem_Stil.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/2015-09-23-135801_-_Xian%2C_Moschee_in_chinesischem_Stil.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio ajardinado e pavilhões de arquitetura chinesa clássica da Grande Mesquita de Xi'an",
+      "caption_pt": "Pavilhões Ming/Qing da Grande Mesquita de Huajuexiang em Xi'an · foto: Zossolino",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-810-02",
+      "type": "gallery",
+      "author": "Zossolino",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3A2015-09-23-135500_-_Xian%2C_Moschee_in_chinesischem_Stil.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/2015-09-23-135500_-_Xian%2C_Moschee_in_chinesischem_Stil.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Torre de madeira e jardim axial interno da Grande Mesquita de Xi'an",
+      "caption_pt": "Eixo arquitetônico da Grande Mesquita de Xi'an com minarete em forma de pagode · foto: Zossolino",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-810-03",
+      "type": "gallery",
+      "author": "Connorboyle",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AAl-%E1%B8%A5amd_li-All%C4%81h_Xi%27an.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Al-%E1%B8%A5amd_li-All%C4%81h_Xi%27an.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Caligrafia árabe em estilo Sini na Grande Mesquita de Xi'an",
+      "caption_pt": "Detalhe caligráfico sino-árabe (estilo Sini) no pátio da Grande Mesquita de Xi'an · foto: Connorboyle",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-810-04",
+      "type": "gallery",
+      "author": "Will Clayton from Blackburn, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3AArchway_in_the_Great_Mosque_-_Xi%27an_%284535457517%29.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Archway_in_the_Great_Mosque_-_Xi%27an_%284535457517%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "alt_pt": "Portal paifang ornamental em madeira esculpida na Grande Mesquita de Xi'an",
+      "caption_pt": "Pórtico paifang de madeira entre os pátios da Grande Mesquita · foto: Will Clayton",
+      "season": null,
+      "verified": true
+    },
+    {
+      "id": "SN-810-05",
+      "type": "gallery",
+      "author": "Acstar",
+      "source_url": "https://commons.wikimedia.org/wiki/File%3ABei_Yuan_Men.JPG",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bei_Yuan_Men.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Rua gastronômica movimentada de Beiyuanmen no Bairro Muçulmano de Xi'an",
+      "caption_pt": "Movimento comercial e gastronômico na Beiyuanmen (Bairro Muçulmano de Xi'an) · foto: Acstar",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Xi%27an",
@@ -96,6 +167,16 @@
         "description",
         "historical_context"
       ]
+    },
+    {
+      "title": "Wikidata: Great Mosque of Xi'an (Q820842) & Muslim Quarter (Q48792869)",
+      "url": "https://www.wikidata.org/wiki/Q820842",
+      "publisher": "Wikidata",
+      "source_type": "official",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
@@ -103,7 +184,8 @@
   "notes": [
     "Endereço da mesquita: 30 Huajuexiang, Beiyuanmen, distrito de Lianhu (莲湖区北院门化觉巷30号). Tarifa de referência: 15 CNY (dez–fev) e 25 CNY (mar–nov).",
     "Respeitar a rotina religiosa: o salão principal de orações pode restringir acesso a não muçulmanos durante horários de culto.",
-    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 devido à restrição de acesso direto ao Wikimedia Commons sob VPN corporativa.",
+    "Coordenadas WGS84 ancoradas na Grande Mesquita de Huajuexiang (Wikidata Q820842: 34.26338562, 108.93665579; eixo de Beiyuanmen adjacente Q48792869 a 34.263508, 108.938938)."
   ],
   "active": true
 }

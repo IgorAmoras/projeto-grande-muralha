@@ -36,8 +36,8 @@
     "Qing"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 39.947086,
+    "longitude": 116.410917,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -46,9 +46,9 @@
     "deep_dive": 3.5
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.45,
+    "waiting": 0.35,
+    "total": 3.3
   },
   "cost": {
     "currency": "CNY",
@@ -71,9 +71,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 2,
+    "cognitive": 3,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -81,7 +81,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "BJ-832-01",
+      "type": "cover",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/20210614_Yonghe_Gong.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20210614_Yonghe_Gong.jpg",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Pátio e pavilhão principal do Templo Yonghegong com placa trilíngue em Pequim",
+      "caption_pt": "Pátio principal de Yonghegong (14/06/2021)",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "BJ-832-02",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/2015-01-14_Yonghe_Temple.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015-01-14_Yonghe_Temple.jpg",
+      "author": "Jan Bockaert",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt_pt": "Vista de inverno dos pátios e telhados amarelos vitrificados do Templo Yonghegong",
+      "caption_pt": "Pátios e telhados de Yonghegong no inverno (14/01/2015)",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "BJ-832-03",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pavillon_des_dix_mille_bonheurs.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavillon_des_dix_mille_bonheurs.jpg",
+      "author": "Shakti",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "alt_pt": "Pavilhão das Dez Mil Felicidades (Wanfuge) que abriga o Buda Maitreya de 26 metros",
+      "caption_pt": "Pavilhão Wanfuge no eixo final de Yonghegong (09/03/2007)",
+      "season": "spring",
+      "verified": true
+    },
+    {
+      "id": "BJ-832-04",
+      "type": "gallery",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Beijing_2009-0983.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beijing_2009-0983.jpg",
+      "author": "G41rn8",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior de salão budista tibetano com teto em caixotão pintado em Yonghegong",
+      "caption_pt": "Interior do salão Yonghedian (2009)",
+      "season": null,
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://www.yonghegong.cn/",
@@ -95,13 +152,25 @@
         "visit.opening_hours",
         "visit.reservation_required"
       ]
+    },
+    {
+      "url": "https://www.wikidata.org/wiki/Q692723",
+      "title": "Yonghe Temple (Q692723) — Wikidata",
+      "publisher": "Wikidata",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
     "Ingresso 25 CNY; venda estritamente online antecipada (até ~10 dias antes) pelo WeChat 雍和宫游客信众服务 (não há bilheteria presencial comum). A poucos passos do Templo de Confúcio/Guozijian (BJ-813) e do Parque Ditan (BJ-814).",
-    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa."
+    "Pendência de mídia licenciada e coordenadas WGS84 sob VPN corporativa.",
+    "Metrô Linhas 2/5 Estação Yonghegong (saída C). Reservas com passaporte também disponíveis via Trip.com/Klook/KKday caso o miniprograma chinês apresente barreira de idioma/pagamento.",
+    "Tempo estimado (time_hours): travel=0.45h (ida e volta metrô a partir do centro); waiting=0.35h (fila de ingresso e verificação de passaporte nas catracas — muito maior no Ano-Novo Lunar); total=3.3h sobre recommended=2.5h."
   ],
   "active": true
 }

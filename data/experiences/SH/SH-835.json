@@ -37,8 +37,8 @@
     "skyline-noturno"
   ],
   "coordinates": {
-    "latitude": null,
-    "longitude": null,
+    "latitude": 31.2346608,
+    "longitude": 121.4889614,
     "system": "WGS84"
   },
   "duration_hours": {
@@ -47,9 +47,9 @@
     "deep_dive": 1.0
   },
   "time_hours": {
-    "travel": null,
-    "waiting": null,
-    "total": null
+    "travel": 0.4,
+    "waiting": 0.2,
+    "total": 1.35
   },
   "cost": {
     "currency": "CNY",
@@ -72,9 +72,9 @@
     "event_date": null
   },
   "effort": {
-    "physical": null,
-    "cognitive": null,
-    "emotional": null
+    "physical": 1,
+    "cognitive": 2,
+    "emotional": 2
   },
   "ratings": {
     "cultural_depth": null,
@@ -82,7 +82,64 @@
     "personal_affinity": null,
     "seasonal_value": null
   },
-  "images": [],
+  "images": [
+    {
+      "id": "SH-835-img-01",
+      "type": "cover",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Balsa pública amarela e azul cruzando o Rio Huangpu diante dos arranha-céus de Lujiazui",
+      "caption_pt": "Balsa pública de 2 CNY na travessia do Rio Huangpu com o skyline de Lujiazui ao fundo.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-835-img-02",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E8%BD%AE%E6%B8%A1%E9%87%91%E9%99%B5%E4%B8%9C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%E4%B8%8A%E6%B5%B7%E8%BD%AE%E6%B8%A1%E9%87%91%E9%99%B5%E4%B8%9C%E8%B7%AF%E6%B8%A1%E5%8F%A3.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Terminal de embarque Jinling East Road da balsa municipal no Bund",
+      "caption_pt": "Atracadouro de Jinling East Road (margem oeste / Puxi) da linha Dongjin.",
+      "season": "summer",
+      "verified": true
+    },
+    {
+      "id": "SH-835-img-03",
+      "type": "gallery",
+      "author": "WQL",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dongchang_Road_Pier_Building.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dongchang_Road_Pier_Building.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt_pt": "Terminal Dongchang Road em Pudong Lujiazui na chegada da balsa",
+      "caption_pt": "Estação hidroviária de Dongchang Road em Lujiazui no inverno (dezembro de 2018).",
+      "season": "winter",
+      "verified": true
+    },
+    {
+      "id": "SH-835-img-04",
+      "type": "gallery",
+      "author": "钉钉",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE%E5%86%85%E9%83%A8.jpg",
+      "local_path": null,
+      "remote_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%E4%B8%8A%E6%B5%B7%E5%A4%96%E6%BB%A9%E9%BB%84%E6%B5%A6%E6%B1%9F%E6%B8%A1%E8%BD%AE%E5%86%85%E9%83%A8.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt_pt": "Interior do convés superior envidraçado da balsa pública de Xangai",
+      "caption_pt": "Cabine interna de passageiros da balsa municipal cruzando o Rio Huangpu.",
+      "season": "summer",
+      "verified": true
+    }
+  ],
   "sources": [
     {
       "url": "https://english.shanghai.gov.cn/",
@@ -95,12 +152,24 @@
         "cost",
         "visit.opening_hours"
       ]
+    },
+    {
+      "title": "Jinling East Rd Ferry Pier — OpenStreetMap Node 530696825",
+      "url": "https://www.openstreetmap.org/node/530696825",
+      "publisher": "OpenStreetMap",
+      "source_type": "reference",
+      "accessed_at": "2026-12-21",
+      "supports": [
+        "coordinates"
+      ]
     }
   ],
   "research_status": "partial",
   "last_verified": "2026-12-21",
   "notes": [
-    "Candidato D-G2-044 promovido em G2-B38. 2 CNY por trecho (4 CNY ida e volta)."
+    "Candidato D-G2-044 promovido em G2-B38. 2 CNY por trecho (4 CNY ida e volta).",
+    "Coordenada registrada no terminal de embarque Jinling East Rd no Bund (node/530696825; terminal oposto Dongchang Rd em Lujiazui node/530695728: 31.231911, 121.498605). Aceita Alipay Transport QR ou 2 CNY.",
+    "Tempo estimado (time_hours): travel=0.4h (acesso Metrô Yuyuan/Lujiazui); waiting=0.2h (fila embarque ~10-15 min); total=1.35h sobre recommended=0.75h."
   ],
   "active": true
 }

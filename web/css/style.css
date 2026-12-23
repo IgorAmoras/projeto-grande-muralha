@@ -449,3 +449,45 @@ dialog:has(.atlas-index){width:min(680px,95%);background:#0d1d23;border:1px soli
 .effort-panel p{margin:0}
 @container(max-width:800px){#atlas-coverage{top:auto;bottom:13%;left:50%;transform:translateX(-50%);gap:.9rem;padding:.45rem .75rem}#atlas-coverage strong{font-size:19px}}
 @container(max-width:480px){#atlas-coverage{bottom:14%;gap:.55rem;padding:.4rem .55rem}#atlas-coverage strong{font-size:16px}#atlas-coverage span{font-size:9px}}
+
+
+/* Atlas local: uma escala geográfica por vez, sem misturar escopo e seleção. */
+#territory-wrap{height:100%;overflow:auto;display:flex;flex-direction:column;gap:0;background:#101719}
+.territory-header{padding:1rem 1.1rem .6rem;border-bottom:1px solid #304244;background:#142124}
+.territory-trail{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;font-size:.8rem;color:#b6d6cb}
+.territory-crumb{padding:.18rem .45rem;min-height:30px;background:transparent;border-color:transparent;color:#b5e2ce}
+.territory-trail b{color:var(--paper);font-weight:600}
+.territory-title{display:flex;align-items:end;justify-content:space-between;gap:.7rem;margin-top:.55rem}
+.territory-title h2{margin:.15rem 0;font-size:clamp(1.5rem,2.5vw,2.4rem)}
+.territory-title>span{font-size:.8rem;color:var(--jade);white-space:nowrap}
+#territory-map{flex:none;height:clamp(300px,46vh,560px);min-width:0}
+#territory-map .map-shell{padding:.6rem 1rem}
+#territory-map #map{min-height:180px;background:#17262b}
+#territory-map .missing-geo-box{max-height:85px}
+#territory-map .map-meta-bar{font-size:.76rem}
+.territory-directory{padding:.6rem 1.1rem 1.4rem}
+.territory-heading{display:flex;justify-content:space-between;align-items:center;gap:.65rem;flex-wrap:wrap;margin:.3rem 0 .65rem}
+.territory-heading h3{margin:0;font-size:1.45rem}
+.territory-cities,.territory-entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.55rem}
+.territory-city{text-align:left;display:flex;flex-direction:column;gap:.35rem;background:#1a3032;border-color:#355b57;padding:.85rem}
+.territory-city strong{font-size:1.25rem;color:#ecf4ee}
+.territory-city span{font-size:.76rem;color:#a7d9c5}
+.territory-entry{border:1px solid #304244;background:#172326;border-radius:6px;display:flex;flex-direction:column;min-width:0}
+.territory-select{display:flex;justify-content:space-between;align-items:center;text-align:left;gap:.5rem;background:transparent;border:0;flex:1;padding:.65rem .75rem}
+.territory-select span:first-child{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.territory-select strong{font-size:1.03rem;line-height:1.25;overflow-wrap:anywhere}
+.territory-select small{font-size:.62rem;letter-spacing:.08em}
+.territory-child{border:0;border-top:1px solid #304244;background:#1d3333;color:var(--jade);border-radius:0 0 6px 6px;text-align:left;font-size:.75rem}
+.territory-all{margin-top:.85rem;border:1px solid #304244;padding:.6rem;border-radius:6px}
+.territory-all .territory-entries{margin-top:.5rem}
+#map .territory-pin{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:0 .3rem;line-height:28px}
+.territory-popup{display:block;text-align:left;margin:.2rem 0;white-space:normal;width:100%}
+@media(max-width:860px){#territory-wrap{height:auto}.territory-header,.territory-directory{padding:.75rem}.territory-title{align-items:start}.territory-title>span{white-space:normal;text-align:right}.territory-cities,.territory-entries{grid-template-columns:1fr}#territory-map{height:350px}}
+.territory-title-meta{display:flex;align-items:end;flex-direction:column;gap:.3rem;flex:none;font-size:.8rem;color:var(--jade)}
+.territory-city .photo{height:105px;width:100%;border-radius:3px}
+.territory-select .photo{width:62px;height:62px;border-radius:3px;flex:none}
+.territory-select .photo>span{display:none}
+.territory-select .territory-entry-text{display:flex;flex:1;flex-direction:column;gap:.25rem;min-width:0}
+@media(max-width:480px){.territory-title-meta{max-width:40%;text-align:right}}
+.territory-nested{grid-column:1/-1;border:1px solid #304244;border-radius:6px;padding:.55rem;margin-top:.25rem}
+.territory-nested>.territory-entries{margin-top:.55rem}

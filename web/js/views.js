@@ -71,7 +71,7 @@ function contextualExperiencePanel(e,neighbors=[],nodes={}){
  return `<div class="ctx-panel">
   <div class="ctx-top">
    <small>${esc(ENTITY_PT[e.entity_type]||e.entity_type)} · ${esc(id)} · ${esc(R[e.region_id]?.name)}</small>
-   <div class="row">${link('ficha/'+id,'Ficha completa ↗','primary small-btn')}${hasGeo(e)?btn('syncMap','Ver no mapa',id,'small-btn'):''}</div>
+   <div class="row">${link('ficha/'+id,'Ficha completa ↗','primary small-btn')}${hasGeo(e)?btn('syncMap','Ver no mapa',id,'small-btn'):''}${children.length?btn('enterTerritory','Explorar por dentro →',id,'primary small-btn'):''}</div>
   </div>
   <h2>${esc(e.name.pt)}</h2>
   <p class="ctx-names">${[e.name.zh?`<span lang="zh">${esc(e.name.zh)}</span>`:'',esc(e.name.pinyin),esc(e.name.en),C[e.city_id]?esc(C[e.city_id].name):''].filter(Boolean).join(' · ')}</p>
@@ -111,7 +111,7 @@ function contextualExperiencePanel(e,neighbors=[],nodes={}){
 }
 function contextualRegionPanel(r,scope=E){
  const rows=scope.filter(e=>e.region_id===r.id)
- const cities=D.cities.filter(c=>c.region_id===r.id)
+ const cities=D.cities.filter(c=>c.region_id===r.id&&rows.some(e=>e.city_id===c.id))
  const done=rows.filter(e=>isEvaluated(e.id)).length
  return `<div class="ctx-panel">
   <small>Região · ${esc(r.id)} · ${esc(r.status)}</small>
@@ -119,18 +119,18 @@ function contextualRegionPanel(r,scope=E){
   ${X[r.cover]?photo(X[r.cover],0,true):''}
   <p>${esc(r.context)}</p>
   <p class="meta">${rows.length} fichas (${done} avaliadas) · ${cities.length} localidades · Base: ${esc(C[r.base]?.name||r.base)}</p>
-  <div class="row">${btn('filterRegion','Filtrar nesta região',r.id,'primary small-btn')}${link('regioes/'+r.id,'Página da região ↗','small-btn')}</div>
+  <div class="row">${btn('enterTerritory','Entrar na região →',r.id,'primary small-btn')}${link('regioes/'+r.id,'Página da região ↗','small-btn')}</div>
   <div class="ctx-block"><small>Localidades</small><div>${cities.map(c=>btn('selectNode',esc(c.name),c.id,'chip')).join(' ')}</div></div>
-  <div class="ctx-block"><small>Experiências principais</small><div class="mini-list">${rows.map(e=>btn('selectNode',`${esc(e.name.pt)}${userScore(e.id)!=null?' · '+userScore(e.id):''}`,e.id,'chip')).join(' ')}</div></div>
+  <div class="ctx-block"><small>Todas as fichas</small><div class="mini-list">${rows.map(e=>btn('selectNode',`${esc(e.name.pt)}${userScore(e.id)!=null?' · '+userScore(e.id):''}`,e.id,'chip')).join(' ')}</div></div>
  </div>`
 }
 function contextualCityPanel(c,scope=E){
- const rows=scope.filter(e=>e.city_id===c.id||e.base_city_id===c.id)
+ const rows=scope.filter(e=>e.city_id===c.id)
  return `<div class="ctx-panel">
   <small>Localidade · ${esc(R[c.region_id]?.name)}</small>
   <h2>${esc(c.name)} ${c.zh?`<i lang="zh">${esc(c.zh)}</i>`:''}</h2>
-  <p class="meta">${rows.length} experiências vinculadas ou tendo esta cidade como base.</p>
-  <div class="row">${btn('filterCity','Filtrar por esta cidade',c.id,'primary small-btn')}${btn('selectNode','Ver região',c.region_id,'small-btn')}</div>
+  <p class="meta">${rows.length} fichas localizadas nesta localidade.</p>
+  <div class="row">${btn('enterTerritory','Entrar na localidade →',c.id,'primary small-btn')}${btn('selectNode','Ver região',c.region_id,'small-btn')}</div>
   <div class="ctx-block"><small>Experiências</small><div class="mini-list">${rows.map(e=>btn('selectNode',esc(e.name.pt),e.id,'chip')).join(' ')}</div></div>
  </div>`
 }
@@ -149,8 +149,7 @@ function workspaceFiltersHtml(view){
  return `<div class="side-section">
   <input type="search" id="search" placeholder="Buscar PT, 中文, pinyin, tag…" aria-label="Pesquisar" value="${esc(filters.q)}">
   <div class="side-grid">
-   ${f('region','Região',titles(D.regions))}
-   ${f('city','Cidade',titles(D.cities))}
+   ${view==='atlas'?'':f('region','Região',titles(D.regions))+f('city','Cidade',titles(D.cities))}
    ${f('theme','Tema',T)}
    ${f('rated','Nota 1–10',{yes:'Com nota',no:'Sem nota','8plus':'Nota 8+','9plus':'Nota 9+'})}
    ${f('vote','Voto histórico',scale)}
@@ -187,7 +186,7 @@ function workspaceFiltersHtml(view){
 function exploreWorkspace(view='grafo'){
  state.ui.perspective=view
  const sc=activeScenario()
- const chosen=matches()
+ const chosen=view==='atlas'?territoryRows(arg):matches()
  const leftOpen=state.ui.leftOpen, rightOpen=state.ui.rightOpen
  const selExp=X[graphId]
  return `<div class="workspace ${state.fullscreen?'is-fullscreen':''}" id="workspace">
@@ -197,14 +196,15 @@ function exploreWorkspace(view='grafo'){
     <div class="seg" role="tablist" aria-label="Perspectivas sincronizadas">
      ${btn('perspective',globalGraph?'Globo 3D':'Conexões','grafo',view==='grafo'?'active':'')}
      ${btn('perspective','Mapa 2D','mapa',view==='mapa'?'active':'')}
+     ${view==='atlas'?btn('enterTerritory','Atlas local',arg,'active'):''}
      ${btn('perspective','Logística','logistica',view==='logistica'?'active':'')}
     </div>
     <span class="meta" id="graph-stats">${chosen.length} de ${E.length} experiências</span>
    </div>
    <div class="ws-group">
     <span class="meta hide-sm" id="ws-scenario-badge">Cenário: <b>${esc(sc.name)}</b> (${Object.keys(sc.items).length})</span>
-    <button type="button" class="small-btn" data-do="graphBack" ${canGraphBack()?'':'disabled'} title="Voltar no histórico de entidades">←</button>
-    <button type="button" class="small-btn" data-do="graphForward" ${canGraphForward()?'':'disabled'} title="Avançar no histórico de entidades">→</button>
+    ${view==='atlas'?'':`<button type="button" class="small-btn" data-do="graphBack" ${canGraphBack()?'':'disabled'} title="Voltar no histórico de entidades">←</button>
+    <button type="button" class="small-btn" data-do="graphForward" ${canGraphForward()?'':'disabled'} title="Avançar no histórico de entidades">→</button>`}
     ${btn('fullscreen',state.fullscreen?'⤢ Sair tela cheia':'⤢ Tela cheia','','small-btn '+(state.fullscreen?'active':''))}
     ${btn('toggleRight',rightOpen?'Ficha ◨':'◨ Ficha','','small-btn '+(rightOpen?'active':''))}
    </div>
@@ -223,7 +223,7 @@ function exploreWorkspace(view='grafo'){
    <section id="stage" class="ws-stage">
     ${view==='grafo'?`
      ${graphStage()}
-    `:view==='mapa'?`<div id="map-wrap"></div>`:`<div id="logistics-wrap"></div>`}
+    `:view==='atlas'?`<div id="territory-wrap"></div>`:view==='mapa'?`<div id="map-wrap"></div>`:`<div id="logistics-wrap"></div>`}
    </section>
    <aside id="right-pane" class="ws-pane right ${rightOpen?'':'collapsed'}" aria-label="Ficha da seleção">
     <div id="info">${selExp?contextualExperiencePanel(selExp):''}</div>
@@ -231,16 +231,93 @@ function exploreWorkspace(view='grafo'){
   </div>
  </div>`
 }
-function renderSynchronizedMap(targetId='map-wrap'){
+// Geographic containment is independent from thematic graph edges and user filters.
+function territoryTrail(id){
+ if(R[id])return [id]
+ if(C[id])return [C[id].region_id,id]
+ const e=X[id]
+ if(!e)return []
+ const ancestors=[]
+ for(let p=e;p;p=X[p.parent_id])ancestors.unshift(p.id)
+ const root=X[ancestors[0]]
+ return [root.region_id,...(C[root.city_id]?[root.city_id]:[]),...ancestors]
+}
+function territoryRows(id,rows=matches({...filters,region:'',city:''}).filter(e=>!hideRejected||vote(e.id)!=='rejected')){
+ if(R[id])return rows.filter(e=>e.region_id===id)
+ if(C[id])return rows.filter(e=>e.city_id===id)
+ if(X[id])return rows.filter(e=>territoryTrail(e.id).includes(id))
+ return []
+}
+const territoryName=id=>R[id]?.name||C[id]?.name||X[id]?.name.pt||id
+function territoryEntry(e){
+ const children=E.filter(x=>x.parent_id===e.id).length
+ return `<article class="territory-entry" data-entry="${esc(e.id)}">
+  ${btn('selectNode',`${e.images.length?photo(e):''}<span class="territory-entry-text"><small>${esc(ENTITY_PT[e.entity_type]||e.entity_type)} · ${esc(e.id)}</small><strong>${esc(e.name.pt)}</strong><span class="meta">${e.duration_hours.recommended??'—'} h · ${hasGeo(e)?'WGS84':'Sem coordenadas'}${userScore(e.id)!=null?' · Nota '+userScore(e.id):''}</span>${X[e.parent_id]?`<span class="meta">Parte de ${esc(X[e.parent_id].name.pt)}</span>`:''}</span><span aria-hidden="true">↗</span>`,e.id,'territory-select')}
+  ${children?btn('enterTerritory','Explorar '+children+' subfichas →',e.id,'territory-child'):''}
+ </article>`
+}
+function renderTerritory(){
+ const wrap=$('#territory-wrap');if(!wrap)return
+ if(mapInstance){mapInstance.remove();mapInstance=null}
+ const id=arg,rows=territoryRows(id),total=territoryRows(id,E),trail=territoryTrail(id)
+ const cities=R[id]?D.cities.filter(c=>c.region_id===id).map(c=>[c,rows.filter(e=>e.city_id===c.id)]).filter(([,items])=>items.length):[]
+ const listed=R[id]?rows.filter(e=>!C[e.city_id]):rows.filter(e=>e.id!==id)
+ const groupRows=items=>{
+  const ids=new Set(items.map(e=>e.id)),roots=items.filter(e=>!ids.has(e.parent_id)),nested=items.filter(e=>ids.has(e.parent_id))
+  return roots.map(territoryEntry).join('')+(nested.length?`<details class="territory-nested"><summary>Subfichas vinculadas (${nested.length})</summary><div class="territory-entries">${nested.map(territoryEntry).join('')}</div></details>`:'')
+ }
+ const label=R[id]?'Região':C[id]?'Localidade':'Experiência'
+ wrap.innerHTML=`<div class="territory-header">
+  <div class="territory-trail" aria-label="Caminho de exploração">${btn('atlasHome','China 中国','','territory-crumb')}${trail.map((k,i)=>`<span aria-hidden="true">›</span>${i===trail.length-1?`<b aria-current="page">${esc(territoryName(k))}</b>`:btn('enterTerritory',esc(territoryName(k)),k,'territory-crumb')}`).join('')}</div>
+  <div class="territory-title"><div><small>${label}</small><h2>${esc(territoryName(id))} <i lang="zh">${esc(R[id]?.zh||C[id]?.zh||X[id]?.name.zh)}</i></h2></div><div class="territory-title-meta"><span>${rows.length} de ${total.length} fichas</span>${btn('selectNode','Resumo ↗',id,'small-btn')}</div></div>
+ </div>
+ <div id="territory-map"></div>
+ <section class="territory-directory">
+  <div class="territory-heading"><h3>${R[id]?'Explore as localidades':X[id]?'Explore as subexperiências':'O que conhecer'}</h3><span class="meta">${rows.length} fichas nos filtros atuais</span></div>
+  ${cities.length?`<div class="territory-cities">${cities.map(([c,items])=>btn('enterTerritory',`${photo(items.find(e=>e.images.length)||items[0])}<strong>${esc(c.name)} <i>${esc(c.zh)}</i></strong><span>${items.length} fichas · Entrar →</span>`,c.id,'territory-city')).join('')}</div>`:''}
+  ${listed.length?`<div class="territory-entries">${groupRows(listed)}</div>`:''}
+  ${cities.length?`<details class="territory-all"><summary>Todas as fichas nas localidades (${rows.length-listed.length})</summary><div class="territory-entries">${groupRows(rows.filter(e=>C[e.city_id]))}</div></details>`:''}
+  ${!rows.length?'<p>Nenhuma ficha com estes filtros. Limpe os filtros para explorar o acervo.</p>':''}
+ </section>`
+ $('#graph-stats').textContent=rows.length+' de '+total.length+' fichas no território'
+ if(!rows.some(e=>e.id===graphId)&&graphId!==id)graphId=id
+ territoryPanel()
+ renderSynchronizedMap('territory-map',rows,true)
+}
+function territoryPanel(){
+ const info=$('#info');if(!info)return
+ const rows=territoryRows(arg)
+ if(X[graphId])info.innerHTML=contextualExperiencePanel(X[graphId])
+ else if(R[graphId])info.innerHTML=contextualRegionPanel(R[graphId],rows)
+ else if(C[graphId])info.innerHTML=contextualCityPanel(C[graphId],rows)
+ else info.innerHTML=''
+}
+function selectTerritoryNode(id){
+ graphId=id;state.ui.rightOpen=true
+ $('#right-pane')?.classList.remove('collapsed')
+ const toggle=$('[data-do="toggleRight"]')
+ if(toggle)toggle.textContent='Ficha ◨'
+ territoryPanel();save()
+ if(hasGeo(X[id])&&mapInstance){const e=X[id];mapInstance.panTo([e.coordinates.latitude,e.coordinates.longitude])}
+ if(window.innerWidth<=860)$('#right-pane')?.scrollIntoView({block:'nearest'})
+ mapInstance?.invalidateSize()
+}
+function enterTerritory(id){
+ if(!R[id]&&!C[id]&&!X[id])return
+ graphId=id;flightTour=null;delete filters.region;delete filters.city;state.ui.rightOpen=false
+ if(window.innerWidth<1160)state.ui.leftOpen=false
+ save();go('atlas/'+id)
+}
+function renderSynchronizedMap(targetId='map-wrap',suppliedRows=null,territory=false){
  const container=document.getElementById(targetId)||$('#results')
  if(!container)return
  if(mapInstance){mapInstance.remove();mapInstance=null}
- const rows=matches().filter(e=>!hideRejected||vote(e.id)!=='rejected')
+ const rows=suppliedRows??matches().filter(e=>!hideRejected||vote(e.id)!=='rejected')
  const points=rows.filter(hasGeo), missing=rows.filter(e=>!hasGeo(e))
  container.innerHTML=`<div class="map-shell">
   <div class="map-meta-bar">
    <span><b>${points.length}</b> referências WGS84 · <b>${missing.length}</b> sem coordenadas</span>
-   <span id="mapstatus" class="meta">Mapa sincronizado com filtros e seleção do grafo.</span>
+   <span id="mapstatus" class="meta">${territory?'Pontos reais do território · selecione para abrir a ficha':'Mapa sincronizado com filtros e seleção do grafo.'}</span>
   </div>
   <div id="map"></div>
   <details class="missing-geo-box" ${points.length===0?'open':''}>
@@ -255,8 +332,8 @@ function renderSynchronizedMap(targetId='map-wrap'){
  if(points.length){
   const focus=X[graphId]
   const regional=points.filter(e=>e.region_id===graphId)
-  if(focus&&hasGeo(focus)&&points.some(p=>p.id===focus.id))m.setView(pos(focus),7)
-  else m.fitBounds((regional.length?regional:points).map(pos),{padding:[40,40],maxZoom:14})
+  if(!territory&&focus&&hasGeo(focus)&&points.some(p=>p.id===focus.id))m.setView(pos(focus),7)
+  else m.fitBounds((!territory&&regional.length?regional:points).map(pos),{padding:[40,40],maxZoom:14})
  }
  function markers(){
   layer.clearLayers()
@@ -276,11 +353,12 @@ function renderSynchronizedMap(targetId='map-wrap'){
   for(const {items} of clusters){
    const e=items[0], multi=items.length>1
    const hasSel=items.some(x=>x.id===graphId), hasFav=items.some(x=>isFavorite(x.id)), hasPlan=items.some(x=>x.id in state.plan)
-   const cls='pin '+e.region_id+(hasSel?' pin-selected':hasFav?' pin-fav':hasPlan?' pin-plan':'')
-   const html=multi?'＋ '+items.length:(hasFav?'★ ':'' )+esc(e.id)
-   const marker=L.marker(pos(e),{title:multi?items.length+' experiências':e.name.pt,icon:L.divIcon({className:cls,iconSize:[71,30],html})}).addTo(layer)
+   const cls='pin '+(territory?'territory-pin ':'')+e.region_id+(hasSel?' pin-selected':hasFav?' pin-fav':hasPlan?' pin-plan':'')
+   const html=multi?'＋ '+items.length:(hasFav?'★ ':'' )+esc(territory?e.name.pt:e.id)
+   const marker=L.marker(pos(e),{title:multi?items.length+' experiências':e.name.pt,icon:L.divIcon({className:cls,iconSize:[territory&&!multi?Math.min(180,Math.max(85,e.name.pt.length*6)):71,30],html})}).addTo(layer)
    marker.on('click',()=>{
     if(!multi){
+     if(territory){selectTerritoryNode(e.id);markers();return}
      if($('#info')){
       graphId=e.id;pushGraphNav(e.id)
       state.ui.rightOpen=true;save()
@@ -291,8 +369,16 @@ function renderSynchronizedMap(targetId='map-wrap'){
       if(window.innerWidth<=860)$('#right-pane').scrollIntoView({block:'nearest'})
       m.invalidateSize();markers()
      }else go('ficha/'+e.id)
-    }else if(m.getZoom()>=17){
-     marker.bindPopup(items.map(x=>`<a href="#ficha/${esc(x.id)}">${esc(x.name.pt)}</a>`).join('<br>')).openPopup()
+     }else if(m.getZoom()>=17||items.every(x=>pos(x).join()===pos(e).join())){
+     if(territory){
+      const content=document.createElement('div')
+      content.innerHTML=items.map(x=>btn('selectNode',esc(x.name.pt),x.id,'territory-popup')).join('')
+      content.addEventListener('click',ev=>{
+       const button=ev.target.closest('[data-do="selectNode"]')
+       if(button){ev.preventDefault();ev.stopPropagation();m.closePopup();selectTerritoryNode(button.dataset.id);markers()}
+      })
+      marker.bindPopup(content,{maxHeight:260}).openPopup()
+     }else marker.bindPopup(items.map(x=>`<a href="#ficha/${esc(x.id)}">${esc(x.name.pt)}</a>`).join('<br>')).openPopup()
     }else m.setView(pos(e),Math.min(18,m.getZoom()+2))
    })
   }
@@ -341,3 +427,4 @@ function drawLogisticsView(){
   </div>
  </div>`
 }
+

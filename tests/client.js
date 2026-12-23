@@ -32,6 +32,29 @@ assert.ok(clusters().includes('Jianchuan'))
 assert.ok(researchPage().includes('Calendário'))
 assert.ok(council().includes('Convidado'))
 
+// Atlas local: a contenção territorial não depende das conexões temáticas.
+assert.deepEqual(territoryTrail('FJ'),['FJ'])
+assert.deepEqual(territoryTrail('xiamen'),['FJ','xiamen'])
+assert.deepEqual(territoryTrail('HK-022'),['HK','hong-kong','HK-003','HK-022'])
+for(const r of D.regions){
+ assert.deepEqual(territoryRows(r.id,E).map(e=>e.id),E.filter(e=>e.region_id===r.id).map(e=>e.id))
+}
+for(const c of D.cities){
+ assert.deepEqual(territoryRows(c.id,E).map(e=>e.id),E.filter(e=>e.city_id===c.id).map(e=>e.id))
+}
+assert.ok(territoryRows('HK-003').some(e=>e.id==='HK-022'))
+assert.ok(!territoryRows('HK-003').some(e=>e.region_id!=='HK'))
+filters={region:'SC',city:'chengdu'}
+assert.equal(territoryRows('FJ').length,E.filter(e=>e.region_id==='FJ').length)
+filters={q:'HK-022'}
+assert.equal(territoryRows('HK-003').length,1)
+filters={}
+assert.ok(contextualRegionPanel(R.FJ).includes('Entrar na região'))
+assert.ok(contextualCityPanel(C['hong-kong']).includes('Entrar na localidade'))
+assert.ok(contextualExperiencePanel(X['HK-003']).includes('Explorar por dentro'))
+assert.ok(territoryEntry(X['HK-022']).includes('Parte de'))
+
+
 // Votos categóricos + preservação histórica + reconciliação
 editVote('SC-001','approved','motivo','teste')
 assert.equal(vote('SC-001'),'approved')
@@ -166,3 +189,4 @@ assert.ok(E.length>=1500)
 assert.ok(elapsed<2000,'Layout de 1.500+ nós demorou '+elapsed+' ms')
 console.log('OK · Grafo agrupado, local, global expandido (500+), filtrado e escala 1.500+ nós ('+elapsed+' ms)')
 `,ctx)
+

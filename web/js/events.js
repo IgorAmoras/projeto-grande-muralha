@@ -7,6 +7,7 @@ function results(){
 function refreshActiveWorkspaceView(){
  const view=page==='mapa'?'mapa':page==='logistica'?'logistica':state.ui.perspective
  if(view==='grafo')drawGraph()
+ else if(view==='atlas')renderTerritory()
  else if(view==='mapa')renderSynchronizedMap('map-wrap')
  else if(view==='logistica')drawLogisticsView()
 }
@@ -18,13 +19,15 @@ function render(top=false){
  const rawHash=location.hash.slice(1)
  ;[page,arg]=rawHash.split('/')
  if(!page)page='grafo'
- const allowedPages={...nav,ficha:1,cidade:1,tema:1,logistica:1}
+ const allowedPages={...nav,ficha:1,cidade:1,tema:1,logistica:1,atlas:1}
  if(!Object.hasOwn(allowedPages,page))page='grafo'
  if(page==='ficha'&&!Object.hasOwn(X,arg))page='explorar'
  if(page==='regioes'&&!Object.hasOwn(R,arg))arg=''
  if(page==='cidade'&&!Object.hasOwn(C,arg))page='explorar'
  if(page==='tema'&&!Object.hasOwn(T,arg))page='explorar'
- if(page==='grafo')state.ui.perspective='grafo'
+ if(page==='atlas'&&!R[arg]&&!C[arg]&&!X[arg])page='grafo'
+ if(page==='atlas'){state.ui.perspective='atlas';if(top)graphId=arg}
+ else if(page==='grafo')state.ui.perspective='grafo'
  else if(page==='mapa')state.ui.perspective='mapa'
  else if(page==='logistica')state.ui.perspective='logistica'
  header()
@@ -32,6 +35,7 @@ function render(top=false){
   inicio:home,
   grafo:()=>exploreWorkspace(state.ui.perspective||'grafo'),
   mapa:()=>exploreWorkspace('mapa'),
+  atlas:()=>exploreWorkspace('atlas'),
   logistica:()=>exploreWorkspace('logistica'),
   descoberta:discoverPage,
   regioes:()=>arg?region(R[arg]):summit('Regiões')+regions(),
@@ -45,7 +49,7 @@ function render(top=false){
  }
  main.innerHTML=pages[page]?pages[page]():summit(nav[page])+toolbar()+'<div id="results"></div>'
  if($('#results'))results()
- if(page==='grafo'||page==='mapa'||page==='logistica')refreshActiveWorkspaceView()
+ if(page==='grafo'||page==='mapa'||page==='logistica'||page==='atlas')refreshActiveWorkspaceView()
  if(top)scrollTo(0,0)
 }
 function go(path){if(location.hash==='#'+path)render(true);else location.hash=path}
@@ -131,11 +135,13 @@ document.addEventListener('click',ev=>{
   case 'exportPlan':return download('itinerario',{id:activeScenario().id,name:activeScenario().name,items:Object.entries(state.plan).map(([experience_id,day])=>({experience_id,day}))})
   case 'issue':researchFilter=id;break
   case 'delGroup':state.groups=state.groups.filter(g=>g.id!==id);break
-  case 'regionMap':filters={region:id};state.ui.perspective='mapa';save();return go('mapa')
+  case 'enterTerritory':case 'regionMap':return enterTerritory(id)
+  case 'atlasHome':graphId='CN';globalGraph=true;state.ui.globalGraph=true;state.ui.rightOpen=true;go('grafo');return
   case 'regionGraph':filters={region:id};state.ui.perspective='grafo';globalGraph=true;save();return go('grafo')
   case 'regionResearch':return go('pesquisa/'+id)
   case 'pin':filters={q:id};graphId=id;state.ui.perspective='mapa';save();return go('mapa')
-  case 'syncMap':graphId=id;state.ui.perspective='mapa';save();return go('mapa')
+  case 'syncMap':if(page==='atlas'&&hasGeo(X[id])){const e=X[id];mapInstance?.setView([e.coordinates.latitude,e.coordinates.longitude],Math.max(14,mapInstance.getZoom()));return}
+   graphId=id;state.ui.perspective='mapa';save();return go('mapa')
   case 'theme':filters={theme:id,...(arg&&Object.hasOwn(R,arg)?{region:arg}:{})};return go('explorar')
   case 'filterRegion':filters.region=id;break
   case 'filterCity':filters.city=id;break
@@ -143,6 +149,7 @@ document.addEventListener('click',ev=>{
   case 'filterCityGo':filters={city:id};state.ui.perspective='grafo';save();return go('grafo')
   case 'filterThemeGo':filters={theme:id};state.ui.perspective='grafo';save();return go('grafo')
   case 'selectNode':
+   if(page==='atlas')return selectTerritoryNode(id)
    if($('#orbit'))return focusAtlas(id)
    graphId=id;pushGraphNav(id)
    state.ui.rightOpen=true;save()
@@ -311,3 +318,4 @@ document.addEventListener('keydown',ev=>{
  }
 })
 render()
+

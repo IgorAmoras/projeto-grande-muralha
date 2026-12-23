@@ -85,6 +85,29 @@ with sync_playwright() as pw:
         assert 'experiências filtradas' in p.inner_text('#logistics-wrap')
         check('logistica')
         p.locator('[data-do="perspective"][data-id="grafo"]').click()
+        # A escala local sobrevive à seleção de fichas; a hierarquia tem URL própria.
+        p.evaluate("focusAtlas('FJ')")
+        click('enterTerritory')
+        p.wait_for_url('**#atlas/FJ')
+        assert p.locator('.territory-city').count()>0
+        assert p.locator('#map .pin').count()>0
+        check('atlas')
+        p.locator('.territory-city[data-id="xiamen"]').click()
+        p.wait_for_url('**#atlas/xiamen')
+        assert p.evaluate("territoryRows(arg).every(e=>e.city_id==='xiamen')")
+        p.locator('.territory-select').first.click()
+        assert p.evaluate("location.hash==='#atlas/xiamen' && !!X[graphId]")
+        assert p.locator('#info h2').count()==1
+        p.locator('.territory-trail [data-id="FJ"]').click()
+        p.wait_for_url('**#atlas/FJ')
+        p.evaluate("enterTerritory('HK-003')")
+        p.wait_for_url('**#atlas/HK-003')
+        p.locator('[data-entry="HK-022"] .territory-select').click()
+        assert p.evaluate("graphId==='HK-022' && arg==='HK-003'")
+        check('atlas-ficha')
+        click('atlasHome')
+        p.wait_for_url('**#grafo')
+        settled()
         # Modo TV e Descoberta
         click('tv');check('tv');click('tv')
         visit('descoberta')
@@ -126,3 +149,4 @@ with sync_playwright() as pw:
         p.close()
         print(w,h,'OK',flush=True)
     b.close()
+

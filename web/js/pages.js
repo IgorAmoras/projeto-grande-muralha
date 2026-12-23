@@ -2,7 +2,7 @@ function header(){
  document.documentElement.classList.toggle('tv',state.tv)
  document.documentElement.classList.toggle('fs-mode',state.fullscreen)
  $('header').innerHTML=link('grafo','<b class="seal">长城<br>计划</b> GREAT WALL','logo')+
- `<nav>${Object.entries(nav).map(([k,v])=>link(k,v,page===k?'current':'')).join('')}</nav><div class="tools">${btn('tv','▣ TV','',state.tv?'active':'')}${sel('person',members,state.person,'Participante ativo')}</div>`
+ `<nav>${Object.entries(nav).map(([k,v])=>link(k,v,(page===k||page==='atlas'&&k==='grafo')?'current':'')).join('')}</nav><div class="tools">${btn('tv','▣ TV','',state.tv?'active':'')}${sel('person',members,state.person,'Participante ativo')}</div>`
 }
 function voteBox(id){
  return sel('vote:'+id,{'':'Remover voto',...scale},record(id)?vote(id):'pending','Voto em '+X[id].name.pt)
@@ -52,14 +52,14 @@ function region(r){
  return `<div class="hero short">${photo(X[r.cover],0,true)}<div class="shade"></div><section><small>${esc(r.status)}</small><h1>${esc(r.name)} <i>${esc(r.zh)}</i></h1></section></div>${credit(X[r.cover].images[0])}
  <p class="lead">${esc(r.context)}</p>
  <div class="row">${cities.map(c=>link('cidade/'+c.id,esc(c.name),'chip')).join(' ')}</div>
- <div class="row">${btn('regionMap','Ver no mapa',r.id,'primary')}${btn('regionGraph','Explorar no grafo',r.id)}${btn('regionResearch','Pendências',r.id)}</div>
+ <div class="row">${btn('regionMap','Entrar na região →',r.id,'primary')}${btn('regionGraph','Explorar no grafo',r.id)}${btn('regionResearch','Pendências',r.id)}</div>
  <details><summary>Temas e conjuntos</summary>${themes.map(([k,n,l])=>btn('theme',esc(n)+' · '+l,k)).join(' ')}
  ${groups().filter(g=>g.members.some(id=>ids.includes(id))).map(groupPanel).join('')}</details>${cards(rows)}`
 }
 function cityPage(c){
  const rows=E.filter(e=>e.city_id===c.id||e.base_city_id===c.id)
  return summit(c.name,`${R[c.region_id]?.name||''} ${c.zh?'· '+c.zh:''} · ${rows.length} experiências`)+
- `<div class="row">${link('regioes/'+c.region_id,'← '+esc(R[c.region_id]?.name||'Região'),'chip')}${btn('filterCityGo','Explorar no grafo',c.id,'primary')}</div>`+cards(rows)
+ `<div class="row">${link('regioes/'+c.region_id,'← '+esc(R[c.region_id]?.name||'Região'),'chip')}${btn('enterTerritory','Entrar na localidade →',c.id,'primary')}${btn('filterCityGo','Explorar no grafo',c.id)}</div>`+cards(rows)
 }
 function themePage(tId){
  const rows=E.filter(e=>e.categories.includes(tId))
@@ -98,7 +98,7 @@ function detail(e){
  <p>${[e.name.en,e.name.pinyin,C[e.city_id]?link('cidade/'+e.city_id,esc(C[e.city_id].name)):''].filter(Boolean).join(' · ')}</p>
  <div class="gallery">${e.images.length?e.images.map((im,i)=>`<figure>${btn('zoom',photo(e,i,i===0),id+':'+i)}<figcaption>${credit(im)}</figcaption></figure>`).join(''):photo(e)}</div>
  <div class="columns"><section>
- <div class="row">${add(id)}${btn('local','Grafo local',id,'primary')}${hasGeo(e)?btn('pin','Ver no mapa',id):''}</div>
+ <div class="row">${add(id)}${btn('local','Grafo local',id,'primary')}${children.length?btn('enterTerritory','Explorar por dentro →',id,'primary'):''}${hasGeo(e)?btn('pin','Ver no mapa',id):''}</div>
  ${impactPreview(e)}
  ${conf.length?`<div class="alert-box warn"><strong>Sinalizadores operacionais</strong><p>${conf.map(x=>esc(x.text)).join(' · ')}</p></div>`:''}
  <p class="lead">${esc(e.summary)}</p>${e.categories.map(k=>link('tema/'+k,esc(T[k]),'chip')).join(' ')}
@@ -241,3 +241,4 @@ function plan(){
 function mapView(rows){
  renderSynchronizedMap('results')
 }
+

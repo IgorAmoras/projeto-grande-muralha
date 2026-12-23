@@ -280,8 +280,7 @@ function stepGraphNav(delta){
 }
 const canGraphBack=()=>graphNav.index>0
 const canGraphForward=()=>graphNav.index<graphNav.stack.length-1
-function matches(){
- const f=filters
+function matches(f=filters){
  const found=E.filter(e=>{
   const h=e.duration_hours.recommended, sc=userScore(e.id)
   return (!f.q||norm([...Object.values(e.name),e.id,e.summary,e.description,R[e.region_id]?.name,C[e.city_id]?.name,...e.tags,...e.categories.map(c=>T[c])].join(' ')).includes(norm(f.q)))&&
@@ -307,3 +306,4 @@ function matches(){
  if(f.sort==='score_asc')found.sort((a,b)=>(userScore(a.id)??99)-(userScore(b.id)??99))
  return found
 }
+
